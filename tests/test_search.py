@@ -80,3 +80,15 @@ def test_unknown_topic_finds_nothing_and_leaves_no_collection_behind(tmp_path, m
 
     collections = [topic["collection"] for topic in search_module.list_topics()]
     assert "papers_no_such_topic" not in collections
+
+
+def test_source_filter_keeps_papers_merged_from_several_sources(tmp_path, monkeypatch):
+    real_collection(tmp_path, monkeypatch, [
+        {"title": "Only arXiv", "source": "arxiv"},
+        {"title": "Both", "source": "arxiv,openalex"},
+        {"title": "Only OpenAlex", "source": "openalex"},
+    ])
+    found = {p["title"] for p in search_module.search("q", k=5, rerank=False, source="arxiv")}
+    assert found == {"Only arXiv", "Both"}
+    found = {p["title"] for p in search_module.search("q", k=5, rerank=False, source="OpenAlex")}
+    assert found == {"Both", "Only OpenAlex"}

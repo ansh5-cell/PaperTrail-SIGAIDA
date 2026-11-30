@@ -91,7 +91,7 @@ def test_build_where_filter_single_and_combined():
             {"year": {"$gte": 2023}},
             {"year": {"$lte": 2025}},
             {"citation_count": {"$gte": 10}},
-            {"source": {"$eq": "arxiv"}},
+            {"source": {"$in": search_module.source_values("arxiv")}},
             {"section": {"$eq": "methodology"}},
         ]
     }
@@ -161,7 +161,7 @@ def test_search_deduplicates_chunks_by_paper_id(monkeypatch):
     assert fake_col.last_kwargs["where"] == {
         "$and": [
             {"year": {"$gte": 2024}},
-            {"source": {"$eq": "arxiv"}},
+            {"source": {"$in": search_module.source_values("arxiv")}},
         ]
     }
 

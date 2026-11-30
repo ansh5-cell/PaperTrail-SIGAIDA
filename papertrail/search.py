@@ -5,13 +5,17 @@ Supports multi-topic collections, full-text chunk deduplication, and metadata fi
 """
 
 import sys
+from itertools import permutations
 
 import chromadb
 from chromadb.errors import NotFoundError
 
 from papertrail.config import CHROMA_DIR, COLLECTION_NAME, RERANK_CANDIDATES, TOPICS, topic_to_collection
 from papertrail.embeddings import embed
+from papertrail.merge import SOURCE_FILES
 from papertrail.rerank import rerank_scores
+
+KNOWN_SOURCES = [filename.removesuffix(".jsonl") for filename in SOURCE_FILES]
 
 
 def _collection(collection_name: str = COLLECTION_NAME):
@@ -49,6 +53,23 @@ def list_topics() -> list[dict]:
     return topics_out
 
 
+def source_values(source: str) -> list[str]:
+    """Every stored "source" value that includes this source.
+
+    A paper found by several collectors is stored once with a combined value such as
+    "arxiv,openalex". Chroma metadata filters can't match part of a string, so an exact match on
+    "arxiv" hid every merged paper. Matching against the possible combinations needs no re-index.
+    """
+    if source not in KNOWN_SOURCES:
+        return [source]
+    return [
+        ",".join(combo)
+        for size in range(1, len(KNOWN_SOURCES) + 1)
+        for combo in permutations(KNOWN_SOURCES, size)
+        if source in combo
+    ]
+
+
 def build_where_filter(
     min_year: int | None = None,
     max_year: int | None = None,
@@ -65,7 +86,7 @@ def build_where_filter(
     if min_citations is not None:
         clauses.append({"citation_count": {"$gte": int(min_citations)}})
     if source:
-        clauses.append({"source": {"$eq": source.strip().lower()}})
+        clauses.append({"source": {"$in": source_values(source.strip().lower())}})
     if section:
         clauses.append({"section": {"$eq": section.strip().lower()}})
 
