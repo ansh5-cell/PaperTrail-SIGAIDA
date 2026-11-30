@@ -4,6 +4,7 @@ Try it with:  python -m papertrail.answer "how do you reduce hallucination in RA
 Needs ANTHROPIC_API_KEY in .env.
 """
 
+import re
 import sys
 from functools import lru_cache
 
@@ -16,6 +17,9 @@ SYSTEM_PROMPT = """You answer research questions using only the numbered papers 
 Cite papers inline with their number in square brackets, like [1] or [2][4], right after the claim they support.
 If the papers don't contain enough information to answer, say so plainly instead of filling the gap from memory.
 Keep the answer concise: a few short paragraphs at most."""
+
+# [3] or [1, 3]: what the system prompt asks for, plus the comma form Claude sometimes writes
+CITATION = re.compile(r"\[(\d+(?:\s*,\s*\d+)*)\]")
 
 
 class AnswerError(Exception):
@@ -39,6 +43,20 @@ def format_papers(papers: list[dict]) -> str:
             entry += f"\nRelevant Excerpt ({section}): {matched_chunk}"
         blocks.append(entry)
     return "\n\n".join(blocks)
+
+
+def cited_numbers(text: str, paper_count: int) -> list[int]:
+    """Which of the numbered papers the answer cites, in order of first mention.
+
+    A number outside 1..paper_count is a slip by the model, not a source, so it is left out. Every
+    number returned is safe to use as a position in the papers list.
+    """
+    cited: list[int] = []
+    for group in CITATION.findall(text):
+        for number in map(int, group.split(",")):
+            if 1 <= number <= paper_count and number not in cited:
+                cited.append(number)
+    return cited
 
 
 def answer(
@@ -94,12 +112,28 @@ def answer(
         raise AnswerError("Claude declined to answer this question.")
 
     text = "".join(block.text for block in response.content if block.type == "text")
-    return {"question": question, "answer": text, "papers": papers, "model": response.model}
+    return {
+        "question": question,
+        "answer": text,
+        "papers": papers,
+        "cited": cited_numbers(text, len(papers)),
+        "model": response.model,
+    }
+
+
+def main(argv: list[str]) -> None:
+    question = " ".join(argv) or "how do you reduce hallucination in RAG?"
+    try:
+        result = answer(question)
+    except AnswerError as error:
+        # A missing key is the most common first-run problem; show the message, not a traceback
+        print(error, file=sys.stderr)
+        raise SystemExit(1) from error
+    print(result["answer"], "\n\nSources (* = cited in the answer):")
+    for i, paper in enumerate(result["papers"], 1):
+        mark = "*" if i in result["cited"] else " "
+        print(f"{mark}[{i}] {paper['title']} ({paper['year']}) {paper['url']}")
 
 
 if __name__ == "__main__":
-    question = " ".join(sys.argv[1:]) or "how do you reduce hallucination in RAG?"
-    result = answer(question)
-    print(result["answer"], "\n\nSources:")
-    for i, paper in enumerate(result["papers"], 1):
-        print(f"[{i}] {paper['title']} ({paper['year']}) {paper['url']}")
+    main(sys.argv[1:])

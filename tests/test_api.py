@@ -82,6 +82,7 @@ def test_ask_round_trip_through_claude_sdk(monkeypatch, question, reply):
         "question": question,
         "answer": reply,
         "papers": [paper],
+        "cited": [1] if "[1]" in reply else [],
         "model": answer_module.CLAUDE_MODEL,
     }
 

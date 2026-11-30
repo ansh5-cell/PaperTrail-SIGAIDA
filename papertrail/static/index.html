@@ -554,7 +554,8 @@
     border: 1px solid var(--border);
   }
 
-  .pill.fulltext {
+  .pill.fulltext,
+  .pill.cited {
     background: var(--accent-soft);
     color: var(--accent);
     border-color: transparent;
@@ -836,7 +837,7 @@
     return `<div class="skeleton-group">${answerSkel}<div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div>`;
   }
 
-  function renderPapers(papers) {
+  function renderPapers(papers, cited = []) {
     if (!papers.length) {
       return `
         <div class="empty-state">
@@ -868,6 +869,7 @@
             <a class="title" href="${escapeHtml(p.url)}" target="_blank" rel="noopener">${escapeHtml(p.title)}</a>
           </div>
           <div class="badges">
+            ${cited.includes(i + 1) ? `<span class="pill cited">Cited in answer</span>` : ""}
             ${sourceLabel ? `<span class="pill">${escapeHtml(sourceLabel)}</span>` : ""}
             <span class="pill ${isFullText ? "fulltext" : ""}">${escapeHtml(section)}</span>
           </div>
@@ -886,10 +888,12 @@
       <ol class="papers">${items}</ol>`;
   }
 
-  function renderAnswer(text) {
-    const linked = escapeHtml(text).replace(
-      /\[(\d+)\]/g,
-      '<a class="cite-badge" href="#paper-$1" data-target="paper-$1">[$1]</a>'
+  function renderAnswer(text, paperCount) {
+    // Only link numbers that have a source card; a stray [7] with 5 papers stays plain text
+    const linked = escapeHtml(text).replace(/\[(\d+)\]/g, (match, n) =>
+      n >= 1 && n <= paperCount
+        ? `<a class="cite-badge" href="#paper-${n}" data-target="paper-${n}">[${n}]</a>`
+        : match
     );
     return `
       <div class="section-header">
@@ -932,7 +936,7 @@
       const response = await fetch(`/${mode}?` + buildParams(q));
       const data = await response.json();
       if (!response.ok) throw new Error(data.detail?.[0]?.msg || data.detail || `Error ${response.status}`);
-      results.innerHTML = (data.answer ? renderAnswer(data.answer) : "") + renderPapers(data.papers);
+      results.innerHTML = (data.answer ? renderAnswer(data.answer, data.papers.length) : "") + renderPapers(data.papers, data.cited);
     } catch (error) {
       results.innerHTML = "";
       statusEl.innerHTML = `<div class="error-banner">${escapeHtml(error.message)}</div>`;
