@@ -15,6 +15,16 @@ SECTION_RE = re.compile(
     r"discussion|limitations?|conclusion|conclusions|future work)\s*:?\s*$",
     re.IGNORECASE,
 )
+# Papers title the same section differently ("Method", "Approach", "Result"), but the section filter
+# is an exact match and the web page offers one name for each. Store that one name.
+CANONICAL_SECTION = {
+    "method": "methodology",
+    "approach": "methodology",
+    "experiment": "experiments",
+    "result": "results",
+    "limitation": "limitations",
+    "conclusions": "conclusion",
+}
 REFERENCES_RE = re.compile(r"^(?:\d+\.?\s+)?(references|bibliography|acknowledg(?:e)?ments?)\s*$", re.IGNORECASE)
 
 
@@ -76,7 +86,8 @@ def extract_sections(pdf_path: Path, max_pages: int = MAX_PDF_PAGES) -> list[tup
                     if buffer:
                         sections.append((current_section, " ".join(buffer)))
                         buffer = []
-                    current_section = SECTION_RE.match(line).group(1).lower()
+                    heading = SECTION_RE.match(line).group(1).lower()
+                    current_section = CANONICAL_SECTION.get(heading, heading)
                 else:
                     # De-hyphenate line breaks
                     if buffer and buffer[-1].endswith("-"):

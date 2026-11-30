@@ -266,3 +266,39 @@ def test_build_index_keeps_the_old_index_when_embedding_fails(tmp_path, monkeypa
     index_module.build_index(input_path=papers)
     assert [c.name for c in client.list_collections()] == ["papers"]
     assert client.get_collection("papers").count() == 2
+
+
+def make_pdf(path, pages):
+    """Write a real PDF with PyMuPDF, one list of lines per page."""
+    import fitz
+
+    with fitz.open() as doc:
+        for lines in pages:
+            page = doc.new_page()
+            for i, line in enumerate(lines):
+                page.insert_text((72, 72 + 20 * i), line)
+        doc.save(path)
+
+
+def test_extract_sections_reads_a_real_pdf(tmp_path):
+    pdf = tmp_path / "paper.pdf"
+    make_pdf(pdf, [
+        ["A Paper Title", "Abstract", "We study retrieval.", "1 Introduction", "RAG is popular."],
+        ["3 Method", "We rerank candidates.", "4.1 Result", "Hit rate improves.", "6. Conclusions", "It works."],
+        ["References", "[1] Someone. A cited paper."],
+        ["Appendix text that comes after the references."],
+    ])
+
+    sections = pdf_parser.extract_sections(pdf)
+
+    # Names match the options of the web page's section filter, whatever variant the paper used
+    assert sections == [
+        ("body", "A Paper Title"),
+        ("abstract", "We study retrieval."),
+        ("introduction", "RAG is popular."),
+        ("methodology", "We rerank candidates."),
+        ("results", "Hit rate improves."),
+        ("conclusion", "It works."),
+    ]
+    # The page limit is applied: only page 1 is read
+    assert [name for name, _ in pdf_parser.extract_sections(pdf, max_pages=1)] == ["body", "abstract", "introduction"]
