@@ -49,7 +49,9 @@ question ─► embed question ─► top 30 by cosine similarity ─► rerank 
 
 ## Setup
 
-Requires Python 3.10 or newer.
+Use Python 3.12 or newer. The pinned versions in `requirements.txt` were installed and tested on
+Python 3.12.1 and 3.14.2 (macOS); older versions are untested. The install is large (PyTorch), and the first search or index build
+downloads two small models (about 90 MB each) from Hugging Face, so the first run needs a network connection.
 
 ```bash
 git clone https://github.com/ansh5-cell/PaperTrail-SIGAIDA.git
@@ -64,6 +66,10 @@ Then open `.env` and add your keys:
 
 - `ANTHROPIC_API_KEY`: needed for `/ask`. Get one at [console.anthropic.com](https://console.anthropic.com).
 - `SEMANTIC_SCHOLAR_API_KEY` and `OPENALEX_API_KEY`: optional, for higher rate limits.
+
+Search works with no keys at all. Without `ANTHROPIC_API_KEY`, `/ask` returns a 502 that says the key is
+missing. Without `SEMANTIC_SCHOLAR_API_KEY`, add `--skip semantic_scholar` to the pipeline command below,
+because the shared keyless tier is often rate-limited.
 
 `.env` is in `.gitignore`, so your keys never get committed.
 
@@ -80,6 +86,14 @@ Useful options:
 - `--skip semantic_scholar` skips a source.
 - `--no-collect` rebuilds from data you've already collected.
 - `--no-backfill` skips the arXiv abstract lookups (works offline).
+- `--topic "AI Agents & Reasoning"` builds a separate collection for another topic. Use a preset name from
+  `TOPICS` in `papertrail/config.py`, or any phrase of your own (it is searched as an exact phrase, so keep
+  it short). Each topic gets its own files in `data/` and its own entry in the page's collection menu.
+- `--full-text` also downloads each arXiv paper's PDF and indexes it in section-labelled chunks
+  (introduction, methodology, results, and so on). This is much slower: try it with `--max 10` first.
+
+Rebuilding while the API is running is safe. The new index is built next to the old one and swapped in when
+it is complete, and the next search uses it.
 
 Each step can also run on its own:
 
@@ -109,6 +123,11 @@ writes [`eval/RESULTS.md`](eval/RESULTS.md). Add `--no-rerank` to compare agains
 
 Reranking costs about 0.3 seconds per search on a laptop CPU, compared with about 0.03 seconds without it.
 
+These numbers come from a run where all 20 test questions could be scored. A question is skipped when none
+of its expected papers were collected, so a smaller or different collection scores fewer questions (14 of
+20 for `--max 100` without Semantic Scholar) and its numbers can't be compared with this table. The summary
+line and `eval/RESULTS.md` say how many questions were scored.
+
 **Try it from the command line:**
 
 ```bash
@@ -131,13 +150,26 @@ Then open:
 
 | Endpoint | What it returns |
 |---|---|
-| `GET /search?q=...&k=5` | The `k` most related papers (1–20). Each has title, abstract, authors, year, source, citation count, URL, and similarity score. |
-| `GET /ask?q=...&k=5` | Claude's answer with inline `[n]` citations, plus the `k` papers it was given. Returns 502 with a readable message if Claude can't answer (for example, a missing key). |
+| `GET /search?q=...&k=5` | The `k` most related papers (1–20). Each has title, abstract, authors, year, source, citation count, URL, similarity score, and the section and text that matched. |
+| `GET /ask?q=...&k=5` | Claude's answer with inline `[n]` citations, the `k` papers it was given, and `cited`: the numbers of the papers the answer actually cites. Returns 502 with a readable message if Claude can't answer (for example, a missing key). |
+| `GET /topics` | The topic collections and how many chunks each one holds (0 means not built yet). |
+| `GET /health` | 200 with the number of indexed chunks, or 503 if the index is empty. It doesn't load a model or call Claude. |
+
+`/search` and `/ask` both accept these optional filters:
+
+| Parameter | Effect |
+|---|---|
+| `topic` | Which collection to search. Defaults to LLMs & RAG. A topic that hasn't been built returns no papers. |
+| `min_year`, `max_year` | Publication year range (1900–2100). |
+| `min_citations` | Minimum citation count. arXiv provides no counts, so any value above 0 hides papers that were only found on arXiv. |
+| `source` | `arxiv`, `semantic_scholar`, or `openalex`. A paper found by several sources matches each of them. |
+| `section` | The section that matched: `abstract`, `introduction`, `methodology`, `experiments`, `results`, `limitations`, `conclusion`, and others. Everything except `abstract` needs an index built with `--full-text`. |
 
 Example:
 
 ```bash
 curl "http://127.0.0.1:8000/search?q=graph%20retrieval&k=3"
+curl "http://127.0.0.1:8000/search?q=graph%20retrieval&source=openalex&min_year=2023&min_citations=10"
 ```
 
 ## Project layout
@@ -145,15 +177,17 @@ curl "http://127.0.0.1:8000/search?q=graph%20retrieval&k=3"
 ```
 papertrail/
   collectors/      arxiv.py, semantic_scholar.py, openalex.py, common.py (retries, saving)
+  config.py        models, topics, paths, and API keys read from .env
   schema.py        the shared Paper format
   clean.py         remove fake abstracts and recover real ones from arXiv
   merge.py         combine sources and remove duplicates
   embeddings.py    all-MiniLM-L6-v2 wrapper
+  pdf_parser.py    download arXiv PDFs and split them into section chunks (--full-text)
   index.py         build the Chroma vector database
   search.py        cosine-similarity search, then reranking
   rerank.py        cross-encoder reranker
   answer.py        RAG answers with Claude
-  api.py           FastAPI app (/, /search, /ask)
+  api.py           FastAPI app (/, /topics, /search, /ask, /health)
   pipeline.py      run everything in one command
   evaluate.py      measure search quality on test questions
   static/          the web page
