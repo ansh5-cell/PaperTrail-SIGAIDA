@@ -63,18 +63,7 @@ def run(
         all_papers = load_papers()
         merged_filename = "papers.jsonl"
     else:
-        # Load topic-prefixed collector files if load_papers() only scans default names
-        sig = inspect.signature(load_papers)
-        if "prefix" in sig.parameters:
-            all_papers = load_papers(prefix=f"{collection_name}_")
-        else:
-            import json
-            from papertrail.schema import Paper
-
-            all_papers = []
-            for path in DATA_DIR.glob(f"{collection_name}_*.jsonl"):
-                with path.open() as f:
-                    all_papers.extend(Paper(**json.loads(line)) for line in f if line.strip())
+        all_papers = load_papers(prefix=f"{collection_name}_")
         merged_filename = f"{collection_name}.jsonl"
 
     combined = build_table(all_papers, backfill=backfill)

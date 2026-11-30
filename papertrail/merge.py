@@ -26,9 +26,15 @@ def normalize_title(title: str) -> str:
     return " ".join(re.sub(r"[^a-z0-9]+", " ", title.lower()).split())
 
 
-def load_papers() -> list[Paper]:
+def load_papers(prefix: str = "") -> list[Paper]:
+    """Load each source's file in SOURCE_FILES order. Topic runs pass a prefix like "papers_robotics_".
+
+    The files are named one by one, not found with a wildcard: "papers_graph_*" would also pick up
+    the files of a topic called "graph neural networks", in whatever order the disk lists them.
+    """
     papers = []
-    for filename in SOURCE_FILES:
+    for source_file in SOURCE_FILES:
+        filename = prefix + source_file
         path = DATA_DIR / filename
         if not path.exists():
             print(f"Skipping {filename} (not collected yet)")
