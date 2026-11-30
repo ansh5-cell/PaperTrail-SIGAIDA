@@ -39,10 +39,46 @@ def test_format_papers_numbers_sources_and_truncates_authors():
     assert "[2] Paper Two (None)" in text
 
 
-def test_missing_key_gives_clear_error(monkeypatch):
-    monkeypatch.setattr(answer_module, "ANTHROPIC_API_KEY", "")
-    with pytest.raises(AnswerError, match="ANTHROPIC_API_KEY"):
+class NoCredentialsMessages:
+    """What the SDK does when it finds no key, no token, and no `ant auth login` profile."""
+
+    def create(self, **kwargs):
+        raise TypeError("Could not resolve authentication method. Expected one of api_key, auth_token, ...")
+
+
+def no_credentials_client():
+    return SimpleNamespace(beta=SimpleNamespace(messages=NoCredentialsMessages()))
+
+
+def test_no_credentials_gives_clear_error(monkeypatch):
+    monkeypatch.setattr(answer_module, "search", lambda question, k: PAPERS[:k])
+    monkeypatch.setattr(answer_module, "_client", no_credentials_client)
+    with pytest.raises(AnswerError, match="ant auth login"):
         answer("anything")
+
+
+def test_other_type_errors_are_not_hidden(monkeypatch):
+    class BrokenMessages:
+        def create(self, **kwargs):
+            raise TypeError("unexpected keyword argument")
+
+    monkeypatch.setattr(answer_module, "search", lambda question, k: PAPERS[:k])
+    monkeypatch.setattr(answer_module, "_client", lambda: SimpleNamespace(beta=SimpleNamespace(messages=BrokenMessages())))
+    with pytest.raises(TypeError, match="unexpected keyword"):
+        answer("anything")
+
+
+def test_blank_key_lets_the_sdk_find_an_ant_sign_in(monkeypatch):
+    """An empty string would stop the SDK looking for an `ant auth login` profile; None lets it look."""
+    built = {}
+    monkeypatch.setattr(answer_module, "ANTHROPIC_API_KEY", "")
+    monkeypatch.setattr(answer_module.anthropic, "Anthropic", lambda **kwargs: built.update(kwargs))
+    answer_module._client.cache_clear()
+    try:
+        answer_module._client()
+    finally:
+        answer_module._client.cache_clear()
+    assert built == {"api_key": None}
 
 
 def test_answer_sends_papers_and_returns_text(monkeypatch, with_key_and_papers):
@@ -80,8 +116,9 @@ def test_cited_numbers_keeps_only_papers_that_were_given():
 
 
 def test_cli_prints_the_error_without_a_traceback(monkeypatch, capsys):
-    monkeypatch.setattr(answer_module, "ANTHROPIC_API_KEY", "")
+    monkeypatch.setattr(answer_module, "search", lambda question, k: PAPERS[:k])
+    monkeypatch.setattr(answer_module, "_client", no_credentials_client)
     with pytest.raises(SystemExit) as exit_info:
         answer_module.main(["anything"])
     assert exit_info.value.code == 1
-    assert "ANTHROPIC_API_KEY" in capsys.readouterr().err
+    assert "ant auth login" in capsys.readouterr().err

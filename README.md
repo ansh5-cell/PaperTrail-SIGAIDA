@@ -64,11 +64,16 @@ cp .env.example .env
 
 Then open `.env` and add your keys:
 
-- `ANTHROPIC_API_KEY`: needed for `/ask`. Get one at [console.anthropic.com](https://console.anthropic.com).
+- `ANTHROPIC_API_KEY`: needed for `/ask`, unless you sign in with the `ant` CLI instead (below). Get one at
+  [console.anthropic.com](https://console.anthropic.com).
 - `SEMANTIC_SCHOLAR_API_KEY` and `OPENALEX_API_KEY`: optional, for higher rate limits.
 
-Search works with no keys at all. Without `ANTHROPIC_API_KEY`, `/ask` returns a 502 that says the key is
-missing. Without `SEMANTIC_SCHOLAR_API_KEY`, add `--skip semantic_scholar` to the pipeline command below,
+On your own machine you can skip the Claude key: install the CLI (`brew install anthropics/tap/ant`) and
+run `ant auth login`, and `/ask` uses that sign-in when `ANTHROPIC_API_KEY` is empty. A key, if set, wins.
+A deployed server can't use a personal sign-in, so it needs `ANTHROPIC_API_KEY`.
+
+Search works with no keys at all. With no Claude key and no sign-in, `/ask` returns a 502 that says how to
+add credentials. Without `SEMANTIC_SCHOLAR_API_KEY`, add `--skip semantic_scholar` to the pipeline command below,
 because the shared keyless tier is often rate-limited.
 
 `.env` is in `.gitignore`, so your keys never get committed.

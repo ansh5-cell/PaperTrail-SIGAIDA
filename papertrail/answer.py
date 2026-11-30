@@ -1,7 +1,7 @@
 """Answer a question with Claude, using the most related papers as sources (RAG).
 
 Try it with:  python -m papertrail.answer "how do you reduce hallucination in RAG?"
-Needs ANTHROPIC_API_KEY in .env.
+Needs Claude credentials: ANTHROPIC_API_KEY in .env, or a sign-in from `ant auth login`.
 """
 
 import re
@@ -26,9 +26,17 @@ class AnswerError(Exception):
     """Raised when Claude can't produce an answer (bad key, refusal, network trouble)."""
 
 
+NO_CREDENTIALS = (
+    "No Claude credentials found. Run `ant auth login`, or add ANTHROPIC_API_KEY to your .env file "
+    "(see .env.example)."
+)
+
+
 @lru_cache(maxsize=1)
 def _client() -> anthropic.Anthropic:
-    return anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
+    # With no key, the SDK finds credentials itself: ANTHROPIC_AUTH_TOKEN or an `ant auth login` profile.
+    # Passing an empty string would block that, so pass None.
+    return anthropic.Anthropic(api_key=ANTHROPIC_API_KEY or None)
 
 
 def format_papers(papers: list[dict]) -> str:
@@ -69,9 +77,6 @@ def answer(
     source: str | None = None,
     section: str | None = None,
 ) -> dict:
-    if not ANTHROPIC_API_KEY:
-        raise AnswerError("No Claude API key found. Add ANTHROPIC_API_KEY to your .env file (see .env.example).")
-
     # Only pass filter kwargs if set so existing test mocks of search(question, k) still work seamlessly
     filter_kwargs = {
         key: val
@@ -99,8 +104,15 @@ def answer(
             fallbacks="default",
             messages=[{"role": "user", "content": prompt}],
         )
+    except TypeError as error:
+        # The SDK raises TypeError when it finds no credentials at all. Anything else is a real bug.
+        if "Could not resolve authentication method" not in str(error):
+            raise
+        raise AnswerError(NO_CREDENTIALS) from error
     except anthropic.AuthenticationError as error:
-        raise AnswerError("Claude rejected the API key. Check ANTHROPIC_API_KEY in .env.") from error
+        raise AnswerError(
+            "Claude rejected the credentials. Check ANTHROPIC_API_KEY in .env, or run `ant auth login` again."
+        ) from error
     except anthropic.RateLimitError as error:
         raise AnswerError("Claude rate limit hit. Wait a minute and try again.") from error
     except anthropic.APIStatusError as error:
