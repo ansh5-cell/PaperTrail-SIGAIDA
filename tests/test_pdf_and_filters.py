@@ -234,3 +234,35 @@ def test_api_topics_search_and_ask_filters(monkeypatch):
         "min_year": 2023,
         "source": "openalex",
     }
+
+def test_build_index_keeps_the_old_index_when_embedding_fails(tmp_path, monkeypatch):
+    import json
+
+    import chromadb
+    import pytest
+
+    from papertrail import index as index_module
+
+    papers = tmp_path / "papers.jsonl"
+    papers.write_text(json.dumps({"title": "Paper", "abstract": "An abstract.", "source": "arxiv"}) + "\n")
+    monkeypatch.setattr(index_module, "CHROMA_DIR", tmp_path / "chroma")
+    monkeypatch.setattr(index_module, "embed", lambda texts: [[1.0, 0.0] for _ in texts])
+    index_module.build_index(input_path=papers)
+
+    def broken(texts):
+        raise RuntimeError("model download failed")
+
+    monkeypatch.setattr(index_module, "embed", broken)
+    with pytest.raises(RuntimeError):
+        index_module.build_index(input_path=papers)
+
+    client = chromadb.PersistentClient(path=str(tmp_path / "chroma"))
+    assert [c.name for c in client.list_collections()] == ["papers"]
+    assert client.get_collection("papers").count() == 1
+
+    # A later successful build replaces the old index and leaves no temporary collection behind
+    monkeypatch.setattr(index_module, "embed", lambda texts: [[1.0, 0.0] for _ in texts])
+    papers.write_text(papers.read_text() + json.dumps({"title": "Second", "abstract": "More.", "source": "arxiv"}) + "\n")
+    index_module.build_index(input_path=papers)
+    assert [c.name for c in client.list_collections()] == ["papers"]
+    assert client.get_collection("papers").count() == 2

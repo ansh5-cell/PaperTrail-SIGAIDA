@@ -19,6 +19,7 @@ from papertrail.pdf_parser import chunk_paper
 from papertrail.schema import Paper, PaperChunk
 
 BATCH_SIZE = 64
+BUILDING_NAME = "papertrail_building"  # the new index lives here until it is complete
 
 
 def paper_text(paper: Paper) -> str:
@@ -99,21 +100,32 @@ def build_index(
         pid = paper_id(p)
         all_chunks.extend(chunk_paper(p, pid, use_full_text=use_full_text))
 
+    # Build under a temporary name and swap at the end. Deleting the live collection first meant a
+    # failure while embedding (a model download, a full disk) left no index at all.
     client = chromadb.PersistentClient(path=str(CHROMA_DIR))
-    if collection_name in [c.name for c in client.list_collections()]:
-        client.delete_collection(collection_name)
-    collection = get_collection(client, collection_name)
+    existing = [c.name for c in client.list_collections()]
+    if BUILDING_NAME in existing:  # left over from a build that was killed
+        client.delete_collection(BUILDING_NAME)
+    collection = get_collection(client, BUILDING_NAME)
 
-    for start in range(0, len(all_chunks), BATCH_SIZE):
-        batch = all_chunks[start : start + BATCH_SIZE]
-        texts = [chunk_text(c) for c in batch]
-        collection.add(
-            ids=[c.chunk_id for c in batch],
-            embeddings=embed(texts),
-            documents=[c.text for c in batch],
-            metadatas=[to_metadata(c) for c in batch],
-        )
-        print(f"Indexed {min(start + BATCH_SIZE, len(all_chunks))}/{len(all_chunks)} chunks")
+    try:
+        for start in range(0, len(all_chunks), BATCH_SIZE):
+            batch = all_chunks[start : start + BATCH_SIZE]
+            texts = [chunk_text(c) for c in batch]
+            collection.add(
+                ids=[c.chunk_id for c in batch],
+                embeddings=embed(texts),
+                documents=[c.text for c in batch],
+                metadatas=[to_metadata(c) for c in batch],
+            )
+            print(f"Indexed {min(start + BATCH_SIZE, len(all_chunks))}/{len(all_chunks)} chunks")
+    except BaseException:
+        client.delete_collection(BUILDING_NAME)
+        raise
+
+    if collection_name in existing:
+        client.delete_collection(collection_name)
+    collection.modify(name=collection_name)
 
     print(
         f"Vector database ready at {CHROMA_DIR} "

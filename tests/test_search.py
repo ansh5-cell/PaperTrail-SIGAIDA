@@ -128,3 +128,8 @@ def test_min_citations_zero_does_not_hide_papers_without_a_count(tmp_path, monke
     assert len(search_module.search("q", rerank=False, min_citations=0)) == 2
     # A real minimum still needs a known count
     assert search_module.search("q", rerank=False, min_citations=1) == []
+
+
+def test_topics_hide_an_index_that_is_still_being_built(tmp_path, monkeypatch):
+    real_collection(tmp_path, monkeypatch, [{"title": "Paper", "source": "arxiv"}], name="papertrail_building")
+    assert "papertrail_building" not in [topic["collection"] for topic in search_module.list_topics()]

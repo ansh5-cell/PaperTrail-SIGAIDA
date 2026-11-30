@@ -12,6 +12,7 @@ from chromadb.errors import NotFoundError
 
 from papertrail.config import CHROMA_DIR, COLLECTION_NAME, MAX_CANDIDATES, RERANK_CANDIDATES, TOPICS, topic_to_collection
 from papertrail.embeddings import embed
+from papertrail.index import BUILDING_NAME
 from papertrail.merge import SOURCE_FILES
 from papertrail.rerank import rerank_scores
 
@@ -47,7 +48,7 @@ def list_topics() -> list[dict]:
         topics_out.append({"topic": label, "collection": cname, "count": existing.get(cname, 0)})
 
     for cname, count in existing.items():
-        if cname not in seen_collections:
+        if cname not in seen_collections and cname != BUILDING_NAME:  # skip an index mid-build
             label = cname.removeprefix("papers_").replace("_", " ").title()
             topics_out.append({"topic": label, "collection": cname, "count": count})
     return topics_out
