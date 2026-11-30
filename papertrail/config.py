@@ -14,6 +14,8 @@ PDF_CACHE_DIR = DATA_DIR / "pdfs"
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 RERANK_MODEL = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 RERANK_CANDIDATES = 30  # how many embedding-search results the reranker re-orders
+# Upper limit when search widens the query because full-text chunks of a few papers crowd out the rest
+MAX_CANDIDATES = 240
 COLLECTION_NAME = "papers"
 
 CLAUDE_MODEL = "claude-opus-5-5"

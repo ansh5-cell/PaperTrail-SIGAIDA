@@ -92,3 +92,29 @@ def test_source_filter_keeps_papers_merged_from_several_sources(tmp_path, monkey
     assert found == {"Only arXiv", "Both"}
     found = {p["title"] for p in search_module.search("q", k=5, rerank=False, source="OpenAlex")}
     assert found == {"Both", "Only OpenAlex"}
+
+
+class ChunkedCollection:
+    """A full-text index: 10 papers with 20 chunks each, the closest chunks all from the same papers."""
+
+    def count(self):
+        return 200
+
+    def query(self, query_embeddings, n_results):
+        return {
+            "metadatas": [[{"paper_id": f"p{i // 20}", "title": f"Paper {i // 20}", "authors": "A",
+                            "source": "arxiv", "url": "u", "section": "results"} for i in range(n_results)]],
+            "documents": [[f"chunk {i}" for i in range(n_results)]],
+            "distances": [[0.001 * i for i in range(n_results)]],
+        }
+
+
+@pytest.mark.parametrize("rerank", [False, True])
+def test_full_text_search_still_returns_k_papers(monkeypatch, rerank):
+    monkeypatch.setattr(search_module, "_collection", lambda name: ChunkedCollection())
+    monkeypatch.setattr(search_module, "embed", lambda texts: [[0.0]])
+    monkeypatch.setattr(search_module, "rerank_scores", lambda q, texts: [-float(i) for i in range(len(texts))])
+
+    results = search_module.search("q", k=5, rerank=rerank)
+
+    assert [p["title"] for p in results] == [f"Paper {i}" for i in range(5)]

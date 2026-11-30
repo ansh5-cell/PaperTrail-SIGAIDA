@@ -10,7 +10,7 @@ from itertools import permutations
 import chromadb
 from chromadb.errors import NotFoundError
 
-from papertrail.config import CHROMA_DIR, COLLECTION_NAME, RERANK_CANDIDATES, TOPICS, topic_to_collection
+from papertrail.config import CHROMA_DIR, COLLECTION_NAME, MAX_CANDIDATES, RERANK_CANDIDATES, TOPICS, topic_to_collection
 from papertrail.embeddings import embed
 from papertrail.merge import SOURCE_FILES
 from papertrail.rerank import rerank_scores
@@ -127,7 +127,7 @@ def search(
             return []
         n_candidates = min(max(base_candidates, k * 3), total)
     else:
-        n_candidates = base_candidates
+        total = n_candidates = base_candidates
 
     where = build_where_filter(
         min_year=min_year,
@@ -144,8 +144,17 @@ def search(
     if where:
         query_kwargs["where"] = where
 
-    results = col.query(**query_kwargs)
-    if not results["metadatas"] or not results["metadatas"][0]:
+    # With full-text chunks the closest candidates can all belong to a few papers. Widen the query
+    # until it covers k different papers, the index runs out, or the cap is reached.
+    while True:
+        results = col.query(**query_kwargs)
+        metadatas = results["metadatas"][0] if results["metadatas"] else []
+        n_asked = query_kwargs["n_results"]
+        papers_covered = len({m.get("paper_id") or m["title"] for m in metadatas})
+        if papers_covered >= k or len(metadatas) < n_asked or n_asked >= min(total, MAX_CANDIDATES):
+            break
+        query_kwargs["n_results"] = min(n_asked * 2, total, MAX_CANDIDATES)
+    if not metadatas:
         return []
 
     candidates = []
