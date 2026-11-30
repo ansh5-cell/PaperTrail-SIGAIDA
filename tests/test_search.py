@@ -1,4 +1,8 @@
+import chromadb
+import pytest
+
 from papertrail import search as search_module
+from papertrail.index import get_collection
 
 
 class FakeCollection:
@@ -19,7 +23,7 @@ class FakeCollection:
 
 def setup(monkeypatch, n=40):
     collection = FakeCollection(n)
-    monkeypatch.setattr(search_module, "_collection", lambda: collection)
+    monkeypatch.setattr(search_module, "_collection", lambda name: collection)
     monkeypatch.setattr(search_module, "embed", lambda texts: [[0.0]])
     return collection
 
@@ -42,3 +46,28 @@ def test_without_rerank_keeps_embedding_order(monkeypatch):
     results = search_module.search("q", k=3, rerank=False)
     assert collection.asked_for == 3
     assert [p["title"] for p in results] == ["Paper 0", "Paper 1", "Paper 2"]
+
+
+def real_collection(tmp_path, monkeypatch, rows, name="papers"):
+    """A real on-disk Chroma collection, so filters run through Chroma instead of a fake."""
+    monkeypatch.setattr(search_module, "CHROMA_DIR", tmp_path)
+    monkeypatch.setattr(search_module, "embed", lambda texts: [[1.0, 0.0]])
+    collection = get_collection(chromadb.PersistentClient(path=str(tmp_path)), name)
+    collection.add(
+        ids=[row["title"] for row in rows],
+        embeddings=[[1.0, 0.1 * i] for i in range(len(rows))],
+        documents=[f"abstract of {row['title']}" for row in rows],
+        metadatas=[{"authors": "A", "url": "u", "section": "abstract", **row} for row in rows],
+    )
+    return collection
+
+
+def test_search_sees_an_index_rebuilt_while_running(tmp_path, monkeypatch):
+    real_collection(tmp_path, monkeypatch, [{"title": "Old", "source": "arxiv"}])
+    assert [p["title"] for p in search_module.search("q", rerank=False)] == ["Old"]
+
+    # What `python -m papertrail.index` does from another process while the API keeps running
+    chromadb.PersistentClient(path=str(tmp_path)).delete_collection("papers")
+    real_collection(tmp_path, monkeypatch, [{"title": "New", "source": "arxiv"}])
+
+    assert [p["title"] for p in search_module.search("q", rerank=False)] == ["New"]

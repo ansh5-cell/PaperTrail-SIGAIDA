@@ -5,7 +5,6 @@ Supports multi-topic collections, full-text chunk deduplication, and metadata fi
 """
 
 import sys
-from functools import lru_cache
 
 import chromadb
 
@@ -15,13 +14,13 @@ from papertrail.index import get_collection
 from papertrail.rerank import rerank_scores
 
 
-@lru_cache(maxsize=1)
-def _collection():
-    return get_collection(chromadb.PersistentClient(path=str(CHROMA_DIR)), COLLECTION_NAME)
+def _collection(collection_name: str = COLLECTION_NAME):
+    """Open the collection by name on every search.
 
-
-@lru_cache(maxsize=16)
-def _named_collection(collection_name: str):
+    A cached handle points at one collection id, and rebuilding the index deletes that id, so a
+    running API would answer every search with an error until restarted. Looking the name up again
+    costs about 2 ms.
+    """
     return get_collection(chromadb.PersistentClient(path=str(CHROMA_DIR)), collection_name)
 
 
@@ -90,7 +89,7 @@ def search(
     section: str | None = None,
 ) -> list[dict]:
     collection_name = topic_to_collection(topic)
-    col = _collection() if collection_name == COLLECTION_NAME else _named_collection(collection_name)
+    col = _collection(collection_name)
 
     base_candidates = max(k, RERANK_CANDIDATES) if rerank else k
     if hasattr(col, "count"):

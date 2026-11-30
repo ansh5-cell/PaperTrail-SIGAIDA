@@ -149,7 +149,7 @@ def test_search_deduplicates_chunks_by_paper_id(monkeypatch):
             }
 
     fake_col = FakeCollection()
-    monkeypatch.setattr(search_module, "_collection", lambda: fake_col)
+    monkeypatch.setattr(search_module, "_collection", lambda name: fake_col)
     monkeypatch.setattr(search_module, "embed", lambda texts: [[0.1, 0.2]])
 
     results = search_module.search("hybrid retrieval", k=2, rerank=False, min_year=2024, source="arxiv")
