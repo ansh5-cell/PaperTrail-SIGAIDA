@@ -10,7 +10,7 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import FileResponse
 
 from papertrail.answer import AnswerError, answer
-from papertrail.search import list_topics, search
+from papertrail.search import index_size, list_topics, search
 
 app = FastAPI(title="Paper Trail", description="Look up real research papers for an LLM.")
 
@@ -20,6 +20,19 @@ INDEX_PAGE = Path(__file__).parent / "static" / "index.html"
 @app.get("/", include_in_schema=False)
 def home() -> FileResponse:
     return FileResponse(INDEX_PAGE)
+
+
+@app.get("/health")
+def health() -> dict:
+    """Readiness check for deploys and uptime monitors.
+
+    It only opens the vector database, so it stays fast and free: no model is loaded and Claude is
+    not called. An empty index is a failure, because every search would come back with nothing.
+    """
+    chunks = index_size()
+    if not chunks:
+        raise HTTPException(status_code=503, detail="The index is empty. Run python -m papertrail.pipeline first.")
+    return {"status": "ok", "indexed_chunks": chunks}
 
 
 @app.get("/topics")
@@ -62,6 +75,7 @@ def search_papers(
     if filters:
         payload["filters"] = filters
     return payload
+
 
 @app.get("/ask")
 def ask(

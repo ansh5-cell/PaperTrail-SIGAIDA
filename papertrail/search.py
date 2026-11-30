@@ -35,6 +35,12 @@ def _collection(collection_name: str = COLLECTION_NAME):
         return None
 
 
+def index_size() -> int:
+    """How many chunks the default collection holds; 0 if it hasn't been built."""
+    collection = _collection()
+    return collection.count() if collection is not None else 0
+
+
 def list_topics() -> list[dict]:
     """Return available topics and how many vectors exist in each Chroma collection."""
     client = chromadb.PersistentClient(path=str(CHROMA_DIR))

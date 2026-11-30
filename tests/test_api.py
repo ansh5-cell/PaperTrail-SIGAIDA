@@ -101,3 +101,17 @@ def test_home_serves_web_page():
     response = client.get("/")
     assert response.status_code == 200
     assert "<title>Paper Trail" in response.text
+
+
+def test_health_reports_the_index_without_touching_models_or_claude(monkeypatch):
+    monkeypatch.setattr(api, "index_size", lambda: 190)
+    response = client.get("/health")
+    assert response.status_code == 200
+    assert response.json() == {"status": "ok", "indexed_chunks": 190}
+
+
+def test_health_fails_when_nothing_is_indexed(monkeypatch):
+    monkeypatch.setattr(api, "index_size", lambda: 0)
+    response = client.get("/health")
+    assert response.status_code == 503
+    assert "index is empty" in response.json()["detail"]
