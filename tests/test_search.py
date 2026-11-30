@@ -118,3 +118,13 @@ def test_full_text_search_still_returns_k_papers(monkeypatch, rerank):
     results = search_module.search("q", k=5, rerank=rerank)
 
     assert [p["title"] for p in results] == [f"Paper {i}" for i in range(5)]
+
+
+def test_min_citations_zero_does_not_hide_papers_without_a_count(tmp_path, monkeypatch):
+    real_collection(tmp_path, monkeypatch, [
+        {"title": "arXiv only, count unknown", "source": "arxiv"},
+        {"title": "Counted", "source": "openalex", "citation_count": 0},
+    ])
+    assert len(search_module.search("q", rerank=False, min_citations=0)) == 2
+    # A real minimum still needs a known count
+    assert search_module.search("q", rerank=False, min_citations=1) == []

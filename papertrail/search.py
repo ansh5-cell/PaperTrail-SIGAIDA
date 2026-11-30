@@ -77,13 +77,18 @@ def build_where_filter(
     source: str | None = None,
     section: str | None = None,
 ) -> dict | None:
-    """Translate optional query parameters into a ChromaDB `where` filter dict."""
+    """Translate optional query parameters into a ChromaDB `where` filter dict.
+
+    A paper with no stored year or citation count can't pass a year or citation filter, because
+    nothing says it qualifies. arXiv gives no citation counts, so a citation minimum hides every
+    arXiv-only paper. A minimum of 0 asks for nothing, so it adds no filter.
+    """
     clauses: list[dict] = []
     if min_year is not None:
         clauses.append({"year": {"$gte": int(min_year)}})
     if max_year is not None:
         clauses.append({"year": {"$lte": int(max_year)}})
-    if min_citations is not None:
+    if min_citations:
         clauses.append({"citation_count": {"$gte": int(min_citations)}})
     if source:
         clauses.append({"source": {"$in": source_values(source.strip().lower())}})
