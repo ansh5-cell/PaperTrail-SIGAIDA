@@ -71,3 +71,12 @@ def test_search_sees_an_index_rebuilt_while_running(tmp_path, monkeypatch):
     real_collection(tmp_path, monkeypatch, [{"title": "New", "source": "arxiv"}])
 
     assert [p["title"] for p in search_module.search("q", rerank=False)] == ["New"]
+
+
+def test_unknown_topic_finds_nothing_and_leaves_no_collection_behind(tmp_path, monkeypatch):
+    real_collection(tmp_path, monkeypatch, [{"title": "Paper", "source": "arxiv"}])
+
+    assert search_module.search("q", topic="No Such Topic") == []
+
+    collections = [topic["collection"] for topic in search_module.list_topics()]
+    assert "papers_no_such_topic" not in collections

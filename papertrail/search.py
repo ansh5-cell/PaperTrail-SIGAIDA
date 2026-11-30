@@ -7,21 +7,27 @@ Supports multi-topic collections, full-text chunk deduplication, and metadata fi
 import sys
 
 import chromadb
+from chromadb.errors import NotFoundError
 
 from papertrail.config import CHROMA_DIR, COLLECTION_NAME, RERANK_CANDIDATES, TOPICS, topic_to_collection
 from papertrail.embeddings import embed
-from papertrail.index import get_collection
 from papertrail.rerank import rerank_scores
 
 
 def _collection(collection_name: str = COLLECTION_NAME):
-    """Open the collection by name on every search.
+    """Open the collection by name on every search; None if it hasn't been built.
 
     A cached handle points at one collection id, and rebuilding the index deletes that id, so a
     running API would answer every search with an error until restarted. Looking the name up again
     costs about 2 ms.
+
+    This only reads. Creating a missing collection here would let any ?topic= value in a URL leave
+    an empty collection on disk, which /topics would then list forever.
     """
-    return get_collection(chromadb.PersistentClient(path=str(CHROMA_DIR)), collection_name)
+    try:
+        return chromadb.PersistentClient(path=str(CHROMA_DIR)).get_collection(collection_name)
+    except NotFoundError:
+        return None
 
 
 def list_topics() -> list[dict]:
@@ -90,6 +96,8 @@ def search(
 ) -> list[dict]:
     collection_name = topic_to_collection(topic)
     col = _collection(collection_name)
+    if col is None:
+        return []
 
     base_candidates = max(k, RERANK_CANDIDATES) if rerank else k
     if hasattr(col, "count"):
