@@ -10,7 +10,7 @@ import time
 
 import requests
 
-from papertrail.collectors.common import get_with_retry, save
+from papertrail.collectors.common import get_with_retry, phrase, save
 from papertrail.config import OPENALEX_API_KEY, TOPIC_TERMS
 from papertrail.schema import Paper
 
@@ -26,6 +26,11 @@ def rebuild_abstract(inverted_index: dict[str, list[int]] | None) -> str:
         return ""
     positions = [(pos, word) for word, spots in inverted_index.items() for pos in spots]
     return " ".join(word for _, word in sorted(positions))
+
+
+def build_filter(term: str) -> str:
+    """Phrase search in title and abstract. A comma inside the quoted phrase is fine for OpenAlex."""
+    return f'title_and_abstract.search:"{phrase(term)}",has_abstract:true'
 
 
 def parse_work(work: dict) -> Paper:
@@ -56,7 +61,7 @@ def fetch_papers(max_results: int, terms: list[str] = TOPIC_TERMS) -> list[Paper
         page = 1
         while kept_for_term < per_term and len(papers) < max_results:
             params = {
-                "filter": f'title_and_abstract.search:"{term}",has_abstract:true',
+                "filter": build_filter(term),
                 "sort": "relevance_score:desc",
                 "select": SELECT,
                 "per-page": PAGE_SIZE,

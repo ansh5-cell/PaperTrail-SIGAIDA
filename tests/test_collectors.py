@@ -129,3 +129,18 @@ def test_semantic_scholar_rate_limit_preserves_cached_file(monkeypatch, tmp_path
 
     assert papers == []
     assert cached.read_bytes() == original
+
+
+def test_arxiv_query_drops_quotes_inside_a_term():
+    # A quote inside the term would close the phrase early and turn it into a loose keyword match
+    query = arxiv.build_query(['retrieval, "dense" passage'])
+    assert query.count('"') == 2
+    assert 'abs:"retrieval, dense passage"' in query
+
+
+def test_openalex_filter_drops_quotes_inside_a_term():
+    from papertrail.collectors import openalex
+
+    assert openalex.build_filter('retrieval, "dense" passage') == (
+        'title_and_abstract.search:"retrieval, dense passage",has_abstract:true'
+    )

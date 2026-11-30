@@ -7,7 +7,7 @@ import argparse
 import time
 import xml.etree.ElementTree as ET
 
-from papertrail.collectors.common import get_with_retry, save
+from papertrail.collectors.common import get_with_retry, phrase, save
 from papertrail.config import TOPIC_TERMS
 from papertrail.schema import Paper
 
@@ -19,7 +19,7 @@ DELAY_SECONDS = 3  # arXiv asks for at least 3 seconds between requests
 
 def build_query(terms: list[str]) -> str:
     """Match any topic term in the abstract, limited to AI/NLP/ML categories."""
-    term_part = " OR ".join(f'abs:"{t}"' for t in terms)
+    term_part = " OR ".join(f'abs:"{phrase(t)}"' for t in terms)
     return f"({term_part}) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.LG OR cat:cs.IR)"
 
 

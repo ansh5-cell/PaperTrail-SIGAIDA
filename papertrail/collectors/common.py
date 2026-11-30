@@ -9,6 +9,16 @@ from papertrail.config import DATA_DIR
 from papertrail.schema import Paper
 
 
+def phrase(term: str) -> str:
+    """A topic term that is safe to put between double quotes in a search query.
+
+    The arXiv and OpenAlex queries wrap each term in quotes to search for it as a phrase. A quote
+    inside the term (custom topics are typed by the user) closes the phrase early, and the API
+    then quietly runs a loose keyword search instead of failing.
+    """
+    return " ".join(term.replace('"', " ").split())
+
+
 def get_with_retry(url: str, params: dict, headers: dict | None = None, tries: int = 6) -> requests.Response:
     """GET a URL, retrying on timeouts, server errors, and "too many requests" (HTTP 429)."""
     wait = 5
