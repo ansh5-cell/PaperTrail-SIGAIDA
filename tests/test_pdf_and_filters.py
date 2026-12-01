@@ -176,6 +176,16 @@ def test_api_topics_search_and_ask_filters(monkeypatch):
     assert topics_resp.status_code == 200
     assert topics_resp.json() == {"topics": [{"topic": "LLMs & RAG", "collection": "papers", "count": 42}]}
 
+    # The topic parameter only accepts topics that /topics lists
+    monkeypatch.setattr(
+        api,
+        "list_topics",
+        lambda: [
+            {"topic": "LLMs & RAG", "collection": "papers", "count": 42},
+            {"topic": "AI Agents & Reasoning", "collection": "papers_ai_agents_reasoning", "count": 7},
+        ],
+    )
+
     captured_search = {}
 
     def fake_search(q, k, **kwargs):

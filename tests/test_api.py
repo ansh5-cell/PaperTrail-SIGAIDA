@@ -161,3 +161,27 @@ def test_known_filter_values_still_pass(monkeypatch):
     assert client.get("/search", params=params).status_code == 200
     assert seen == {"source": "semantic_scholar", "section": "Related Work", "min_citations": 10_000_000}
     assert client.get("/search", params={"q": "rag", "source": "", "section": ""}).status_code == 200
+
+
+TOPICS = [
+    {"topic": "LLMs & RAG", "collection": "papers", "count": 190},
+    {"topic": "Robotics & Embodied AI", "collection": "papers_robotics_embodied_ai", "count": 0},
+    {"topic": "Graph Neural Networks", "collection": "papers_graph_neural_networks", "count": 59},
+]
+
+
+@pytest.mark.parametrize("topic", ["???", "!!", "never built", "papers_", "x" * 101, "x" * 50_000])
+@pytest.mark.parametrize("path", ["/search", "/ask"])
+def test_a_topic_that_is_not_listed_is_rejected(monkeypatch, path, topic):
+    """'???' used to slug to nothing and search the default collection under the wrong name."""
+    monkeypatch.setattr(api, "list_topics", lambda: TOPICS)
+    monkeypatch.setattr(api, "search", never_called)
+    monkeypatch.setattr(api, "answer", never_called)
+    assert client.get(path, params={"q": "rag", "topic": topic}).status_code == 422
+
+
+@pytest.mark.parametrize("topic", ["LLMs & RAG", "default", "robotics & embodied ai", "Graph Neural Networks"])
+def test_listed_topics_are_accepted(monkeypatch, topic):
+    monkeypatch.setattr(api, "list_topics", lambda: TOPICS)
+    monkeypatch.setattr(api, "search", lambda q, k, **filters: [])
+    assert client.get("/search", params={"q": "rag", "topic": topic}).status_code == 200

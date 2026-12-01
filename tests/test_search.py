@@ -133,3 +133,14 @@ def test_min_citations_zero_does_not_hide_papers_without_a_count(tmp_path, monke
 def test_topics_hide_an_index_that_is_still_being_built(tmp_path, monkeypatch):
     real_collection(tmp_path, monkeypatch, [{"title": "Paper", "source": "arxiv"}], name="papertrail_building")
     assert "papertrail_building" not in [topic["collection"] for topic in search_module.list_topics()]
+
+
+@pytest.mark.parametrize("topic", ["???", "!!", " _ "])
+def test_a_topic_with_no_letters_or_digits_is_not_the_default_collection(tmp_path, monkeypatch, topic):
+    from papertrail.config import topic_to_collection
+
+    real_collection(tmp_path, monkeypatch, [{"title": "RAG paper", "source": "arxiv"}])
+    assert len(search_module.search("rag", k=1, rerank=False)) == 1  # the default collection has a paper
+    assert search_module.search("rag", k=1, rerank=False, topic=topic) == []
+    with pytest.raises(ValueError, match="letter or digit"):
+        topic_to_collection(topic)

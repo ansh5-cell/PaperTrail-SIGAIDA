@@ -127,7 +127,10 @@ def search(
     source: str | None = None,
     section: str | None = None,
 ) -> list[dict]:
-    collection_name = topic_to_collection(topic)
+    try:
+        collection_name = topic_to_collection(topic)
+    except ValueError:  # a topic name that can't belong to any collection
+        return []
     col = _collection(collection_name)
     if col is None:
         return []

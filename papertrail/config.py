@@ -63,8 +63,15 @@ MAX_PDF_PAGES = 25
 
 
 def topic_to_collection(topic: str | None) -> str:
-    """Map a topic name to a ChromaDB collection name (defaults to 'papers')."""
+    """Map a topic name to a ChromaDB collection name (defaults to 'papers').
+
+    A name with no letters or digits ("???") has no collection of its own. It used to come out as
+    "papers", the default collection, so a search for it returned the default topic's papers and a
+    pipeline run for it would have overwritten the default index. Now it is an error.
+    """
     if not topic or topic.strip().lower() in {"default", DEFAULT_TOPIC.lower(), COLLECTION_NAME}:
         return COLLECTION_NAME
     slug = re.sub(r"[^a-z0-9]+", "_", topic.strip().lower()).strip("_")
+    if not slug:
+        raise ValueError(f"Topic {topic!r} needs at least one letter or digit.")
     return f"papers_{slug}"[:63].rstrip("_")

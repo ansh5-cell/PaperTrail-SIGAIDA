@@ -10,6 +10,7 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import FileResponse
 
 from papertrail.answer import AnswerError, answer
+from papertrail.config import topic_to_collection
 from papertrail.search import index_size, list_topics, search
 
 # Limits on what a caller can send. The API is public, and on /ask the question and the number of
@@ -20,6 +21,7 @@ MAX_ASK_PAPERS = 10
 MAX_CITATIONS_FILTER = 10_000_000
 SOURCE_PATTERN = "^(arxiv|semantic_scholar|openalex)?$"
 SECTION_PATTERN = "^[A-Za-z ]{0,40}$"
+MAX_TOPIC_CHARS = 100
 
 app = FastAPI(title="Paper Trail", description="Look up real research papers for an LLM.")
 
@@ -49,6 +51,22 @@ def get_topics() -> dict:
     return {"topics": list_topics()}
 
 
+def _check_topic(topic: str | None) -> None:
+    """Reject a topic that is neither a preset nor a built collection.
+
+    Any other string used to be accepted and searched as if it were a real topic, and the response
+    repeated it back as the topic that was searched.
+    """
+    if not topic:
+        return
+    try:
+        collection = topic_to_collection(topic)
+    except ValueError:
+        collection = None
+    if collection not in {t["collection"] for t in list_topics()}:
+        raise HTTPException(status_code=422, detail="Unknown topic. GET /topics lists the topics you can search.")
+
+
 def _filter_kwargs(
     topic: str | None,
     min_year: int | None,
@@ -65,6 +83,7 @@ def _filter_kwargs(
         "source": source,
         "section": section,
     }
+    _check_topic(topic)
     return {k: v for k, v in raw.items() if v is not None and v != ""}
 
 
@@ -72,7 +91,7 @@ def _filter_kwargs(
 def search_papers(
     q: str = Query(..., min_length=1, max_length=MAX_QUESTION_CHARS, description="The question or topic to search for"),
     k: int = Query(5, ge=1, le=MAX_SEARCH_PAPERS, description="How many papers to return"),
-    topic: str | None = Query(None, description="Research topic collection to search"),
+    topic: str | None = Query(None, max_length=MAX_TOPIC_CHARS, description="Research topic collection to search"),
     min_year: int | None = Query(None, ge=1900, le=2100, description="Minimum publication year"),
     max_year: int | None = Query(None, ge=1900, le=2100, description="Maximum publication year"),
     min_citations: int | None = Query(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count"),
@@ -90,7 +109,7 @@ def search_papers(
 def ask(
     q: str = Query(..., min_length=1, max_length=MAX_QUESTION_CHARS, description="The question to answer"),
     k: int = Query(5, ge=1, le=MAX_ASK_PAPERS, description="How many papers to give Claude"),
-    topic: str | None = Query(None, description="Research topic collection to search"),
+    topic: str | None = Query(None, max_length=MAX_TOPIC_CHARS, description="Research topic collection to search"),
     min_year: int | None = Query(None, ge=1900, le=2100, description="Minimum publication year"),
     max_year: int | None = Query(None, ge=1900, le=2100, description="Maximum publication year"),
     min_citations: int | None = Query(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count"),

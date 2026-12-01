@@ -164,7 +164,7 @@ Then open:
 
 | Parameter | Effect |
 |---|---|
-| `topic` | Which collection to search. Defaults to LLMs & RAG. A topic that hasn't been built returns no papers. |
+| `topic` | Which collection to search: a name from `GET /topics`. Defaults to LLMs & RAG. A preset that hasn't been built returns no papers; any other name is a 422. |
 | `min_year`, `max_year` | Publication year range (1900–2100). |
 | `min_citations` | Minimum citation count. arXiv provides no counts, so any value above 0 hides papers that were only found on arXiv. |
 | `source` | `arxiv`, `semantic_scholar`, or `openalex`. A paper found by several sources matches each of them. |
