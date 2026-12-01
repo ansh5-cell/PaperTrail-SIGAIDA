@@ -18,8 +18,12 @@ def phrase(term: str) -> str:
     The arXiv and OpenAlex queries wrap each term in quotes to search for it as a phrase. A quote
     inside the term (custom topics are typed by the user) closes the phrase early, and the API
     then quietly runs a loose keyword search instead of failing.
+
+    The other characters with a meaning in those query languages go too: "|" (OpenAlex "or"),
+    ":" (field names), parentheses, "!", "<", ">", "*", "\\" and the rest. Only letters, digits,
+    spaces, hyphens, dots, commas and apostrophes are kept, which is all a phrase needs.
     """
-    return " ".join(term.replace('"', " ").split())
+    return " ".join(re.sub(r"[^\w\s.,'-]|_", " ", term).split())
 
 
 SECRET_PARAMETER = re.compile(r"((?:api[_-]?key|token)=)[^&\s]+", re.IGNORECASE)

@@ -194,3 +194,25 @@ def test_configured_keys_are_blanked_wherever_they_appear(monkeypatch):
     monkeypatch.setattr(common.config, "ANTHROPIC_API_KEY", "sk-ant-value")
     message = common.without_secrets("header x-api-key: s2-key-value, body sk-ant-value, url ?page=1&API_KEY=other&q=rag")
     assert message == "header x-api-key: ***, body ***, url ?page=1&API_KEY=***&q=rag"
+
+
+def test_topic_terms_cannot_carry_query_syntax():
+    """Only double quotes were removed, so "|", ":" and parentheses reached the upstream query."""
+    from papertrail.collectors import openalex
+
+    assert openalex.build_filter("rag|cats:x") == 'title_and_abstract.search:"rag cats x",has_abstract:true'
+    assert openalex.build_filter("a!b<c>d*e\\f") == 'title_and_abstract.search:"a b c d e f",has_abstract:true'
+
+    query = arxiv.build_query(["x) OR all:(secret", "a AND NOT b"])
+    assert query == '(abs:"x OR all secret" OR abs:"a AND NOT b") AND (cat:cs.CL OR cat:cs.AI OR cat:cs.LG OR cat:cs.IR)'
+    assert query.count("(") == query.count(")") == 2
+
+
+def test_ordinary_topic_terms_are_unchanged():
+    from papertrail.config import TOPICS
+
+    for terms in TOPICS.values():
+        for term in terms:
+            assert common.phrase(term) == term
+    assert common.phrase("sim-to-real  transfer, Bahdanau's attention v2.0") == "sim-to-real transfer, Bahdanau's attention v2.0"
+    assert common.phrase("réseaux de neurones") == "réseaux de neurones"
