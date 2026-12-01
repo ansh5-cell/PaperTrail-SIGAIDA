@@ -144,3 +144,29 @@ def test_a_topic_with_no_letters_or_digits_is_not_the_default_collection(tmp_pat
     assert search_module.search("rag", k=1, rerank=False, topic=topic) == []
     with pytest.raises(ValueError, match="letter or digit"):
         topic_to_collection(topic)
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "javascript:alert(document.domain)",
+        "JavaScript:alert(1)//https://arxiv.org",
+        " \tjava\nscript:alert(1)",
+        "data:text/html,<script>alert(1)</script>",
+        "vbscript:msgbox(1)",
+        "file:///etc/passwd",
+        "//evil.example/x",
+        "https:alert(1)",
+        "",
+    ],
+)
+def test_only_web_links_leave_the_search(tmp_path, monkeypatch, url):
+    """A javascript: URL in a stored record used to reach the page as a clickable link."""
+    real_collection(tmp_path, monkeypatch, [{"title": "Poisoned", "source": "openalex", "url": url}])
+    assert search_module.search("anything", k=1, rerank=False)[0]["url"] == ""
+
+
+@pytest.mark.parametrize("url", ["https://arxiv.org/pdf/2401.00001v1", "http://dx.doi.org/10.1/x", " https://doi.org/10.1/x "])
+def test_web_links_are_kept(tmp_path, monkeypatch, url):
+    real_collection(tmp_path, monkeypatch, [{"title": "Fine", "source": "openalex", "url": url}])
+    assert search_module.search("anything", k=1, rerank=False)[0]["url"] == url.strip()

@@ -523,7 +523,7 @@
     margin-right: 6px;
   }
 
-  .paper a.title {
+  .paper .title {
     color: var(--text);
     font-weight: 650;
     font-size: 16px;
@@ -760,6 +760,12 @@
     })[c]);
   }
 
+  // Only web links become clickable. The server filters too; this covers a response from anywhere else.
+  function safeUrl(url) {
+    const text = String(url ?? "").trim();
+    return /^https?:\/\//i.test(text) ? text : "";
+  }
+
   function formatSource(src) {
     if (!src) return "";
     return src.split(",").map(s => {
@@ -858,6 +864,11 @@
       const isFullText = section !== "abstract";
       const sourceLabel = formatSource(p.source);
 
+      const url = safeUrl(p.url);
+      const titleHtml = url
+        ? `<a class="title" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(p.title)}</a>`
+        : `<span class="title">${escapeHtml(p.title)}</span>`;
+
       const excerptHtml = (isFullText && p.matched_chunk && p.matched_chunk !== p.abstract)
         ? `<div class="excerpt"><strong>Matched ${escapeHtml(section)} excerpt:</strong> ${escapeHtml(p.matched_chunk)}</div>`
         : "";
@@ -866,7 +877,7 @@
         <div class="paper-top">
           <div>
             <span class="paper-index">[${i + 1}]</span>
-            <a class="title" href="${escapeHtml(p.url)}" target="_blank" rel="noopener">${escapeHtml(p.title)}</a>
+            ${titleHtml}
           </div>
           <div class="badges">
             ${cited.includes(i + 1) ? `<span class="pill cited">Cited in answer</span>` : ""}

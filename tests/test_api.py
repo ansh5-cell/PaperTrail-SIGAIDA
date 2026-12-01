@@ -211,3 +211,15 @@ def test_upstream_error_text_stays_in_the_server_log(monkeypatch, caplog, status
         assert leaked not in response.text
     assert "credit balance is too low" in caplog.text  # still there for the owner to read
     assert "offline-test-key" not in caplog.text
+
+
+def page_script() -> str:
+    return client.get("/").text.split("<script>")[1].split("</script>")[0]
+
+
+def test_page_only_links_titles_to_web_urls():
+    """The page must not put a paper's URL in an href without checking its scheme."""
+    script = page_script()
+    assert 'href="${escapeHtml(p.url)}"' not in script
+    assert "const url = safeUrl(p.url);" in script
+    assert "/^https?:\\/\\//i.test(text)" in script

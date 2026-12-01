@@ -6,6 +6,7 @@ Supports multi-topic collections, full-text chunk deduplication, and metadata fi
 
 import sys
 from itertools import permutations
+from urllib.parse import urlsplit
 
 import chromadb
 from chromadb.errors import NotFoundError
@@ -58,6 +59,20 @@ def list_topics() -> list[dict]:
             label = cname.removeprefix("papers_").replace("_", " ").title()
             topics_out.append({"topic": label, "collection": cname, "count": count})
     return topics_out
+
+
+def web_url(url: str | None) -> str:
+    """The URL if it is an http(s) link, otherwise "".
+
+    Paper URLs come from the upstream sources and end up as links in the page. A "javascript:" or
+    "data:" URL there would run script when clicked, so nothing but web links leaves the search.
+    """
+    url = (url or "").strip()
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return ""
+    return url if parts.scheme in ("http", "https") and parts.netloc else ""
 
 
 def source_values(source: str) -> list[str]:
@@ -188,7 +203,7 @@ def search(
                 "year": metadata.get("year"),
                 "source": metadata["source"],
                 "citation_count": metadata.get("citation_count"),
-                "url": metadata["url"],
+                "url": web_url(metadata["url"]),
                 "similarity": round(1 - distance, 4),
             }
         )
