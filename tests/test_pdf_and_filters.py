@@ -448,3 +448,72 @@ def test_a_cached_pdf_is_reused_under_the_same_name_as_before(monkeypatch, tmp_p
     requested = record_requests(monkeypatch)
     assert pdf_parser.download_pdf("https://arxiv.org/pdf/2305.12147v2", cache_dir=tmp_path) == tmp_path / "2305.12147v2.pdf"
     assert requested == []
+
+
+def test_an_oversized_download_is_dropped_without_reading_it_all(monkeypatch, tmp_path, capsys):
+    """resp.read() used to take whatever the server sent, into memory and then onto disk."""
+    monkeypatch.setattr(pdf_parser, "MAX_PDF_BYTES", 10_000)
+    response = FakeResponse(b"%PDF-1.4 " + b"x" * 1_000_000)
+    monkeypatch.setattr(pdf_parser, "open_url", lambda request, timeout: response)
+
+    assert pdf_parser.download_pdf("https://arxiv.org/pdf/2401.00001", cache_dir=tmp_path) is None
+    assert response.given == 10_001  # stopped one byte past the limit
+    assert list(tmp_path.iterdir()) == []
+    assert "larger than" in capsys.readouterr().out
+
+
+def test_a_pdf_at_the_size_limit_is_kept(monkeypatch, tmp_path):
+    monkeypatch.setattr(pdf_parser, "MAX_PDF_BYTES", 10_000)
+    record_requests(monkeypatch, body=b"%PDF" + b"x" * 9_996)
+    saved = pdf_parser.download_pdf("https://arxiv.org/pdf/2401.00001", cache_dir=tmp_path)
+    assert saved.stat().st_size == 10_000
+    assert [path.name for path in tmp_path.iterdir()] == ["2401.00001.pdf"]  # no .part file left
+
+
+def test_a_failed_download_says_why(monkeypatch, tmp_path, capsys):
+    """Every exception was swallowed, so a build that lost all its full text printed nothing."""
+    from urllib.error import URLError
+
+    def refuse(request, timeout):
+        raise URLError("certificate verify failed")
+
+    monkeypatch.setattr(pdf_parser, "open_url", refuse)
+    assert pdf_parser.download_pdf("https://arxiv.org/pdf/2401.00001", cache_dir=tmp_path) is None
+    assert "certificate verify failed" in capsys.readouterr().out
+
+    record_requests(monkeypatch, body=b"<html>rate limited</html>")
+    assert pdf_parser.download_pdf("https://arxiv.org/pdf/2401.00001", cache_dir=tmp_path) is None
+    assert "not a PDF" in capsys.readouterr().out
+
+
+def test_a_bug_in_the_downloader_is_not_hidden(monkeypatch, tmp_path):
+    def broken(request, timeout):
+        raise TypeError("a programming error")
+
+    monkeypatch.setattr(pdf_parser, "open_url", broken)
+    with pytest.raises(TypeError):
+        pdf_parser.download_pdf("https://arxiv.org/pdf/2401.00001", cache_dir=tmp_path)
+
+
+def test_a_malformed_pdf_costs_one_paper_its_full_text_not_the_whole_build(monkeypatch, tmp_path, capsys):
+    """fitz.open raised on this file and nothing caught it, so one bad PDF stopped the index build."""
+    bad = tmp_path / "2401.00001.pdf"
+    bad.write_bytes(b"%PDF-1.4\n" + b"\xff" * 4000)
+
+    assert pdf_parser.extract_sections(bad) == []
+    assert "could not read 2401.00001.pdf" in capsys.readouterr().out
+
+    monkeypatch.setattr(pdf_parser, "download_pdf", lambda url: bad)
+    paper = Paper(title="Paper", abstract="Its abstract.", url="https://arxiv.org/abs/2401.00001")
+    chunks = pdf_parser.chunk_paper(paper, pid="p", use_full_text=True)
+    assert [chunk.section for chunk in chunks] == ["abstract"]
+
+
+def test_extracted_text_is_capped(tmp_path, monkeypatch):
+    pdf = tmp_path / "long.pdf"
+    make_pdf(pdf, [["Introduction", "word " * 40], ["Method", "more " * 40], ["Results", "last " * 40]])
+    everything = sum(len(text) for _, text in pdf_parser.extract_sections(pdf))
+
+    monkeypatch.setattr(pdf_parser, "MAX_PDF_TEXT_CHARS", 150)
+    capped = sum(len(text) for _, text in pdf_parser.extract_sections(pdf))
+    assert everything > 300 and capped <= 150

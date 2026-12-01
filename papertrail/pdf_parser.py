@@ -1,6 +1,7 @@
 """Download arXiv PDFs and split full text into section-aware chunks."""
 
 import re
+from http.client import HTTPException
 from pathlib import Path
 from urllib.error import URLError
 from urllib.parse import urlsplit
@@ -27,6 +28,8 @@ CANONICAL_SECTION = {
     "limitation": "limitations",
     "conclusions": "conclusion",
 }
+MAX_PDF_BYTES = 40_000_000  # arXiv's own limit for a submission is of this order
+MAX_PDF_TEXT_CHARS = 400_000  # about three times the text of 25 dense pages
 REFERENCES_RE = re.compile(r"^(?:\d+\.?\s+)?(references|bibliography|acknowledg(?:e)?ments?)\s*$", re.IGNORECASE)
 
 
@@ -102,15 +105,25 @@ def download_pdf(pdf_url: str, cache_dir: Path = PDF_CACHE_DIR, timeout: float =
     if dest.exists() and dest.stat().st_size > 1024:
         return dest
 
+    # Network and disk failures skip this paper's full text, and say so. Catching everything
+    # silently made a build that lost all its full text look the same as one that worked.
     try:
         req = Request(pdf_url, headers={"User-Agent": "PaperTrail-SIGAIDA/1.0"})
         with open_url(req, timeout=timeout) as resp:
-            data = resp.read()
-        if not data.startswith(b"%PDF"):
+            data = resp.read(MAX_PDF_BYTES + 1)  # never hold more than the limit in memory
+        if len(data) > MAX_PDF_BYTES:
+            print(f"  skipped {pdf_url}: larger than {MAX_PDF_BYTES // 1_000_000} MB")
             return None
-        dest.write_bytes(data)
+        if not data.startswith(b"%PDF"):
+            print(f"  skipped {pdf_url}: the response is not a PDF")
+            return None
+        # Write beside the destination and rename, so a failure can't leave half a file in the cache
+        partial = dest.with_name(dest.name + ".part")
+        partial.write_bytes(data)
+        partial.replace(dest)
         return dest
-    except Exception:
+    except (OSError, HTTPException) as error:
+        print(f"  could not download {pdf_url}: {type(error).__name__}: {error}")
         return None
 
 
@@ -125,29 +138,44 @@ def extract_sections(pdf_path: Path, max_pages: int = MAX_PDF_PAGES) -> list[tup
     current_section = "body"
     buffer: list[str] = []
 
-    with fitz.open(pdf_path) as doc:
-        for page in doc[:max_pages]:
-            text = page.get_text("text")
-            for raw_line in text.splitlines():
-                line = raw_line.strip()
-                if not line:
-                    continue
-                if REFERENCES_RE.match(line):
-                    if buffer:
-                        sections.append((current_section, " ".join(buffer)))
-                    return sections
-                if len(line) < 60 and SECTION_RE.match(line):
-                    if buffer:
-                        sections.append((current_section, " ".join(buffer)))
-                        buffer = []
-                    heading = SECTION_RE.match(line).group(1).lower()
-                    current_section = CANONICAL_SECTION.get(heading, heading)
+    # The file comes from the internet. PyMuPDF raises on a damaged or hostile one, and one bad
+    # PDF must not stop the whole index build: that paper keeps its abstract and nothing else.
+    # A small file can also unpack into a huge amount of text, so reading stops at a generous
+    # paper's worth.
+    pages: list[str] = []
+    text_budget = MAX_PDF_TEXT_CHARS
+    try:
+        with fitz.open(pdf_path) as doc:
+            for page in doc[:max_pages]:
+                if text_budget <= 0:
+                    break
+                pages.append(page.get_text("text")[:text_budget])
+                text_budget -= len(pages[-1])
+    except Exception as error:  # PyMuPDF has no single base error for unreadable files
+        print(f"  could not read {pdf_path.name}: {type(error).__name__}: {error}")
+        return []
+
+    for text in pages:
+        for raw_line in text.splitlines():
+            line = raw_line.strip()
+            if not line:
+                continue
+            if REFERENCES_RE.match(line):
+                if buffer:
+                    sections.append((current_section, " ".join(buffer)))
+                return sections
+            if len(line) < 60 and SECTION_RE.match(line):
+                if buffer:
+                    sections.append((current_section, " ".join(buffer)))
+                    buffer = []
+                heading = SECTION_RE.match(line).group(1).lower()
+                current_section = CANONICAL_SECTION.get(heading, heading)
+            else:
+                # De-hyphenate line breaks
+                if buffer and buffer[-1].endswith("-"):
+                    buffer[-1] = buffer[-1][:-1] + line
                 else:
-                    # De-hyphenate line breaks
-                    if buffer and buffer[-1].endswith("-"):
-                        buffer[-1] = buffer[-1][:-1] + line
-                    else:
-                        buffer.append(line)
+                    buffer.append(line)
 
     if buffer:
         sections.append((current_section, " ".join(buffer)))
