@@ -417,3 +417,34 @@ def test_a_redirect_within_arxiv_is_followed():
         Request("https://arxiv.org/pdf/2401.00001.pdf"), None, 301, "Moved", {}, "https://export.arxiv.org/pdf/2401.00001v1"
     )
     assert followed.full_url == "https://export.arxiv.org/pdf/2401.00001v1"
+
+
+def test_another_url_cannot_plant_a_papers_cached_pdf(monkeypatch, tmp_path):
+    """The cache was keyed by the last URL segment, so this URL wrote the file 2401.00001 is read from."""
+    requested = record_requests(monkeypatch, body=b"%PDF-1.4 attacker text " + b"x" * 2000)
+    assert pdf_parser.download_pdf("https://evil.example/arxiv.org/2401.00001.pdf", cache_dir=tmp_path) is None
+    assert list(tmp_path.iterdir()) == []
+
+    requested = record_requests(monkeypatch, body=b"%PDF-1.4 the real paper " + b"x" * 2000)
+    real = pdf_parser.download_pdf("https://arxiv.org/pdf/2401.00001", cache_dir=tmp_path)
+    assert requested == ["https://arxiv.org/pdf/2401.00001.pdf"]  # fetched, not served from a planted file
+    assert real.read_bytes().startswith(b"%PDF-1.4 the real paper")
+
+
+def test_old_style_ids_from_different_archives_get_their_own_cache_file(monkeypatch, tmp_path):
+    record_requests(monkeypatch, body=b"%PDF-1.4 physics " + b"x" * 2000)
+    physics = pdf_parser.download_pdf("https://arxiv.org/abs/hep-th/9901001", cache_dir=tmp_path)
+    requested = record_requests(monkeypatch, body=b"%PDF-1.4 computing " + b"x" * 2000)
+    computing = pdf_parser.download_pdf("https://arxiv.org/abs/cs/9901001", cache_dir=tmp_path)
+
+    assert requested == ["https://arxiv.org/pdf/cs/9901001.pdf"]
+    assert physics != computing
+    assert physics.parent == computing.parent == tmp_path  # no sub-directories from the "/" in the id
+    assert computing.read_bytes().startswith(b"%PDF-1.4 computing")
+
+
+def test_a_cached_pdf_is_reused_under_the_same_name_as_before(monkeypatch, tmp_path):
+    (tmp_path / "2305.12147v2.pdf").write_bytes(b"%PDF-1.4 cached " + b"x" * 2000)
+    requested = record_requests(monkeypatch)
+    assert pdf_parser.download_pdf("https://arxiv.org/pdf/2305.12147v2", cache_dir=tmp_path) == tmp_path / "2305.12147v2.pdf"
+    assert requested == []

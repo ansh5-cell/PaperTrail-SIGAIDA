@@ -67,6 +67,16 @@ def arxiv_pdf_url(url: str) -> str | None:
     return f"https://arxiv.org/pdf/{paper}.pdf" if paper else None
 
 
+def cache_filename(paper: str) -> str:
+    """One cache file per arXiv id.
+
+    The name used to be the last part of the URL, so "hep-th/9901001" and "cs/9901001" shared
+    9901001.pdf, and any URL ending in 2401.00001.pdf could plant the file that paper 2401.00001
+    was later read from. The whole id is used, and only an arXiv id gets this far.
+    """
+    return paper.replace("/", "_") + ".pdf"
+
+
 class ArxivOnlyRedirects(HTTPRedirectHandler):
     """Follow a redirect only if it stays on arXiv over HTTPS."""
 
@@ -83,14 +93,12 @@ def open_url(request: Request, timeout: float):
 
 def download_pdf(pdf_url: str, cache_dir: Path = PDF_CACHE_DIR, timeout: float = 15.0) -> Path | None:
     """Download an arXiv PDF to local cache if not already present."""
-    pdf_url = arxiv_pdf_url(pdf_url)  # refuses anything that isn't an arXiv paper
-    if not pdf_url:
+    paper = arxiv_id(pdf_url)  # refuses anything that isn't an arXiv paper
+    if not paper:
         return None
+    pdf_url = f"https://arxiv.org/pdf/{paper}.pdf"
     cache_dir.mkdir(parents=True, exist_ok=True)
-    filename = re.sub(r"[^a-zA-Z0-9._-]+", "_", pdf_url.split("/")[-1])
-    if not filename.endswith(".pdf"):
-        filename += ".pdf"
-    dest = cache_dir / filename
+    dest = cache_dir / cache_filename(paper)
     if dest.exists() and dest.stat().st_size > 1024:
         return dest
 
