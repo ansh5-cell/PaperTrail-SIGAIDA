@@ -1,10 +1,13 @@
 """Helpers shared by all collectors."""
 
 import json
+import re
 import time
+from urllib.parse import quote
 
 import requests
 
+from papertrail import config
 from papertrail.config import DATA_DIR
 from papertrail.schema import Paper
 
@@ -17,6 +20,22 @@ def phrase(term: str) -> str:
     then quietly runs a loose keyword search instead of failing.
     """
     return " ".join(term.replace('"', " ").split())
+
+
+SECRET_PARAMETER = re.compile(r"((?:api[_-]?key|token)=)[^&\s]+", re.IGNORECASE)
+
+
+def without_secrets(message: object) -> str:
+    """An error message that is safe to print or paste into a bug report.
+
+    OpenAlex takes its key as a query parameter, and `requests` puts the full URL in its error
+    messages, so printing the error printed the key. Key values and key parameters are blanked.
+    """
+    text = str(message)
+    for secret in (config.OPENALEX_API_KEY, config.SEMANTIC_SCHOLAR_API_KEY, config.ANTHROPIC_API_KEY):
+        if secret:
+            text = text.replace(secret, "***").replace(quote(secret, safe=""), "***")
+    return SECRET_PARAMETER.sub(r"\1***", text)
 
 
 def get_with_retry(url: str, params: dict, headers: dict | None = None, tries: int = 6) -> requests.Response:

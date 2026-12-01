@@ -11,7 +11,7 @@ import time
 
 import requests
 
-from papertrail.collectors.common import get_with_retry, save
+from papertrail.collectors.common import get_with_retry, save, without_secrets
 from papertrail.config import SEMANTIC_SCHOLAR_API_KEY, TOPIC_TERMS
 from papertrail.schema import Paper
 
@@ -48,7 +48,7 @@ def fetch_papers(max_results: int, terms: list[str] = TOPIC_TERMS) -> list[Paper
             try:
                 data = get_with_retry(API_URL, params, headers).json()
             except requests.RequestException as error:
-                print(f"Semantic Scholar stopped early: {error}")
+                print(f"Semantic Scholar stopped early: {without_secrets(error)}")
                 if not SEMANTIC_SCHOLAR_API_KEY:
                     print("  Tip: add SEMANTIC_SCHOLAR_API_KEY to .env for your own rate limit.")
                 return papers

@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 import requests
 
 from papertrail.collectors import arxiv
-from papertrail.collectors.common import get_with_retry
+from papertrail.collectors.common import get_with_retry, without_secrets
 from papertrail.schema import Paper
 
 MIN_WORDS = 15
@@ -69,7 +69,7 @@ def backfill_from_arxiv(papers: list[Paper]) -> int:
         try:
             paper.abstract = find_arxiv_abstract(paper.title)
         except requests.RequestException as error:
-            print(f"  arXiv lookup failed for {paper.title[:60]!r}: {error}")
+            print(f"  arXiv lookup failed for {paper.title[:60]!r}: {without_secrets(error)}")
         if paper.abstract:
             recovered += 1
             print(f"  recovered abstract from arXiv: {paper.title[:70]}")

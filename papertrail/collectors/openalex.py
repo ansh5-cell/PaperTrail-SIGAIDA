@@ -10,7 +10,7 @@ import time
 
 import requests
 
-from papertrail.collectors.common import get_with_retry, phrase, save
+from papertrail.collectors.common import get_with_retry, phrase, save, without_secrets
 from papertrail.config import OPENALEX_API_KEY, TOPIC_TERMS
 from papertrail.schema import Paper
 
@@ -73,7 +73,7 @@ def fetch_papers(max_results: int, terms: list[str] = TOPIC_TERMS) -> list[Paper
             try:
                 data = get_with_retry(API_URL, params).json()
             except requests.RequestException as error:
-                print(f"OpenAlex stopped early: {error}")
+                print(f"OpenAlex stopped early: {without_secrets(error)}")
                 return papers
             works = data.get("results") or []
             if not works:

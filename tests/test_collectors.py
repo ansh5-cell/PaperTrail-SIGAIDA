@@ -144,3 +144,53 @@ def test_openalex_filter_drops_quotes_inside_a_term():
     assert openalex.build_filter('retrieval, "dense" passage') == (
         'title_and_abstract.search:"retrieval, dense passage",has_abstract:true'
     )
+
+
+def refused(status=403):
+    """A fake requests.get that answers with an error, keeping the real request URL on the response."""
+
+    def get(url, params=None, headers=None, timeout=None):
+        response = requests.Response()
+        response.status_code = status
+        response.reason = "Forbidden"
+        response.url = requests.Request("GET", url, params=params).prepare().url
+        return response
+
+    return get
+
+
+def test_openalex_key_is_not_printed_when_a_request_fails(monkeypatch, capsys):
+    """The key is a query parameter, requests puts the URL in its error, and the collector printed it."""
+    from papertrail.collectors import openalex
+
+    monkeypatch.setattr(openalex, "OPENALEX_API_KEY", "oa-SECRET/KEY+123")
+    monkeypatch.setattr(common.requests, "get", refused())
+
+    assert openalex.fetch_papers(5, terms=["rag"]) == []
+    printed = capsys.readouterr().out
+    assert "OpenAlex stopped early: 403" in printed and "api.openalex.org" in printed  # still useful
+    assert "api_key=***" in printed
+    for form in ("oa-SECRET", "KEY+123", "KEY%2B123"):
+        assert form not in printed
+
+
+def test_openalex_key_is_not_printed_when_the_connection_fails(monkeypatch, capsys):
+    from papertrail.collectors import openalex
+
+    def unreachable(url, params=None, headers=None, timeout=None):
+        full_url = requests.Request("GET", url, params=params).prepare().url
+        raise requests.ConnectionError(f"Max retries exceeded with url: {full_url}")
+
+    monkeypatch.setattr(openalex, "OPENALEX_API_KEY", "oa-SECRET-KEY-123")
+    monkeypatch.setattr(common.requests, "get", unreachable)
+    monkeypatch.setattr(common.time, "sleep", lambda seconds: None)
+
+    assert openalex.fetch_papers(5, terms=["rag"]) == []
+    assert "oa-SECRET-KEY-123" not in capsys.readouterr().out
+
+
+def test_configured_keys_are_blanked_wherever_they_appear(monkeypatch):
+    monkeypatch.setattr(common.config, "SEMANTIC_SCHOLAR_API_KEY", "s2-key-value")
+    monkeypatch.setattr(common.config, "ANTHROPIC_API_KEY", "sk-ant-value")
+    message = common.without_secrets("header x-api-key: s2-key-value, body sk-ant-value, url ?page=1&API_KEY=other&q=rag")
+    assert message == "header x-api-key: ***, body ***, url ?page=1&API_KEY=***&q=rag"
