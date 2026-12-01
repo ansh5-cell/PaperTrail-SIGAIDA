@@ -185,3 +185,29 @@ def test_listed_topics_are_accepted(monkeypatch, topic):
     monkeypatch.setattr(api, "list_topics", lambda: TOPICS)
     monkeypatch.setattr(api, "search", lambda q, k, **filters: [])
     assert client.get("/search", params={"q": "rag", "topic": topic}).status_code == 200
+
+
+@pytest.mark.parametrize("status", [400, 403, 413, 500, 529])
+def test_upstream_error_text_stays_in_the_server_log(monkeypatch, caplog, status):
+    """The 502 used to repeat Anthropic's message, which can describe the owner's account."""
+    private = "Your credit balance is too low (organization 1234-abcd, workspace wrkspc_01X)"
+
+    def respond(request):
+        return httpx2.Response(status, json={"type": "error", "error": {"type": "api_error", "message": private}})
+
+    monkeypatch.setattr(answer_module, "search", lambda q, k: [{"title": "T", "authors": [], "year": 2024, "abstract": "A."}])
+    with anthropic.Anthropic(
+        api_key="offline-test-key",
+        base_url="https://api.anthropic.test",
+        max_retries=0,
+        http_client=httpx2.Client(transport=httpx2.MockTransport(respond)),
+    ) as sdk:
+        monkeypatch.setattr(answer_module, "_client", lambda: sdk)
+        with caplog.at_level("WARNING", logger="papertrail.answer"):
+            response = client.get("/ask", params={"q": "anything"})
+
+    assert response.status_code == 502
+    for leaked in ("credit", "1234-abcd", "wrkspc_01X", "organization"):
+        assert leaked not in response.text
+    assert "credit balance is too low" in caplog.text  # still there for the owner to read
+    assert "offline-test-key" not in caplog.text

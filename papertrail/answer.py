@@ -4,6 +4,7 @@ Try it with:  python -m papertrail.answer "how do you reduce hallucination in RA
 Needs Claude credentials: ANTHROPIC_API_KEY in .env, or a sign-in from `ant auth login`.
 """
 
+import logging
 import re
 import sys
 from functools import lru_cache
@@ -17,6 +18,8 @@ SYSTEM_PROMPT = """You answer research questions using only the numbered papers 
 Cite papers inline with their number in square brackets, like [1] or [2][4], right after the claim they support.
 If the papers don't contain enough information to answer, say so plainly instead of filling the gap from memory.
 Keep the answer concise: a few short paragraphs at most."""
+
+log = logging.getLogger(__name__)
 
 # [3] or [1, 3]: what the system prompt asks for, plus the comma form Claude sometimes writes
 CITATION = re.compile(r"\[(\d+(?:\s*,\s*\d+)*)\]")
@@ -126,7 +129,17 @@ def answer(
     except anthropic.RateLimitError as error:
         raise AnswerError("Claude rate limit hit. Wait a minute and try again.") from error
     except anthropic.APIStatusError as error:
-        raise AnswerError(f"Claude API error ({error.status_code}): {error.message}") from error
+        # The API's own message can describe the account (billing, limits, model access). It goes
+        # to the server log; the caller, who may be anyone on the internet, gets a fixed sentence.
+        log.warning(
+            "Claude API error %s (request %s): %s",
+            error.status_code,
+            getattr(error, "request_id", None),
+            error.message,
+        )
+        if error.status_code >= 500:
+            raise AnswerError("Claude is having trouble right now. Try again in a minute.") from error
+        raise AnswerError("Claude couldn't answer this request.") from error
     except anthropic.APIConnectionError as error:
         raise AnswerError("Couldn't reach the Claude API. Check your internet connection.") from error
 
