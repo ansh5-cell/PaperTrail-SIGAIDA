@@ -2,7 +2,9 @@
 
 import re
 from pathlib import Path
-from urllib.request import Request, urlopen
+from urllib.error import URLError
+from urllib.parse import urlsplit
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from papertrail.config import CHUNK_OVERLAP, CHUNK_SIZE, MAX_PDF_PAGES, PDF_CACHE_DIR
 from papertrail.schema import Paper, PaperChunk
@@ -28,18 +30,62 @@ CANONICAL_SECTION = {
 REFERENCES_RE = re.compile(r"^(?:\d+\.?\s+)?(references|bibliography|acknowledg(?:e)?ments?)\s*$", re.IGNORECASE)
 
 
-def arxiv_pdf_url(url: str) -> str | None:
-    """Normalize an arXiv abs or pdf URL to a direct .pdf download URL."""
-    if not url or "arxiv.org" not in url:
+ARXIV_HOSTS = {"arxiv.org", "www.arxiv.org", "export.arxiv.org"}
+# New ids ("2401.00001", "2401.00001v2") and old ones ("hep-th/9901001", "math.GT/0309136v1")
+ARXIV_ID = re.compile(r"(?:\d{4}\.\d{4,5}|[a-z][a-z-]*(?:\.[A-Z]{2})?/\d{7})(?:v\d+)?")
+
+
+def arxiv_id(url: str) -> str | None:
+    """The arXiv id in an arXiv abs or pdf URL, or None if the URL is anything else.
+
+    Paper URLs come from the upstream sources, so they are untrusted. Checking for the text
+    "arxiv.org" anywhere let through http://169.254.169.254/?x=arxiv.org, file:///etc/hosts#arxiv.org
+    and https://evil.example/arxiv.org/2401.00001. The URL is parsed instead: it must be a web URL
+    whose host is arXiv itself and whose path is an arXiv id.
+    """
+    try:
+        parts = urlsplit((url or "").strip())
+        host, port = parts.hostname, parts.port
+    except ValueError:
         return None
-    normalized = url.replace("/abs/", "/pdf/")
-    if not normalized.endswith(".pdf"):
-        normalized = f"{normalized}.pdf"
-    return normalized
+    if parts.scheme not in ("http", "https") or host not in ARXIV_HOSTS or port or parts.username:
+        return None
+    path = parts.path.removesuffix(".pdf")
+    for prefix in ("/abs/", "/pdf/"):
+        if path.startswith(prefix) and ARXIV_ID.fullmatch(path.removeprefix(prefix)):
+            return path.removeprefix(prefix)
+    return None
+
+
+def arxiv_pdf_url(url: str) -> str | None:
+    """Normalize an arXiv abs or pdf URL to a direct .pdf download URL.
+
+    The result is rebuilt from the id, so nothing else from the original URL (scheme, host, query
+    string, fragment) survives into the request.
+    """
+    paper = arxiv_id(url)
+    return f"https://arxiv.org/pdf/{paper}.pdf" if paper else None
+
+
+class ArxivOnlyRedirects(HTTPRedirectHandler):
+    """Follow a redirect only if it stays on arXiv over HTTPS."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        target = urlsplit(newurl)
+        if target.scheme != "https" or target.hostname not in ARXIV_HOSTS:
+            raise URLError(f"refused redirect away from arXiv: {newurl}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def open_url(request: Request, timeout: float):
+    return build_opener(ArxivOnlyRedirects).open(request, timeout=timeout)
 
 
 def download_pdf(pdf_url: str, cache_dir: Path = PDF_CACHE_DIR, timeout: float = 15.0) -> Path | None:
-    """Download a PDF to local cache if not already present."""
+    """Download an arXiv PDF to local cache if not already present."""
+    pdf_url = arxiv_pdf_url(pdf_url)  # refuses anything that isn't an arXiv paper
+    if not pdf_url:
+        return None
     cache_dir.mkdir(parents=True, exist_ok=True)
     filename = re.sub(r"[^a-zA-Z0-9._-]+", "_", pdf_url.split("/")[-1])
     if not filename.endswith(".pdf"):
@@ -50,7 +96,7 @@ def download_pdf(pdf_url: str, cache_dir: Path = PDF_CACHE_DIR, timeout: float =
 
     try:
         req = Request(pdf_url, headers={"User-Agent": "PaperTrail-SIGAIDA/1.0"})
-        with urlopen(req, timeout=timeout) as resp:
+        with open_url(req, timeout=timeout) as resp:
             data = resp.read()
         if not data.startswith(b"%PDF"):
             return None

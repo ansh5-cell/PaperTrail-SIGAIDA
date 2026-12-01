@@ -312,3 +312,108 @@ def test_extract_sections_reads_a_real_pdf(tmp_path):
     ]
     # The page limit is applied: only page 1 is read
     assert [name for name, _ in pdf_parser.extract_sections(pdf, max_pages=1)] == ["body", "abstract", "introduction"]
+
+
+import pytest
+
+
+class FakeResponse:
+    """Stands in for the HTTP response; read(n) hands the body out in pieces like a socket does."""
+
+    def __init__(self, body: bytes):
+        self.body = body
+        self.given = 0
+
+    def read(self, amount=-1):
+        end = len(self.body) if amount is None or amount < 0 else self.given + amount
+        piece = self.body[self.given : end]
+        self.given += len(piece)
+        return piece
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *args):
+        return False
+
+
+def record_requests(monkeypatch, body=b"%PDF-1.4 " + b"x" * 2000):
+    requested = []
+
+    def fake_open(request, timeout):
+        requested.append(request.full_url)
+        return FakeResponse(body)
+
+    monkeypatch.setattr(pdf_parser, "open_url", fake_open)
+    return requested
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "http://169.254.169.254/latest/meta-data/?x=arxiv.org",
+        "http://localhost:8000/arxiv.org/pdf/2401.00001",
+        "file:///etc/hosts#arxiv.org",
+        "ftp://arxiv.org/pdf/2401.00001",
+        "https://evil.example/arxiv.org/2401.00001",
+        "https://arxiv.org.evil.example/pdf/2401.00001",
+        "https://evil.example/?https://arxiv.org/pdf/2401.00001",
+        "https://arxiv.org@evil.example/pdf/2401.00001",
+        "https://user@arxiv.org/pdf/2401.00001",
+        "https://arxiv.org:8443/pdf/2401.00001",
+        "https://arxiv.org/pdf/../../etc/passwd",
+        "https://arxiv.org/a/user_1",
+        "https://doi.org/10.48550/arXiv.2401.00001",
+        "",
+    ],
+)
+def test_only_arxiv_papers_are_ever_requested(monkeypatch, tmp_path, url):
+    """Every one of these contains "arxiv.org", which used to be the whole check."""
+    requested = record_requests(monkeypatch)
+    paper = Paper(title="Poisoned", abstract="An abstract.", url=url)
+
+    assert pdf_parser.arxiv_pdf_url(url) is None
+    assert pdf_parser.download_pdf(url, cache_dir=tmp_path) is None
+    assert len(pdf_parser.chunk_paper(paper, pid="p", use_full_text=True)) == 1  # the abstract only
+    assert requested == []
+    assert list(tmp_path.iterdir()) == []
+
+
+@pytest.mark.parametrize(
+    ("url", "expected"),
+    [
+        ("https://arxiv.org/pdf/2401.00001v2", "https://arxiv.org/pdf/2401.00001v2.pdf"),
+        ("http://arxiv.org/abs/2401.00001", "https://arxiv.org/pdf/2401.00001.pdf"),
+        ("https://www.arxiv.org/pdf/2401.00001.pdf?download=1#page=2", "https://arxiv.org/pdf/2401.00001.pdf"),
+        ("http://export.arxiv.org/abs/hep-th/9901001v3", "https://arxiv.org/pdf/hep-th/9901001v3.pdf"),
+        ("https://arxiv.org/abs/math.GT/0309136", "https://arxiv.org/pdf/math.GT/0309136.pdf"),
+    ],
+)
+def test_arxiv_urls_are_rebuilt_from_the_paper_id(monkeypatch, tmp_path, url, expected):
+    requested = record_requests(monkeypatch)
+    assert pdf_parser.arxiv_pdf_url(url) == expected
+    assert pdf_parser.download_pdf(url, cache_dir=tmp_path) is not None
+    assert requested == [expected]
+
+
+@pytest.mark.parametrize(
+    "target",
+    ["http://169.254.169.254/latest/meta-data/", "https://evil.example/x.pdf", "file:///etc/passwd", "http://arxiv.org/pdf/1"],
+)
+def test_a_redirect_away_from_arxiv_is_refused(target):
+    from urllib.error import URLError
+    from urllib.request import Request
+
+    handler = pdf_parser.ArxivOnlyRedirects()
+    with pytest.raises(URLError, match="refused redirect"):
+        handler.redirect_request(Request("https://arxiv.org/pdf/2401.00001.pdf"), None, 302, "Found", {}, target)
+
+
+def test_a_redirect_within_arxiv_is_followed():
+    from urllib.request import Request
+
+    handler = pdf_parser.ArxivOnlyRedirects()
+    followed = handler.redirect_request(
+        Request("https://arxiv.org/pdf/2401.00001.pdf"), None, 301, "Moved", {}, "https://export.arxiv.org/pdf/2401.00001v1"
+    )
+    assert followed.full_url == "https://export.arxiv.org/pdf/2401.00001v1"
