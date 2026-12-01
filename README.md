@@ -155,8 +155,8 @@ Then open:
 
 | Endpoint | What it returns |
 |---|---|
-| `GET /search?q=...&k=5` | The `k` most related papers (1–20). Each has title, abstract, authors, year, source, citation count, URL, similarity score, and the section and text that matched. |
-| `GET /ask?q=...&k=5` | Claude's answer with inline `[n]` citations, the `k` papers it was given, and `cited`: the numbers of the papers the answer actually cites. Returns 502 with a readable message if Claude can't answer (for example, a missing key). |
+| `GET /search?q=...&k=5` | The `k` most related papers (1–20). `q` can be up to 500 characters. Each has title, abstract, authors, year, source, citation count, URL, similarity score, and the section and text that matched. |
+| `GET /ask?q=...&k=5` | Claude's answer with inline `[n]` citations, the `k` papers it was given (1–10), and `cited`: the numbers of the papers the answer actually cites. Returns 502 with a readable message if Claude can't answer (for example, a missing key). |
 | `GET /topics` | The topic collections and how many chunks each one holds (0 means not built yet). |
 | `GET /health` | 200 with the number of indexed chunks, or 503 if the index is empty. It doesn't load a model or call Claude. |
 

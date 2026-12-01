@@ -12,6 +12,15 @@ from fastapi.responses import FileResponse
 from papertrail.answer import AnswerError, answer
 from papertrail.search import index_size, list_topics, search
 
+# Limits on what a caller can send. The API is public, and on /ask the question and the number of
+# papers decide how much text is sent to Claude, which is paid for per token.
+MAX_QUESTION_CHARS = 500
+MAX_SEARCH_PAPERS = 20
+MAX_ASK_PAPERS = 10
+MAX_CITATIONS_FILTER = 10_000_000
+SOURCE_PATTERN = "^(arxiv|semantic_scholar|openalex)?$"
+SECTION_PATTERN = "^[A-Za-z ]{0,40}$"
+
 app = FastAPI(title="Paper Trail", description="Look up real research papers for an LLM.")
 
 INDEX_PAGE = Path(__file__).parent / "static" / "index.html"
@@ -61,14 +70,14 @@ def _filter_kwargs(
 
 @app.get("/search")
 def search_papers(
-    q: str = Query(..., min_length=1, description="The question or topic to search for"),
-    k: int = Query(5, ge=1, le=20, description="How many papers to return"),
+    q: str = Query(..., min_length=1, max_length=MAX_QUESTION_CHARS, description="The question or topic to search for"),
+    k: int = Query(5, ge=1, le=MAX_SEARCH_PAPERS, description="How many papers to return"),
     topic: str | None = Query(None, description="Research topic collection to search"),
     min_year: int | None = Query(None, ge=1900, le=2100, description="Minimum publication year"),
     max_year: int | None = Query(None, ge=1900, le=2100, description="Maximum publication year"),
-    min_citations: int | None = Query(None, ge=0, description="Minimum citation count"),
-    source: str | None = Query(None, description="Filter by source (arxiv, semantic_scholar, openalex)"),
-    section: str | None = Query(None, description="Filter by matched section (abstract, methodology, results, etc.)"),
+    min_citations: int | None = Query(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count"),
+    source: str | None = Query(None, pattern=SOURCE_PATTERN, description="Filter by source (arxiv, semantic_scholar, openalex)"),
+    section: str | None = Query(None, pattern=SECTION_PATTERN, description="Filter by matched section (abstract, methodology, results, etc.)"),
 ) -> dict:
     filters = _filter_kwargs(topic, min_year, max_year, min_citations, source, section)
     payload: dict = {"query": q, "papers": search(q, k, **filters)}
@@ -79,14 +88,14 @@ def search_papers(
 
 @app.get("/ask")
 def ask(
-    q: str = Query(..., min_length=1, description="The question to answer"),
-    k: int = Query(5, ge=1, le=20, description="How many papers to give Claude"),
+    q: str = Query(..., min_length=1, max_length=MAX_QUESTION_CHARS, description="The question to answer"),
+    k: int = Query(5, ge=1, le=MAX_ASK_PAPERS, description="How many papers to give Claude"),
     topic: str | None = Query(None, description="Research topic collection to search"),
     min_year: int | None = Query(None, ge=1900, le=2100, description="Minimum publication year"),
     max_year: int | None = Query(None, ge=1900, le=2100, description="Maximum publication year"),
-    min_citations: int | None = Query(None, ge=0, description="Minimum citation count"),
-    source: str | None = Query(None, description="Filter by source (arxiv, semantic_scholar, openalex)"),
-    section: str | None = Query(None, description="Filter by matched section (abstract, methodology, results, etc.)"),
+    min_citations: int | None = Query(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count"),
+    source: str | None = Query(None, pattern=SOURCE_PATTERN, description="Filter by source (arxiv, semantic_scholar, openalex)"),
+    section: str | None = Query(None, pattern=SECTION_PATTERN, description="Filter by matched section (abstract, methodology, results, etc.)"),
 ) -> dict:
     filters = _filter_kwargs(topic, min_year, max_year, min_citations, source, section)
     try:

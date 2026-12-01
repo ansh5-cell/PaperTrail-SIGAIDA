@@ -115,3 +115,49 @@ def test_health_fails_when_nothing_is_indexed(monkeypatch):
     response = client.get("/health")
     assert response.status_code == 503
     assert "index is empty" in response.json()["detail"]
+
+
+def never_called(*args, **kwargs):
+    raise AssertionError("the request should have been rejected before any work was done")
+
+
+@pytest.mark.parametrize("path", ["/search", "/ask"])
+def test_an_oversized_question_is_rejected_before_any_work(monkeypatch, path):
+    monkeypatch.setattr(api, "search", never_called)
+    monkeypatch.setattr(api, "answer", never_called)
+    assert client.get(path, params={"q": "x" * 501}).status_code == 422
+    assert client.get(path, params={"q": "x " * 30_000}).status_code == 422
+
+
+def test_ask_takes_fewer_papers_than_search(monkeypatch):
+    monkeypatch.setattr(api, "search", lambda q, k: [])
+    monkeypatch.setattr(api, "answer", never_called)
+    assert client.get("/search", params={"q": "rag", "k": 20}).status_code == 200
+    assert client.get("/ask", params={"q": "rag", "k": 11}).status_code == 422
+    assert client.get("/ask", params={"q": "rag", "k": 20}).status_code == 422
+
+
+@pytest.mark.parametrize(
+    "params",
+    [
+        {"source": "x" * 50_000},
+        {"source": "arxiv,openalex"},
+        {"section": "\x00<script>"},
+        {"section": "s" * 41},
+        {"min_citations": 10**30},
+    ],
+)
+def test_filters_outside_their_known_values_are_rejected(monkeypatch, params):
+    monkeypatch.setattr(api, "search", never_called)
+    monkeypatch.setattr(api, "answer", never_called)
+    assert client.get("/search", params={"q": "rag", **params}).status_code == 422
+    assert client.get("/ask", params={"q": "rag", **params}).status_code == 422
+
+
+def test_known_filter_values_still_pass(monkeypatch):
+    seen = {}
+    monkeypatch.setattr(api, "search", lambda q, k, **filters: seen.update(filters) or [])
+    params = {"q": "x" * 500, "source": "semantic_scholar", "section": "Related Work", "min_citations": 10_000_000}
+    assert client.get("/search", params=params).status_code == 200
+    assert seen == {"source": "semantic_scholar", "section": "Related Work", "min_citations": 10_000_000}
+    assert client.get("/search", params={"q": "rag", "source": "", "section": ""}).status_code == 200
