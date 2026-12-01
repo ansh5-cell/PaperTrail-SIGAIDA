@@ -122,3 +122,16 @@ def test_cli_prints_the_error_without_a_traceback(monkeypatch, capsys):
         answer_module.main(["anything"])
     assert exit_info.value.code == 1
     assert "ant auth login" in capsys.readouterr().err
+
+
+def test_no_papers_means_no_claude_call(monkeypatch):
+    """A search with no results used to be sent to Claude anyway: paid for, with nothing to cite."""
+    client, messages = fake_client(SimpleNamespace(stop_reason="end_turn", model="x", content=[]))
+    monkeypatch.setattr(answer_module, "_client", lambda: client)
+    monkeypatch.setattr(answer_module, "search", lambda question, k, **filters: [])
+
+    result = answer("anything", min_year=2099)
+
+    assert messages.calls == []
+    assert result["papers"] == [] and result["cited"] == [] and result["model"] is None
+    assert "No papers matched" in result["answer"]

@@ -32,6 +32,12 @@ NO_CREDENTIALS = (
 )
 
 
+NO_PAPERS = (
+    "No papers matched this question with these filters, so there is nothing to answer from. "
+    "Try a broader question, loosen the filters, or pick another collection."
+)
+
+
 @lru_cache(maxsize=1)
 def _client() -> anthropic.Anthropic:
     # With no key, the SDK finds credentials itself: ANTHROPIC_AUTH_TOKEN or an `ant auth login` profile.
@@ -91,6 +97,10 @@ def answer(
         if val is not None
     }
     papers = search(question, k, **filter_kwargs)
+    if not papers:
+        # Nothing to answer from. Calling Claude anyway would be paid for and could only produce
+        # an answer from the model's memory, which is what this service exists to avoid.
+        return {"question": question, "answer": NO_PAPERS, "papers": [], "cited": [], "model": None}
     prompt = f"Papers:\n\n{format_papers(papers)}\n\nQuestion: {question}"
 
     try:
