@@ -8,6 +8,8 @@ attacker is anyone on the internet: they can call every endpoint and load the pa
 `ANTHROPIC_API_KEY`. Untrusted input arrives as HTTP query parameters and as paper data (titles, abstracts,
 URLs, PDFs) from arXiv, Semantic Scholar and OpenAlex.
 
+**Line numbers** refer to the code as audited (`main` at `38a8ddc`); the fixes have moved some of them.
+
 **Method.** Everything was done offline with no keys, using fakes for Claude and the upstream APIs. Each
 finding marked *reproduced* was triggered through the real code path (FastAPI `TestClient`, the real
 `answer()`, `download_pdf()`, collectors, or the page's own JavaScript run under Node). Anything that needs
@@ -17,25 +19,25 @@ a live service is marked *unconfirmed*.
 
 | ID | Severity | Finding | Likelihood (public) | Status |
 |---|---|---|---|---|
-| F1 | **High** | `/ask` spends the owner's Anthropic key for any anonymous caller: no auth, rate limit, or cache | Near certain once the URL is found | Open |
-| F2 | High | `q` has no length limit and `/ask` accepts `k=20`, so one call can carry an 87,000-character prompt | High | Open |
-| F3 | Medium | `/ask` calls Claude even when the search returned no papers | High | Open |
-| F4 | Medium | `topic` is an unbounded free string; a value that slugs to nothing (`???`) silently searches the default collection | High | Open |
-| F5 | Medium | Paper text goes into the prompt verbatim: indirect prompt injection, and reference markers like `[2]` in PDF text become false citations | Medium | Open |
-| F6 | Medium | A paper URL with a `javascript:` scheme becomes a clickable link in the page | Low | Open |
-| F7 | Medium | The 502 response passes Anthropic's error message to the visitor | Medium | Open |
-| F8 | Medium | PDF downloader fetches any URL containing `arxiv.org`: other hosts, `file://`, and unchecked redirects | Low (build-time only) | Open |
-| F9 | Medium | PDF cache is keyed by the last URL segment, so one URL can plant the full text of another paper | Low (build-time only) | Open |
-| F10 | Low | PDF downloads have no size cap, every failure is swallowed, and one malformed PDF aborts the index build | Low | Open |
-| F11 | Low | `OPENALEX_API_KEY` is printed in collector error output | Medium for anyone who shares logs | Open |
-| F12 | Low | No security headers: no CSP, `nosniff`, framing or referrer policy | n/a (hardening) | Open |
-| F13 | Low | `source`, `section` and `min_citations` are unbounded | High, low impact | Open |
-| F14 | Low | Topic terms reach arXiv and OpenAlex query syntax with only double quotes removed | Very low (operator input) | Open |
-| F15 | Low | `/health`, `/topics`, `/docs`, `/redoc` and `/openapi.json` are public | Certain, low impact | Open |
-| F16 | Low | Untrusted PDFs are parsed by PyMuPDF (native code) in a process that holds the API keys | Low | Open |
-| F17 | Info | `chromadb==1.5.9` has four open advisories, all in its HTTP server, which this app does not run | Not exploitable as used | Open |
-| F18 | Info | PyMuPDF is AGPL-3.0 (licence, not security) | n/a | Open |
-| F19 | Info | A paid action is a `GET`: crawlers, link previews and third-party pages can trigger it | Medium | Open |
+| F1 | **High** | `/ask` spends the owner's Anthropic key for any anonymous caller: no auth, rate limit, or cache | Near certain once the URL is found | **Decision needed** (D1, D2) |
+| F2 | High | `q` has no length limit and `/ask` accepts `k=20`, so one call can carry an 87,000-character prompt | High | Fixed `222579b` |
+| F3 | Medium | `/ask` calls Claude even when the search returned no papers | High | Fixed `d879fe8` |
+| F4 | Medium | `topic` is an unbounded free string; a value that slugs to nothing (`???`) silently searches the default collection | High | Fixed `d6e66bd` |
+| F5 | Medium | Paper text goes into the prompt verbatim: indirect prompt injection, and reference markers like `[2]` in PDF text become false citations | Medium | Reduced `686a284`; residual risk |
+| F6 | Medium | A paper URL with a `javascript:` scheme becomes a clickable link in the page | Low | Fixed `cfaeb01` |
+| F7 | Medium | The 502 response passes Anthropic's error message to the visitor | Medium | Fixed `2549600` |
+| F8 | Medium | PDF downloader fetches any URL containing `arxiv.org`: other hosts, `file://`, and unchecked redirects | Low (build-time only) | Fixed `12f2478` |
+| F9 | Medium | PDF cache is keyed by the last URL segment, so one URL can plant the full text of another paper | Low (build-time only) | Fixed `095942e` |
+| F10 | Low | PDF downloads have no size cap, every failure is swallowed, and one malformed PDF aborts the index build | Low | Fixed `7965071` |
+| F11 | Low | `OPENALEX_API_KEY` is printed in collector error output | Medium for anyone who shares logs | Fixed `af04099` |
+| F12 | Low | No security headers: no CSP, `nosniff`, framing or referrer policy | n/a (hardening) | Fixed `6fb8089` |
+| F13 | Low | `source`, `section` and `min_citations` are unbounded | High, low impact | Fixed `222579b` |
+| F14 | Low | Topic terms reach arXiv and OpenAlex query syntax with only double quotes removed | Very low (operator input) | Fixed `3801332` |
+| F15 | Low | `/health`, `/topics`, `/docs`, `/redoc` and `/openapi.json` are public | Certain, low impact | **Decision needed** (D3) |
+| F16 | Low | Untrusted PDFs are parsed by PyMuPDF (native code) in a process that holds the API keys | Low | Reduced by F8–F10; **decision needed** (D5) |
+| F17 | Info | `chromadb==1.5.9` has four open advisories, all in its HTTP server, which this app does not run | Not exploitable as used | No action possible; see D6 |
+| F18 | Info | PyMuPDF is AGPL-3.0 (licence, not security) | n/a | **Decision needed** (D6) |
+| F19 | Info | A paid action is a `GET`: crawlers, link previews and third-party pages can trigger it | Medium | **Decision needed** (D1) |
 | F20 | Info | Secrets: none found in code or in any branch's history | n/a | Pass |
 | F21 | Info | CORS: no CORS headers are sent, which is the right default | n/a | Pass |
 | F22 | Info | XSS through `innerHTML`: every data field is escaped, attribute contexts included | n/a | Pass |
@@ -57,6 +59,7 @@ a live service is marked *unconfirmed*.
   credential, cookie or header required.
 - **Fix:** Needs product decisions, so not implemented here. See [Decision D1](#d1-who-may-use-ask-and-on-whose-key)
   and [D2](#d2-rate-limiting). F2, F3 and F4 shrink the cost of each call but do not stop the loop.
+- **Status:** **Decision needed** (D1, D2).
 
 ### F2. Unbounded question length and `k` on `/ask` (High)
 
@@ -69,6 +72,7 @@ a live service is marked *unconfirmed*.
   with the same `q` stayed under 0.5 s, because both models truncate their input, so the long question is a
   cost problem and not a CPU problem.
 - **Fix:** Cap `q` at 500 characters on both endpoints and `k` at 10 on `/ask` (`/search` keeps 20).
+- **Status:** Fixed `222579b`. Regression test: `test_an_oversized_question_is_rejected_before_any_work`, `test_ask_takes_fewer_papers_than_search` (tests/test_api.py).
 
 ### F3. `/ask` calls Claude with no papers (Medium)
 
@@ -78,6 +82,7 @@ a live service is marked *unconfirmed*.
   with no sources, which is the opposite of what the product promises.
 - **Reproduced:** Yes. Both requests returned 200 with `papers: []` and one Claude call each.
 - **Fix:** Return a fixed "no papers matched" answer without calling Claude.
+- **Status:** Fixed `d879fe8`. Regression test: `test_no_papers_means_no_claude_call` (tests/test_answer.py).
 
 ### F4. `topic` is unbounded and can silently fall back to the default collection (Medium)
 
@@ -91,6 +96,7 @@ a live service is marked *unconfirmed*.
   the default index; a 50,000-character topic returned 200.
 - **Fix:** `topic_to_collection` rejects a name with no letters or digits. The API answers 422 for a topic
   that is neither a preset nor a built collection.
+- **Status:** Fixed `d6e66bd`. Regression test: `test_a_topic_that_is_not_listed_is_rejected` (tests/test_api.py), `test_a_topic_with_no_letters_or_digits_is_not_the_default_collection` (tests/test_search.py).
 
 ### F5. Indirect prompt injection and false citations through paper text (Medium)
 
@@ -112,6 +118,7 @@ a live service is marked *unconfirmed*.
 - **Fix:** Wrap each paper in `<paper>` tags that paper text cannot close, rewrite `[n]` markers inside
   paper text so they can't be mistaken for citations, and tell the model that paper text is data, not
   instructions. This lowers the risk; it does not remove it (see Residual risk).
+- **Status:** Reduced `686a284`; residual risk. Regression test: `test_paper_text_cannot_pass_for_another_paper_or_a_citation`, `test_a_quoted_reference_marker_is_not_counted_as_a_citation` (tests/test_answer.py). They prove what reaches Claude, not how the live model reacts to it.
 
 ### F6. `javascript:` URLs become live links (Medium)
 
@@ -128,6 +135,7 @@ a live service is marked *unconfirmed*.
   URL unchanged.
 - **Fix:** Only `http:` and `https:` URLs leave `search()`; anything else becomes an empty string. The page
   checks again and renders a title without a link.
+- **Status:** Fixed `cfaeb01`. Regression test: `test_only_web_links_leave_the_search` (tests/test_search.py), `test_page_only_links_titles_to_web_urls` (tests/test_api.py).
 
 ### F7. The 502 passes Anthropic's error text to the visitor (Medium)
 
@@ -138,6 +146,7 @@ a live service is marked *unconfirmed*.
 - **Reproduced:** Yes. A fake 400 whose message named an organisation and workspace came back verbatim in
   `{"detail": "Claude API error (400): ..."}`.
 - **Fix:** Return a fixed message by status class and write the upstream message to the server log only.
+- **Status:** Fixed `2549600`. Regression test: `test_upstream_error_text_stays_in_the_server_log` (tests/test_api.py), through the real SDK with a fake transport.
 
 ### F8. PDF downloader: wrong hosts, `file://`, unchecked redirects (Medium, build-time)
 
@@ -153,6 +162,7 @@ a live service is marked *unconfirmed*.
   a local file into the cache.
 - **Fix:** Parse the URL. Accept only `arxiv.org`, `www.arxiv.org` and `export.arxiv.org`, extract the arXiv
   id, and rebuild `https://arxiv.org/pdf/<id>`. Refuse redirects that leave arXiv or HTTPS.
+- **Status:** Fixed `12f2478`. Regression test: `test_only_arxiv_papers_are_ever_requested`, `test_a_redirect_away_from_arxiv_is_refused` (tests/test_pdf_and_filters.py).
 
 ### F9. PDF cache poisoning (Medium, build-time)
 
@@ -164,6 +174,7 @@ a live service is marked *unconfirmed*.
 - **Reproduced:** Yes. After the attacker URL was fetched, `download_pdf("https://arxiv.org/pdf/2401.00001.pdf")`
   returned the attacker's file without a request.
 - **Fix:** Name the cache file from the whole validated arXiv id. With F8 no other host can write there.
+- **Status:** Fixed `095942e`. Regression test: `test_another_url_cannot_plant_a_papers_cached_pdf`, `test_old_style_ids_from_different_archives_get_their_own_cache_file` (tests/test_pdf_and_filters.py).
 
 ### F10. No size cap, swallowed errors, and a bad PDF aborts the build (Low)
 
@@ -176,6 +187,7 @@ a live service is marked *unconfirmed*.
   no output; a malformed file raised `FileDataError` out of `extract_sections`.
 - **Fix:** Read at most 40 MB and discard anything longer, write through a temporary file, print why a
   download failed, and treat an unreadable PDF as "no full text" with a message.
+- **Status:** Fixed `7965071`. Regression test: `test_an_oversized_download_is_dropped_without_reading_it_all`, `test_a_failed_download_says_why`, `test_a_malformed_pdf_costs_one_paper_its_full_text_not_the_whole_build`, `test_extracted_text_is_capped` (tests/test_pdf_and_filters.py).
 
 ### F11. `OPENALEX_API_KEY` in collector output (Low)
 
@@ -185,6 +197,7 @@ a live service is marked *unconfirmed*.
   log pasted into an issue.
 - **Reproduced:** Yes. A fake 403 printed `...&api_key=oa-SECRET-KEY-123`.
 - **Fix:** Strip key values from anything a collector prints.
+- **Status:** Fixed `af04099`. Regression test: `test_openalex_key_is_not_printed_when_a_request_fails`, `test_openalex_key_is_not_printed_when_the_connection_fails` (tests/test_collectors.py).
 
 ### F12. No security headers (Low)
 
@@ -196,6 +209,7 @@ a live service is marked *unconfirmed*.
   and `Cross-Origin-Opener-Policy: same-origin` on every response, and a Content-Security-Policy on the page
   that allows only its own inline script (by hash), inline styles, and same-origin requests. That CSP also
   blocks `javascript:` links, a second layer under F6.
+- **Status:** Fixed `6fb8089`. Regression test: `test_every_response_carries_the_security_headers`, `test_page_csp_allows_only_its_own_script` (tests/test_api.py). Also loaded in headless Chrome: the page ran and fetched its topics with no CSP violation.
 
 ### F13. Unbounded `source`, `section` and `min_citations` (Low)
 
@@ -206,6 +220,7 @@ a live service is marked *unconfirmed*.
 - **Reproduced:** Yes. All three returned 200 with the value echoed.
 - **Fix:** `source` must be one of the three sources, `section` a short lowercase name, and
   `min_citations` at most 10,000,000.
+- **Status:** Fixed `222579b`. Regression test: `test_filters_outside_their_known_values_are_rejected` (tests/test_api.py).
 
 ### F14. Topic terms reach upstream query syntax (Low)
 
@@ -219,6 +234,7 @@ a live service is marked *unconfirmed*.
   Whether OpenAlex or arXiv treats `|`, `,` or parentheses inside a quoted phrase as syntax is
   **unconfirmed** (the audit was offline).
 - **Fix:** Replace everything except letters, digits, spaces, hyphens, dots and apostrophes with a space.
+- **Status:** Fixed `3801332`. Regression test: `test_topic_terms_cannot_carry_query_syntax` (tests/test_collectors.py).
 
 ### F15. What the public endpoints reveal (Low)
 
@@ -229,6 +245,7 @@ a live service is marked *unconfirmed*.
   from a CDN. The local data has an empty leftover collection, `papers_nonexistent_thing`, which `/topics`
   lists as a topic.
 - **Fix:** Product decision. See [D3](#d3-what-health-topics-and-docs-expose).
+- **Status:** **Decision needed** (D3).
 
 ### F16. Untrusted PDFs parsed by native code next to the keys (Low)
 
@@ -238,6 +255,7 @@ a live service is marked *unconfirmed*.
 - **Likelihood:** Low, and build-time only. Not reproduced (it would need a parser exploit).
 - **Fix:** F8 to F10 limit which files arrive and how big they are. The rest is how the build is run. See
   [D5](#d5-where-the-full-text-build-runs).
+- **Status:** Reduced by F8–F10; **decision needed** (D5).
 
 ### F17. chromadb advisories (Info)
 
@@ -336,4 +354,45 @@ environment and no access to internal networks, and ship only the resulting `dat
 
 ## Residual risk
 
-Filled in after the fixes; see the end of this file.
+What remains after the fixes on this branch:
+
+- **Cost (F1).** Still open until D1 and D2 are decided. The fixes cap one `/ask` call at roughly 500
+  characters of question plus ten papers (about 15,000 characters of prompt), and remove the free ways to
+  trigger a call (empty results, invented topics). They do not limit how many calls anyone makes.
+  `max_tokens=16000` was deliberately left alone, so the output side of a call can still cost up to about
+  $0.32.
+- **Prompt injection (F5).** Delimiters and instructions make injection harder, not impossible. A paper
+  can still state false things in plain prose, and Claude will report them with a correct citation: the
+  system only promises "this is what the paper says", never "this is true". Behaviour against the live
+  model was not tested. Before launch, run a handful of hostile abstracts through `/ask` with a real key.
+- **The question itself.** `q` is placed after the papers as `Question: ...`. A caller can use their 500
+  characters to steer the model, which only affects their own answer.
+- **`/search` compute.** Every search runs an embedding model and a cross-encoder on up to 240 chunks.
+  Nothing limits request rate (D2).
+- **Static error messages.** The no-credentials and bad-credentials 502s still say "add ANTHROPIC_API_KEY
+  to your .env". That tells a visitor the deploy is misconfigured and nothing more; it was left for local
+  users.
+- **Existing indexes.** Full text already in `data/chroma` was downloaded by the old downloader. All ten
+  cached PDFs are real arXiv ids and extract to the same sections as before, but an index built elsewhere
+  with `--full-text` should be rebuilt.
+- **PDF parsing (F16).** A parser exploit in MuPDF is still possible in principle; the fixes only narrow
+  which files reach it.
+- **CSP.** `style-src 'unsafe-inline'` remains because the page uses style attributes. `/docs` and `/redoc`
+  get no CSP (Swagger UI needs a CDN), one more reason to turn them off (D3).
+- **Not verified here:** whether the app fits Vercel at all. PyTorch, sentence-transformers and Chroma are
+  far larger than a typical serverless function, Chroma's `PersistentClient` wants a writable directory,
+  and the models download on first use. `data/` is git-ignored, so a deploy would also ship no index.
+  Check these against Vercel's current limits before treating Vercel as settled; a container host may fit
+  better. This was outside the audit and is flagged, not tested.
+
+## Go / no-go
+
+**No-go for a public deploy with `ANTHROPIC_API_KEY` set**, because of F1: anyone can spend the key without
+limit. It becomes a go when either:
+
+1. `/ask` no longer runs on the owner's key in public (bring-your-own-key, or `/ask` disabled), or
+2. `/ask` is gated or rate-limited at the edge **and** the key belongs to a dedicated workspace with a
+   monthly spend limit.
+
+**Go for a public deploy of `/search` and the page with no Anthropic key set**, with a Vercel Firewall rate
+limit in front and `/docs` turned off (D2, D3).
