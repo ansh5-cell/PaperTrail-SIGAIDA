@@ -223,3 +223,38 @@ def test_page_only_links_titles_to_web_urls():
     assert 'href="${escapeHtml(p.url)}"' not in script
     assert "const url = safeUrl(p.url);" in script
     assert "/^https?:\\/\\//i.test(text)" in script
+
+
+@pytest.mark.parametrize("path", ["/", "/health", "/topics", "/search?q=rag", "/search", "/nope"])
+def test_every_response_carries_the_security_headers(monkeypatch, path):
+    monkeypatch.setattr(api, "search", lambda q, k: [])
+    monkeypatch.setattr(api, "index_size", lambda: 1)
+    monkeypatch.setattr(api, "list_topics", lambda: [])
+    headers = client.get(path).headers
+    assert headers["x-content-type-options"] == "nosniff"
+    assert headers["x-frame-options"] == "DENY"
+    assert headers["referrer-policy"] == "no-referrer"
+    assert headers["cross-origin-opener-policy"] == "same-origin"
+    assert "access-control-allow-origin" not in headers  # other sites must not read responses
+
+
+def test_page_csp_allows_only_its_own_script():
+    import base64
+    import hashlib
+
+    response = client.get("/")
+    policy = dict(part.strip().split(" ", 1) for part in response.headers["content-security-policy"].split(";"))
+
+    # The hash is of the script the browser will actually receive, so the page keeps working
+    digest = base64.b64encode(hashlib.sha256(page_script().encode()).digest()).decode()
+    assert policy["script-src"] == f"'sha256-{digest}'"
+    # No unsafe-inline for scripts: an injected <script>, an onclick, or a javascript: link is refused
+    assert "unsafe" not in policy["script-src"]
+    assert policy["default-src"] == "'none'"
+    assert policy["connect-src"] == "'self'"
+    assert policy["frame-ancestors"] == "'none'"
+    assert policy["base-uri"] == "'none'"
+    # The page must not rely on anything the policy forbids
+    assert response.text.count("<script") == 1
+    assert not __import__("re").search(r"\son[a-z]+\s*=\s*[\"']", response.text)
+    assert "http://" not in response.text.replace("http://www.w3.org", "") and "https://" not in response.text

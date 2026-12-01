@@ -4,10 +4,13 @@ Run it with:  uvicorn papertrail.api:app --reload
 Then open http://127.0.0.1:8000 for the web page, or http://127.0.0.1:8000/docs to try the endpoints.
 """
 
+import base64
+import hashlib
+import re
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException, Query
-from fastapi.responses import FileResponse
+from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi.responses import HTMLResponse
 
 from papertrail.answer import AnswerError, answer
 from papertrail.config import topic_to_collection
@@ -28,9 +31,52 @@ app = FastAPI(title="Paper Trail", description="Look up real research papers for
 INDEX_PAGE = Path(__file__).parent / "static" / "index.html"
 
 
+# Sent with every response. They cost nothing and close off whole classes of browser attacks:
+# guessing a response's type, putting the page in a frame on another site to hijack clicks on
+# "Ask Claude", and leaking the page address to the sites that paper links lead to.
+SECURITY_HEADERS = {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "no-referrer",
+    "Cross-Origin-Opener-Policy": "same-origin",
+}
+INLINE_SCRIPT = re.compile(r"<script>(.*?)</script>", re.DOTALL)
+
+
+@app.middleware("http")
+async def add_security_headers(request: Request, call_next):
+    response = await call_next(request)
+    for name, value in SECURITY_HEADERS.items():
+        response.headers.setdefault(name, value)
+    return response
+
+
+def page_csp(html: str) -> str:
+    """A Content-Security-Policy that lets the page run its own script and nothing else.
+
+    The page's script is inline, so it is allowed by its hash: any other script, including one
+    injected through paper data or a javascript: link, is refused by the browser. The page only
+    talks to this server, loads no outside resources, and can't be framed.
+    """
+    hashes = " ".join(
+        "'sha256-" + base64.b64encode(hashlib.sha256(script.encode()).digest()).decode() + "'"
+        for script in INLINE_SCRIPT.findall(html)
+    )
+    return (
+        "default-src 'none'; "
+        f"script-src {hashes}; "
+        "style-src 'unsafe-inline'; "  # the page's <style> block and style attributes
+        "connect-src 'self'; "
+        "img-src 'self' data:; "
+        "base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    )
+
+
 @app.get("/", include_in_schema=False)
-def home() -> FileResponse:
-    return FileResponse(INDEX_PAGE)
+def home() -> HTMLResponse:
+    # Read per request so the hash always matches the file being served, also after an edit
+    html = INDEX_PAGE.read_text(encoding="utf-8")
+    return HTMLResponse(html, headers={"Content-Security-Policy": page_csp(html)})
 
 
 @app.get("/health")
