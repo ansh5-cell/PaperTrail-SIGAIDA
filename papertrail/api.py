@@ -112,6 +112,9 @@ class AskBodyLimit:
 
 app.add_middleware(AskBodyLimit)
 
+for warning in access.configuration_warnings():
+    log.warning(warning)
+
 
 # Sent with every response. They cost nothing and close off whole classes of browser attacks:
 # guessing a response's type, putting the page in a frame on another site to hijack clicks on

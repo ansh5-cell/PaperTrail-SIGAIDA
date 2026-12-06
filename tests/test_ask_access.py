@@ -380,3 +380,35 @@ def test_cors_stays_closed(monkeypatch, production, remote):
 def test_the_app_never_runs_in_debug_mode():
     """Debug mode would answer errors with a traceback page."""
     assert api.app.debug is False
+
+
+# --- Configuration mistakes ----------------------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    ("settings", "expected"),
+    [
+        ({"OWNER_PASSCODE": "", "OPENAI_API_KEY": "", "ANTHROPIC_API_KEY": ""}, []),
+        ({"OWNER_PASSCODE": "x" * 40, "OPENAI_API_KEY": OWNER_OPENAI_KEY}, []),
+        ({"OWNER_PASSCODE": "demo"}, ["shorter than 16 characters", "no key for OWNER_PROVIDER"]),
+        ({"OWNER_PASSCODE": "x" * 40, "OWNER_PROVIDER": "gemini"}, ["OWNER_PROVIDER is 'gemini'"]),
+        ({"OWNER_PASSCODE": "x" * 40, "OWNER_PROVIDER": "anthropic", "OPENAI_API_KEY": OWNER_OPENAI_KEY}, ["no key for OWNER_PROVIDER"]),
+        ({"OWNER_PASSCODE": "", "OPENAI_API_KEY": OWNER_OPENAI_KEY}, ["OPENAI_API_KEY is set but OWNER_PASSCODE is not"]),
+    ],
+)
+def test_startup_warns_about_settings_that_weaken_or_break_the_passcode(monkeypatch, settings, expected):
+    monkeypatch.setattr(config, "PRODUCTION", True)
+    for name, value in settings.items():
+        monkeypatch.setattr(config, name, value)
+    warnings = access.configuration_warnings()
+    assert len(warnings) == len(expected)
+    for warning, fragment in zip(warnings, expected):
+        assert fragment in warning
+    # A warning describes the problem without quoting the secret
+    assert all(str(value) not in " ".join(warnings) for name, value in settings.items() if value and name != "OWNER_PROVIDER")
+
+
+def test_no_startup_warnings_on_a_developers_machine(monkeypatch):
+    monkeypatch.setattr(config, "OWNER_PASSCODE", "demo")
+    monkeypatch.setattr(config, "OPENAI_API_KEY", OWNER_OPENAI_KEY)
+    assert access.configuration_warnings() == []

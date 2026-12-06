@@ -160,3 +160,37 @@ def resolve(headers, client_host: str | None) -> Access:
         return Access(provider or DEFAULT_PROVIDER)
 
     raise AccessDenied(401, NO_CREDENTIALS)
+
+
+MIN_PASSCODE_CHARS = 16
+
+
+def configuration_warnings() -> list[str]:
+    """Problems with a public deploy's /ask settings, for the server log at startup.
+
+    Nothing here stops the server: each problem already fails closed. The warnings are so the
+    owner finds out from the log and not from a demo that doesn't work, or from a bill.
+    No secret is quoted in them.
+    """
+    if not config.PRODUCTION:
+        return []
+    warnings = []
+    owner = PROVIDERS.get(config.OWNER_PROVIDER)
+    if config.OWNER_PASSCODE:
+        if len(config.OWNER_PASSCODE) < MIN_PASSCODE_CHARS:
+            warnings.append(
+                f"OWNER_PASSCODE is shorter than {MIN_PASSCODE_CHARS} characters. Nothing in the app limits guesses, "
+                "so use a long random value and rate-limit POST /ask at the edge."
+            )
+        if owner is None:
+            warnings.append(f"OWNER_PROVIDER is {config.OWNER_PROVIDER!r}, which is not one of {PROVIDER_NAMES}. The passcode unlocks nothing.")
+        elif not owner.server_key():
+            warnings.append(f"The server has no key for OWNER_PROVIDER ({owner.NAME}). The passcode unlocks nothing.")
+    else:
+        for module in PROVIDERS.values():
+            if module.server_key():
+                warnings.append(
+                    f"{module.NAME.upper()}_API_KEY is set but OWNER_PASSCODE is not, so nothing can use that key. "
+                    "Remove it from this server, or set a passcode."
+                )
+    return warnings
