@@ -49,6 +49,10 @@ def unreachable(label: str) -> str:
     return f"Couldn't reach the {label} API. Check your internet connection."
 
 
+def timed_out(label: str) -> str:
+    return f"{label} took too long to answer. Try again, or ask a narrower question."
+
+
 def declined(label: str) -> str:
     return f"{label} declined to answer this question."
 

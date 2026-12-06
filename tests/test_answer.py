@@ -76,7 +76,7 @@ def test_blank_key_lets_the_sdk_find_an_ant_sign_in(monkeypatch):
     monkeypatch.setattr(config, "ANTHROPIC_API_KEY", "")
     monkeypatch.setattr(claude.anthropic, "Anthropic", lambda **kwargs: built.update(kwargs))
     claude._server_client()
-    assert built == {"api_key": None}
+    assert built["api_key"] is None
 
 
 def test_answer_sends_papers_and_returns_text(monkeypatch, with_key_and_papers):

@@ -43,12 +43,12 @@ def key_looks_valid(key: str) -> bool:
 @lru_cache(maxsize=1)
 def _server_client() -> openai.OpenAI:
     """The client for the server's own key. The only client that is ever cached."""
-    return openai.OpenAI(api_key=config.OPENAI_API_KEY)
+    return openai.OpenAI(api_key=config.OPENAI_API_KEY, timeout=config.PROVIDER_TIMEOUT_SECONDS, max_retries=config.PROVIDER_MAX_RETRIES)
 
 
 def _visitor_client(api_key: str) -> openai.OpenAI:
     """A new client for one request with a visitor's key. Never cached, closed after the call."""
-    return openai.OpenAI(api_key=api_key)
+    return openai.OpenAI(api_key=api_key, timeout=config.PROVIDER_TIMEOUT_SECONDS, max_retries=config.PROVIDER_MAX_RETRIES)
 
 
 def complete(system: str, prompt: str, api_key: str | None = None) -> Completion:
@@ -88,7 +88,9 @@ def _create(client, system: str, prompt: str, api_key: str | None) -> Completion
         if error.status_code >= 500:
             raise AnswerError(base.unavailable(LABEL)) from None
         raise AnswerError(base.failed(LABEL)) from None
-    except openai.APIConnectionError:  # includes APITimeoutError
+    except openai.APITimeoutError:
+        raise AnswerError(base.timed_out(LABEL)) from None
+    except openai.APIConnectionError:
         raise AnswerError(base.unreachable(LABEL)) from None
     except openai.APIError as error:  # for example a reply the SDK couldn't parse
         base.log_api_error(log, LABEL, "-", None, error.message, api_key)

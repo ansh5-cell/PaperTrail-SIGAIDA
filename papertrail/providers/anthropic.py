@@ -40,7 +40,7 @@ def _server_client() -> anthropic.Anthropic:
     With no key, the SDK finds credentials itself: ANTHROPIC_AUTH_TOKEN or an `ant auth login`
     profile. Passing an empty string would block that, so pass None.
     """
-    return anthropic.Anthropic(api_key=config.ANTHROPIC_API_KEY or None)
+    return anthropic.Anthropic(api_key=config.ANTHROPIC_API_KEY or None, timeout=config.PROVIDER_TIMEOUT_SECONDS, max_retries=config.PROVIDER_MAX_RETRIES)
 
 
 def _visitor_client(api_key: str) -> anthropic.Anthropic:
@@ -49,7 +49,7 @@ def _visitor_client(api_key: str) -> anthropic.Anthropic:
     An explicit api_key stops the SDK looking anywhere else, so the server's own key, token or
     sign-in can't ride along on a visitor's request.
     """
-    return anthropic.Anthropic(api_key=api_key)
+    return anthropic.Anthropic(api_key=api_key, timeout=config.PROVIDER_TIMEOUT_SECONDS, max_retries=config.PROVIDER_MAX_RETRIES)
 
 
 def complete(system: str, prompt: str, api_key: str | None = None) -> Completion:
@@ -89,6 +89,8 @@ def _create(client, system: str, prompt: str, api_key: str | None) -> Completion
         if error.status_code >= 500:
             raise AnswerError(base.unavailable(LABEL)) from None
         raise AnswerError(base.failed(LABEL)) from None
+    except anthropic.APITimeoutError:
+        raise AnswerError(base.timed_out(LABEL)) from None
     except anthropic.APIConnectionError:
         raise AnswerError(base.unreachable(LABEL)) from None
 

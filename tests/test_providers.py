@@ -199,10 +199,13 @@ def test_openai_errors_map_to_fixed_sentences(monkeypatch, caplog, status, code,
     assert OPENAI_KEY not in caplog.text and SERVER_KEY not in caplog.text
 
 
-@pytest.mark.parametrize("error", [httpx2.ConnectError("no route"), httpx2.ReadTimeout("slow")])
-def test_openai_connection_trouble_is_a_fixed_sentence(monkeypatch, error):
+@pytest.mark.parametrize(
+    ("error", "sentence"),
+    [(httpx2.ConnectError("no route"), "Couldn't reach the OpenAI API"), (httpx2.ReadTimeout("slow"), "OpenAI took too long to answer")],
+)
+def test_openai_connection_trouble_is_a_fixed_sentence(monkeypatch, error, sentence):
     install(monkeypatch, "openai", raises=error)
-    with pytest.raises(AnswerError, match="Couldn't reach the OpenAI API"):
+    with pytest.raises(AnswerError, match=sentence):
         answer("q", provider="openai", api_key=OPENAI_KEY)
 
 
@@ -226,3 +229,37 @@ def test_bugs_in_the_openai_path_are_not_hidden(monkeypatch):
     monkeypatch.setattr(gpt, "_server_client", lambda: client)
     with pytest.raises(TypeError, match="unexpected keyword"):
         answer("q", provider="openai")
+
+
+# --- Timeouts ------------------------------------------------------------------------------------
+
+
+@pytest.mark.parametrize("provider", sorted(PROVIDERS))
+def test_every_client_gives_up_after_120_seconds_and_does_not_retry(monkeypatch, provider):
+    """The SDK defaults (ten minutes, two retries) outlast a serverless function."""
+    module = PROVIDERS[provider]
+    monkeypatch.setattr(config, "ANTHROPIC_API_KEY", "sk-ant-OWNER-KEY-000000000000000000")
+    monkeypatch.setattr(config, "OPENAI_API_KEY", "sk-proj-OWNER-KEY-000000000000000000")
+    with module._visitor_client(VISITOR_KEYS[provider]) as visitor:
+        for client in (module._server_client(), visitor):
+            assert client.timeout == 120
+            assert client.max_retries == 0
+
+
+@pytest.mark.parametrize("provider", sorted(PROVIDERS))
+def test_a_provider_that_times_out_is_tried_once_and_reported_plainly(monkeypatch, provider):
+    module = PROVIDERS[provider]
+    calls = []
+
+    def too_slow(request):
+        calls.append(request)
+        raise httpx2.ReadTimeout("timed out", request=request)
+
+    key = VISITOR_KEYS[provider]
+    client = module._visitor_client(key)
+    client._client = httpx2.Client(transport=httpx2.MockTransport(too_slow), base_url=str(client.base_url))
+    with pytest.raises(AnswerError) as error:
+        module._create(client, "system", "prompt", key)
+    assert str(error.value) == f"{module.LABEL} took too long to answer. Try again, or ask a narrower question."
+    assert len(calls) == 1
+    assert error.value.__cause__ is None  # the SDK's error holds the request, and the request holds the key

@@ -33,6 +33,13 @@ OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "").strip()
 # mid-priced general model on https://developers.openai.com/api/docs/models (checked 2026-12-06).
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "").strip() or "gpt-6.2-sol"
 
+# How long one provider call may take, and how often it is tried. Both SDKs default to ten
+# minutes and two retries, which is longer than a serverless function lives and lets a few slow
+# answers hold every worker. One try makes the timeout a real bound: the function's maxDuration
+# in vercel.json (180 s) is this plus room for a cold start and the search.
+PROVIDER_TIMEOUT_SECONDS = 120.0
+PROVIDER_MAX_RETRIES = 0
+
 # The owner's passcode unlocks the server's key for OWNER_PROVIDER. Empty means the passcode
 # path is off: no passcode, including an empty one, unlocks anything.
 OWNER_PASSCODE = os.getenv("OWNER_PASSCODE", "").strip()
