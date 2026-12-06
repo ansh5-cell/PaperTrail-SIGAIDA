@@ -188,6 +188,10 @@ Set these on the deploy:
 | `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` | Only the key for `OWNER_PROVIDER`, and only if you set a passcode. Without a passcode the server needs no key at all. |
 | `OPENAI_MODEL` | Optional. The OpenAI model that answers (default `gpt-6.2-sol`). |
 
+At startup in production the server logs a warning if the passcode is shorter than 16 characters, if
+`OWNER_PROVIDER` has no key, or if a key is set that nothing can use. Don't turn on the SDKs' debug logging
+(`ANTHROPIC_LOG`, `OPENAI_LOG`) there: keys are still removed from the log, but visitors' questions are not.
+
 Nothing limits how often the passcode can be guessed, so put a rate limit on `POST /ask` at the edge (for
 example a Vercel Firewall rule) and use a passcode long enough that guessing is hopeless. Give the server's
 key its own project or workspace with a monthly spend limit. In production the interactive API docs
@@ -216,7 +220,8 @@ history or an access log. Its headers:
 | 400 | Unknown provider, a key that doesn't look like one for that provider, or a credential header sent twice. Nothing was sent to a provider. |
 | 401 | No key and no passcode. |
 | 403 | Wrong passcode (or the passcode is off). |
-| 422 | A problem with the question or a filter. The response names the field; it never repeats what was sent. |
+| 413 | The body is larger than 16 KB. |
+| 422 | A problem with the question or a filter, including a blank question or an unknown field. The response names the field; it never repeats what was sent. |
 | 502 | The provider couldn't answer: it rejected the key, hit a rate limit, was unreachable, or declined. The message is one of a few fixed sentences; the provider's own error text goes to the server log only, with keys removed. |
 | 503 | The passcode was right but the server has no key for `OWNER_PROVIDER`. |
 
@@ -324,5 +329,6 @@ replies. The live steps check provider access and the quality of actual answers.
 - [x] Clean fake abstracts and recover real ones from arXiv
 - [x] Evaluate retrieval quality on a set of test questions
 - [ ] Collect Semantic Scholar data (waiting on an API key)
-- [ ] Test `/ask` against the live Claude API
+- [x] Test `/ask` against the live OpenAI API (2026-12-06, including two hostile abstracts)
+- [ ] Test `/ask` against the live Claude API (the account had no credit on 2026-12-06)
 - [x] Improve search quality with a reranker (Hit@5 65% → 95%)
