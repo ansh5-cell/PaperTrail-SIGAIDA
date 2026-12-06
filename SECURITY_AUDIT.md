@@ -630,16 +630,16 @@ stranger and the passcode (G9) and what stops the server being used to probe pro
 
 What that leaves:
 
-- **`/search` has no per-IP rate limit.** Anyone can call it as fast as they like. Each call costs about a
-  second of CPU (two small models on one vCPU). Vercel's automatic DDoS mitigation is on for every project
+- **`/search` has no per-IP rate limit.** Anyone can call it as fast as they like. Each call costs about
+  three seconds of CPU on the deploy (two small models on one vCPU; measured 2.3 to 3.4 seconds a search). Vercel's automatic DDoS mitigation is on for every project
   and catches floods; it is not a rate limit, and a steady, moderate stream of requests passes straight
   through it.
 - **The cost of that is not money, it is the account.** Hobby includes 4 hours of active CPU, 360 GB-hours
   of memory and 1 million invocations a month. Vercel does not bill past them: it **pauses every deployment
   on the account**, including the owner's two unrelated projects, and they stay paused until the owner
   contacts support or moves to Pro ([Fluid compute pricing](https://vercel.com/docs/functions/usage-and-pricing)).
-  At roughly one CPU-second per search, 4 CPU-hours is on the order of 10,000 to 15,000 searches. One
-  script at a few requests a second gets there in about an hour.
+  At roughly three CPU-seconds per search, 4 CPU-hours is on the order of 4,000 to 6,000 searches. One
+  script at a few requests a second gets there in well under an hour.
 - Rate-limit counters are kept per region, and a request with a key or passcode header still reaches the
   function when the caller is under the limit. Five guesses a minute against a 32-character random
   passcode is no threat; against a short one it is 7,200 guesses a day from each address.
@@ -671,8 +671,9 @@ is billed instead of pausing the account); or add an in-app limiter backed by a 
   and URLs from arXiv and OpenAlex, and vectors derived from them. Nothing in it is secret. The paper URLs
   are still filtered to `http(s)` on the way out (F6).
 - **Headers.** The page is served by the app, so its CSP is still computed from the bytes served.
-  `vercel.json` repeats the four other security headers for every path, so replies that never reach the
-  app (the firewall's 429, a platform error page) carry them too.
+  `vercel.json` repeats the four other security headers for every path the deployment answers. The
+  firewall's own 429 is sent before that and does not carry them (checked on the live deployment); it is
+  a small JSON error with nothing in it to protect.
 - **Previews.** Preview deployments run the same code with the preview environment's variables. Vercel
   puts them behind Vercel Authentication by default. Keep it that way, or give previews no
   `OPENAI_API_KEY` and no `OWNER_PASSCODE`.

@@ -40,13 +40,17 @@ You need the Vercel CLI (`npm i -g vercel`, version 68 or later) and to be signe
    ```
 
    This writes `.vercel/`, which git ignores. Don't connect the GitHub repository in the dashboard:
-   deploys are made from the laptop with the CLI (see "How to deploy").
+   deploys are made from the laptop with the CLI (see "How to deploy"). The CLI also writes a
+   `.env.local` holding a short-lived Vercel token and adds `.env*` to `.gitignore`; the app uses
+   neither, so delete the file and undo that edit (`git checkout .gitignore`).
 
 3. **Set the environment variables** (next section).
 
 4. **Add the firewall rule** (section after that). Do it before the first production deploy.
 
-5. **Deploy a preview, test it, then deploy to production.**
+5. **Deploy.** A project's very first `vercel deploy` goes to production and gets the public address,
+   even without `--prod`. Only later ones are previews. So have the variables and the firewall rule in
+   place before the first deploy, and test it straight away.
 
 ## Environment variables
 
@@ -182,11 +186,14 @@ are the whole process.
 | Maximum duration | 180 s | `vercel.json` | A provider call gives up at 120 s and is tried once (`papertrail/config.py`), search takes a second or two, so 180 s leaves room without letting a stuck request run to Hobby's 300 s ceiling. The page gives up at 170 s and says so. |
 | Memory and CPU | 2 GB, 1 vCPU | Fixed on Hobby | The app peaks near 520 MB on the laptop with both models loaded and 61 searches run. Reranking goes one text at a time on one thread to keep it there: batches of 8 reached 2.1 GB. |
 | Python | 3.12 or later | `pyproject.toml` (`requires-python = ">=3.12"`); Vercel's default is 3.12 | 3.12 is the oldest version the tests cover. The build log says which one was used. |
-| Bundle | about 440 to 460 MB measured locally for Linux, against a 500 MB limit | | 276 MB of packages and 181 MB of models. See below. |
+| Bundle | 361 MB at the first build (2026-12-06), against a 500 MB limit | | 181 MB of that is the two models. See below. |
 
-**The bundle is close to the limit.** The margin is 40 to 60 MB. A package upgrade can use it up, so
-upgrade `pyproject.toml` pins one at a time and read the function size in the build log
-(`VERCEL_ANALYZE_BUILD_OUTPUT=1 vercel deploy` prints it). If a build is refused for size, the options are
+**The bundle has about 140 MB of margin.** Above a "standard size" Vercel does not ship the packages
+inside the function: the build log says `Bundle size (361.39 MB) exceeds the standard size; optimizing
+dependencies`, the uploaded function is 221 MB (the models, the app and `uv`), and the packages are
+installed when an instance starts. Upgrade `pyproject.toml` pins one at a time and read the sizes in the
+build log (`vercel inspect <deployment> --logs`; add `--build-env VERCEL_ANALYZE_BUILD_OUTPUT=1` to the
+deploy for the per-folder list). If a build is refused for size, the options are
 to drop a package, or to opt in to Vercel's larger functions (beta, up to 5 GB:
 `VERCEL_SUPPORT_LARGE_FUNCTIONS=1` as a project environment variable).
 
@@ -199,7 +206,7 @@ Hobby is free and has hard stops instead of bills.
 
 | Limit (Hobby, per month) | Roughly what it means here |
 |---|---|
-| 4 hours of active CPU | At about a CPU-second per search, 10,000 to 15,000 searches. `/ask` adds a search plus a little CPU while it waits for the provider. |
+| 4 hours of active CPU | A search takes 2.3 to 3.4 seconds on the deploy, nearly all of it CPU, so about 4,000 to 6,000 searches. `/ask` adds a search plus a little CPU while it waits for the provider. |
 | 360 GB-hours of provisioned memory | 180 hours of an instance being alive at 2 GB. A slow `/ask` holds an instance for up to 3 minutes. |
 | 1 million function invocations | Every request counts, the page and `/topics` included. |
 | 100 GB of data transfer | Not a concern at this size. |
@@ -219,8 +226,9 @@ Nothing in the app or the firewall stops `/search` from being called in a loop, 
 
 Other things that behave differently from the laptop:
 
-- **Cold starts.** A new instance imports the app and loads two 90 MB models before it answers. The first
-  search after a quiet spell is slower than the rest. Measure it after the first deploy.
+- **Cold starts.** A new instance installs its packages, imports the app and loads two 90 MB models
+  before it answers. The first search on a fresh deployment took 4.9 seconds, against 2.3 to 3.4 once
+  warm (0.5 on the laptop).
 - **Logs.** Request logs are in the Vercel dashboard and are kept for a short time on Hobby. The app logs
   no keys and no passcode.
 - **Hobby is for personal, non-commercial use.**
