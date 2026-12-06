@@ -33,7 +33,7 @@ a live service is marked *unconfirmed*.
 | F12 | Low | No security headers: no CSP, `nosniff`, framing or referrer policy | n/a (hardening) | Fixed `6fb8089` |
 | F13 | Low | `source`, `section` and `min_citations` are unbounded | High, low impact | Fixed `222579b` |
 | F14 | Low | Topic terms reach arXiv and OpenAlex query syntax with only double quotes removed | Very low (operator input) | Fixed `3801332` |
-| F15 | Low | `/health`, `/topics`, `/docs`, `/redoc` and `/openapi.json` are public | Certain, low impact | `/docs` off in production `d79014c`; rest of D3 open |
+| F15 | Low | `/health`, `/topics`, `/docs`, `/redoc` and `/openapi.json` are public | Certain, low impact | `/docs` off in production `d79014c`; `/health` says only `ok` in production `6d01c7b`; `/topics` kept as it is, by decision |
 | F16 | Low | Untrusted PDFs are parsed by PyMuPDF (native code) in a process that holds the API keys | Low | Reduced by F8–F10; **decision needed** (D5) |
 | F17 | Info | `chromadb==1.5.9` has four open advisories, all in its HTTP server, which this app does not run | Not exploitable as used | No action possible; see D6 |
 | F18 | Info | PyMuPDF is AGPL-3.0 (licence, not security) | n/a | **Decision needed** (D6) |
@@ -445,10 +445,10 @@ provider calls (results below).
 | G6 | Low | The log redactor broke uvicorn's access-log line whenever a URL held something key-shaped | Fixed `e4d878c` |
 | G7 | Low | The local-development fallback did not check where a browser request came from | Hardened `9f6a3d5` (was not exploitable) |
 | G8 | Low | A short passcode, or an `OWNER_PROVIDER` with no key, failed silently | Fixed `06b1b73`: logged at startup |
-| G9 | Medium | Nothing limits passcode guesses | **Open: needs an edge rate limit** (D7) |
-| G10 | Medium | The production switch is opt-in: a non-Vercel deploy that forgets it, has no passcode and sits behind a same-host proxy can be made to use the fallback | **Decision needed** (D8) |
-| G11 | Low | Any caller can make the server run a search and send a sign-in attempt with a junk key to a provider | **Open: needs an edge rate limit** (D7) |
-| G12 | Low | Provider calls use the SDK default timeout of 10 minutes, so a few slow answers can occupy the worker threads | **Decision needed** (D9) |
+| G9 | Medium | Nothing limits passcode guesses | Decided (D7): a Vercel Firewall rule, 5 per minute per IP on `POST /ask`. It exists only once it is published on the project: see `DEPLOY.md` |
+| G10 | Medium | The production switch is opt-in: a non-Vercel deploy that forgets it, has no passcode and sits behind a same-host proxy can be made to use the fallback | Fixed `8817357` (D8): the fallback needs `PAPERTRAIL_ENV=local` |
+| G11 | Low | Any caller can make the server run a search and send a sign-in attempt with a junk key to a provider | Limited to 5 per minute per IP through `/ask` by the D7 rule. **`/search` itself has no per-IP limit on the Hobby plan: accepted risk**, see "Deploying to Vercel" |
+| G12 | Low | Provider calls use the SDK default timeout of 10 minutes, so a few slow answers can occupy the worker threads | Fixed `c6664a2` (D9): 120 seconds, no retries |
 | G13 | Info | With SDK debug logging on, the full prompt (the visitor's question) is logged | Documented: don't enable it in production |
 | G14 | Info | `pip-audit`: `openai 3.65.0` and its dependencies are clean; `chromadb` is unchanged from F17 | Pass |
 | G15 | Info | Passes: timing-safe comparison, empty passcode, header confusion, cross-provider keys, CSRF, CORS, prompt-injection parity, page storage, caching, concurrency | Pass |
@@ -600,3 +600,102 @@ provider, but not yet by a live call.
 
 This supersedes the no-go above for `/ask`. The open question recorded under "Not verified here", whether
 the app fits on Vercel at all, is unchanged and still has to be answered before any deploy.
+
+## Deploying to Vercel
+
+Added 2026-12-06 on branch `deploy/vercel`. This closes the question left under "Not verified here"
+(whether the app fits on Vercel at all) and records what the owner decided for D2, D7, D8, D9 and D12.
+`DEPLOY.md` is the operator's guide; `docs/deploy-proposal.md` has the measurements behind the design.
+
+### What was decided and done
+
+| Decision | Outcome |
+|---|---|
+| D8, local fallback | Implemented `8817357`. Only `PAPERTRAIL_ENV=local` (or `dev`, `development`) turns the fallback on. Unset, empty or misspelt is production. G10 is closed. |
+| D9, provider timeout | Implemented `c6664a2`. 120 seconds and no retries, set on the SDK clients. The Claude request body is unchanged (`tests/claude_request_golden.json`). The function's limit is 180 seconds. |
+| D12, `/health` | Implemented `6d01c7b`. In production it returns `{"status": "ok"}` or a 503 `Not ready.` and nothing else. |
+| D12, `/topics` | Kept as it is: the page needs it. It still shows collection names and chunk counts. |
+| D12, the empty leftover collection | `papers_nonexistent_thing` is not exported, so the deploy does not list it. It is still in the laptop's `data/chroma`. |
+| D4, keys on the server | `OPENAI_API_KEY` only, with `OWNER_PROVIDER=openai`. No Anthropic key and no collector keys. |
+| D5, full-text builds | Laptop only. The deploy cannot build an index at all: it has no Chroma, no PDF parser and a read-only filesystem. |
+| D6, PyMuPDF and chromadb | Neither is installed on the deploy (`pyproject.toml` lists what is). F17 and F18 therefore do not apply to the deployed service. |
+| D2 and D7, rate limiting | **One rule, on `POST /ask`: 5 requests per minute per IP.** See below. |
+
+### Rate limiting on the Hobby plan
+
+Vercel's Hobby plan allows **one** WAF rate-limit rule per project, inside a total of three custom rules
+([WAF rate limiting, Limits](https://vercel.com/docs/vercel-firewall/vercel-waf/rate-limiting)). The audit
+asked for two. The owner chose to spend the one rule on `POST /ask`, because that is what stands between a
+stranger and the passcode (G9) and what stops the server being used to probe providers with junk keys (G11).
+
+What that leaves:
+
+- **`/search` has no per-IP rate limit.** Anyone can call it as fast as they like. Each call costs about a
+  second of CPU (two small models on one vCPU). Vercel's automatic DDoS mitigation is on for every project
+  and catches floods; it is not a rate limit, and a steady, moderate stream of requests passes straight
+  through it.
+- **The cost of that is not money, it is the account.** Hobby includes 4 hours of active CPU, 360 GB-hours
+  of memory and 1 million invocations a month. Vercel does not bill past them: it **pauses every deployment
+  on the account**, including the owner's two unrelated projects, and they stay paused until the owner
+  contacts support or moves to Pro ([Fluid compute pricing](https://vercel.com/docs/functions/usage-and-pricing)).
+  At roughly one CPU-second per search, 4 CPU-hours is on the order of 10,000 to 15,000 searches. One
+  script at a few requests a second gets there in about an hour.
+- Rate-limit counters are kept per region, and a request with a key or passcode header still reaches the
+  function when the caller is under the limit. Five guesses a minute against a 32-character random
+  passcode is no threat; against a short one it is 7,200 guesses a day from each address.
+- A rule only protects once it is published on the project. Until then G9 and G11 are open.
+
+If `/search` is abused, the options in order of effort: turn on Attack Mode for the duration (dashboard,
+free); move the one rule to cover `/search` as well at a shared limit; turn on Bot Protection in challenge
+mode (free, but it also blocks `curl` and other non-browser callers); upgrade to Pro (40 rules, and usage
+is billed instead of pausing the account); or add an in-app limiter backed by a key-value store.
+
+### What the deploy changes about the attack surface
+
+- **A second search implementation.** The deploy searches with onnxruntime and a numpy dot product
+  (`papertrail/serving/`), not torch and Chroma. The filters are evaluated by `serving/index.py`. A filter
+  it does not know is an error, never a silent "no match", and the only values that reach it are the ones
+  the API has already bounded. `tests/test_serving.py` runs 19 filter combinations against a real Chroma
+  database and the exported index and requires the same answers.
+- **Topic names never become file paths.** A collection is opened only if its name is in the exported
+  manifest, so `?topic=../../x` is a 422 from the API and `None` from the index, tested both ways.
+- **Model files are pinned.** The build downloads two ONNX files from Hugging Face at fixed commits and
+  refuses any file whose SHA-256 or size differs (`papertrail/serving/fetch_models.py`). ONNX files are
+  data for onnxruntime, a native library, so this is the same kind of trust as F16, with the difference
+  that the files are fixed and checked. A compromise of Hugging Face cannot swap them; a build while
+  Hugging Face is down fails and the previous deployment keeps serving.
+- **What is uploaded.** `.vercelignore` leaves out everything at the top level except `papertrail/`,
+  `serving/`, `pyproject.toml` and `vercel.json`, so `.env`, `data/` and anything added later stay on the
+  laptop unless named. `tests/test_deploy_config.py` checks the list.
+- **The index is public data in a public repository.** `serving/index/` holds titles, abstracts, authors
+  and URLs from arXiv and OpenAlex, and vectors derived from them. Nothing in it is secret. The paper URLs
+  are still filtered to `http(s)` on the way out (F6).
+- **Headers.** The page is served by the app, so its CSP is still computed from the bytes served.
+  `vercel.json` repeats the four other security headers for every path, so replies that never reach the
+  app (the firewall's 429, a platform error page) carry them too.
+- **Previews.** Preview deployments run the same code with the preview environment's variables. Vercel
+  puts them behind Vercel Authentication by default. Keep it that way, or give previews no
+  `OPENAI_API_KEY` and no `OWNER_PASSCODE`.
+
+### Residual risk after the deploy work
+
+- `/search` can be used to exhaust the Hobby allowance and pause the account (above). Accepted by the
+  owner; watch the Usage page.
+- The passcode is as strong as its length. Use `secrets.token_urlsafe(32)`.
+- `OPENAI_API_KEY` should belong to an OpenAI project with a monthly budget (D10). Nothing on Vercel caps
+  what a correct passcode can spend, beyond 5 requests a minute per IP.
+- The Claude path is still unverified against the live API (see "Live checks"). Visitors can use it with
+  their own key; the server has no Anthropic key.
+- F5 (prompt injection through paper text) is unchanged.
+
+### Go / no-go
+
+**Go for a preview deploy** once the owner approves creating the project. **Go for production** when all
+of these hold, each checked on the running deployment and not assumed:
+
+1. `POST /ask` with no credentials answers 401, and with a wrong passcode 403.
+2. The firewall rule is published and a sixth `POST /ask` within a minute from one address is refused.
+3. `GET /health` returns exactly `{"status": "ok"}`, and `/docs` is a 404.
+4. The page loads with no CSP violation in the browser console.
+5. `OWNER_PASSCODE` is long and random and `OPENAI_API_KEY` has a budget.
+

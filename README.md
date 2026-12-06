@@ -194,10 +194,45 @@ At startup in production the server logs a warning if the passcode is shorter th
 `OWNER_PROVIDER` has no key, or if a key is set that nothing can use. Don't turn on the SDKs' debug logging
 (`ANTHROPIC_LOG`, `OPENAI_LOG`) there: keys are still removed from the log, but visitors' questions are not.
 
-Nothing limits how often the passcode can be guessed, so put a rate limit on `POST /ask` at the edge (for
-example a Vercel Firewall rule) and use a passcode long enough that guessing is hopeless. Give the server's
-key its own project or workspace with a monthly spend limit. In production the interactive API docs
-(`/docs`, `/redoc`, `/openapi.json`) are off. `SECURITY_AUDIT.md` has the full list.
+Nothing in the app limits how often the passcode can be guessed, so put a rate limit on `POST /ask` at the
+edge and use a passcode long enough that guessing is hopeless. Give the server's key its own project or
+workspace with a monthly spend limit. In production the interactive API docs (`/docs`, `/redoc`,
+`/openapi.json`) are off and `/health` says only `ok`. `SECURITY_AUDIT.md` has the full list.
+
+[`DEPLOY.md`](DEPLOY.md) is the step-by-step guide for Vercel: first-time setup, the firewall rule, how to
+refresh the data, and the limits to watch.
+
+### How the deploy searches
+
+torch, sentence-transformers and Chroma come to about 2 GB installed on Linux, and a Vercel function may
+hold 500 MB. So the deploy runs the same search another way (`papertrail/serving/`):
+
+| | On your machine | On the deploy |
+|---|---|---|
+| Models | all-MiniLM-L6-v2 and ms-marco-MiniLM-L-6-v2 on torch | The same two models as ONNX files, on onnxruntime |
+| Index | Chroma database in `data/chroma` | `serving/index/`: a matrix of vectors and a JSON file per collection, exported from Chroma and committed |
+| Candidates | Chroma's nearest-neighbour search | A dot product against every vector |
+| Filters, reranking, dedupe, response | `papertrail/search.py` | The same code |
+
+The query vectors match to seven decimal places, and the eval gives the same top five for every question
+and the same scores both ways. `tests/test_serving_parity.py` runs the eval questions and every filter
+through both. One difference is real: Chroma's nearest-neighbour search is approximate and now and then
+(up to about 3 searches in 100, and not the same ones each run) leaves out a neighbour that an exact search
+finds. The deploy's search is exact, so on those searches it can return a closer paper than the laptop
+does. The test tells the two cases apart and fails on anything else.
+
+Only abstracts are exported, so a collection built with `--full-text` is searched by abstract on the
+deploy. Reranking runs one text at a time on one thread there, which keeps the function near 500 MB of
+its 2 GB.
+
+To run the deploy's search on your machine:
+
+```bash
+python -m papertrail.serving.fetch_models   # the two ONNX files, 181 MB, checked by SHA-256
+python -m papertrail.serving.export         # serving/index/ from data/chroma
+PAPERTRAIL_BACKEND=onnx uvicorn papertrail.api:app
+PAPERTRAIL_BACKEND=onnx python -m papertrail.evaluate
+```
 
 ## API
 
@@ -270,6 +305,7 @@ papertrail/
   providers/       one module per answer provider: anthropic.py (Claude), openai.py, base.py (shared)
   access.py        who may use /ask: visitor key, owner passcode, or local development
   logsafe.py       removes keys from every log line, including the SDKs' debug output
+  serving/         the deploy's search: ONNX models and an exported index, no torch or Chroma
   api.py           FastAPI app (/, /topics, /search, /ask, /health)
   pipeline.py      run everything in one command
   evaluate.py      measure search quality on test questions
@@ -277,6 +313,10 @@ papertrail/
 eval/             test questions and the latest results report
 tests/             pytest suite (run with: pytest)
 data/              collected papers and the vector DB (generated, not committed)
+serving/index/     the index the deploy serves, exported from the vector DB (committed)
+serving/models/    the ONNX models (fetched, not committed)
+pyproject.toml, vercel.json, .vercelignore   what Vercel installs, runs and uploads
+DEPLOY.md          how to deploy to Vercel
 ```
 
 ## Tests
@@ -288,6 +328,11 @@ pytest
 The tests use fakes for the external APIs, Claude and OpenAI, so they run offline without any keys, and they
 ignore whatever is in your `.env`. The tests that run the page's script need Node; without it they are
 skipped.
+
+`tests/test_serving_parity.py` compares the deploy's search with the local one using the real models. It
+needs the ONNX files (`python -m papertrail.serving.fetch_models`), the torch models in the Hugging Face
+cache, and a local index that matches `serving/index/`; without them those tests are skipped. Run them
+before a deploy.
 
 To add another answer provider (Gemini, say), write one module in `papertrail/providers/` with the same
 five names as the existing two and list it in `papertrail/providers/__init__.py`.
