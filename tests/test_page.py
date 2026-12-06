@@ -292,3 +292,30 @@ def test_every_citation_the_server_counts_is_linked_by_the_page(play):
     assert links == [("1", "1", "1"), ("3", "3", "3"), ("2", "2", "2"), ("2", "2", "2"), ("1", "1", "1")]
     assert "paper-02" not in html and "paper-9" not in html and "paper-0" not in html
     assert "[ 1 ]" in html and "9" in html  # what isn't a citation stays as written
+
+
+def test_a_key_typed_but_not_yet_saved_is_used_when_asking(play):
+    """Pasting a key and pressing Ask, without "Use this key" first, sent the question with no key."""
+    result = play(
+        ["click", "toggleKey"],
+        ["type", "apiKey", KEY],
+        ["type", "q", "what helps?"],
+        ["reply", 200, {"answer": "It helps [1].", "papers": PAPERS, "cited": [1], "provider": "anthropic"}],
+        ["submit", "ask"],
+    )
+    (ask,) = asks(result)
+    assert ask["headers"]["X-Api-Key"] == KEY
+    assert result["shown"]["apiKey"]["value"] == "" and result["session"]["papertrail.key"] == KEY
+
+
+def test_a_passcode_typed_but_not_yet_saved_is_used_when_asking(play):
+    result = play(["type", "passcode", PASSCODE], ["type", "q", "x"], ["submit", "ask"])
+    (ask,) = asks(result)
+    assert ask["headers"]["X-Owner-Passcode"] == PASSCODE and "X-Api-Key" not in ask["headers"]
+    assert result["shown"]["passcode"]["value"] == ""
+
+
+def test_searching_does_not_touch_a_half_typed_key(play):
+    result = play(["type", "apiKey", KEY], ["type", "q", "x"], ["submit", "search"])
+    assert result["session"] == {} and result["shown"]["apiKey"]["value"] == KEY
+    assert all(request["headers"] == {} for request in result["requests"])
