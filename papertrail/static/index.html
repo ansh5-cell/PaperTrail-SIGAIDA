@@ -447,6 +447,15 @@
   }
 
   /* Status & Errors */
+  .slow-note {
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+    border: 1px dashed currentColor;
+    font-size: 14px;
+    opacity: 0.75;
+  }
+
   .error-banner {
     margin-top: 20px;
     padding: 12px 16px;
@@ -1122,6 +1131,26 @@
       <div class="answer-card" id="answerCard">${linked}</div>`;
   }
 
+  // How long the page waits. The server gives a provider 120 seconds and is itself stopped at
+  // 180, so nothing useful arrives after that. A search takes a second or two, a little more
+  // on the first request after a quiet spell.
+  const ASK_TIMEOUT_MS = 170000;
+  const SEARCH_TIMEOUT_MS = 60000;
+  const SLOW_NOTE_MS = 8000;
+  const SLOW_ASK = "Still working. A long answer can take a minute or two.";
+  const SLOW_SEARCH = "Still working. The first search after a quiet spell takes a little longer.";
+  const TOO_SLOW_ASK = "The answer took too long, so the page stopped waiting. Try again, or ask a narrower question.";
+  const TOO_SLOW_SEARCH = "The search took too long, so the page stopped waiting. Try again.";
+  // Replies that come from the hosting platform and not from the app have no sentence of their own
+  const STATUS_MESSAGES = {
+    413: "The request is too large. A question is at most 500 characters.",
+    429: "Too many requests from this address. Wait a minute and try again.",
+    500: "Something went wrong on the server. Try again.",
+    502: "The server couldn't complete the request. Try again in a minute.",
+    503: "The service isn't available right now. Try again in a minute.",
+    504: "The answer took too long and the server gave up. Try again, or ask a narrower question.",
+  };
+
   // The question and filters, under the names both endpoints use
   function buildQuery(q) {
     const params = { q, k: 5 };
@@ -1159,26 +1188,41 @@
     results.innerHTML = renderSkeleton(mode);
 
     let needsKey = false;
+    // Give up waiting at some point, and say so. Without this a request that never comes back
+    // leaves the page on its loading cards with every button disabled.
+    const patience = new AbortController();
+    const giveUp = setTimeout(() => patience.abort(), mode === "ask" ? ASK_TIMEOUT_MS : SEARCH_TIMEOUT_MS);
+    const stillWorking = setTimeout(() => {
+      statusEl.innerHTML = `<div class="slow-note" role="status">${mode === "ask" ? SLOW_ASK : SLOW_SEARCH}</div>`;
+    }, SLOW_NOTE_MS);
     try {
       const query = buildQuery(q);
       // Asking is a POST: the question goes in the body and the key in a header, so neither is in
       // the address, the history or an access log. The path is fixed and relative: this site only.
       const response = mode === "ask"
-        ? await fetch("/ask", { method: "POST", headers: askHeaders(), body: JSON.stringify(query), credentials: "omit", cache: "no-store", redirect: "error" })
-        : await fetch("/search?" + new URLSearchParams(query));
+        ? await fetch("/ask", { method: "POST", headers: askHeaders(), body: JSON.stringify(query), credentials: "omit", cache: "no-store", redirect: "error", signal: patience.signal })
+        : await fetch("/search?" + new URLSearchParams(query), { signal: patience.signal });
       const data = await response.json().catch(() => ({}));
       if (!response.ok) {
         needsKey = mode === "ask" && [400, 401, 403].includes(response.status);
         const detail = Array.isArray(data.detail) ? data.detail[0]?.msg : data.detail;
-        throw new Error(typeof detail === "string" && detail ? detail : `Error ${response.status}`);
+        // The app's own errors carry a sentence. The hosting platform's (a rate limit, a timeout) don't.
+        throw new Error(typeof detail === "string" && detail ? detail : STATUS_MESSAGES[response.status] || `Error ${response.status}`);
       }
+      if (!Array.isArray(data.papers)) throw new Error("The server sent a reply this page couldn't read. Try again.");
+      statusEl.innerHTML = "";
       results.innerHTML = (data.answer ? renderAnswer(data.answer, data.papers.length, data.provider) : "") + renderPapers(data.papers, data.cited);
     } catch (error) {
+      let message = error.message;
+      if (patience.signal.aborted) message = mode === "ask" ? TOO_SLOW_ASK : TOO_SLOW_SEARCH;
+      else if (error instanceof TypeError) message = "Couldn't reach the server. Check your connection and try again.";
       results.innerHTML = "";
-      statusEl.innerHTML = `<div class="error-banner">${escapeHtml(error.message)}</div>`;
+      statusEl.innerHTML = `<div class="error-banner" role="alert">${escapeHtml(message)}</div>`;
       // A missing, malformed or refused credential: open the drawer where it can be fixed
       if (needsKey) keyDrawer.classList.remove("hidden");
     } finally {
+      clearTimeout(giveUp);
+      clearTimeout(stillWorking);
       form.querySelectorAll("button").forEach(b => b.disabled = false);
     }
   });

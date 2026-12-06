@@ -249,8 +249,13 @@ def test_with_storage_switched_off_the_key_still_works_for_this_page_load(play):
         (502, {"detail": "OpenAI rejected this API key."}, "OpenAI rejected this API key.", False),
         (422, {"detail": [{"type": "string_too_long", "loc": ["body", "q"], "msg": "String should have at most 500 characters"}]}, "String should have at most 500 characters", False),
         (500, {"detail": "<img src=x onerror=alert(1)>"}, "&lt;img src=x onerror=alert(1)&gt;", False),
-        (503, "not json", "Error 503", False),
-        (500, {"detail": {"nested": "object"}}, "Error 500", False),
+        # Replies from the hosting platform, which carry no sentence of the app's own
+        (503, "not json", "The service isn&#39;t available right now.", False),
+        (429, "not json", "Too many requests from this address. Wait a minute and try again.", False),
+        (504, "not json", "The answer took too long and the server gave up.", False),
+        (500, {"detail": {"nested": "object"}}, "Something went wrong on the server.", False),
+        (418, "not json", "Error 418", False),
+        (200, {"unexpected": "shape"}, "couldn&#39;t read", False),
     ],
 )
 def test_error_states_render_as_text(play, status, body, shown, opens_drawer):
@@ -319,3 +324,66 @@ def test_searching_does_not_touch_a_half_typed_key(play):
     result = play(["type", "apiKey", KEY], ["type", "q", "x"], ["submit", "search"])
     assert result["session"] == {} and result["shown"]["apiKey"]["value"] == KEY
     assert all(request["headers"] == {} for request in result["requests"])
+
+
+# --- Slow and failed requests --------------------------------------------------------------------
+
+
+@pytest.mark.parametrize(("mode", "note"), [("ask", "A long answer can take a minute or two."), ("search", "The first search after a quiet spell")])
+def test_a_slow_request_says_it_is_still_working_and_then_shows_the_result(play, mode, note):
+    result = play(
+        ["type", "q", "x"],
+        ["reply", "hang"],
+        ["start", mode],
+        ["advance", 7000],
+        ["snapshot"],
+        ["advance", 2000],
+        ["snapshot"],
+    )
+    early, later = result["snapshots"]
+    assert early["status"] == "" and "skeleton" in early["results"]
+    assert note in later["status"] and "error-banner" not in later["status"]
+    assert "skeleton" in later["results"]  # still loading
+
+
+@pytest.mark.parametrize(
+    ("mode", "limit", "message"),
+    [("ask", 170_000, "The answer took too long, so the page stopped waiting."), ("search", 60_000, "The search took too long, so the page stopped waiting.")],
+)
+def test_a_request_that_never_comes_back_is_given_up_on(play, mode, limit, message):
+    result = play(["type", "q", "x"], ["reply", "hang"], ["start", mode], ["advance", limit - 1000], ["snapshot"], ["advance", 2000], ["snapshot"])
+    assert "error-banner" not in result["snapshots"][0]["status"]  # not yet
+    assert message in result["snapshots"][1]["status"] and "aborted" not in result["snapshots"][1]["status"]
+    assert result["snapshots"][1]["results"] == ""  # the loading cards are gone
+    assert result["timersLeft"] == 0
+
+
+def test_a_request_that_cannot_reach_the_server_says_so(play):
+    result = play(["type", "q", "x"], ["reply", "network"], ["submit", "ask"])
+    banner = result["shown"]["status"]["html"]
+    assert "Couldn&#39;t reach the server." in banner and "Failed to fetch" not in banner
+    assert result["shown"]["results"]["html"] == ""
+    assert result["timersLeft"] == 0
+
+
+def test_a_quick_answer_leaves_no_note_and_no_timer_behind(play):
+    result = play(
+        ["type", "q", "x"],
+        ["reply", 200, {"answer": "Fine [1].", "papers": PAPERS, "cited": [1], "provider": "openai"}],
+        ["submit", "ask"],
+        ["advance", 300_000],
+    )
+    assert result["shown"]["status"]["html"] == "" and "Fine" in result["shown"]["results"]["html"]
+    assert result["timersLeft"] == 0
+
+
+def test_the_page_waits_less_long_than_the_server_is_allowed_to_run():
+    """vercel.json stops the function at maxDuration; the page must give up first, with its own message."""
+    import json as json_module
+
+    from papertrail import config
+
+    script = page_script()
+    ask_timeout = int(re.search(r"const ASK_TIMEOUT_MS = (\d+);", script).group(1)) / 1000
+    max_duration = json_module.loads((config.ROOT / "vercel.json").read_text())["functions"]["papertrail/api.py"]["maxDuration"]
+    assert config.PROVIDER_TIMEOUT_SECONDS < ask_timeout < max_duration <= 300

@@ -5,6 +5,10 @@
 //
 // Steps: ["type", id, text] ["click", id] ["change", id, value] ["key", id, key]
 //        ["submit", mode] ["reply", status, body] ["storage", "throws"] ["reload"]
+//        ["reply", "network"] the request fails; ["reply", "hang"] it never comes back
+//        ["start", mode] submit without waiting for it; ["advance", ms] let that much time pass
+//
+// Time is a stand-in too: setTimeout only fires when a scenario advances the clock.
 const fs = require("fs");
 const vm = require("vm");
 
@@ -29,8 +33,21 @@ const storageWrites = [];
 const sessionStorage = makeStorage(storageWrites, "session");
 const localStorage = makeStorage(storageWrites, "local");
 const requests = [];
+const snapshots = [];
 let nextReply = { status: 200, body: { answer: "", papers: [], cited: [] } };
 let elements;
+let now = 0;
+let timers = [];
+let pending = [];
+const fakeSetTimeout = (fn, ms = 0) => { const timer = { fn, at: now + ms }; timers.push(timer); return timer; };
+const fakeClearTimeout = timer => { timers = timers.filter(t => t !== timer); };
+async function advance(ms) {
+  now += ms;
+  const due = timers.filter(t => t.at <= now).sort((a, b) => a.at - b.at);
+  timers = timers.filter(t => t.at > now);
+  for (const timer of due) timer.fn();
+  for (let i = 0; i < 10; i++) await Promise.resolve();  // let what the timers started settle
+}
 
 function makeElement(id) {
   const classes = new Set(id === "keyDrawer" ? ["hidden"] : []);
@@ -68,9 +85,13 @@ function load() {
     requests.push({ url: String(url), method: options.method || "GET", headers: options.headers || {}, body: options.body ?? null, credentials: options.credentials ?? null });
     if (String(url).startsWith("/topics")) return { ok: true, status: 200, json: async () => ({ topics: [] }) };
     const reply = nextReply;
+    if (reply.status === "network") throw new TypeError("Failed to fetch");
+    if (reply.status === "hang") {
+      return new Promise((_, reject) => options.signal.addEventListener("abort", () => reject(Object.assign(new Error("The operation was aborted."), { name: "AbortError" }))));
+    }
     return { ok: reply.status >= 200 && reply.status < 300, status: reply.status, json: async () => { if (reply.body === "not json") throw new Error("bad json"); return reply.body; } };
   };
-  const context = { document, sessionStorage, localStorage, fetch, URLSearchParams, navigator: { clipboard: { writeText() {} } }, setTimeout, console };
+  const context = { document, sessionStorage, localStorage, fetch, URLSearchParams, navigator: { clipboard: { writeText() {} } }, setTimeout: fakeSetTimeout, clearTimeout: fakeClearTimeout, AbortController, TypeError, console };
   context.window = context;
   vm.runInNewContext(script, context);
 }
@@ -85,14 +106,20 @@ function load() {
     else if (action === "key") await el.fire("keydown", { key: b });
     else if (action === "reply") nextReply = { status: a, body: b };
     else if (action === "submit") await elements.form.fire("submit", { submitter: { dataset: { mode: a } } });
+    else if (action === "start") pending.push(elements.form.fire("submit", { submitter: { dataset: { mode: a } } }));
+    else if (action === "advance") await advance(a);
+    else if (action === "snapshot") snapshots.push({ status: elements.status.innerHTML, results: elements.results.innerHTML });
     else if (action === "storage") { sessionStorage.breakIt(); localStorage.breakIt(); }
     else if (action === "reload") load();
     else throw new Error("unknown step " + action);
   }
+  const timersLeft = timers.length;
+  if (pending.length) await advance(1e9);  // a request left hanging is given up on, so the scenario can end
+  await Promise.all(pending);
   const shown = Object.fromEntries(Object.entries(elements).map(([id, el]) => [id, {
     value: el.value, text: el.textContent, html: el.innerHTML, hidden: el.hidden, drawerClosed: el.classList.contains("hidden"),
   }]));
   let session = {};
   try { session = sessionStorage.dump(); } catch (_) {}
-  console.log(JSON.stringify({ requests, session, local: localStorage.dump(), storageWrites, shown }));
+  console.log(JSON.stringify({ requests, snapshots, timersLeft, session, local: localStorage.dump(), storageWrites, shown }));
 })().catch(error => { console.error(error); process.exit(1); });
