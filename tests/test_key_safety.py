@@ -10,7 +10,7 @@ from papertrail import access, api, config
 from papertrail import answer as answer_module
 from papertrail.collectors.common import without_secrets
 from papertrail.providers import PROVIDERS
-from tests.fakes import CLAUDE_KEY, MODULES, OPENAI_KEY, PAPER, VISITOR_KEYS, install, install_both
+from tests.fakes import CLAUDE_KEY, MODULES, OPENAI_KEY, PAPER, VISITOR_KEYS, claude_reply, install, install_both, openai_reply
 
 ASK = {"q": "What did the authors compare?"}
 PROVIDER_NAMES = ["anthropic", "openai"]
@@ -259,3 +259,60 @@ def test_without_secrets_blanks_keys_in_every_shape(monkeypatch):
     assert "Incorrect API key provided: sk-***" in cleaned and "q=1" in cleaned
     # Ordinary text that merely contains "sk-" inside a word is left alone
     assert without_secrets("the task-oriented risk-aware desk-top model") == "the task-oriented risk-aware desk-top model"
+
+
+# --- Concurrency -----------------------------------------------------------------------------------
+
+
+def test_concurrent_visitors_are_each_answered_with_their_own_key(monkeypatch):
+    """Many requests at once, each with a different key, the passcode, or nothing.
+
+    Every fake provider reply is stamped with the key that made it, so an answer made with
+    someone else's key would show up as the wrong stamp.
+    """
+    import hashlib
+    import json
+    import random
+    import time
+    from concurrent.futures import ThreadPoolExecutor
+
+    from fastapi.testclient import TestClient
+
+    owner_key = "sk-proj-OWNERSownOPENAIkey0123456789abcdefghijklmnop"
+    monkeypatch.setattr(config, "OPENAI_API_KEY", owner_key)
+    monkeypatch.setattr(config, "OWNER_PASSCODE", "the-passcode")
+
+    def stamp(key: str) -> str:
+        return hashlib.sha256(key.encode()).hexdigest()[:16]
+
+    fakes = {}
+    for provider in PROVIDER_NAMES:
+        fake = install(monkeypatch, provider, server_key=owner_key)
+        make_reply = claude_reply if provider == "anthropic" else openai_reply
+
+        def respond(request, make_reply=make_reply):
+            time.sleep(random.uniform(0, 0.02))  # let requests overlap
+            key = request.headers["authorization"].removeprefix("Bearer ")
+            return httpx2.Response(200, json=make_reply(f"stamp:{stamp(key)} [1]", json.loads(request.content)))
+
+        fake.respond = respond
+        fakes[provider] = fake
+
+    def one_request(number: int) -> bool:
+        kind = ["anthropic", "openai", "passcode", "nothing"][number % 4]
+        client = TestClient(api.app, base_url="https://papertrail.example", client=("203.0.113.9", 40000 + number))
+        if kind == "nothing":
+            return client.post("/ask", json=ASK).status_code == 401
+        if kind == "passcode":
+            key, headers, provider = owner_key, {"X-Owner-Passcode": "the-passcode"}, "openai"
+        else:
+            key = VISITOR_KEYS[kind][:-8] + f"{number:08d}"
+            headers, provider = {"X-Provider": kind, "X-Api-Key": key}, kind
+        response = client.post("/ask", json=ASK, headers=headers)
+        body = response.json()
+        return response.status_code == 200 and body["answer"] == f"stamp:{stamp(key)} [1]" and body["provider"] == provider
+
+    with ThreadPoolExecutor(max_workers=24) as pool:
+        results = list(pool.map(one_request, range(120)))
+
+    assert all(results), f"{results.count(False)} of {len(results)} requests got the wrong answer"
