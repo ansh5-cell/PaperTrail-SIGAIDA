@@ -19,7 +19,7 @@ a live service is marked *unconfirmed*.
 
 | ID | Severity | Finding | Likelihood (public) | Status |
 |---|---|---|---|---|
-| F1 | **High** | `/ask` spends the owner's Anthropic key for any anonymous caller: no auth, rate limit, or cache | Near certain once the URL is found | **Decision needed** (D1, D2) |
+| F1 | **High** | `/ask` spends the owner's Anthropic key for any anonymous caller: no auth, rate limit, or cache | Near certain once the URL is found | Fixed `d79014c` (D1); rate limit still to configure (D2) |
 | F2 | High | `q` has no length limit and `/ask` accepts `k=20`, so one call can carry an 87,000-character prompt | High | Fixed `222579b` |
 | F3 | Medium | `/ask` calls Claude even when the search returned no papers | High | Fixed `d879fe8` |
 | F4 | Medium | `topic` is an unbounded free string; a value that slugs to nothing (`???`) silently searches the default collection | High | Fixed `d6e66bd` |
@@ -33,11 +33,11 @@ a live service is marked *unconfirmed*.
 | F12 | Low | No security headers: no CSP, `nosniff`, framing or referrer policy | n/a (hardening) | Fixed `6fb8089` |
 | F13 | Low | `source`, `section` and `min_citations` are unbounded | High, low impact | Fixed `222579b` |
 | F14 | Low | Topic terms reach arXiv and OpenAlex query syntax with only double quotes removed | Very low (operator input) | Fixed `3801332` |
-| F15 | Low | `/health`, `/topics`, `/docs`, `/redoc` and `/openapi.json` are public | Certain, low impact | **Decision needed** (D3) |
+| F15 | Low | `/health`, `/topics`, `/docs`, `/redoc` and `/openapi.json` are public | Certain, low impact | `/docs` off in production `d79014c`; rest of D3 open |
 | F16 | Low | Untrusted PDFs are parsed by PyMuPDF (native code) in a process that holds the API keys | Low | Reduced by F8–F10; **decision needed** (D5) |
 | F17 | Info | `chromadb==1.5.9` has four open advisories, all in its HTTP server, which this app does not run | Not exploitable as used | No action possible; see D6 |
 | F18 | Info | PyMuPDF is AGPL-3.0 (licence, not security) | n/a | **Decision needed** (D6) |
-| F19 | Info | A paid action is a `GET`: crawlers, link previews and third-party pages can trigger it | Medium | **Decision needed** (D1) |
+| F19 | Info | A paid action is a `GET`: crawlers, link previews and third-party pages can trigger it | Medium | Fixed `d79014c`: `/ask` is a `POST` |
 | F20 | Info | Secrets: none found in code or in any branch's history | n/a | Pass |
 | F21 | Info | CORS: no CORS headers are sent, which is the right default | n/a | Pass |
 | F22 | Info | XSS through `innerHTML`: every data field is escaped, attribute contexts included | n/a | Pass |
@@ -59,7 +59,9 @@ a live service is marked *unconfirmed*.
   credential, cookie or header required.
 - **Fix:** Needs product decisions, so not implemented here. See [Decision D1](#d1-who-may-use-ask-and-on-whose-key)
   and [D2](#d2-rate-limiting). F2, F3 and F4 shrink the cost of each call but do not stop the loop.
-- **Status:** **Decision needed** (D1, D2).
+- **Status:** Fixed `d79014c` by decision D1: `/ask` runs on the visitor's own key, or on the server's key
+  only after the owner passcode. An anonymous caller gets a 401 and no model call. Regression tests:
+  tests/test_ask_access.py. D2 (an edge rate limit) is still to be configured.
 
 ### F2. Unbounded question length and `k` on `/ask` (High)
 
@@ -306,12 +308,27 @@ counted as a citation by the server but not linked by the page.
 
 ### D1. Who may use `/ask`, and on whose key
 
-Recommendation: **bring-your-own-key for visitors, with the owner's key never set on the public deploy.**
-`/search` stays public and free. `/ask` becomes a `POST` that takes the visitor's key in a header, uses it
-for that one request, and never stores or logs it; the page keeps it in memory only (not `localStorage`),
-which the CSP from F12 protects. With no server key there is nothing to drain, so F1 disappears instead of
-being rate-limited. Alternatives: a shared password on `/ask` (simple, but the password leaks and the
-owner's key is still behind it), or leaving `/ask` off in public (safest, loses the demo).
+**Decided 2026-11-30, implemented 2026-12-06 in `d79014c` (server) and `cc82539` (page).** The owner chose
+bring-your-own-key for visitors plus a private passcode for the owner's own demos:
+
+- `/ask` is a `POST`. The question and filters are the JSON body; credentials are request headers, so
+  they never appear in a URL or an access log (this also closes F19).
+- A visitor picks a provider (Claude or OpenAI) and supplies their own key for it (`X-Provider`,
+  `X-Api-Key`). The key is used for that one request and is never stored, cached, logged or echoed. The page
+  keeps it in `sessionStorage` for the tab and has a "Forget my key" control.
+- The owner passcode (`X-Owner-Passcode`, compared with `OWNER_PASSCODE` in constant time) unlocks the
+  server's key for `OWNER_PROVIDER`. With `OWNER_PASSCODE` unset the passcode path is off.
+- With neither, `/ask` answers 401 and calls nothing. `/search` stays public and keyless.
+- Local development keeps working with no headers, but only when `PAPERTRAIL_ENV` is not production, no
+  passcode is set, and the request came from the same machine to `localhost`. A deploy sets
+  `PAPERTRAIL_ENV=production`; Vercel is treated as production even without it.
+
+The rules are in `papertrail/access.py`; the README section "Who can use `/ask`" describes them for
+operators. The audit of this new surface is the section "Audit of the bring-your-own-key surface" below.
+
+The original recommendation, for the record: bring-your-own-key with no server key on the public deploy at
+all. The passcode keeps a server key behind a secret, so its strength and an edge rate limit now matter
+(see the new section).
 
 ### D2. Rate limiting
 

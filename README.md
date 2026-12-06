@@ -4,8 +4,8 @@ APIs that let an LLM look up real research papers instead of relying only on wha
 
 Paper Trail collects papers (titles, abstracts, authors, and more) from free research APIs, combines them into
 one table, and makes them searchable by **meaning** rather than exact keywords. When someone asks a question,
-the most related papers are handed to Claude, which answers using those papers and cites them. This is
-retrieval-augmented generation (RAG).
+the most related papers are handed to Claude or OpenAI, which answers using those papers and cites them. This
+is retrieval-augmented generation (RAG).
 
 The starting topic is **LLMs and RAG**. You can change it in `papertrail/config.py`.
 
@@ -20,7 +20,7 @@ question ─► embed question ─► top 30 by cosine similarity ─► rerank 
                                                                          │
                                                       /search ◄──────────┤
                                                                          ▼
-                                                      /ask ◄── Claude answers with [n] citations
+                                                      /ask ◄── Claude or OpenAI answers with [n] citations
 ```
 
 1. **Collect.** Each collector pulls papers for the topic terms and converts them into one shared format:
@@ -37,7 +37,7 @@ question ─► embed question ─► top 30 by cosine similarity ─► rerank 
    ([ms-marco-MiniLM-L-6-v2](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2)) then reads the
    question next to each candidate and re-orders them. This is slower than comparing vectors, but much more
    accurate.
-5. **Answer.** The top papers and the question go to Claude, which answers using only those papers.
+5. **Answer.** The top papers and the question go to Claude or OpenAI, which answers using only those papers.
 
 ## Data sources
 
@@ -62,19 +62,19 @@ pip install -r requirements-dev.txt
 cp .env.example .env
 ```
 
-Then open `.env` and add your keys:
+Then open `.env` and add your keys. `.env.example` lists every variable with a comment.
 
-- `ANTHROPIC_API_KEY`: needed for `/ask`, unless you sign in with the `ant` CLI instead (below). Get one at
-  [console.anthropic.com](https://console.anthropic.com).
+- `ANTHROPIC_API_KEY`: for answers from Claude, unless you sign in with the `ant` CLI instead (below). Get
+  one at [console.anthropic.com](https://console.anthropic.com).
+- `OPENAI_API_KEY`: for answers from OpenAI. Get one at
+  [platform.openai.com/api-keys](https://platform.openai.com/api-keys).
 - `SEMANTIC_SCHOLAR_API_KEY` and `OPENALEX_API_KEY`: optional, for higher rate limits.
 
 On your own machine you can skip the Claude key: install the CLI (`brew install anthropics/tap/ant`) and
 run `ant auth login`, and `/ask` uses that sign-in when `ANTHROPIC_API_KEY` is empty. A key, if set, wins.
-A deployed server can't use a personal sign-in, so it needs `ANTHROPIC_API_KEY`.
 
-Search works with no keys at all. With no Claude key and no sign-in, `/ask` returns a 502 that says how to
-add credentials. Without `SEMANTIC_SCHOLAR_API_KEY`, add `--skip semantic_scholar` to the pipeline command below,
-because the shared keyless tier is often rate-limited.
+Search works with no keys at all. Without `SEMANTIC_SCHOLAR_API_KEY`, add `--skip semantic_scholar` to the
+pipeline command below, because the shared keyless tier is often rate-limited.
 
 `.env` is in `.gitignore`, so your keys never get committed.
 
@@ -138,7 +138,10 @@ line and `eval/RESULTS.md` say how many questions were scored.
 ```bash
 python -m papertrail.search "how do you reduce hallucination in RAG?"
 python -m papertrail.answer "how do you reduce hallucination in RAG?"
+python -m papertrail.answer --provider openai "how do you reduce hallucination in RAG?"
 ```
+
+`answer` uses the keys in your `.env` (Claude unless you pass `--provider openai`).
 
 **Run the API and web page:**
 
@@ -151,14 +154,71 @@ Then open:
 - http://127.0.0.1:8000 for the web page
 - http://127.0.0.1:8000/docs for interactive API docs
 
+## Who can use `/ask`, and with whose key
+
+Search is public and needs no key. Answers cost money, so `/ask` only runs with one of these, checked in
+this order:
+
+1. **Your own key.** In the page, choose Claude or OpenAI, click "Add a key" and paste a key for that
+   provider. The page keeps it in the browser tab (`sessionStorage`, never `localStorage`) and sends it with
+   each question in a request header. The server uses it for that one request and does not store, cache or
+   log it. "Forget my key" removes it; so does closing the tab. A key that doesn't look like one for the
+   chosen provider is refused before anything is sent to a provider.
+2. **The owner passcode.** If the server has `OWNER_PASSCODE` set, entering that passcode unlocks the
+   server's own key for the provider named by `OWNER_PROVIDER` (default `openai`). This is for the owner's
+   live demos. With `OWNER_PASSCODE` empty, the passcode is off and no value unlocks anything.
+3. **Local development.** With no key and no passcode, `/ask` uses the server's own credentials (the keys
+   in `.env`, or an `ant auth login` sign-in) only when all of these hold: `PAPERTRAIL_ENV` is not
+   production, `OWNER_PASSCODE` is empty, and the request came from this machine to `localhost` or
+   `127.0.0.1`. So `uvicorn` on your laptop works as it always did, with no headers.
+
+Anything else gets a 401 that says how to add a key, and no search or model call is made. If a request
+carries both a key and a passcode, the key is used and the passcode is ignored, so sending your own key can
+never spend the owner's.
+
+### Deploying publicly
+
+Set these on the deploy:
+
+| Variable | Value |
+|---|---|
+| `PAPERTRAIL_ENV` | `production`. This is the switch that turns the local-development fallback off. Any value other than empty, `local`, `dev` or `development` counts as production, and so does running on Vercel (`VERCEL=1`), so a typo or a forgotten variable fails closed. |
+| `OWNER_PASSCODE` | A long random string, for example from `python -c "import secrets; print(secrets.token_urlsafe(32))"`. Leave it unset to allow visitor keys only. |
+| `OWNER_PROVIDER` | `openai` or `anthropic`: the provider the passcode unlocks. |
+| `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` | Only the key for `OWNER_PROVIDER`, and only if you set a passcode. Without a passcode the server needs no key at all. |
+| `OPENAI_MODEL` | Optional. The OpenAI model that answers (default `gpt-6.2-sol`). |
+
+Nothing limits how often the passcode can be guessed, so put a rate limit on `POST /ask` at the edge (for
+example a Vercel Firewall rule) and use a passcode long enough that guessing is hopeless. Give the server's
+key its own project or workspace with a monthly spend limit. In production the interactive API docs
+(`/docs`, `/redoc`, `/openapi.json`) are off. `SECURITY_AUDIT.md` has the full list.
+
 ## API
 
 | Endpoint | What it returns |
 |---|---|
 | `GET /search?q=...&k=5` | The `k` most related papers (1–20). `q` can be up to 500 characters. Each has title, abstract, authors, year, source, citation count, URL, similarity score, and the section and text that matched. |
-| `GET /ask?q=...&k=5` | Claude's answer with inline `[n]` citations, the `k` papers it was given (1–10), and `cited`: the numbers of the papers the answer actually cites. When no papers match, it says so without calling Claude (`model` is `null`). Returns 502 with a readable message if Claude can't answer (for example, a missing key). |
+| `POST /ask` | A cited answer. The JSON body holds `q`, `k` (1–10, default 5) and the filters below. Credentials are request headers (next table). Returns `answer` with inline `[n]` citations, the `papers` it was given, `cited` (the numbers of the papers the answer actually cites), `model`, and `provider`. When no papers match, it says so without calling a model (`model` and `provider` are `null`). |
 | `GET /topics` | The topic collections and how many chunks each one holds (0 means not built yet). |
-| `GET /health` | 200 with the number of indexed chunks, or 503 if the index is empty. It doesn't load a model or call Claude. |
+| `GET /health` | 200 with the number of indexed chunks, or 503 if the index is empty. It doesn't load a model or call a provider. |
+
+`/ask` is a `POST` so that the question, the key and the passcode never appear in a URL, the browser
+history or an access log. Its headers:
+
+| Header | Meaning |
+|---|---|
+| `X-Provider` | `anthropic` or `openai`. Required with `X-Api-Key`. |
+| `X-Api-Key` | Your own key for that provider. |
+| `X-Owner-Passcode` | The owner passcode, instead of a key. `X-Provider` is ignored here: the passcode unlocks `OWNER_PROVIDER`. |
+
+| Status from `/ask` | Meaning |
+|---|---|
+| 400 | Unknown provider, a key that doesn't look like one for that provider, or a credential header sent twice. Nothing was sent to a provider. |
+| 401 | No key and no passcode. |
+| 403 | Wrong passcode (or the passcode is off). |
+| 422 | A problem with the question or a filter. The response names the field; it never repeats what was sent. |
+| 502 | The provider couldn't answer: it rejected the key, hit a rate limit, was unreachable, or declined. The message is one of a few fixed sentences; the provider's own error text goes to the server log only, with keys removed. |
+| 503 | The passcode was right but the server has no key for `OWNER_PROVIDER`. |
 
 `/search` and `/ask` both accept these optional filters:
 
@@ -175,6 +235,14 @@ Example:
 ```bash
 curl "http://127.0.0.1:8000/search?q=graph%20retrieval&k=3"
 curl "http://127.0.0.1:8000/search?q=graph%20retrieval&source=openalex&min_year=2023&min_citations=10"
+
+# Ask with your own key (read from a variable, so it doesn't end up in your shell history)
+curl -X POST http://127.0.0.1:8000/ask \
+  -H "Content-Type: application/json" -H "X-Provider: openai" -H "X-Api-Key: $OPENAI_API_KEY" \
+  -d '{"q": "how do you reduce hallucination in RAG?", "k": 5, "min_year": 2023}'
+
+# On your own machine, with keys in .env and no passcode set, no headers are needed
+curl -X POST http://127.0.0.1:8000/ask -H "Content-Type: application/json" -d '{"q": "what is graph RAG?"}'
 ```
 
 ## Project layout
@@ -182,7 +250,7 @@ curl "http://127.0.0.1:8000/search?q=graph%20retrieval&source=openalex&min_year=
 ```
 papertrail/
   collectors/      arxiv.py, semantic_scholar.py, openalex.py, common.py (retries, saving)
-  config.py        models, topics, paths, and API keys read from .env
+  config.py        models, topics, paths, and the keys and switches read from .env
   schema.py        the shared Paper format
   clean.py         remove fake abstracts and recover real ones from arXiv
   merge.py         combine sources and remove duplicates
@@ -191,7 +259,10 @@ papertrail/
   index.py         build the Chroma vector database
   search.py        cosine-similarity search, then reranking
   rerank.py        cross-encoder reranker
-  answer.py        RAG answers with Claude
+  answer.py        RAG answers: the prompt, citations, and the shape of the result
+  providers/       one module per answer provider: anthropic.py (Claude), openai.py, base.py (shared)
+  access.py        who may use /ask: visitor key, owner passcode, or local development
+  logsafe.py       removes keys from every log line, including the SDKs' debug output
   api.py           FastAPI app (/, /topics, /search, /ask, /health)
   pipeline.py      run everything in one command
   evaluate.py      measure search quality on test questions
@@ -207,11 +278,16 @@ data/              collected papers and the vector DB (generated, not committed)
 pytest
 ```
 
-The tests use fakes for the external APIs and Claude, so they run offline without any keys.
+The tests use fakes for the external APIs, Claude and OpenAI, so they run offline without any keys, and they
+ignore whatever is in your `.env`. The tests that run the page's script need Node; without it they are
+skipped.
+
+To add another answer provider (Gemini, say), write one module in `papertrail/providers/` with the same
+five names as the existing two and list it in `papertrail/providers/__init__.py`.
 
 ## Verify the live demo
 
-1. Set `SEMANTIC_SCHOLAR_API_KEY` and `ANTHROPIC_API_KEY` in your local `.env`. In a fresh checkout,
+1. Set `SEMANTIC_SCHOLAR_API_KEY` and `ANTHROPIC_API_KEY` or `OPENAI_API_KEY` in your local `.env`. In a fresh checkout,
    collect a small batch first.
 
    ```bash
@@ -242,7 +318,8 @@ replies. The live steps check provider access and the quality of actual answers.
 - [x] Merge and dedupe into one table
 - [x] Embeddings and Chroma vector database
 - [x] `/search` endpoint
-- [x] `/ask` endpoint with Claude and citations
+- [x] `/ask` endpoint with Claude or OpenAI and citations
+- [x] Bring-your-own-key and an owner passcode for `/ask`
 - [x] Web page
 - [x] Clean fake abstracts and recover real ones from arXiv
 - [x] Evaluate retrieval quality on a set of test questions
