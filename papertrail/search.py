@@ -1,6 +1,8 @@
 """Find the papers most related to a question.
 
-Two stages: cosine similarity in Chroma picks the top candidates, then a cross-encoder reranks them.
+Two stages: cosine similarity picks the top candidates, then a cross-encoder reranks them. The
+candidates come from Chroma on a laptop and from the exported index on a deploy
+(papertrail/serving/); everything after that is the same code.
 Supports multi-topic collections, full-text chunk deduplication, and metadata filters.
 """
 
@@ -8,12 +10,17 @@ import sys
 from itertools import permutations
 from urllib.parse import urlsplit
 
-import chromadb
-from chromadb.errors import NotFoundError
-
-from papertrail.config import CHROMA_DIR, COLLECTION_NAME, MAX_CANDIDATES, RERANK_CANDIDATES, TOPICS, topic_to_collection
+from papertrail import config
+from papertrail.config import (
+    BUILDING_NAME,
+    CHROMA_DIR,
+    COLLECTION_NAME,
+    MAX_CANDIDATES,
+    RERANK_CANDIDATES,
+    TOPICS,
+    topic_to_collection,
+)
 from papertrail.embeddings import embed
-from papertrail.index import BUILDING_NAME
 from papertrail.merge import SOURCE_FILES
 from papertrail.rerank import rerank_scores
 
@@ -30,10 +37,33 @@ def _collection(collection_name: str = COLLECTION_NAME):
     This only reads. Creating a missing collection here would let any ?topic= value in a URL leave
     an empty collection on disk, which /topics would then list forever.
     """
+    if config.SEARCH_BACKEND == "onnx":
+        # The deploy: the exported index, read once. It answers count() and query() as Chroma does.
+        from papertrail.serving import index as serving_index
+
+        return serving_index.collection(collection_name)
+
+    # Imported here, not at the top: a deploy on the serving path has no Chroma installed
+    import chromadb
+    from chromadb.errors import NotFoundError
+
     try:
         return chromadb.PersistentClient(path=str(CHROMA_DIR)).get_collection(collection_name)
     except NotFoundError:
         return None
+
+
+def _collection_counts() -> dict[str, int]:
+    """Chunk count for every collection that exists, by collection name."""
+    if config.SEARCH_BACKEND == "onnx":
+        from papertrail.serving import index as serving_index
+
+        return serving_index.counts()
+
+    import chromadb
+
+    client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+    return {c.name: c.count() for c in client.list_collections()}
 
 
 def index_size() -> int:
@@ -43,9 +73,8 @@ def index_size() -> int:
 
 
 def list_topics() -> list[dict]:
-    """Return available topics and how many vectors exist in each Chroma collection."""
-    client = chromadb.PersistentClient(path=str(CHROMA_DIR))
-    existing = {c.name: c.count() for c in client.list_collections()}
+    """Return available topics and how many vectors exist in each collection."""
+    existing = _collection_counts()
     topics_out = []
     seen_collections = set()
 

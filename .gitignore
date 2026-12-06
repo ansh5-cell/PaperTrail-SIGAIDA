@@ -12,3 +12,9 @@ data/
 # OS and git leftovers
 .DS_Store
 FETCH_HEAD
+
+# The ONNX models for the serving path (fetch with: python -m papertrail.serving.fetch_models)
+serving/models/
+
+# Vercel project link (created by `vercel link`)
+.vercel/

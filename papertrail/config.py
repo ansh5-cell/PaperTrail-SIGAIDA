@@ -17,6 +17,30 @@ RERANK_CANDIDATES = 30  # how many embedding-search results the reranker re-orde
 # Upper limit when search widens the query because full-text chunks of a few papers crowd out the rest
 MAX_CANDIDATES = 240
 COLLECTION_NAME = "papers"
+BUILDING_NAME = "papertrail_building"  # a new index lives under this name until it is complete
+
+# The serving path (papertrail/serving/): what a deploy searches with instead of torch and Chroma.
+# The exported index is small and committed; the ONNX models are fetched, not committed.
+SERVING_DIR = ROOT / "serving"
+SERVING_INDEX_DIR = SERVING_DIR / "index"
+SERVING_MODELS_DIR = SERVING_DIR / "models"
+SEARCH_BACKENDS = ("chroma", "onnx")
+
+
+def search_backend(environ=os.environ) -> str:
+    """Which search stack runs: "chroma" (torch + Chroma, the laptop) or "onnx" (the serving path).
+
+    Vercel always gets the serving path: nothing else is installed there. Set
+    PAPERTRAIL_BACKEND=onnx to run it on a laptop. An unknown value is an error at startup,
+    not a silent fall back to a stack that may not be installed.
+    """
+    chosen = environ.get("PAPERTRAIL_BACKEND", "").strip().lower()
+    if not chosen:
+        return "onnx" if environ.get("VERCEL") else "chroma"
+    if chosen not in SEARCH_BACKENDS:
+        raise ValueError(f"PAPERTRAIL_BACKEND must be one of {', '.join(SEARCH_BACKENDS)}, not {chosen!r}.")
+    return chosen
+
 
 CLAUDE_MODEL = "claude-opus-5-5"
 
@@ -59,6 +83,7 @@ def is_production(environ=os.environ) -> bool:
 
 
 PRODUCTION = is_production()
+SEARCH_BACKEND = search_backend()
 
 # Optional keys. Everything works without them, just with stricter rate limits.
 SEMANTIC_SCHOLAR_API_KEY = os.getenv("SEMANTIC_SCHOLAR_API_KEY", "")

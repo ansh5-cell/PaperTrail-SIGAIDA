@@ -12,14 +12,13 @@ from pathlib import Path
 
 import chromadb
 
-from papertrail.config import CHROMA_DIR, COLLECTION_NAME, DATA_DIR, topic_to_collection
+from papertrail.config import BUILDING_NAME, CHROMA_DIR, COLLECTION_NAME, DATA_DIR, topic_to_collection
 from papertrail.embeddings import embed
 from papertrail.merge import normalize_title
 from papertrail.pdf_parser import chunk_paper
 from papertrail.schema import Paper, PaperChunk
 
 BATCH_SIZE = 64
-BUILDING_NAME = "papertrail_building"  # the new index lives here until it is complete
 
 
 def paper_text(paper: Paper) -> str:

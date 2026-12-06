@@ -1,0 +1,24 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "section": "abstract",
+  "exported": "2026-12-06",
+  "collections": {
+    "papers": {
+      "chunks": 190,
+      "dimensions": 384
+    },
+    "papers_ai_agents_reasoning": {
+      "chunks": 17,
+      "dimensions": 384
+    },
+    "papers_graph_neural_networks": {
+      "chunks": 59,
+      "dimensions": 384
+    },
+    "papers_retrieval_dense_passage": {
+      "chunks": 29,
+      "dimensions": 384
+    }
+  }
+}
