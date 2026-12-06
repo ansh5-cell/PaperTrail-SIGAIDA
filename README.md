@@ -9,6 +9,9 @@ is retrieval-augmented generation (RAG).
 
 The starting topic is **LLMs and RAG**. You can change it in `papertrail/config.py`.
 
+**Live demo:** https://papertrail-ivory-beta.vercel.app. Anyone can search. Ask needs your own Claude or
+OpenAI key, which stays in your browser tab, or the owner's passcode.
+
 ## How it works
 
 ```
@@ -44,7 +47,7 @@ question ─► embed question ─► top 30 by cosine similarity ─► rerank 
 | Source | Fields used | Notes |
 |---|---|---|
 | [arXiv API](https://info.arxiv.org/help/api/) | title, summary, authors, published date, categories, PDF link | No citation counts. Limited to cs.CL, cs.AI, cs.LG, and cs.IR. |
-| [Semantic Scholar API](https://api.semanticscholar.org/api-docs/graph) | title, abstract, year, authors, venue, citationCount | The free tier is often rate-limited, so a key is recommended. |
+| [Semantic Scholar API](https://api.semanticscholar.org/api-docs/graph) | title, abstract, year, authors, venue, citationCount | The free tier is often rate-limited, so a key is recommended. A key allows one request a second, and the collector keeps every request 1.1 s apart. Semantic Scholar still answers 429 now and then when it is busy; the collector retries with growing waits. |
 | [OpenAlex](https://docs.openalex.org/) | title, publication_year, authorships, cited_by_count, doi | Abstracts are rebuilt from OpenAlex's word-position index. |
 
 ## Setup
@@ -373,9 +376,10 @@ replies. The live steps check provider access and the quality of actual answers.
 - [x] `/ask` endpoint with Claude or OpenAI and citations
 - [x] Bring-your-own-key and an owner passcode for `/ask`
 - [x] Web page
+- [x] Deployed to Vercel (2026-12-06; see [`DEPLOY.md`](DEPLOY.md))
 - [x] Clean fake abstracts and recover real ones from arXiv
 - [x] Evaluate retrieval quality on a set of test questions
-- [ ] Collect Semantic Scholar data (waiting on an API key)
+- [ ] Collect Semantic Scholar data (the key arrived on 2026-12-06; the collection hasn't been run yet)
 - [x] Test `/ask` against the live OpenAI API (2026-12-06, including two hostile abstracts)
 - [ ] Test `/ask` against the live Claude API (the account had no credit on 2026-12-06)
 - [x] Improve search quality with a reranker (Hit@5 65% → 95%)
