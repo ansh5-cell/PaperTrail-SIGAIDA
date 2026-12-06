@@ -25,9 +25,18 @@ def install() -> None:
         record = previous(*args, **kwargs)
         try:
             message = record.getMessage()
-            cleaned = without_secrets(message)
-            if cleaned != message:
-                record.msg, record.args = cleaned, None
+            if without_secrets(message) != message:
+                # Clean the text arguments in place first. Some formatters read record.args
+                # themselves (uvicorn's access log unpacks them), so their shape has to survive.
+                if isinstance(record.msg, str):
+                    record.msg = without_secrets(record.msg)
+                if isinstance(record.args, tuple):
+                    record.args = tuple(without_secrets(arg) if isinstance(arg, str) else arg for arg in record.args)
+                message = record.getMessage()
+                cleaned = without_secrets(message)
+                if cleaned != message:
+                    # The secret is inside an object's text (a request, a URL, a dict of headers)
+                    record.msg, record.args = cleaned, None
             if record.exc_info and record.exc_info[0] is not None:
                 trace = "".join(traceback.format_exception(*record.exc_info)).rstrip("\n")
                 cleaned = without_secrets(trace)
