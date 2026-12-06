@@ -1103,12 +1103,17 @@
   function renderAnswer(text, paperCount, provider) {
     // The heading names who wrote the answer. Only the two known names are ever shown.
     const heading = providerLabel(provider) ? `${providerLabel(provider)} Synthesis` : "Answer";
-    // Only link numbers that have a source card; a stray [7] with 5 papers stays plain text
-    const linked = escapeHtml(text).replace(/\[(\d+)\]/g, (match, n) =>
-      n >= 1 && n <= paperCount
-        ? `<a class="cite-badge" href="#paper-${n}" data-target="paper-${n}">[${n}]</a>`
-        : match
-    );
+    // The same citation forms the server counts: [3], and the grouped [1, 3] some models write.
+    // Only numbers that have a source card are linked; a stray [7] with 5 papers stays plain text.
+    const linked = escapeHtml(text).replace(/\[(\d+(?:\s*,\s*\d+)*)\]/g, (match, group) => {
+      const numbers = group.split(",").map(Number);  // Number("02") is 2, the card's real id
+      if (!numbers.some(n => n >= 1 && n <= paperCount)) return match;
+      return numbers.map(n =>
+        n >= 1 && n <= paperCount
+          ? `<a class="cite-badge" href="#paper-${n}" data-target="paper-${n}">[${n}]</a>`
+          : `[${n}]`
+      ).join("");
+    });
     return `
       <div class="section-header">
         <h2 class="section-title">${heading}</h2>

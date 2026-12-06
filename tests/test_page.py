@@ -276,3 +276,19 @@ def test_citations_link_to_the_right_cards_whoever_answered(play, provider):
     assert "[4]" in html and "[0]" in html and 'href="#paper-4"' not in html
     heading = {"anthropic": "Claude Synthesis", "openai": "OpenAI Synthesis"}.get(provider, "Answer")
     assert f'<h2 class="section-title">{heading}</h2>' in html and "evil" not in html
+
+
+def test_every_citation_the_server_counts_is_linked_by_the_page(play):
+    """The server counts [1, 3] and [02] as citations; the page left the first as text and gave the second a dead link."""
+    answer = "Grouped [1, 3]. Padded [02]. Spaced [ 1 ] is not a citation. Mixed [2, 9] and [0, 1]."
+    result = play(
+        ["type", "q", "x"],
+        ["reply", 200, {"answer": answer, "papers": PAPERS, "cited": [1, 3, 2], "provider": "openai"}],
+        ["submit", "ask"],
+    )
+    html = result["shown"]["results"]["html"]
+    links = re.findall(r'<a class="cite-badge" href="#paper-(\d+)" data-target="paper-(\d+)">\[(\d+)\]</a>', html)
+    # In order: [1, 3] -> 1 and 3; [02] -> 2; [2, 9] -> 2 only; [0, 1] -> 1 only
+    assert links == [("1", "1", "1"), ("3", "3", "3"), ("2", "2", "2"), ("2", "2", "2"), ("1", "1", "1")]
+    assert "paper-02" not in html and "paper-9" not in html and "paper-0" not in html
+    assert "[ 1 ]" in html and "9" in html  # what isn't a citation stays as written
