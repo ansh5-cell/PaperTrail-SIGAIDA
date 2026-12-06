@@ -23,6 +23,7 @@ import hmac
 import ipaddress
 import re
 from dataclasses import dataclass, field
+from urllib.parse import urlsplit
 
 from papertrail import config
 from papertrail.providers import PROVIDERS
@@ -38,7 +39,7 @@ KEY_CHARACTERS = re.compile(r"[A-Za-z0-9_\-]{20,300}")
 MAX_PASSCODE_CHARS = 200
 # Headers a proxy adds. A request carrying one did not come straight from this machine.
 FORWARDED_HEADERS = ("forwarded", "x-forwarded-for", "x-forwarded-host", "x-real-ip")
-LOCAL_HOSTNAMES = {"localhost", "127.0.0.1", "[::1]"}
+LOCAL_HOSTNAMES = {"localhost", "127.0.0.1", "::1"}
 
 PROVIDER_NAMES = " or ".join(sorted(PROVIDERS))
 NO_CREDENTIALS = (
@@ -95,11 +96,21 @@ def passcode_matches(given: str) -> bool:
     return hmac.compare_digest(hashlib.sha256(sent).digest(), hashlib.sha256(expected.encode("utf-8")).digest())
 
 
+def _hostname(address: str) -> str:
+    """The host part of "localhost:8000", "[::1]:8000" or "http://127.0.0.1:8000"; "" if unreadable."""
+    try:
+        return (urlsplit(address if "//" in address else f"//{address}").hostname or "").lower()
+    except ValueError:
+        return ""
+
+
 def _is_local(headers, client_host: str | None) -> bool:
     """Whether the request came straight from this machine, to this machine's own address.
 
     The Host check stops a web page on another site reaching a developer's local server under
-    its own domain name (DNS rebinding) and spending the developer's key.
+    its own domain name (DNS rebinding) and spending the developer's key. The Origin and
+    Sec-Fetch-Site checks stop such a page posting to http://localhost directly: browsers set
+    both, and a page cannot change them.
     """
     try:
         if not ipaddress.ip_address(client_host or "").is_loopback:
@@ -108,9 +119,12 @@ def _is_local(headers, client_host: str | None) -> bool:
         return False
     if any(headers.get(name) for name in FORWARDED_HEADERS):
         return False
-    host = (headers.get("host") or "").strip().lower()
-    hostname = host.rsplit(":", 1)[0] if not host.endswith("]") else host
-    return hostname in LOCAL_HOSTNAMES
+    if _hostname((headers.get("host") or "").strip()) not in LOCAL_HOSTNAMES:
+        return False
+    if (headers.get("sec-fetch-site") or "same-origin").strip().lower() not in ("same-origin", "none"):
+        return False
+    origin = headers.get("origin")
+    return origin is None or _hostname(origin.strip()) in LOCAL_HOSTNAMES
 
 
 def resolve(headers, client_host: str | None) -> Access:

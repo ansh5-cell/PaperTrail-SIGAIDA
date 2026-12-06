@@ -300,3 +300,83 @@ def test_a_remote_caller_never_gets_the_fallback_even_with_the_switch_off(monkey
 )
 def test_the_production_switch_fails_closed(env, production):
     assert config.is_production(env) is production
+
+
+# --- Other websites ----------------------------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    "headers",
+    [
+        {"Sec-Fetch-Site": "cross-site"},  # what a browser sends when another site's page makes the request
+        {"Sec-Fetch-Site": "same-site"},
+        {"Origin": "https://evil.example"},
+        {"Origin": "http://localhost.evil.example:8000"},
+        {"Origin": "null"},
+    ],
+)
+def test_a_page_on_another_site_cannot_use_the_local_fallback(monkeypatch, local, headers):
+    """A developer has the app running locally and visits a hostile page, which posts to localhost.
+
+    There is no cookie or stored key for such a page to borrow in production. The local fallback
+    is the one place where a bare request spends a key, so it must be the developer's own page.
+    """
+    monkeypatch.setattr(config, "ANTHROPIC_API_KEY", OWNER_CLAUDE_KEY)
+    fakes = install_both(monkeypatch, server_key=OWNER_CLAUDE_KEY)
+    assert local.post("/ask", json=ASK, headers=headers).status_code == 401
+    assert no_model_was_called(fakes)
+
+
+@pytest.mark.parametrize(
+    "headers",
+    [
+        {"Sec-Fetch-Site": "same-origin", "Origin": "http://127.0.0.1:8000"},  # the app's own page
+        {"Sec-Fetch-Site": "same-origin", "Origin": "http://localhost:8000"},
+        {"Sec-Fetch-Site": "none"},
+        {},  # curl
+    ],
+)
+def test_the_apps_own_page_and_curl_can_use_the_local_fallback(monkeypatch, local, headers):
+    monkeypatch.setattr(config, "ANTHROPIC_API_KEY", OWNER_CLAUDE_KEY)
+    fakes = install_both(monkeypatch, server_key=OWNER_CLAUDE_KEY)
+    assert local.post("/ask", json=ASK, headers=headers).status_code == 200
+    assert len(fakes["anthropic"].requests) == 1
+
+
+@pytest.mark.parametrize(
+    "send",
+    [
+        {"content": '{"q": "rag"}', "headers": {"Content-Type": "text/plain"}},
+        {"content": '{"q": "rag"}', "headers": {"Content-Type": "application/x-www-form-urlencoded"}},
+        {"data": {"q": "rag"}},
+        {"files": {"q": ("q", b"rag")}},
+        {"content": '{"q": "rag"}'},  # no content type at all
+    ],
+)
+def test_a_form_post_from_another_site_is_never_read_as_a_question(monkeypatch, local, send):
+    """The only bodies a page can post across sites without permission are form-like ones.
+
+    /ask reads nothing but application/json, which a cross-site page can't send without a CORS
+    preflight, and the server answers no preflight.
+    """
+    monkeypatch.setattr(config, "ANTHROPIC_API_KEY", OWNER_CLAUDE_KEY)
+    fakes = install_both(monkeypatch, server_key=OWNER_CLAUDE_KEY)
+    assert local.post("/ask", **send).status_code == 422
+    assert no_model_was_called(fakes)
+
+
+def test_cors_stays_closed(monkeypatch, production, remote):
+    install_both(monkeypatch)
+    preflight = remote.options(
+        "/ask",
+        headers={"Origin": "https://evil.example", "Access-Control-Request-Method": "POST", "Access-Control-Request-Headers": "x-api-key,content-type"},
+    )
+    assert preflight.status_code == 405
+    answered = remote.post("/ask", json=ASK, headers={"Origin": "https://evil.example", "X-Provider": "openai", "X-Api-Key": OPENAI_KEY})
+    for response in (preflight, answered):
+        assert not [name for name in response.headers if name.lower().startswith("access-control-")]
+
+
+def test_the_app_never_runs_in_debug_mode():
+    """Debug mode would answer errors with a traceback page."""
+    assert api.app.debug is False
