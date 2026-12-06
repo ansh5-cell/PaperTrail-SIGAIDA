@@ -166,7 +166,7 @@ def test_search_deduplicates_chunks_by_paper_id(monkeypatch):
     }
 
 
-def test_api_topics_search_and_ask_filters(monkeypatch):
+def test_api_topics_search_and_ask_filters(monkeypatch, local):
     monkeypatch.setattr(
         api,
         "list_topics",
@@ -225,9 +225,9 @@ def test_api_topics_search_and_ask_filters(monkeypatch):
         return {"question": q, "answer": "Grounded answer [1].", "papers": [], "model": "claude-opus-5-5"}
 
     monkeypatch.setattr(api, "answer", fake_answer)
-    ask_resp = client.get(
+    ask_resp = local.post(
         "/ask",
-        params={
+        json={
             "q": "rag grounding",
             "k": 4,
             "topic": "LLMs & RAG",
@@ -243,6 +243,8 @@ def test_api_topics_search_and_ask_filters(monkeypatch):
         "topic": "LLMs & RAG",
         "min_year": 2023,
         "source": "openalex",
+        "provider": "anthropic",
+        "api_key": None,
     }
 
 def test_build_index_keeps_the_old_index_when_embedding_fails(tmp_path, monkeypatch):

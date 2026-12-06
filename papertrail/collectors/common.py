@@ -27,18 +27,32 @@ def phrase(term: str) -> str:
 
 
 SECRET_PARAMETER = re.compile(r"((?:api[_-]?key|token)=)[^&\s]+", re.IGNORECASE)
+# Anything shaped like a provider key, whole or masked: "sk-ant-api03-...", "sk-proj-abc...", and
+# the "sk-proj-****WXYZ" form OpenAI prints in its own 401 message. Even four real characters of a
+# visitor's key are too many to keep in a log.
+KEY_SHAPED = re.compile(r"\bsk-[A-Za-z0-9_*.\-]{3,}")
+BEARER = re.compile(r"(Bearer\s+)[^\s\"',}]+", re.IGNORECASE)
+SERVER_SECRETS = ("OPENALEX_API_KEY", "SEMANTIC_SCHOLAR_API_KEY", "ANTHROPIC_API_KEY", "OPENAI_API_KEY", "OWNER_PASSCODE")
 
 
-def without_secrets(message: object) -> str:
-    """An error message that is safe to print or paste into a bug report.
+def without_secrets(message: object, *also: str | None) -> str:
+    """An error message that is safe to log, print or paste into a bug report.
 
     OpenAlex takes its key as a query parameter, and `requests` puts the full URL in its error
-    messages, so printing the error printed the key. Key values and key parameters are blanked.
+    messages, so printing the error printed the key. The answer providers do the same in their
+    own way: OpenAI's "incorrect API key" message repeats part of the key it was sent.
+
+    Blanked: every secret the server holds, anything passed in `also` (the visitor's key or the
+    passcode of the request being handled), anything shaped like a provider key, bearer tokens,
+    and key or token URL parameters.
     """
     text = str(message)
-    for secret in (config.OPENALEX_API_KEY, config.SEMANTIC_SCHOLAR_API_KEY, config.ANTHROPIC_API_KEY):
-        if secret:
-            text = text.replace(secret, "***").replace(quote(secret, safe=""), "***")
+    secrets = [getattr(config, name, "") for name in SERVER_SECRETS] + list(also)
+    # Longest first, so a secret that contains another one is blanked whole
+    for secret in sorted((s for s in secrets if s), key=len, reverse=True):
+        text = text.replace(secret, "***").replace(quote(secret, safe=""), "***")
+    text = KEY_SHAPED.sub("sk-***", text)
+    text = BEARER.sub(r"\1***", text)
     return SECRET_PARAMETER.sub(r"\1***", text)
 
 

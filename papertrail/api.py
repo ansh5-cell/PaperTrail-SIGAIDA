@@ -6,18 +6,28 @@ Then open http://127.0.0.1:8000 for the web page, or http://127.0.0.1:8000/docs 
 
 import base64
 import hashlib
+import logging
 import re
+import traceback
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Query, Request
-from fastapi.responses import HTMLResponse
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import HTMLResponse, JSONResponse
+from pydantic import BaseModel, ConfigDict, Field
 
+from papertrail import access, config, logsafe
 from papertrail.answer import AnswerError, answer
+from papertrail.collectors.common import without_secrets
 from papertrail.config import topic_to_collection
 from papertrail.search import index_size, list_topics, search
 
+log = logging.getLogger(__name__)
+# Before anything can log: keys are blanked in every log record, the SDKs' debug output included
+logsafe.install()
+
 # Limits on what a caller can send. The API is public, and on /ask the question and the number of
-# papers decide how much text is sent to Claude, which is paid for per token.
+# papers decide how much text is sent to the model, which is paid for per token.
 MAX_QUESTION_CHARS = 500
 MAX_SEARCH_PAPERS = 20
 MAX_ASK_PAPERS = 10
@@ -26,9 +36,34 @@ SOURCE_PATTERN = "^(arxiv|semantic_scholar|openalex)?$"
 SECTION_PATTERN = "^[A-Za-z ]{0,40}$"
 MAX_TOPIC_CHARS = 100
 
-app = FastAPI(title="Paper Trail", description="Look up real research papers for an LLM.")
+
+
+def docs_urls(production: bool) -> dict:
+    """Where the interactive API docs live: nowhere on a public deploy.
+
+    /docs is a ready-made console for scripting /ask, loads Swagger UI from a CDN, and gets no
+    Content-Security-Policy. It stays on for local development.
+    """
+    if production:
+        return {"docs_url": None, "redoc_url": None, "openapi_url": None}
+    return {"docs_url": "/docs", "redoc_url": "/redoc", "openapi_url": "/openapi.json"}
+
+
+app = FastAPI(title="Paper Trail", description="Look up real research papers for an LLM.", **docs_urls(config.PRODUCTION))
 
 INDEX_PAGE = Path(__file__).parent / "static" / "index.html"
+
+
+@app.exception_handler(RequestValidationError)
+async def validation_error(request: Request, error: RequestValidationError) -> JSONResponse:
+    """A 422 that says what was wrong and where, without repeating what was sent.
+
+    FastAPI's own 422 includes each rejected value as "input". A client that put its API key in
+    the wrong place (a body field, a query parameter) would get the key back in the response, and
+    from there it reaches browser consoles, proxies and error trackers.
+    """
+    detail = [{"type": e.get("type"), "loc": e.get("loc"), "msg": e.get("msg")} for e in error.errors()]
+    return JSONResponse(status_code=422, content={"detail": detail})
 
 
 # Sent with every response. They cost nothing and close off whole classes of browser attacks:
@@ -151,19 +186,52 @@ def search_papers(
     return payload
 
 
-@app.get("/ask")
-def ask(
-    q: str = Query(..., min_length=1, max_length=MAX_QUESTION_CHARS, description="The question to answer"),
-    k: int = Query(5, ge=1, le=MAX_ASK_PAPERS, description="How many papers to give Claude"),
-    topic: str | None = Query(None, max_length=MAX_TOPIC_CHARS, description="Research topic collection to search"),
-    min_year: int | None = Query(None, ge=1900, le=2100, description="Minimum publication year"),
-    max_year: int | None = Query(None, ge=1900, le=2100, description="Maximum publication year"),
-    min_citations: int | None = Query(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count"),
-    source: str | None = Query(None, pattern=SOURCE_PATTERN, description="Filter by source (arxiv, semantic_scholar, openalex)"),
-    section: str | None = Query(None, pattern=SECTION_PATTERN, description="Filter by matched section (abstract, methodology, results, etc.)"),
-) -> dict:
-    filters = _filter_kwargs(topic, min_year, max_year, min_citations, source, section)
+class Question(BaseModel):
+    """The body of POST /ask: the question and the same filters /search takes."""
+
+    # An unknown field is an error, so a key sent in the body by mistake is noticed, not ignored
+    model_config = ConfigDict(extra="forbid")
+
+    q: str = Field(min_length=1, max_length=MAX_QUESTION_CHARS, description="The question to answer")
+    k: int = Field(5, ge=1, le=MAX_ASK_PAPERS, description="How many papers to give the model")
+    topic: str | None = Field(None, max_length=MAX_TOPIC_CHARS, description="Research topic collection to search")
+    min_year: int | None = Field(None, ge=1900, le=2100, description="Minimum publication year")
+    max_year: int | None = Field(None, ge=1900, le=2100, description="Maximum publication year")
+    min_citations: int | None = Field(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count")
+    source: str | None = Field(None, pattern=SOURCE_PATTERN, description="Filter by source (arxiv, semantic_scholar, openalex)")
+    section: str | None = Field(None, pattern=SECTION_PATTERN, description="Filter by matched section (abstract, methodology, results, etc.)")
+
+
+# The answer is made with someone's key and is theirs: no cache, shared or private, should keep it
+NO_STORE = {"Cache-Control": "no-store"}
+
+
+@app.post("/ask")
+def ask(question: Question, request: Request) -> JSONResponse:
+    """Answer a question from the papers found for it.
+
+    The question and filters are the JSON body. Credentials are request headers, read here by
+    hand: X-Provider with X-Api-Key (your own key), or X-Owner-Passcode. They are deliberately
+    not declared as FastAPI parameters, so no validation error can ever repeat one back.
+    papertrail/access.py has the rules.
+    """
     try:
-        return answer(q, k, **filters)
+        allowed = access.resolve(request.headers, request.client.host if request.client else None)
+    except access.AccessDenied as denied:
+        return JSONResponse(status_code=denied.status_code, content={"detail": denied.detail}, headers=NO_STORE)
+
+    try:
+        filters = _filter_kwargs(
+            question.topic, question.min_year, question.max_year, question.min_citations, question.source, question.section
+        )
+        result = answer(question.q, question.k, **filters, provider=allowed.provider, api_key=allowed.api_key)
     except AnswerError as error:
-        raise HTTPException(status_code=502, detail=str(error)) from error
+        return JSONResponse(status_code=502, content={"detail": str(error)}, headers=NO_STORE)
+    except HTTPException:
+        raise
+    except Exception:
+        # A bug, or an SDK error nobody expected. Its message could hold anything, so the log gets
+        # the traceback with every key blanked, and the caller gets a fixed sentence.
+        log.error("Unexpected error in /ask:\n%s", without_secrets(traceback.format_exc(), allowed.api_key))
+        return JSONResponse(status_code=500, content={"detail": "Something went wrong while answering."}, headers=NO_STORE)
+    return JSONResponse(result, headers=NO_STORE)

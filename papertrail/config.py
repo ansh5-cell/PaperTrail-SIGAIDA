@@ -22,8 +22,35 @@ CLAUDE_MODEL = "claude-opus-5-5"
 
 load_dotenv(ROOT / ".env")
 
-# Needed for /ask (Claude answers). Get one at https://console.anthropic.com
-ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "")
+# --- /ask credentials -------------------------------------------------------------------------
+# The server's own keys. In production they are only ever used after the owner passcode has been
+# checked (see papertrail/access.py). A visitor's own key never touches these settings.
+# Claude: https://console.anthropic.com   OpenAI: https://platform.openai.com/api-keys
+ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "").strip()
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "").strip()
+
+# The OpenAI model is a setting because OpenAI renames its line-up often. The default is the
+# mid-priced general model on https://developers.openai.com/api/docs/models (checked 2026-12-06).
+OPENAI_MODEL = os.getenv("OPENAI_MODEL", "").strip() or "gpt-6.2-sol"
+
+# The owner's passcode unlocks the server's key for OWNER_PROVIDER. Empty means the passcode
+# path is off: no passcode, including an empty one, unlocks anything.
+OWNER_PASSCODE = os.getenv("OWNER_PASSCODE", "").strip()
+OWNER_PROVIDER = os.getenv("OWNER_PROVIDER", "").strip().lower() or "openai"
+
+# The production switch. A deploy sets PAPERTRAIL_ENV=production. Then /ask never uses the
+# server's key without the passcode, whatever else is or isn't configured.
+# Only the values below mean "a developer's own machine", so a typo ("prod", "Production ")
+# fails closed. Vercel sets VERCEL=1 on every deployment, which counts as production too, so a
+# deploy that forgets the variable is still locked.
+LOCAL_ENVIRONMENTS = {"", "local", "dev", "development"}
+
+
+def is_production(environ=os.environ) -> bool:
+    return environ.get("PAPERTRAIL_ENV", "").strip().lower() not in LOCAL_ENVIRONMENTS or bool(environ.get("VERCEL"))
+
+
+PRODUCTION = is_production()
 
 # Optional keys. Everything works without them, just with stricter rate limits.
 SEMANTIC_SCHOLAR_API_KEY = os.getenv("SEMANTIC_SCHOLAR_API_KEY", "")
