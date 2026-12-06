@@ -1,0 +1,278 @@
+"""The page's key and passcode handling, checked by running its own script under Node.
+
+The script is taken from what GET / serves, so this tests the code a browser would run. Node is
+only needed for the tests that execute it; they are skipped where Node isn't installed.
+"""
+
+import json
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+import pytest
+from fastapi.testclient import TestClient
+
+from papertrail import api
+
+HARNESS = Path(__file__).parent / "page_harness.js"
+KEY = "sk-ant-api03-PAGEtestKEY0123456789abcdefghijklmnopqrstuvwxyz"
+OPENAI_KEY = "sk-proj-PAGEtestKEY0123456789abcdefghijklmnopqrstuvwxyz"
+PASSCODE = "the-owner-passcode"
+PAPERS = [
+    {"title": f"Paper {n}", "authors": ["A"], "year": 2024, "abstract": "Text.", "url": "https://example.org/p", "source": "arxiv"}
+    for n in (1, 2, 3)
+]
+
+
+def page() -> str:
+    return TestClient(api.app).get("/").text
+
+
+def page_script() -> str:
+    return page().split("<script>")[1].split("</script>")[0]
+
+
+@pytest.fixture
+def play(tmp_path):
+    if shutil.which("node") is None:
+        pytest.skip("Node isn't installed")
+    (tmp_path / "page.js").write_text(page_script())
+
+    def run(*steps) -> dict:
+        (tmp_path / "steps.json").write_text(json.dumps(steps))
+        done = subprocess.run(
+            ["node", str(HARNESS), str(tmp_path / "page.js"), str(tmp_path / "steps.json")],
+            capture_output=True, text=True, timeout=30,
+        )
+        assert done.returncode == 0, done.stderr
+        return json.loads(done.stdout)
+
+    return run
+
+
+def asks(result: dict) -> list[dict]:
+    return [request for request in result["requests"] if request["url"].startswith("/ask")]
+
+
+# --- What the page is made of ----------------------------------------------------------------------
+
+
+def test_the_page_still_has_one_inline_script_and_no_inline_handlers():
+    html = page()
+    assert html.count("<script") == 1 and html.count("</script>") == 1
+    assert not re.search(r"\son[a-z]+\s*=\s*[\"']", html)
+    assert "javascript:" not in html
+    assert "http://" not in html.replace("http://www.w3.org", "") and "https://" not in html
+    assert not re.search(r"<(link|iframe|img|object|embed)\b", html)
+
+
+def test_the_key_fields_do_not_invite_the_browser_to_remember_them():
+    html = page()
+    for field in ("apiKey", "passcode"):
+        tag = re.search(rf'<input id="{field}"[^>]*>', html).group(0)
+        assert 'type="password"' in tag and 'autocomplete="off"' in tag
+        assert "value=" not in tag and "name=" not in tag
+    # The fields are outside the form, so nothing can submit them anywhere
+    form = html[html.index('<form id="form">') : html.index("</form>")]
+    assert "apiKey" not in form and "passcode" not in form
+
+
+def test_the_script_keeps_secrets_in_session_storage_and_sends_them_only_to_ask():
+    script = page_script()
+    assert "localStorage" not in script.replace("never localStorage", "")
+    assert "document.cookie" not in script and "indexedDB" not in script
+    # One place sends a request with headers, and its address is a fixed, same-site path
+    assert script.count("askHeaders()") == 2  # the definition and its one use
+    assert 'await fetch("/ask", { method: "POST", headers: askHeaders()' in script
+    assert script.count("fetch(") == 3  # /topics, /ask, /search
+    assert "X-Api-Key" not in script.replace('headers["X-Api-Key"] = key', "")
+    # The saved key is read in one function; nothing writes it into HTML or an address
+    assert script.count("tab.get(STORE.key)") == 1
+    assert script.count("tab.get(STORE.passcode)") == 2  # the state label (as a yes/no) and askHeaders
+
+
+# --- The key flow, executed ------------------------------------------------------------------------
+
+
+def test_saving_a_key_keeps_it_in_the_tab_and_sends_it_only_in_the_ask_headers(play):
+    result = play(
+        ["click", "toggleKey"],
+        ["type", "apiKey", f"  {KEY}  "],
+        ["click", "saveKey"],
+        ["type", "q", "what helps?"],
+        ["reply", 200, {"answer": "It helps [1].", "papers": PAPERS, "cited": [1], "provider": "anthropic"}],
+        ["submit", "ask"],
+        ["submit", "search"],
+    )
+    assert result["session"]["papertrail.key"] == KEY and result["session"]["papertrail.keyProvider"] == "anthropic"
+    assert result["local"] == {} and all(where == "session" for where, _, _ in result["storageWrites"])
+
+    (ask,) = asks(result)
+    assert ask["url"] == "/ask" and ask["method"] == "POST" and ask["credentials"] == "omit"
+    assert ask["headers"] == {"Content-Type": "application/json", "X-Provider": "anthropic", "X-Api-Key": KEY}
+    assert json.loads(ask["body"]) == {"q": "what helps?", "k": 5}
+
+    # Every other request, and everything on screen, is free of the key
+    for request in result["requests"]:
+        assert KEY not in request["url"] and KEY not in (request["body"] or "")
+        if not request["url"].startswith("/ask"):
+            assert request["headers"] == {}
+    assert KEY not in json.dumps(result["shown"])
+    assert result["shown"]["apiKey"]["value"] == ""  # the field is emptied once the key is saved
+    assert result["shown"]["keyState"]["text"] == "Claude key saved for this tab"
+    assert result["shown"]["forgetKey"]["hidden"] is False
+
+
+def test_forget_my_key_empties_the_tab_and_the_next_ask_carries_nothing(play):
+    result = play(
+        ["type", "apiKey", KEY],
+        ["key", "apiKey", "Enter"],
+        ["click", "forgetKey"],
+        ["type", "q", "what helps?"],
+        ["reply", 401, {"detail": "Asking needs an API key."}],
+        ["submit", "ask"],
+    )
+    assert "papertrail.key" not in result["session"] and "papertrail.keyProvider" not in result["session"]
+    assert "papertrail.passcode" not in result["session"]
+    assert KEY not in json.dumps(result["session"])
+    (ask,) = asks(result)
+    assert ask["headers"] == {"Content-Type": "application/json", "X-Provider": "anthropic"}
+    assert result["shown"]["forgetKey"]["hidden"] is True
+    assert result["shown"]["keyState"]["text"] == "No key yet"
+    # The refusal is shown, and the drawer opens so a key can be added
+    assert "Asking needs an API key." in result["shown"]["status"]["html"]
+    assert result["shown"]["keyDrawer"]["drawerClosed"] is False
+
+
+def test_switching_provider_drops_a_key_saved_for_the_other_one(play):
+    """A Claude key must never be sent under OpenAI's name, or the other way round."""
+    result = play(
+        ["type", "apiKey", KEY],
+        ["click", "saveKey"],
+        ["change", "provider", "openai"],
+        ["type", "q", "what helps?"],
+        ["reply", 401, {"detail": "Asking needs an API key."}],
+        ["submit", "ask"],
+        ["change", "provider", "anthropic"],
+        ["submit", "ask"],
+    )
+    first, second = asks(result)
+    assert first["headers"] == {"Content-Type": "application/json", "X-Provider": "openai"}
+    assert second["headers"] == {"Content-Type": "application/json", "X-Provider": "anthropic"}  # gone, not hidden
+    assert "papertrail.key" not in result["session"]
+    assert result["session"]["papertrail.provider"] == "anthropic"
+
+
+def test_a_key_saved_for_openai_is_sent_as_openai(play):
+    result = play(
+        ["change", "provider", "openai"],
+        ["type", "apiKey", OPENAI_KEY],
+        ["click", "saveKey"],
+        ["type", "q", "what helps?"],
+        ["reply", 200, {"answer": "It helps [2].", "papers": PAPERS, "cited": [2], "provider": "openai"}],
+        ["submit", "ask"],
+    )
+    (ask,) = asks(result)
+    assert ask["headers"] == {"Content-Type": "application/json", "X-Provider": "openai", "X-Api-Key": OPENAI_KEY}
+    assert result["shown"]["askLabel"]["text"] == "Ask OpenAI"
+    assert "OpenAI Synthesis" in result["shown"]["results"]["html"]
+
+
+def test_the_key_and_provider_survive_a_reload_of_the_tab_but_only_in_session_storage(play):
+    result = play(
+        ["change", "provider", "openai"],
+        ["type", "apiKey", OPENAI_KEY],
+        ["click", "saveKey"],
+        ["reload"],
+        ["type", "q", "again"],
+        ["submit", "ask"],
+    )
+    (ask,) = asks(result)
+    assert ask["headers"]["X-Provider"] == "openai" and ask["headers"]["X-Api-Key"] == OPENAI_KEY
+    assert result["local"] == {}
+
+
+def test_a_tampered_stored_provider_cannot_send_the_key_under_another_name(play):
+    """sessionStorage edited by hand (or by an extension): the key stays tied to the provider it was saved for."""
+    result = play(
+        ["type", "apiKey", KEY],
+        ["click", "saveKey"],
+        ["change", "provider", "gemini<script>"],
+        ["type", "q", "x"],
+        ["submit", "ask"],
+    )
+    (ask,) = asks(result)
+    assert ask["headers"]["X-Provider"] == "anthropic"
+    assert "<script>" not in json.dumps(result["shown"]["askLabel"])
+
+
+def test_the_passcode_is_sent_instead_of_a_key_and_can_be_forgotten(play):
+    result = play(
+        ["type", "apiKey", KEY],
+        ["click", "saveKey"],
+        ["type", "passcode", PASSCODE],
+        ["key", "passcode", "Enter"],
+        ["type", "q", "what helps?"],
+        ["reply", 200, {"answer": "Yes [3].", "papers": PAPERS, "cited": [3], "provider": "openai"}],
+        ["submit", "ask"],
+        ["click", "forgetKey"],
+        ["submit", "ask"],
+    )
+    with_passcode, after_forgetting = asks(result)
+    assert with_passcode["headers"] == {"Content-Type": "application/json", "X-Provider": "anthropic", "X-Owner-Passcode": PASSCODE}
+    assert after_forgetting["headers"] == {"Content-Type": "application/json", "X-Provider": "anthropic"}
+    assert result["session"] == {} or set(result["session"]) <= {"papertrail.provider"}
+    assert PASSCODE not in json.dumps(result["shown"]) and KEY not in json.dumps(result["shown"])
+
+
+def test_with_storage_switched_off_the_key_still_works_for_this_page_load(play):
+    result = play(
+        ["storage", "throws"],
+        ["type", "apiKey", KEY],
+        ["click", "saveKey"],
+        ["type", "q", "x"],
+        ["submit", "ask"],
+        ["click", "forgetKey"],
+        ["submit", "ask"],
+    )
+    first, second = asks(result)
+    assert first["headers"]["X-Api-Key"] == KEY and "X-Api-Key" not in second["headers"]
+
+
+@pytest.mark.parametrize(
+    ("status", "body", "shown", "opens_drawer"),
+    [
+        (401, {"detail": "Asking needs an API key."}, "Asking needs an API key.", True),
+        (403, {"detail": "That passcode isn't right."}, "That passcode isn&#39;t right.", True),
+        (400, {"detail": "That doesn't look like an API key for the chosen provider."}, "That doesn&#39;t look like an API key", True),
+        (502, {"detail": "OpenAI rejected this API key."}, "OpenAI rejected this API key.", False),
+        (422, {"detail": [{"type": "string_too_long", "loc": ["body", "q"], "msg": "String should have at most 500 characters"}]}, "String should have at most 500 characters", False),
+        (500, {"detail": "<img src=x onerror=alert(1)>"}, "&lt;img src=x onerror=alert(1)&gt;", False),
+        (503, "not json", "Error 503", False),
+        (500, {"detail": {"nested": "object"}}, "Error 500", False),
+    ],
+)
+def test_error_states_render_as_text(play, status, body, shown, opens_drawer):
+    result = play(["type", "q", "x"], ["reply", status, body], ["submit", "ask"])
+    banner = result["shown"]["status"]["html"]
+    assert shown in banner and "<img" not in banner and "[object Object]" not in banner
+    assert result["shown"]["results"]["html"] == ""
+    assert result["shown"]["keyDrawer"]["drawerClosed"] is (not opens_drawer)
+
+
+@pytest.mark.parametrize("provider", ["anthropic", "openai", None, "evil<b>"])
+def test_citations_link_to_the_right_cards_whoever_answered(play, provider):
+    answer = "First [1]. Both [2][3]. Out of range [4] and [0]. Not a citation: x[12]."
+    result = play(
+        ["type", "q", "x"],
+        ["reply", 200, {"answer": answer, "papers": PAPERS, "cited": [1, 2, 3], "provider": provider}],
+        ["submit", "ask"],
+    )
+    html = result["shown"]["results"]["html"]
+    assert re.findall(r'href="#paper-(\d+)" data-target="paper-\d+">\[(\d+)\]', html) == [("1", "1"), ("2", "2"), ("3", "3")]
+    assert re.findall(r'<li class="paper" id="paper-(\d+)">', html) == ["1", "2", "3"]
+    assert html.count("Cited in answer") == 3
+    assert "[4]" in html and "[0]" in html and 'href="#paper-4"' not in html
+    heading = {"anthropic": "Claude Synthesis", "openai": "OpenAI Synthesis"}.get(provider, "Answer")
+    assert f'<h2 class="section-title">{heading}</h2>' in html and "evil" not in html

@@ -367,6 +367,59 @@
     background: var(--panel);
   }
 
+  /* Answer provider, API key and owner passcode */
+  /* `button { display: inline-flex }` above would otherwise show a hidden button */
+  [hidden] {
+    display: none !important;
+  }
+
+  .key-bar {
+    margin-top: 10px;
+    padding: 0 4px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+
+  .key-bar select {
+    padding: 5px 8px;
+    font: 13px inherit;
+    color: var(--text);
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+
+  .key-state {
+    color: var(--muted);
+  }
+
+  .key-state.ready {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .key-note {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+
+  .key-drawer {
+    grid-template-columns: minmax(180px, 2fr) auto minmax(140px, 1fr) auto;
+  }
+
+  @media (max-width: 640px) {
+    .key-drawer {
+      grid-template-columns: 1fr;
+    }
+  }
+
   /* Starter Prompts */
   .starters {
     margin-top: 22px;
@@ -652,7 +705,7 @@
 <main>
   <div class="hero">
     <h1>Research backed by real papers.</h1>
-    <p>Search full-text sections across arXiv, OpenAlex, and Semantic Scholar, or synthesize cited answers with Claude.</p>
+    <p>Search full-text sections across arXiv, OpenAlex, and Semantic Scholar, or synthesize cited answers with Claude or OpenAI.</p>
   </div>
 
   <form id="form">
@@ -668,7 +721,7 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M5.6 18.4l2.1-2.1m8.6-8.6 2.1-2.1"/>
             </svg>
-            Ask Claude
+            <span id="askLabel">Ask Claude</span>
           </button>
           <button type="submit" class="secondary" data-mode="search">Search</button>
         </div>
@@ -725,6 +778,35 @@
       </div>
     </div>
   </form>
+
+  <div class="key-bar">
+    <label for="provider">Answer with</label>
+    <select id="provider">
+      <option value="anthropic">Claude</option>
+      <option value="openai">OpenAI</option>
+    </select>
+    <span class="key-state" id="keyState" role="status"></span>
+    <button type="button" id="toggleKey" class="ghost">Add a key</button>
+    <button type="button" id="forgetKey" class="ghost" hidden>Forget my key</button>
+  </div>
+
+  <div class="filter-drawer key-drawer hidden" id="keyDrawer" aria-label="API key for answers">
+    <div class="filter-field">
+      <label for="apiKey" id="apiKeyLabel">Your Claude API key</label>
+      <input id="apiKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="sk-...">
+    </div>
+    <div class="filter-field">
+      <button type="button" id="saveKey" class="secondary" style="padding:8px 12px; font-size:13px;">Use this key</button>
+    </div>
+    <div class="filter-field">
+      <label for="passcode">Or owner passcode</label>
+      <input id="passcode" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+    </div>
+    <div class="filter-field">
+      <button type="button" id="savePasscode" class="secondary" style="padding:8px 12px; font-size:13px;">Use passcode</button>
+    </div>
+    <p class="key-note">Answers are written with your own API key. It is kept in this browser tab only, sent to this site with each question and passed on to the provider you chose, and never stored or logged by the server. Closing the tab, or "Forget my key", removes it. Search needs no key.</p>
+  </div>
 
   <div class="starters" id="starters">
     <button type="button" class="starter-btn" data-q="How do you reduce hallucination in retrieval-augmented generation?">Reduce hallucination in RAG</button>
@@ -899,7 +981,128 @@
       <ol class="papers">${items}</ol>`;
   }
 
-  function renderAnswer(text, paperCount) {
+  // ---- Who answers, and with whose key ----------------------------------------------------
+  // The key (or the owner passcode) lives in sessionStorage: this tab only, gone when it closes,
+  // never localStorage. It leaves the page in exactly one place, the headers of the POST to this
+  // site's own /ask. It is never put in a URL, and never written into the page.
+  const PROVIDERS = { anthropic: "Claude", openai: "OpenAI" };
+  const STORE = { provider: "papertrail.provider", key: "papertrail.key", keyProvider: "papertrail.keyProvider", passcode: "papertrail.passcode" };
+  const providerSelect = document.getElementById("provider");
+  const keyDrawer = document.getElementById("keyDrawer");
+  const keyInput = document.getElementById("apiKey");
+  const passcodeInput = document.getElementById("passcode");
+  const keyStateEl = document.getElementById("keyState");
+  const forgetBtn = document.getElementById("forgetKey");
+  const toggleKeyBtn = document.getElementById("toggleKey");
+
+  // Storage can be switched off (private modes, strict settings). Then the secret lasts until reload.
+  const memory = {};
+  const tab = {
+    get(name) {
+      try { return sessionStorage.getItem(name) ?? memory[name] ?? ""; } catch (_) { return memory[name] ?? ""; }
+    },
+    set(name, value) {
+      try { sessionStorage.setItem(name, value); } catch (_) { memory[name] = value; }
+    },
+    remove(name) {
+      delete memory[name];
+      try { sessionStorage.removeItem(name); } catch (_) {}
+    },
+  };
+
+  function providerLabel(name) {
+    return Object.hasOwn(PROVIDERS, name) ? PROVIDERS[name] : "";
+  }
+
+  function currentProvider() {
+    return Object.hasOwn(PROVIDERS, providerSelect.value) ? providerSelect.value : "anthropic";
+  }
+
+  // A key belongs to the provider it was saved for. It is only ever sent with that provider's name.
+  function savedKey() {
+    return tab.get(STORE.keyProvider) === currentProvider() ? tab.get(STORE.key) : "";
+  }
+
+  function forgetSecrets() {
+    [STORE.key, STORE.keyProvider, STORE.passcode].forEach(name => tab.remove(name));
+    keyInput.value = "";
+    passcodeInput.value = "";
+  }
+
+  function renderKeyState() {
+    const label = providerLabel(currentProvider());
+    const hasKey = Boolean(savedKey());
+    const hasPasscode = !hasKey && Boolean(tab.get(STORE.passcode));
+    document.getElementById("askLabel").textContent = hasPasscode ? "Ask" : `Ask ${label}`;
+    document.getElementById("apiKeyLabel").textContent = `Your ${label} API key`;
+    keyStateEl.textContent = hasKey ? `${label} key saved for this tab` : hasPasscode ? "Owner passcode saved for this tab" : "No key yet";
+    keyStateEl.classList.toggle("ready", hasKey || hasPasscode);
+    forgetBtn.hidden = !(hasKey || hasPasscode);
+    forgetBtn.textContent = hasPasscode ? "Forget my passcode" : "Forget my key";
+    toggleKeyBtn.textContent = hasKey || hasPasscode ? "Change" : "Add a key";
+  }
+
+  function saveKey() {
+    const key = keyInput.value.trim();
+    if (!key) return;
+    tab.set(STORE.key, key);
+    tab.set(STORE.keyProvider, currentProvider());
+    tab.remove(STORE.passcode);  // one or the other: the server would use the key anyway
+    keyInput.value = "";
+    passcodeInput.value = "";
+    keyDrawer.classList.add("hidden");
+    renderKeyState();
+  }
+
+  function savePasscode() {
+    const passcode = passcodeInput.value.trim();
+    if (!passcode) return;
+    tab.set(STORE.passcode, passcode);
+    tab.remove(STORE.key);
+    tab.remove(STORE.keyProvider);
+    keyInput.value = "";
+    passcodeInput.value = "";
+    keyDrawer.classList.add("hidden");
+    renderKeyState();
+  }
+
+  // The headers for one /ask request. Nothing else reads the saved key or passcode.
+  function askHeaders() {
+    const headers = { "Content-Type": "application/json", "X-Provider": currentProvider() };
+    const key = savedKey();
+    const passcode = tab.get(STORE.passcode);
+    if (key) headers["X-Api-Key"] = key;
+    else if (passcode) headers["X-Owner-Passcode"] = passcode;
+    return headers;
+  }
+
+  providerSelect.addEventListener("change", () => {
+    // A saved key was for the other provider. Drop it now, so it can't be sent under the wrong name.
+    if (tab.get(STORE.keyProvider) !== currentProvider()) {
+      tab.remove(STORE.key);
+      tab.remove(STORE.keyProvider);
+    }
+    keyInput.value = "";
+    tab.set(STORE.provider, currentProvider());
+    renderKeyState();
+  });
+
+  toggleKeyBtn.addEventListener("click", () => {
+    keyDrawer.classList.toggle("hidden");
+    if (!keyDrawer.classList.contains("hidden")) keyInput.focus();
+  });
+  forgetBtn.addEventListener("click", () => { forgetSecrets(); renderKeyState(); });
+  document.getElementById("saveKey").addEventListener("click", saveKey);
+  document.getElementById("savePasscode").addEventListener("click", savePasscode);
+  keyInput.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); saveKey(); } });
+  passcodeInput.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); savePasscode(); } });
+
+  if (Object.hasOwn(PROVIDERS, tab.get(STORE.provider))) providerSelect.value = tab.get(STORE.provider);
+  renderKeyState();
+
+  function renderAnswer(text, paperCount, provider) {
+    // The heading names who wrote the answer. Only the two known names are ever shown.
+    const heading = providerLabel(provider) ? `${providerLabel(provider)} Synthesis` : "Answer";
     // Only link numbers that have a source card; a stray [7] with 5 papers stays plain text
     const linked = escapeHtml(text).replace(/\[(\d+)\]/g, (match, n) =>
       n >= 1 && n <= paperCount
@@ -908,14 +1111,15 @@
     );
     return `
       <div class="section-header">
-        <h2 class="section-title">Claude Synthesis</h2>
+        <h2 class="section-title">${heading}</h2>
         <button type="button" class="ghost" id="copyAnswerBtn">Copy answer</button>
       </div>
       <div class="answer-card" id="answerCard">${linked}</div>`;
   }
 
-  function buildParams(q) {
-    const params = new URLSearchParams({ q, k: 5 });
+  // The question and filters, under the names both endpoints use
+  function buildQuery(q) {
+    const params = { q, k: 5 };
     const topic = topicSelect.value;
     const minYear = document.getElementById("minYear").value.trim();
     const maxYear = document.getElementById("maxYear").value.trim();
@@ -923,12 +1127,12 @@
     const source = document.getElementById("source").value;
     const section = document.getElementById("section").value;
 
-    if (topic) params.set("topic", topic);
-    if (minYear) params.set("min_year", minYear);
-    if (maxYear) params.set("max_year", maxYear);
-    if (minCitations) params.set("min_citations", minCitations);
-    if (source) params.set("source", source);
-    if (section) params.set("section", section);
+    if (topic) params.topic = topic;
+    if (minYear) params.min_year = minYear;
+    if (maxYear) params.max_year = maxYear;
+    if (minCitations) params.min_citations = minCitations;
+    if (source) params.source = source;
+    if (section) params.section = section;
     return params;
   }
 
@@ -943,14 +1147,26 @@
     statusEl.innerHTML = "";
     results.innerHTML = renderSkeleton(mode);
 
+    let needsKey = false;
     try {
-      const response = await fetch(`/${mode}?` + buildParams(q));
-      const data = await response.json();
-      if (!response.ok) throw new Error(data.detail?.[0]?.msg || data.detail || `Error ${response.status}`);
-      results.innerHTML = (data.answer ? renderAnswer(data.answer, data.papers.length) : "") + renderPapers(data.papers, data.cited);
+      const query = buildQuery(q);
+      // Asking is a POST: the question goes in the body and the key in a header, so neither is in
+      // the address, the history or an access log. The path is fixed and relative: this site only.
+      const response = mode === "ask"
+        ? await fetch("/ask", { method: "POST", headers: askHeaders(), body: JSON.stringify(query), credentials: "omit", cache: "no-store", redirect: "error" })
+        : await fetch("/search?" + new URLSearchParams(query));
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        needsKey = mode === "ask" && [400, 401, 403].includes(response.status);
+        const detail = Array.isArray(data.detail) ? data.detail[0]?.msg : data.detail;
+        throw new Error(typeof detail === "string" && detail ? detail : `Error ${response.status}`);
+      }
+      results.innerHTML = (data.answer ? renderAnswer(data.answer, data.papers.length, data.provider) : "") + renderPapers(data.papers, data.cited);
     } catch (error) {
       results.innerHTML = "";
       statusEl.innerHTML = `<div class="error-banner">${escapeHtml(error.message)}</div>`;
+      // A missing, malformed or refused credential: open the drawer where it can be fixed
+      if (needsKey) keyDrawer.classList.remove("hidden");
     } finally {
       form.querySelectorAll("button").forEach(b => b.disabled = false);
     }
