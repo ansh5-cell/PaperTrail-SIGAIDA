@@ -206,7 +206,7 @@ key its own project or workspace with a monthly spend limit. In production the i
 | `GET /search?q=...&k=5` | The `k` most related papers (1–20). `q` can be up to 500 characters. Each has title, abstract, authors, year, source, citation count, URL, similarity score, and the section and text that matched. |
 | `POST /ask` | A cited answer. The JSON body holds `q`, `k` (1–10, default 5) and the filters below. Credentials are request headers (next table). Returns `answer` with inline `[n]` citations, the `papers` it was given, `cited` (the numbers of the papers the answer actually cites), `model`, and `provider`. When no papers match, it says so without calling a model (`model` and `provider` are `null`). |
 | `GET /topics` | The topic collections and how many chunks each one holds (0 means not built yet). |
-| `GET /health` | 200 with the number of indexed chunks, or 503 if the index is empty. It doesn't load a model or call a provider. |
+| `GET /health` | 200 with the number of indexed chunks, or 503 if the index is empty. In production the 200 is only `{"status": "ok"}`. It doesn't load a model or call a provider. |
 
 `/ask` is a `POST` so that the question, the key and the passcode never appear in a URL, the browser
 history or an access log. Its headers:

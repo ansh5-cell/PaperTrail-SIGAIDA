@@ -132,6 +132,19 @@ def test_health_fails_when_nothing_is_indexed(monkeypatch):
     assert "index is empty" in response.json()["detail"]
 
 
+def test_health_says_only_ok_in_production(monkeypatch):
+    monkeypatch.setattr(config, "PRODUCTION", True)
+    monkeypatch.setattr(api, "index_size", lambda: 190)
+    response = client.get("/health")
+    assert response.status_code == 200
+    assert response.json() == {"status": "ok"}
+
+    monkeypatch.setattr(api, "index_size", lambda: 0)
+    response = client.get("/health")
+    assert response.status_code == 503
+    assert response.json() == {"detail": "Not ready."}
+
+
 def never_called(*args, **kwargs):
     raise AssertionError("the request should have been rejected before any work was done")
 

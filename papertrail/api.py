@@ -168,10 +168,16 @@ def home() -> HTMLResponse:
 def health() -> dict:
     """Readiness check for deploys and uptime monitors.
 
-    It only opens the vector database, so it stays fast and free: no model is loaded and Claude is
-    not called. An empty index is a failure, because every search would come back with nothing.
+    It only opens the index, so it stays fast and free: no model is loaded and no provider is
+    called. An empty index is a failure, because every search would come back with nothing.
+    On a public deploy the answer is only "ok" or "not ready": how much is indexed is nobody's
+    business but the owner's (SECURITY_AUDIT.md F15).
     """
     chunks = index_size()
+    if config.PRODUCTION:
+        if not chunks:
+            raise HTTPException(status_code=503, detail="Not ready.")
+        return {"status": "ok"}
     if not chunks:
         raise HTTPException(status_code=503, detail="The index is empty. Run python -m papertrail.pipeline first.")
     return {"status": "ok", "indexed_chunks": chunks}
