@@ -35,6 +35,10 @@ MAX_CITATIONS_FILTER = 10_000_000
 SOURCE_PATTERN = "^(arxiv|semantic_scholar|openalex)?$"
 SECTION_PATTERN = "^[A-Za-z ]{0,40}$"
 MAX_TOPIC_CHARS = 100
+# The largest valid /ask body (500 four-byte characters and every filter) is under 3 KB
+MAX_ASK_BODY_BYTES = 16_384
+TOO_LARGE = "The request is too large. A question is at most 500 characters."
+UNKNOWN_FIELD = "Unknown field. /ask takes q, k, topic, min_year, max_year, min_citations, source and section."
 
 
 
@@ -62,8 +66,51 @@ async def validation_error(request: Request, error: RequestValidationError) -> J
     the wrong place (a body field, a query parameter) would get the key back in the response, and
     from there it reaches browser consoles, proxies and error trackers.
     """
-    detail = [{"type": e.get("type"), "loc": e.get("loc"), "msg": e.get("msg")} for e in error.errors()]
+    detail = []
+    for problem in error.errors():
+        entry = {"type": problem.get("type"), "loc": problem.get("loc"), "msg": problem.get("msg")}
+        if entry["type"] == "extra_forbidden":
+            # The place of an unknown field is its name, which the caller chose: don't repeat it
+            entry = {"type": "extra_forbidden", "loc": ["body"], "msg": UNKNOWN_FIELD}
+        if entry not in detail:
+            detail.append(entry)
     return JSONResponse(status_code=422, content={"detail": detail})
+
+
+class AskBodyLimit:
+    """Stop reading the body of POST /ask once it is larger than any real question could be.
+
+    Without this the whole body, however large, was read into memory and parsed before the
+    500-character limit on the question could reject it. The declared Content-Length is checked
+    first; a body sent in chunks has none, so the bytes are also counted as they arrive.
+    """
+
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http" or scope["method"] != "POST" or scope["path"].rstrip("/") != "/ask":
+            await self.app(scope, receive, send)
+            return
+        declared = dict(scope["headers"]).get(b"content-length", b"0")
+        too_large = not declared.isdigit() or int(declared) > MAX_ASK_BODY_BYTES
+        seen = 0
+
+        async def limited_receive():
+            nonlocal seen
+            if too_large:
+                raise HTTPException(status_code=413, detail=TOO_LARGE)
+            message = await receive()
+            if message["type"] == "http.request":
+                seen += len(message.get("body", b""))
+                if seen > MAX_ASK_BODY_BYTES:
+                    raise HTTPException(status_code=413, detail=TOO_LARGE)
+            return message
+
+        await self.app(scope, limited_receive, send)
+
+
+app.add_middleware(AskBodyLimit)
 
 
 # Sent with every response. They cost nothing and close off whole classes of browser attacks:
@@ -192,7 +239,8 @@ class Question(BaseModel):
     # An unknown field is an error, so a key sent in the body by mistake is noticed, not ignored
     model_config = ConfigDict(extra="forbid")
 
-    q: str = Field(min_length=1, max_length=MAX_QUESTION_CHARS, description="The question to answer")
+    # \S: at least one character that isn't whitespace. A blank question would still be answered, and paid for.
+    q: str = Field(min_length=1, max_length=MAX_QUESTION_CHARS, pattern=r"\S", description="The question to answer")
     k: int = Field(5, ge=1, le=MAX_ASK_PAPERS, description="How many papers to give the model")
     topic: str | None = Field(None, max_length=MAX_TOPIC_CHARS, description="Research topic collection to search")
     min_year: int | None = Field(None, ge=1900, le=2100, description="Minimum publication year")

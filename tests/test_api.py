@@ -141,12 +141,18 @@ def send(client, path, params):
     return client.post(path, json=params) if path == "/ask" else client.get(path, params=params)
 
 
+def refused(response, sent) -> bool:
+    """422 for a value that isn't allowed; 413 when /ask was sent more than any question needs."""
+    huge = len(str(sent)) > api.MAX_ASK_BODY_BYTES and response.request.method == "POST"
+    return response.status_code == (413 if huge else 422)
+
+
 @pytest.mark.parametrize("path", ["/search", "/ask"])
 def test_an_oversized_question_is_rejected_before_any_work(monkeypatch, local, path):
     monkeypatch.setattr(api, "search", never_called)
     monkeypatch.setattr(api, "answer", never_called)
     assert send(local, path, {"q": "x" * 501}).status_code == 422
-    assert send(local, path, {"q": "x " * 30_000}).status_code == 422
+    assert refused(send(local, path, {"q": "x " * 30_000}), "x " * 30_000)
 
 
 def test_ask_takes_fewer_papers_than_search(monkeypatch, local):
@@ -171,7 +177,7 @@ def test_filters_outside_their_known_values_are_rejected(monkeypatch, local, par
     monkeypatch.setattr(api, "search", never_called)
     monkeypatch.setattr(api, "answer", never_called)
     assert local.get("/search", params={"q": "rag", **params}).status_code == 422
-    assert local.post("/ask", json={"q": "rag", **params}).status_code == 422
+    assert refused(local.post("/ask", json={"q": "rag", **params}), params)
 
 
 def test_known_filter_values_still_pass(monkeypatch):
@@ -197,7 +203,7 @@ def test_a_topic_that_is_not_listed_is_rejected(monkeypatch, local, path, topic)
     monkeypatch.setattr(api, "list_topics", lambda: TOPICS)
     monkeypatch.setattr(api, "search", never_called)
     monkeypatch.setattr(api, "answer", never_called)
-    assert send(local, path, {"q": "rag", "topic": topic}).status_code == 422
+    assert refused(send(local, path, {"q": "rag", "topic": topic}), topic)
 
 
 @pytest.mark.parametrize("topic", ["LLMs & RAG", "default", "robotics & embodied ai", "Graph Neural Networks"])
@@ -290,3 +296,56 @@ def test_the_api_docs_are_off_in_production():
     # Credentials are read by hand, so the schema never describes them as validated parameters
     schema = client.get("/openapi.json").json()
     assert "parameters" not in schema["paths"]["/ask"]["post"]
+
+
+@pytest.mark.parametrize("blank", [" ", "   ", "\t\n", "  "])
+def test_a_blank_question_is_not_sent_to_a_model(monkeypatch, local, blank):
+    """Whitespace passed the one-character minimum, and /ask paid for an answer to nothing."""
+    monkeypatch.setattr(api, "answer", never_called)
+    response = local.post("/ask", json={"q": blank})
+    assert response.status_code == 422
+    assert response.json()["detail"][0]["loc"] == ["body", "q"]
+
+
+def test_a_422_does_not_repeat_a_field_name_the_caller_made_up(local):
+    """An unknown body field is named by the caller, so naming it back repeats their input."""
+    response = local.post("/ask", json={"q": "rag", "sk-proj-PASTEDasAfieldNAME0123456789": 1, "another": 2})
+    assert response.status_code == 422
+    assert "PASTEDasAfieldNAME" not in response.text and "another" not in response.text
+    assert response.json() == {"detail": [{"type": "extra_forbidden", "loc": ["body"], "msg": "Unknown field. /ask takes q, k, topic, min_year, max_year, min_citations, source and section."}]}
+
+
+@pytest.mark.parametrize("size", [api.MAX_ASK_BODY_BYTES + 1, 3_000_000])
+def test_an_oversized_body_is_refused_before_it_is_read(monkeypatch, local, size):
+    """A question is at most 500 characters. Megabytes of body were read and parsed before being rejected."""
+    monkeypatch.setattr(api, "answer", never_called)
+    read = []
+
+    def body():
+        read.append(1)
+        yield b'{"q": "' + b"x" * size + b'"}'
+
+    response = local.post("/ask", content=body(), headers={"Content-Type": "application/json", "Content-Length": str(size + 9)})
+    assert response.status_code == 413
+    assert response.json() == {"detail": "The request is too large. A question is at most 500 characters."}
+    assert response.headers["x-content-type-options"] == "nosniff"
+
+
+def test_a_body_with_no_declared_length_is_cut_off_at_the_limit(monkeypatch, local):
+    """Chunked uploads carry no Content-Length, so the cap also has to hold while reading."""
+    monkeypatch.setattr(api, "answer", never_called)
+
+    def chunks():
+        yield b'{"q": "'
+        for _ in range(200):
+            yield b"x" * 1024
+
+    response = local.post("/ask", content=chunks(), headers={"Content-Type": "application/json"})
+    assert response.status_code == 413
+
+
+def test_a_normal_question_fits_well_inside_the_limit(monkeypatch, local):
+    monkeypatch.setattr(api, "answer", lambda q, k, **how: {"question": q, "answer": "ok", "papers": []})
+    biggest = {"q": "é" * 500, "k": 10, "topic": "x" * 100, "min_year": 1900, "max_year": 2100, "min_citations": 10_000_000, "source": "semantic_scholar", "section": "s" * 40}
+    monkeypatch.setattr(api, "_check_topic", lambda topic: None)
+    assert local.post("/ask", json=biggest).status_code == 200
