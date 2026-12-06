@@ -1,0 +1,35 @@
+# What Vercel installs and runs. Local development uses requirements.txt, which adds torch,
+# sentence-transformers and Chroma: on Linux those come to about 2 GB (6 GB with the default GPU
+# wheels), and a Vercel function may hold 500 MB. The deploy searches with the same two models
+# on onnxruntime instead (papertrail/serving/). DEPLOY.md has the whole story.
+#
+# .vercelignore keeps requirements.txt out of the upload, so this is the only dependency list
+# Vercel sees. The versions are the ones in the tested local install: tests/test_deploy_config.py
+# fails if they drift apart.
+[project]
+name = "papertrail"
+version = "0.1.0"
+description = "Look up real research papers for an LLM."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.165.0",
+    "python-dotenv==1.2.4",
+    "requests==2.34.2",
+    "anthropic==2.15.0",
+    "openai==3.65.0",
+    "numpy==2.5.5",
+    "onnxruntime==1.32.0",
+    "tokenizers==0.23.3",
+]
+
+[tool.vercel]
+entrypoint = "papertrail.api:app"
+
+[tool.vercel.scripts]
+# Runs once per build, after the dependencies are installed: downloads the two ONNX models at a
+# pinned revision and checks their SHA-256. Nothing is downloaded while serving.
+build = "python -m papertrail.serving.fetch_models"
+
+[tool.uv]
+# An application, not a library: install the dependencies, don't build or install this project
+package = false

@@ -1,0 +1,14 @@
+# What gets uploaded to Vercel. Everything at the top level is left out unless it is named
+# below, so .env, data/, the tests and anything added later stay on the laptop by default.
+/*
+!/papertrail
+!/serving
+!/pyproject.toml
+!/vercel.json
+
+# The ONNX models are fetched during the build (python -m papertrail.serving.fetch_models).
+# A local copy is 181 MB, more than a Hobby upload may hold.
+/serving/models
+__pycache__
+*.pyc
+.DS_Store

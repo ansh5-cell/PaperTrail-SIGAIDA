@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "papertrail/api.py": {
+      "maxDuration": 180,
+      "excludeFiles": "{tests/**,eval/**,docs/**,data/**,.venv/**,.git/**,.claude/**,.pytest_cache/**,**/__pycache__/**,*.md,requirements*.txt,.env*}"
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "no-referrer" },
+        { "key": "Cross-Origin-Opener-Policy", "value": "same-origin" }
+      ]
+    }
+  ]
+}
