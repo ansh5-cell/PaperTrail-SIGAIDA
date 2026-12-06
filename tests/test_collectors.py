@@ -131,6 +131,54 @@ def test_semantic_scholar_rate_limit_preserves_cached_file(monkeypatch, tmp_path
     assert cached.read_bytes() == original
 
 
+class FakeClock:
+    """Stands in for the time module: sleeping moves the clock forward, nothing really waits."""
+
+    def __init__(self):
+        self.now = 1000.0
+
+    def monotonic(self):
+        return self.now
+
+    def sleep(self, seconds):
+        assert seconds >= 0
+        self.now += seconds
+
+
+def test_semantic_scholar_spaces_every_request_by_at_least_a_second(monkeypatch):
+    # The key allows one request a second. Moving to the next term, or a term with no results,
+    # used to send the next request at once; every request has to wait its turn.
+    clock = FakeClock()
+    sent_at = []
+
+    def respond(url, params, headers):
+        sent_at.append(clock.now)
+        clock.now += 0.05  # the request itself takes a little time
+        if params["query"] == "empty":
+            return SimpleNamespace(json=lambda: {"data": []})
+        if params["offset"] == 0:
+            item = {"paperId": params["query"], "title": "T", "abstract": "A.", "url": ""}
+            return SimpleNamespace(json=lambda: {"data": [item], "next": 100})
+        return SimpleNamespace(json=lambda: {"data": []})
+
+    monkeypatch.setattr(semantic_scholar, "time", clock)
+    monkeypatch.setattr(semantic_scholar, "get_with_retry", respond)
+    semantic_scholar.fetch_papers(30, terms=["one", "empty", "two", "three"])
+
+    assert len(sent_at) >= 6  # pages within a term, an empty term, and term changes
+    gaps = [later - earlier for earlier, later in zip(sent_at, sent_at[1:])]
+    assert min(gaps) >= 1.0
+    assert semantic_scholar.DELAY_SECONDS >= 1.0
+
+
+def test_semantic_scholar_first_request_does_not_wait(monkeypatch):
+    clock = FakeClock()
+    monkeypatch.setattr(semantic_scholar, "time", clock)
+    monkeypatch.setattr(semantic_scholar, "get_with_retry", lambda *a: SimpleNamespace(json=lambda: {"data": []}))
+    semantic_scholar.fetch_papers(5, terms=["one"])
+    assert clock.now == 1000.0
+
+
 def test_arxiv_query_drops_quotes_inside_a_term():
     # A quote inside the term would close the phrase early and turn it into a loose keyword match
     query = arxiv.build_query(['retrieval, "dense" passage'])
