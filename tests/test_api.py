@@ -294,7 +294,7 @@ def test_the_api_docs_are_off_in_production():
         assert public.get(path).status_code == 404
     assert TestClient(FastAPI(**api.docs_urls(production=False))).get("/openapi.json").status_code == 200
     # Credentials are read by hand, so the schema never describes them as validated parameters
-    schema = client.get("/openapi.json").json()
+    schema = api.app.openapi()  # built directly: the route itself is off unless .env says local
     assert "parameters" not in schema["paths"]["/ask"]["post"]
 
 

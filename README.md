@@ -152,7 +152,7 @@ uvicorn papertrail.api:app --reload
 Then open:
 
 - http://127.0.0.1:8000 for the web page
-- http://127.0.0.1:8000/docs for interactive API docs
+- http://127.0.0.1:8000/docs for interactive API docs (only with `PAPERTRAIL_ENV=local` in `.env`)
 
 ## Who can use `/ask`, and with whose key
 
@@ -168,9 +168,11 @@ this order:
    server's own key for the provider named by `OWNER_PROVIDER` (default `openai`). This is for the owner's
    live demos. With `OWNER_PASSCODE` empty, the passcode is off and no value unlocks anything.
 3. **Local development.** With no key and no passcode, `/ask` uses the server's own credentials (the keys
-   in `.env`, or an `ant auth login` sign-in) only when all of these hold: `PAPERTRAIL_ENV` is not
-   production, `OWNER_PASSCODE` is empty, and the request came from this machine to `localhost` or
-   `127.0.0.1`. So `uvicorn` on your laptop works as it always did, with no headers.
+   in `.env`, or an `ant auth login` sign-in) only when all of these hold: `.env` says
+   `PAPERTRAIL_ENV=local`, `OWNER_PASSCODE` is empty, and the request came from this machine to
+   `localhost` or `127.0.0.1`. `.env.example` already has that line, so `uvicorn` on your laptop works
+   with no headers once you have copied it. Without the line the server behaves as a public deploy:
+   `/ask` answers 401 without a key or passcode, and `/docs` is off.
 
 Anything else gets a 401 that says how to add a key, and no search or model call is made. If a request
 carries both a key and a passcode, the key is used and the passcode is ignored, so sending your own key can
@@ -182,7 +184,7 @@ Set these on the deploy:
 
 | Variable | Value |
 |---|---|
-| `PAPERTRAIL_ENV` | `production`. This is the switch that turns the local-development fallback off. Any value other than empty, `local`, `dev` or `development` counts as production, and so does running on Vercel (`VERCEL=1`), so a typo or a forgotten variable fails closed. |
+| `PAPERTRAIL_ENV` | `production`. Only `local`, `dev` or `development` turn the local-development fallback on. Every other value counts as production, including an empty or missing variable, and so does running on Vercel (`VERCEL=1`), so a typo or a forgotten variable fails closed. |
 | `OWNER_PASSCODE` | A long random string, for example from `python -c "import secrets; print(secrets.token_urlsafe(32))"`. Leave it unset to allow visitor keys only. |
 | `OWNER_PROVIDER` | `openai` or `anthropic`: the provider the passcode unlocks. |
 | `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` | Only the key for `OWNER_PROVIDER`, and only if you set a passcode. Without a passcode the server needs no key at all. |

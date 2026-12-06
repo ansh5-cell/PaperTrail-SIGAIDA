@@ -38,12 +38,13 @@ OPENAI_MODEL = os.getenv("OPENAI_MODEL", "").strip() or "gpt-6.2-sol"
 OWNER_PASSCODE = os.getenv("OWNER_PASSCODE", "").strip()
 OWNER_PROVIDER = os.getenv("OWNER_PROVIDER", "").strip().lower() or "openai"
 
-# The production switch. A deploy sets PAPERTRAIL_ENV=production. Then /ask never uses the
-# server's key without the passcode, whatever else is or isn't configured.
-# Only the values below mean "a developer's own machine", so a typo ("prod", "Production ")
-# fails closed. Vercel sets VERCEL=1 on every deployment, which counts as production too, so a
-# deploy that forgets the variable is still locked.
-LOCAL_ENVIRONMENTS = {"", "local", "dev", "development"}
+# The production switch. Everything is production unless PAPERTRAIL_ENV says this is a developer's
+# own machine. In production /ask never uses the server's key without the passcode, whatever
+# else is or isn't configured.
+# Only the values below mean "local". An unset or empty variable is production, so a deploy that
+# forgets it is locked, and so is a typo ("locl"). Vercel sets VERCEL=1 on every deployment,
+# which is production whatever PAPERTRAIL_ENV says.
+LOCAL_ENVIRONMENTS = {"local", "dev", "development"}
 
 
 def is_production(environ=os.environ) -> bool:

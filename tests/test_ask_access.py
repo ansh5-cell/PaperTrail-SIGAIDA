@@ -286,8 +286,10 @@ def test_a_remote_caller_never_gets_the_fallback_even_with_the_switch_off(monkey
 @pytest.mark.parametrize(
     ("env", "production"),
     [
-        ({}, False),
+        ({}, True),  # a deploy that sets nothing is locked
+        ({"PAPERTRAIL_ENV": ""}, True),
         ({"PAPERTRAIL_ENV": "local"}, False),
+        ({"PAPERTRAIL_ENV": " Local "}, False),
         ({"PAPERTRAIL_ENV": "Development"}, False),
         ({"PAPERTRAIL_ENV": "production"}, True),
         ({"PAPERTRAIL_ENV": " PRODUCTION "}, True),
