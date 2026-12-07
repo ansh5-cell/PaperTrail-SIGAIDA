@@ -1,0 +1,3139 @@
+{
+"question": "How does compaction cause write stalls in LSM-tree key-value stores?",
+"terms": [
+"compaction",
+"write",
+"stalls",
+"lsm",
+"tree",
+"key",
+"value",
+"stores"
+],
+"fetched": "2026-12-06",
+"best_match": [
+{
+"id": "https://openalex.org/W3044644485",
+"title": "MatrixKV: Reducing Write Stalls and Write Amplification in LSM-tree Based {KV} Stores with Matrix Container in {NVM}",
+"publication_year": 2020,
+"cited_by_count": 203,
+"doi": null,
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ting Qiang Yao"
+}
+},
+{
+"author": {
+"display_name": "Yiwen Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jiguang Wan"
+}
+},
+{
+"author": {
+"display_name": "Qiu Cui"
+}
+},
+{
+"author": {
+"display_name": "Liu Tang"
+}
+},
+{
+"author": {
+"display_name": "Hong Jiang"
+}
+},
+{
+"author": {
+"display_name": "Changsheng M. Xie"
+}
+},
+{
+"author": {
+"display_name": "Xubin He"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.usenix.org/system/files/atc20-yao.pdf",
+"source": {
+"display_name": "USENIX Annual Technical Conference"
+}
+}
+},
+{
+"id": "https://openalex.org/W3031913307",
+"title": "FPGA-based Compaction Engine for Accelerating LSM-tree Key-Value Stores",
+"publication_year": 2020,
+"cited_by_count": 51,
+"doi": "https://doi.org/10.1109/icde48307.2020.00113",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xuan Sun"
+}
+},
+{
+"author": {
+"display_name": "Jinghuan Yu"
+}
+},
+{
+"author": {
+"display_name": "Zimeng Zhou"
+}
+},
+{
+"author": {
+"display_name": "Chun Jason Xue"
+}
+}
+],
+"abstract": "With the rapid growth of big data, LSM-tree based key-value stores are widely applied due to its high efficiency in write performance. Compaction plays a critical role in LSM-tree, which merges old data and could significantly reduce the overall throughput of the whole system especially for write-intensive workloads. Hardware acceleration for database is a popular trend in recent years. In this paper, we design and implement an FPGA-based compaction engine to accelerate compaction in LSM-tree based key-value stores. To take full advantage of the pipeline mechanism on FPGA, the key-value separation and index-data block separation strategies are proposed. In order to improve the compaction performance, the bandwidth of FPGA-chip is fully utilized. In addition, the proposed acceleration engine is integrated with a classic LSM-tree based store without modifications on the original storage format. The experimental results demonstrate that the proposed FPGA-based compaction engine can achieve up to 92.0x acceleration ratio compared with CPU baseline, and achieve up to 6.4x improvement on the throughput of random writes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/icde48307.2020.00113",
+"source": {
+"display_name": "IEEE International Conference on Data Engineering (ICDE)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4388977666",
+"title": "gLSM: Using GPGPU to Accelerate Compactions in LSM-tree-based Key-value Stores",
+"publication_year": 2024,
+"cited_by_count": 32,
+"doi": "https://doi.org/10.1145/3633782",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hui Sun"
+}
+},
+{
+"author": {
+"display_name": "Jinfeng Xu"
+}
+},
+{
+"author": {
+"display_name": "Xiangxiang Jiang"
+}
+},
+{
+"author": {
+"display_name": "Guanzhong Chen"
+}
+},
+{
+"author": {
+"display_name": "Yinliang Yue"
+}
+},
+{
+"author": {
+"display_name": "Xiao Qin"
+}
+}
+],
+"abstract": "Log-structured-merge tree or LSM-tree is a technological underpinning in key-value (KV) stores to support a wide range of performance-critical applications. By conducting data re-organization in the background by virtue of compaction operations, the KV stores have the potential to swiftly service write requests with sequential batched disk writes and read requests for KV items constantly sorted by the compaction. Compaction demands high I/O bandwidth and CPU speed to facilitate quality service to user read/write requests. With the emergence of high-speed SSDs, CPUs are increasingly becoming a performance bottleneck. To mitigate the bottleneck limiting the KV-store’s performance and that of the applications supported by the store, we propose a system - gLSM - to leverage GPGPU to remarkably accelerate the compaction operations. gLSM fully utilizes the parallelism and computational capability inside GPGPUs to improve the compaction performance. We design a driver framework to parallelize compaction operations handled between a pair of CPU and GPGPU. We employ data independence and GPGPU-orient radix-sorting algorithm to concurrently conduct compaction. A key-value separation method is devised to slash the transfer of data volume from CPU-side memory to the GPGPU counterpart. The results reveal that gLSM improves the throughput and compaction bandwidth by up to a factor of 2.9 and 26.0, respectively, compared with the four state-of-the-art KV stores. gLSM also reduces the write latency by 73.3%. gLSM exhibits a performance improvement by up to 45% compared against its variant where there are no KV separation and collaboration sort modules.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3633782",
+"source": {
+"display_name": "ACM Transactions on Storage"
+}
+}
+},
+{
+"id": "https://openalex.org/W4285210345",
+"title": "TriangleKV: Reducing Write Stalls and Write Amplification in LSM-Tree Based KV Stores With Triangle Container in NVM",
+"publication_year": 2022,
+"cited_by_count": 27,
+"doi": "https://doi.org/10.1109/tpds.2022.3188268",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chen Ding"
+}
+},
+{
+"author": {
+"display_name": "Ting Qiang Yao"
+}
+},
+{
+"author": {
+"display_name": "Hong Jiang"
+}
+},
+{
+"author": {
+"display_name": "Qiu Cui"
+}
+},
+{
+"author": {
+"display_name": "Liu Tang"
+}
+},
+{
+"author": {
+"display_name": "Yiwen Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jiguang Wan"
+}
+},
+{
+"author": {
+"display_name": "Zhihu Tan"
+}
+}
+],
+"abstract": "Popular LSM-tree based key-value stores suffer from suboptimal and unpredictable performance due to write amplification and write stalls that cause application performance to periodically drop to nearly zero. Our preliminary experimental studies reveal that (1) write stalls mainly stem from the significantly large amount of data involved in each compaction between$L_{0}$-$L_{1}$(i.e., the first two levels of LSM-tree), and (2) write amplification increases with the depth of LSM-trees. Existing work mainly focus on reducing write amplification, while only a couple of them target mitigating write stalls. In this paper, we exploit unique features of non-volatile memory (NVM) to address these two limitations and propose TriangleKV, a new LSM-tree based persistent KV store with multi-tier DRAM-NVM-SSD storage. TriangleKV's design principles include performing smaller and cheaper$L_{0}$-$L_{1}$compaction to reduce write stalls while reducing the depth of LSM-trees to mitigate write amplification. To this end, four novel techniques are proposed. First, we relocate and manage the$L_{0}$level in NVM with our proposedtriangle container. Second, the newright-angle side compactionis devised to compact$L_{0}$to$L_{1}$at fine-grained key ranges, thus substantially reducing the amount of compaction data. Third, TriangleKV increases the width of each level to decrease the depth of LSM-trees thus mitigating write amplification. Finally, thecross-row hint searchis introduced for the triangle container to keep adequate read performance. We implement TriangleKV based on MatrixKV and evaluate it on a hybrid DRAM/NVM/SSD system using Intel's latest 3D Xpoint NVM device Optane DC PMM. Evaluation results show that, with the same amount of NVM, TriangleKV outperforms RocksDB, NoveLSM and MatrixKV in 99th-percentile latencies by$5.5\\times$,$2.1\\times$and$1.1\\times$, and random write throughput by$4.9\\times$,$3.5\\times$and$1.4\\times$respectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tpds.2022.3188268",
+"source": {
+"display_name": "IEEE Transactions on Parallel and Distributed Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W3081387028",
+"title": "Adaptive Lower-level Driven Compaction to Optimize LSM-Tree Key-Value Stores",
+"publication_year": 2020,
+"cited_by_count": 28,
+"doi": "https://doi.org/10.1109/tkde.2020.3019264",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yunpeng Chai"
+}
+},
+{
+"author": {
+"display_name": "Yanfeng Chai"
+}
+},
+{
+"author": {
+"display_name": "Xin Wang"
+}
+},
+{
+"author": {
+"display_name": "Haocheng Wei"
+}
+},
+{
+"author": {
+"display_name": "Yangyang Wang"
+}
+}
+],
+"abstract": "Log-structured merge (LSM) tree key-value (KV) stores have been widely deployed in many NoSQL and SQL systems, serving online big data applications such as social networking, graph processing, machine learning, etc. The batch processing of sorted data merging (i.e., compaction) in LSM-tree key-value stores improves the write efficiency, and some lazy compaction methods have been proposed to accumulate more data within a batch. However, these batched writing methods lead to significant tail latency, which is unacceptable for online processing. Aiming to optimize both latency and throughput, we propose a novel Lower-level Driven Compaction (LDC) method which breaks the limitations of the traditional upper-level driven compaction manner and triggers practical compaction actions bottom-up, with the benefits of both decreasing the compaction granularity for smaller latency and reducing write amplification for higher throughput. Furthermore, we extend LDC to Adaptive LDC (ALDC) by adding an adaptive policy to adjust the key compaction threshold to fit the changes of workloads’ features. The experimental results indicate that ALDC reduces the tail latency significantly and meanwhile achieves a much higher and stable throughput compared with existing approaches.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tkde.2020.3019264",
+"source": {
+"display_name": "IEEE Transactions on Knowledge and Data Engineering"
+}
+}
+},
+{
+"id": "https://openalex.org/W7222984547",
+"title": "HFLSM: A Hybrid Flattened LSM-Tree for Write-Efficient Key-Value Stores",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/les.2026.3724139",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kun-Chi Chiang"
+}
+},
+{
+"author": {
+"display_name": "Chih-Yi Lyu"
+}
+},
+{
+"author": {
+"display_name": "Liang-Chi Chen"
+}
+},
+{
+"author": {
+"display_name": "Yu-Ming Chang"
+}
+},
+{
+"author": {
+"display_name": "Chien-Chung Ho"
+}
+},
+{
+"author": {
+"display_name": "Wei‐Kuan Shih"
+}
+}
+],
+"abstract": "Log-structured merge (LSM)-trees are widely used in write-intensive key-value stores, but compaction can cause write stalls and write amplification, especially when overlapping SSTables at level 0 ($L_{0}$) trigger costly$L_{0}$–$L_{1}$compactions. This letter presents Hybrid Flattened LSM-Tree (HFLSM), a hybrid flattened LSM-tree for non-volatile memory solid-state drive (NVM-SSD) storage systems. HFLSM places frequently compacted upper levels on NVM, expands level capacities to reduce compaction frequency, and restructures$L_{0}$based on SSTable overlap to limit$L_{0}$–$L_{1}$compaction. Preliminary results show that HFLSM improves random-write throughput by up to$2.71\\times $over LevelDB-NVM and reduces the write amplification factor (WAF) from 11.12 to 9.1, demonstrating improved write efficiency for NVM-based LSM-tree key-value stores.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/les.2026.3724139",
+"source": {
+"display_name": "IEEE Embedded Systems Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W4388240230",
+"title": "Improving LSM-Tree Based Key-Value Stores With Fine-Grained Compaction Mechanism",
+"publication_year": 2023,
+"cited_by_count": 17,
+"doi": "https://doi.org/10.1109/tcc.2023.3329646",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hui Sun"
+}
+},
+{
+"author": {
+"display_name": "Guanzhong Chen"
+}
+},
+{
+"author": {
+"display_name": "Yinliang Yue"
+}
+},
+{
+"author": {
+"display_name": "Xiao Qin"
+}
+}
+],
+"abstract": "LSM-tree-based key-value stores (KV stores) render high-performance read/write services to data-intensive applications. KV stores employ an SSTable-based Coarse-Grained Compaction (CGC) mechanism, which involves a huge amount of data that do not need to be updated, thereby bringing a high write amplification (WA) and long tail latency. To address this issue, we propose a Fine-Grained Compaction (FGC) mechanism anchored on a Log-Structured patched-Merge tree (LSpM-tree) - a new data organization that averts rewriting irrelevant data into disks amid compaction. A cluster, the basic unit in FGC, encloses several patches and a redirection table, where each patch has an array of KV regions. We devise three compaction modes powered by the LSpM-tree, and we implement a high-performance key-value store, named FGKV. The extensive experiments show that FGKV improves the random-write throughput by up to 121%, 36.8%, 38.6%, and 15.2% compared with LevelDB, RocksDB, LDC, and ALDC, respectively. FGKV lowers the WA of the alternative KV stores by up to 50%. FGKV boosts read performance by up to 122%, 51.4%, 96.6%, and 368%, respectively, and FGKV curbs the 99th percentile latency of LevelDB, RocksDB, LDC, and ALDC by up to 78.2%, 77.6%, 78.3%, and 73.1% under YCSB A, respectively. Moreover, FGKV is readily extended to the other KV stores",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tcc.2023.3329646",
+"source": {
+"display_name": "IEEE Transactions on Cloud Computing"
+}
+}
+},
+{
+"id": "https://openalex.org/W4401943810",
+"title": "Coordinating Compaction Between LSM-Tree Based Key-Value Stores for Edge Federation",
+"publication_year": 2024,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.1109/cloud62652.2024.00054",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeeseob Kim"
+}
+},
+{
+"author": {
+"display_name": "Honghyeon Yoo"
+}
+},
+{
+"author": {
+"display_name": "Seungjae Lee"
+}
+},
+{
+"author": {
+"display_name": "Hongsu Byun"
+}
+},
+{
+"author": {
+"display_name": "Sungyong Park"
+}
+}
+],
+"abstract": "Edge computing environments increasingly demand real-time data processing, leading to the adoption of log-structured merge-tree based key-value stores (LSM-KVS) for efficient data handling. LSM-KVS periodically runs compaction operations in the background to manage the database. However compaction delays cause write stalls, which lead to degraded throughput of LSM-KVS and system performance on resource-limited edge servers. An edge federation environment, which shares resources and tasks between edge servers, can alleviate the resource limitations. Such environments can leverage com-paction offloading where another server performs CPU-intensive compaction operations instead. But coordinating compaction offloading is an important challenge, as the performance of the server performing the compaction can be degraded. In this paper, we propose Edgepilot. Edgepilot is scheduling mechanism of compaction offloading that is designed for LSM-KVS within edge federation. Edgepilot schedules where to reallocate compactions among the edge servers. This is achieved by considering the resource and computing power of each server. As a result, the overall resource efficiency and compaction throughput are increased. In addition, Edgepi-lotprovides Edgecode to determine the effectiveness of compaction offloading. Edgecode is a mathematical modeling based on compaction processing data to approximate inter-server compaction processing times. Edgepilot is implemented on the prominent LSM-KVS, RocksDB v8.3.2, and demonstrates notable improvements compared to the conventional RocksDB. The overall write stall duration of the system is reduced by up to 71 %, and throughput is increased by 17%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/cloud62652.2024.00054",
+"source": {
+"display_name": "IEEE ... International Conference on Cloud Computing"
+}
+}
+},
+{
+"id": "https://openalex.org/W3137865598",
+"title": "Optimization of LSM-Tree for Key-Value Stores",
+"publication_year": 2020,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.7544/issn1000-1239.2020.20190551",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shang-Yu Wu"
+}
+},
+{
+"author": {
+"display_name": "Jingwen Xie"
+}
+},
+{
+"author": {
+"display_name": "Yi Wang"
+}
+}
+],
+"abstract": "日志结构合并树(log-structured merge tree, LSM-Tree)是一种针对写优化的数据结构，广泛应用于当代主流键值存储系统之中，用于处理当今世界海量多样化的数据.LSM-Tree通过批量处理的方式将随机写请求转换为顺序写请求，以保持极高的写效率.但LSM-Tree仍存在2个不足：一是数据的流动方向是单向的且固定不变.存储在LSM-Tree底部的数据将被一直保留底部，直到它们成为旧数据被压缩操作删除.访问这些数据将使读放大问题变得更加严重.二是LSM-Tree中的数据分布并未考虑访问频率的影响，这将导致访问延迟不平衡的问题.访问高频的低层数据将产生更高的访问延迟.提出了一种基于访问频率分布的上浮式键值存储结构(floating key-value, FloatKV).FloatKV首先在内存中提出了一种新的数据存储结构(LRU and FIFO, LRFO)，其次在外存中设计了一种基于访问频率分布的上浮式键值存储策略.FloatKV记录外存中数据的访问频率，并根据访问频率来调整数据的存储位置，以减少访问延迟.为了验证FloatKV的可行性以及性能，使用标准数据库性能测试工具YSCB(yahoo! cloud serving benchmark)来进行评估，并将FloatKV与当前主流的技术进行比较.实验结果表明，FloatKV能够显著地提高读效率，并有效地减少了读放大问题.",
+"primary_location": {
+"landing_page_url": "https://crad.ict.ac.cn/EN/10.7544/issn1000-1239.2020.20190551",
+"source": {
+"display_name": "Journal of Computer Research and Development"
+}
+}
+},
+{
+"id": "https://openalex.org/W4387251646",
+"title": "iKnowFirst: An Efficient DPU-Assisted Compaction for LSM-Tree-Based Key-Value Stores",
+"publication_year": 2023,
+"cited_by_count": 6,
+"doi": "https://doi.org/10.1109/asap57973.2023.00022",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiahong Chen"
+}
+},
+{
+"author": {
+"display_name": "Shengzhe Wang"
+}
+},
+{
+"author": {
+"display_name": "Zhihao Zhang"
+}
+},
+{
+"author": {
+"display_name": "Suzhen Wu"
+}
+},
+{
+"author": {
+"display_name": "Bo Mao"
+}
+}
+],
+"abstract": "In scenarios with write-intensive workloads, LSM-tree-based key-value stores, such as RocksDB, suffer from compaction-induced performance degradation. RocksDB provides configurable compaction options to mitigate the severe read/write amplification problems associated with compaction. The advent of the Data Processing Unit (DPU) allows us to better utilize the configurable options of RocksDB to guide the key-value store system in choosing a suitable compaction strategy with prior knowledge of the workload characteristics. This paper proposes iKnowFirst, an efficient DPU-assisted key-value store. iKnowFirst (1) sets a data buffer on the DPU and separates hot-cold data to relieve the pressure of subsequent LSM-tree compaction, (2) senses the characteristics of the workloads in advance, and dynamically guides RocksDB to choose different compaction modes or enable/disable compaction when the workloads change, to cope with the scenario of write outbreak, and (3) implements an auto-selecting interface for compaction strategies selection. Our prototype implementation and experimental results show that iKnowFirst achieves 3.2× improvement compared to the original RocksDB on write-intensive and highly skewed workloads while showing acceptable performance under read-intensive workloads.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/asap57973.2023.00022",
+"source": {
+"display_name": "IEEE International Conference on Application-specific Systems, Architectures and Processors (ASAP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4360764505",
+"title": "Improving Write Performance for LSM-tree-based Key-Value Stores with NV-Cache",
+"publication_year": 2022,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1109/ispa-bdcloud-socialcom-sustaincom57177.2022.00057",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xuzhen Jiang"
+}
+},
+{
+"author": {
+"display_name": "Miao Cai"
+}
+},
+{
+"author": {
+"display_name": "Baoliu Ye"
+}
+}
+],
+"abstract": "Log Structured Merge tree (LSM-tree) is widely used in modern key-value stores due to its superior write performance. However, current LSM-tree-based key-value stores suffer from two performance issues: (1) write stall caused by speed gap between fast DRAM and slow storage devices; (2) write amplification incurred by existing LSM-tree compaction. This paper proposes NV-Cache, a write-optimized non-volatile cache for LSM-tree-based key-value stores. We design a split LSM-tree over a hybrid storage hierarchy consisting of fast Non-Volatile Memory (NVM) and slow solid state drive (SSD). It promotes frequently-accessed, high LSM-tree levels onto fast NVM and offloads cold, large LSM-tree levels into the slow storage device. Further, we propose a range of techniques, including unsorted LSM-tree node layout, lightweight MemTable flush, write-optimal list compaction, and LRU-based NV-Cache eviction, to extensively optimize the write path. NV-Cache closes the performance gap between fast DRAM and slow storage devices to prevent the write stall and reduce write amplification. We implement NV-Cache based on Google LevelDB and conduct a series of experiments using db_bench and YCSB workloads. Experiment results suggest that NV-Cache effectively prevents write stall, achieves 2.3× write reduction, and performs 54% better than LeveIDB., NoveLSM., and MatrixKV.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.1109/ispa-bdcloud-socialcom-sustaincom57177.2022.00057",
+"source": {
+"display_name": "IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4400909794",
+"title": "Enhancing LSM-Tree Key-Value Stores for Read-Modify-Writes via Key-Delta Separation",
+"publication_year": 2024,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.1109/icde60146.2024.00375",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jinhong Li"
+}
+},
+{
+"author": {
+"display_name": "Yanjing Ren"
+}
+},
+{
+"author": {
+"display_name": "Shujie Han"
+}
+},
+{
+"author": {
+"display_name": "Patrick P. C. Lee"
+}
+}
+],
+"abstract": "Read-modify-writes (RMWs) are increasingly observed in practical key-value (KV) storage workloads to support fine-grained updates. To make RMWs efficient, one approach is to write deltas (i.e., changes to current values) to the log-structured merge-tree (LSM-tree), yet it increases the read overhead caused by retrieving and combining a chain of deltas. We propose a notion called key-delta (KD) separation to support efficient reads and RMWs in LSM-tree KV stores under RMW-intensive workloads. KD separation aims to store deltas in separate storage areas and group deltas into storage units called buckets, such that all deltas of a key are kept in the same bucket and can be all together accessed in subsequent reads. To this end, we build KDSep, a middleware layer that realizes KD separation and integrates KDSep into state-of-the-art LSM-tree KV stores (e.g., RocksDB and BlobDB). We show that KDSep achieves significant I/O throughput gains and read latency reduction under RMW-intensive workloads while preserving the efficiency in general workloads.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/icde60146.2024.00375",
+"source": {
+"display_name": "IEEE International Conference on Data Engineering (ICDE)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3185533082",
+"title": "SFM: Mitigating Read/Write Amplification Problem of LSM-Tree-Based Key-Value Stores",
+"publication_year": 2021,
+"cited_by_count": 10,
+"doi": "https://doi.org/10.1109/access.2021.3098736",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hoyoung Lee"
+}
+},
+{
+"author": {
+"display_name": "Minho Lee"
+}
+},
+{
+"author": {
+"display_name": "Young Ik Eom"
+}
+}
+],
+"abstract": "Persistent key-value stores have been widely adopted as storage engines for modern IT infrastructures because they provide high performance with simple design principles. Moreover, many key-value stores commonly employ LSM-tree as their index structure due to its attractive features such as high write throughput and storage space efficiency. Unfortunately, LSM-tree has critical drawbacks in that it leads to write/read amplification problem. One of the prevalent solutions for remedying the write amplification problem is the tiering merge policy that reduces the number of rewrites by delaying merge operations. However, in spite of this advantage, the tiering merge policy may lead to a side-effect that induces high read amplification, increasing search/scan cost for upcoming read operations. In this paper, we concentrate on mitigating the high read amplification problem of the tiering merge policy, while maintaining its low write amplification. To achieve this, we propose a novel LSM-tree scheme, called Spatially Fragmented LSM-tree (SFM), which delays merge operations only for the non-read-intensive key-spaces. For this, SFM identifies the read intensity of each key-spaces by dynamically estimating their read/write hotness. We have implemented SFM based on PebblesDB and evaluated the performance benefits of our scheme under real-world workloads of Facebook. Experimental results clearly show that our scheme improves throughput by up to$1.67\\times $compared with the conventional schemes while maintaining low write amplification, and also indicate that its latency is lowered by up to 41.41% on average by mitigating the read amplification problem of the existing schemes, by up to 43.68%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/access.2021.3098736",
+"source": {
+"display_name": "IEEE Access"
+}
+}
+},
+{
+"id": "https://openalex.org/W4399174418",
+"title": "CaaS-LSM: Compaction-as-a-Service for LSM-based Key-Value Stores in Storage Disaggregated Infrastructure",
+"publication_year": 2024,
+"cited_by_count": 31,
+"doi": "https://doi.org/10.1145/3654927",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qiaolin Yu"
+}
+},
+{
+"author": {
+"display_name": "Chang Guo"
+}
+},
+{
+"author": {
+"display_name": "Jay Zhuang"
+}
+},
+{
+"author": {
+"display_name": "Viraj Thakkar"
+}
+},
+{
+"author": {
+"display_name": "Jianguo Wang"
+}
+},
+{
+"author": {
+"display_name": "Zhichao Cao"
+}
+}
+],
+"abstract": "Optimizing LSM-based Key-Value Stores (LSM-KVS) for disaggregated storage is essential to achieve better resource utilization, performance, and flexibility. Most of the existing studies focus on offloading the compaction to the storage nodes to mitigate the performance penalties caused by heavy network traffic between computing and storage. However, several critical issues are not addressed including the strong dependency between offloaded compaction and LSM-KVS, resource load-balancing, compaction scheduling, and complex transient errors. To address the aforementioned issues and limitations, in this paper, we propose CaaS-LSM, a novel disaggregated LSM-KVS with a new idea of Compaction-as-a-Service. CaaS-LSM brings three key contributions. First, CaaS-LSM decouples the compaction from LSM-KVS and achieves stateless execution to ensure high flexibility and avoid coordination overhead with LSM-KVS. Second, CaaS-LSM introduces a performance- and resource-optimized control plane to guarantee better performance and resource utilization via an adaptive run-time scheduling and management strategy. Third, CaaS-LSM addresses different levels of transient and execution errors via sophisticated error-handling logic. We implement the prototype of CaaS-LSM based on RocksDB and evaluate it with different LSM-based distributed databases (Kvrocks and Nebula). In the storage disaggregated setup, CaaS-LSM achieves up to 8X throughput improvement and reduces the P99 latency up to 98% compared with the conventional LSM-KVS, and up to 61% of improvement compared with state-of-the-art LSM-KVS optimized for disaggregated storage.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3654927",
+"source": {
+"display_name": "Proceedings of the ACM on Management of Data"
+}
+}
+},
+{
+"id": "https://openalex.org/W2770617898",
+"title": "Building Efficient Key-Value Stores via a Lightweight Compaction Tree",
+"publication_year": 2017,
+"cited_by_count": 53,
+"doi": "https://doi.org/10.1145/3139922",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ting Qiang Yao"
+}
+},
+{
+"author": {
+"display_name": "Jiguang Wan"
+}
+},
+{
+"author": {
+"display_name": "Ping Sheng Huang"
+}
+},
+{
+"author": {
+"display_name": "Xubin He"
+}
+},
+{
+"author": {
+"display_name": "Fei Wu"
+}
+},
+{
+"author": {
+"display_name": "Changsheng M. Xie"
+}
+}
+],
+"abstract": "Log-Structure Merge tree (LSM-tree) has been one of the mainstream indexes in key-value systems supporting a variety of write-intensive Internet applications in today’s data centers. However, the performance of LSM-tree is seriously hampered by constantly occurring compaction procedures, which incur significant write amplification and degrade the write throughput. To alleviate the performance degradation caused by compactions, we introduce a lightweight compaction tree (LWC-tree), a variant of LSM-tree index optimized for minimizing the write amplification and maximizing the system throughput. The lightweight compaction drastically decreases write amplification by appending data in a table and only merging the metadata that have much smaller size. Using our proposed LWC-tree, we have implemented three key-value LWC-stores on different storage mediums including Shingled Magnetic Recording (SMR) drives, Solid State Drives (SSD), and conventional Hard Disk Drives (HDDs). The LWC-store is particularly optimized for SMR drives, as it eliminates the multiplicative I/O amplification from both LSM-trees and SMR drives. Due to the lightweight compaction procedure, LWC-store reduces the write amplification by a factor of up to 5× compared to the popular LevelDB key-value store. Moreover, the random write throughput of the LWC-tree on SMR drives is significantly improved by up to 467% even compared with LevelDB on conventional HDDs. Furthermore, LWC-tree has wide applicability and delivers impressive performance improvement in various conditions, including different storage mediums (i.e., SMR, HDD, SSD) and various value sizes and access patterns (i.e., uniform and Zipfian).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3139922",
+"source": {
+"display_name": "ACM Transactions on Storage"
+}
+}
+},
+{
+"id": "https://openalex.org/W7128552286",
+"title": "C2LSM: A configuration paradigm for efficient compaction in LSM-tree-based key-value stores",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1016/j.future.2026.108425",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jinkang Lu"
+}
+},
+{
+"author": {
+"display_name": "Peixuan Li"
+}
+},
+{
+"author": {
+"display_name": "Cheng Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yukun Huang"
+}
+},
+{
+"author": {
+"display_name": "Qiang Cao"
+}
+},
+{
+"author": {
+"display_name": "Ping Xie"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.future.2026.108425",
+"source": {
+"display_name": "Future Generation Computer Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W7125398277",
+"title": "Reducing Write Stall and Write Amplification for LSM-Tree Based Key-Value Stores Using a Hybrid Compression Strategy",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1007/978-981-95-5716-5_26",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhicheng Bu"
+}
+},
+{
+"author": {
+"display_name": "Jinbao Wang"
+}
+},
+{
+"author": {
+"display_name": "Lina Chen"
+}
+},
+{
+"author": {
+"display_name": "Yaozong Yang"
+}
+},
+{
+"author": {
+"display_name": "Hong Gao"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-981-95-5716-5_26",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W7155426760",
+"title": "Compaction Size and Tail Latency in LSM-based Key-Value Stores",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1145/3805687.3806260",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Giorgos Xanthakis"
+}
+},
+{
+"author": {
+"display_name": "Antonis Katsarakis"
+}
+},
+{
+"author": {
+"display_name": "Georgios Saloustros"
+}
+},
+{
+"author": {
+"display_name": "Angelos Bilas"
+}
+}
+],
+"abstract": "Log-structured merge-tree (LSM) engines such as RocksDB achieve high write throughput by buffering updates in memory and propagating them to disk through background compactions. However, once intermediate levels become saturated, the engine must synchronously compact large volumes of data before it can accept new writes, leading to multi-second write stalls even at moderate overall storage utilization. We present Rabbit , a compaction design that bounds the amount of compulsory compaction work on the ingest path. Rather than relying on compaction scheduling or deferral, Rabbit changes the granularity at which compaction is performed and prioritizes low-amplification key ranges, allowing the engine to unblock writes after compacting abounded amount of data. Our evaluation using a RocksDB-based prototype shows that Rabbit performs subsecond write stalls in our evaluated workloads without increasing write amplification relative to the default leveled compaction policy.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3805687.3806260",
+"source": {
+"display_name": "Workshop on Challenges and Opportunities of Efficient and Performant Storage Systems (CHEOPS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4387918028",
+"title": "SplitDB: Closing the Performance Gap for LSM-Tree-Based Key-Value Stores",
+"publication_year": 2023,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.1109/tc.2023.3326982",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Miao Cai"
+}
+},
+{
+"author": {
+"display_name": "Xuzhen Jiang"
+}
+},
+{
+"author": {
+"display_name": "Junru Shen"
+}
+},
+{
+"author": {
+"display_name": "Baoliu Ye"
+}
+}
+],
+"abstract": "Log Structured Merge Tree (LSM tree) serves as the core data storage engine in modern key-value stores. Its adoption is rapidly accelerated with cloud computing and data center development. Acknowledging its widespread use, the LSM tree still faces severe performance issues such as write stall, write amplification, and read inefficiency. This article presents research on improving LSM-tree-based key-value store performance using emerging Non-Volatile Memory (NVM) technology. Our performance diagnosis reveals that the above-mentioned issues result primarily from intensive hot key-value data processing, which is compounded by slow storage devices. To address hotspot bottlenecks, we propose a split log-structured merge tree over hybrid storage by leveraging the intrinsic hot and cold data separation property of the LSM tree. Our approach promotes frequently accessed, small-sized high levels onto fast NVM and offloads the remaining cold, large-sized low levels into slow devices, effectively closing the performance gap for DRAM-disk-based LSM trees. Additionally, we optimize the split LSM tree read and write performance by proposing a variety of novel techniques. We build a hotspot-aware key-value database named SplitDB and perform extensive experiments. Experimental results demonstrate that SplitDB effectively prevents write stalls, achieves a 6-fold write reduction, and improves read throughputs by 3.5 times compared to state-of-the-art key-value databases.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tc.2023.3326982",
+"source": {
+"display_name": "IEEE Transactions on Computers"
+}
+}
+},
+{
+"id": "https://openalex.org/W1533567700",
+"title": "LSM-trie: an LSM-tree-based ultra-large key-value store for small data",
+"publication_year": 2015,
+"cited_by_count": 152,
+"doi": null,
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xingbo Wu"
+}
+},
+{
+"author": {
+"display_name": "Yuehai Xu"
+}
+},
+{
+"author": {
+"display_name": "Zili Shao"
+}
+},
+{
+"author": {
+"display_name": "Song Jiang"
+}
+}
+],
+"abstract": "Key-value (KV) stores have become a backbone of large-scale applications in today’s data centers. The data set of the store on a single server can grow to billions of KV items or many terabytes, while individual data items are often small (with their values as small as a couple of bytes). It is a daunting task to efficiently organize such an ultra-large KV store to support fast access. Current KV storage systems have one or more of the following inadequacies: (1) very high data write amplifications, (2) large index set, and (3) dramatic degradation of read per-formance with overspill index out of memory. To address the issue, we propose LSM-trie, a KV stor-age system that substantially reduces metadata for locat-ing KV items, reduces write amplification by an order of magnitude, and needs only two disk accesses with each KV read even when only less than 10 % of meta-data (Bloom filters) can be held in memory. To this end, LSM-trie constructs a trie, or a prefix tree, that stores data in a hierarchical structure and keeps re-organizing them using a compaction method much more efficient than that adopted for LSM-tree. Our experiments show that LSM-trie can improve write and read throughput of LevelDB, a state-of-the-art KV system, by up to 20 times and up to 10 times, respectively. 1",
+"primary_location": {
+"landing_page_url": "https://www.usenix.org/system/files/conference/atc15/atc15-paper-wu.pdf",
+"source": {
+"display_name": "USENIX Annual Technical Conference"
+}
+}
+},
+{
+"id": "https://openalex.org/W2889258430",
+"title": "Accordion: better memory organization for LSM key-value stores",
+"publication_year": 2018,
+"cited_by_count": 55,
+"doi": "https://doi.org/10.14778/3229863.3229873",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Edward Bortnikov"
+}
+},
+{
+"author": {
+"display_name": "Anastasia Braginsky"
+}
+},
+{
+"author": {
+"display_name": "Eshcar Hillel"
+}
+},
+{
+"author": {
+"display_name": "Idit Keidar"
+}
+},
+{
+"author": {
+"display_name": "Gali Sheffi"
+}
+}
+],
+"abstract": "Log-structured merge (LSM) stores have emerged as the technology of choice for building scalable write-intensive key-value storage systems. An LSM store replaces random I/O with sequential I/O by accumulating large batches of writes in a memory store prior to flushing them to log-structured disk storage; the latter is continuously re-organized in the background through a compaction process for efficiency of reads. Though inherent to the LSM design, frequent compactions are a major pain point because they slow down data store operations, primarily writes, and also increase disk wear. Another performance bottleneck in today's state-of-the-art LSM stores, in particular ones that use managed languages like Java, is the fragmented memory layout of their dynamic memory store. In this paper we show that these pain points may be mitigated via better organization of the memory store. We present Accordion - an algorithm that addresses these problems by re-applying the LSM design principles to memory management. Accordion is implemented in the production code of Apache HBase, where it was extensively evaluated. We demonstrate Accordion's double-digit performance gains versus the baseline HBase implementation and discuss some unexpected lessons learned in the process.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.14778/3229863.3229873",
+"source": {
+"display_name": "Proceedings of the VLDB Endowment"
+}
+}
+},
+{
+"id": "https://openalex.org/W4289533835",
+"title": "Reducing Write Amplification of LSM-Tree with Block-Grained Compaction",
+"publication_year": 2022,
+"cited_by_count": 35,
+"doi": "https://doi.org/10.1109/icde53745.2022.00279",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaoliang Wang"
+}
+},
+{
+"author": {
+"display_name": "Peiquan Jin"
+}
+},
+{
+"author": {
+"display_name": "Bei Hua"
+}
+},
+{
+"author": {
+"display_name": "Hai Long"
+}
+},
+{
+"author": {
+"display_name": "Wei Liang Huang"
+}
+}
+],
+"abstract": "LSM-tree has been widely used as a write-optimized storage engine in many key-value stores, such as LevelDB and RocksDB. However, conventional compaction operations on the LSM-tree need to read, merge, and write many SSTables, which we call Table Compaction in this paper. Table Compaction will cause two major problems, namely write amplification and block-cache invalidation. They will lower both write and read performance of the LSM-tree. To address these issues, we propose a novel compaction scheme named Block Compaction that adopts a block-grained merging policy to perform compaction operations on the LSM-tree. Block Compaction identifies the boundaries of data blocks and tries to avoid reusing data blocks, which not only reduces the write amplification but also alleviates the block-cache invalidation. We present cost analysis to theoretically demonstrate that Block Compaction is more efficient than the existing Table Compaction. Furthermore, we analyze the side-effects of Block Compaction and present three optimizations: (1) Selective Compaction is to reduce the space amplification of Block Compaction by integrating Table Compaction with Block Compaction. (2) Parallel Merging divides a compaction task into several sub-tasks and uses multiple workers to accomplish sub-tasks in parallel. (3) Lazy Deletion mitigates the overhead caused by traversing files at the tail of compaction operations. We implement a new key-value store named BlockDB based on Block Compaction and its optimizations. Then, we compare BlockDB with LevelDB, RocksDB, and L2SM using the YCSB benchmark. The results show that BlockDB can reduce write amplification up to 32% and running time by up to 43.6%, compared to its competitors. In addition, it can maintain the high performance for point lookups and range scans.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/icde53745.2022.00279",
+"source": {
+"display_name": "IEEE International Conference on Data Engineering (ICDE)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7151338900",
+"title": "PartitionKV: Redesigning LSM-tree KV Stores on NVMs with Adaptive Partitioning for Reducing Write Stalls and Amplification",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1145/3786676",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xingye Huang"
+}
+},
+{
+"author": {
+"display_name": "Jinyu Wu"
+}
+},
+{
+"author": {
+"display_name": "Xiaofang Xia"
+}
+},
+{
+"author": {
+"display_name": "Jiangtao Cui"
+}
+},
+{
+"author": {
+"display_name": "Hui Li"
+}
+},
+{
+"author": {
+"display_name": "Linlin Wang"
+}
+},
+{
+"author": {
+"display_name": "Feng Zhang"
+}
+}
+],
+"abstract": "In write-intensive applications, the log-structured merge (LSM) trees are widely used as the basic index structure of key-value (KV) stores. Existing works integrate NVM into traditional DRAM-SSD architecture to improve write performance. However, these works still suffer from significant write stalls and amplification, mainly due to the inefficient L 0 - L 1 compaction caused by the unordered nature of data in L 0 of LSM-trees. To address these issues, we propose PartitionKV, a novel LSM-tree based KV store designed for the DRAM-NVM-SSD storage architecture, which has three main design characteristics: (1) First, we design an ordered partition layer comprising multiple partitions to replace the Memtable components and L 0 of original LSM-trees. Incoming KVs are directly persisted into NVM Logs of designated partitions based upon keys. This design minimizes unnecessary data rewriting during compaction and can double as a write-ahead log, significantly reducing write amplification. (2) Second, we introduce an adaptive partitioning strategy that dynamically splits or merges partitions based on the number of overlapping SSTables, ensuring that an optimal amount of data is involved in each compaction. (3) Third, we propose a multithreaded compaction strategy where multiple threads leverage two priority lists to efficiently coordinate concurrent data compaction between the partition layer and L 1. By effectively integrating these two strategies, PartitionKV accelerates NVM space release and reduces write stalls significantly. We implement PartitionKV based on RocksDB and conduct extensive experiments to evaluate its performance. Results show that PartitionKV achieves 3.63× and 4.06× higher random write throughput than FlatLSM and MatrixKV, respectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3786676",
+"source": {
+"display_name": "Proceedings of the ACM on Management of Data"
+}
+}
+},
+{
+"id": "https://openalex.org/W3047801875",
+"title": "Cascaded Write Amplification of LSM-tree-based Key-Value Stores underlying Solid-State Disks",
+"publication_year": 2020,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1016/j.micpro.2020.103217",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hui Sun"
+}
+},
+{
+"author": {
+"display_name": "Shangshang Dai"
+}
+},
+{
+"author": {
+"display_name": "Jianzhong Huang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.micpro.2020.103217",
+"source": {
+"display_name": "Microprocessors and Microsystems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2977369423",
+"title": "Exploring Cascaded Write Amplification in LSM-Tree Based Key-Value Stores with Solid-State Disks",
+"publication_year": 2019,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1109/hpcc/smartcity/dss.2019.00287",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hui Sun"
+}
+},
+{
+"author": {
+"display_name": "Shangshang Dai"
+}
+},
+{
+"author": {
+"display_name": "Jianzhong Huang"
+}
+}
+],
+"abstract": "Log-structured merge tree (i.e., LSM-tree) based key-value stores, which are widely used in big-data applications, provide high performance. NAND Flash-based Solid state disks (i.e., SSDs) become the popular devices that alternative to hard disk drives (i.e., HDDs) because of the high performance and low power consumption. LSM-tree KV stores with SSDs are deployed in large-scale storage systems to achieve high performance in the cloud. However, the host-side write amplification in LSM-tree KV stores and the device-side write amplification in SSDs can impair the overall system performance. The former that is attributed to compaction has a burn on I/O bandwidth between two sides. The latter, which results from garbage collection in NAND Flash memory, blocks user I/Os from the host and degrades the SSD performance. In this study, we explored cascaded write amplification in LSM-tree KV stores with SSDs. Our primary goal is to comprehensively study two-level cascaded write amplification on the host and device sides. We quantitatively analyze the impact of two-level write amplification on overall performance. This work reveals details of cascaded write amplification and helps developers in the software stacks of LSM-tree based KV stores with SSDs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/hpcc/smartcity/dss.2019.00287",
+"source": {
+"display_name": "IEEE International Conference on High Performance Computing and Communications; IEEE International Conference on Smart City; IEEE International Conference on Data Science and Systems (HPCC/SmartCity/DSS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3210724489",
+"title": "Parallax: Hybrid Key-Value Placement in LSM-based Key-Value Stores",
+"publication_year": 2021,
+"cited_by_count": 35,
+"doi": "https://doi.org/10.1145/3472883.3487012",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Giorgos Xanthakis"
+}
+},
+{
+"author": {
+"display_name": "Giorgos Saloustros"
+}
+},
+{
+"author": {
+"display_name": "Nikos Batsaras"
+}
+},
+{
+"author": {
+"display_name": "Anastasios Papagiannis"
+}
+},
+{
+"author": {
+"display_name": "Angelos Bilas"
+}
+}
+],
+"abstract": "Key-value (KV) separation is a technique that introduces randomness in the I/O access patterns to reduce I/O amplification in LSM-based key-value stores. KV separation has a significant drawback that makes it less attractive: Delete and update operations in modern workloads result in frequent and expensive garbage collection (GC) in the value log. In this paper, we design and implement Parallax, which proposes hybrid KV placement to reduce GC overhead significantly and increases the benefits of using a log. We first model the benefits of KV separation for different KV pair sizes. We use this model to classify KV pairs in three categories small, medium, and large. Then, Parallax uses different approaches for each KV category: It always places large values in a log and small values in place. For medium values it uses a mixed strategy that combines the benefits of using a log and eliminates GC overhead as follows: It places medium values in a log for all but the last few (typically one or two) levels in the LSM structure, where it performs a full compaction, merges values in place, and reclaims log space without the need for GC. We evaluate Parallax against RocksDB that places all values in place and BlobDB that always performs KV separation. We find that Parallax increases throughput by up to 12.4x and 17.83x, decreases I/O amplification by up to 27.1x and 26x, and increases CPU efficiency by up to 18.7x and 28x, respectively, for all but scan-based YCSB workloads.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3472883.3487012",
+"source": {
+"display_name": "ACM Symposium on Cloud Computing (SoCC)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7124282945",
+"title": "Improving Compaction in LSM Tree by Applying Simple Copy to Key-Value Separated LSM-Tree",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5626/jok.2025.52.11.1002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chihyun Lee"
+}
+},
+{
+"author": {
+"display_name": "Sungho Moon"
+}
+},
+{
+"author": {
+"display_name": "Sangeun Chae"
+}
+},
+{
+"author": {
+"display_name": "Beomsuk Nam"
+}
+}
+],
+"abstract": "The LSM-Tree(Log-Structured Merge-Tree) is a widely adopted indexing structure known for its superior write performance across various application domains. However, a persistent performance bottleneck arises from write stalls caused by the relatively slow compaction process compared to the high rate of incoming data. Numerous studies, such as Key-Value Separated LSM-Tree and ZenFS, have been proposed to address this issue. In this paper, we introduce a method that replaces the LSM-Tree’s underlying file system with a ZNS-SSD (Zoned Namespace SSD) and leverages the simple copy to separate keys and values. This approach minimizes value-reading I/O from the disk while avoiding side effects like garbage collection, thereby accelerating the compaction process. We apply this technique to L0–L1 compaction and L0 compaction, effectively mitigating the write stall problem.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5626/jok.2025.52.11.1002",
+"source": {
+"display_name": "Journal of KIISE"
+}
+}
+},
+{
+"id": "https://openalex.org/W4318147146",
+"title": "Revisiting LSM-Tree-Based Key-Value Stores for ZNS SSDs",
+"publication_year": 2022,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.1109/bigdata55660.2022.10020961",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mingchen Lu"
+}
+},
+{
+"author": {
+"display_name": "Chen Tang"
+}
+},
+{
+"author": {
+"display_name": "Peiquan Jin"
+}
+}
+],
+"abstract": "The emergence of Zoned Namespaces SSDs, known as ZNS SSDs, has introduced new challenges and opportunities for key-value stores. Since LSM-tree has been widely adopted in key-value stores, such as RocksDB and HBase. Compared with traditional SSDs, ZNS SSDs have the advantages of lower over-provisioning costs, higher and more stable performance, and better space efficiency. However, ZNS SSDs also have some limitations like sequential writes on zones. To make ZNS SSDs efficient in LSM-tree-based key-value stores, it is necessary to revisit the LSM-tree to make it adapt to ZNS SSDs. In this paper, we first analyze the challenges of adapting LSM-tree to ZNS SSDs. Then, we propose a high-level architecture for a ZNS-SSD-aware LSM-tree-based key-value store.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.1109/bigdata55660.2022.10020961",
+"source": {
+"display_name": "IEEE International Conference on Big Data (BigData)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3148141054",
+"title": "Nova-LSM: A Distributed, Component-based LSM-tree Key-value Store",
+"publication_year": 2021,
+"cited_by_count": 70,
+"doi": "https://doi.org/10.1145/3448016.3457297",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Haoyu Huang"
+}
+},
+{
+"author": {
+"display_name": "Shahram Ghandeharizadeh"
+}
+}
+],
+"abstract": "The cloud infrastructure motivates disaggregation of monolithic data stores into components that are assembled together based on an application's workload. This study investigates disaggregation of an LSM-tree key-value store into components that communicate using RDMA. These components separate storage from processing, enabling processing components to share storage bandwidth and space. The processing components scatter blocks of a file (SSTable) across an arbitrary number of storage components and balance load across them using power-of-d. They construct ranges dynamically at runtime to parallelize compaction and enhance performance. Each component has configuration knobs that control its scalability. The resulting component-based system, Nova-LSM, is elastic. It outperforms its monolithic counterparts, both LevelDB and RocksDB, by several orders of magnitude with workloads that exhibit a skewed pattern of access to data.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3448016.3457297",
+"source": {
+"display_name": "ACM SIGMOD International Conference on Management of Data (SIGMOD)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2943107952",
+"title": "Collaborative Compaction Optimization System using Near-Data Processing for LSM-tree-based Key-Value Stores",
+"publication_year": 2019,
+"cited_by_count": 12,
+"doi": "https://doi.org/10.1016/j.jpdc.2019.04.011",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hui Sun"
+}
+},
+{
+"author": {
+"display_name": "Wei Liu"
+}
+},
+{
+"author": {
+"display_name": "Jianzhong Huang"
+}
+},
+{
+"author": {
+"display_name": "Weisong Shi"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jpdc.2019.04.011",
+"source": {
+"display_name": "Journal of Parallel and Distributed Computing"
+}
+}
+},
+{
+"id": "https://openalex.org/W7171978826",
+"title": "BucketLSM: Breaking the Compaction Scalability Barrier in LSM-Based Key-Value Stores",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/ccgrid68966.2026.00065",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jaewan Park"
+}
+},
+{
+"author": {
+"display_name": "Kyungwook Min"
+}
+},
+{
+"author": {
+"display_name": "Sungjin Byeon"
+}
+},
+{
+"author": {
+"display_name": "Taewan Noh"
+}
+},
+{
+"author": {
+"display_name": "Hyungi Park"
+}
+},
+{
+"author": {
+"display_name": "Xubin He"
+}
+},
+{
+"author": {
+"display_name": "Hong-Yeon Kim"
+}
+},
+{
+"author": {
+"display_name": "Youngjae Kim"
+}
+}
+],
+"abstract": "LSM-tree-based key-value stores serve as the storage backbone for a wide range of cloud services, where write throughput and read latency directly determine quality of service. These systems adopt an append-only write strategy that buffers writes in memory and flushes them to disk as separate files, achieving high write throughput at the cost of accumulating multiple versions of the same key across files. A background process called compaction periodically merges these files to eliminate redundant entries and sustain read efficiency. However, at Level-0$\\left(L_{0}\\right)$-where flushed files first land on disk-files are allowed to have arbitrarily overlapping key ranges. This overlap forces$L_{0}-L_{1}$compaction to merge nearly all files from both levels as a single coarse-grained task, fundamentally limiting compaction parallelism. When$L_{0}-L_{1}$compaction cannot keep pace with incoming writes,$L_{0}$files accumulate, triggering severe write stalls and read latency spikes. This paper presents BucketLSM, an LSM architecture that partitions$L_{0}$into non-overlapping buckets to unlock scalable compaction parallelism. BucketLSM splits MemTables at flush time according to bucket boundaries, creating structurally independent compaction units. Key mechanisms include (i) BucketFlush for boundary-aligned file generation, (ii) BucketCompaction for fine-grained priority-based scheduling, and (iii) Dynamic Bucket Rebalancing to adapt boundaries under shifting workloads. Evaluated on RocksDB v10.6, BucketLSM achieves up to$2.6 \\times$throughput improvement over the original RocksDB, reduces write stalls by up to$16.7 \\times$compared to baseline RocksDB, and improves read performance under high write pressure-all without requiring additional hardware.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/ccgrid68966.2026.00065",
+"source": {
+"display_name": "IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2963479668",
+"title": "Near-Data Processing-Enabled and Time-Aware Compaction Optimization for LSM-tree-based Key-Value Stores",
+"publication_year": 2019,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.1145/3337821.3337855",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hui Sun"
+}
+},
+{
+"author": {
+"display_name": "Wei Liu"
+}
+},
+{
+"author": {
+"display_name": "Jianzhong Huang"
+}
+},
+{
+"author": {
+"display_name": "Song Fu"
+}
+},
+{
+"author": {
+"display_name": "Zhi Qiao"
+}
+},
+{
+"author": {
+"display_name": "Weisong Shi"
+}
+}
+],
+"abstract": "With the growing volume of storage systems, the traditional relational databases cannot reach the high performance required by big-data applications. As high-throughput alternatives to relational databases, LSM-tree-based key-value stores (KV stores in short) are confronted with degraded write performance during compaction under update-intensive workloads. To address this issue, we design and implement a time-aware compaction optimization framework for KV stores called TStore. TStore explores the near-data processing (i.e., NDP) model. It dynamically partitions compaction tasks into both host and NDP-enabled device to minimize the total time of compaction. The partitioned compaction tasks are conducted by the host and the device in parallel. The NDP-based devices exhibit low-latency, high-performance and high-bandwidth capability, thus facilitating key-value stores. TStore can not only accomplish compaction for KV stores, but also improve overall performance by removing bottleneck in compaction. Results show that the TStore with an NDP framework can achieve 3.8x and 1.9x performance improvement over LevelDB and Co-KV under the db_bench workload. In addition, the TStore-enabled KV store outperforms LevelDB and Co-KV by a factor of 3.6x and 1.9x in throughput and 72.0% and 48.9% in latency, respectively, under realistic workloads generated by YCSB.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3337821.3337855",
+"source": {
+"display_name": "Proceedings of the International Conference on Parallel Processing"
+}
+}
+},
+{
+"id": "https://openalex.org/W4317659229",
+"title": "FlatLSM: Write-Optimized LSM-Tree for PM-Based KV Stores",
+"publication_year": 2023,
+"cited_by_count": 18,
+"doi": "https://doi.org/10.1145/3579855",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kewen He"
+}
+},
+{
+"author": {
+"display_name": "Yujie An"
+}
+},
+{
+"author": {
+"display_name": "Yijing Luo"
+}
+},
+{
+"author": {
+"display_name": "Xiaoguang Liu"
+}
+},
+{
+"author": {
+"display_name": "Gang Wang"
+}
+}
+],
+"abstract": "The Log-Structured Merge Tree (LSM-Tree) is widely used in key-value (KV) stores because of its excwrite performance. But LSM-Tree-based KV stores still have the overhead of write-ahead log and write stall caused by slow L 0 flush and L 0 - L 1 compaction. New byte-addressable, persistent memory (PM) devices bring an opportunity to improve the write performance of LSM-Tree. Previous studies on PM-based LSM-Tree have not fully exploited PM’s “dual role” of main memory and external storage. In this article, we analyze two strategies of memtables based on PM and the reasons write stall problems occur in the first place. Inspired by the analysis result, we propose FlatLSM, a specially designed flat LSM-Tree for non-volatile memory based KV stores. First, we propose PMTable with separated index and data. The PM Log utilizes the Buffer Log to store KVs of size less than 256B. Second, to solve the write stall problem, FlatLSM merges the volatile memtables and the persistent L 0 into large PMTables, which can reduce the depth of LSM-Tree and concentrate I/O bandwidth on L 0 - L 1 compaction. To mitigate write stall caused by flushing large PMTables to SSD, we propose a parallel flush/compaction algorithm based on KV separation. We implemented FlatLSM based on RocksDB and evaluated its performance on Intel’s latest PM device, the Intel Optane DC PMM with the state-of-the-art PM-based LSM-Tree KV stores, FlatLSM improves the throughput 5.2× on random write workload and 2.55× on YCSB-A.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3579855",
+"source": {
+"display_name": "ACM Transactions on Storage"
+}
+}
+},
+{
+"id": "https://openalex.org/W2917199883",
+"title": "Speicher: securing LSM-based key-value stores using shielded execution",
+"publication_year": 2019,
+"cited_by_count": 113,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maurice Bailleu"
+}
+},
+{
+"author": {
+"display_name": "Jörg Thalheim"
+}
+},
+{
+"author": {
+"display_name": "Pramod Bhatotia"
+}
+},
+{
+"author": {
+"display_name": "Christof W. Fetzer"
+}
+},
+{
+"author": {
+"display_name": "Michio Honda"
+}
+},
+{
+"author": {
+"display_name": "Kapil Vaswani"
+}
+}
+],
+"abstract": "We introduce SPEICHER, a secure storage system that not only provides strong confidentiality and integrity properties, but also ensures data freshness to protect against rollback/forking attacks. SPEICHER exports a Key-Value (KV) interface backed by Log-Structured Merge Tree (LSM) for supporting secure data storage and query operations. SPEICHER enforces these security properties on an untrusted host by leveraging shielded execution based on a hardware-assisted trusted execution environment (TEE)-specifically, Intel SGX. However, the design of SPEICHER extends the trust in shielded execution beyond the secure SGX enclave memory region to ensure that the security properties are also preserved in the stateful (or non-volatile) setting of an untrusted storage medium, including system crash, reboot, or migration.\r\n\r\nMore specifically, we have designed an authenticated and confidentiality-preserving LSM data structure. We have further hardened the LSM data structure to ensure data freshness by designing asynchronous trusted counters. Lastly, we designed a direct I/O library for shielded execution based on Intel SPDK to overcome the I/O bottlenecks in the SGX enclave. We have implemented SPEICHER as a fully-functional storage system by extending RocksDB, and evaluated its performance using the RocksDB benchmark. Our experimental evaluation shows that SPEICHER incurs reasonable overheads for providing strong security guarantees, while keeping the trusted computing base (TCB) small.",
+"primary_location": {
+"landing_page_url": "https://www.usenix.org/system/files/fast19-bailleu.pdf",
+"source": {
+"display_name": "File and Storage Technologies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2094976421",
+"title": "Pipelined Compaction for the LSM-Tree",
+"publication_year": 2014,
+"cited_by_count": 52,
+"doi": "https://doi.org/10.1109/ipdps.2014.85",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zigang Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yinliang Yue"
+}
+},
+{
+"author": {
+"display_name": "Bingsheng He"
+}
+},
+{
+"author": {
+"display_name": "Jin Xiong"
+}
+},
+{
+"author": {
+"display_name": "Mingyu Chen"
+}
+},
+{
+"author": {
+"display_name": "Lixin Zhang"
+}
+},
+{
+"author": {
+"display_name": "Ninghui Sun"
+}
+}
+],
+"abstract": "Write-optimized data structures like Log-Structured Merge-tree (LSM-tree) and its variants are widely used in key-value storage systems like Big Table and Cassandra. Due to deferral and batching, the LSM-tree based storage systems need background compactions to merge key-value entries and keep them sorted for future queries and scans. Background compactions play a key role on the performance of the LSM-tree based storage systems. Existing studies about the background compaction focus on decreasing the compaction frequency, reducing I/Os or confining compactions on hot data key-ranges. They do not pay much attention to the computation time in background compactions. However, the computation time is no longer negligible, and even the computation takes more than 60% of the total compaction time in storage systems using flash based SSDs. Therefore, an alternative method to speedup the compaction is to make good use of the parallelism of underlying hardware including CPUs and I/O devices. In this paper, we analyze the compaction procedure, recognize the performance bottleneck, and propose the Pipelined Compaction Procedure (PCP) to better utilize the parallelism of CPUs and I/O devices. Theoretical analysis proves that PCP can improve the compaction bandwidth. Furthermore, we implement PCP in real system and conduct extensive experiments. The experimental results show that the pipelined compaction procedure can increase the compaction bandwidth and storage system throughput by 77% and 62% respectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/ipdps.2014.85",
+"source": {
+"display_name": "IEEE International Parallel and Distributed Processing Symposium (IPDPS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2798441769",
+"title": "Dostoevsky: Better Space-Time Trade-Offs for LSM-Tree Based Key-Value Stores via Adaptive Removal of Superfluous Merging",
+"publication_year": 2018,
+"cited_by_count": 269,
+"doi": "https://doi.org/10.1145/3183713.3196927",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Niv Dayan"
+}
+},
+{
+"author": {
+"display_name": "Stratos Idreos"
+}
+}
+],
+"abstract": "In this paper, we show that all mainstream LSM-tree based key-value stores in the literature and in industry are suboptimal with respect to how they trade off among the I/O costs of updates, point lookups, range lookups, as well as the cost of storage, measured as space-amplification. The reason is that they perform expensive merge operations in order to (1) bound the number of runs that a lookup has to probe, and to (2) remove obsolete entries to reclaim space. However, most of these merge operations reduce point lookup cost, long range lookup cost, and space-amplification by a negligible amount. To address this problem, we expand the LSM-tree design space with Lazy Leveling, a new design that prohibits merge operations at all levels of LSM-tree but the largest. We show that Lazy Leveling improves the worst-case cost complexity of updates while maintaining the same bounds on point lookup cost, long range lookup cost, and space-amplification. To be able to navigate between Lazy Leveling and other designs, we make the LSM-tree design space fluid by introducing Fluid LSM-tree, a generalization of LSM-tree that can be parameterized to assume all existing LSM-tree designs. We show how to fluidly transition from Lazy Leveling to (1) designs that are more optimized for updates by merging less at the largest level, and (2) designs that are more optimized for small range lookups by merging more at all other levels. We put everything together to design Dostoevsky, a key-value store that navigates the entire Fluid LSM-tree design space based on the application workload and hardware to maximize throughput using a novel closed-form performance model. We implemented Dostoevsky on top of RocksDB, and we show that it strictly dominates state-of-the-art LSM-tree based key-value stores in terms of performance and space-amplification.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3183713.3196927",
+"source": {
+"display_name": "ACM SIGMOD International Conference on Management of Data (SIGMOD)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2921551932",
+"title": "Deduplication Triggered Compaction for LSM-Tree Based Key-Value Store",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/icsess.2018.8663897",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Weitao Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yinlong Xu"
+}
+}
+],
+"abstract": "Key-value store is a type of NoSQL database providing much higher read and write throughput than traditional SQL databases. LSM-tree is a widely used data structure to improve the performance of small write in KV Stores. But its compaction induce to large write amplification. So tiered LSM-tree, which divides each level in LSM-tree implementation into multiple sub-levels to reduce the write amplification. Nowadays, the KV items are frequently updated in many applications, which induces too many stale copies of the same KV items in KV stores, i.e., space amplification. To achieve both low write amplification and low space amplification at the same time, we propose a novel compaction algorithm for tiered LSM-tree and we implemented it on FlameDB, a key-value store. Our experiments show that FlameDB achieves almost the same low space amplification with LevelDB and the comparably low write amplification with LSM-trie.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/icsess.2018.8663897",
+"source": {
+"display_name": "IEEE International Conference on Software Engineering and Service Science (ICSESS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2974665565",
+"title": "Recursive Compaction Method of LSM-tree based Key-value Store",
+"publication_year": 2019,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5626/jok.2019.46.9.946",
+"type": "article",
+"language": "ko",
+"authorships": [
+{
+"author": {
+"display_name": "Jongbin Kim"
+}
+},
+{
+"author": {
+"display_name": "Seohui Son"
+}
+},
+{
+"author": {
+"display_name": "Hyunsoo Cho"
+}
+},
+{
+"author": {
+"display_name": "Hyungsoo Jung"
+}
+}
+],
+"abstract": "LSM-tree based Key-value 데이터베이스 중 하나인 Google의 LevelDB에 적용한 뒤 이에 대한 실험 결과를 분석한다. LSM-tree-based key-value stores exhibit an optimized structure for data writing operations and typically maintain the form of LSM tree by executing a compaction operation. The compaction operation which reads data from the storage device into memory for sorting it and writes back the result data in to the storage device several times causes some problems. In this paper, we analyzed the performance degradation and the write amplification caused by the compaction, and proposed a new compaction method known as recursive compaction. Recursive compaction alleviates the problems involving the compaction operation by utilizing multiple threads to perform multiple compactions at a time, handling read operation and garbage collection properly. We implemented this technique for Google LevelDB and analyzed the results.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5626/jok.2019.46.9.946",
+"source": {
+"display_name": "Journal of KIISE"
+}
+}
+},
+{
+"id": "https://openalex.org/W7212357539",
+"title": "CmptQuiet: Optimizing Tail Latency and Throughput in LSM-Tree Key-Value Stores via Contention-Aware Compaction",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1145/3832810.3832846",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiufei Liu"
+}
+},
+{
+"author": {
+"display_name": "Kaiyuan Xu"
+}
+},
+{
+"author": {
+"display_name": "Shu Yin"
+}
+}
+],
+"abstract": "Log-Structured Merge-Tree (LSM-tree) based Key-Value stores are foundational to data center storage but suffer from high tail latency due to a fundamental read-write trade-off and disruptive compaction. This paper introduces CmptQuiet, a system that breaks this trade-off to deliver low tail latency without sacrificing throughput. CmptQuiet employs an auxiliary index table and an adaptive resource allocator to mitigate compaction’s impact. Micro-benchmark results across various Read:Write ratios and access distributions show that CmptQuiet reduces P99 tail latency by up to 91.5% compared to auto-tuned RocksDB, while further improving the system throughput. In macro-benchmarks using real-world YCSB workloads, CmptQuiet outperforms state-of-the-art systems including SILK, CruiseDB, and ADOC. It achieves up to 40.9% lower P99 tail latency than CruiseDB. Moreover, CmptQuiet maintains a stable throughput advantage over all three baselines, with a maximum average improvement reaching up to 22.3%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3832810.3832846",
+"source": {
+"display_name": "Proceedings of the International Conference on Parallel Processing"
+}
+}
+},
+{
+"id": "https://openalex.org/W4411800248",
+"title": "ECO-KVS: Energy-Aware Compaction Offloading Mechanism for LSM-Tree Based Key-Value Stores in Edge Federation",
+"publication_year": 2025,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1109/ccgrid64434.2025.00060",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeeseob Kim"
+}
+},
+{
+"author": {
+"display_name": "Hongsu Byun"
+}
+},
+{
+"author": {
+"display_name": "Seungjae Lee"
+}
+},
+{
+"author": {
+"display_name": "Myoungjoon Kim"
+}
+},
+{
+"author": {
+"display_name": "Youngjae Kim"
+}
+},
+{
+"author": {
+"display_name": "Zaipeng Xie"
+}
+},
+{
+"author": {
+"display_name": "Sungyong Park"
+}
+}
+],
+"abstract": "In recent years, the rise in energy consumption across infrastructure has highlighted the need for more energy-efficient technologies. This is particularly critical in edge computing environments, where resources and power are limited. Consequently, there is increasing interest in improving the energy efficiency of resource-intensive tasks on edge servers. Edge servers commonly use Log-Structured Merge-tree-based Key-Value Store (LSM-KVS), to manage continuous data streams from edge devices. A key operation in LSM-KVS, known as compaction, merges key-value pairs in a CPU-intensive and energy-demanding process. Additionally, delays during compaction can cause write stalls, blocking I/O operations and degrading performance. This creates a significant challenge in balancing energy consumption and system performance. To address these challenges, we propose ECO-KVS, a solution that improves both energy efficiency and performance in LSM-KVS by offloading compaction tasks across edge servers in an edge federation. ECO-KVS leverages a real-time learning model to predict compaction time and energy consumption, reducing write stalls and enhancing overall energy efficiency. Implemented on RocksDB, ECO-KVS achieves up to 21% higher throughput compared to the baseline RocksDB and improves the performance-to-energy efficiency ratio by up to 18 % compared to EdgePilot, a state-of-the-art solution for edge environments.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/ccgrid64434.2025.00060",
+"source": {
+"display_name": "IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4412610359",
+"title": "A Window-Driven Compaction Mechanism in LSM-tree-based Key-Value Stores through Near-Data Processing",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/hpcc64274.2024.00035",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hui Sun"
+}
+},
+{
+"author": {
+"display_name": "Rui Jin"
+}
+},
+{
+"author": {
+"display_name": "J H Huang"
+}
+},
+{
+"author": {
+"display_name": "Yinliang Yue"
+}
+},
+{
+"author": {
+"display_name": "Xiao Qin"
+}
+}
+],
+"abstract": "LSM-tree-based key-value stores or KV stores, with their advantage of sequential writes, are widely deployed as backend storage engines. LSM-trees achieve updates by merging data through compaction operations. During compaction, however, background tasks – read, write, and filter large amounts of data – compete against foreground requests for the system’s computational and I/O resources. Although numerous studies have sought to enhance system performance using high-speed storage along with computational devices, bottlenecks in CPU computation and I/Os still persist. Near-data processing (NDP) emerges as an effective solution to mitigate the bottleneck issues: the computational units of an NDP device not only expand the system’s computational resources but also significantly reduce data movement by internally performing computations. Prior collaborative efforts in the NDP device have adopted a time-aware dynamic scheduling mode. Nonetheless, there still exists a noticeable disparity in processing time between a host and its device. To address this gap, we propose WinDB – a KV store that utilizes a window-driven task allocation approach. WinDB advances task allocation in fine-grained key ranges, ensuring that the data volume of compacted SSTables matches the computing capabilities of both host and device. Apart from device-level parallelism, WinDB embraces thread-level parallelism to enhance the system’s overall performance. The experimental results unfold that WinDB bolsters the throughput by up to 4x that of RocksDB, with a significant reduction in average latency. WinDB is capable of curtailing resource contention, which in turn leads to shortened front-end response time.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/hpcc64274.2024.00035",
+"source": {
+"display_name": "IEEE International Conference on High Performance Computing and Communications; IEEE International Conference on Smart City; IEEE International Conference on Data Science and Systems (HPCC/SmartCity/DSS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2550104829",
+"title": "dCompaction: Delayed Compaction for the LSM-Tree",
+"publication_year": 2016,
+"cited_by_count": 49,
+"doi": "https://doi.org/10.1007/s10766-016-0472-z",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fengfeng Pan"
+}
+},
+{
+"author": {
+"display_name": "Yinliang Yue"
+}
+},
+{
+"author": {
+"display_name": "Jin Xiong"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s10766-016-0472-z",
+"source": {
+"display_name": "International Journal of Parallel Programming"
+}
+}
+},
+{
+"id": "https://openalex.org/W4394713213",
+"title": "ThanosKV: A Holistic Approach to Utilize NVM for LSM-tree based Key- Value Stores",
+"publication_year": 2024,
+"cited_by_count": 6,
+"doi": "https://doi.org/10.1109/bigcomp60711.2024.00031",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Guangxun Zhao"
+}
+},
+{
+"author": {
+"display_name": "Hojin Shin"
+}
+},
+{
+"author": {
+"display_name": "Seehwan Yoo"
+}
+},
+{
+"author": {
+"display_name": "Seong-je Cho"
+}
+},
+{
+"author": {
+"display_name": "Jongmoo Choi"
+}
+}
+],
+"abstract": "The advent of byte-addressable NVM (Non-Volatile Memory) gives an opportunity to offer data persistence with low latency. This paper designs a novel LSM-tree (Log Structured Merge-tree) based KVS (key-value store), called ThanosKV, that exploits both the non-volatility and byte-addressability of NVM in a holistic manner. By making use of non-volatility, ThanosKV separates levels of LSM-tree into two: hot and cold. In order to mitigate the notorious write stall problem of traditional KVSs, hot levels are maintained in NVM, while managing cold levels in SSD (Solid State Drive). This separation allows to devise of a hybrid compaction mechanism, applying leveled compaction for levels in SSD and double-tiered compaction for levels in NVM, which enables to enhancement of compaction efficiency. By utilizing byte-addressability, ThanosKV introduces an index structure in NVM to improve the lookup latency of key-value pairs in SSD. ThanosKV also conducts a performance-space analysis to determine how much NVM space is allocated for the index while using the remaining for the hot levels. We implement ThanosKV and evaluate its effectiveness by comparing it with two state-of-the-art KVSs, MatrixKV and NoveLSM. Evaluation results show that ThanosKV improves performance by up to 6.8x in write latency and 5.4x in read latency.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.1109/bigcomp60711.2024.00031",
+"source": {
+"display_name": "IEEE International Conference on Big Data and Smart Computing (BigComp)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4313065965",
+"title": "Spooky: granulating LSM-tree compactions correctly",
+"publication_year": 2022,
+"cited_by_count": 74,
+"doi": "https://doi.org/10.14778/3551793.3551853",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Niv Dayan"
+}
+},
+{
+"author": {
+"display_name": "Tamar Weiss"
+}
+},
+{
+"author": {
+"display_name": "Shmuel Dashevsky"
+}
+},
+{
+"author": {
+"display_name": "Michael M. Pan"
+}
+},
+{
+"author": {
+"display_name": "Edward Bortnikov"
+}
+},
+{
+"author": {
+"display_name": "Moshe Twitto"
+}
+}
+],
+"abstract": "Modern storage engines and key-value stores have come to rely on the log-structured merge-tree (LSM-tree) as their core data structure. LSM-tree operates by gradually merge-sorting data across levels of exponentially increasing capacities in storage. A crucial design dimension of LSM-tree is its compaction granularity. Some designs perform Full Merge, whereby entire levels get compacted at once. Others perform Partial Merge, whereby smaller groups of files with overlapping key ranges are compacted independently. This paper shows that both strategies exhibit serious flaws. With Full Merge, space-amplification is exorbitant. The reason is that while compacting the LSM-tree's largest level, there must be at least twice as much storage space as data to store both the original and new files until the compaction is finished. On the other hand, Partial Merge exhibits excessive write-amplification. The reason is twofold. (1) The files getting compacted typically do not have perfectly overlapping key ranges, and so some non-overlapping data is superfluously rewritten in each compaction. (2) Files with different lifetimes become interspersed within the SSD leading to high SSD garbage-collection overheads. As the data size grows, these problems grow in magnitude. We introduce Spooky, a novel compaction granulation method to address these problems. Spooky partitions data at the largest level into equally sized files, and it partitions data at smaller levels based on the file boundaries at the largest level. This allows merging one group of perfectly overlapping files at a time to limit space-amplification and compaction overheads. At the same time, Spooky writes larger though fewer files simultaneously so that files with different lifetimes do not become as interspersed within the SSD. This cheapens garbage-collection. We show empirically that Spooky achieves >2x lower space-amplification than Full Merge and >2x lower write-amplification than Partial Merge at the same time.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.14778/3551793.3551853",
+"source": {
+"display_name": "Proceedings of the VLDB Endowment"
+}
+}
+},
+{
+"id": "https://openalex.org/W3174586750",
+"title": "Less is More: De-amplifying I/Os for Key-value Stores with a Log-assisted LSM-tree",
+"publication_year": 2021,
+"cited_by_count": 33,
+"doi": "https://doi.org/10.1109/icde51399.2021.00059",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kecheng Huang"
+}
+},
+{
+"author": {
+"display_name": "Zhiping Jia"
+}
+},
+{
+"author": {
+"display_name": "Zhaoyan Shen"
+}
+},
+{
+"author": {
+"display_name": "Zili Shao"
+}
+},
+{
+"author": {
+"display_name": "Feng Chen"
+}
+}
+],
+"abstract": "In recent years, Log-Structured Merge Tree (LSMtree) based key-value stores, such as LevelDB and RocksDB, have been widely adopted in data center systems. Though optimized for high-speed write processing, the severe I/O amplification remains a critical constraint that hinders them from reaching their maximum performance potential. Unfortunately, this problem is deeply rooted in the fundamental design of the LSMtree structure. A small number of frequently updated key-value items could quickly pollute the entire tree structure, causing repeated changes in the structure and quickly amplifying the amount of disk IOs across the levels in the tree. In this paper, we present a novel scheme, called Log-assisted LSM-tree (L2SM), to fundamentally address the long-existing I/O amplification problem. L2SM adopts a small-size, multi-level log structure to isolate selected key-value items that have a disruptive effect on the tree structure, accumulates and absorbs the repeated updates in a highly efficient manner, and removes obsolete and deleted key-value items at an early stage. We have prototyped the L2SM structure based on LevelDB. Our evaluation with the YCSB benchmark shows promising results by reducing the amount of disk IOs by up to 40.2%, increasing the throughput by up to 67.4%, and decreasing the average latency by up to 40.1%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/icde51399.2021.00059",
+"source": {
+"display_name": "IEEE International Conference on Data Engineering (ICDE)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7202261469",
+"title": "The Evolution of LSM-Tree Key-Value Stores: A Tutorial on State-Of-The-Art and Future Directions",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/icde65706.2026.00306",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yina Lv"
+}
+},
+{
+"author": {
+"display_name": "Qiao Li"
+}
+},
+{
+"author": {
+"display_name": "Quanqing Xu"
+}
+},
+{
+"author": {
+"display_name": "Chun Jason Xue"
+}
+}
+],
+"abstract": "LSM-tree has been widely adopted as a key data structure in modern key-value stores, leveraging sequential append-only writes to achieve high write throughput in writeintensive applications. However, the unpredictability of LSMtree compaction introduces several critical challenges, including performance instability under peak loads or resource-constrained environments, write amplification due to repeated data rewriting, read amplification from multi-level queries, the non-trivial tradeoff between read and write performance, and inefficient space utilization leading to space amplification. While prior research has extensively investigated optimizations to mitigate these limitations, the field of LSM-tree optimization continues to evolve, with numerous notable contributions emerging in recent years. This tutorial provides a timely review of state-of-the-art LSM-tree optimizations, with a particular focus on representative studies published within the last five years.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/icde65706.2026.00306",
+"source": {
+"display_name": "IEEE International Conference on Data Engineering (ICDE)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3013259571",
+"title": "Towards Read-Intensive Key-Value Stores with Tidal Structure Based on LSM-Tree",
+"publication_year": 2020,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.1109/asp-dac47756.2020.9045617",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yi Wang"
+}
+},
+{
+"author": {
+"display_name": "Shang-Yu Wu"
+}
+},
+{
+"author": {
+"display_name": "Rui Mao"
+}
+}
+],
+"abstract": "Key-value store has played a critical role in many large-scale data storage applications. The log-structured merge-tree (LSM-tree) based key-value store achieves excellent performance on write-intensive workloads which is mainly benefited from the mechanism of converting a batch of random writes into sequential writes. However, LSM-tree doesn't improve a lot in read-intensive workloads which takes a higher latency. The main reason lies in the hierarchical search mechanism in LSM-tree structure. The key challenge is how to propose new strategies based on the existing LSM-tree structure to improve read efficiency and reduce read amplifications. This paper proposes Tidal-tree, a novel data structure where data flows inside LSM-tree like Tidal waves. Tidal-tree targets at improving read efficiency in read-intensive workloads. Tidal-tree allows frequently accessed files at the bottom of LSM-tree to move to higher positions, thereby reducing read latency. Tidal-tree also makes LSM-tree into a variable shape to cater for different characteristic workloads. To evaluate the performance of Tidal-tree, we conduct a series of experiments using standard benchmarks from YCSB. The experimental results show that Tidal-tree can significantly improve read efficiency and reduce read amplifications compared with representative schemes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/asp-dac47756.2020.9045617",
+"source": {
+"display_name": "Asia and South Pacific Design Automation Conference (ASP-DAC)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4293195752",
+"title": "Tidal-Tree-Mem: Toward Read-Intensive Key-Value Stores With Tidal Structure Based on LSM-Tree",
+"publication_year": 2022,
+"cited_by_count": 15,
+"doi": "https://doi.org/10.1109/tcad.2022.3177575",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chenlin Ma"
+}
+},
+{
+"author": {
+"display_name": "Hao Yang"
+}
+},
+{
+"author": {
+"display_name": "Shang-Yu Wu"
+}
+},
+{
+"author": {
+"display_name": "Yi Wang"
+}
+},
+{
+"author": {
+"display_name": "Rui Mao"
+}
+}
+],
+"abstract": "The log-structured merge-tree (LSM-tree)-based key-value store has been widely adopted by many large-scale data storage applications for its excellent write performance. However, such write performance gains mainly come from scarifying read performance due to the leveled and log-structured intrinsic characteristics of the LSM-tree. Therefore, the critical challenge of the existing LSM-tree is how to improve the read efficiency by reducing read amplification. This article for the first time proposes Tidal-tree-Mem, a novel data structure where data flow inside the LSM-tree-like Tidal waves. First, a floating strategy is proposed to allow frequently accessed files at the bottom of the LSM-tree to move to higher positions, reducing read amplification. Second, a stretching strategy is proposed to vary the shape of the LSM-tree to adapt to workloads with different characteristics. To evaluate the performance of Tidal-tree-Mem, we conduct a series of experiments using standard benchmarks from YCSB. The experimental results show that Tidal-tree-Mem can effectively reduce read amplification and the overall latency by over 71.94% and 47.34%, respectively, compared with representative schemes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tcad.2022.3177575",
+"source": {
+"display_name": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2155256331",
+"title": "An efficient design and implementation of LSM-tree based key-value store on open-channel SSD",
+"publication_year": 2014,
+"cited_by_count": 225,
+"doi": "https://doi.org/10.1145/2592798.2592804",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peng Wang"
+}
+},
+{
+"author": {
+"display_name": "Guangyu Sun"
+}
+},
+{
+"author": {
+"display_name": "Song Jiang"
+}
+},
+{
+"author": {
+"display_name": "Jian Ouyang"
+}
+},
+{
+"author": {
+"display_name": "Shiding Lin"
+}
+},
+{
+"author": {
+"display_name": "Chen Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jason Cong"
+}
+}
+],
+"abstract": "Various key-value (KV) stores are widely employed for data management to support Internet services as they offer higher efficiency, scalability, and availability than relational database systems. The log-structured merge tree (LSM-tree) based KV stores have attracted growing attention because they can eliminate random writes and maintain acceptable read performance. Recently, as the price per unit capacity of NAND flash decreases, solid state disks (SSDs) have been extensively adopted in enterprise-scale data centers to provide high I/O bandwidth and low access latency. However, it is inefficient to naively combine LSM-tree-based KV stores with SSDs, as the high parallelism enabled within the SSD cannot be fully exploited. Current LSM-tree-based KV stores are designed without assuming SSD's multi-channel architecture. To address this inadequacy, we propose LOCS, a system equipped with a customized SSD design, which exposes its internal flash channels to applications, to work with the LSM-tree-based KV store, specifically LevelDB in this work. We extend LevelDB to explicitly leverage the multiple channels of an SSD to exploit its abundant parallelism. In addition, we optimize scheduling and dispatching polices for concurrent I/O requests to further improve the efficiency of data access. Compared with the scenario where a stock LevelDB runs on a conventional SSD, the throughput of storage system can be improved by more than 4X after applying all proposed optimization techniques.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/2592798.2592804",
+"source": {
+"display_name": "European Conference on Computer Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2764131694",
+"title": "PebblesDB: Building Key-Value Stores using Fragmented Log-Structured Merge Trees",
+"publication_year": 2017,
+"cited_by_count": 374,
+"doi": "https://doi.org/10.1145/3132747.3132765",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Pandian Raju"
+}
+},
+{
+"author": {
+"display_name": "Rohan Kadekodi"
+}
+},
+{
+"author": {
+"display_name": "Vijay Chidambaram"
+}
+},
+{
+"author": {
+"display_name": "Ittai Abraham"
+}
+}
+],
+"abstract": "Key-value stores such as LevelDB and RocksDB offer excellent write throughput, but suffer high write amplification. The write amplification problem is due to the Log-Structured Merge Trees data structure that underlies these key-value stores. To remedy this problem, this paper presents a novel data structure that is inspired by Skip Lists, termed Fragmented Log-Structured Merge Trees (FLSM). FLSM introduces the notion of guards to organize logs, and avoids rewriting data in the same level. We build PebblesDB, a high-performance key-value store, by modifying HyperLevelDB to use the FLSM data structure. We evaluate PebblesDB using micro-benchmarks and show that for write-intensive workloads, PebblesDB reduces write amplification by 2.4-3x compared to RocksDB, while increasing write throughput by 6.7x. We modify two widely-used NoSQL stores, MongoDB and HyperDex, to use PebblesDB as their underlying storage engine. Evaluating these applications using the YCSB benchmark shows that throughput is increased by 18-105% when using PebblesDB (compared to their default storage engines) while write IO is decreased by 35-55%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3132747.3132765",
+"source": {
+"display_name": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W4318541595",
+"title": "Revisiting Log-Structured Merging for KV Stores in Hybrid Memory Systems",
+"publication_year": 2023,
+"cited_by_count": 34,
+"doi": "https://doi.org/10.1145/3575693.3575715",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhuohui Duan"
+}
+},
+{
+"author": {
+"display_name": "Jiabo Yao"
+}
+},
+{
+"author": {
+"display_name": "Haikun Liu"
+}
+},
+{
+"author": {
+"display_name": "Xiaofei Liao"
+}
+},
+{
+"author": {
+"display_name": "Hai Jin"
+}
+},
+{
+"author": {
+"display_name": "Yu Zhang"
+}
+}
+],
+"abstract": "We present MioDB, a novel LSM-tree based key-value (KV) store system designed to fully exploit the advantages of byte-addressable non-volatile memories (NVMs). Our experimental studies reveal that the performance bottleneck of LSM-tree based KV stores using NVMs mainly stems from (1) costly data serialization/deserialization across memory and storage, and (2) unbalanced speed between memory-to-disk data flushing and on-disk data compaction. They may cause unpredictable performance degradation due to write stalls and write amplification. To address these problems, we advocate byte-addressable and persistent skip lists to replace the on-disk data structure of LSM-tree, and design four novel techniques to make the best use of fast NVMs. First, we propose one-piece flushing to minimize the cost of data serialization from DRAM to NVM. Second, we exploit an elastic NVM buffer with multiple levels and zero-copy compaction to eliminate write stalls and reduce write amplification. Third, we propose parallel compaction to orchestrate data flushing and compactions across all levels of LSM-trees. Finally, MioDB increases the depth of LSM-tree and exploits bloom filters to improve the read performance. Our extensive experimental studies demonstrate that MioDB achieves 17.1× and 21.7× lower 99.9th percentile latency, 8.3× and 2.5× higher random write throughput, and up to 5× and 4.9× lower write amplification compared with the state-of-the-art NoveLSM and MatrixKV, respectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3575693.3575715",
+"source": {
+"display_name": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4285210345",
+"title": "TriangleKV: Reducing Write Stalls and Write Amplification in LSM-Tree Based KV Stores With Triangle Container in NVM",
+"publication_year": 2022,
+"cited_by_count": 27,
+"doi": "https://doi.org/10.1109/tpds.2022.3188268",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chen Ding"
+}
+},
+{
+"author": {
+"display_name": "Ting Qiang Yao"
+}
+},
+{
+"author": {
+"display_name": "Hong Jiang"
+}
+},
+{
+"author": {
+"display_name": "Qiu Cui"
+}
+},
+{
+"author": {
+"display_name": "Liu Tang"
+}
+},
+{
+"author": {
+"display_name": "Yiwen Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jiguang Wan"
+}
+},
+{
+"author": {
+"display_name": "Zhihu Tan"
+}
+}
+],
+"abstract": "Popular LSM-tree based key-value stores suffer from suboptimal and unpredictable performance due to write amplification and write stalls that cause application performance to periodically drop to nearly zero. Our preliminary experimental studies reveal that (1) write stalls mainly stem from the significantly large amount of data involved in each compaction between$L_{0}$-$L_{1}$(i.e., the first two levels of LSM-tree), and (2) write amplification increases with the depth of LSM-trees. Existing work mainly focus on reducing write amplification, while only a couple of them target mitigating write stalls. In this paper, we exploit unique features of non-volatile memory (NVM) to address these two limitations and propose TriangleKV, a new LSM-tree based persistent KV store with multi-tier DRAM-NVM-SSD storage. TriangleKV's design principles include performing smaller and cheaper$L_{0}$-$L_{1}$compaction to reduce write stalls while reducing the depth of LSM-trees to mitigate write amplification. To this end, four novel techniques are proposed. First, we relocate and manage the$L_{0}$level in NVM with our proposedtriangle container. Second, the newright-angle side compactionis devised to compact$L_{0}$to$L_{1}$at fine-grained key ranges, thus substantially reducing the amount of compaction data. Third, TriangleKV increases the width of each level to decrease the depth of LSM-trees thus mitigating write amplification. Finally, thecross-row hint searchis introduced for the triangle container to keep adequate read performance. We implement TriangleKV based on MatrixKV and evaluate it on a hybrid DRAM/NVM/SSD system using Intel's latest 3D Xpoint NVM device Optane DC PMM. Evaluation results show that, with the same amount of NVM, TriangleKV outperforms RocksDB, NoveLSM and MatrixKV in 99th-percentile latencies by$5.5\\times$,$2.1\\times$and$1.1\\times$, and random write throughput by$4.9\\times$,$3.5\\times$and$1.4\\times$respectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tpds.2022.3188268",
+"source": {
+"display_name": "IEEE Transactions on Parallel and Distributed Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4411403355",
+"title": "Rethinking The Compaction Policies in LSM-trees",
+"publication_year": 2025,
+"cited_by_count": 17,
+"doi": "https://doi.org/10.1145/3725344",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hengrui Wang"
+}
+},
+{
+"author": {
+"display_name": "Jiansheng Qiu"
+}
+},
+{
+"author": {
+"display_name": "Fangzhou Yuan"
+}
+},
+{
+"author": {
+"display_name": "Huanchen Zhang"
+}
+}
+],
+"abstract": "Log-structured merge-trees (LSM-trees) are widely used to construct key-value stores. They periodically compact overlapping sorted runs to reduce the read amplification. Prior research on compaction policies has focused on the trade-off between write amplification (WA) and read amplification (RA). In this paper, we propose to treat the compaction operation in LSM-trees as a computational and I/O-bandwidth investment for improving the system's future query throughput, and thus rethink the compaction policy designs. A typical LSM-tree application handles a steady but moderate write stream and prioritizes resources for top-level flushes of small sorted runs to avoid data loss due to write stalls. The goal of the compaction policy, therefore, is to maintain an optimal number of sorted runs to maximize average query throughput. Because compaction and read operations compete for the CPU and I/O resources from the same pool, we must perform a joint optimization to determine the appropriate timing and aggressiveness of the compaction. We introduce a three-level model of an LSM-tree and propose EcoTune, an algorithm based on dynamic programming to find the optimal compaction policy according to workload characterizations. Our evaluation on RocksDB shows that EcoTune improves the average query throughput by 1.5x to 3x over the leveling policy and by up to 2.5x over the lazy-leveling policy on workloads with range/point query ratios.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3725344",
+"source": {
+"display_name": "Proceedings of the ACM on Management of Data"
+}
+}
+},
+{
+"id": "https://openalex.org/W4401943810",
+"title": "Coordinating Compaction Between LSM-Tree Based Key-Value Stores for Edge Federation",
+"publication_year": 2024,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.1109/cloud62652.2024.00054",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeeseob Kim"
+}
+},
+{
+"author": {
+"display_name": "Honghyeon Yoo"
+}
+},
+{
+"author": {
+"display_name": "Seungjae Lee"
+}
+},
+{
+"author": {
+"display_name": "Hongsu Byun"
+}
+},
+{
+"author": {
+"display_name": "Sungyong Park"
+}
+}
+],
+"abstract": "Edge computing environments increasingly demand real-time data processing, leading to the adoption of log-structured merge-tree based key-value stores (LSM-KVS) for efficient data handling. LSM-KVS periodically runs compaction operations in the background to manage the database. However compaction delays cause write stalls, which lead to degraded throughput of LSM-KVS and system performance on resource-limited edge servers. An edge federation environment, which shares resources and tasks between edge servers, can alleviate the resource limitations. Such environments can leverage com-paction offloading where another server performs CPU-intensive compaction operations instead. But coordinating compaction offloading is an important challenge, as the performance of the server performing the compaction can be degraded. In this paper, we propose Edgepilot. Edgepilot is scheduling mechanism of compaction offloading that is designed for LSM-KVS within edge federation. Edgepilot schedules where to reallocate compactions among the edge servers. This is achieved by considering the resource and computing power of each server. As a result, the overall resource efficiency and compaction throughput are increased. In addition, Edgepi-lotprovides Edgecode to determine the effectiveness of compaction offloading. Edgecode is a mathematical modeling based on compaction processing data to approximate inter-server compaction processing times. Edgepilot is implemented on the prominent LSM-KVS, RocksDB v8.3.2, and demonstrates notable improvements compared to the conventional RocksDB. The overall write stall duration of the system is reduced by up to 71 %, and throughput is increased by 17%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/cloud62652.2024.00054",
+"source": {
+"display_name": "IEEE ... International Conference on Cloud Computing"
+}
+}
+},
+{
+"id": "https://openalex.org/W4412610698",
+"title": "KVACCEL: A Novel Write Accelerator for LSM-Tree-Based KV Stores with Host-SSD Collaboration",
+"publication_year": 2025,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.1109/ipdps64566.2025.00065",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kihwan Kim"
+}
+},
+{
+"author": {
+"display_name": "Hyunsun Chung"
+}
+},
+{
+"author": {
+"display_name": "Seonghoon Ahn"
+}
+},
+{
+"author": {
+"display_name": "Junhyeok Park"
+}
+},
+{
+"author": {
+"display_name": "Safdar Jamil"
+}
+},
+{
+"author": {
+"display_name": "Hongsu Byun"
+}
+},
+{
+"author": {
+"display_name": "Myungcheol Lee"
+}
+},
+{
+"author": {
+"display_name": "Jinchun Choi"
+}
+},
+{
+"author": {
+"display_name": "Youngjae Kim"
+}
+}
+],
+"abstract": "Log-Structured Merge (LSM) tree-based Key-Value Stores (KVSs) are widely adopted for their high performance in write-intensive environments, but they often face performance degradation due to write stalls during compaction. Prior solutions, such as regulating I/O traffic or using multiple compaction threads, can cause unexpected drops in throughput or increase host CPU usage, while hardware-based approaches using FPGA, GPU, and DPU aimed at reducing compaction duration introduce additional hardware costs. In this study, we propose KVACCEL, a novel hardware-software co-design framework that bypasses write stalls by leveraging a dual-interface SSD. KVACCEL allocates logical NAND flash space to support both block and key-value interfaces, using the key-value interface as a temporary write buffer during write stalls. This strategy significantly reduces write stalls, optimizes resource usage, and ensures consistency between the host and device by implementing an in-device LSM-based write buffer with an iterator-based range scan mechanism. Our extensive evaluation shows that for write-intensive workloads, KVACCEL outperforms ADOC by up to 17 % in terms of throughput and performance-to-CPU-utilization efficiency. For mixed read-write workloads, both demonstrate comparable performance.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/ipdps64566.2025.00065",
+"source": {
+"display_name": "IEEE International Parallel and Distributed Processing Symposium (IPDPS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7160292552",
+"title": "ArceKV: Towards Workload-driven LSM-compactions for Key-Value Store Under Dynamic Workloads",
+"publication_year": 2026,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.14778/3796195.3796208",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Junfeng Liu"
+}
+},
+{
+"author": {
+"display_name": "Haoxuan Xie"
+}
+},
+{
+"author": {
+"display_name": "Siqiang Luo"
+}
+}
+],
+"abstract": "Key-value stores underpin a wide range of applications due to their simplicity and efficiency. Log-Structured Merge Trees (LSM-trees) dominate as their underlying structure, excelling at handling rapidly growing data. Recent research has focused on optimizing LSM-tree performance under static workloads with fixed read-write ratios. However, real-world workloads are highly dynamic, and existing workload-aware approaches often struggle to sustain optimal performance or incur substantial transition overhead when workload patterns shift. To address this, we propose ElasticLSM, which removes traditional LSM-tree structural constraints to allow more flexible management actions (i.e., compactions and write stalls) creating greater opportunities for continuous performance optimization. We further design Arce, a lightweight compaction decision engine that guides ElasticLSM in selecting the optimal action from its expanded action space. Building on these components, we implement ArceKV, a full-fledged key-value store atop RocksDB. Extensive evaluations demonstrate that ArceKV outperforms state-of-the-art compaction strategies across diverse workloads, delivering around 3× faster performance in dynamic scenarios.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.14778/3796195.3796208",
+"source": {
+"display_name": "Proceedings of the VLDB Endowment"
+}
+}
+},
+{
+"id": "https://openalex.org/W4413360411",
+"title": "BL-Tree: The Best of Both Worlds by Combining B+- Tree on Top and LSM - Tree on Bottom",
+"publication_year": 2025,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1109/icde65448.2025.00146",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Suzhen Wu"
+}
+},
+{
+"author": {
+"display_name": "Zuocheng Wang"
+}
+},
+{
+"author": {
+"display_name": "Shengzhe Wang"
+}
+},
+{
+"author": {
+"display_name": "Jiahong Chen"
+}
+},
+{
+"author": {
+"display_name": "Chunfeng Du"
+}
+},
+{
+"author": {
+"display_name": "Ke Zhou"
+}
+},
+{
+"author": {
+"display_name": "Jie Zhang"
+}
+},
+{
+"author": {
+"display_name": "Bo Mao"
+}
+}
+],
+"abstract": "The shattered and overlapped Level-0 data organization is the primary cause of write stall and read amplification problems in LSM-Tree-based Key-Value (KV) stores: (1) Level-0 to Level-1 compaction involves a large amount of data which induces write stalls, and (2) A point lookup needs to access multiple files in Level-0 which leads to significant read amplification. To address the problem, we propose BL-Tree by replacing the shattered Level-0 in LSM-Tree with a B+-Tree in byte-addressable Persistent Memory (PM). The sorted B+-Tree of Level-0 can accelerate the point lookup speed and reduce read/write amplification. BL-Tree further conducts the locality-aware and parallel compaction from the B+-Tree in PM (Level-0) to the lower levels of LSM-Tree in SSDs by only moving cold data downward, thus alleviating the write stalls and reducing the read/write amplification simultaneously. The extensive experiments on the prototype of BL- Tree show that it definitely avoids the write stalls and significantly reduces the read/write amplification. As a result, BL-Tree reduces the P99 tail latency by 65.2 × than LevelDB-PM and speeds up the throughput by more than 2 × under workloads with spatial locality than other KV stores.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/icde65448.2025.00146",
+"source": {
+"display_name": "IEEE International Conference on Data Engineering (ICDE)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415763864",
+"title": "RaKV: A Write-Optimized LSM Store for Cloud Block Storage with Robust SLA",
+"publication_year": 2025,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1145/3774424",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuanhui Zhou"
+}
+},
+{
+"author": {
+"display_name": "Kai Sheng Lu"
+}
+},
+{
+"author": {
+"display_name": "Zhonghua Wang"
+}
+},
+{
+"author": {
+"display_name": "Peng Min Xu"
+}
+},
+{
+"author": {
+"display_name": "Kai Wang"
+}
+},
+{
+"author": {
+"display_name": "Ranjun Jia"
+}
+},
+{
+"author": {
+"display_name": "Jiguang Wan"
+}
+}
+],
+"abstract": "Building LSM-Tree-based key-value stores (LSM stores) on Cloud Block Storage (CBS) is becoming increasingly popular due to its convenience compared to local block storage devices. However, the constrained bandwidth of CBS and the competition between bandwidth and paid IOPS results in performance degradation and high tail latency in LSM stores, which cannot provide stable service-level agreements (SLAs). We propose RaKV, an efficient LSM store with stable SLAs for CBS, to improve write performance and reduce latency. This store successfully tackles challenges by utilizing instance memory and managing data flow between components. First, RaKV designs a dynamically partitioned L 0 placed in memory and a parallel L 0 - L 1 compaction mechanism to minimize write amplification and write stalls, mitigating the performance impact of the CBS’s constrained bandwidth. Second, RaKV proposes a bandwidth-aware admission control mechanism that dynamically adjusts the number of incoming user requests based on the capacity of the L 0 layer and the available cloud storage bandwidth, thus preventing write stalls and ensuring SLA consistency. Finally, RaKV implements an efficient read/write I/O isolation and scheduling mechanism to coordinate bandwidth and IOPS demands, thus stabilizing read SLAs and reducing read latency. Our evaluation results show that RaKV improves random write performance by 25.8% compared to the state-of-the-art key-value store ADOC, with more consistent throughput and lower read latency than CruiseDB.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3774424",
+"source": {
+"display_name": "ACM Transactions on Architecture and Code Optimization"
+}
+}
+},
+{
+"id": "https://openalex.org/W4414648096",
+"title": "ServerlessLSM: Fast RDMA-Codesigned Disaggregated Compaction for Elastic Serverless LSM-Tree Key-Value Store",
+"publication_year": 2025,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1109/icws67624.2025.00100",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mingxuan Liu"
+}
+},
+{
+"author": {
+"display_name": "Jianhua Gu"
+}
+},
+{
+"author": {
+"display_name": "Tianhai Zhao"
+}
+}
+],
+"abstract": "The Log-Structured Merge-tree (LSM-tree) has become a cornerstone of modern key-value stores (KVSs) due to its efficiency in handling write-intensive workloads. However, traditional monolithic LSM-tree designs suffer from write stalls caused by resource contention between Memtable flushing and SSTable compaction, while existing distributed systems adopt coarse-grained elasticity that limits resource utilization and responsiveness. This paper introduces ServerlessLSM, a kernelspace RDMA-odesigned Serverless workflow architecture for LSM-trees. By decoupling Memtable flushing and compaction into independent Serverless functions, ServerlessLSM enables fine-grained elasticity and low-latency state transfers through distributed OS primitives (e.g., remote fork, remote memory mapping). Evaluations demonstrate that ServerlessLSM reduces cold-start latency by$\\mathbf{9 8 \\%}$and achieves$\\mathbf{2. 4} \\times$higher throughput compared to state-of-the-art solutions, while maintaining space amplification below 11 %, validating its efficiency and costeffectiveness in cloud environments.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/icws67624.2025.00100",
+"source": {
+"display_name": "IEEE International Conference on Web Services (ICWS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4411800248",
+"title": "ECO-KVS: Energy-Aware Compaction Offloading Mechanism for LSM-Tree Based Key-Value Stores in Edge Federation",
+"publication_year": 2025,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1109/ccgrid64434.2025.00060",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeeseob Kim"
+}
+},
+{
+"author": {
+"display_name": "Hongsu Byun"
+}
+},
+{
+"author": {
+"display_name": "Seungjae Lee"
+}
+},
+{
+"author": {
+"display_name": "Myoungjoon Kim"
+}
+},
+{
+"author": {
+"display_name": "Youngjae Kim"
+}
+},
+{
+"author": {
+"display_name": "Zaipeng Xie"
+}
+},
+{
+"author": {
+"display_name": "Sungyong Park"
+}
+}
+],
+"abstract": "In recent years, the rise in energy consumption across infrastructure has highlighted the need for more energy-efficient technologies. This is particularly critical in edge computing environments, where resources and power are limited. Consequently, there is increasing interest in improving the energy efficiency of resource-intensive tasks on edge servers. Edge servers commonly use Log-Structured Merge-tree-based Key-Value Store (LSM-KVS), to manage continuous data streams from edge devices. A key operation in LSM-KVS, known as compaction, merges key-value pairs in a CPU-intensive and energy-demanding process. Additionally, delays during compaction can cause write stalls, blocking I/O operations and degrading performance. This creates a significant challenge in balancing energy consumption and system performance. To address these challenges, we propose ECO-KVS, a solution that improves both energy efficiency and performance in LSM-KVS by offloading compaction tasks across edge servers in an edge federation. ECO-KVS leverages a real-time learning model to predict compaction time and energy consumption, reducing write stalls and enhancing overall energy efficiency. Implemented on RocksDB, ECO-KVS achieves up to 21% higher throughput compared to the baseline RocksDB and improves the performance-to-energy efficiency ratio by up to 18 % compared to EdgePilot, a state-of-the-art solution for edge environments.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/ccgrid64434.2025.00060",
+"source": {
+"display_name": "IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4394711996",
+"title": "DepotDB: Mitigate Write Amplification with Region Compaction on KV Stores for Periodic Write-Intensive Workloads",
+"publication_year": 2023,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1109/ispa-bdcloud-socialcom-sustaincom59178.2023.00105",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhixin Fan"
+}
+},
+{
+"author": {
+"display_name": "Yaohui Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jiang Zhou"
+}
+},
+{
+"author": {
+"display_name": "Bo Li"
+}
+},
+{
+"author": {
+"display_name": "Yong Chen"
+}
+},
+{
+"author": {
+"display_name": "Weiping Wang"
+}
+}
+],
+"abstract": "Modern key-value storage systems employ LSM-tree as the core data structure for data management, but often suffer from high write amplification. It can further lead to write stall in which application throughput dramatically drops to nearly zero. To solve the problem, existing works mainly focus on the key-value separation solution to reduce levels and compaction data amount, or adopt SSTables partition strategies for fine-grained merging. However, they still have limitations due to continuous, small compactions, especially in facing noticeably periodic write-intensive workloads. In this paper, we exploit non-volatile memory (NVM) to address the issue and propose DepotDB, a new LSM-tree based KV store with multi-tier DRAM-NVM-SSD architecture. DepotDB’s design principles include performing fast and efficient region compaction to reduce write amplification, while deferring write stalls to periods of low write load for performance efficiency. To achieve it, DepotDB first organizes key-value pairs to reduce the depth of LSM-tree with one NVM level and one SSD level thus mitigating write amplification. Then it divides data in each level into various regions and conducts region compaction explicitly when workloads are light. This can further substantially decrease the frequency and data amount of compaction, while alleviating write stall. We implement DepotDB based on LevelDB and conduct extensive experiments on a hybrid system. Extensive experimental results show that DepotDB achieves $1.1-1.83 \\times$ higher random write performance and $1.7-2.3 \\times$ higher random read performance compared to the SOTA LSM-based KVS MatrixKV, respectively. Moreover, DepotDB reduces write amplification by 30% compared to MatrixKV, and reduces its average write latency by 60% correspondingly.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/ispa-bdcloud-socialcom-sustaincom59178.2023.00105",
+"source": {
+"display_name": "IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7222984547",
+"title": "HFLSM: A Hybrid Flattened LSM-Tree for Write-Efficient Key-Value Stores",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/les.2026.3724139",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kun-Chi Chiang"
+}
+},
+{
+"author": {
+"display_name": "Chih-Yi Lyu"
+}
+},
+{
+"author": {
+"display_name": "Liang-Chi Chen"
+}
+},
+{
+"author": {
+"display_name": "Yu-Ming Chang"
+}
+},
+{
+"author": {
+"display_name": "Chien-Chung Ho"
+}
+},
+{
+"author": {
+"display_name": "Wei‐Kuan Shih"
+}
+}
+],
+"abstract": "Log-structured merge (LSM)-trees are widely used in write-intensive key-value stores, but compaction can cause write stalls and write amplification, especially when overlapping SSTables at level 0 ($L_{0}$) trigger costly$L_{0}$–$L_{1}$compactions. This letter presents Hybrid Flattened LSM-Tree (HFLSM), a hybrid flattened LSM-tree for non-volatile memory solid-state drive (NVM-SSD) storage systems. HFLSM places frequently compacted upper levels on NVM, expands level capacities to reduce compaction frequency, and restructures$L_{0}$based on SSTable overlap to limit$L_{0}$–$L_{1}$compaction. Preliminary results show that HFLSM improves random-write throughput by up to$2.71\\times $over LevelDB-NVM and reduces the write amplification factor (WAF) from 11.12 to 9.1, demonstrating improved write efficiency for NVM-based LSM-tree key-value stores.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/les.2026.3724139",
+"source": {
+"display_name": "IEEE Embedded Systems Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W7162199351",
+"title": "On Optimizing Sorting-based KV Stores on Hybrid Storage Devices by Breaking Resource Usage Dependency with Operation Decoupling and Adaptive Scheduling",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1145/3815118",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qi‐Bin Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yongkun Li"
+}
+},
+{
+"author": {
+"display_name": "Yubiao Pan"
+}
+},
+{
+"author": {
+"display_name": "Tang Haoting"
+}
+},
+{
+"author": {
+"display_name": "Y Xu"
+}
+},
+{
+"author": {
+"display_name": "Zaigui Zhang"
+}
+}
+],
+"abstract": "LSM-tree-based key-value (KV) stores mainly employ sorting-based operations (e.g., flush and compaction) to manage the KV pairs on disk. Through analysis and experiments with RocksDB, we identify that the sorting operations cause critical issues of operation coupling, including intertwined resource consumption within an operation, interdependencies and contention among operations. These coupling problems lead to dependency in resource usage and are particularly exacerbated on hybrid storage devices, causing significant resource fragmentation and increased write stalls. Existing approaches to mitigating write stalls rely on either fixed differentiated data management or superficial scheduling of data sorting operations, but they fail to fundamentally address the resource usage dependency caused by operation coupling. In this article, we propose DecouKV, a key-value store designed to break resource usage dependency and improve overall resource utilization on hybrid storage devices through operation decoupling and adaptive scheduling. Specifically, DecouKV decouples data sorting operations into CPU-intensive index merge tasks and I/O-intensive data append and data flush tasks by separating indexes from data files. It manages indexes using a merge-friendly skip list-based structure and stores data in append-only files. We propose an elastic capacity adjustment for higher levels to enable deeper decoupling. In addition, DecouKV employs a parameterized, queue-based scheduling framework that integrates resource monitoring, read/write performance balancing, and adaptive task dispatching to fully exploit available system resources. We implement DecouKV and conduct experimental evaluations. Compared to RocksDB, as well as state-of-the-art systems such as MatrixKV, PrismDB, SplitDB and ADOC, DecouKV improves CPU utilization by 25.4%–32.3%, increases throughput by 2.3–4.9×, and reduces tail latency by 74.3%–91.4% under write-intensive workloads. DecouKV also achieves a modest throughput improvement of 1.2–2.3× under read-intensive workloads.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3815118",
+"source": {
+"display_name": "ACM Transactions on Storage"
+}
+}
+},
+{
+"id": "https://openalex.org/W7171978826",
+"title": "BucketLSM: Breaking the Compaction Scalability Barrier in LSM-Based Key-Value Stores",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/ccgrid68966.2026.00065",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jaewan Park"
+}
+},
+{
+"author": {
+"display_name": "Kyungwook Min"
+}
+},
+{
+"author": {
+"display_name": "Sungjin Byeon"
+}
+},
+{
+"author": {
+"display_name": "Taewan Noh"
+}
+},
+{
+"author": {
+"display_name": "Hyungi Park"
+}
+},
+{
+"author": {
+"display_name": "Xubin He"
+}
+},
+{
+"author": {
+"display_name": "Hong-Yeon Kim"
+}
+},
+{
+"author": {
+"display_name": "Youngjae Kim"
+}
+}
+],
+"abstract": "LSM-tree-based key-value stores serve as the storage backbone for a wide range of cloud services, where write throughput and read latency directly determine quality of service. These systems adopt an append-only write strategy that buffers writes in memory and flushes them to disk as separate files, achieving high write throughput at the cost of accumulating multiple versions of the same key across files. A background process called compaction periodically merges these files to eliminate redundant entries and sustain read efficiency. However, at Level-0$\\left(L_{0}\\right)$-where flushed files first land on disk-files are allowed to have arbitrarily overlapping key ranges. This overlap forces$L_{0}-L_{1}$compaction to merge nearly all files from both levels as a single coarse-grained task, fundamentally limiting compaction parallelism. When$L_{0}-L_{1}$compaction cannot keep pace with incoming writes,$L_{0}$files accumulate, triggering severe write stalls and read latency spikes. This paper presents BucketLSM, an LSM architecture that partitions$L_{0}$into non-overlapping buckets to unlock scalable compaction parallelism. BucketLSM splits MemTables at flush time according to bucket boundaries, creating structurally independent compaction units. Key mechanisms include (i) BucketFlush for boundary-aligned file generation, (ii) BucketCompaction for fine-grained priority-based scheduling, and (iii) Dynamic Bucket Rebalancing to adapt boundaries under shifting workloads. Evaluated on RocksDB v10.6, BucketLSM achieves up to$2.6 \\times$throughput improvement over the original RocksDB, reduces write stalls by up to$16.7 \\times$compared to baseline RocksDB, and improves read performance under high write pressure-all without requiring additional hardware.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/ccgrid68966.2026.00065",
+"source": {
+"display_name": "IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7172032321",
+"title": "ARC: Adaptive Resource Coordination for Write Stall Mitigation in LSM-Tree",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/ccgrid68966.2026.00063",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Guangxun Zhao"
+}
+},
+{
+"author": {
+"display_name": "Yongjie Zhu"
+}
+},
+{
+"author": {
+"display_name": "Suhwan Shin"
+}
+},
+{
+"author": {
+"display_name": "Seehwan Yoo"
+}
+},
+{
+"author": {
+"display_name": "Jongmoo Choi"
+}
+}
+],
+"abstract": "Distributed storage systems widely employ Log-Structured Merge-tree (LSM-tree)-based key-value stores (KVSs) to achieve high write throughput and support large-scale data ingestion. However, write stalls remain a persistent and severe problem in LSM-trees, causing unstable throughput and exacerbating tail latency. These issues have become fundamental limitations of modern KVSs. To better capture the underlying causes of write stalls, we define two internal pressure signals: flush pressure, which indicates insufficient Memtable flush throughput, and compaction pressure, which reflects inadequate compaction progress and increasing compaction overhead at Level-0 and deeper-levels. We present ARC, a fine-grained resource coordination frame-work that decouples and independently manages four key internal resources: Memtable size, SSTable size, flush thread allocation, and compaction thread allocation. By applying pressure-specific adjustments, ARC prevents oversized compactions, clears the pending compaction backlog more efficiently, and maintains balanced progress throughout the entire write path. Our evaluation shows that ARC reduces write stalls by 87.8% and P99.9 tail latency by 51.7% compared to the state-of-the-art ADOC, while delivering consistently higher throughput stability. It also enhances performance in YCSB write-intensive workloads by up to 3.1× over RocksDB and 1.5× over ADOC. In distributed settings such as Ceph, ARC achieves 1.8× higher throughput, 4.5× fewer stalls, and 2.9× lower tail latency.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/ccgrid68966.2026.00063",
+"source": {
+"display_name": "IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7202243499",
+"title": "CSD-CoKV: Host-CSD Collaborative Offloading for High-Performance LSM-Tree Based KV Stores",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/icde65706.2026.00016",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhining Cao"
+}
+},
+{
+"author": {
+"display_name": "Kai Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jinrun Yang"
+}
+},
+{
+"author": {
+"display_name": "Hui Li"
+}
+},
+{
+"author": {
+"display_name": "Nan Su"
+}
+},
+{
+"author": {
+"display_name": "Qian Wei"
+}
+},
+{
+"author": {
+"display_name": "Shikun Ma"
+}
+},
+{
+"author": {
+"display_name": "Zehao Chen"
+}
+},
+{
+"author": {
+"display_name": "Junbo Yin"
+}
+},
+{
+"author": {
+"display_name": "Haijun Zhang"
+}
+}
+],
+"abstract": "LSM-tree-based key-value stores are widely used due to their write efficiency and scalability. However, their background compaction process requires substantial data movement between the host and storage devices, resulting in inefficient resource usage, frequent write stalls, and degraded overall throughput. Existing optimizations fail to address the performance bottlenecks caused by excessive system interconnect traffic. Although in-storage computing offers a promising way to mitigate data transfer overhead, prior works typically offload all compaction tasks blindly to computational storage devices. We have performed plenty of preliminary experiments and observed that such naive offloading leads to performance inefficiency due to CSD resource constraints. In this work, we propose CSD-CoKV, a novel framework that harmonizes CSD arrays with the host to accelerate LSMtree compaction more intelligently. We propose a semantic-aware offloader to selectively pick appropriate compaction jobs to CSD arrays and deploys a lightweight high-speed compaction kernel inside each CSD. Additionally, we design a CSD-friendly data partitioning scheme that leverages both KV store characteristics and CSD storage locality to achieve balanced workload distribution and improved efficiency in CSD arrays. Evaluations show that, with the same number of compaction threads, CSD-CoKV improves write throughput by up to$2.39 \\times$and boosts compaction speed by up to$3.28 \\times$.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/icde65706.2026.00016",
+"source": {
+"display_name": "IEEE International Conference on Data Engineering (ICDE)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7155426760",
+"title": "Compaction Size and Tail Latency in LSM-based Key-Value Stores",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1145/3805687.3806260",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Giorgos Xanthakis"
+}
+},
+{
+"author": {
+"display_name": "Antonis Katsarakis"
+}
+},
+{
+"author": {
+"display_name": "Georgios Saloustros"
+}
+},
+{
+"author": {
+"display_name": "Angelos Bilas"
+}
+}
+],
+"abstract": "Log-structured merge-tree (LSM) engines such as RocksDB achieve high write throughput by buffering updates in memory and propagating them to disk through background compactions. However, once intermediate levels become saturated, the engine must synchronously compact large volumes of data before it can accept new writes, leading to multi-second write stalls even at moderate overall storage utilization. We present Rabbit , a compaction design that bounds the amount of compulsory compaction work on the ingest path. Rather than relying on compaction scheduling or deferral, Rabbit changes the granularity at which compaction is performed and prioritizes low-amplification key ranges, allowing the engine to unblock writes after compacting abounded amount of data. Our evaluation using a RocksDB-based prototype shows that Rabbit performs subsecond write stalls in our evaluated workloads without increasing write amplification relative to the default leveled compaction policy.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3805687.3806260",
+"source": {
+"display_name": "Workshop on Challenges and Opportunities of Efficient and Performant Storage Systems (CHEOPS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7162406088",
+"title": "A Comprehensive Study of Performance Degradation for Diverse Intensive Workloads in RocksDB",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/ispass69572.2026.00033",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Haoyu Gong"
+}
+},
+{
+"author": {
+"display_name": "Zhaokang Ke"
+}
+},
+{
+"author": {
+"display_name": "David Hung-Chang Du"
+}
+}
+],
+"abstract": "Log-Structured Merge-Tree (LSM)-based key-value stores (LSM-KV stores) form the backbone of modern NoSQL systems due to their superior write performance. However, they are vulnerable to severe performance degradation including write stalls that can reduce throughput to nearly zero. Prior studies primarily investigate these issues under write-intensive workloads, attributing performance degradation to resource saturation or imbalances between foreground and background operations. Yet, their conclusions remain inconsistent, largely due to variations in hardware and system configurations. Moreover, real-world applications typically exhibit diverse read-write access patterns and workload intensity which are rarely examined in existing research. In this work, we conduct a comprehensive investigation of performance degradation across a broad spectrum of read-write mixed workloads, from write-dominant to read-intensive scenarios. We analyze how workload intensity, hardware resources, and key LSM-KV configuration parameters—such as background threads, block cache size, sub-compaction, and component-constraint mechanisms—jointly shape performance behaviors. Our study uncovers the root causes of degradation in both write-heavy and read-heavy regimes and highlights several underexamined factors whose interactions substantially influence system efficiency. These findings extend prior observations by revealing previously overlooked performance interactions and provide actionable guidance for configuring LSM-KV stores to mitigate degradation across diverse workloads.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/ispass69572.2026.00033",
+"source": {
+"display_name": "IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7151338900",
+"title": "PartitionKV: Redesigning LSM-tree KV Stores on NVMs with Adaptive Partitioning for Reducing Write Stalls and Amplification",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1145/3786676",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xingye Huang"
+}
+},
+{
+"author": {
+"display_name": "Jinyu Wu"
+}
+},
+{
+"author": {
+"display_name": "Xiaofang Xia"
+}
+},
+{
+"author": {
+"display_name": "Jiangtao Cui"
+}
+},
+{
+"author": {
+"display_name": "Hui Li"
+}
+},
+{
+"author": {
+"display_name": "Linlin Wang"
+}
+},
+{
+"author": {
+"display_name": "Feng Zhang"
+}
+}
+],
+"abstract": "In write-intensive applications, the log-structured merge (LSM) trees are widely used as the basic index structure of key-value (KV) stores. Existing works integrate NVM into traditional DRAM-SSD architecture to improve write performance. However, these works still suffer from significant write stalls and amplification, mainly due to the inefficient L 0 - L 1 compaction caused by the unordered nature of data in L 0 of LSM-trees. To address these issues, we propose PartitionKV, a novel LSM-tree based KV store designed for the DRAM-NVM-SSD storage architecture, which has three main design characteristics: (1) First, we design an ordered partition layer comprising multiple partitions to replace the Memtable components and L 0 of original LSM-trees. Incoming KVs are directly persisted into NVM Logs of designated partitions based upon keys. This design minimizes unnecessary data rewriting during compaction and can double as a write-ahead log, significantly reducing write amplification. (2) Second, we introduce an adaptive partitioning strategy that dynamically splits or merges partitions based on the number of overlapping SSTables, ensuring that an optimal amount of data is involved in each compaction. (3) Third, we propose a multithreaded compaction strategy where multiple threads leverage two priority lists to efficiently coordinate concurrent data compaction between the partition layer and L 1. By effectively integrating these two strategies, PartitionKV accelerates NVM space release and reduces write stalls significantly. We implement PartitionKV based on RocksDB and conduct extensive experiments to evaluate its performance. Results show that PartitionKV achieves 3.63× and 4.06× higher random write throughput than FlatLSM and MatrixKV, respectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3786676",
+"source": {
+"display_name": "Proceedings of the ACM on Management of Data"
+}
+}
+},
+{
+"id": "https://openalex.org/W7128539469",
+"title": "Reducing Write Amplification in LSM-Trees Through Orchestrated Fine-Grained Compaction and Persistent Memory",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/tc.2026.3662419",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Licheng Shan"
+}
+},
+{
+"author": {
+"display_name": "Jiang Zhou"
+}
+},
+{
+"author": {
+"display_name": "Jinchao Zhang"
+}
+},
+{
+"author": {
+"display_name": "Youyou Lu"
+}
+},
+{
+"author": {
+"display_name": "Bo Li"
+}
+},
+{
+"author": {
+"display_name": "Xiaoyan Gu"
+}
+},
+{
+"author": {
+"display_name": "Weiping Wang"
+}
+}
+],
+"abstract": "This paper investigates how to leverage emerging non-volatile memory (NVM) to enhance the performance of Log-Structure Merge (LSM) tree based key-value (KV) stores. We propose KVFG-DB, which efficiently integrates fine-block granularity and single-NVM-level compaction, to deliver high write and read performance with minimal write amplification and reduced write stalls. KVFG-DB leverages a streamlined SSTable layout called CSSTable to manage data blocks (each containing ordered KV pairs) and their indexes (i.e., the minimal and maximal keys of every block), optimizing both storage costs and compaction performance. It organizes the LSM-tree data as CSSTables into a single level on NVM, with the left area serving as a buffer to receive flushed data with substantially greater capacity, and the right area storing compacted data in a global order among CSSTables. A fine-grained compaction is then performed under various conditions to select the most relevant data blocks with intersecting keys from CSSTables in both areas, facilitating byte-addressable, fast parallel execution across multiple threads. As a result, KVFG-DB adaptively compacts data and quickly moves them from the left area to the right area to enhance performance efficiency, significantly reducing write amplification and further mitigating write stalls. Our extensive experimental studies demonstrate that KVFG-DB achieves 1.2× and 2× lower write amplification, compared with state-of-the-art KV stores MioDB and SLM-DB. Accordingly, KVFG-DB shows a 1.1× and 7.1× improvement in random write performance compared to them, with tail latency reduced by 1.1× and 7×, respectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tc.2026.3662419",
+"source": {
+"display_name": "IEEE Transactions on Computers"
+}
+}
+},
+{
+"id": "https://openalex.org/W7125398277",
+"title": "Reducing Write Stall and Write Amplification for LSM-Tree Based Key-Value Stores Using a Hybrid Compression Strategy",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1007/978-981-95-5716-5_26",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhicheng Bu"
+}
+},
+{
+"author": {
+"display_name": "Jinbao Wang"
+}
+},
+{
+"author": {
+"display_name": "Lina Chen"
+}
+},
+{
+"author": {
+"display_name": "Yaozong Yang"
+}
+},
+{
+"author": {
+"display_name": "Hong Gao"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-981-95-5716-5_26",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4413823049",
+"title": "Accelerating Compactions in LSM-Tree-Based Stores with Serverless Cloud Function",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/es64449.2025.11136425",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shiyu He"
+}
+}
+],
+"abstract": "Log-Structured Merge-tree (LSM-tree) is widely adopted in key-value stores due to its high write efficiency and space utilization, which is achieved by batch data writing and structure maintenance through compaction. However, the compaction process incurs significant computational and I/O overhead, leading to frequent write stalls and a reduction in overall system throughput. LSM-KV deployed in the cloud cannot always solve the resource competition problem of compaction due to the coarse-grained scalability of elastic computing cloud. Since compaction is a periodically triggered operation, the emerging serverless computing provides an opportunity to offload this resource-intensive task with its dynamic resource scaling and fine-grained billing capabilities. In this paper, we propose SCCompaction, a novel serverless cloud-based compaction service designed to address these challenges. We introduce a parallel sub-compaction algorithm to enhance compaction efficiency and incorporate a remote detection mechanism that determines optimal compaction timing, ensuring effective utilization of local resources. The experimental results show that SCCompaction significantly outperforms that of RocksDB.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/es64449.2025.11136425",
+"source": {
+"display_name": "International Conference on Enterprise Systems (ES)"
+}
+}
+}
+]
+}

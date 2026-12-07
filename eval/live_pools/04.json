@@ -1,0 +1,3402 @@
+{
+"question": "How much is the Atlantic meridional overturning circulation projected to weaken this century?",
+"terms": [
+"atlantic",
+"meridional",
+"overturning",
+"circulation",
+"projected",
+"weaken",
+"century"
+],
+"fetched": "2026-12-06",
+"best_match": [
+{
+"id": "https://openalex.org/W2147378843",
+"title": "The Influence of a Weakening of the Atlantic Meridional Overturning Circulation on ENSO",
+"publication_year": 2007,
+"cited_by_count": 391,
+"doi": "https://doi.org/10.1175/jcli4283.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Axel Timmermann"
+}
+},
+{
+"author": {
+"display_name": "Y. Okumura"
+}
+},
+{
+"author": {
+"display_name": "Soon‐Il An"
+}
+},
+{
+"author": {
+"display_name": "Amy Clement"
+}
+},
+{
+"author": {
+"display_name": "Buwen Dong"
+}
+},
+{
+"author": {
+"display_name": "Éric Guilyardi"
+}
+},
+{
+"author": {
+"display_name": "Aixue Hu"
+}
+},
+{
+"author": {
+"display_name": "Johann H. Jungclaus"
+}
+},
+{
+"author": {
+"display_name": "Manuel Renold"
+}
+},
+{
+"author": {
+"display_name": "Thomas F. Stocker"
+}
+}
+],
+"abstract": "The influences of a substantial weakening of the Atlantic meridional overturning circulation (AMOC) on the tropical Pacific climate mean state, the annual cycle, and ENSO variability are studied using five different coupled general circulation models (CGCMs). In the CGCMs, a substantial weakening of the AMOC is induced by adding freshwater flux forcing in the northern North Atlantic. In response, the well-known surface temperature dipole in the low-latitude Atlantic is established, which reorganizes the large-scale tropical atmospheric circulation by increasing the northeasterly trade winds. This leads to a southward shift of the intertropical convergence zone (ITCZ) in the tropical Atlantic and also the eastern tropical Pacific. Because of evaporative fluxes, mixing, and changes in Ekman divergence, a meridional temperature anomaly is generated in the northeastern tropical Pacific, which leads to the development of a meridionally symmetric thermal background state. In four out of five CGCMs this leads to a substantial weakening of the annual cycle in the eastern equatorial Pacific and a subsequent intensification of ENSO variability due to nonlinear interactions. In one of the CGCM simulations, an ENSO intensification occurs as a result of a zonal mean thermocline shoaling. Analysis suggests that the atmospheric circulation changes forced by tropical Atlantic SSTs can easily influence the large-scale atmospheric circulation and hence tropical eastern Pacific climate. Furthermore, it is concluded that the existence of the present-day tropical Pacific cold tongue complex and the annual cycle in the eastern equatorial Pacific are partly controlled by the strength of the AMOC. The results may have important implications for the interpretation of global multidecadal variability and paleo-proxy data.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/jcli4283.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+},
+{
+"id": "https://openalex.org/W3037054147",
+"title": "Climate impacts of a weakened Atlantic Meridional Overturning Circulation in a warming climate",
+"publication_year": 2020,
+"cited_by_count": 393,
+"doi": "https://doi.org/10.1126/sciadv.aaz4876",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wei Liu"
+}
+},
+{
+"author": {
+"display_name": "Alexey V. Fedorov"
+}
+},
+{
+"author": {
+"display_name": "Shang‐Ping Xie"
+}
+},
+{
+"author": {
+"display_name": "Shineng Hu"
+}
+}
+],
+"abstract": "While the Atlantic Meridional Overturning Circulation (AMOC) is projected to slow down under anthropogenic warming, the exact role of the AMOC in future climate change has not been fully quantified. Here, we present a method to stabilize the AMOC intensity in anthropogenic warming experiments by removing fresh water from the subpolar North Atlantic. This method enables us to isolate the AMOC climatic impacts in experiments with a full-physics climate model. Our results show that a weakened AMOC can explain ocean cooling south of Greenland that resembles the North Atlantic warming hole and a reduced Arctic sea ice loss in all seasons with a delay of about 6 years in the emergence of an ice-free Arctic in boreal summer. In the troposphere, a weakened AMOC causes an anomalous cooling band stretching from the lower levels in high latitudes to the upper levels in the tropics and displaces the Northern Hemisphere midlatitude jets poleward.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/sciadv.aaz4876",
+"source": {
+"display_name": "Science Advances"
+}
+}
+},
+{
+"id": "https://openalex.org/W2741770092",
+"title": "Arctic sea-ice decline weakens the Atlantic Meridional Overturning Circulation",
+"publication_year": 2017,
+"cited_by_count": 405,
+"doi": "https://doi.org/10.1038/nclimate3353",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Florian Sévellec"
+}
+},
+{
+"author": {
+"display_name": "Alexey V. Fedorov"
+}
+},
+{
+"author": {
+"display_name": "Wei Liu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nclimate3353",
+"source": {
+"display_name": "Nature Climate Change"
+}
+}
+},
+{
+"id": "https://openalex.org/W1972925337",
+"title": "On the driving processes of the Atlantic meridional overturning circulation",
+"publication_year": 2007,
+"cited_by_count": 898,
+"doi": "https://doi.org/10.1029/2004rg000166",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Till Kuhlbrodt"
+}
+},
+{
+"author": {
+"display_name": "Alexa Griesel"
+}
+},
+{
+"author": {
+"display_name": "Marisa Montoya"
+}
+},
+{
+"author": {
+"display_name": "Anders Levermann"
+}
+},
+{
+"author": {
+"display_name": "Matthias Hofmann"
+}
+},
+{
+"author": {
+"display_name": "Stefan Rahmstorf"
+}
+}
+],
+"abstract": "Because of its relevance for the global climate the Atlantic meridional overturning circulation (AMOC) has been a major research focus for many years. Yet the question of which physical mechanisms ultimately drive the AMOC, in the sense of providing its energy supply, remains a matter of controversy. Here we review both observational data and model results concerning the two main candidates: vertical mixing processes in the ocean's interior and wind‐induced Ekman upwelling in the Southern Ocean. In distinction to the energy source we also discuss the role of surface heat and freshwater fluxes, which influence the volume transport of the meridional overturning circulation and shape its spatial circulation pattern without actually supplying energy to the overturning itself in steady state. We conclude that both wind‐driven upwelling and vertical mixing are likely contributing to driving the observed circulation. To quantify their respective contributions, future research needs to address some open questions, which we outline.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2004rg000166",
+"source": {
+"display_name": "Reviews of Geophysics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2794728810",
+"title": "Observed fingerprint of a weakening Atlantic Ocean overturning circulation",
+"publication_year": 2018,
+"cited_by_count": 1343,
+"doi": "https://doi.org/10.1038/s41586-018-0006-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Levke Caesar"
+}
+},
+{
+"author": {
+"display_name": "Stefan Rahmstorf"
+}
+},
+{
+"author": {
+"display_name": "Alexander Robinson"
+}
+},
+{
+"author": {
+"display_name": "Georg Feulner"
+}
+},
+{
+"author": {
+"display_name": "Vincent S. Saba"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-018-0006-5",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2150181064",
+"title": "Atlantic Ocean CO2 uptake reduced by weakening of the meridional overturning circulation",
+"publication_year": 2013,
+"cited_by_count": 186,
+"doi": "https://doi.org/10.1038/ngeo1680",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fíz F. Pérez"
+}
+},
+{
+"author": {
+"display_name": "Herlé Mercier"
+}
+},
+{
+"author": {
+"display_name": "M. Vázquez‐Rodríguez"
+}
+},
+{
+"author": {
+"display_name": "Pascale Lherminier"
+}
+},
+{
+"author": {
+"display_name": "Anton Velo"
+}
+},
+{
+"author": {
+"display_name": "Paula C. Pardo"
+}
+},
+{
+"author": {
+"display_name": "Gabriel Rosón"
+}
+},
+{
+"author": {
+"display_name": "Aida F. Ríos"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/ngeo1680",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385259015",
+"title": "Warning of a forthcoming collapse of the Atlantic meridional overturning circulation",
+"publication_year": 2023,
+"cited_by_count": 647,
+"doi": "https://doi.org/10.1038/s41467-023-39810-w",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter Ditlevsen"
+}
+},
+{
+"author": {
+"display_name": "Susanne Ditlevsen"
+}
+}
+],
+"abstract": "The Atlantic meridional overturning circulation (AMOC) is a major tipping element in the climate system and a future collapse would have severe impacts on the climate in the North Atlantic region. In recent years weakening in circulation has been reported, but assessments by the Intergovernmental Panel on Climate Change (IPCC), based on the Climate Model Intercomparison Project (CMIP) model simulations suggest that a full collapse is unlikely within the 21st century. Tipping to an undesired state in the climate is, however, a growing concern with increasing greenhouse gas concentrations. Predictions based on observations rely on detecting early-warning signals, primarily an increase in variance (loss of resilience) and increased autocorrelation (critical slowing down), which have recently been reported for the AMOC. Here we provide statistical significance and data-driven estimators for the time of tipping. We estimate a collapse of the AMOC to occur around mid-century under the current scenario of future emissions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41467-023-39810-w",
+"source": {
+"display_name": "Nature Communications"
+}
+}
+},
+{
+"id": "https://openalex.org/W2062348632",
+"title": "Monitoring the Atlantic meridional overturning circulation",
+"publication_year": 2011,
+"cited_by_count": 198,
+"doi": "https://doi.org/10.1016/j.dsr2.2010.10.056",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "D. Rayner"
+}
+},
+{
+"author": {
+"display_name": "Joël Hirschi"
+}
+},
+{
+"author": {
+"display_name": "Torsten Kanzow"
+}
+},
+{
+"author": {
+"display_name": "William E. Johns"
+}
+},
+{
+"author": {
+"display_name": "Paul G. Wright"
+}
+},
+{
+"author": {
+"display_name": "Eleanor E. Frajka-Williams"
+}
+},
+{
+"author": {
+"display_name": "Harry L. Bryden"
+}
+},
+{
+"author": {
+"display_name": "Christopher S. Meinen"
+}
+},
+{
+"author": {
+"display_name": "Molly Baringer"
+}
+},
+{
+"author": {
+"display_name": "Jochem Marotzke"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.dsr2.2010.10.056",
+"source": {
+"display_name": "Deep Sea Research Part II Topical Studies in Oceanography"
+}
+}
+},
+{
+"id": "https://openalex.org/W2096995171",
+"title": "The South Atlantic and the Atlantic Meridional Overturning Circulation",
+"publication_year": 2011,
+"cited_by_count": 169,
+"doi": "https://doi.org/10.1016/j.dsr2.2010.10.063",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Silvia L. Garzoli"
+}
+},
+{
+"author": {
+"display_name": "Ricardo P. Matano"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.dsr2.2010.10.063",
+"source": {
+"display_name": "Deep Sea Research Part II Topical Studies in Oceanography"
+}
+}
+},
+{
+"id": "https://openalex.org/W2107446221",
+"title": "On the stability of the Atlantic meridional overturning circulation",
+"publication_year": 2009,
+"cited_by_count": 152,
+"doi": "https://doi.org/10.1073/pnas.0909146106",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Matthias Hofmann"
+}
+},
+{
+"author": {
+"display_name": "Stefan Rahmstorf"
+}
+}
+],
+"abstract": "One of the most important large-scale ocean current systems for Earth's climate is the Atlantic meridional overturning circulation (AMOC). Here we review its stability properties and present new model simulations to study the AMOC's hysteresis response to freshwater perturbations. We employ seven different versions of an Ocean General Circulation Model by using a highly accurate tracer advection scheme, which minimizes the problem of numerical diffusion. We find that a characteristic freshwater hysteresis also exists in the predominantly wind-driven, low-diffusion limit of the AMOC. However, the shape of the hysteresis changes, indicating that a convective instability rather than the advective Stommel feedback plays a dominant role. We show that model errors in the mean climate can make the hysteresis disappear, and we investigate how model innovations over the past two decades, like new parameterizations and mixing schemes, affect the AMOC stability. Finally, we discuss evidence that current climate models systematically overestimate the stability of the AMOC.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1073/pnas.0909146106",
+"source": {
+"display_name": "Proceedings of the National Academy of Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2041760523",
+"title": "Slowing of the Atlantic meridional overturning circulation at 25° N",
+"publication_year": 2005,
+"cited_by_count": 795,
+"doi": "https://doi.org/10.1038/nature04385",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Harry L. Bryden"
+}
+},
+{
+"author": {
+"display_name": "Hannah R. Longworth"
+}
+},
+{
+"author": {
+"display_name": "Stuart A. Cunningham"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nature04385",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2159116032",
+"title": "Measuring the Atlantic Meridional Overturning Circulation at 26°N",
+"publication_year": 2014,
+"cited_by_count": 545,
+"doi": "https://doi.org/10.1016/j.pocean.2014.10.006",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gerard McCarthy"
+}
+},
+{
+"author": {
+"display_name": "David A. Smeed"
+}
+},
+{
+"author": {
+"display_name": "William E. Johns"
+}
+},
+{
+"author": {
+"display_name": "Eleanor E. Frajka-Williams"
+}
+},
+{
+"author": {
+"display_name": "Ben I. Moat"
+}
+},
+{
+"author": {
+"display_name": "D. Rayner"
+}
+},
+{
+"author": {
+"display_name": "Molly Baringer"
+}
+},
+{
+"author": {
+"display_name": "Christopher S. Meinen"
+}
+},
+{
+"author": {
+"display_name": "Julie Collins"
+}
+},
+{
+"author": {
+"display_name": "Harry L. Bryden"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.pocean.2014.10.006",
+"source": {
+"display_name": "Progress In Oceanography"
+}
+}
+},
+{
+"id": "https://openalex.org/W3026314861",
+"title": "CMIP6 Models Predict Significant 21st Century Decline of the Atlantic Meridional Overturning Circulation",
+"publication_year": 2020,
+"cited_by_count": 578,
+"doi": "https://doi.org/10.1029/2019gl086075",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wilbert Weijer"
+}
+},
+{
+"author": {
+"display_name": "Wei Cheng"
+}
+},
+{
+"author": {
+"display_name": "Oluwayemi A. Garuba"
+}
+},
+{
+"author": {
+"display_name": "Aixue Hu"
+}
+},
+{
+"author": {
+"display_name": "Balasubramanya Nadiga"
+}
+}
+],
+"abstract": "We explore the representation of the Atlantic Meridional Overturning Circulation (AMOC) in 27 models from the CMIP6 multimodel ensemble. Comparison with RAPID and SAMBA observations suggests that the ensemble mean represents the AMOC strength and vertical profile reasonably well. Linear trends over the entire historical period (1850–2014) are generally neutral, but many models exhibit an AMOC peak around the 1980s. Ensemble mean AMOC decline in future (SSP) scenarios is stronger in CMIP6 than CMIP5 models. In fact, AMOC decline in CMIP6 is surprisingly insensitive to the scenario at least up to 2060. We find an emergent relationship among a majority of models between AMOC strength and 21st century AMOC decline. Constraining this relationship with RAPID observations suggests that the AMOC might decline between 6 and 8 Sv (34–45%) by 2100. A smaller group of models projects much less AMOC weakening of only up to 30%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2019gl086075",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W1662525993",
+"title": "Meridional coherence of the North Atlantic meridional overturning circulation",
+"publication_year": 2007,
+"cited_by_count": 156,
+"doi": "https://doi.org/10.1029/2007gl031731",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rory J. Bingham"
+}
+},
+{
+"author": {
+"display_name": "Christopher W. Hughes"
+}
+},
+{
+"author": {
+"display_name": "Vassil Roussenov"
+}
+},
+{
+"author": {
+"display_name": "Richard G. Williams"
+}
+}
+],
+"abstract": "The North Atlantic Meridional Overturning Circulation (MOC) is associated with deep water formation at high latitudes, and climatically‐important ocean‐atmosphere heat fluxes, hence the current substantial effort to monitor the MOC. While it is expected that, on sufficiently long time scales, variations in the MOC would be coherent across latitudes south of the deep water formation region, it is not clear whether coherence should be expected at shorter timescales. In this paper, we investigate the coherence of MOC variations in a range of ocean models. We find that, across a range of model physics, resolution, and forcing scenarios, there is a change in the character of the overturning north and south of about 40°N. To the north the variability has a strong decadal component, while to the south higher frequencies dominate. This acts to significantly reduce the meridional coherence of the MOC, even on interannual timescales. A physical interpretation in terms of an underlying meridionally coherent mode, strongest at high latitudes, but swamped by higher frequency, more localised processes south of 40°N is provided.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2007gl031731",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W3127030424",
+"title": "Current Atlantic Meridional Overturning Circulation weakest in last millennium",
+"publication_year": 2021,
+"cited_by_count": 583,
+"doi": "https://doi.org/10.1038/s41561-021-00699-z",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Levke Caesar"
+}
+},
+{
+"author": {
+"display_name": "Gerard McCarthy"
+}
+},
+{
+"author": {
+"display_name": "David Thornalley"
+}
+},
+{
+"author": {
+"display_name": "Niamh Cahill"
+}
+},
+{
+"author": {
+"display_name": "Stefan Rahmstorf"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41561-021-00699-z",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W4404486421",
+"title": "Weakening of the Atlantic Meridional Overturning Circulation driven by subarctic freshening since the mid-twentieth century",
+"publication_year": 2024,
+"cited_by_count": 79,
+"doi": "https://doi.org/10.1038/s41561-024-01568-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gabriel M. Pontes"
+}
+},
+{
+"author": {
+"display_name": "Laurie Menviel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41561-024-01568-1",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2547785259",
+"title": "The Atlantic Meridional Overturning Circulation and Abrupt Climate Change",
+"publication_year": 2016,
+"cited_by_count": 437,
+"doi": "https://doi.org/10.1146/annurev-marine-010816-060415",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jean Lynch‐Stieglitz"
+}
+}
+],
+"abstract": "Abrupt changes in climate have occurred in many locations around the globe over the last glacial cycle, with pronounced temperature swings on timescales of decades or less in the North Atlantic. The global pattern of these changes suggests that they reflect variability in the Atlantic meridional overturning circulation (AMOC). This review examines the evidence from ocean sediments for ocean circulation change over these abrupt events. The evidence for changes in the strength and structure of the AMOC associated with the Younger Dryas and many of the Heinrich events is strong. Although it has been difficult to directly document changes in the AMOC over the relatively short Dansgaard-Oeschger events, there is recent evidence supporting AMOC changes over most of these oscillations as well. The lack of direct evidence for circulation changes over the shortest events leaves open the possibility of other driving mechanisms for millennial-scale climate variability.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1146/annurev-marine-010816-060415",
+"source": {
+"display_name": "Annual Review of Marine Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2963856098",
+"title": "Stability of the Atlantic Meridional Overturning Circulation: A Review and Synthesis",
+"publication_year": 2019,
+"cited_by_count": 399,
+"doi": "https://doi.org/10.1029/2019jc015083",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wilbert Weijer"
+}
+},
+{
+"author": {
+"display_name": "Wei Cheng"
+}
+},
+{
+"author": {
+"display_name": "Sybren Drijfhout"
+}
+},
+{
+"author": {
+"display_name": "Alexey V. Fedorov"
+}
+},
+{
+"author": {
+"display_name": "Aixue Hu"
+}
+},
+{
+"author": {
+"display_name": "Laura Claire Jackson"
+}
+},
+{
+"author": {
+"display_name": "W. Liu"
+}
+},
+{
+"author": {
+"display_name": "Elaine L. McDonagh"
+}
+},
+{
+"author": {
+"display_name": "Jenny Mecking"
+}
+},
+{
+"author": {
+"display_name": "Jiaxu Zhang"
+}
+}
+],
+"abstract": "The notion that the Atlantic Meridional Overturning Circulation (AMOC) can have more than one stable equilibrium emerged in the 1980s as a powerful hypothesis to explain rapid climate variability during the Pleistocene. Ever since, the idea that a temporary perturbation of the AMOC—or a permanent change in its forcing—could trigger an irreversible collapse has remained a reason for concern. Here we review literature on the equilibrium stability of the AMOC and present a synthesis that puts our understanding of past and future AMOC behavior in a unifying framework. This framework is based on concepts from Dynamical Systems Theory, which has proven to be an important tool in interpreting a wide range of model behavior. We conclude that it cannot be ruled out that the AMOC in our current climate is in, or close to, a regime of multiple equilibria. But there is considerable uncertainty in the location of stability thresholds with respect to our current climate state, so we have no credible indications of where our present‐day AMOC is located with respect to thresholds. We conclude by identifying gaps in our knowledge and proposing possible ways forward to address these gaps.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2019jc015083",
+"source": {
+"display_name": "Journal of Geophysical Research Oceans"
+}
+}
+},
+{
+"id": "https://openalex.org/W2044496367",
+"title": "Variability of the Atlantic Meridional Overturning Circulation in CCSM4",
+"publication_year": 2012,
+"cited_by_count": 204,
+"doi": "https://doi.org/10.1175/jcli-d-11-00463.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gökhan Danabasoglu"
+}
+},
+{
+"author": {
+"display_name": "Steve G. Yeager"
+}
+},
+{
+"author": {
+"display_name": "Young‐Oh Kwon"
+}
+},
+{
+"author": {
+"display_name": "Joseph J. Tribbia"
+}
+},
+{
+"author": {
+"display_name": "Adam S. Phillips"
+}
+},
+{
+"author": {
+"display_name": "James Wilson Hurrell"
+}
+}
+],
+"abstract": "Atlantic meridional overturning circulation (AMOC) variability is documented in the Community Climate System Model, version 4 (CCSM4) preindustrial control simulation that uses nominal 1° horizontal resolution in all its components. AMOC shows a broad spectrum of low-frequency variability covering the 50–200-yr range, contrasting sharply with the multidecadal variability seen in the T85 × 1 resolution CCSM3 present-day control simulation. Furthermore, the amplitude of variability is much reduced in CCSM4 compared to that of CCSM3. Similarities as well as differences in AMOC variability mechanisms between CCSM3 and CCSM4 are discussed. As in CCSM3, the CCSM4 AMOC variability is primarily driven by the positive density anomalies at the Labrador Sea (LS) deep-water formation site, peaking 2 yr prior to an AMOC maximum. All processes, including parameterized mesoscale and submesoscale eddies, play a role in the creation of salinity anomalies that dominate these density anomalies. High Nordic Sea densities do not necessarily lead to increased overflow transports because the overflow physics is governed by source and interior region density differences. Increased overflow transports do not lead to a higher AMOC either but instead appear to be a precursor to lower AMOC transports through enhanced stratification in LS. This has important implications for decadal prediction studies. The North Atlantic Oscillation (NAO) is significantly correlated with the positive boundary layer depth and density anomalies prior to an AMOC maximum. This suggests a role for NAO through setting the surface flux anomalies in LS and affecting the subpolar gyre circulation strength.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/jcli-d-11-00463.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+},
+{
+"id": "https://openalex.org/W2213026911",
+"title": "Observations, inferences, and mechanisms of the Atlantic Meridional Overturning Circulation: A review",
+"publication_year": 2016,
+"cited_by_count": 1038,
+"doi": "https://doi.org/10.1002/2015rg000493",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Martha Weaver Buckley"
+}
+},
+{
+"author": {
+"display_name": "John C. Marshall"
+}
+}
+],
+"abstract": "This is a review about the Atlantic Meridional Overturning Circulation (AMOC), its mean structure, temporal variability, controlling mechanisms, and role in the coupled climate system. The AMOC plays a central role in climate through its heat and freshwater transports. Northward ocean heat transport achieved by the AMOC is responsible for the relative warmth of the Northern Hemisphere compared to the Southern Hemisphere and is thought to play a role in setting the mean position of the Intertropical Convergence Zone north of the equator. The AMOC is a key means by which heat anomalies are sequestered into the ocean's interior and thus modulates the trajectory of climate change. Fluctuations in the AMOC have been linked to low‐frequency variability of Atlantic sea surface temperatures with a host of implications for climate variability over surrounding landmasses. On intra‐annual timescales, variability in AMOC is large and primarily reflects the response to local wind forcing; meridional coherence of anomalies is limited to that of the wind field. On interannual to decadal timescales, AMOC changes are primarily geostrophic and related to buoyancy anomalies on the western boundary. A pacemaker region for decadal AMOC changes is located in a western “transition zone” along the boundary between the subtropical and subpolar gyres. Decadal AMOC anomalies are communicated meridionally from this region. AMOC observations, as well as the expanded ocean observational network provided by the Argo array and satellite altimetry, are inspiring efforts to develop decadal predictability systems using coupled atmosphere‐ocean models initialized by ocean data.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/2015rg000493",
+"source": {
+"display_name": "Reviews of Geophysics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410809282",
+"title": "Weakened Atlantic Meridional Overturning Circulation causes the historical North Atlantic Warming Hole",
+"publication_year": 2025,
+"cited_by_count": 68,
+"doi": "https://doi.org/10.1038/s43247-025-02403-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kai‐Yuan Li"
+}
+},
+{
+"author": {
+"display_name": "Wei Liu"
+}
+}
+],
+"abstract": "Most oceans over the globe have experienced surface warming during the past century, but the subpolar Atlantic is quite otherwise. The sea surface temperature cooling trend to the south of Greenland, known as the North Atlantic Warming Hole, has raised debate over whether it is driven by the slowing of the Atlantic Meridional Overturning Circulation. Here we use observations as a benchmark and climate models as a tool to demonstrate that only models simulating a weakened historical Atlantic overturning can broadly reproduce the observed cooling and freshening in the warming hole region. This, in turn, indicates that the realistic Atlantic overturning slowed between 1900 and 2005, at a rate of −1.01 to −2.97 Sv century −1 (1 Sv = 10 6 m 3 s −1), according to a sea-surface-temperature-based fingerprint index estimate. Particularly, the Atlantic overturning slowdown causes an oceanic heat transport divergence across the subpolar North Atlantic, which, while partially offset by enhanced ocean heat uptake, results in cooling over the warming hole region.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s43247-025-02403-0",
+"source": {
+"display_name": "Communications Earth & Environment"
+}
+}
+},
+{
+"id": "https://openalex.org/W2152531357",
+"title": "Stability of the Atlantic meridional overturning circulation: A model intercomparison",
+"publication_year": 2012,
+"cited_by_count": 270,
+"doi": "https://doi.org/10.1029/2012gl053763",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andrew J. Weaver"
+}
+},
+{
+"author": {
+"display_name": "Jan Sedláčék"
+}
+},
+{
+"author": {
+"display_name": "Michael Eby"
+}
+},
+{
+"author": {
+"display_name": "Kaitlin Alexander"
+}
+},
+{
+"author": {
+"display_name": "E. Crespin"
+}
+},
+{
+"author": {
+"display_name": "Thierry Fichefet"
+}
+},
+{
+"author": {
+"display_name": "Gwenaëlle Philippon"
+}
+},
+{
+"author": {
+"display_name": "Fortunat Joos"
+}
+},
+{
+"author": {
+"display_name": "Michio Kawamiya"
+}
+},
+{
+"author": {
+"display_name": "Katsumi Matsumoto"
+}
+}
+],
+"abstract": "The evolution of the Atlantic Meridional Overturning Circulation (MOC) in 30 models of varying complexity is examined under four distinct Representative Concentration Pathways. The models include 25 Atmosphere‐Ocean General Circulation Models (AOGCMs) or Earth System Models (ESMs) that submitted simulations in support of the 5th phase of the Coupled Model Intercomparison Project (CMIP5) and 5 Earth System Models of Intermediate Complexity (EMICs). While none of the models incorporated the additional effects of ice sheet melting, they all projected very similar behaviour during the 21st century. Over this period the strength of MOC reduced by a best estimate of 22% (18%–25%; 5%–95% confidence limits) for RCP2.6, 26% (23%–30%) for RCP4.5, 29% (23%–35%) for RCP6.0 and 40% (36%–44%) for RCP8.5. Two of the models eventually realized a slow shutdown of the MOC under RCP8.5, although no model exhibited an abrupt change of the MOC. Through analysis of the freshwater flux across 30°–32°S into the Atlantic, it was found that 56% of the CMIP5 models were in a bistable regime of the MOC for at least part of their RCP integrations. The results support previous assessments that it is very unlikely that the MOC will undergo an abrupt change to an off state as a consequence of global warming.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2012gl053763",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W1971029629",
+"title": "Interior pathways of the North Atlantic meridional overturning circulation",
+"publication_year": 2009,
+"cited_by_count": 307,
+"doi": "https://doi.org/10.1038/nature07979",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Amy S. Bower"
+}
+},
+{
+"author": {
+"display_name": "M. Susan Lozier"
+}
+},
+{
+"author": {
+"display_name": "Stefan F. Gary"
+}
+},
+{
+"author": {
+"display_name": "Claus W. Böning"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nature07979",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2948088150",
+"title": "Atlantic Meridional Overturning Circulation: Observed Transport and Variability",
+"publication_year": 2019,
+"cited_by_count": 346,
+"doi": "https://doi.org/10.3389/fmars.2019.00260",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eleanor E. Frajka-Williams"
+}
+},
+{
+"author": {
+"display_name": "Isabelle Ansorge"
+}
+},
+{
+"author": {
+"display_name": "Johanna Baehr"
+}
+},
+{
+"author": {
+"display_name": "Harry L. Bryden"
+}
+},
+{
+"author": {
+"display_name": "María Paz Chidichimo"
+}
+},
+{
+"author": {
+"display_name": "Stuart A. Cunningham"
+}
+},
+{
+"author": {
+"display_name": "Gökhan Danabasoglu"
+}
+},
+{
+"author": {
+"display_name": "Shenfu Dong"
+}
+},
+{
+"author": {
+"display_name": "Kathleen Donohue"
+}
+},
+{
+"author": {
+"display_name": "Shane Elipot"
+}
+}
+],
+"abstract": "The Atlantic Meridional Overturning Circulation (AMOC) extends from the Southern Ocean to the northern North Atlantic, transporting heat northwards throughout the South and North Atlantic, and sinking carbon and nutrients into the deep ocean. Climate models indicate that changes to the AMOC both herald and drive climate shifts. Intensive trans-basin AMOC observational systems have been put in place to continuously monitor meridional volume transport variability, and in some cases, heat, freshwater and carbon transport. These observational programs have been used to diagnose the magnitude and origins of transport variability, and to investigate impacts of variability on essential climate variables such as sea surface temperature, ocean heat content and coastal sea level. AMOC observing approaches vary between the different systems, ranging from trans-basin arrays (OSNAP, RAPID 26°N, 11°S, SAMBA 34.5°S) to arrays concentrating on western boundaries (e.g., RAPID WAVE, MOVE 16°N). In this paper, we outline the different approaches (aims, strengths and limitations) and summarize the key results to date. We also discuss alternate approaches for capturing AMOC variability including direct estimates (e.g., using sea level, bottom pressure, and hydrography from autonomous profiling floats), indirect estimates applying budgetary approaches, state estimates or ocean reanalyses, and proxies. Based on the existing observations and their results, and the potential of new observational and formal synthesis approaches, we make suggestions as to how to evaluate a comprehensive, future-proof observational network of the AMOC to deepen our understanding of the AMOC and its role in global climate.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fmars.2019.00260",
+"source": {
+"display_name": "Frontiers in Marine Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4394955704",
+"title": "Weakening of the Atlantic Meridional Overturning Circulation abyssal limb in the North Atlantic",
+"publication_year": 2024,
+"cited_by_count": 32,
+"doi": "https://doi.org/10.1038/s41561-024-01422-4",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tiago Carrilho Biló"
+}
+},
+{
+"author": {
+"display_name": "Renellys C. Perez"
+}
+},
+{
+"author": {
+"display_name": "Shenfu Dong"
+}
+},
+{
+"author": {
+"display_name": "William E. Johns"
+}
+},
+{
+"author": {
+"display_name": "Torsten Kanzow"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41561-024-01422-4",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2033767602",
+"title": "Temporal Variability of the Atlantic Meridional Overturning Circulation at 26.5°N",
+"publication_year": 2007,
+"cited_by_count": 936,
+"doi": "https://doi.org/10.1126/science.1141304",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stuart A. Cunningham"
+}
+},
+{
+"author": {
+"display_name": "Torsten Kanzow"
+}
+},
+{
+"author": {
+"display_name": "D. Rayner"
+}
+},
+{
+"author": {
+"display_name": "Molly Baringer"
+}
+},
+{
+"author": {
+"display_name": "William E. Johns"
+}
+},
+{
+"author": {
+"display_name": "Jochem Marotzke"
+}
+},
+{
+"author": {
+"display_name": "Hannah R. Longworth"
+}
+},
+{
+"author": {
+"display_name": "Elizabeth M. Grant"
+}
+},
+{
+"author": {
+"display_name": "Joël Hirschi"
+}
+},
+{
+"author": {
+"display_name": "Lisa M. Beal"
+}
+}
+],
+"abstract": "The vigor of Atlantic meridional overturning circulation (MOC) is thought to be vulnerable to global warming, but its short-term temporal variability is unknown so changes inferred from sparse observations on the decadal time scale of recent climate change are uncertain. We combine continuous measurements of the MOC (beginning in 2004) using the purposefully designed transatlantic Rapid Climate Change array of moored instruments deployed along 26.5 degrees N, with time series of Gulf Stream transport and surface-layer Ekman transport to quantify its intra-annual variability. The year-long average overturning is 18.7 +/- 5.6 sverdrups (Sv) (range: 4.0 to 34.9 Sv, where 1 Sv = a flow of ocean water of 10(6) cubic meters per second). Interannual changes in the overturning can be monitored with a resolution of 1.5 Sv.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1141304",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402582346",
+"title": "Impacts of Atlantic meridional overturning circulation weakening on Arctic amplification",
+"publication_year": 2024,
+"cited_by_count": 31,
+"doi": "https://doi.org/10.1073/pnas.2402322121",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yu‐Chi Lee"
+}
+},
+{
+"author": {
+"display_name": "Wei Liu"
+}
+},
+{
+"author": {
+"display_name": "Alexey V. Fedorov"
+}
+},
+{
+"author": {
+"display_name": "Nicole Feldl"
+}
+},
+{
+"author": {
+"display_name": "Patrick C. Taylor"
+}
+}
+],
+"abstract": "Enhanced warming of the Arctic region relative to the rest of the globe, known as Arctic amplification, is caused by a variety of diverse factors, many of which are influenced by the Atlantic meridional overturning circulation (AMOC). Here, we quantify the role of AMOC changes in Arctic amplification throughout the twenty-first century by comparing two suites of climate model simulations under the same climate change scenario but with two different AMOC states: one with a weakened AMOC and another with a steady AMOC. We find that a weakened AMOC can reduce annual mean Arctic warming by 2 °C by the end of the century. A primary contributor to this reduction in warming is surface albedo feedback, related to a smaller sea ice loss due to AMOC slowdown. Another major contributor is the changes in ocean heat uptake. The weakened AMOC and its associated anomalous ocean heat transport divergence lead to increased ocean heat uptake and surface cooling. These two factors are inextricably linked on seasonal timescales, and their relative importance for Arctic amplification can vary by season. The weakened AMOC can also abate Arctic warming via lapse rate feedback, creating marked cooling from the surface to lower-to-mid troposphere while resulting in relatively weaker cooling in the upper troposphere. Additionally, the weakened AMOC increases the low-level cloud fraction over the North Atlantic warming hole, causing significant cooling there via shortwave (sw) cloud feedback despite the overall effect of sw cloud feedback being a slight warming of the average temperature over the Arctic.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1073/pnas.2402322121",
+"source": {
+"display_name": "Proceedings of the National Academy of Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2100937711",
+"title": "Atlantic Dominance of the Meridional Overturning Circulation",
+"publication_year": 2008,
+"cited_by_count": 70,
+"doi": "https://doi.org/10.1175/2007jpo3731.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Agatha Margaretha De Boer"
+}
+},
+{
+"author": {
+"display_name": "J. R. Toggweiler"
+}
+},
+{
+"author": {
+"display_name": "Daniel M. Sigman"
+}
+}
+],
+"abstract": "North Atlantic (NA) deep-water formation and the resulting Atlantic meridional overturning cell is generally regarded as the primary feature of the global overturning circulation and is believed to be a result of the geometry of the continents. Here, instead, the overturning is viewed as a global energy–driven system and the robustness of NA dominance is investigated within this framework. Using an idealized geometry ocean general circulation model coupled to an energy moisture balance model, various climatic forcings are tested for their effect on the strength and structure of the overturning circulation. Without winds or a high vertical diffusivity, the ocean does not support deep convection. A supply of mechanical energy through winds or mixing (purposefully included or due to numerical diffusion) starts the deep-water formation. Once deep convection and overturning set in, the distribution of convection centers is determined by the relative strength of the thermal and haline buoyancy forcing. In the most thermally dominant state (i.e., negligible salinity gradients), strong convection is shared among the NA, North Pacific (NP), and Southern Ocean (SO), while near the haline limit, convection is restricted to the NA. The effect of a more vigorous hydrological cycle is to produce stronger salinity gradients, favoring the haline state of NA dominance. In contrast, a higher mean ocean temperature will increase the importance of temperature gradients because the thermal expansion coefficient is higher in a warm ocean, leading to the thermally dominated state. An increase in SO winds or global winds tends to weaken the salinity gradients, also pushing the ocean to the thermal state. Paleoobservations of more distributed sinking in warmer climates in the past suggest that mean ocean temperature and winds play a more important role than the hydrological cycle in the overturning circulation over long time scales.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/2007jpo3731.1",
+"source": {
+"display_name": "Journal of Physical Oceanography"
+}
+}
+},
+{
+"id": "https://openalex.org/W2083487402",
+"title": "A monitoring design for the Atlantic meridional overturning circulation",
+"publication_year": 2003,
+"cited_by_count": 145,
+"doi": "https://doi.org/10.1029/2002gl016776",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joël Hirschi"
+}
+},
+{
+"author": {
+"display_name": "Johanna Baehr"
+}
+},
+{
+"author": {
+"display_name": "Jochem Marotzke"
+}
+},
+{
+"author": {
+"display_name": "J. Stark"
+}
+},
+{
+"author": {
+"display_name": "Stuart A. Cunningham"
+}
+},
+{
+"author": {
+"display_name": "Jens‐Olaf Beismann"
+}
+}
+],
+"abstract": "Current hydrographic data can provide snapshots but no continuous timeseries of the meridional overturning circulation (MOC). Using output from two eddy‐permitting numerical ocean models we test the feasibility of a monitoring system for the MOC in the North Atlantic. The results suggest that a relatively simple arrangement, using moorings placed across a longitude‐depth section and the zonal wind stress, is able to capture most of the MOC strength and vertical structure as a function of time. Being closely related to the transport of energy to the North Atlantic, measuring the MOC would open the prospect of having continuous information about a key element of northern hemisphere climate.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2002gl016776",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2013485750",
+"title": "Coherent surface‐subsurface fingerprint of the Atlantic meridional overturning circulation",
+"publication_year": 2008,
+"cited_by_count": 374,
+"doi": "https://doi.org/10.1029/2008gl035463",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rong Zhang"
+}
+}
+],
+"abstract": "Satellite altimeter data shows a weakening of the North Atlantic subpolar gyre during the 1990s, which is thought as an indicator of a slowdown of the Atlantic meridional overturning circulation (AMOC). However, whether the recent slowing subpolar gyre is a decadal variation or a long‐term trend remains unclear. Here I show that altimeter data is highly correlated with instrumental subsurface ocean temperature data in the North Atlantic, and both show opposite signs between the subpolar gyre and the Gulf Stream path. Such a dipole pattern is a distinctive fingerprint of AMOC variability, as shown for the first time by a 1000‐year coupled ocean‐atmosphere model simulation. The results suggest that, contrary to previous interpretations, the recent slowdown of the subpolar gyre is a part of a multidecadal variation and suggests a strengthening of the AMOC. The ongoing satellite and subsurface temperature measurements could be used to monitor future AMOC variations sensitively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2008gl035463",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W3003549353",
+"title": "The Atlantic Meridional Overturning Circulation in High‐Resolution Models",
+"publication_year": 2020,
+"cited_by_count": 233,
+"doi": "https://doi.org/10.1029/2019jc015522",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joël Hirschi"
+}
+},
+{
+"author": {
+"display_name": "Bernard Barnier"
+}
+},
+{
+"author": {
+"display_name": "Claus W. Böning"
+}
+},
+{
+"author": {
+"display_name": "Arne Biastoch"
+}
+},
+{
+"author": {
+"display_name": "Adam T. Blaker"
+}
+},
+{
+"author": {
+"display_name": "Andrew C. Coward"
+}
+},
+{
+"author": {
+"display_name": "Sergey Danilov"
+}
+},
+{
+"author": {
+"display_name": "Sybren Drijfhout"
+}
+},
+{
+"author": {
+"display_name": "Klaus Getzlaff"
+}
+},
+{
+"author": {
+"display_name": "Stephen M. Griffies"
+}
+}
+],
+"abstract": "The Atlantic meridional overturning circulation (AMOC) represents the zonally integrated stream function of meridional volume transport in the Atlantic Basin. The AMOC plays an important role in transporting heat meridionally in the climate system. Observations suggest a heat transport by the AMOC of 1.3 PW at 26°N—a latitude which is close to where the Atlantic northward heat transport is thought to reach its maximum. This shapes the climate of the North Atlantic region as we know it today. In recent years there has been significant progress both in our ability to observe the AMOC in nature and to simulate it in numerical models. Most previous modeling investigations of the AMOC and its impact on climate have relied on models with horizontal resolution that does not resolve ocean mesoscale eddies and the dynamics of the Gulf Stream/North Atlantic Current system. As a result of recent increases in computing power, models are now being run that are able to represent mesoscale ocean dynamics and the circulation features that rely on them. The aim of this review is to describe new insights into the AMOC provided by high‐resolution models. Furthermore, we will describe how high‐resolution model simulations can help resolve outstanding challenges in our understanding of the AMOC.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2019jc015522",
+"source": {
+"display_name": "Journal of Geophysical Research Oceans"
+}
+}
+},
+{
+"id": "https://openalex.org/W2003516381",
+"title": "Simulated variability of the Atlantic meridional overturning circulation",
+"publication_year": 2004,
+"cited_by_count": 133,
+"doi": "https://doi.org/10.1007/s00382-004-0397-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mats Bentsen"
+}
+},
+{
+"author": {
+"display_name": "Helge Drange"
+}
+},
+{
+"author": {
+"display_name": "Tore Furevik"
+}
+},
+{
+"author": {
+"display_name": "Tianjun Zhou"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00382-004-0397-x",
+"source": {
+"display_name": "Climate Dynamics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2028443916",
+"title": "Atlantic Meridional Overturning Circulation During the Last Glacial Maximum",
+"publication_year": 2007,
+"cited_by_count": 484,
+"doi": "https://doi.org/10.1126/science.1137127",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jean Lynch‐Stieglitz"
+}
+},
+{
+"author": {
+"display_name": "Jess F. Adkins"
+}
+},
+{
+"author": {
+"display_name": "William B Curry"
+}
+},
+{
+"author": {
+"display_name": "Trond Dokken"
+}
+},
+{
+"author": {
+"display_name": "I.R. Hall"
+}
+},
+{
+"author": {
+"display_name": "Juan Carlos Herguera"
+}
+},
+{
+"author": {
+"display_name": "Joël Hirschi"
+}
+},
+{
+"author": {
+"display_name": "Elena V Ivanova"
+}
+},
+{
+"author": {
+"display_name": "Catherine Kissel"
+}
+},
+{
+"author": {
+"display_name": "Olivier Marchal"
+}
+}
+],
+"abstract": "The circulation of the deep Atlantic Ocean during the height of the last ice age appears to have been quite different from today. We review observations implying that Atlantic meridional overturning circulation during the Last Glacial Maximum was neither extremely sluggish nor an enhanced version of present-day circulation. The distribution of the decay products of uranium in sediments is consistent with a residence time for deep waters in the Atlantic only slightly greater than today. However, evidence from multiple water-mass tracers supports a different distribution of deep-water properties, including density, which is dynamically linked to circulation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1137127",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2108274925",
+"title": "Observed decline of the Atlantic meridional overturning circulation 2004–2012",
+"publication_year": 2014,
+"cited_by_count": 449,
+"doi": "https://doi.org/10.5194/os-10-29-2014",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David A. Smeed"
+}
+},
+{
+"author": {
+"display_name": "Gerard McCarthy"
+}
+},
+{
+"author": {
+"display_name": "Stuart A. Cunningham"
+}
+},
+{
+"author": {
+"display_name": "Eleanor E. Frajka-Williams"
+}
+},
+{
+"author": {
+"display_name": "D. Rayner"
+}
+},
+{
+"author": {
+"display_name": "William E. Johns"
+}
+},
+{
+"author": {
+"display_name": "Christopher S. Meinen"
+}
+},
+{
+"author": {
+"display_name": "Molly Baringer"
+}
+},
+{
+"author": {
+"display_name": "Ben I. Moat"
+}
+},
+{
+"author": {
+"display_name": "Aurélie Duchez"
+}
+}
+],
+"abstract": "The Atlantic meridional overturning circulation (AMOC) has been observed continuously at 26° N since April 2004. The AMOC and its component parts are monitored by combining a transatlantic array of moored instruments with submarine-cable-based measurements of the Gulf Stream and satellite derived Ekman transport. The time series has recently been extended to October 2012 and the results show a downward trend since 2004. From April 2008 to March 2012, the AMOC was an average of 2.7 Sv (1 Sv = 106 m3 s−1) weaker than in the first four years of observation (95% confidence that the reduction is 0.3 Sv or more). Ekman transport reduced by about 0.2 Sv and the Gulf Stream by 0.5 Sv but most of the change (2.0 Sv) is due to the mid-ocean geostrophic flow. The change of the mid-ocean geostrophic flow represents a strengthening of the southward flow above the thermocline. The increased southward flow of warm waters is balanced by a decrease in the southward flow of lower North Atlantic deep water below 3000 m. The transport of lower North Atlantic deep water slowed by 7% per year (95% confidence that the rate of slowing is greater than 2.5% per year).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5194/os-10-29-2014",
+"source": {
+"display_name": "Ocean science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410867326",
+"title": "Observational constraints imply limited future Atlantic meridional overturning circulation weakening",
+"publication_year": 2025,
+"cited_by_count": 57,
+"doi": "https://doi.org/10.1038/s41561-025-01709-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David Bonan"
+}
+},
+{
+"author": {
+"display_name": "Andrew F. Thompson"
+}
+},
+{
+"author": {
+"display_name": "Tapio Schneider"
+}
+},
+{
+"author": {
+"display_name": "Laure Zanna"
+}
+},
+{
+"author": {
+"display_name": "Kyle C. Armour"
+}
+},
+{
+"author": {
+"display_name": "Shantong Sun"
+}
+}
+],
+"abstract": "Climate models simulate a large spread in the projected weakening of the Atlantic meridional overturning circulation (AMOC) over the 21st century. Here, we demonstrate that this uncertainty can be substantially reduced by using a thermal-wind expression that relates the AMOC strength to the meridional density difference and the overturning depth in the Atlantic basin. This expression captures the intermodel spread in AMOC weakening across climate models, with the majority of the intermodel spread arising from overturning depth changes. The overturning depth also establishes a crucial link between the present-day and future AMOC strength. Climate models with a deeper present-day overturning tend to predict greater shoaling under warming. This occurs because their present-day North Atlantic is less stratified, allowing for a deeper penetration of surface buoyancy flux changes, greater density changes at depth, and, consequently, greater AMOC weakening. By integrating observational constraints, we conclude that, regardless of the emission scenario, the AMOC will only experience modest weakening of about 4 Sv by the end of this century. These results indicate that the uncertainty in 21st-century AMOC weakening, and a propensity to predict strong AMOC weakening, can be primarily attributed to climate model biases in accurately simulating the present-day ocean stratification.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41561-025-01709-0",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W4297973753",
+"title": "Of Atlantic Meridional Overturning Circulation in the CMIP6 Project",
+"publication_year": 2022,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1016/j.dsr2.2022.105193",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xun Gong"
+}
+},
+{
+"author": {
+"display_name": "Hailong Liu"
+}
+},
+{
+"author": {
+"display_name": "Fuchang Wang"
+}
+},
+{
+"author": {
+"display_name": "Céline Heuzé"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.dsr2.2022.105193",
+"source": {
+"display_name": "Deep Sea Research Part II Topical Studies in Oceanography"
+}
+}
+},
+{
+"id": "https://openalex.org/W1485292959",
+"title": "Atlantic meridional overturning circulation and the Southern Hemisphere supergyre",
+"publication_year": 2007,
+"cited_by_count": 182,
+"doi": "https://doi.org/10.1029/2007gl031583",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sabrina Speich"
+}
+},
+{
+"author": {
+"display_name": "Bruno Blanke"
+}
+},
+{
+"author": {
+"display_name": "Wenju Cai"
+}
+}
+],
+"abstract": "The ocean's role in climate manifests itself through its high heat capacity, its own rich internal dynamics and its ability to transport vast quantities of heat and freshwater. Of particular interest is the global ocean circulation associated with the Atlantic meridional overturning (AMOC). Because observations are sparse, the detailed global structure of the AMOC remains poorly understood, particularly the pathways along which water returns to the Atlantic to compensate the export of North Atlantic Deep Water (NADW). Here we provide the first quantitative 3‐dimensional global view of the AMOC using a Lagrangian reconstruction which integrates hundred of thousands water particle trajectories in an ocean model. The resulting pattern elucidates the role of the wind in structuring the pathways of the AMOC. In particular, the Lagrangian analysis reveals a strong link with the three subtropical gyres of the southern hemisphere (SH), which merge into a “supergyre” spanning the three ocean basins. The coupling between the upper ocean wind‐driven circulation and the overturning in the model suggests that changes in the SH winds can alter the pathways of the AMOC, and therefore the water properties and the associated heat and freshwater transports.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2007gl031583",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2060827776",
+"title": "Strength and geometry of the glacial Atlantic Meridional Overturning Circulation",
+"publication_year": 2012,
+"cited_by_count": 179,
+"doi": "https://doi.org/10.1038/ngeo1608",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jörg A. Lippold"
+}
+},
+{
+"author": {
+"display_name": "Yiming Luo"
+}
+},
+{
+"author": {
+"display_name": "Roger François"
+}
+},
+{
+"author": {
+"display_name": "Susan E. Allen"
+}
+},
+{
+"author": {
+"display_name": "Jeanne-Marie Gherardi"
+}
+},
+{
+"author": {
+"display_name": "Sylvain Pichat"
+}
+},
+{
+"author": {
+"display_name": "B. J. Hickey"
+}
+},
+{
+"author": {
+"display_name": "Hartmut Schulz"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/ngeo1608",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2963916562",
+"title": "Lagrangian Views of the Pathways of the Atlantic Meridional Overturning Circulation",
+"publication_year": 2019,
+"cited_by_count": 156,
+"doi": "https://doi.org/10.1029/2019jc015014",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Amy S. Bower"
+}
+},
+{
+"author": {
+"display_name": "M. Susan Lozier"
+}
+},
+{
+"author": {
+"display_name": "Arne Biastoch"
+}
+},
+{
+"author": {
+"display_name": "Kimberley L. Drouin"
+}
+},
+{
+"author": {
+"display_name": "Nicholas P. Foukal"
+}
+},
+{
+"author": {
+"display_name": "Heather Furey"
+}
+},
+{
+"author": {
+"display_name": "Matthias Lankhorst"
+}
+},
+{
+"author": {
+"display_name": "Siren Rühs"
+}
+},
+{
+"author": {
+"display_name": "Sijia Zou"
+}
+}
+],
+"abstract": "The Lagrangian method—where current location and intensity are determined by tracking the movement of flow along its path—is the oldest technique for measuring the ocean circulation. For centuries, mariners used compilations of ship drift data to map out the location and intensity of surface currents along major shipping routes of the global ocean. In the mid‐20th century, technological advances in electronic navigation allowed oceanographers to continuously track freely drifting surface buoys throughout the ice‐free oceans and begin to construct basin‐scale, and eventually global‐scale, maps of the surface circulation. At about the same time, development of acoustic methods to track neutrally buoyant floats below the surface led to important new discoveries regarding the deep circulation. Since then, Lagrangian observing and modeling techniques have been used to explore the structure of the general circulation and its variability throughout the global ocean, but especially in the Atlantic Ocean. In this review, Lagrangian studies that focus on pathways of the upper and lower limbs of the Atlantic Meridional Overturning Circulation (AMOC), both observational and numerical, have been gathered together to illustrate aspects of the AMOC that are uniquely captured by this technique. These include the importance of horizontal recirculation gyres and interior (as opposed to boundary) pathways, the connectivity (or lack thereof) of the AMOC across latitudes, and the role of mesoscale eddies in some regions as the primary AMOC transport mechanism. There remain vast areas of the deep ocean where there are no direct observations of the pathways of the AMOC.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2019jc015014",
+"source": {
+"display_name": "Journal of Geophysical Research Oceans"
+}
+}
+},
+{
+"id": "https://openalex.org/W3209587628",
+"title": "Indo-Pacific Warming Induced by a Weakening of the Atlantic Meridional Overturning Circulation",
+"publication_year": 2021,
+"cited_by_count": 39,
+"doi": "https://doi.org/10.1175/jcli-d-21-0346.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shantong Sun"
+}
+},
+{
+"author": {
+"display_name": "Andrew F. Thompson"
+}
+},
+{
+"author": {
+"display_name": "Shang‐Ping Xie"
+}
+},
+{
+"author": {
+"display_name": "Shang‐Min Long"
+}
+}
+],
+"abstract": "The reorganization of the Atlantic meridional overturning circulation (AMOC) is often associated with changes in Earth’s climate. These AMOC changes are communicated to the Indo-Pacific basins via wave processes and induce an overturning circulation anomaly that opposes the Atlantic changes on decadal to centennial time scales. We examine the role of this transient, interbasin overturning response, driven by an AMOC weakening, both in an ocean-only model with idealized geometry and in a coupled CO 2 quadrupling experiment, in which the ocean warms on two distinct time scales: a fast decadal surface warming and a slow centennial subsurface warming. We show that the transient interbasin overturning produces a zonal heat redistribution between the Atlantic and Indo-Pacific basins. Following a weakened AMOC, an anomalous northward heat transport emerges in the Indo-Pacific, which substantially compensates for the Atlantic southward heat transport anomaly. This zonal heat redistribution manifests as a thermal interbasin seesaw between the high-latitude North Atlantic and the subsurface Indo-Pacific and helps to explain why Antarctic temperature records generally show more gradual changes than the Northern Hemisphere during the last glacial period. In the coupled CO 2 quadrupling experiment, we find that the interbasin heat transport due to a weakened AMOC contributes substantially to the slow centennial subsurface warming in the Indo-Pacific, accounting for more than half of the heat content increase and sea level rise. Thus, our results suggest that the transient interbasin overturning circulation is a key component of the global ocean heat budget in a changing climate.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/jcli-d-21-0346.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+},
+{
+"id": "https://openalex.org/W2018788189",
+"title": "Seasonal Variability of the Atlantic Meridional Overturning Circulation at 26.5°N",
+"publication_year": 2010,
+"cited_by_count": 321,
+"doi": "https://doi.org/10.1175/2010jcli3389.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Torsten Kanzow"
+}
+},
+{
+"author": {
+"display_name": "Stuart A. Cunningham"
+}
+},
+{
+"author": {
+"display_name": "William E. Johns"
+}
+},
+{
+"author": {
+"display_name": "Joël Hirschi"
+}
+},
+{
+"author": {
+"display_name": "Jochem Marotzke"
+}
+},
+{
+"author": {
+"display_name": "Molly Baringer"
+}
+},
+{
+"author": {
+"display_name": "Christopher S. Meinen"
+}
+},
+{
+"author": {
+"display_name": "María Paz Chidichimo"
+}
+},
+{
+"author": {
+"display_name": "Christopher P. Atkinson"
+}
+},
+{
+"author": {
+"display_name": "Lisa M. Beal"
+}
+}
+],
+"abstract": "The Atlantic meridional overturning circulation (AMOC) makes the strongest oceanic contribution to the meridional redistribution of heat. Here, an observation-based, 48-month-long time series of the vertical structure and strength of the AMOC at 26.5°N is presented. From April 2004 to April 2008, the AMOC had a mean strength of 18.7 ± 2.1 Sv (1 Sv ≡ 106 m3 s−1) with fluctuations of 4.8 Sv rms. The best guess of the peak-to-peak amplitude of the AMOC seasonal cycle is 6.7 Sv, with a maximum strength in autumn and a minimum in spring. While seasonality in the AMOC was commonly thought to be dominated by the northward Ekman transport, this study reveals that fluctuations of the geostrophic midocean and Gulf Stream transports of 2.2 and 1.7 Sv rms, respectively, are substantially larger than those of the Ekman component (1.2 Sv rms). A simple model based on linear dynamics suggests that the seasonal cycle is dominated by wind stress curl forcing at the eastern boundary of the Atlantic. Seasonal geostrophic AMOC anomalies might represent an important and previously underestimated component of meridional transport and storage of heat in the subtropical North Atlantic. There is evidence that the seasonal cycle observed here is representative of much longer intervals. Previously, hydrographic snapshot estimates between 1957 and 2004 had suggested a long-term decline of the AMOC by 8 Sv. This study suggests that aliasing of seasonal AMOC anomalies might have accounted for a large part of the inferred slowdown.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/2010jcli3389.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+},
+{
+"id": "https://openalex.org/W4366775021",
+"title": "The Impacts of a Weakened Atlantic Meridional Overturning Circulation on ENSO in a Warmer Climate",
+"publication_year": 2023,
+"cited_by_count": 31,
+"doi": "https://doi.org/10.1029/2023gl103025",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wei Liu"
+}
+},
+{
+"author": {
+"display_name": "David Duarte Cavalcante Pinto"
+}
+},
+{
+"author": {
+"display_name": "Alexey V. Fedorov"
+}
+},
+{
+"author": {
+"display_name": "Jiang Zhu"
+}
+}
+],
+"abstract": "This study quantifies the impacts of the Atlantic Meridional Overturning Circulation (AMOC) on the El Niño–Southern Oscillation (ENSO) under anthropogenic warming by comparing climate change model simulations with declining and fixed strengths of the overturning. After the 1980s, a weakened AMOC is shown to reduce the strength of the annual cycle of sea surface temperature (SST) in the eastern equatorial Pacific and induce anomalous cross‐equatorial northerly winds there, which strengthens ENSO variability by about 11%. An analysis of the Bjerknes stability index reveals that this intensification of ENSO results mainly from enhanced Ekman upwelling feedback due to amplified atmospheric wind response to SST anomalies and oceanic upwelling response to equatorial wind stress anomalies. The weakened AMOC also promotes the occurrence of Central Pacific El Niño events and reduces ENSO skewness. These AMOC impacts on ENSO magnitude and complexity throughout the twenty‐first century are however smaller than ENSO variations expected from internal climate variability.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2023gl103025",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W4214570501",
+"title": "The evolution of the North Atlantic Meridional Overturning Circulation since 1980",
+"publication_year": 2022,
+"cited_by_count": 200,
+"doi": "https://doi.org/10.1038/s43017-022-00263-2",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Laura Claire Jackson"
+}
+},
+{
+"author": {
+"display_name": "Arne Biastoch"
+}
+},
+{
+"author": {
+"display_name": "Martha Weaver Buckley"
+}
+},
+{
+"author": {
+"display_name": "Damien G. Desbruyères"
+}
+},
+{
+"author": {
+"display_name": "Eleanor E. Frajka-Williams"
+}
+},
+{
+"author": {
+"display_name": "Ben I. Moat"
+}
+},
+{
+"author": {
+"display_name": "Jon I. Robson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s43017-022-00263-2",
+"source": {
+"display_name": "Nature Reviews Earth & Environment"
+}
+}
+},
+{
+"id": "https://openalex.org/W2137034930",
+"title": "Atlantic Meridional Overturning Circulation (AMOC) in CMIP5 Models: RCP and Historical Simulations",
+"publication_year": 2013,
+"cited_by_count": 405,
+"doi": "https://doi.org/10.1175/jcli-d-12-00496.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wei Cheng"
+}
+},
+{
+"author": {
+"display_name": "John C. H. Chiang"
+}
+},
+{
+"author": {
+"display_name": "Dongxiao Zhang"
+}
+}
+],
+"abstract": "The Atlantic meridional overturning circulation (AMOC) simulated by 10 models from phase 5 of the Coupled Model Intercomparison Project (CMIP5) for the historical (1850–2005) and future climate is examined. The historical simulations of the AMOC mean state are more closely matched to observations than those of phase 3 of the Coupled Model Intercomparison Project (CMIP3). Similarly to CMIP3, all models predict a weakening of the AMOC in the twenty-first century, though the degree of weakening varies considerably among the models. Under the representative concentration pathway 4.5 (RCP4.5) scenario, the weakening by year 2100 is 5%–40% of the individual model's historical mean state; under RCP8.5, the weakening increases to 15%–60% over the same period. RCP4.5 leads to the stabilization of the AMOC in the second half of the twenty-first century and a slower (then weakening rate) but steady recovery thereafter, while RCP8.5 gives rise to a continuous weakening of the AMOC throughout the twenty-first century. In the CMIP5 historical simulations, all but one model exhibit a weak downward trend [ranging from −0.1 to −1.8 Sverdrup (Sv) century−1; 1 Sv ≡ 106 m3 s−1] over the twentieth century. Additionally, the multimodel ensemble–mean AMOC exhibits multidecadal variability with a ~60-yr periodicity and a peak-to-peak amplitude of ~1 Sv; all individual models project consistently onto this multidecadal mode. This multidecadal variability is significantly correlated with similar variations in the net surface shortwave radiative flux in the North Atlantic and with surface freshwater flux variations in the subpolar latitudes. Potential drivers for the twentieth-century multimodel AMOC variability, including external climate forcing and the North Atlantic Oscillation (NAO), and the implication of these results on the North Atlantic SST variability are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/jcli-d-12-00496.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+},
+{
+"id": "https://openalex.org/W2096165408",
+"title": "Influence of Atlantic meridional overturning circulation on the East Asian winter monsoon",
+"publication_year": 2011,
+"cited_by_count": 597,
+"doi": "https://doi.org/10.1038/ngeo1326",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Youbin Sun"
+}
+},
+{
+"author": {
+"display_name": "Steven C. Clemens"
+}
+},
+{
+"author": {
+"display_name": "Carrie Morrill"
+}
+},
+{
+"author": {
+"display_name": "Xiaopei Lin"
+}
+},
+{
+"author": {
+"display_name": "Xulong Wang"
+}
+},
+{
+"author": {
+"display_name": "Zhisheng An"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/ngeo1326",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2061671956",
+"title": "Past, Present, and Future Changes in the Atlantic Meridional Overturning Circulation",
+"publication_year": 2012,
+"cited_by_count": 231,
+"doi": "https://doi.org/10.1175/bams-d-11-00151.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Meric A. Srokosz"
+}
+},
+{
+"author": {
+"display_name": "Molly Baringer"
+}
+},
+{
+"author": {
+"display_name": "Harry L. Bryden"
+}
+},
+{
+"author": {
+"display_name": "Stuart A. Cunningham"
+}
+},
+{
+"author": {
+"display_name": "Thomas L. Delworth"
+}
+},
+{
+"author": {
+"display_name": "M. Susan Lozier"
+}
+},
+{
+"author": {
+"display_name": "Jochem Marotzke"
+}
+},
+{
+"author": {
+"display_name": "Rowan T Sutton"
+}
+}
+],
+"abstract": "Observations and numerical modeling experiments provide evidence for links between variability in the Atlantic meridional overturning circulation (AMOC) and global climate patterns. Reduction in the strength of the overturning circulation is thought to have played a key role in rapid climate change in the past and may have the potential to significantly influence climate change in the future, as noted in the last two Intergovernmental Panel on Climate Change (IPCC) assessment reports (Houghton et al.; Solomon et al.). Both IPCC reports also highlighted the significant uncertainties that exist regarding the future behavior of the AMOC under global warming. Model results suggest that changes in the AMOC can impact surface air temperature, precipitation patterns, and sea level, particularly in areas bordering the North Atlantic, thus affecting human populations. Here, the current understanding of past, present, and future changes in the AMOC and the effects of such changes on climate are reviewed. The focus is on observations of the AMOC, how the AMOC influences climate, and in what way the AMOC is likely to change over the next few decades and the twenty-first century. The potential for decadal prediction of the AMOC is also discussed. Finally, the outstanding challenges and possible future directions for AMOC research are outlined.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/bams-d-11-00151.1",
+"source": {
+"display_name": "Bulletin of the American Meteorological Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2022350358",
+"title": "Exceptional twentieth-century slowdown in Atlantic Ocean overturning circulation",
+"publication_year": 2015,
+"cited_by_count": 1274,
+"doi": "https://doi.org/10.1038/nclimate2554",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stefan Rahmstorf"
+}
+},
+{
+"author": {
+"display_name": "Jason Eric Box"
+}
+},
+{
+"author": {
+"display_name": "Georg Feulner"
+}
+},
+{
+"author": {
+"display_name": "Michael E. Mann"
+}
+},
+{
+"author": {
+"display_name": "Alexander Robinson"
+}
+},
+{
+"author": {
+"display_name": "Scott Rutherford"
+}
+},
+{
+"author": {
+"display_name": "Erik Jan Schaffernicht"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nclimate2554",
+"source": {
+"display_name": "Nature Climate Change"
+}
+}
+},
+{
+"id": "https://openalex.org/W4225795292",
+"title": "Freshwater forcing of the Atlantic Meridional Overturning Circulation revisited",
+"publication_year": 2022,
+"cited_by_count": 109,
+"doi": "https://doi.org/10.1038/s41558-022-01328-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Feng He"
+}
+},
+{
+"author": {
+"display_name": "Peter U. Clark"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41558-022-01328-2",
+"source": {
+"display_name": "Nature Climate Change"
+}
+}
+},
+{
+"id": "https://openalex.org/W2568521921",
+"title": "Overlooked possibility of a collapsed Atlantic Meridional Overturning Circulation in warming climate",
+"publication_year": 2017,
+"cited_by_count": 476,
+"doi": "https://doi.org/10.1126/sciadv.1601666",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wei Liu"
+}
+},
+{
+"author": {
+"display_name": "Shang‐Ping Xie"
+}
+},
+{
+"author": {
+"display_name": "Zhengyu Liu"
+}
+},
+{
+"author": {
+"display_name": "Jiang Zhu"
+}
+}
+],
+"abstract": "Changes in the Atlantic Meridional Overturning Circulation (AMOC) are moderate in most climate model projections under increasing greenhouse gas forcing. This intermodel consensus may be an artifact of common model biases that favor a stable AMOC. Observationally based freshwater budget analyses suggest that the AMOC is in an unstable regime susceptible for large changes in response to perturbations. By correcting the model biases, we show that the AMOC collapses 300 years after the atmospheric CO2 concentration is abruptly doubled from the 1990 level. Compared to an uncorrected model, the AMOC collapse brings about large, markedly different climate responses: a prominent cooling over the northern North Atlantic and neighboring areas, sea ice increases over the Greenland-Iceland-Norwegian seas and to the south of Greenland, and a significant southward rain-belt migration over the tropical Atlantic. Our results highlight the need to develop dynamical metrics to constrain models and the importance of reducing model biases in long-term climate projection.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/sciadv.1601666",
+"source": {
+"display_name": "Science Advances"
+}
+}
+},
+{
+"id": "https://openalex.org/W2140813189",
+"title": "Sensitivity of Climate Change Induced by the Weakening of the Atlantic Meridional Overturning Circulation to Cloud Feedback",
+"publication_year": 2010,
+"cited_by_count": 70,
+"doi": "https://doi.org/10.1175/2009jcli3118.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rong Zhang"
+}
+},
+{
+"author": {
+"display_name": "Sarah M. Kang"
+}
+},
+{
+"author": {
+"display_name": "Isaac M. Held"
+}
+}
+],
+"abstract": "A variety of observational and modeling studies show that changes in the Atlantic meridional overturning circulation (AMOC) can induce rapid global-scale climate change. In particular, a substantially weakened AMOC leads to a southward shift of the intertropical convergence zone (ITCZ) in both the Atlantic and the Pacific Oceans. However, the simulated amplitudes of the AMOC-induced tropical climate change differ substantially among different models. In this paper, the sensitivity to cloud feedback of the climate response to a change in the AMOC is studied using a coupled ocean–atmosphere model [the GFDL Coupled Model, version 2.1 (CM2.1)]. Without cloud feedback, the simulated AMOC-induced climate change in this model is weakened substantially. Low-cloud feedback has a strong amplifying impact on the tropical ITCZ shift in this model, whereas the effects of high-cloud feedback are weaker. It is concluded that cloud feedback is an important contributor to the uncertainty in the global response to AMOC changes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/2009jcli3118.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2794728810",
+"title": "Observed fingerprint of a weakening Atlantic Ocean overturning circulation",
+"publication_year": 2018,
+"cited_by_count": 1343,
+"doi": "https://doi.org/10.1038/s41586-018-0006-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Levke Caesar"
+}
+},
+{
+"author": {
+"display_name": "Stefan Rahmstorf"
+}
+},
+{
+"author": {
+"display_name": "Alexander Robinson"
+}
+},
+{
+"author": {
+"display_name": "Georg Feulner"
+}
+},
+{
+"author": {
+"display_name": "Vincent S. Saba"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-018-0006-5",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2135982982",
+"title": "How Much More Global Warming and Sea Level Rise?",
+"publication_year": 2005,
+"cited_by_count": 829,
+"doi": "https://doi.org/10.1126/science.1106663",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gerald A. Meehl"
+}
+},
+{
+"author": {
+"display_name": "Warren M. Washington"
+}
+},
+{
+"author": {
+"display_name": "William D. Collins"
+}
+},
+{
+"author": {
+"display_name": "Julie M. Arblaster"
+}
+},
+{
+"author": {
+"display_name": "Aixue Hu"
+}
+},
+{
+"author": {
+"display_name": "Lawrence E. Buja"
+}
+},
+{
+"author": {
+"display_name": "Gary Strand"
+}
+},
+{
+"author": {
+"display_name": "Haiyan Teng"
+}
+}
+],
+"abstract": "Two global coupled climate models show that even if the concentrations of greenhouse gases in the atmosphere had been stabilized in the year 2000, we are already committed to further global warming of about another half degree and an additional 320% sea level rise caused by thermal expansion by the end of the 21st century. Projected weakening of the meridional overturning circulation in the North Atlantic Ocean does not lead to a net cooling in Europe. At any given point in time, even if concentrations are stabilized, there is a commitment to future climate changes that will be greater than those we have already observed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1106663",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2073259396",
+"title": "The UVic earth system climate model: Model description, climatology, and applications to past, present and future climates",
+"publication_year": 2001,
+"cited_by_count": 820,
+"doi": "https://doi.org/10.1080/07055900.2001.9649686",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andrew J. Weaver"
+}
+},
+{
+"author": {
+"display_name": "Michael Eby"
+}
+},
+{
+"author": {
+"display_name": "Edward C. Wiebe"
+}
+},
+{
+"author": {
+"display_name": "Cecilia M. Bitz"
+}
+},
+{
+"author": {
+"display_name": "Phil B. Duffy"
+}
+},
+{
+"author": {
+"display_name": "Tracy L. Ewen"
+}
+},
+{
+"author": {
+"display_name": "Augustus F. Fanning"
+}
+},
+{
+"author": {
+"display_name": "Marika M. Holland"
+}
+},
+{
+"author": {
+"display_name": "Amy MacFadyen"
+}
+},
+{
+"author": {
+"display_name": "H. Damon Matthews"
+}
+}
+],
+"abstract": "A new earth system climate model of intermediate complexity has been developed and its climatology compared to observations. The UVic Earth System Climate Model consists of a three‐dimensional ocean general circulation model coupled to a thermodynamic/dynamic sea‐ice model, an energy‐moisture balance atmospheric model with dynamical feedbacks, and a thermomechanical land‐ice model. In order to keep the model computationally efficient a reduced complexity atmosphere model is used. Atmospheric heat and freshwater transports are parametrized through Fickian diffusion, and precipitation is assumed to occur when the relative humidity is greater than 85%. Moisture transport can also be accomplished through advection if desired. Precipitation over land is assumed to return instantaneously to the ocean via one of 33 observed river drainage basins. Ice and snow albedo feedbacks are included in the coupled model by locally increasing the prescribed latitudinal profile of the planetary albedo. The atmospheric model includes a parametrization of water vapour/planetary longwave feedbacks, although the radiative forcing associated with changes in atmospheric CO2 is prescribed as a modification of the planetary longwave radiative flux. A specified lapse rate is used to reduce the surface temperature over land where there is topography. The model uses prescribed present‐day winds in its climatology, although a dynamical wind feedback is included which exploits a latitudinally‐varying empirical relationship between atmospheric surface temperature and density. The ocean component of the coupled model is based on the Geophysical Fluid Dynamics Laboratory (GFDL) Modular Ocean Model 2.2, with a global resolution of 3.6° (zonal) by 1.8° (meridional) and 19 vertical levels, and includes an option for brine‐rejection parametrization. The sea‐ice component incorporates an elastic‐viscous‐plastic rheology to represent sea‐ice dynamics and various options for the representation of sea‐ice thermodynamics and thickness distribution. The systematic comparison of the coupled model with observations reveals good agreement, especially when moisture transport is accomplished through advection. Global warming simulations conducted using the model to explore the role of moisture advection reveal a climate sensitivity of 3.0°C for a doubling of CO2, in line with other more comprehensive coupled models. Moisture advection, together with the wind feedback, leads to a transient simulation in which the meridional overturning in the North Atlantic initially weakens, but is eventually re‐established to its initial strength once the radiative forcing is held fixed, as found in many coupled atmosphere General Circulation Models (GCMs). This is in contrast to experiments in which moisture transport is accomplished through diffusion whereby the overturning is reestablished to a strength that is greater than its initial condition. When applied to the climate of the Last Glacial Maximum (LGM), the model obtains tropical cooling (30°N‐30°S), relative to the present, of about 2.1°C over the ocean and 3.6°C over the land. These are generally cooler than CLIMAP estimates, but not as cool as some other reconstructions. This moderate cooling is consistent with alkenone reconstructions and a low to medium climate sensitivity to perturbations in radiative forcing. An amplification of the cooling occurs in the North Atlantic due to the weakening of North Atlantic Deep Water formation. Concurrent with this weakening is a shallowing of, and a more northward penetration of, Antarctic Bottom Water. Climate models are usually evaluated by spinning them up under perpetual present‐day forcing and comparing the model results with present‐day observations. Implicit in this approach is the assumption that the present‐day observations are in equilibrium with the present‐day radiative forcing. The comparison of a long transient integration (starting at 6 KBP), forced by changing radiative forcing (solar, CO2, orbital), with an equilibrium integration reveals substantial differences. Relative to the climatology from the present‐day equilibrium integration, the global mean surface air and sea surface temperatures (SSTs) are 0.74°C and 0.55°C colder, respectively. Deep ocean temperatures are substantially cooler and southern hemisphere sea‐ice cover is 22% greater, although the North Atlantic conveyor remains remarkably stable in all cases. The differences are due to the long timescale memory of the deep ocean to climatic conditions which prevailed throughout the late Holocene. It is also demonstrated that a global warming simulation that starts from an equilibrium present‐day climate (cold start) underestimates the global temperature increase at 2100 by 13% when compared to a transient simulation, under historical solar, CO2 and orbital forcing, that is also extended out to 2100. This is larger (13% compared to 9.8%) than the difference from an analogous transient experiment which does not include historical changes in solar forcing. These results suggest that those groups that do not account for solar forcing changes over the twentieth century may slightly underestimate (∼3% in our model) the projected warming by the year 2100.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/07055900.2001.9649686",
+"source": {
+"display_name": "ATMOSPHERE-OCEAN"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385259015",
+"title": "Warning of a forthcoming collapse of the Atlantic meridional overturning circulation",
+"publication_year": 2023,
+"cited_by_count": 647,
+"doi": "https://doi.org/10.1038/s41467-023-39810-w",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter Ditlevsen"
+}
+},
+{
+"author": {
+"display_name": "Susanne Ditlevsen"
+}
+}
+],
+"abstract": "The Atlantic meridional overturning circulation (AMOC) is a major tipping element in the climate system and a future collapse would have severe impacts on the climate in the North Atlantic region. In recent years weakening in circulation has been reported, but assessments by the Intergovernmental Panel on Climate Change (IPCC), based on the Climate Model Intercomparison Project (CMIP) model simulations suggest that a full collapse is unlikely within the 21st century. Tipping to an undesired state in the climate is, however, a growing concern with increasing greenhouse gas concentrations. Predictions based on observations rely on detecting early-warning signals, primarily an increase in variance (loss of resilience) and increased autocorrelation (critical slowing down), which have recently been reported for the AMOC. Here we provide statistical significance and data-driven estimators for the time of tipping. We estimate a collapse of the AMOC to occur around mid-century under the current scenario of future emissions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41467-023-39810-w",
+"source": {
+"display_name": "Nature Communications"
+}
+}
+},
+{
+"id": "https://openalex.org/W3026314861",
+"title": "CMIP6 Models Predict Significant 21st Century Decline of the Atlantic Meridional Overturning Circulation",
+"publication_year": 2020,
+"cited_by_count": 578,
+"doi": "https://doi.org/10.1029/2019gl086075",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wilbert Weijer"
+}
+},
+{
+"author": {
+"display_name": "Wei Cheng"
+}
+},
+{
+"author": {
+"display_name": "Oluwayemi A. Garuba"
+}
+},
+{
+"author": {
+"display_name": "Aixue Hu"
+}
+},
+{
+"author": {
+"display_name": "Balasubramanya Nadiga"
+}
+}
+],
+"abstract": "We explore the representation of the Atlantic Meridional Overturning Circulation (AMOC) in 27 models from the CMIP6 multimodel ensemble. Comparison with RAPID and SAMBA observations suggests that the ensemble mean represents the AMOC strength and vertical profile reasonably well. Linear trends over the entire historical period (1850–2014) are generally neutral, but many models exhibit an AMOC peak around the 1980s. Ensemble mean AMOC decline in future (SSP) scenarios is stronger in CMIP6 than CMIP5 models. In fact, AMOC decline in CMIP6 is surprisingly insensitive to the scenario at least up to 2060. We find an emergent relationship among a majority of models between AMOC strength and 21st century AMOC decline. Constraining this relationship with RAPID observations suggests that the AMOC might decline between 6 and 8 Sv (34–45%) by 2100. A smaller group of models projects much less AMOC weakening of only up to 30%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2019gl086075",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2146243836",
+"title": "Model projections of rapid sea-level rise on the northeast coast of the United States",
+"publication_year": 2009,
+"cited_by_count": 447,
+"doi": "https://doi.org/10.1038/ngeo462",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jianjun Yin"
+}
+},
+{
+"author": {
+"display_name": "Michael E. Schlesinger"
+}
+},
+{
+"author": {
+"display_name": "Ronald J. Stouffer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/ngeo462",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2137034930",
+"title": "Atlantic Meridional Overturning Circulation (AMOC) in CMIP5 Models: RCP and Historical Simulations",
+"publication_year": 2013,
+"cited_by_count": 405,
+"doi": "https://doi.org/10.1175/jcli-d-12-00496.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wei Cheng"
+}
+},
+{
+"author": {
+"display_name": "John C. H. Chiang"
+}
+},
+{
+"author": {
+"display_name": "Dongxiao Zhang"
+}
+}
+],
+"abstract": "The Atlantic meridional overturning circulation (AMOC) simulated by 10 models from phase 5 of the Coupled Model Intercomparison Project (CMIP5) for the historical (1850–2005) and future climate is examined. The historical simulations of the AMOC mean state are more closely matched to observations than those of phase 3 of the Coupled Model Intercomparison Project (CMIP3). Similarly to CMIP3, all models predict a weakening of the AMOC in the twenty-first century, though the degree of weakening varies considerably among the models. Under the representative concentration pathway 4.5 (RCP4.5) scenario, the weakening by year 2100 is 5%–40% of the individual model's historical mean state; under RCP8.5, the weakening increases to 15%–60% over the same period. RCP4.5 leads to the stabilization of the AMOC in the second half of the twenty-first century and a slower (then weakening rate) but steady recovery thereafter, while RCP8.5 gives rise to a continuous weakening of the AMOC throughout the twenty-first century. In the CMIP5 historical simulations, all but one model exhibit a weak downward trend [ranging from −0.1 to −1.8 Sverdrup (Sv) century−1; 1 Sv ≡ 106 m3 s−1] over the twentieth century. Additionally, the multimodel ensemble–mean AMOC exhibits multidecadal variability with a ~60-yr periodicity and a peak-to-peak amplitude of ~1 Sv; all individual models project consistently onto this multidecadal mode. This multidecadal variability is significantly correlated with similar variations in the net surface shortwave radiative flux in the North Atlantic and with surface freshwater flux variations in the subpolar latitudes. Potential drivers for the twentieth-century multimodel AMOC variability, including external climate forcing and the North Atlantic Oscillation (NAO), and the implication of these results on the North Atlantic SST variability are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/jcli-d-12-00496.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+},
+{
+"id": "https://openalex.org/W2462429442",
+"title": "Intensification and poleward shift of subtropical western boundary currents in a warming climate",
+"publication_year": 2016,
+"cited_by_count": 341,
+"doi": "https://doi.org/10.1002/2015jc011513",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hu Yang"
+}
+},
+{
+"author": {
+"display_name": "Gerrit Lohmann"
+}
+},
+{
+"author": {
+"display_name": "Wei Wei"
+}
+},
+{
+"author": {
+"display_name": "Mihai Dima"
+}
+},
+{
+"author": {
+"display_name": "Monica Ionita-Scholz"
+}
+},
+{
+"author": {
+"display_name": "Jiping Liu"
+}
+}
+],
+"abstract": "A significant increase in sea surface temperature (SST) is observed over the midlatitude western boundary currents (WBCs) during the past century. However, the mechanism for this phenomenon remains poorly understood due to limited observations. In the present paper, several coupled parameters (i.e., sea surface temperature (SST), ocean surface heat fluxes, ocean water velocity, ocean surface winds and sea level pressure (SLP)) are analyzed to identify the dynamic changes of the WBCs. Three types of independent data sets are used, including reanalysis products, satellite‐blended observations. and climate model outputs from the fifth phase of the Climate Model Intercomparison Project (CMIP5). Based on these broad ranges of data, we find that the WBCs (except the Gulf Stream) are intensifying and shifting toward the poles as long‐term effects of global warming. An intensification and poleward shift of near‐surface ocean winds, attributed to positive annular mode‐like trends, are proposed to be the forcing of such dynamic changes. In contrast to the other WBCs, the Gulf Stream is expected to be weaker under global warming, which is most likely related to a weakening of the Atlantic Meridional Overturning Circulation (AMOC). However, we also notice that the natural variations of WBCs might conceal the long‐term effect of global warming in the available observational data sets, especially over the Northern Hemisphere. Therefore, long‐term observations or proxy data are necessary to further evaluate the dynamics of the WBCs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/2015jc011513",
+"source": {
+"display_name": "Journal of Geophysical Research Oceans"
+}
+}
+},
+{
+"id": "https://openalex.org/W2066613834",
+"title": "Climate Change Projections in CESM1(CAM5) Compared to CCSM4",
+"publication_year": 2013,
+"cited_by_count": 305,
+"doi": "https://doi.org/10.1175/jcli-d-12-00572.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gerald A. Meehl"
+}
+},
+{
+"author": {
+"display_name": "Warren M. Washington"
+}
+},
+{
+"author": {
+"display_name": "Julie M. Arblaster"
+}
+},
+{
+"author": {
+"display_name": "Aixue Hu"
+}
+},
+{
+"author": {
+"display_name": "Haiyan Teng"
+}
+},
+{
+"author": {
+"display_name": "Jennifer E. Kay"
+}
+},
+{
+"author": {
+"display_name": "Andrew Gettelman"
+}
+},
+{
+"author": {
+"display_name": "David M. Lawrence"
+}
+},
+{
+"author": {
+"display_name": "Benjamin Mark Sanderson"
+}
+},
+{
+"author": {
+"display_name": "Gary Strand"
+}
+}
+],
+"abstract": "Future climate change projections for phase 5 of the Coupled Model Intercomparison Project (CMIP5) are presented for the Community Earth System Model version 1 that includes the Community Atmospheric Model version 5 [CESM1(CAM5)]. These results are compared to the Community Climate System Model, version 4 (CCSM4) and include simulations using the representative concentration pathway (RCP) mitigation scenarios, and extensions for those scenarios beyond 2100 to 2300. Equilibrium climate sensitivity of CESM1(CAM5) is 4.10°C, which is higher than the CCSM4 value of 3.20°C. The transient climate response is 2.33°C, compared to the CCSM4 value of 1.73°C. Thus, even though CESM1(CAM5) includes both the direct and indirect effects of aerosols (CCSM4 had only the direct effect), the overall climate system response including forcing and feedbacks is greater in CESM1(CAM5) compared to CCSM4. The Atlantic Ocean meridional overturning circulation (AMOC) in CESM1(CAM5) weakens considerably in the twenty-first century in all the RCP scenarios, and recovers more slowly in the lower forcing scenarios. The total aerosol optical depth (AOD) changes from ~0.12 in 2006 to ~0.10 in 2100, compared to a preindustrial 1850 value of 0.08, so there is less negative forcing (a net positive forcing) from that source during the twenty-first century. Consequently, the change from 2006 to 2100 in aerosol direct forcing in CESM1(CAM5) contributes to greater twenty-first century warming relative to CCSM4. There is greater Arctic warming and sea ice loss in CESM1(CAM5), with an ice-free summer Arctic occurring by about 2060 in RCP8.5 (2040s in September) as opposed to about 2100 in CCSM4 (2060s in September).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/jcli-d-12-00572.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+},
+{
+"id": "https://openalex.org/W2010299046",
+"title": "Climate System Response to External Forcings and Climate Change Projections in CCSM4",
+"publication_year": 2011,
+"cited_by_count": 294,
+"doi": "https://doi.org/10.1175/jcli-d-11-00240.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gerald A. Meehl"
+}
+},
+{
+"author": {
+"display_name": "Warren M. Washington"
+}
+},
+{
+"author": {
+"display_name": "Julie M. Arblaster"
+}
+},
+{
+"author": {
+"display_name": "Aixue Hu"
+}
+},
+{
+"author": {
+"display_name": "Haiyan Teng"
+}
+},
+{
+"author": {
+"display_name": "Claudia Tebaldi"
+}
+},
+{
+"author": {
+"display_name": "Benjamin Mark Sanderson"
+}
+},
+{
+"author": {
+"display_name": "Jean‐François Lamarque"
+}
+},
+{
+"author": {
+"display_name": "Andrew Conley"
+}
+},
+{
+"author": {
+"display_name": "Gary Strand"
+}
+}
+],
+"abstract": "Results are presented from experiments performed with the Community Climate System Model, version 4 (CCSM4) for the Coupled Model Intercomparison Project phase 5 (CMIP5). These include multiple ensemble members of twentieth-century climate with anthropogenic and natural forcings as well as single-forcing runs, sensitivity experiments with sulfate aerosol forcing, twenty-first-century representative concentration pathway (RCP) mitigation scenarios, and extensions for those scenarios beyond 2100–2300. Equilibrium climate sensitivity of CCSM4 is 3.20°C, and the transient climate response is 1.73°C. Global surface temperatures averaged for the last 20 years of the twenty-first century compared to the 1986–2005 reference period for six-member ensembles from CCSM4 are +0.85°, +1.64°, +2.09°, and +3.53°C for RCP2.6, RCP4.5, RCP6.0, and RCP8.5, respectively. The ocean meridional overturning circulation (MOC) in the Atlantic, which weakens during the twentieth century in the model, nearly recovers to early twentieth-century values in RCP2.6, partially recovers in RCP4.5 and RCP6, and does not recover by 2100 in RCP8.5. Heat wave intensity is projected to increase almost everywhere in CCSM4 in a future warmer climate, with the magnitude of the increase proportional to the forcing. Precipitation intensity is also projected to increase, with dry days increasing in most subtropical areas. For future climate, there is almost no summer sea ice left in the Arctic in the high RCP8.5 scenario by 2100, but in the low RCP2.6 scenario there is substantial sea ice remaining in summer at the end of the century.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/jcli-d-11-00240.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+},
+{
+"id": "https://openalex.org/W2841489438",
+"title": "Evolution of the Global Coupled Climate Response to Arctic Sea Ice Loss during 1990–2090 and Its Contribution to Climate Change",
+"publication_year": 2018,
+"cited_by_count": 207,
+"doi": "https://doi.org/10.1175/jcli-d-18-0134.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lantao Sun"
+}
+},
+{
+"author": {
+"display_name": "Michael A. Alexander"
+}
+},
+{
+"author": {
+"display_name": "Clara Deser"
+}
+}
+],
+"abstract": "The role of transient Arctic sea ice loss in the projected greenhouse gas–induced late-twentieth- to late-twenty-first-century climate change is investigated using the Geophysical Fluid Dynamics Laboratory’s Coupled Model version 3. Two sets of simulations have been conducted, one with representative concentration pathway (RCP) 8.5 radiative forcing and the second with RCP forcing but with Arctic sea ice nudged to its 1990 state. The difference between the two five-member sets indicates the influence of decreasing Arctic sea ice on the climate system. Within the Arctic, sea ice loss is found to be a primary driver of the surface temperature and precipitation changes. Arctic sea ice depletion also plays a dominant role in projected Atlantic meridional overturning circulation weakening and changes in North Atlantic extratropical sea surface temperature and salinity, especially in the first half century. The effect of present-day Arctic sea ice loss on Northern Hemisphere (NH) extratropical atmospheric circulation is small relative to internal variability and the future sea ice loss effect on atmospheric circulation is distinct from the projected anthropogenic change. Arctic sea ice loss warms NH extratropical continents and is an important contributor to global warming not only over high latitudes but also in the eastern United States. Last, the Arctic sea ice loss displaces the Pacific intertropical convergence zone (ITCZ) equatorward and induces a “mini-global warming” in the tropical upper troposphere.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/jcli-d-18-0134.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+},
+{
+"id": "https://openalex.org/W2739142979",
+"title": "An anatomy of the projected North Atlantic warming hole in CMIP5 models",
+"publication_year": 2017,
+"cited_by_count": 147,
+"doi": "https://doi.org/10.1007/s00382-017-3793-8",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Matthew B. Menary"
+}
+},
+{
+"author": {
+"display_name": "Richard Wood"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00382-017-3793-8",
+"source": {
+"display_name": "Climate Dynamics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3088249408",
+"title": "Future climate response to Antarctic Ice Sheet melt caused by anthropogenic warming",
+"publication_year": 2020,
+"cited_by_count": 142,
+"doi": "https://doi.org/10.1126/sciadv.aaz1169",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shaina Sadai"
+}
+},
+{
+"author": {
+"display_name": "Alan Condron"
+}
+},
+{
+"author": {
+"display_name": "Robert M. DeConto"
+}
+},
+{
+"author": {
+"display_name": "David Pollard"
+}
+}
+],
+"abstract": "Meltwater and ice discharge from a retreating Antarctic Ice Sheet could have important impacts on future global climate. Here, we report on multi-century (present-2250) climate simulations performed using a coupled numerical model integrated under future greenhouse-gas emission scenarios IPCC RCP4.5 and RCP8.5, with meltwater and ice discharge provided by a dynamic-thermodynamic ice sheet model. Accounting for Antarctic discharge raises subsurface ocean temperatures by >1°C at the ice margin relative to simulations ignoring discharge. In contrast, expanded sea ice and 2° to 10°C cooler surface air and surface ocean temperatures in the Southern Ocean delay the increase of projected global mean anthropogenic warming through 2250. In addition, the projected loss of Arctic winter sea ice and weakening of the Atlantic Meridional Overturning Circulation are delayed by several decades. Our results demonstrate a need to accurately account for meltwater input from ice sheets in order to make confident climate predictions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/sciadv.aaz1169",
+"source": {
+"display_name": "Science Advances"
+}
+}
+},
+{
+"id": "https://openalex.org/W2585714095",
+"title": "Connecting ocean heat transport changes from the midlatitudes to the Arctic Ocean",
+"publication_year": 2017,
+"cited_by_count": 131,
+"doi": "https://doi.org/10.1002/2016gl071333",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aleksi Nummelin"
+}
+},
+{
+"author": {
+"display_name": "Camille Li"
+}
+},
+{
+"author": {
+"display_name": "Paul J. Hezel"
+}
+}
+],
+"abstract": "Under greenhouse warming, climate models simulate a weakening of the Atlantic Meridional Overturning Circulation and the associated ocean heat transport at midlatitudes but an increase in the ocean heat transport to the Arctic Ocean. These opposing trends lead to what could appear to be a discrepancy in the reported ocean contribution to Arctic amplification. This study clarifies how ocean heat transport affects Arctic climate under strong greenhouse warming using a set of the 21st century simulations performed within the Coupled Model Intercomparison Project. The results suggest that a future reduction in subpolar ocean heat loss enhances ocean heat transport to the Arctic Ocean, driving an increase in Arctic Ocean heat content and contributing to the intermodel spread in Arctic amplification. The results caution against extrapolating the forced oceanic signal from the midlatitudes to the Arctic.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/2016gl071333",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2943403746",
+"title": "Industrial-era decline in subarctic Atlantic productivity",
+"publication_year": 2019,
+"cited_by_count": 126,
+"doi": "https://doi.org/10.1038/s41586-019-1181-8",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Matthew Osman"
+}
+},
+{
+"author": {
+"display_name": "Sarah B. Das"
+}
+},
+{
+"author": {
+"display_name": "Luke D. Trusel"
+}
+},
+{
+"author": {
+"display_name": "Matthew J. Evans"
+}
+},
+{
+"author": {
+"display_name": "Hubertus Fischer"
+}
+},
+{
+"author": {
+"display_name": "Mackenzie M. Grieman"
+}
+},
+{
+"author": {
+"display_name": "Sepp Kipfstuhl"
+}
+},
+{
+"author": {
+"display_name": "Joseph R. McConnell"
+}
+},
+{
+"author": {
+"display_name": "Eric S. Saltzman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-1181-8",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W4407956810",
+"title": "Continued Atlantic overturning circulation even under climate extremes",
+"publication_year": 2025,
+"cited_by_count": 119,
+"doi": "https://doi.org/10.1038/s41586-024-08544-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan Baker"
+}
+},
+{
+"author": {
+"display_name": "Michael J. Bell"
+}
+},
+{
+"author": {
+"display_name": "Laura Claire Jackson"
+}
+},
+{
+"author": {
+"display_name": "Geoffrey K. Vallis"
+}
+},
+{
+"author": {
+"display_name": "Andrew James Watson"
+}
+},
+{
+"author": {
+"display_name": "Richard Wood"
+}
+}
+],
+"abstract": "The Atlantic Meridional Overturning Circulation (AMOC), vital for northwards heat transport in the Atlantic Ocean, is projected to weaken owing to global warming1, with significant global climate impacts2. However, the extent of AMOC weakening is uncertain with wide variation across climate models1,3,4 and some statistical indicators suggesting an imminent collapse5. Here we show that the AMOC is resilient to extreme greenhouse gas and North Atlantic freshwater forcings across 34 climate models. Upwelling in the Southern Ocean, driven by persistent Southern Ocean winds, sustains a weakened AMOC in all cases, preventing its complete collapse. As Southern Ocean upwelling must be balanced by downwelling in the Atlantic or Pacific, the AMOC can only collapse if a compensating Pacific Meridional Overturning Circulation (PMOC) develops. Remarkably, a PMOC does emerge in almost all models, but it is too weak to balance all of the Southern Ocean upwelling, suggesting that an AMOC collapse is unlikely this century. Our findings reveal AMOC-stabilizing mechanisms with implications for past and future AMOC changes, and hence for ecosystems and ocean biogeochemistry. They suggest that better understanding and estimates of the Southern Ocean and Indo-Pacific circulations are urgently needed to accurately predict future AMOC change.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-024-08544-0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2828918031",
+"title": "Evolving Relative Importance of the Southern Ocean and North Atlantic in Anthropogenic Ocean Heat Uptake",
+"publication_year": 2018,
+"cited_by_count": 112,
+"doi": "https://doi.org/10.1175/jcli-d-18-0170.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jia‐Rui Shi"
+}
+},
+{
+"author": {
+"display_name": "Shang‐Ping Xie"
+}
+},
+{
+"author": {
+"display_name": "Lynne D. Talley"
+}
+}
+],
+"abstract": "Ocean uptake of anthropogenic heat over the past 15 years has mostly occurred in the Southern Ocean, based on Argo float observations. This agrees with historical simulations from phase 5 of the Coupled Model Intercomparison Project (CMIP5), where the Southern Ocean (south of 30°S) accounts for 72% ± 28% of global heat uptake, while the contribution from the North Atlantic north of 30°N is only 6%. Aerosols preferentially cool the Northern Hemisphere, and the effect on surface heat flux over the subpolar North Atlantic opposes the greenhouse gas (GHG) effect in nearly equal magnitude. This heat uptake compensation is associated with weakening (strengthening) of the Atlantic meridional overturning circulation (AMOC) in response to GHG (aerosol) radiative forcing. Aerosols are projected to decline in the near future, reinforcing the greenhouse effect on the North Atlantic heat uptake. As a result, the Southern Ocean, which will continue to take up anthropogenic heat largely through the mean upwelling of water from depth, will be joined by increased relative contribution from the North Atlantic because of substantial AMOC slowdown in the twenty-first century. In the RCP8.5 scenario, the percentage contribution to global uptake is projected to decrease to 48% ± 8% in the Southern Ocean and increase to 26% ± 6% in the northern North Atlantic. Despite the large uncertainty in the magnitude of projected aerosol forcing, our results suggest that anthropogenic aerosols, given their geographic distributions and temporal trajectories, strongly influence the high-latitude ocean heat uptake and interhemispheric asymmetry through AMOC change.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1175/jcli-d-18-0170.1",
+"source": {
+"display_name": "Journal of Climate"
+}
+}
+},
+{
+"id": "https://openalex.org/W2058096117",
+"title": "A model study of factors influencing projected changes in regional sea level over the twenty-first century",
+"publication_year": 2010,
+"cited_by_count": 105,
+"doi": "https://doi.org/10.1007/s00382-009-0738-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anne K. Pardaens"
+}
+},
+{
+"author": {
+"display_name": "Jonathan M. Gregory"
+}
+},
+{
+"author": {
+"display_name": "Jason A. Lowe"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00382-009-0738-x",
+"source": {
+"display_name": "Climate Dynamics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4413210260",
+"title": "Shutdown of northern Atlantic overturning after 2100 following deep mixing collapse in CMIP6 projections",
+"publication_year": 2025,
+"cited_by_count": 101,
+"doi": "https://doi.org/10.1088/1748-9326/adfa3b",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sybren Drijfhout"
+}
+},
+{
+"author": {
+"display_name": "Joran R. Angevaare"
+}
+},
+{
+"author": {
+"display_name": "Jennifer Mecking"
+}
+},
+{
+"author": {
+"display_name": "René M. van Westen"
+}
+},
+{
+"author": {
+"display_name": "Stefan Rahmstorf"
+}
+}
+],
+"abstract": "Several, more recent global warming projections in the coupled model intercomparison project 6 contain extensions beyond year 2100–2300/2500. The Atlantic meridional overturning circulation (AMOC) in these projections shows transitions to extremely weak overturning below the surface mixed layer (<6 Sv; 1 Sv = 10 6 m 3 s −1) in all models forced by a high-emission (SSP585) scenario and sometimes also forced by an intermediate- (SSP245) and low-emission (SSP126) scenario. These extremely weak overturning states are characterised by a shallow maximum overturning at depths less than 200 m and a shutdown of the circulation associated with North Atlantic deep water formation. Northward Atlantic heat transport at 26°N decreases to 20%–40% of the current observed value. Heat release to the atmosphere north of 45°N weakens to less than 20% of its present-day value and in some models completely vanishes, leading to strong cooling in the subpolar North Atlantic and Northwest Europe. In all cases, these transitions to a weak and shallow AMOC are preceded by a mid-21st century collapse of maximum mixed-layer depth in Labrador, Irminger and Nordic Seas. The convection collapse is mainly caused by surface freshening from a decrease in northward salt advection due to the weakening AMOC but is likely initiated by surface warming. Maximum mixed-layer depths in the observations are still dominated by internal variability but notably feature downward trends over the last 5–10 years in all deep mixing regions for all data products analysed. This could be merely variability but is also consistent with the model-predicted decline of deep mixing.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1088/1748-9326/adfa3b",
+"source": {
+"display_name": "Environmental Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2399653063",
+"title": "Uncertainty in twenty-first century projections of the Atlantic Meridional Overturning Circulation in CMIP3 and CMIP5 models",
+"publication_year": 2016,
+"cited_by_count": 100,
+"doi": "https://doi.org/10.1007/s00382-016-3180-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Annika Reintges"
+}
+},
+{
+"author": {
+"display_name": "Thomas V. Martin"
+}
+},
+{
+"author": {
+"display_name": "Mojib Latif"
+}
+},
+{
+"author": {
+"display_name": "Noel Sebastian Keenlyside"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00382-016-3180-x",
+"source": {
+"display_name": "Climate Dynamics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4360980296",
+"title": "Impacts of a weakened AMOC on precipitation over the Euro-Atlantic region in the EC-Earth3 climate model",
+"publication_year": 2023,
+"cited_by_count": 87,
+"doi": "https://doi.org/10.1007/s00382-023-06754-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Katinka Bellomo"
+}
+},
+{
+"author": {
+"display_name": "Virna Loana Meccia"
+}
+},
+{
+"author": {
+"display_name": "Roberta D’Agostino"
+}
+},
+{
+"author": {
+"display_name": "Federico Fabiano"
+}
+},
+{
+"author": {
+"display_name": "Sarah M. Larson"
+}
+},
+{
+"author": {
+"display_name": "Jost von Hardenberg"
+}
+},
+{
+"author": {
+"display_name": "Susanna Corti"
+}
+}
+],
+"abstract": "Given paleoclimatic evidence that the Atlantic Meridional Overturning Circulation (AMOC) may affect the global climate system, we conduct model experiments with EC-Earth3, a state-of-the-art GCM, to specifically investigate, for the first time, mechanisms of precipitation change over the Euro-Atlantic sector induced by a weakened AMOC. We artificially weaken the strength of the AMOC in the model through the release of a freshwater anomaly into the Northern Hemisphere high latitude ocean, thereby obtaining a ~ 57% weaker AMOC with respect to its preindustrial strength for 60 model years. Similar to prior studies, we find that Northern Hemisphere precipitation decreases in response to a weakened AMOC. However, we also find that the frequency of wet days increases in some regions. By computing the atmospheric moisture budget, we find that intensified but drier storms cause less precipitation over land. Nevertheless, changes in the jet stream tend to enhance precipitation over northwestern Europe. We further investigate the association of precipitation anomalies with large-scale atmospheric circulations by computing weather regimes through clustering of geopotential height daily anomalies. We find an increase in the frequency of the positive phase of the North Atlantic Oscillation (NAO+), which is associated with an increase in the occurrence of wet days over northern Europe and drier conditions over southern Europe. Since a ~ 57% reduction in the AMOC strength is within the inter-model range of projected AMOC declines by the end of the twenty-first century, our results have implications for understanding the role of AMOC in future hydrological changes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00382-023-06754-2",
+"source": {
+"display_name": "Climate Dynamics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3155090129",
+"title": "Anthropogenic aerosol forcing of the Atlantic meridional overturning circulation and the associated mechanisms in CMIP6 models",
+"publication_year": 2021,
+"cited_by_count": 80,
+"doi": "https://doi.org/10.5194/acp-21-5821-2021",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Taufiq Hassan"
+}
+},
+{
+"author": {
+"display_name": "Robert J. Allen"
+}
+},
+{
+"author": {
+"display_name": "Wei Liu"
+}
+},
+{
+"author": {
+"display_name": "Cynthia A. Randles"
+}
+}
+],
+"abstract": "By regulating the global transport of heat, freshwater, and carbon, the Atlantic meridional overturning circulation (AMOC) serves as an important component of the climate system. During the late 20th and early 21st centuries, indirect observations and models suggest a weakening of the AMOC. Direct AMOC observations also suggest a weakening during the early 21st century but with substantial interannual variability. Long-term weakening of the AMOC has been associated with increasing greenhouse gases (GHGs), but some modeling studies suggest the build up of anthropogenic aerosols (AAs) may have offset part of the GHG-induced weakening. Here, we quantify 1900–2020 AMOC variations and assess the driving mechanisms in state-of-the-art climate models from the Coupled Model Intercomparison Project phase 6 (CMIP6). The CMIP6 forcing (GHGs, anthropogenic and volcanic aerosols, solar variability, and land use and land change) multi-model mean shows negligible AMOC changes up to ∼ 1950, followed by robust AMOC strengthening during the second half of the 20th century (∼ 1950–1990) and weakening afterwards (1990–2020). These multi-decadal AMOC variations are related to changes in North Atlantic atmospheric circulation, including an altered sea level pressure gradient, storm track activity, surface winds, and heat fluxes, which drive changes in the subpolar North Atlantic surface density flux. To further investigate these AMOC relationships, we perform a regression analysis and decompose these North Atlantic climate responses into an anthropogenic aerosol-forced component and a subsequent AMOC-related feedback. Similar to previous studies, CMIP6 GHG simulations yield robust AMOC weakening, particularly during the second half of the 20th century. Changes in natural forcings, including solar variability and volcanic aerosols, yield negligible AMOC changes. In contrast, CMIP6 AA simulations yield robust AMOC strengthening (weakening) in response to increasing (decreasing) anthropogenic aerosols. Moreover, the CMIP6 all-forcing AMOC variations and atmospheric circulation responses also occur in the CMIP6 AA simulations, which suggests these are largely driven by changes in anthropogenic aerosol emissions. More specifically, our results suggest that AMOC multi-decadal variability is initiated by North Atlantic aerosol optical thickness perturbations to net surface shortwave radiation and sea surface temperature (and hence sea surface density), which in turn affect sea level pressure gradient and surface wind and – via latent and sensible heat fluxes – sea surface density flux through its thermal component. AMOC-related feedbacks act to reinforce this aerosol-forced AMOC response, largely due to changes in sea surface salinity (and hence sea surface density), with temperature-related (and cloud-related) feedbacks acting to mute the initial response. Although aspects of the CMIP6 all-forcing multi-model mean response resembles observations, notable differences exist. This includes CMIP6 AMOC strengthening from ∼ 1950 to 1990, when the indirect estimates suggest AMOC weakening. The CMIP6 multi-model mean also underestimates the observed increase in North Atlantic ocean heat content, and although the CMIP6 North Atlantic atmospheric circulation responses – particularly the overall patterns – are similar to observations, the simulated responses are weaker than those observed, implying they are only partially externally forced. The possible causes of these differences include internal climate variability, observational uncertainties, and model shortcomings, including excessive aerosol forcing. A handful of CMIP6 realizations yield AMOC evolution since 1900 similar to the indirect observations, implying the inferred AMOC weakening from 1950 to 1990 (and even from 1930 to 1990) may have a significant contribution from internal (i.e., unforced) climate variability. Nonetheless, CMIP6 models yield robust, externally forced AMOC changes, the bulk of which are due to anthropogenic aerosols.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5194/acp-21-5821-2021",
+"source": {
+"display_name": "Atmospheric chemistry and physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3202613931",
+"title": "Drivers of exceptional coastal warming in the northeastern United States",
+"publication_year": 2021,
+"cited_by_count": 74,
+"doi": "https://doi.org/10.1038/s41558-021-01159-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ambarish V. Karmalkar"
+}
+},
+{
+"author": {
+"display_name": "Radley Horton"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41558-021-01159-7",
+"source": {
+"display_name": "Nature Climate Change"
+}
+}
+},
+{
+"id": "https://openalex.org/W1987271996",
+"title": "Potential impact of climate change on the Intra-Americas Sea: Part-1. A dynamic downscaling of the CMIP5 model projections",
+"publication_year": 2015,
+"cited_by_count": 70,
+"doi": "https://doi.org/10.1016/j.jmarsys.2015.01.007",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yanyun Liu"
+}
+},
+{
+"author": {
+"display_name": "Sang‐Ki Lee"
+}
+},
+{
+"author": {
+"display_name": "David B. Enfield"
+}
+},
+{
+"author": {
+"display_name": "Barbara A. Muhling"
+}
+},
+{
+"author": {
+"display_name": "John T. Lamkin"
+}
+},
+{
+"author": {
+"display_name": "Frank Edgar Muller-Karger"
+}
+},
+{
+"author": {
+"display_name": "Mitchell A. Roffer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jmarsys.2015.01.007",
+"source": {
+"display_name": "Journal of Marine Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2998917049",
+"title": "Density-compensated overturning in the Labrador Sea",
+"publication_year": 2020,
+"cited_by_count": 67,
+"doi": "https://doi.org/10.1038/s41561-019-0517-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sijia Zou"
+}
+},
+{
+"author": {
+"display_name": "M. Susan Lozier"
+}
+},
+{
+"author": {
+"display_name": "Feili Li"
+}
+},
+{
+"author": {
+"display_name": "Ryan Abernathey"
+}
+},
+{
+"author": {
+"display_name": "Laura Claire Jackson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41561-019-0517-1",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+}
+]
+}

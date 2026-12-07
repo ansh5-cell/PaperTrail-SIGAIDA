@@ -1,0 +1,1737 @@
+{
+"question": "Does growing up in a high-poverty neighborhood reduce children's later earnings?",
+"terms": [
+"growing",
+"high",
+"poverty",
+"neighborhood",
+"reduce",
+"children",
+"later",
+"earnings"
+],
+"fetched": "2026-12-06",
+"best_match": [
+{
+"id": "https://openalex.org/W2322579351",
+"title": "Back to the Future: The Rediscovery of Neighborhood Context",
+"publication_year": 1998,
+"cited_by_count": 40,
+"doi": "https://doi.org/10.2307/2654223",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Douglas S. Massey"
+}
+},
+{
+"author": {
+"display_name": "Jeanne Brooks-Gunn"
+}
+},
+{
+"author": {
+"display_name": "Greg J. Duncan"
+}
+},
+{
+"author": {
+"display_name": "Lawrence Aber"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2654223",
+"source": {
+"display_name": "Contemporary Sociology A Journal of Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2160434632",
+"title": "The Influence of Neighborhood Poverty During Childhood on Fertility, Education, and Earnings Outcomes",
+"publication_year": 2007,
+"cited_by_count": 167,
+"doi": "https://doi.org/10.1080/02673030701474669",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "George Galster"
+}
+},
+{
+"author": {
+"display_name": "Dave E. Marcotte"
+}
+},
+{
+"author": {
+"display_name": "Marv Mandell"
+}
+},
+{
+"author": {
+"display_name": "Hal Wolman"
+}
+},
+{
+"author": {
+"display_name": "Nancy Augustine"
+}
+}
+],
+"abstract": "Previous studies attempting to estimate the relative importance of family, neighborhood, residential stability, and homeownership status characteristics of childhood environments on young adult outcomes have: (1) treated these variables as though they were independent, and (2) were limited in their ability to control for household selection effects. This study offers advances in both areas. First, it treats the key explanatory variables above as endogenously determined (sometimes simultaneously so). Second, to deal both with this endogeneity and the selection problem, instrumental variable estimates are computed for how childhood average values of neighborhood poverty rate relate to fertility, education and labor market outcomes in later life. The paper analyzes data from the US Panel Study of Income Dynamics (PSID) that are matched with Census tract data, thereby permitting documentation of a wide range of family background and contextual characteristics. For children born between 1968 and 1974, data are analyzed on their first 18 years and various outcomes in 1999 when they are between 25 and 31 years of age. The application of instrumental variables substantially attenuates the apparent neighborhood effects. Nevertheless, support is found for the proposition that cumulative neighborhood poverty effects averaged over childhood have an independent, non-trivial causal effect on high school attainment and earnings.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/02673030701474669",
+"source": {
+"display_name": "Housing Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W153917074",
+"title": "Neighborhood Poverty: Context and Consequences for Children",
+"publication_year": 1999,
+"cited_by_count": 133,
+"doi": "https://doi.org/10.2307/353903",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Catherine S. Chilman"
+}
+},
+{
+"author": {
+"display_name": "Jeanne Brooks-Gunn"
+}
+},
+{
+"author": {
+"display_name": "Greg J. Duncan"
+}
+},
+{
+"author": {
+"display_name": "J. Lawrence Aber"
+}
+}
+],
+"abstract": "Neighborhood Poverty: Context and Consequences for Children, Volume I, and Neighborhood Poverty: Policy Implications in Studying Neighborhoods, Volume II. Jeanne BrooksGunn, Greg J. Duncan, & J. Lawrence Aber (Eds.). New York: Russell Sage Foundation. 1997. 334 pp. and 238 pp. ISBNs 0-8154-145-9 and 0-87154-146-7. $49.95 and $39.95 cloth. This two-volume study of the effects of poor urban neighborhoods on families makes a stimulating contribution to related theory, research, public policies, and programs. Its emphasis on human development in an ecological context is part of a welcome and growing trend. See, for example, Phyllis Moen, Glen H. Elder, and Kurt Luscher (1955), and Greg J. Duncan and Jeanne Brooks-Gunn (1977). The contents of the present volumes are so rich that it is impossible to do justice to them here. Volume I is chiefly a report and discussion of large, multidisciplinary studies of neighborhood and family influences on the cognitive, behavioral, and educational outcomes of children and adolescents at various stages of their development. It also includes chapters on conceptual issues and implications of findings for federal policies. Volume II explores theories about poverty, urban ecology, research methods, public policies, and programs at state and local levels. These books were developed under the auspices of the Social Science Research Council. Further funding was provided by a number of foundations. The project's goal was to establish a research program to improve understanding of the causes and consequences of persistent, concentrated poverty and to build a base for the design and implementation of better policies and programs. The multidisciplinary research group of social scientists came from a variety of universities. The undertaking was sparked by the work of Urie Bronfenbrenner (1979) and by W. J. Wilson's book (1987) on the severe effects of urban poverty on neighborhoods. The group, in an extensive review of past research, concluded that the research showed only weak and inconsistent evidence of the effects of neighborhood composition on individual outcomes. It decided, therefore, to attempt to develop new theory, concepts, methods, and empirical findings that would guide further research. A variety of analyses of six existing data sets were carried out. Three of these sets included national, longitudinal data-the Panel Study of Income Dynamics, the National Longitudinal Study of Youth, and the Infant Health and Development Program. The other three sets were more local in nature. All included Black, White, and Hispanic participants. Census data provided information about neighborhoods, including socioeconomic levels of the population, ethnic diversity, rates of male joblessness, and family concentration. Important information not available included community resources such as schools and social services. Rates of crime and housing characteristics also were not provided. The authors comment at length on the inadequacy of census tract data for a true understanding of neighborhoods. However, the data were the best available. Family, child, and adolescent information from the various data sets was variable, but generally included demographic characteristics, family headship, family income, and maternal education and hours of employment. Some of the sets also provided information about the learning environment of the home and levels of maternal warmth, coping behaviors, depression, and social support. Information about child development outcomes differed by data set. These sets included various measures of intelligence and educational and psychosocial behaviors of children at different ages. The authors discuss deficiencies in these data and recommend ways to improve them. Results of multiple regression analysis are presented in exquisite detail in numerous tables and graphs. A summary of findings shows that neighborhood conditions often are significant predictors of aspects of child development. …",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/353903",
+"source": {
+"display_name": "Journal of Marriage and the Family"
+}
+}
+},
+{
+"id": "https://openalex.org/W2124420780",
+"title": "Neighborhood poverty and suicidal thoughts and attempts in late adolescence",
+"publication_year": 2008,
+"cited_by_count": 163,
+"doi": "https://doi.org/10.1017/s003329170800456x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Véronique Dupéré"
+}
+},
+{
+"author": {
+"display_name": "Tama Leventhal"
+}
+},
+{
+"author": {
+"display_name": "Éric Lacourse"
+}
+}
+],
+"abstract": "BACKGROUND: Suicide tends to concentrate in disadvantaged neighborhoods, and neighborhood disadvantage is associated with many important risk factors for youth suicide. However, no study has directly investigated the link between neighborhood poverty and youth suicidal behaviors, while controlling for pre-existing vulnerabilities. The objective of this study was to determine whether living in a poor neighborhood is associated with suicidal thoughts and attempts in late adolescence over and above background vulnerabilities, and whether this association can be explained by late-adolescence psychosocial risks: depression, social support, negative life events (NLEs), delinquent activities, substance abuse and exposure to suicide. The potential moderating role of neighborhood poverty was also examined. METHOD: A subset of 2776 participants was selected from the Canadian National Longitudinal Survey of Children and Youth (NLSCY). Late-adolescence suicidal behaviors and risk factors were self-reported. The 2001 Canadian Census was used to characterize neighborhoods during early and middle adolescence. Late-childhood family and individual controls were assessed through parent-report. RESULTS: At the bivariate level, the odds of reporting suicidal thoughts were about twice as high in poor than non-poor neighborhoods, and the odds of attempting suicide were about four times higher. After controlling for background vulnerabilities, neighborhood poverty remained significantly associated with both suicidal thoughts and attempts. However, these associations were not explained by late-adolescence psychosocial risks. Rather, youth living in poor neighborhoods may be at greater risk through the amplification of other risk factors in disadvantaged neighborhoods. CONCLUSIONS: Potential explanations for the increased vulnerability of youth living in poor neighborhoods are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s003329170800456x",
+"source": {
+"display_name": "Psychological Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W2731749338",
+"title": "Neighborhood Poverty. Context and Consequences for Children. Volume I.",
+"publication_year": 1997,
+"cited_by_count": 219,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeanne Brooks-Gunn"
+}
+},
+{
+"author": {
+"display_name": "Greg J. Duncan"
+}
+},
+{
+"author": {
+"display_name": "J. Lawrence Aber"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://eric.ed.gov/?id=ED427119",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W1969957865",
+"title": "Geographic Concentration of Poverty and Risk to Children in Urban Neighborhoods",
+"publication_year": 1992,
+"cited_by_count": 196,
+"doi": "https://doi.org/10.1177/0002764292035003004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Claudia J. Coulton"
+}
+},
+{
+"author": {
+"display_name": "Shanta Pandey"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0002764292035003004",
+"source": {
+"display_name": "American Behavioral Scientist"
+}
+}
+},
+{
+"id": "https://openalex.org/W2391054967",
+"title": "Neighborhood poverty and children's food insecurity",
+"publication_year": 2016,
+"cited_by_count": 51,
+"doi": "https://doi.org/10.1016/j.childyouth.2016.05.006",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Taryn W. Morrissey"
+}
+},
+{
+"author": {
+"display_name": "Don Oellerich"
+}
+},
+{
+"author": {
+"display_name": "Erica Meade"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey Simms"
+}
+},
+{
+"author": {
+"display_name": "Ann Marie Stock"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.childyouth.2016.05.006",
+"source": {
+"display_name": "Children and Youth Services Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2126725839",
+"title": "Migration Patterns and the Growth of High‐Poverty Neighborhoods, 1970‐‐1990",
+"publication_year": 1999,
+"cited_by_count": 278,
+"doi": "https://doi.org/10.1086/210266",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lincoln Quillian"
+}
+}
+],
+"abstract": "Using geocoded data from the Panel Study of Income Dynamics, this article examines why the number of high‐poverty neighborhoods in American cities has increased since 1970. The main findings are (1) the migration of the nonpoor away from moderately poor neighborhoods has been a key process in forming new high‐poverty neighborhoods, although in the early 1980s increasing poverty rates were also important; and (2) African‐Americans have moved into predominately white neighborhoods at a pace sufficient to increase their numbers there, but neighborhoods with increasing black populations tend to lose white population rapidly. Implications for theories of poor neighborhoods are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/210266",
+"source": {
+"display_name": "American Journal of Sociology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2018431321",
+"title": "Neighborhood Poverty and Maternal Fears of Children's Outdoor Play",
+"publication_year": 2011,
+"cited_by_count": 99,
+"doi": "https://doi.org/10.1111/j.1741-3729.2011.00660.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rachel Tolbert Kimbro"
+}
+},
+{
+"author": {
+"display_name": "Ariela Schachter"
+}
+}
+],
+"abstract": "Investigating children's outdoor play unites scholarship on neighborhoods, parental perceptions of safety, and children's health. Utilizing the Fragile Families and Child Well-being Study (N=3,448), we examine mothers' fear of their five-year-old children playing outdoors, testing associations with neighborhood social characteristics, city-level crime rates, maternal mental health, and social support. Living in public housing, perceptions of low neighborhood collective efficacy, and living in a Census tract with a higher proportion of Blacks and households in poverty are associated with higher odds of maternal fear, but crime rates are not a significant predictor of fear. We also demonstrate that not being depressed - but not social support or collective efficacy - buffers the influence of neighborhood poverty on maternal fears of outdoor play.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1741-3729.2011.00660.x",
+"source": {
+"display_name": "Family Relations"
+}
+}
+},
+{
+"id": "https://openalex.org/W3038294511",
+"title": "Impacto del léxico mental en la comprensión lectora en niños de nivel socioeconómico bajo",
+"publication_year": 2020,
+"cited_by_count": 21,
+"doi": "https://doi.org/10.15517/ap.v34i129.37043",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Marina Ferroni"
+}
+}
+],
+"abstract": "Objetive. This study analyses the impact that lexical representations of Spanish-speaking children in contexts of poverty have on the reading comprehension skills. Method. To this end, an assessment was made of the reading comprehension of 61 children. The results helped identify two groups within the sample: one with a high level of comprehension, and a second with a low level of comprehension. Each group’s vocabulary (semantic representations of the mental lexicon) and reading level (orthographic representations of the mental lexicon) was then assessed. Other important skills related to comprehension were likewise explored, such as working memory, inference-making ability, and morphosyntactic processing of spoken language. Results. The results provide evidence regarding the substantial impact of mental lexicon representations on reading comprehension.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.15517/ap.v34i129.37043",
+"source": {
+"display_name": "Actualidades en Psicología"
+}
+}
+},
+{
+"id": "https://openalex.org/W2901523598",
+"title": "Is neighborhood poverty harmful to every child? Neighborhood poverty, family poverty, and behavioral problems among young children",
+"publication_year": 2018,
+"cited_by_count": 43,
+"doi": "https://doi.org/10.1002/jcop.22140",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yeonwoo Kim"
+}
+},
+{
+"author": {
+"display_name": "Sharon Chih Lin Lee"
+}
+},
+{
+"author": {
+"display_name": "Hyejin Jung"
+}
+},
+{
+"author": {
+"display_name": "Jose Jaime"
+}
+},
+{
+"author": {
+"display_name": "Catherine Cubbin"
+}
+}
+],
+"abstract": "This longitudinal study investigates the association between neighborhood poverty and behavioral problems among young children. This study also examines whether social environments mediate the relationship between neighborhood poverty and behavioral problems. We used data from the third and fourth waves of the Fragile Families and Child Wellbeing study to assess behavioral problems separately for children who experienced no family poverty, moved out of family poverty, moved into family poverty, and experienced long-term family poverty. Regression models assessed the effect of neighborhood poverty on behavioral problem outcomes among children aged 5 years, after controlling for sociodemographic characteristics and earlier behavioral problems. Results showed an association between neighborhood poverty and lower social cohesion and safety, which lead to greater externalizing problems among children with long-term family poverty living in high-poverty neighborhoods compared with those in low-poverty neighborhoods. Policies and community resources need to be allocated to improve neighborhood social environments, particularly for poor children in high-poverty neighborhoods.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/jcop.22140",
+"source": {
+"display_name": "Journal of Community Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3095552846",
+"title": "Assessment of Neighborhood Poverty, Cognitive Function, and Prefrontal and Hippocampal Volumes in Children",
+"publication_year": 2020,
+"cited_by_count": 235,
+"doi": "https://doi.org/10.1001/jamanetworkopen.2020.23774",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rita L. Taylor"
+}
+},
+{
+"author": {
+"display_name": "Shelly Renee Cooper"
+}
+},
+{
+"author": {
+"display_name": "Joshua James Jackson"
+}
+},
+{
+"author": {
+"display_name": "Deanna M. Barch"
+}
+}
+],
+"abstract": "Importance: The association between poverty and unfavorable cognitive outcomes is robust, but most research has focused on individual household socioeconomic status (SES). There is increasing evidence that neighborhood context explains unique variance not accounted for by household SES. Objective: To evaluate whether neighborhood poverty (NP) is associated with cognitive function and prefrontal and hippocampal brain structure in ways that are dissociable from household SES. Design, Setting, and Participants: This cross-sectional study used a baseline sample of the ongoing longitudinal Adolescent Brain Cognitive Development (ABCD) Study. The ABCD Study will follow participants for assessments each year for 10 years. Data were collected at 21 US sites, mostly within urban and suburban areas, between September 2019 and October 2018. School-based recruitment was used to create a participant sample reflecting the US population. Data analysis was conducted from March to June 2019. Main Outcomes and Measures: NP and household SES were included as factors potentially associated with National Institutes of Health Toolbox Cognitive Battery subtests and hippocampal and prefrontal (dorsolateral prefrontal cortex [DLPFC], dorsomedial PFC [DMPFC], superior frontal gyrus [SFG]) volumes. Independent variables were first considered individually and then together in mixed-effects models with age, sex, and intracranial volume as covariates. Structural equation modeling (SEM) was used to assess shared variance in NP to brain structure and cognitive task associations. The tested hypotheses were formulated after data collection. Results: A total of 11 875 children aged 9 and 10 years (5678 [47.8%] girls) were analyzed. Greater NP was associated with lower scores across all cognitive domains (eg, total composite: β = -0.18; 95% CI, -0.21 to -0.15; P < .001) and with decreased brain volume in the DLPFC (eg, right DLPFC: β = -0.09; 95% CI, -0.12 to -0.07; P < .001), DMPFC (eg, right DMPC: β = -0.07; 95% CI, -0.09 to -0.05; P < .001), SFG (eg, right SFG: β = -0.05; 95% CI, -0.08 to -0.03; P < .001), and right hippocampus (β = -0.04; 95% CI, -0.06 to -0.01; P = .01), even when accounting for household income. Greater household income was associated with higher scores across all cognitive domains (eg, total composite: β = 0.30; 95% CI, 0.28 to 0.33; P < .001) and larger volume in all prefrontal and hippocampal brain regions (eg, right hippocampus: β = 0.04; 95% CI, 0.02 to 0.07; P < .001) even when accounting for NP. The SEM model was a good fit across all cognitive domains, with prefrontal regions being associated with NP relations to language (picture vocabulary: estimate [SE], -0.03 [0.01]; P < .001; oral reading: estimate [SE], -0.02 [0.01]; P < .001), episodic memory (picture sequence: estimate [SE], -0.02 [0.01]; P = .008), and working memory (dimensional card sort: estimate [SE], -0.02 [0.01]; P = .001; flanker inhibitory control: estimate [SE], -0.01 [0.01]; P = .01; list sorting: estimate [SE], -0.03 [0.01]; P < .001) and hippocampal regions being associated with NP associations with language (picture vocabulary: estimate [SE], -0.01 [0.004]; P < .001) and episodic memory (picture sequence: estimate [SE], -0.01 [0.004]; P < 0.001). Conclusions and Relevance: In this study, NP accounted for unique variance in cognitive function and prefrontal and right hippocampal brain volume. These findings demonstrate the importance of including broader environmental influences when conceptualizing early life adversity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1001/jamanetworkopen.2020.23774",
+"source": {
+"display_name": "JAMA Network Open"
+}
+}
+},
+{
+"id": "https://openalex.org/W1561219174",
+"title": "Neighborhood Poverty and Adolescent Development",
+"publication_year": 2011,
+"cited_by_count": 273,
+"doi": "https://doi.org/10.1111/j.1532-7795.2010.00718.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Velma McBride Murry"
+}
+},
+{
+"author": {
+"display_name": "Cady Berkel"
+}
+},
+{
+"author": {
+"display_name": "Noni K. Gaylord‐Harden"
+}
+},
+{
+"author": {
+"display_name": "Nikeea Copeland‐Linder"
+}
+},
+{
+"author": {
+"display_name": "Maury A. Nation"
+}
+}
+],
+"abstract": "This article provides a comprehensive review of studies conducted over the past decade on the effects of neighborhood and poverty on adolescent normative and nonnormative development. Our review includes a summary of studies examining the associations between neighborhood poverty and adolescent identity development followed by a review of studies addressing both direct and indirect linking among neighborhood poverty to academic achievement as well as internalizing and externalizing behaviors. Available neighborhood studies that examined physical health disparities, as well as genetic and environmental influences on adolescent development, were also included. Within each section we summarize findings that address the direct and indirect effects of neighborhood poverty. We conclude with promising strategies for future research, including recommendations for addressing theoretical and methodological issues that continue to plague this field of research.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1532-7795.2010.00718.x",
+"source": {
+"display_name": "Journal of Research on Adolescence"
+}
+}
+},
+{
+"id": "https://openalex.org/W1584221861",
+"title": "Neighborhoods, Poverty and Children's Well-being: A Review",
+"publication_year": 2003,
+"cited_by_count": 45,
+"doi": null,
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anne R. Pebley"
+}
+},
+{
+"author": {
+"display_name": "Narayan Sastry"
+}
+}
+],
+"abstract": "In this paper, we examine recent research in the area of neighborhood effects on children's development. We begin by reviewing the literature on the mechanisms through which neighborhoods may influence child development. Then we consider four issues which are fundamental to neighborhood effects research: (1) the definition of \"neighborhood,\" (2) which aspects of neighborhood environments are important and how they should be measured, (3) neighborhood selection, and (4) children's residential mobility. Next, we assess recent empirical work on neighborhood effects. Recent reviews by Sampson et al. (2002), Ginter et al. (2000), Duncan and Raudenbush (1999, 2000), and Leventhal and Brooks-Gunn (2000) catalog studies since 1990 and provide thorough reviews of their results. Rather than duplicate their efforts, we briefly summarize and compare their conclusions and then focus on the results of selected studies which provide novel approaches or insights. The final section of the paper summarizes the current state of knowledge about poor neighborhoods and their role in the intergenerational transmission of poverty.",
+"primary_location": {
+"landing_page_url": "http://www.rand.org/content/dam/rand/pubs/drafts/2006/DRU3001.pdf",
+"source": {
+"display_name": "RePEc: Research Papers in Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2733168741",
+"title": "Neighborhood poverty I: Context and consequences for children",
+"publication_year": 1997,
+"cited_by_count": 43,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeanne Brooks-Gunn"
+}
+},
+{
+"author": {
+"display_name": "Greg J. Duncan"
+}
+},
+{
+"author": {
+"display_name": "J. Lawrence Aber"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://nyuscholars.nyu.edu/en/publications/neighborhood-poverty-i-context-and-consequences-for-children",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2190970787",
+"title": "Does Growing Up in a High Crime Neighborhood Affect Youth Criminal Behavior?",
+"publication_year": 2014,
+"cited_by_count": 455,
+"doi": "https://doi.org/10.1257/aer.104.6.1806",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anna Piil Damm"
+}
+},
+{
+"author": {
+"display_name": "Christian Dustmann"
+}
+}
+],
+"abstract": "This paper investigates the effect of early exposure to neighborhood crime on subsequent criminal behavior of youth exploiting a unique natural experiment between 1986 and 1998 when refugee immigrants to Denmark were assigned to neighborhoods quasi-randomly. We find strong evidence that the share of young people convicted for crimes, in particular violent crimes, in the neighborhood increases convictions of male assignees later in life. No such effects are found for other measures of neighborhood crime including the rate of committed crimes. Our findings suggest social interaction as a key channel through which neighborhood crime is linked to individual criminal behavior. (JEL J13, J15, K42, R23, Z13)",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1257/aer.104.6.1806",
+"source": {
+"display_name": "American Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2011212522",
+"title": "Neighborhood Racial Composition, Neighborhood Poverty, and the Spatial Accessibility of Supermarkets in Metropolitan Detroit",
+"publication_year": 2005,
+"cited_by_count": 1143,
+"doi": "https://doi.org/10.2105/ajph.2004.042150",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shannon N. Zenk"
+}
+},
+{
+"author": {
+"display_name": "Amy Jo Schulz"
+}
+},
+{
+"author": {
+"display_name": "Barbara A. Israel"
+}
+},
+{
+"author": {
+"display_name": "Sherman A. James"
+}
+},
+{
+"author": {
+"display_name": "Shuming Bao"
+}
+},
+{
+"author": {
+"display_name": "Mark L. Wilson"
+}
+}
+],
+"abstract": "OBJECTIVES: We evaluated the spatial accessibility of large \"chain\" supermarkets in relation to neighborhood racial composition and poverty. METHODS: We used a geographic information system to measure Manhattan block distance to the nearest supermarket for 869 neighborhoods (census tracts) in metropolitan Detroit. We constructed moving average spatial regression models to adjust for spatial autocorrelation and to test for the effect of modification of percentage African American and percentage poor on distance to the nearest supermarket. RESULTS: Distance to the nearest supermarket was similar among the least impoverished neighborhoods, regardless of racial composition. Among the most impoverished neighborhoods, however, neighborhoods in which African Americans resided were, on average, 1.1 miles further from the nearest supermarket than were White neighborhoods. CONCLUSIONS: Racial residential segregation disproportionately places African Americans in more-impoverished neighborhoods in Detroit and consequently reduces access to supermarkets. However, supermarkets have opened or remained open close to middle-income neighborhoods that have transitioned from White to African American. Development of economically disadvantaged African American neighborhoods is critical to effectively prevent diet-related diseases among this population.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2105/ajph.2004.042150",
+"source": {
+"display_name": "American Journal of Public Health"
+}
+}
+},
+{
+"id": "https://openalex.org/W2122014966",
+"title": "Exiting and Entering High-Poverty Neighborhoods: Latinos, Blacks and Anglos Compared",
+"publication_year": 2005,
+"cited_by_count": 191,
+"doi": "https://doi.org/10.1353/sof.2006.0037",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Scott J. South"
+}
+},
+{
+"author": {
+"display_name": "Kyle D. Crowder"
+}
+},
+{
+"author": {
+"display_name": "Erick Chavez"
+}
+}
+],
+"abstract": "A special sample from the 1990–1995 waves of the Panel Study of Income Dynamics is used to examine differences in the patterns and determinants of residential mobility between high-poverty and lower-poverty neighborhoods among Latinos, blacks and Anglos. Householders of Mexican, Puerto Rican and Cuban origin are significantly less likely than Anglos to move from a high-poverty to a lower-poverty neighborhood, and these differences are only partially explained by ethnic differences in standard mobility determinants. Although African Americans are thought to face unique barriers to geographic mobility, Puerto Ricans and Mexicans are significantly less likely than non- Hispanic blacks to escape high-poverty neighborhoods. Mexicans and Puerto Ricans are significantly more likely than Anglos to move from a lower-poverty to a high-poverty neighborhood, but blacks exhibit by far the highest rates of moving into high-poverty neighborhoods.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1353/sof.2006.0037",
+"source": {
+"display_name": "Social Forces"
+}
+}
+},
+{
+"id": "https://openalex.org/W2045883796",
+"title": "The racial divide among American children in poverty: Reassessing the importance of neighborhood",
+"publication_year": 2009,
+"cited_by_count": 126,
+"doi": "https://doi.org/10.1016/j.childyouth.2009.05.012",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brett Drake"
+}
+},
+{
+"author": {
+"display_name": "Mark Robert Rank"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.childyouth.2009.05.012",
+"source": {
+"display_name": "Children and Youth Services Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W1532980039",
+"title": "Neighborhoods, Poverty, and Children’s Well-Being",
+"publication_year": 2018,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.4324/9780429494468-20",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anne R. Pebley"
+}
+},
+{
+"author": {
+"display_name": "Narayan Sastry"
+}
+}
+],
+"abstract": "This chapter draws on these critiques and the authors own reading of the literature to summarize the results of non-experimental research on neighborhood effects. It considers more recent experimental studies. The chapter summarizes the results of this very diverse group of studies. The basic descriptive analyses have shown that many dimensions of children's well-being vary significantly by neighborhood income levels and, less often, by other neighborhood characteristics such as residential stability, high school completion rate, female headship, social disorder, and social cohesion. A substantial part of the variation in children's outcomes by neighborhood income level is accounted for by differences in family income and other family characteristics. The size of neighborhood effects on children's outcomes is generally modest and considerably smaller than the effects of family and individual characteristics. The chapter also explains that few studies have tackled endogenous residential choice using non-experimental data and statistical models.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9780429494468-20",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1990693308",
+"title": "Effects of household and neighborhood characteristics on children’s exposure to neighborhood poverty and affluence",
+"publication_year": 2009,
+"cited_by_count": 27,
+"doi": "https://doi.org/10.1016/j.ssresearch.2009.01.001",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeffrey M. Timberlake"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ssresearch.2009.01.001",
+"source": {
+"display_name": "Social Science Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2064106809",
+"title": "Neighborhood Poverty and African American Politics",
+"publication_year": 1993,
+"cited_by_count": 373,
+"doi": "https://doi.org/10.2307/2939041",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cathy Cohen"
+}
+},
+{
+"author": {
+"display_name": "Michael Dawson"
+}
+}
+],
+"abstract": "William Wilson and other scholars argue that one of the attributes of devastated neighborhoods is social isolation. We shall explore whether neighborhoods that seem to indicate significant social isolation also foster political isolation. We begin our examination by providing a description of the poor in the samples from the 1989 Detroit Area Study. We then turn our attention toward analyzing the effects of neighborhood poverty on African–American public opinion and political participation. We conclude with a discussion of how neighborhood poverty affects African-American politics and the consequences of those politics for the theory and practice of American democracy.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2939041",
+"source": {
+"display_name": "American Political Science Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2113781340",
+"title": "Welcome to the Neighborhood? Long‐Term Impacts of Moving to Low‐Poverty Neighborhoods on Poor Children's and Adolescents' Outcomes",
+"publication_year": 2007,
+"cited_by_count": 131,
+"doi": "https://doi.org/10.1111/j.1532-7795.2007.00522.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rebecca C. Fauth"
+}
+},
+{
+"author": {
+"display_name": "Tama Leventhal"
+}
+},
+{
+"author": {
+"display_name": "Jeanne Brooks-Gunn"
+}
+}
+],
+"abstract": "This study examined 7‐year follow‐up data from the Yonkers Project, a study of a 1985 court‐ordered neighborhood desegregation program in Yonkers, NY. Low‐income Black and Latino families residing in impoverished neighborhoods who were randomly selected to relocate to publicly funded townhouses in middle‐class communities and demographically similar families who were not selected to move were interviewed. Self‐ and parent‐report data on 8–18‐year‐old children and youth's educational outcomes, problem behavior, and parent–child relations were examined (N=221). Youth 15–18 years of age who relocated to more advantaged neighborhoods reported lower school performance and more hyperactive behavior problems and substance use than peers who remained in impoverished neighborhoods. Program effects on parenting also emerged, with mover parents reporting less stringent monitoring and harsh disciplinary techniques than stayers. Family economic resources and neighborhood conditions, assessed approximately 5 years before, accounted for some of the program effects at 7 years.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1532-7795.2007.00522.x",
+"source": {
+"display_name": "Journal of Research on Adolescence"
+}
+}
+},
+{
+"id": "https://openalex.org/W1990914822",
+"title": "The Effects of Poverty on Children",
+"publication_year": 1997,
+"cited_by_count": 3614,
+"doi": "https://doi.org/10.2307/1602387",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeanne Brooks-Gunn"
+}
+},
+{
+"author": {
+"display_name": "Greg J. Duncan"
+}
+}
+],
+"abstract": "Although hundreds of studies have documented the association between family poverty and children's health, achievement, and behavior, few measure the effects of the timing, depth, and duration of poverty on children, and many fail to adjust for other family characteristics (for example, female headship, mother's age, and schooling) that may account for much of the observed correlation between poverty and child outcomes. This article focuses on a recent set of studies that explore the relationship between poverty and child outcomes in depth. By and large, this research supports the conclusion that family income has selective but, in some instances, quite substantial effects on child and adolescent well-being. Family income appears to be more strongly related to children's ability and achievement than to their emotional outcomes. Children who live in extreme poverty or who live below the poverty line for multiple years appear, all other things being equal, to suffer the worst outcomes. The timing of poverty also seems to be important for certain child outcomes. Children who experience poverty during their preschool and early school years have lower rates of school completion than children and adolescents who experience poverty only in later years. Although more research is needed on the significance of the timing of poverty on child outcomes, findings to date suggest that interventions during early childhood may be most important in reducing poverty's impact on children.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1602387",
+"source": {
+"display_name": "The Future of Children"
+}
+}
+},
+{
+"id": "https://openalex.org/W2057663394",
+"title": "Racial and Ethnic Inequality in the Duration of Children's Exposure to Neighborhood Poverty and Affluence",
+"publication_year": 2007,
+"cited_by_count": 102,
+"doi": "https://doi.org/10.1525/sp.2007.54.3.319",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeffrey M. Timberlake"
+}
+}
+],
+"abstract": "Despite much scholarly attention to “neighborhood effects” on children, no study to date has measured the cumulative exposure of children to neighborhood poverty and affluence. In this article, I estimate racial and ethnic inequality in the amount of time children can expect to live in poor and nonpoor neighborhoods throughout childhood. At rates prevailing in the early- to mid-1990s, the average black child can expect to spend about 50 percent of her first 18 years in neighborhoods with poverty rates in excess of 20 percent. The corresponding figures for Latino and white children are about 40 percent and 5 percent, respectively. I find that black/white differences in childhood exposure to neighborhood poverty are largely accounted for by differences in the probability of being born into a poor neighborhood, and to a lesser degree by differences in rates of upward and downward neighborhood mobility during childhood. Finally, cross-period analyses indicate that white children's share of childhood in the most affluent neighborhood type increased steadily beginning in the late 1980s and that black children's exposure to the poorest neighborhood type increased rapidly in the mid-1980s and then declined sharply throughout the first half of the 1990s.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1525/sp.2007.54.3.319",
+"source": {
+"display_name": "Social Problems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2663401384",
+"title": "Family poverty and neighborhood poverty: Links with children's school readiness before and after the Great Recession",
+"publication_year": 2017,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.1016/j.childyouth.2017.06.040",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sharon Wolf"
+}
+},
+{
+"author": {
+"display_name": "Katherine Magnuson"
+}
+},
+{
+"author": {
+"display_name": "Rachel Tolbert Kimbro"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.childyouth.2017.06.040",
+"source": {
+"display_name": "Children and Youth Services Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W1989353002",
+"title": "Counterfactual Models of Neighborhood Effects: The Effect of Neighborhood Poverty on Dropping Out and Teenage Pregnancy",
+"publication_year": 2003,
+"cited_by_count": 767,
+"doi": "https://doi.org/10.1086/379217",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David J. Harding"
+}
+}
+],
+"abstract": "This article investigates the causal effects of neighborhood on high school dropping out and teenage pregnancy within a counterfactual framework. It shows that when two groups of children, identical at age 10 on observed factors, experience different neighborhoods during adolescence, those in high‐poverty neighborhoods are more likely to drop out of high school and have a teenage pregnancy than those in low‐poverty neighborhoods. Causal inferences from such associations have been plagued by the possibility of selection bias. Using a new method for sensitivity analysis, these effects are shown to be robust to selection bias. Unobserved factors would have to be unreasonably strong to account for the associations between neighborhood and the outcomes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/379217",
+"source": {
+"display_name": "American Journal of Sociology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2320965765",
+"title": "Instability versus quality: Residential mobility, neighborhood poverty, and children’s self-regulation.",
+"publication_year": 2014,
+"cited_by_count": 137,
+"doi": "https://doi.org/10.1037/a0036984",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Amanda Leigh Roy"
+}
+},
+{
+"author": {
+"display_name": "Dana Charles McCoy"
+}
+},
+{
+"author": {
+"display_name": "C. Cybele Raver"
+}
+}
+],
+"abstract": "Prior research has found that higher residential mobility is associated with increased risk for children's academic and behavioral difficulty. In contrast, evaluations of experimental housing mobility interventions have shown moving from high poverty to low poverty neighborhoods to be beneficial for children's outcomes. This study merges these disparate bodies of work by considering how poverty levels in origin and destination neighborhoods moderate the influence of residential mobility on 5th graders' self-regulation. Using inverse probability weighting with propensity scores to minimize observable selection bias, this work found that experiencing a move during early or middle childhood was related to negative child outcomes (as indicated by increased behavioral and cognitive dysregulation measured via direct assessment and teacher-report) in 5th grade. However, these relationships were moderated by neighborhood poverty; moves out of low poverty and moves into high poverty neighborhoods were detrimental, while moves out of high poverty and moves into low poverty neighborhoods were beneficial.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/a0036984",
+"source": {
+"display_name": "Developmental Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2112578451",
+"title": "Neighboring and Community Mobilization in High-Poverty Inner-City Neighborhoods",
+"publication_year": 2002,
+"cited_by_count": 81,
+"doi": "https://doi.org/10.1177/107808702401097790",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John M. Bolland"
+}
+},
+{
+"author": {
+"display_name": "Debra Moehle McCallum"
+}
+}
+],
+"abstract": "This research considers how empowerment, sense of community, and neighboring behavior affect the likelihood that residents living in high-poverty neighborhoods engage in discussion about community issues (i.e., teen pregnancy, STDs, and violence) that directly affect their lives and the lives of their neighbors. The present study is conducted in homogeneous, very high-poverty (i.e., public housing) neighborhoods located in a moderate-size city. Data generated by telephone interviews with 257 public housing residents show that sense of community and neighboring behaviors, but not empowerment, are predictors of discussion about these issues, with neighboring behaviors being the most important. Neighboring behaviors also predicted working with others to solve neighborhood problems and contacting elected officials about neighborhood issues. Based on these findings, the viability of different organizing strategies that might be applied to high-poverty, inner-city neighborhoods is explored.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/107808702401097790",
+"source": {
+"display_name": "Urban Affairs Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2898070331",
+"title": "Contributions of Neighborhood Parks to Physical Activity in High-Poverty Urban Neighborhoods",
+"publication_year": 2018,
+"cited_by_count": 29,
+"doi": "https://doi.org/10.1007/s11524-018-0320-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sujeong Park"
+}
+},
+{
+"author": {
+"display_name": "Bing Han"
+}
+},
+{
+"author": {
+"display_name": "Deborah A. Cohen"
+}
+},
+{
+"author": {
+"display_name": "Kathryn Pitkin Derose"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s11524-018-0320-0",
+"source": {
+"display_name": "Journal of Urban Health"
+}
+}
+},
+{
+"id": "https://openalex.org/W2063720259",
+"title": "Neighborhoods and disability in later life",
+"publication_year": 2008,
+"cited_by_count": 193,
+"doi": "https://doi.org/10.1016/j.socscimed.2008.01.013",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Vicki A. Freedman"
+}
+},
+{
+"author": {
+"display_name": "Irina B. Grafova"
+}
+},
+{
+"author": {
+"display_name": "Robert F. Schoeni"
+}
+},
+{
+"author": {
+"display_name": "Jeannette Rogowski"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.socscimed.2008.01.013",
+"source": {
+"display_name": "Social Science & Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W4233519822",
+"title": "A Roadmap to Reducing Child Poverty",
+"publication_year": 2019,
+"cited_by_count": 333,
+"doi": "https://doi.org/10.17226/25246",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Board on Children, Youth, and Families"
+}
+},
+{
+"author": {
+"display_name": "Engineering National Academies of Sciences"
+}
+}
+],
+"abstract": "The strengths and abilities children develop from infancy through adolescence are crucial for their physical, emotional, and cognitive growth, which in turn help them to achieve success in school and to become responsible, economically self-sufficient, and healthy adults. Capable, responsible, and healthy adults are clearly the foundation of a well-functioning and prosperous society, yet America's future is not as secure as it could be because millions of American children live in families with incomes below the poverty line. A wealth of evidence suggests that a lack of adequate economic resources for families with children compromises these children's ability to grow and achieve adult success, hurting them and the broader society. A Roadmap to Reducing Child Poverty reviews the research on linkages between child poverty and child well-being, and analyzes the poverty-reducing effects of major assistance programs directed at children and families. This report also provides policy and program recommendations for reducing the number of children living in poverty in the United States by half within 10 years.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.17226/25246",
+"source": {
+"display_name": "National Academies Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2024336202",
+"title": "Growing up under the gun: Children and adolescents coping with violent neighborhoods",
+"publication_year": 1996,
+"cited_by_count": 103,
+"doi": "https://doi.org/10.1007/bf02411740",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David F. Duncan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/bf02411740",
+"source": {
+"display_name": "The Journal of Primary Prevention"
+}
+}
+},
+{
+"id": "https://openalex.org/W2035474094",
+"title": "BEYOND THE STREET CORNER: THE HIDDEN DIVERSITY OF HIGH-POVERTY NEIGHBORHOODS",
+"publication_year": 1996,
+"cited_by_count": 54,
+"doi": "https://doi.org/10.2747/0272-3638.17.7.579",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul A. Jargowsky"
+}
+}
+],
+"abstract": "The widely reported social pathologies of urban ghettos, barrios, and other slum areas have played a prominent role in the backlash against Aid to Families with Dependent Children and other social programs. The policy debate, however, has been fueled by a series of stereotypes about the characteristics of the residents of such neighborhoods. This article complements existing ethnographic research on high-poverty neighborhoods by examining social and economic data from the 1990 Census on all neighborhoods in U.S. metropolitan areas. High-poverty areas are found to contain a surprising amount of social and economic diversity. Although some residents clearly engage in “underclass” lifestyles, many of their neighbors are not public-assistance recipients and do participate in the labor market, albeit in lower-skill occupations and for fewer hours and lower wages. Other similarities and differences between high-poverty areas and other neighborhoods are explored, leading to a richer understanding of the nature of concentrated urban poverty.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2747/0272-3638.17.7.579",
+"source": {
+"display_name": "Urban Geography"
+}
+}
+},
+{
+"id": "https://openalex.org/W2592963872",
+"title": "Urban residence, neighborhood poverty, race/ethnicity, and asthma morbidity among children on Medicaid",
+"publication_year": 2017,
+"cited_by_count": 189,
+"doi": "https://doi.org/10.1016/j.jaci.2017.01.036",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Corinne Allison Keet"
+}
+},
+{
+"author": {
+"display_name": "Elizabeth Cotton Matsui"
+}
+},
+{
+"author": {
+"display_name": "Meredith C. McCormack"
+}
+},
+{
+"author": {
+"display_name": "Roger D. Peng"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jaci.2017.01.036",
+"source": {
+"display_name": "Journal of Allergy and Clinical Immunology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2102064762",
+"title": "Latino Neighborhoods and Latino Neighborhood Poverty",
+"publication_year": 1997,
+"cited_by_count": 33,
+"doi": "https://doi.org/10.1111/j.1467-9906.1997.tb00506.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "María E. Enchautegui"
+}
+}
+],
+"abstract": ":n this article, I use 1980 and 1990 US census tracts that were 50% or more Latino to present a socioeconomic portrait of Latino neighborhoods and to investigate the determinants of poverty and the factors behind the poverty increase of Latinos in these neighborhoods. Results show that Latinos in Latino tracts rank worse than US Latinos on virtually all socioeconomic measures. Recent immigrants raise Latino neighborhood poverty, while long-term immigrants reduce it. The 1979 to 1989 increase in poverty in Latino neighborhoods can be explained better by changes in the payoffs of the characteristics that affect poverty than by changes in the value of these characteristics. Changes in the industrial composition of employment had a relatively large poverty-increasing effect.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1467-9906.1997.tb00506.x",
+"source": {
+"display_name": "Journal of Urban Affairs"
+}
+}
+},
+{
+"id": "https://openalex.org/W2162717533",
+"title": "Is Globalization Reducing Poverty and Inequality?",
+"publication_year": 2004,
+"cited_by_count": 879,
+"doi": "https://doi.org/10.1016/j.worlddev.2003.10.007",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert Hunter Wade"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.worlddev.2003.10.007",
+"source": {
+"display_name": "World Development"
+}
+}
+},
+{
+"id": "https://openalex.org/W2162952199",
+"title": "Growing inequality and poverty in China",
+"publication_year": 2003,
+"cited_by_count": 128,
+"doi": "https://doi.org/10.1016/j.chieco.2003.09.002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shujie Yao"
+}
+},
+{
+"author": {
+"display_name": "Zongyi Zhang"
+}
+},
+{
+"author": {
+"display_name": "Lucia C. Hanmer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.chieco.2003.09.002",
+"source": {
+"display_name": "China Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2553344270",
+"title": "Concentration of Children in Poverty in Milwaukee County Neighborhoods",
+"publication_year": 1995,
+"cited_by_count": 1,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Pawasarat"
+}
+}
+],
+"abstract": "The Employment and Training Institute was asked to provide a detailed demographic analysis of the population on public assistance and the working poor not receiving public assistance in Milwaukee County. Computerized records of families and individuals receiving Aid to Families with Dependent Children (AFDC), food stamps and medical assistance in 1990, 1993 and 1994 were used to construct a picture of Milwaukee County children on public assistance. The Milwaukee County \"working poor\" population, including families both on and off public assistance, was examined using 1993 income tax data especially generated by the Wisconsin Department of Revenue, detailing the earnings of single parents and married couples. These data were compared to 1990 U.S. census data for Milwaukee County, while recognizing that the significant census undercount in central city Milwaukee may exaggerate the level of AFDC concentration in some neighborhoods. According to 1993 Wisconsin Department of Revenue income tax returns, working poor families, that is, families with adjusted gross income below the poverty level, are located throughout Milwaukee County. However, in two central city Milwaukee zipcode areas (53205 and 53233) over half of all working families had income below the poverty level. In four additional zipcode areas (53204, 53206, 53208 and 53212) over 40 percent of working families had income below poverty.",
+"primary_location": {
+"landing_page_url": "https://dc.uwm.edu/eti_pubs/149",
+"source": {
+"display_name": "UWM Digital Commons (University of Wisconsin–Milwaukee)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2783550772",
+"title": "Neighborhood Interventions to Reduce Violence",
+"publication_year": 2018,
+"cited_by_count": 234,
+"doi": "https://doi.org/10.1146/annurev-publhealth-040617-014600",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michelle C. Kondo"
+}
+},
+{
+"author": {
+"display_name": "Elena Andreyeva"
+}
+},
+{
+"author": {
+"display_name": "Eugenia C. South"
+}
+},
+{
+"author": {
+"display_name": "John M. MacDonald"
+}
+},
+{
+"author": {
+"display_name": "Charles C. Branas"
+}
+}
+],
+"abstract": "Violence is a widespread problem that affects the physical, mental, and social health of individuals and communities. Violence comes with an immense economic cost to its victims and society at large. Although violence interventions have traditionally targeted individuals, changes to the built environment in places where violence occurs show promise as practical, sustainable, and high-impact preventive measures. This review examines studies that use quasi-experimental or experimental designs to compare violence outcomes for treatment and control groups before and after a change is implemented in the built environment. The most consistent evidence exists in the realm of housing and blight remediation of buildings and land. Some evidence suggests that reducing alcohol availability, improving street connectivity, and providing green housing environments can reduce violent crimes. Finally, studies suggest that neither transit changes nor school openings affect community violence.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1146/annurev-publhealth-040617-014600",
+"source": {
+"display_name": "Annual Review of Public Health"
+}
+}
+},
+{
+"id": "https://openalex.org/W1978465356",
+"title": "The protective effects of neighborhood collective efficacy on British children growing up in deprivation: A developmental analysis.",
+"publication_year": 2009,
+"cited_by_count": 306,
+"doi": "https://doi.org/10.1037/a0016162",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Candice L. Odgers"
+}
+},
+{
+"author": {
+"display_name": "Terrie E. Moffitt"
+}
+},
+{
+"author": {
+"display_name": "Laura Tach"
+}
+},
+{
+"author": {
+"display_name": "Robert J. Sampson"
+}
+},
+{
+"author": {
+"display_name": "Alan Taylor"
+}
+},
+{
+"author": {
+"display_name": "Charlotte Matthews"
+}
+},
+{
+"author": {
+"display_name": "Avshalom Caspi"
+}
+}
+],
+"abstract": "This article reports on the influence of neighborhood-level deprivation and collective efficacy on children's antisocial behavior between the ages of 5 and 10 years. Latent growth curve modeling was applied to characterize the developmental course of antisocial behavior among children in the E-Risk Longitudinal Twin Study, an epidemiological cohort of 2,232 children. Children in deprived versus affluent neighborhoods had higher levels of antisocial behavior at school entry (24.1 vs. 20.5, p < .001) and a slower rate of decline from involvement in antisocial behavior between the ages of 5 and 10 (-0.54 vs. -0.78, p < .01). Neighborhood collective efficacy was negatively associated with levels of antisocial behavior at school entry (r = -.10, p < .01) but only in deprived neighborhoods; this relationship held after controlling for neighborhood problems and family-level factors. Collective efficacy did not predict the rate of change in antisocial behavior between the ages of 5 and 10. Findings suggest that neighborhood collective efficacy may have a protective effect on children living in deprived contexts.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/a0016162",
+"source": {
+"display_name": "Developmental Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2065578087",
+"title": "Neighborhoods and Obesity in Later Life",
+"publication_year": 2008,
+"cited_by_count": 143,
+"doi": "https://doi.org/10.2105/ajph.2007.127712",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Irina B. Grafova"
+}
+},
+{
+"author": {
+"display_name": "Vicki A. Freedman"
+}
+},
+{
+"author": {
+"display_name": "Rizie Kumar"
+}
+},
+{
+"author": {
+"display_name": "Jeannette Rogowski"
+}
+}
+],
+"abstract": "OBJECTIVES: We examined the influence of neighborhood environment on the weight status of adults 55 years and older. METHODS: We conducted a 2-level logistic regression analysis of data from the 2002 wave of the Health and Retirement Study. We included 8 neighborhood scales: economic advantage, economic disadvantage, air pollution, crime and segregation, street connectivity, density, immigrant concentration, and residential stability. RESULTS: When we controlled for individual- and family-level confounders, living in a neighborhood with a high level of economic advantage was associated with a lower likelihood of being obese for both men (odds ratio [OR] = 0.86; 95% confidence interval [CI] = 0.80, 0.94) and women (OR = 0.83; 95% CI = 0.77, 0.89). Men living in areas with a high concentration of immigrants and women living in areas of high residential stability were more likely to be obese. Women living in areas of high street connectivity were less likely to be overweight or obese. CONCLUSIONS: The mechanisms by which neighborhood environment and weight status are linked in later life differ by gender, with economic and social environment aspects being important for men and built environment aspects being salient for women.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2105/ajph.2007.127712",
+"source": {
+"display_name": "American Journal of Public Health"
+}
+}
+},
+{
+"id": "https://openalex.org/W2149940202",
+"title": "Children grow and horses race: is the adiposity rebound a critical period for later obesity?",
+"publication_year": 2004,
+"cited_by_count": 299,
+"doi": "https://doi.org/10.1186/1471-2431-4-6",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tim James Cole"
+}
+}
+],
+"abstract": "BACKGROUND: The adiposity rebound is the second rise in body mass index that occurs between 3 and 7 years. An early age at adiposity rebound is known to be a risk factor for later obesity. The aim here is to clarify the connection between the age at rebound and the corresponding pattern of body mass index change, in centile terms, so as to better understand its ability to predict later fatness. DISCUSSION: Longitudinal changes in body mass index during adiposity rebound, measured both in original (kg/m2) and standard deviation (SD) score units, are studied in five hypothetical subjects. Two aspects of the body mass index curve, the body mass index centile and the rate of body mass index centile crossing, determine a child's age at rebound. A high centile and upward centile crossing are both associated separately with an early rebound, while a low centile and/or downward centile crossing correspond to a late rebound. Early adiposity rebound is a risk factor for later fatness because it identifies children whose body mass index centile is high and/or crossing upwards. Such children are likely to have a raised body mass index later in childhood and adulthood. This is an example of Peto's \"horse racing effect\". The association of centile crossing with later obesity is statistical not physiological, and it applies at all ages not just at rebound, so adiposity rebound cannot be considered a critical period for future obesity. Body mass index centile crossing is a more direct indicator of the underlying drive to fatness. SUMMARY: An early age at adiposity rebound predicts later fatness because it identifies children whose body mass index centile is high and/or crossing upwards. Such children are likely to have a raised body mass index later. Body mass index centile crossing is more direct than the timing of adiposity rebound for predicting later fatness.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1186/1471-2431-4-6",
+"source": {
+"display_name": "BMC Pediatrics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2620434614",
+"title": "Neighborhood Poverty, Volume 1: Context and Consequences for Children",
+"publication_year": 2000,
+"cited_by_count": 17,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeanne Brooks-Gunn"
+}
+},
+{
+"author": {
+"display_name": "Greg J. Duncan"
+}
+},
+{
+"author": {
+"display_name": "J. Lawrence Aber"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://muse.jhu.edu/chapter/1564574",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2331593814",
+"title": "Neighborhood-Level Interventions to Improve Childhood Opportunity and Lift Children Out of Poverty",
+"publication_year": 2016,
+"cited_by_count": 89,
+"doi": "https://doi.org/10.1016/j.acap.2016.01.013",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Megan T. Sandel"
+}
+},
+{
+"author": {
+"display_name": "Elena Faugno"
+}
+},
+{
+"author": {
+"display_name": "Angela Mingo"
+}
+},
+{
+"author": {
+"display_name": "Jessie A. Cannon"
+}
+},
+{
+"author": {
+"display_name": "Kymberly L. Byrd"
+}
+},
+{
+"author": {
+"display_name": "Dolores Acevedo‐García"
+}
+},
+{
+"author": {
+"display_name": "Sheena Collier"
+}
+},
+{
+"author": {
+"display_name": "Elizabeth S. McClure"
+}
+},
+{
+"author": {
+"display_name": "Renée Boynton‐Jarrett"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.acap.2016.01.013",
+"source": {
+"display_name": "Academic Pediatrics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2089944980",
+"title": "Updated Estimates of Earnings Benefits from Reduced Exposure of Children to Environmental Lead",
+"publication_year": 1995,
+"cited_by_count": 194,
+"doi": "https://doi.org/10.1006/enrs.1995.1038",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David S. Salkever"
+}
+}
+],
+"abstract": "The recent and important study by Schwartz found that almost three-fourths of the benefits of reduced lead exposure in children are in the form of earnings gains (earnings losses avoided). New data on recent trends in returns to education and cognitive skills in the labor market suggest a need to revise this estimate upward. Based on an analysis of data from the National Longitudinal Survey of Youth, the present study estimates that an upward revision of at least 50% (or $2.5 billion per annual birth cohort) is indicated. The study also finds evidence that percentage earnings gains are considerably larger for females than for males.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1006/enrs.1995.1038",
+"source": {
+"display_name": "Environmental Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2154455025",
+"title": "Children and Youth in Neighborhood Contexts",
+"publication_year": 2003,
+"cited_by_count": 250,
+"doi": "https://doi.org/10.1111/1467-8721.01216",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tama Leventhal"
+}
+},
+{
+"author": {
+"display_name": "Jeanne Brooks-Gunn"
+}
+}
+],
+"abstract": "Neighborhoods are increasingly studied as a context where children and youth develop; however, the extent of neighborhoods' impact remains debatable because it is difficult to disentangle this impact from that of the family context, in part because families have some choice as to where they live. Evidence from randomized experiments, studies using advanced statistical models, and longitudinal studies that control for family characteristics indicates that neighborhoods do matter. In nonexperimental studies, small to moderate associations were found, suggesting that children and adolescents living in high-income neighborhoods had higher cognitive ability and school achievement than those living in middle-income neighborhoods, and children and adolescents living in low-income neighborhoods had more mental and physical health problems than those living in middle-income neighborhoods. The home environment has been shown to be partly responsible for the link between neighborhood and children's development. For adolescents, neighborhood effects are partially accounted for by community social control. Experimental studies in which families were randomly assigned to move to low-poverty neighborhoods from housing projects found larger neighborhood effects than nonexperi-mental research, particularly for boys' outcomes. Additional issues reviewed are relevant neighborhood characteristics, theoretical models explaining the pathways underlying neighborhood effects, methods for research assessing neighborhood processes, and policy implications.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/1467-8721.01216",
+"source": {
+"display_name": "Current Directions in Psychological Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3092241448",
+"title": "Which Children Grow up in Poverty?",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1007/978-3-030-58509-9_18",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bart Capéau"
+}
+},
+{
+"author": {
+"display_name": "Laurens Cherchye"
+}
+},
+{
+"author": {
+"display_name": "Koen Decancq"
+}
+},
+{
+"author": {
+"display_name": "André Decoster"
+}
+},
+{
+"author": {
+"display_name": "Bram De Rock"
+}
+},
+{
+"author": {
+"display_name": "François Maniquet"
+}
+},
+{
+"author": {
+"display_name": "Annemie Nys"
+}
+},
+{
+"author": {
+"display_name": "Guillaume Périlleux"
+}
+},
+{
+"author": {
+"display_name": "Eve Ramaekers"
+}
+},
+{
+"author": {
+"display_name": "Zoé Rongé"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-030-58509-9_18",
+"source": {
+"display_name": "Economic studies in inequality, social exclusion and well-being"
+}
+}
+},
+{
+"id": "https://openalex.org/W1918356745",
+"title": "Poverty and Children's Adjustment",
+"publication_year": 1999,
+"cited_by_count": 465,
+"doi": "https://doi.org/10.4135/9781452233758",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Suniya S. Luthar"
+}
+}
+],
+"abstract": "Introduction Child Attributes Poverty and the Family Demographic and Structural Features Poverty and the Family Psychological Processes Exosystemic Influences Future Directions",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4135/9781452233758",
+"source": {
+"display_name": "Sage eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2298557083",
+"title": "Školski uspjeh djece i mladih koji odrastaju u siromaštvu i materijalno nepovoljnim uvjetima",
+"publication_year": 2016,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.31192/np.14.1.5",
+"type": "article",
+"language": "hr",
+"authorships": [
+{
+"author": {
+"display_name": "Vesna Bilić"
+}
+}
+],
+"abstract": "Budući da je siromaštvom pogođen sve veći broj djece i mladih nužno je ukazivati i na njegove moguće doprinose njihovim školskim i životnim ishodima. Stoga se u ovom radu, na temelju literature, analiziraju čimbenici rizika i procesi koji objašnjavaju kako odrastanje u siromaštvu i materijalnoj oskudici izravno i neizravno utječe na školski uspjeh i obrazovne ishode djece. Ukazuje se na štetne učinke u ranom razdoblju života djece, a koje je presudno za formiranje vještina i sposobnosti važnih za školsko postignuće. Višestruki nedostaci s kojim započinju školovanje ugrožavaju njihovo napredovanje i postizanje uspjeha na svim razinama obrazovanja (ranom, školskom i visokoškolskom). A kombinacija siromaštva i slabijeg školskog uspjeha, često je razlog za napuštanje škole ili završavanje nižeg stupanja obrazovanja, a povezuju se i sa slabijim šansama za zaposlenje i s težim izlaskom iz kruga siromaštva. Zaključno se iznose prijedlozi za razvoj strategija, ranih i kasnih intervencija te osiguravanje višestruke podrške obitelji i pomoći djeci u realizaciji njihovih potencijala, te postizanju školskih i životnih uspjeha.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.31192/np.14.1.5",
+"source": {
+"display_name": "Nova prisutnost"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2158626808",
+"title": "\"Bodies Count,\" and Body Counts: Social Epidemiology and Embodying Inequality",
+"publication_year": 2004,
+"cited_by_count": 330,
+"doi": "https://doi.org/10.1093/epirev/mxh009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nancy Krieger"
+}
+},
+{
+"author": {
+"display_name": "George Davey Smith"
+}
+}
+],
+"abstract": "Bodies count. In epidemiology, this statement would appear to be a core proposition, for it is by counting people—in varying states of health, disease, and disability, the alive and the dead—that we derive our estimates of population rates and risks of morbidity and mortality. But bodies count for more than this, for, in their manifest form—in height, weight, physique, and overall appearance (including posture and disfigurement)—they provide vivid evidence of how we literally embody the world in which we live, thereby producing population patterns of health, disease, disability, and death (1–5). Readily identifiable to the naked eye, these aspects of our being not only are predictive of future health outcomes but also tell of our conjoined social and biologic origins and trajectories. In this paper, we argue that the field of social epidemiology has much to gain by considering the construct and reality of “embodiment,” and hence the causes and consequences of bodily constitution (1–5). At issue is how social influences become literally embodied into physio-anatomic characteristics that influence health and become expressed in societal disparities in health. In our view, a concern with differences in macroscopic physiology—or what Laurell has tellingly termed “class physiognomies” (6, p. 1184)—usefully turns attention toward topics often overlooked by much contemporary social epidemiology in the United States and Europe, with its focus on neuroendocrine and behavioral responses to psychosocial stressors, posited both to be directly pathogenic and to increase susceptibility to other exogenous exposures (7–12). While research mending the “mind/body” rift long characterizing biomedicine is important, it is equally critical to recognize that, in addition to being mindful, bodies also are literally corporeal. Asking the question as to whether bodily being can itself affect health in no way discounts that 1) people’s behavioral, emotional, and cognitive responses to adverse (and beneficial) circumstances may influence somatic health (in ways that vary according to disease outcome); 2) psychosocial adversity impairs the quality of people’s lives, whether or not it harms somatic health; and 3) psychosocial stressors are socially patterned (with some groups being subject to unique stressors, e.g., racial discrimination) (5, 10, 12, 13). Rather, by emphasizing the literal nature of embodiment and refocusing on key aspects of what bodies do, we can potentially generate new insight into the ways societal conditions shape expression of biologic traits, population distributions of disease, and social inequalities in health. Importantly, a concern with bodily characteristics is not new to epidemiology but rather dates back to the field’s modern origins in the early 19th century (14–16). In the 1820s, for example, Louis René Villermé (1782–1863) conducted pathbreaking research demonstrating that wealth was inversely associated with both risk of mortality in Parisian neighborhoods and short stature, illness, and deformities among young military conscripts (table 1) (14, 17, 18). He further observed that “qu’en generale, ches lez personnes d’une petit stature ... les membres inferieurs sont plus courts que chez les personnes d’une grande taille” (“in general, among persons of small stature ... the lower limbs are much shorter than those of persons of great height”) (17, p. 351). The implication, explicitly recognized by Villermé, was that body size, body proportions, and longevity, far from being fixed, bore the imprint of economic conditions and could be affected by government policies (14, 17, 18). Recognition of links between bodily constitution and the body politic likewise gained attention in England in the 1830s and 1840s, during the throes of the Industrial Revolution (15, 16, 19, 20). In one of the era’s classic texts, The Condition of the Working Class in England in 1844 (21), Friedrich Engels (1820–1895) vividly described the bodily impact of the workers’ abysmal working conditions, food, housing, and inadequate medical care, arguing: All of these adverse factors combine to undermine the health of the workers. Very few strong, well-built, healthy people are to be found among them … They are for the most part, weak, thin and pale. … Their weakened bodies are in no condition to withstand illness and whenever infection is abroad they fall victims to it. Consequently they age prematurely and die young. This is proved by the available statistics of death rates (21, pp. 118–119). Concerned with the lifelong consequences of inequity, he concisely stated, “Common observation shows how the sufferings of childhood are indelibly stamped on the adults” (21, p. 115). He likewise recounted how the factory hands he met in Manchester were worn out at age 40 and looked 10 years older, while the prosperous classes preserved their appearance well—if they could restrain their desire to drink excessively. Anticipating the conclusions of the late 20th century Nobel-prize-winning economist Robert Fogel (22) but speaking from a different perspective, Engels argued that the capitalists were in fact acting against their interests in allowing the working class to become so enfeebled, since it lessened their productivity. Despite this early concern with the impact of social disadvantage on bodies, the topic did not become a mainstay of the developing field of epidemiology. Contributing to its marginalization was the rise of germ theory in the 1860s, leading to a focus on specific pathogens rather than broader social reform (15, 19, 23). Also germane was the rise of Social Darwinism, whose influential adherents held that innate inferiority, not social injustice, was the underlying cause of ill health, bodily enfeeblement, and poverty, whether in Europe, the United States, or colonies abroad (15, 24, 25). With the onset of the economic depression of the 1930s, however, researchers again began investigating links between economic deprivation, bodily characteristics, and health. This was the theme, for example, of the pivotal 1933 US report “Health and Environment,” prepared by Edgar Sydenstricker (1881–1936) for the President’s Research Committee on Social Trends (26). Likewise, a representative British textbook of public health in 1939 matter-of-factly presented a data-based narrative of how social conditions are literally written into, and onto, the bodies of the poor and those in unfavorable occupations (27). Work on “social physiology” (28) was central to the establishment of social medicine as a discipline in the 1940s (1, 20, 29), including the founding, in 1948, of the landmark Social Medicine Research Unit under the directorship of Professor Jerry Morris (b. 1910) (30). Rising economic prosperity after World War II, plus the Cold War, reduced interest, but in the aftermath of the social movements of the 1960s, the field again experienced growth (1, 16, 29)—especially after the publication in 1980 of the Black Report (31), to which Morris was a major contributor. Since then, social epidemiology has come into its own (1, 12), reintroducing social concerns into a research milieu permeated by assumptions of biomedical individualism (1, 32–34), including a tendency to study decontextualized biology and bodies and to reduce problems of population health to a matter of individual lifestyles plus faulty genes. It was in this context that, in 1994, “embodiment” was proposed as a fundamental construct critical to the theoretical and substantive development of social epidemiology (3). To work with the construct of “embodiment,” we need first to consider several key defining and inseparable aspects of our lives as simultaneously social beings and biologic organisms. These aspects, on which we elaborate in table 2, draw on well-developed notions of the individual body, the social body, and the body politic (1, 35–44) and include the following: 1) for biologic organisms: reproduce, develop, grow, interact, exist in time and space, and evolve; 2) for social beings: societal context, social position, social production, social consumption, and social reproduction. All of these biologic and social aspects necessarily are integral to human existence and thus are inherent characteristics of each and every person. Fresh thinking about bodies and embodiment in the biologic and social sciences enriches this picture. New developments in research connecting evolutionary and developmental biology have brought attention to the profound importance of hierarchically embedded, multilevel, and historically contingent biologic processes in both individual development and speciation (37–39). From this vantage point, biologic beings and species are constituted through their engaged interaction with biotic and abiotic environments they in part construct and embody, in the context of dynamic ecologic systems. This work stands in contrast to persistent ultrareductionist accounts of the proverbial “selfish gene” (45) allegedly dictating, via a “master code,” a set of processes geared solely toward propagating gene replication. Shifting concern to determinants of gene expression, not simply gene frequency, this new perspective likewise calls into question the popular notion of “gene-environment interaction,” since “genes” do not interact with environments—only organisms do, with consequences for gene regulation and expression (37–41, 46). Similarly, within the social sciences, recent scholarship has drawn attention to social, cultural, economic, and political aspects of embodiment (35, 36, 42, 43). Focused on the particularly human societal issues of power, property, and politics, it explores the body as both a “cultural artifact” and a political entity. At issue are the myriad ways in which social beliefs and values, as expressed through legal codes, religious and civic institutions, marketing, and so forth, affect how people inhabit their bodies in their everyday lives. Topics especially relevant to health include consumption of food, sexual practices and identities, use of psychoactive substances, use and experience of violence, and the impacts of not only economic deprivation and social oppression but also affluence and privilege. Challenging essentialist and individualistic accounts of human behavior, including biologically determinist analyses proffered by sociobiologists and evolutionary psychologists (47–49), this new scholarship emphasizes how actualization and suppression of people’s agency, that is, their ability to act within their bodies, intimately depends on socially structured opportunities for, and threats to, their well-being. The notion of “embodiment” accordingly embraces biologic processes while avoiding the trap of equating “biologic” with “innate,” and simultaneously embraces social processes without assuming the soma is governed solely by the psyche. In the case of social inequalities in health, it likewise presumes that observed differences reflect biologic expressions of social inequality. Sapolsky’s cautionary tale bears repeating: Study adrenal glands only among the cadavers of the poor, long since hypertrophied due to excess stimulation of in the early 20th be with adrenal between the social and the biologic not To the importance of embodiment for social epidemiology, we in to the key biologic aspects of organisms described these core characteristics of biologic organisms to macroscopic aspects of bodies and health. In each we of of embodiment and health consequences of these embodied Bodies embodiment with it not be that is one macroscopic that has long associated with conditions (15, among of growth which in are small for age and for mortality risk is during the to the first among risk of mortality of whether or not the is the for or age as embodied expression of social socially patterned exposures and to the to factors as violence, racial economic adversity in and inadequate medical and of can in persistent inadequate can and for of for persons include overall mortality risk in especially via with risk of disease from some causes of particularly from some shows a with weight, the of between embodied social experience and disease outcomes since is on the social and health of are potentially influences on health in late that the disease risk of may reflect the social conditions during the early of their this, research shows that and growth during and childhood influences the (and hence future of their Bodies at a macroscopic of biologic is both historically contingent and socially that it processes of from and the United States that since the the age at has from about age years to about age years within age at was associated with deprivation, while age at was associated with affluence evidence that in which is often associated with in is associated with age at in by is associated with onset of embodiment relevant to the social of age at include and childhood infection from and inadequate and with of early childhood growth The of and infection with is to be due to growth and development and also to as to whether early is to early or whether their both from underlying that age at is in subject to by gain in and childhood To exist on whether to could also to the social, including of age at of has social as as biologic for both and health. it has often as a for with and whether as a of or as a of the lower for age at first age at can also be predictive of disease risk in risk of Bodies was body has long to be of social conditions 17, The to body proportions, with adversity being associated with shorter and a lower as by Villermé stature, a macroscopic is by both and with the being by the between and the of In the of and are equally with the of their a influence of in with a of among the that the of growth is it was that the lower of the as with was however, and to the United States, and people in have come to to those of their stature and bodily the embodiment of and disease in and childhood with risk of being by social factors as size, and aspects of In psychosocial deprivation can growth whether this through or through influences is not has both biologic and social that exist between and mortality from disease, and In the case of disease and appear to on interaction between early growth and risk as or and thus between and mortality from these conditions are not observed also provide evidence of between and other of especially several (including and through growth the between and economic also that being socially the of social Bodies and in time and that people a of cultural, and social risks with Bodies within them or on them other that can influence their health trajectories. This is most with persistent that, may or during and is a case in point, embodiment of by inadequate and during early The infection is or with and being more of than or from healthy persons the in a of a with and other infection to be but and in it the risk of and morbidity and mortality. from with them not only the but also risk of The age of of may influence disease with early infection being to and infection to Bodies These can be or and among the is early childhood and sexual The World estimates that of and of have experienced childhood sexual Despite the and nature of these problems research on the and health consequences of early childhood new research is due to legal and the embodiment of are to be more than to be for childhood sexual are more to be to and are most to be the of sexual and of pp. evidence that against may be more in and pp. among the more may be out of public evidence the that to are more to at a however, the of as do not and have no of outcomes have to and the harms of early childhood In addition to directly by the and adverse can to out the harms include health and risk of adverse use of psychoactive of (and risk of human infection and other and somatic health, including health early onset of evidence also as in reduced and risk of in have aspects of bodies that of social experience and that in influence health and social in a is that processes of embodiment be in a in population distributions of health outcomes to bodily and embodiment of social is that in and distributions of and death (15, are more to be by embodied consequences of in societal and bodily constitution than by in psychosocial stressors can be that these have likewise To the of considering “embodiment” for in population health, consider the macroscopic of in to a of health observation is that overall mortality rates in from the century with being in from as they this in with of risk that in can for a of the in overall mortality is by patterns of between and mortality inversely associated with and as has in disease are to the in a major in this conditions to disease and and in other to of the have in is some between in and population health. for other aspects of bodies that we have as weight, a is not evidence from the late 19th century through the late 20th is no evidence of major in during the people have experienced in disease were This about is not other aspects of embodied of social determinants of in myriad working with the construct of “embodiment” and research on it can new relevant for as by of height, and The notion of “embodiment” can to in other for example, are to and the construct of “embodiment” socially patterned factors are both and of example, a is not one a a in a poor working as a and for both a small and The body not these a risk of may be most by work and by the of for while risk of disease be by to from these as by weight, age at height, and body germane to risk of more sexual and not this and policies to health may be most relevant for risk of out whether and which of these factors are relevant to the health under study in to the embodied consequences of social Likewise, for socially patterned are by embodied factors to to in as weight, childhood body and racial of through socially patterned have of the between or consumption of and disease, with that these factors against disease but demonstrating no from study and a with the in being to disease risk in the study is socially and in a study of United it was that not only were health as and and as social class and being on a to but so were within this of a being associated with of embodied factors as weight, weight, height, of stature, and in childhood as can potentially in of the of or by factors acting the for is to consider those biologic aspects of our bodies that are at to constitution groups with origins and for example, is evidence of differences between the distributions of by position, and hence of of between these and disease outcomes by socially patterned behavioral or factors the existence and the of these are on bodily the ability to epidemiology is often as the of epidemiology, but it a potentially to the problems of from in the world in which we of from to that during and a of whether exposures are to a disease The between risk of a disease and a that the biologic between a proposed and a disease is not to the or that may of in which the of are provide evidence of the of The of the disease the The between and disease, which has in is by factors as and which to be to of the gene in lifelong differences in of The is associated with so of its with disease risk of the that disease the between and disease is to that by a of the of between the and and the of between and disease a and of contrast the of the in epidemiology and those through of the that the in the disease is no of by social class or but of by these In embodiment has the to social research and its ability to provide relevant to population health and social disparities in health. It can do however, only as we our embodied to be simultaneously and historically contingent social beings and biologic organisms. as the age at has among so has body the of the human the of our or a may have adverse health as the of these to the or The construct of embodiment also to consider how our bodies, each and every and and exposures structured by aspects of social and inequality. It can with thinking what what are to be and what are relevant time for in to With we the and of the study plus potentially new It thus not a as to which of or or in relevant with from societal context to our bodies and back again to population health, we are to our ability to on the of and patterns of population health and social inequalities in after a core of our recognize that the construct and reality of embodiment in research is not a The of the with of health bodily characteristics, social position, social and social context, are 12, are critical is how we our we can the with the of both the available and the we embodiment can on of these and by which aspects of embodied can and be and within what time and which biologic are not or by social we be to the future consequences of social inequalities and the of social disparities in health. of a increase in on disease mortality as from the into and and the Study Black for for for body and for for for body and the study of via and the the of between and and to of the on in for mortality among the population and for among military by a of wealth of with being only by the Villermé (17, p. pp. and In the were presented only as on in for mortality among the population and for among military by a of wealth of with being only by the Villermé (17, p. pp. and In the were presented only as defining aspects of embodied as biologic organisms and social beings defining aspects of embodied as biologic organisms and social beings of potentially factors associated with in the gene and and in of potentially factors associated with in the gene and and in",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/epirev/mxh009",
+"source": {
+"display_name": "Epidemiologic Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2334942456",
+"title": "Bangladesh: A Labor Paradox",
+"publication_year": 2013,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.1177/0740277513506386",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Edward Bearnot"
+}
+}
+],
+"abstract": "DHAKA, Bangladesh—Color floods the main roads of this mega-city’s industrial belt. Saffron scarves flutter in the hot, dusty wind, billowing against green and fuchsia salwar kameez—products of the textile mills that line these streets for miles. A sea of people shuffle along sun-baked, garbage-strewn roads wearing plastic flip-flops, the crowd thick with young faces packed 10 across and hundreds deep. Some are smiling, some are sullen, and most are women. They walk past rows of tea stalls and scrap metal hawkers, heading home to the sprawling slums that grow like the ubiquitous purple hyacinth around the factories. The crowd brings the heavy traffic to a begrudging halt. This mass of human vitality is just a fraction of Bangladesh’s garment workforce—a few of the more than 3 million women and men who knitted, dyed, washed, sewed, finished, ironed, packaged, and shipped close to $20 billion worth of clothes last year. Bangladesh is in the first stage of its industrial transition, which has taken the form of explosive growth in garment making. Bangladeshi manufacturers have a substantial competitive advantage over most other nations. The proportion of the population at or below working age is among the highest in the world, with close to 70 percent of Bangladesh’s 150 million people under the age of 35. The vast majority can, or will soon be able to, participate productively in the economy. This is referred to as the “demographic dividend,” which, when combined with a low cost of living and high population density, yields very low labor costs. This youth bulge has been the most significant driver of business to Bangladesh’s ready-made garment sector—the largest and fastest growing manufacturing industry in Bangladesh. With the demographic dividend boosting the economy, Bangladesh is now the second largest exporter of garments in the world and has watched its GDP grow by an average of 6 percent a year over the last decade. This impressive, stable growth has correlated strongly and predictably with plummeting birth and mortality rates, ballooning school enrollment, and rising per capita income. The masters of industry and the members of central government, however, have made few investments in the physical and human capital needed to sustain such a high level of growth, keeping millions of laborers working inefficiently and unsafely for 22 cents an hour. Despite the low wages, the 2.5 percent of the population who are employed in garments consider themselves quite fortunate, especially compared to the alternatives. Hasma, a quiet, thoughtful 24-year-old mother of two, comes from a small southern city on the banks of the Ganges River. Her family, which is among the more than 60 million Bangladeshis living in extreme rural poverty, rented a small plot of land where they lived and grew rice. Her family, unable to pay for her to attend school, sent her to Dhaka when she turned 14 to work as a domestic servant for a middle-class family. She was paid 800 taka, or $10 a month, to cook, clean, do laundry, and care for the family’s children. While the family housed and fed her, they quickly stopped paying her salary, and she had no way to retaliate without also becoming homeless. When her father died in 2005, Hasma moved in with her sister and brother-in-law, who introduced her to a friend who worked at a textile factory. Soon, she started running fabric from one work station to another for about $20 a month, though she was forced to give her entire salary to her brother-in-law, who often spent it gambling or drinking bootlegged rice wine. Eventually, she moved into a hostel for female garment workers, paying three-quarters of her wages for room and board but enjoying the company of other young women like her. An older woman at her factory mentored her, and Hasma learned to use a variety of sewing machines. In 2009, she leveraged her new skills into a promotion to sewing machine operator with a salary of $62.50 a month, covering food, rent, and clothing, as well as the $12 a month she spends on child care as her husband, a rickshaw driver, prefers to sleep all day and refuses to babysit. She has enough money to service the $200 in loans she took after her daughter was born and was only given half the maternity payment she’d been promised. She can also put a few dollars each month into a savings account that generates a healthy return. Garment making has provided Hasma a way out of poverty and given her financial independence as a mother and sole household income earner. But for Hasma, life is still a daily struggle. When asked what she would do with more money each month, she quickly responded that she would send her daughter to school and to a doctor for regular check-ups. But when asked if she ever regrets moving to Dhaka from the countryside, her answer is unequivocal, “There was no future for me there. I’ve forgotten about that life. Here I can earn. Here I can decide my future.” To secure stable growth in the face of falling birth rates and a diminishing demographic dividend, the Bangladeshi economy—and the garment sector in particular—must invest in a safe, stable, and technologically skilled workforce. This will require improved physical infrastructure like electricity, roads, and, as was made tragically clear in a massive factory fire in November 2012 and the building collapse in April 2013, factory facilities themselves. These changes will require reinvestment of profits from an increasingly productive workforce, a necessary step that will also increase the cost of labor incrementally over time. Further complicating the investments needed to modernize the garment sector, annual inflation in Dhaka is close to 10 percent. Water, power, and transit infrastructure are already overwhelmed. Level wages in the face of rapid inflation in the cost of living will not cover basic necessities such as housing and food. So workers will protest, preventing factories from operating smoothly. In 2012, rents were raised on housing four times in garment worker neighborhoods of Gazipur, Ashulia, and Savar. On each occasion, workers demonstrated for days, throwing rocks and burning buses, forcing factories to reduce operations or shut down entirely. If factory owners, the central government, and international stakeholders fail to invest in the garment industry, it will continue to grow and be profitable for perhaps another decade. After that, the cost of labor will be too high and efficiency too low to justify manufacturing simple, low quality goods. Without investing in workers’ skills and the basic infrastructure needed to move up the value chain, the youth bulge will age without gaining skills or generating enough income to support even the 2.2 children each woman is expected to raise. Such a reduced population growth—the fertility rate has fallen to 2.2 from 4 in the last 20 years—will result in a deflation of the youth bulge. The base of manufacturing workers will age, and this demographic will become an economic liability—an old, unskilled workforce with little savings, whose earnings will fail to keep pace with inflation. Their children, who could be part of the wealthiest generation in the history of the country, will be much less likely to join the ranks of a middle class and more likely to toil in the same industries, producing the same low-quality goods as their parents. That is, of course, provided international buyers and manufacturers of low quality garments have not already made their transition to new lower-wage countries in Africa. As a first step to invest quickly and effectively in a safer, more efficient garment sector, it’s essential that members of the various industry groups, including Bangladesh Garments Manufacturers and Exporters Association and Knitwear Manufacturers and Exporters Association, address the high rate of worker turnover. This ranges from a low of 10 percent in an average month to more than 50 percent during the two month-long religious festivals. The high probability of workers leaving is a key driver of low efficiency and leads to widespread refusals by factories to invest in the training of workers or creating a more safe, comfortable, and happy work environment. Human resource officers at most factories recruit and hire enough workers each year to fill all openings more than twice over in anticipation of and response to rapid worker movement. Of course, there are several reasons for workers’ migration from factory to factory. Rima, 17, was forced to leave her job when she got married, as her husband’s family thought it inappropriate for her to work outside the house. Rufiqul, 27, left the factory where he had worked for 10 years after a conflict with management. Three-quarters of his coworkers were fired and the rest asked to continue working on reduced wages, with no guarantee or timeline for any change. Finding an offer of 20 percent higher starting salary at a nearby factory, all soon departed. A better salary is the reason most often cited by workers and employers for changing jobs. There are some cases of workers leaving for as little as $2 more per month, resulting in a poaching war between neighboring factories. This in turn lowers efficiency by forcing managers to repeatedly hire and train new workers. Rubana Huq, managing director of the Mohammadi Group’s Ready Made Garment (RMG) facilities and member of a working group to reform the garment sector that includes members of the production, financial, and legal communities, argues that the most critical changes to increase worker tenure and reduce unrest are those that allow owners and managers to “bridge the trust deficit.” The first step is communicating regularly and transparently with employees at monthly Workers Participatory Committees, where owner and top management attendance is mandatory. By law, Worker Participatory Committees and Worker Welfare Committees exist in all factories with more than 50 employees, though they are almost never permitted to negotiate actively. The right of workers to strike is outlined in articles 37 and 38 of the Bangladeshi Constitution, but union-led, reform-oriented strikes are practically non-existent as a result of legislation that bans unionization in special “export processing” zones and in whole sectors like healthcare, and prohibits strikes when they are deemed to harm “the national interest.” To form social bridges between workers and management, worker committees should be formed in all factories and should serve as a frontline for airing grievances and formulating solutions. Workers must be empowered to participate collectively in evaluating their progress and have the opportunity to engage with management productively, and owners must build social capital with workers to increase trust and reduce migration. The expansion and development of these worker committees would help address what foreign consultants have identified as a major industry gap. When Bangladeshi garment workers are asked what more they want from their job, most immediately respond “higher salary” or “more overtime.” Few talk about “workplace safety.” Aside from higher wages, three other basic requests are most often repeated: to be treated respectfully by their supervisors, on-time salary payment, and a decent work environment. One American consultant observes that changes in supervisors’ attitudes “speaks to the lack of mutual respect between workers and management, and the damaged relationship negatively impacts skill development, productivity, firm allegiance, and the bottom line for factories.” The relationship between workers and managers must be built in lockstep with concrete investments in the physical infrastructure needed to modernize the industry and increase worker satisfaction, allowing garment manufacturing to grow sustainably into the future. In an article in Dhaka’s Financial Express, Rubana Huq outlined in detail the costs associated with addressing three of the most fundamental development concerns: constructing adequate housing for 2,000 workers ($288 per occupant), constructing and operating schools for the children of workers ($8.40 per child per month), and training workers at custom built facilities in convenient locations ($8.75 per worker per month). Huq acknowledges that these and other critical investments, like preventing the leeching of toxic runoff from penetrating the water table and relocating many of the most unsafe factories, will take time. The need for closer relations between workers and owners is echoed by labor activist Nazma Akter, who leads one of Dhaka’s largest garment workers unions and welfare foundations. “There must be a complete change in attitude by ownership [regarding] how they think about and behave towards workers,” she says, singling out a lack of education about the rights and benefits of workers under existing Bangladeshi law. “There are many protections for workers in the laws of but the workers do not what they are under the Bangladesh of factories with more than workers or of more than are by to a and a for employees, and to percent of profits to workers each year. There are also for maternity leave up to two and after and years of Some factories also have pay for productivity, and though workers often about this lack of among workers, it would be to even more benefits that But there are some alternatives. Huq has that the money by factories from left over from should be in a worker welfare and that some of the should be in a account on of the workers. by Huq and is a or monthly that over time. is that rates of workers have been in a factory for more than a when they build with and and become to daily life. By a substantial to a company can its workers a payment for skills and factory In to high rates of migration investments to worker and major are needed in the of the of to do like or basic use this to increase the and of they owners to the capital to and the of if international were to even has the development of the entire Bangladeshi garment sector into a of often cost savings by to often unsafe working the factories in the that and the factory that down were garments for international buyers like and on from other While international buyers now a factory from top Bangladeshi that the is by the to be By to allow factories to foreign buyers to their legal in of a and their from but they also unsafe and Bangladesh’s more than garment factories can be into three on their and, quality of 3 factories up some percent of all factories and are referred to by as These have than 50 employees working on with and low in facilities that workers, a variety of and in and industrial neighborhoods of They most often as from other factories than international buyers or bottom labor and with laws that working and and maternity leave allow these factories to at costs up to percent than and it is immediately how those savings can be The first step a 3 factory is with a of and the of In and garment workers of fabric or garments with laborers with of or of on their The of the sewing are and, the and lack of leave the with When the during a or for sewing a few and and a result of building and These when are on the a to a working group on Ready Made Garment and garment manufacturers of all Bangladeshi but more than percent of the These and more efficient factories have been outside Dhaka in for garment and up to workers at a time. and factories have in in of and with laws working age and The main between the two is that their international like or with like and factories only some of their They also take on substantial from factories unable to complete their on or at The between the top two of factories are often one factory with of and millions of garments a its factory, housing an and for and a of unrest during the of 2012 that this factory regularly and to nearby who asked that his not be is part owner and managing director of one of these also to be of an factory a few spends several each and after his and and on the rest of the day in a factory that has and Bangladeshi in its In several clear that the and at his day job are more than at his factory, the of the company that their factory the of the international want to do business with the they will send who these and all the want to to and to do the way they want is very factory is a with 10 and of his plot in an the main While practically its the building is clean, well and The employees than in most factories. The of the is by a to the with of packed in and about to be shipped to the The and increase and factories have of than 3 factories, and workers often still with or of maternity and the factory by group that down in November 2012 workers, was a factory an for for at the of the has and to pay to and their The first step working in is must the economic of and allow to do when can social be from who take from international buyers to their Manufacturers that would have to the and of this on a regular and be for the working in those factories. is only by the of into the of international buyers that the industry can to One by Huq of the Mohammadi that the factories in Bangladesh each take for 20 factories would and on their a of and to industry and their international When a first a relationship with an international under this new they would the they to this though on international buyers continue to on the for a garment without the of these on working and factories will continue to use the must first there is a and to addressing its not like the and by international and the have been to but their and have been by industry The first major were in the the building collapse in the form of two on worker The first of these the on and in was and by of the largest international including which is the of Bangladeshi garments at over $2 billion a year. This of percent of factories, bans those that do not with or fail to address and international to up to a year on investments in The though not that manufacturers should for investments in it also that the can be for if a in a firm from which they the also manufacturers to a of with they it not a for these or or legal to in these The major who to this first and their the for Bangladesh Worker By that percent of the factories by the be the first year and by the financial to and training up to a of million per this more than the this not international manufacturers for that take in the they and bans Despite the financial investments in and training that these will to the and factories, they are to result in a substantial change in working or labor relations as they the vast majority of factories, which do not with international are needed in the laws that the garment industry and its factories. most to in and the of in been to international and domestic In 2013, the Bangladeshi to the that several like factories from fire as to the that the member of unions with and the of for a strike to of members from the still that more than percent of a employees must to form a for it to be In the the proportion of workers needed to form a is also but is on the of employees in a factory as to an entire garment manufacturers have several small in of the city and and between factories a very high for The new also maternity leave for garment workers to four from two but this still of the by sector unions are from members who are not employees of the factory and from to help or This factory owners to unions by workers who are or and stalls the of a to and to its members by it of of these the central of worker and and more changes in the that are to workers than by addressing the of worker and can the Bangladeshi garment the help of government, international and labor to increase worker and A few basic are not a to but they are concrete that could be put in In unions should also be to The should its of work and and manufacturers and international buyers should profits to investments that will secure manufacturing in Bangladesh. If buyers and manufacturers do not their from what “the cost at any Bangladesh’s demographic dividend will have been and for millions of women to themselves out of poverty will be",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0740277513506386",
+"source": {
+"display_name": "World Policy Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W1991163460",
+"title": "Auctioning the Future of Work",
+"publication_year": 2013,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.1177/0740277513494057",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Phillip Brown"
+}
+},
+{
+"author": {
+"display_name": "Hugh Lauder"
+}
+}
+],
+"abstract": "The 2008 financial crisis wiped trillions of dollars off the value of the world’s financial markets, but it did little to halt the explosion in college education. Families from all walks of life and governments of all political persuasions embrace the idea that investing in a college education offers students a route to middle-class prosperity. Difficult economic times in much of the world only reinforce the myth that education triggers economic growth and resolves problems of inequality. Meanwhile, China’s new leadership has prioritized expanding the rising middle class. The country is committed to becoming an innovation economy by 2020, driven by an expansion of higher education. In 2009, there were about 98 million college graduates in China’s workforce. By 2020, this figure is expected to rise to an astonishing 195 million. Every year, China is graduating almost three times the record number of college students graduating in the United States. Similar trends are evident in other countries as university enrollments around the world have more than doubled over the last decade. This vast mobilization of human learning is based on an educated guess—that past trends are a good guide to the future prospects for educated labor. In emerging economies, it’s assumed that investing in what economists call human capital offers a chance to break into the global competition for jobs as companies look to reduce production costs in mature economies, along with the hope of moving up the value chain. In already affluent countries, it is seen as part of a decades—if not centuries—old process of technological upgrading captured in the idea of a knowledge economy. What matters is being able to meet the growing demand for knowledge workers and creating a thriving middle class. Unfortunately, research findings challenge such optimistic accounts of the future of work. Since the late 1990s, we’ve been investigating the changing contours of the global economy, talking to corporate managers and executives, along with national policy advisers, in several countries including the United States, Germany, China, and India. The compelling conclusion to emerge from over 250 face-to-face interviews with these leaders, public and private, is that the relationship between education, jobs, and incomes is being transformed in ways that cast doubt on the traditional rhetoric that “learning equals earning” and the crucial role education plays in creating middle-class jobs. The assumption that the past will be a guide to the future is likely to be an error. The world has fundamentally changed, and the challenges now are how we can understand it and what we can do about it. Our concern is not only explained by the rapid expansion of people qualified for jobs previously out of reach of those in emerging countries such as China, India, and Malaysia. It is explained by three further trends contributing to a global auction for jobs, which will create an unanticipated cut-price competition for brainpower that leaves many Western university graduates without the jobs or stability they’d been promised. The low-road route and the high-road route to economic development have converged. A quality-cost revolution has driven this convergence that is under-cutting the value of a college education at the same time high-skilled workers in low-cost locations succeed in meeting global quality standards. This revolution now spans the length of the value chain, including jobs in marketing, design, management, and research. It’s a trend driven by the relentless search for lower cost workers. We first became aware of the quality-cost revolution on a return visit to the engineering heartland of Baden-Württemberg in Germany. We had visited a leading automotive company back in 1999 and talked to a senior executive about changes in their global operations. When asked if they could make upscale models anywhere in the world, his response was an emphatic “No.” He explained that the quality of engineering required in the production of luxury models meant they could only be produced in Germany. When we returned several years later, we met up with the same executive and posed the same question. He gave us a quizzical look, not because we’d asked the question before, but because the answer today was obvious: “Yes.” They were already building their entire product-range not only outside Germany but in emerging economies as well. We found the same story in a host of companies. In financial services, jobs including client research along with back office tasks like data entry, payroll, or invoicing are now commonly found in emerging economies. In Bangalore, a senior Indian manager working for an American investment bank told us they were no longer “doing those menial call center type jobs. It’s global work and that’s where we think we’ve been able to add a lot more value than what was initially expected, and that will continue.” In corporate law, a major global firm headquartered in New York has moved some of the work previously given to newly qualified lawyers in London or New York with an annual salary of $100,000 or more to law graduates in the Philippines, where the same work is done for less than $15,000. As barriers to entering the competition for knowledge work melt away, it no longer makes sense to talk about a high road based on quality and a low road based on cost. Most companies need to take account of both if they are to be competitive. At the same time, companies have greater flexibility in the way they organize global value chains. Many operations we only thought could be done in the West can now be done in other parts of the world for less, and sometimes better. It has also opened the door for Chinese and Indian companies to extend their global reach by using their cost advantage to undercut Western competitors higher up the value chain. The quality-cost revolution is turning the business world inside out. At an electronics plant near New Delhi, televisions for the domestic and international markets, using the latest production technologies, were rolling off an assembly line while within its shadows in a nearby slum, two men were trying to balance industrial cable on an old bicycle en route to a construction site. Emerging economies are poised on the cusp of an unprecedented opportunity to leapfrog decades of changes in technologies and business practices. One taxi driver in Mumbai told us on the way to the airport that he’d like to shake the hand of the person who invented the mobile phone. It had transformed his world. Innumerable entrepreneurs, companies, and government officials are finding their universe transformed as well, since it’s no longer necessary to invest in expensive cabling in homes, villages, offices, towns, and cities. Instead, mobile phone masts or base stations can be installed for a fraction of the price. But at the same time, rapid economic development based on these new paradigms inevitably creates winners and losers. Today there is little economic need for all boats to rise, so long as those connected to the global economy are meeting corporate quality standards at an appropriate cost. This abrupt challenge to the Western conceit that it will do the thinking for the world is only part of the story. The global distribution of knowledge work needs to be examined alongside trends in the demands for skills and quality demanded in a range of tasks. The Internet was meant to raise the prospects for creative work. The rhetoric of the knowledge economy led to a focus on innovative products and creative industries, highlighting the demand for clever people exploiting clever ideas. Conventional wisdom describes a world of work where those with a college education are in increasing demand as knowledge becomes the key to corporate success. But at the same time, it has given company managers and executives new powers of command and control that Fredrick Winslow Taylor, who laid the foundation for scientific management and mass production over 100 years ago, could only have imagined in his wildest dreams. New technologies have increased the potential to translate knowledge work into working knowledge, leading to the standardization of an increasing proportion of technical, managerial, and professional jobs. This is our second trend that reveals how companies and the cash-strapped public sector across the United States and Europe are attempting to reduce costs and increase control through a process we call Digital Taylorism. The same processes that enabled cars, computers, and televisions to be broken down into their component parts, manufactured by companies around the world, and then configured according to customer specifications, are being applied to any job that doesn’t depend on face-to-face interaction with customers. If the 20th century brought mechanical Taylorism—mass production where the knowledge of craft workers is captured, codified, and re-engineered in the shape of the moving assembly line by management—the 21st century is the age of Digital Taylorism. This involves codifying, standardizing, and digitizing knowledge into software prescripts, platforms, and packages that can be transmitted and used by others regardless of location. We shouldn’t be surprised by this trend. If knowledge is the new source of wealth, then it’s not much use to companies if it’s locked in the heads of employees who can sell it for a higher salary to a competing firm. The benefits of global value chains are limited unless the same software and systems are aligned across global operations. This is why Suresh Gupta from Capco Consulting foresees the arrival of the financial services factory. As soon as banks or insurance companies begin to break tasks down into a series of procedures or components that can be digitized, it gives each more global sourcing options. Tomorrow’s banks would look and behave no differently than factories. This is exactly how it felt to one business relations manager at a leading British bank. His discretion over the amount of money he could lend to his clients was removed when the bank introduced new IT systems around 2005. The bank previously respected his expertise and judgment in making decisions, but loans are now authorized by a software package that automatically assesses a loan application according to standard criteria. Only in appealing the software’s judgment does the manager have a role, but even in these cases, he is often overruled. From a position of authority and respect, he now describes himself as a salesperson, armed with a series of software manuals instructing him how to sell particular kinds of products, which means that, “a junior with a ready smile could now do my job.” He is not alone.A human resources manager from Bangalore with many years of industrial experience at a major American high-tech company says, “The presence of Digital Taylorism can’t be overstated, because it is happening everywhere. All your call center jobs or your business processing that happens is typically Taylorism in a more digitalized world. There are only five or six things you have to answer, and they’re on your system, and you don’t customize anything. … This is true of all kinds of jobs today in India. … Much of the work is very much like an assembly line.” This is why some of the leading IT consultants are able to take on as many as 10,000 university graduates a year. The source codes where the software is built—not unlike the secret formula for Coke—are strictly controlled by the company, and like digital Legos, can be combined in different ways to develop new software. Or as the chief operations officer for a major telecommunication company suggests, “We need fewer fighter pilots and more drone operators.” Finally, we need to understand how companies respond to having a more highly qualified workforce. With more people attending college both at home and overseas, the rhetoric of the knowledge economy would have us believe that companies would respond by moving up-market to take advantage of this new wealth of human capital. Indeed, the promise of the knowledge economy rests on the view that it will lead companies to create more middle-class jobs offering higher wages as educated workers contribute more to corporate profits. If we think about the job market today, we quickly understand that companies confront a major problem when a large proportion of potential hires expect their earnings to match their learning. In the old days, rising wage costs were passed along to consumers. But in competitive global markets, and with a greater emphasis on shareholder value, companies are seeking ways to cut the costs of educated labor while retaining the people they need to innovate and drive their business forward. as students and their are being asked to more for a college education, the relationship between learning and is being into question by the business consultants that we need a different way of thinking about because education is not with an wealth of many companies in our talked of a for as they to and high potential or who are already people are to add much of the value to the the are and differently from the including many with a college education. when companies talk about management or knowledge management, it involves new ways of or their based on and than or This is driven by an to reduce the cost of knowledge while retaining what they as who will to to think for a At the same time, many others who have middle-class job such as the are in how they their controlled using software what to in the of what to to about the of employees have also led companies to global because they are to the and The of human resources for a major global bank is in no doubt why company the that They are not but our so are very to the so we the … In other we to the of university … not in the This the people view by leading given that higher education has a global The of and is to the of to standards depend on the and with in the world, while those to be the kinds of the same as both a of global market Most governments around the world have that education and skills will rising standards in a But increasing the of is not to be to create middle-class jobs. The global auction a through the of the opportunity based on the of “learning equals the middle a often from very the global auction will in as their of time, and money will be But including those with a college education, will to the of a middle-class with longer working and greater job In this cut-price competition of workers will be to do more for The same are even more in countries such as China and India, who be thought to be winners in the global jobs countries are by of development even in the same some Chinese university graduates have had it so others have been in as an of their at being from the Chinese economic In India, almost a of the to in The is that while the global labor market some of global it has to domestic the global auction plays out in countries such as China, India, and the United States will on national including systems of education and labor market and political economy, including the for industrial the key question is how policy the in many Western countries, it is not that the focus is on and economic The policy now being are to based on the assumption that countries will return to business as But there is no return to the the 2008 financial The world economy is being transformed in ways that the about education, and including and the United States, can no longer respond to the global auction by to on on education and skills policy response begin by the of human capital in the way it has been by policy This does not education is even if it’s not the source of the same competitive advantage it used to from around the world that it’s to a of education based on a high It’s much more to create a that the for growth and as by the American and is in the of Europe and the United States, based on a of and to the This does little to develop the and life skills for the as as is as being highly in the thinking and problem skills are with to future innovation and business but a education is turning into It is not by chance that and out of education. They were in ways that the does not is the of people from and But in a high competition the are not it as their to in the by for a education that education for the the of on labor market as it the for students and their It on creating a range of middle jobs that prospects and standard of than job in countries such as and the United States. The global auction doesn’t make this any key question is how to create good quality jobs for an workforce. such as those of a that the industrial policy is at now look When we look at economies that have in industrial including Germany, and China, we different ways of economic policy and the that industrial can Indeed, any of industrial policy can now be seen for what it political that has little to do with the of an economy. in the idea that with a college education could a knowledge has been in the economies, when the almost a of people between the of to in the and United States. This both within and between with in In some students are their thinking of while policy search for There has been a of the of along with new hope of jobs. As incomes in the United States and across the cost advantage of less to the parts of China or are less Western economies can’t low-cost competition or the of Digital there the potential to a new skills base by and In the United States, jobs have a on sector with between and employees for each But if we are to the of the global and need to in new American and British in the now sell than costs and over many while making it for other to break into the It’s this or of a range of business previously into that offers a source of competitive advantage base on the of the that are to or In Digital Taylorism as a new of digital Legos, it’s to how the company to low-cost given the of of and his in a for the how and technologies are being into some of its products along with building of different kinds of including the use of sourcing to to new ideas. now has over as the company into and This the of the company and its into new of the company to its skills base and incomes for its The same to and services can be applied across the economy including the development of that typically and industrial skills such as in production and the role of and companies is as they create of thinking of national of a we need to focus on the of and the way they and The market will not these They need the of industrial on a government This is not the of industrial policy where money is at companies in and other financial that extend the auction from to in a to the It the of to as a business in economic a of new convergence in industrial to such as the growth of in the automotive or the of and digital technologies in such need to financial and business for and companies which often to the resources to make the to competing in In Germany, that not companies are competing at the of innovation led to a of companies of and for to develop new and The competition is by a of policy and business people with in including and This competition the of and across and as we are while building the for to into national The policy response to the global auction from its of new to drive national economic growth through building a with a lower cost base than traditional economies. A to higher up the value a new of industrial while within corporate global value chains as new for into the domestic major challenge is how to respond to the business that can lead to growing between the and have A senior in describes those on the outside of economic development as that could of this challenge is to of production so that investment can be to develop and job It has often been assumed that national and those of companies They as a of but often companies are on the for and options. these companies be seen as a first to leading in China describes companies as his At the same time, China jobs from It these companies to its business and skills the in the world. In this Chinese companies to from being the world’s to global for previously by Western companies. China’s also it to a so that are to knowledge to companies. countries do not have the same market to their will on global companies. But the economic rise of that it can be It with a of the standards of all to be by a of highly and given the as one senior policy told be than the of The global auction has the labor market to the of a the relationship between education, jobs, and The will depend on political When a country is at in wealth, education, or are as for the good of the But the global auction does not lead to a There are winners and in different a political on economic growth for a will not be But the is to auction the future of work to the",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0740277513494057",
+"source": {
+"display_name": "World Policy Journal"
+}
+}
+}
+]
+}

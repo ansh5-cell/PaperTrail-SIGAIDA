@@ -1,0 +1,3032 @@
+{
+"question": "What is the mechanism of transmetalation in the Suzuki-Miyaura cross-coupling reaction?",
+"terms": [
+"mechanism",
+"transmetalation",
+"suzuki",
+"miyaura",
+"cross",
+"coupling",
+"reaction"
+],
+"fetched": "2026-12-06",
+"best_match": [
+{
+"id": "https://openalex.org/W2050442697",
+"title": "Transmetalation in the Suzuki–Miyaura Coupling: The Fork in the Trail",
+"publication_year": 2013,
+"cited_by_count": 484,
+"doi": "https://doi.org/10.1002/anie.201301737",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alastair J. J. Lennox"
+}
+},
+{
+"author": {
+"display_name": "Guy C. Lloyd‐Jones"
+}
+}
+],
+"abstract": "The Suzuki-Miyaura coupling is one of the few transition-metal-catalyzed C-C bond-forming reactions that have been used in applications ranging from discovery chemistry to manufacturing processes. Although coupling proceeds through the generic three-stage 'oxidative addition, transmetalation, reductive elimination' sequence, there are a number of features that differentiate the Suzuki-Miyaura process from other transition-metal-catalyzed cross-couplings. Most of these features are centered around, or are a consequence of, activation of the boron reagent for transmetalation through one or both of two distinct pathways. This review focuses on the evidence that has been presented for this 'fork in the trail', and the potential to apply such mechanistic insight to the design of reaction conditions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/anie.201301737",
+"source": {
+"display_name": "Angewandte Chemie International Edition"
+}
+}
+},
+{
+"id": "https://openalex.org/W1999754935",
+"title": "Computational study of the transmetalation process in the Suzuki–Miyaura cross-coupling of aryls",
+"publication_year": 2006,
+"cited_by_count": 184,
+"doi": "https://doi.org/10.1016/j.jorganchem.2006.02.015",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ataualpa Albert Carmo Braga"
+}
+},
+{
+"author": {
+"display_name": "Nelson H. Morgon"
+}
+},
+{
+"author": {
+"display_name": "Gregori Ujaque"
+}
+},
+{
+"author": {
+"display_name": "Agustí Lledós"
+}
+},
+{
+"author": {
+"display_name": "Feliu Maseras"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jorganchem.2006.02.015",
+"source": {
+"display_name": "Journal of Organometallic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2025105368",
+"title": "Distinguishing Between Pathways for Transmetalation in Suzuki−Miyaura Reactions",
+"publication_year": 2011,
+"cited_by_count": 596,
+"doi": "https://doi.org/10.1021/ja1108326",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brad P. Carrow"
+}
+},
+{
+"author": {
+"display_name": "John F. Hartwig"
+}
+}
+],
+"abstract": "We report a systematic study of the stoichiometric reactions of isolated arylpalladium hydroxo and halide complexes with arylboronic acids and aryltrihydroxyborates to evaluate the relative rates of the two reaction pathways commonly proposed to account for transmetalation in the Suzuki-Miyaura reaction. On the basis of the relative populations of the palladium and organoboron species generated under conditions common for the catalytic process and the observed rate constants for the stoichiometric reactions between the two classes of reaction components, we conclude that the reaction of a palladium hydroxo complex with boronic acid, not the reaction of a palladium halide complex with trihydroxyborate, accounts for transmetalation in catalytic Suzuki-Miyaura reactions conducted with weak base and aqueous solvent mixtures.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/ja1108326",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2559192973",
+"title": "Insight into Transmetalation Enables Cobalt-Catalyzed Suzuki–Miyaura Cross Coupling",
+"publication_year": 2016,
+"cited_by_count": 121,
+"doi": "https://doi.org/10.1021/acscentsci.6b00283",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jamie M. Neely"
+}
+},
+{
+"author": {
+"display_name": "Máté J. Bezdek"
+}
+},
+{
+"author": {
+"display_name": "Paul J. Chirik"
+}
+}
+],
+"abstract": "Among the fundamental transformations that comprise a catalytic cycle for cross coupling, transmetalation from the nucleophile to the metal catalyst is perhaps the least understood. Optimizing this elementary step has enabled the first example of a cobalt-catalyzed Suzuki-Miyaura cross coupling between aryl triflate electrophiles and heteroaryl boron nucleophiles. Key to this discovery was the preparation and characterization of a new class of tetrahedral, high-spin bis(phosphino)pyridine cobalt(I) alkoxide and aryloxide complexes, (iPrPNP)CoOR, and optimizing their reactivity with 2-benzofuranylBPin (Pin = pinacolate). Cobalt compounds with small alkoxide substituents such as R = methyl and ethyl underwent swift transmetalation at 23 °C but also proved kinetically unstable toward β-H elimination. Secondary alkoxides such as R = iPr or CH(Ph)Me balanced stability and reactivity. Isolation and structural characterization of the product following transmetalation, (iPrPNP)Co(2-benzofuranyl), established a planar, diamagnetic cobalt(I) complex, demonstrating the high- and low-spin states of cobalt(I) rapidly interconvert during this reaction. The insights from the studies in this elementary step guided selection of appropriate reaction conditions to enable the first examples of cobalt-catalyzed C-C bond formation between neutral boron nucleophiles and aryl triflate electrophiles, and a model for the successful transmetalation reactivity is proposed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acscentsci.6b00283",
+"source": {
+"display_name": "ACS Central Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2067037371",
+"title": "Computational Characterization of the Role of the Base in the Suzuki−Miyaura Cross-Coupling Reaction",
+"publication_year": 2005,
+"cited_by_count": 437,
+"doi": "https://doi.org/10.1021/ja050583i",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ataualpa Albert Carmo Braga"
+}
+},
+{
+"author": {
+"display_name": "Nelson H. Morgon"
+}
+},
+{
+"author": {
+"display_name": "Gregori Ujaque"
+}
+},
+{
+"author": {
+"display_name": "Feliu Maseras"
+}
+}
+],
+"abstract": "The role of the base in the transmetalation step of the Suzuki-Miyaura cross-coupling reaction is analyzed computationally by means of DFT calculations with the Becke3LYP functional. The model system studied consists of Pd(CH=CH2)(PH3)2Br as the starting catalyst complex, CH2=CHB(OH)2 as the organoboronic acid, and OH- as the base. The two main mechanistic proposals, consisting of the base attacking first either the palladium complex or the organoboronic acid, are evaluated through geometry optimization of the corresponding intermediates and transition states. Supplementary calculations are carried out on the uncatalyzed reaction and on a process where the starting complex is Pd(CH=CH2)(PH3)2(OH). These calculations, considered together with available experimental data, strongly suggest that the main mechanism of transmetalation in the catalytic cycle starts with the reaction of the base and the organoboronic acid.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/ja050583i",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2897675373",
+"title": "Suzuki−Miyaura Cross-Coupling Reactions of Potassium Alkenyltrifluoroborates",
+"publication_year": 2002,
+"cited_by_count": 231,
+"doi": "https://doi.org/10.1021/jo026236y",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gary Alan Molander"
+}
+},
+{
+"author": {
+"display_name": "Carmem R. Bernardi"
+}
+}
+],
+"abstract": "We have previously reported that the palladium-catalyzed cross-coupling reaction of air-stable potassium alkenyltrifluoroborates with aryl halides and triflates proceeds readily with good yields. Recent progress in outlining the scope and limitations of such reactions is described herein. The palladium-catalyzed cross-coupling reaction of potassium alkenyltrifluoroborates with aryl and heteroaryl halides and triflates proceeds readily with moderate to excellent yields. The alkenyl cross-coupling reaction can generally be effected using 2 mol % of PdCl2(dppf).CH2Cl2 as catalyst in i-PrOH-H2O in the presence of t-BuNH2 as the base. A variety of functional groups are tolerated in both partners, and the process is stereospecific with regard to the alkenyltrifluoroborate starting material.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo026236y",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1970381834",
+"title": "Recent applications of the Suzuki–Miyaura cross-coupling reaction in organic synthesis",
+"publication_year": 2002,
+"cited_by_count": 2016,
+"doi": "https://doi.org/10.1016/s0040-4020(02)01188-2",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sambasivarao Kotha"
+}
+},
+{
+"author": {
+"display_name": "Kakali Lahiri"
+}
+},
+{
+"author": {
+"display_name": "Dhurke Kashinath"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0040-4020(02)01188-2",
+"source": {
+"display_name": "Tetrahedron"
+}
+}
+},
+{
+"id": "https://openalex.org/W2004108553",
+"title": "Scope of the Suzuki−Miyaura Cross-Coupling Reactions of Potassium Heteroaryltrifluoroborates",
+"publication_year": 2008,
+"cited_by_count": 288,
+"doi": "https://doi.org/10.1021/jo802590b",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gary Alan Molander"
+}
+},
+{
+"author": {
+"display_name": "Belgin Canturk"
+}
+},
+{
+"author": {
+"display_name": "Lauren E. Kennedy"
+}
+}
+],
+"abstract": "A wide variety of bench-stable potassium heteroaryltrifluoroborates were prepared, and general reaction conditions were developed for their cross-coupling to aryl and heteroaryl halides. The cross-coupled products were obtained in good to excellent yields. This method represents an efficient and facile installation of heterocyclic building blocks onto preexisting organic substructures.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo802590b",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2341492713",
+"title": "Pre-transmetalation intermediates in the Suzuki-Miyaura reaction revealed: The missing link",
+"publication_year": 2016,
+"cited_by_count": 383,
+"doi": "https://doi.org/10.1126/science.aad6981",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andy A. Thomas"
+}
+},
+{
+"author": {
+"display_name": "Scott E. Denmark"
+}
+}
+],
+"abstract": "Despite the widespread application of Suzuki-Miyaura cross-coupling to forge carbon-carbon bonds, the structure of the reactive intermediates underlying the key transmetalation step from the boron reagent to the palladium catalyst remains uncertain. Here we report the use of low-temperature rapid injection nuclear magnetic resonance spectroscopy and kinetic studies to generate, observe, and characterize these previously elusive complexes. Specifically, this work establishes the identity of three different species containing palladium-oxygen-boron linkages, a tricoordinate boronic acid complex, and two tetracoordinate boronate complexes with 2:1 and 1:1 stoichiometry with respect to palladium. All of these species transfer their boron-bearing aryl groups to a coordinatively unsaturated palladium center in the critical transmetalation event.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.aad6981",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3179374802",
+"title": "Mechanistic Aspects of the Palladium‐Catalyzed Suzuki‐Miyaura Cross‐Coupling Reaction",
+"publication_year": 2021,
+"cited_by_count": 339,
+"doi": "https://doi.org/10.1002/chem.202101880",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Massimo Christian D’Alterio"
+}
+},
+{
+"author": {
+"display_name": "Èric Casals‐Cruañas"
+}
+},
+{
+"author": {
+"display_name": "Nikolaos V. Tzouras"
+}
+},
+{
+"author": {
+"display_name": "Giovanni Talarico"
+}
+},
+{
+"author": {
+"display_name": "Steven P. Nolan"
+}
+},
+{
+"author": {
+"display_name": "Albert Poater"
+}
+}
+],
+"abstract": "The story of C-C bond formation includes several reactions, and surely Suzuki-Miyaura is among the most outstanding ones. Herein, a brief historical overview of insights regarding the reaction mechanism is provided. In particular, the formation of the catalytically active species is probably the main concern, thus the preactivation is in competition with, or even assumes the role of the rate determining step (rds) of the overall reaction. Computational chemistry is key in identifying the rds and thus leading to milder conditions on an experimental level by means of predictive catalysis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/chem.202101880",
+"source": {
+"display_name": "Chemistry - A European Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2004867175",
+"title": "Palladium-Catalyzed Suzuki−Miyaura Cross-Coupling Reactions Employing Dialkylbiaryl Phosphine Ligands",
+"publication_year": 2008,
+"cited_by_count": 2805,
+"doi": "https://doi.org/10.1021/ar800036s",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rubén Martín"
+}
+},
+{
+"author": {
+"display_name": "Stephen L. Buchwald"
+}
+}
+],
+"abstract": "The cores of many types of polymers, ligands, natural products, and pharmaceuticals contain biaryl or substituted aromatic structures, and efficient methods of synthesizing these structures are crucial to the work of a broad spectrum of organic chemists. Recently, Pd-catalyzed carbon-carbon bond-forming processes, particularly the Suzuki-Miyaura cross-coupling reaction (SMC), have risen in popularity for this purpose. The SMC has many advantages over other methods for constructing these moieties, including mild conditions, high tolerance toward functional groups, the commercial availability and stability of its reagents, and the ease of handling and separating byproducts from its reaction mixtures. Until 1998, most catalysts for the SMC employed triarylphosphine ligands. More recently, new bulky and electron-rich phosphine ligands, which can dramatically improve the efficiency and selectivity of such cross-coupling reactions, have been introduced. In the course of our studies on carbon-nitrogen bond-forming reactions, we found that the use of electron-rich and bulky phosphines enhanced the rate of both the oxidative addition and reductive elimination processes; this was the beginning of our development of a new family of ligands, the dialkylbiarylphosphines L1-L12. These ligands can be used for a wide variety of palladium-catalyzed carbon-carbon, carbon-nitrogen, and carbon-oxygen bond-forming processes as well as serving as supporting ligands for a number of other reactions. The enhanced reactivity of these catalysts has expanded the scope of cross-coupling partners that can be employed in the SMC. With use of such dialkylbiarylphosphine ligands, the coupling of unactivated aryl chlorides, aryl tosylates, heteroaryl systems, and very hindered substrate combinations have become routine. The utility of these ligands has been successfully demonstrated in a wide number of synthetic applications, including industrially relevant processes. In this Account, we provide an overview of the use and impact of dialkylbiarylphosphine ligands in the SMC. We discuss our studies on the mechanistic framework of the reaction, which have allowed us to rationally modify the ligand structures in order to tune their properties. We also describe selected applications in the synthesis of natural products and new materials to illustrate the utility of these dialkylbiarylphosphine ligands in various \"real-world\" synthetic applications.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/ar800036s",
+"source": {
+"display_name": "Accounts of Chemical Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W4226271063",
+"title": "Lewis acid-mediated Suzuki–Miyaura cross-coupling reaction",
+"publication_year": 2021,
+"cited_by_count": 89,
+"doi": "https://doi.org/10.1038/s41929-021-00719-6",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Takashi Niwa"
+}
+},
+{
+"author": {
+"display_name": "Yuta Uetake"
+}
+},
+{
+"author": {
+"display_name": "Motoyuki Isoda"
+}
+},
+{
+"author": {
+"display_name": "Tadashi Takimoto"
+}
+},
+{
+"author": {
+"display_name": "Miki Nakaoka"
+}
+},
+{
+"author": {
+"display_name": "Daisuke Hashizume"
+}
+},
+{
+"author": {
+"display_name": "Hidehiro Sakurai"
+}
+},
+{
+"author": {
+"display_name": "Takamitsu Hosoya"
+}
+}
+],
+"abstract": "The palladium-catalysed Suzuki–Miyaura cross-coupling reaction of organohalides and organoborons is a reliable method for carbon–carbon bond formation. This reaction involves a base-mediated transmetalation process, but the presence of a base also promotes competitive protodeborylation. Herein, we established a Suzuki–Miyaura cross-coupling reaction via Lewis acid-mediated transmetalation of an organopalladium(II) intermediate with organoborons. Experimental and theoretical investigations indicate that the controlled release of the transmetalation-active intermediate enables base-independent transmetalation under heating conditions and enhances the applicable scope of this process. This system enables us to avoid the addition of a traditional base and, thus, renders substrates with base-sensitive moieties available. Results from this research further expand the overall utility of cross-coupling chemistry.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41929-021-00719-6",
+"source": {
+"display_name": "Nature Catalysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2001371639",
+"title": "Role of the Base and Control of Selectivity in the Suzuki–Miyaura Cross‐Coupling Reaction",
+"publication_year": 2014,
+"cited_by_count": 151,
+"doi": "https://doi.org/10.1002/cctc.201301080",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Carlos F. R. A. C. Lima"
+}
+},
+{
+"author": {
+"display_name": "Ana S. M. C. Rodrigues"
+}
+},
+{
+"author": {
+"display_name": "Vera L. M. Silva"
+}
+},
+{
+"author": {
+"display_name": "Artur M. S. Silva"
+}
+},
+{
+"author": {
+"display_name": "Luís M. N. B. F. Santos"
+}
+}
+],
+"abstract": "The outcome of the Suzuki–Miyaura cross‐coupling for the direct competition reaction between two boronic acids was evaluated under routine synthesis conditions. The reaction selectivity was found to depend on the amount of the base used, with fewer bases favoring the reactivity of the boronic acid with lower p K a (stronger acid). The dependence of the reaction selectivity on base stoichiometry was found to increase with the increase in the difference in the p K a values of the competing boronic acids. These results confirm a relationship between acid–base chemistry and the Suzuki–Miyaura reaction catalytic cycle. Moreover, the results indicate that under these specific conditions, the most reactive organoboron species toward transmetalation is the borate anion RB(OH) 3 − instead of the neutral boronic acid RB(OH) 2. Hence, the main role of the base in the reaction mechanism is to increase the reactivity of the boronic acid toward the Pd–halide complex by converting it into the respective organoborate. In addition, boric acid, an important reaction byproduct, affects the selectivity in the Suzuki reaction because its gradual formation in the reaction medium disturbs the acid–base equilibrium.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/cctc.201301080",
+"source": {
+"display_name": "ChemCatChem"
+}
+}
+},
+{
+"id": "https://openalex.org/W2769452815",
+"title": "Enantiospecific and Iterative Suzuki–Miyaura Cross-Couplings",
+"publication_year": 2017,
+"cited_by_count": 221,
+"doi": "https://doi.org/10.1021/jacs.7b08326",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jason P. G. Rygus"
+}
+},
+{
+"author": {
+"display_name": "Cathleen M. Crudden"
+}
+}
+],
+"abstract": "The Suzuki-Miyaura cross-coupling reaction has emerged as one of the most powerful methods for the construction of carbon-carbon bonds. Though most widely utilized for the synthesis of sp2-sp2 linkages, the use of this reaction to form stereochemistry-bearing sp2-sp3 bonds has received widespread attention over the past decade. This Perspective highlights approaches to the synthesis of enantioenriched molecules via the Suzuki-Miyaura reaction. Particular focus is placed on the use of enantiomerically enriched organoboron compounds as coupling partners in stereospecific processes, as well as the development of enantioconvergent and group-selective reactions. In addition, progress in the development of chemoselective, iterative cross-coupling methods will be discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jacs.7b08326",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2149634243",
+"title": "Palladium-Catalyzed Suzuki−Miyaura Cross-Coupling Reactions of Potassium Aryl- and Heteroaryltrifluoroborates",
+"publication_year": 2003,
+"cited_by_count": 505,
+"doi": "https://doi.org/10.1021/jo0342368",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gary Alan Molander"
+}
+},
+{
+"author": {
+"display_name": "Betina Biolatto"
+}
+}
+],
+"abstract": "An extended study of the reactivity of potassium aryl- and heteroaryltrifluoroborates in Suzuki-Miyaura cross-coupling reactions is presented. The coupling of aryl- and electron-rich heteroaryltrifluoroborates with aryl and activated heteroaryl bromides proceeds readily under ligandless conditions. When deactivated aryl- and heteroaryltrifluoroborates are coupled with aryl and heteroaryl bromides and chlorides, a low loading (0.5-2%) of PdCl(2)(dppf).CH(2)Cl(2) efficiently catalyzes the reactions. Under either condition, reactions can generally be carried out in an open atmosphere.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo0342368",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2025392130",
+"title": "Suzuki−Miyaura Cross-Coupling Reactions Mediated by Palladium/Imidazolium Salt Systems",
+"publication_year": 2002,
+"cited_by_count": 392,
+"doi": "https://doi.org/10.1021/om020178p",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gabriela A. Grasa"
+}
+},
+{
+"author": {
+"display_name": "Mihai S. Viciu"
+}
+},
+{
+"author": {
+"display_name": "Jinkun Huang"
+}
+},
+{
+"author": {
+"display_name": "Chunming Zhang"
+}
+},
+{
+"author": {
+"display_name": "Mark L. Trudell"
+}
+},
+{
+"author": {
+"display_name": "Steven P. Nolan"
+}
+}
+],
+"abstract": "Nucleophilic N -heterocyclic carbenes (NHC) have been used as ancillary ligands in palladium-mediated Suzuki−Miyaura cross-coupling reactions involving aryl chlorides or aryl triflates with arylboronic acids. The scope of the coupling process using Pd(0) or Pd(II) sources and an imidazolium salt in the presence of a base, Cs 2 CO 3, was tested using various substrates. The Pd(OAc) 2 or Pd 2 (dba) 3 /IMes·HCl ( 2, IMes = 1,3-bis(2,4,6-trimethylphenyl)imidazol-2-ylidene) system presents very high activity with respect to electron-neutral and electron-rich aryl chlorides. The ligand IPr·HCl ( 3, IPr = 1,3-bis(2,6-diisopropylphenyl)imidazol-2-ylidene) is also effective for the Suzuki−Miyaura cross-coupling involving a wide spectrum of aryl chlorides and aryl triflates. The general protocol developed has been applied successfully to the synthesis of an antiinflammatory drug (Fenbufen) and to a key intermediate in the synthesis of sartans. Mechanistically, palladium-to-ligand ratio studies support an active palladium species bearing one nucleophilic carbene ligand.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/om020178p",
+"source": {
+"display_name": "Organometallics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2012482444",
+"title": "A Highly Active Catalyst for Suzuki–Miyaura Cross‐Coupling Reactions of Heteroaryl Compounds",
+"publication_year": 2006,
+"cited_by_count": 423,
+"doi": "https://doi.org/10.1002/anie.200600493",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kelvin L. Billingsley"
+}
+},
+{
+"author": {
+"display_name": "Kevin W. Anderson"
+}
+},
+{
+"author": {
+"display_name": "Stephen L. Buchwald"
+}
+}
+],
+"abstract": "Unprecedented activity: Catalysts derived from Pd and bulky dialkylphosphinobiaryl ligands are shown to be highly stable and active in Suzuki–Miyaura reactions of heteroaryl halides and heteroaryl boronic acids/esters (e.g., 3- or 4-pyridine, indole, and N-protected pyrrole derivatives). Furthermore, this catalyst system is not inhibited by the presence of highly basic aminopyridines or aminopyrimidines.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/anie.200600493",
+"source": {
+"display_name": "Angewandte Chemie International Edition"
+}
+}
+},
+{
+"id": "https://openalex.org/W2176381063",
+"title": "Suzuki−Miyaura Cross-Coupling Reactions of Benzyl Halides with Potassium Aryltrifluoroborates",
+"publication_year": 2006,
+"cited_by_count": 196,
+"doi": "https://doi.org/10.1021/jo061699f",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gary Alan Molander"
+}
+},
+{
+"author": {
+"display_name": "Maxwell Elia"
+}
+}
+],
+"abstract": "[reaction: see text] The palladium-catalyzed cross-coupling of potassium aryltrifluoroborates with benzylic halides occurs in good yield with high functional group tolerance. The increased stability of potassium aryltrifluoroborates compared to other boron coupling partners makes this an effective route to functionalized methylene-linked biaryl systems.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo061699f",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W3206531492",
+"title": "Research Progress of Suzuki-Miyaura Cross-Coupling Reaction Mechanism",
+"publication_year": 2021,
+"cited_by_count": 18,
+"doi": "https://doi.org/10.6023/cjoc202103040",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lei Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yang Chen"
+}
+},
+{
+"author": {
+"display_name": "Xuefeng Guo"
+}
+},
+{
+"author": {
+"display_name": "Fanyang Mo"
+}
+}
+],
+"abstract": "During the past several decades, Suzuki-Miyaura cross-coupling reaction has emerged and flourished as one of the most remarkable and practical methods to construct C—C bond. The substrates, organoboronic compounds, are usually more stable, less toxic and easier to obtain compared with other metal or metalloid alternatives. Suzuki-Miyaura cross-coupling reaction possesses extraordinary merits of demonstrated efficiency, broad functional group compatibility and mild reaction conditions. It has been the premier method to construct C—C bond for organic synthetic chemists and has been widely applied in the industrial syntheses. The rapid development of Suzuki-Miyaura cross-coupling reaction is accompanied with the progress of mechanism studies. It is well accepted that the catalytic cycle of Suzuki-Miyaura cross-coupling reaction contains three main steps: oxidative addition of organic halides to Pd catalysts, transmetalation between oxidative addition intermediates and organoboronic compounds, and reductive elimination from transmetalation intermediates to form C—C bond along with regenerating Pd catalysts. However, these three main steps can be influenced by diverse reaction conditions, and different reaction pathways may occur within each single step. Furthermore, beyond the oxidative addition and transmetalation intermediates, other transient but crucial intermediates may exist. To figure out these issues and discover more insights into Suzuki- Miyaura cross-coupling reaction, numerous researchers have designed and conducted systematic investigations. Herein, the recent progress of mechanism studies is summarized and discussed. The steps of oxidative addition, transmetalation and reductive elimination are discussed in detail. Moreover, a brief introduction of transition-metal-free and base-free Suzuki- Miyaura cross-coupling reactions which show more possibilities of the reaction mechanism is given. Besides summary of precedent research works, our opinions about future development of the mechanism studies are also given. Although breakthroughs have been made in the mechanism studies, further investigations are needed to bring comprehensive knowledge of this reaction and help us further optimize the reaction conditions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.6023/cjoc202103040",
+"source": {
+"display_name": "Chinese Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1965969901",
+"title": "Suzuki−Miyaura Cross-Coupling Reactions of Primary Alkyltrifluoroborates with Aryl Chlorides",
+"publication_year": 2009,
+"cited_by_count": 158,
+"doi": "https://doi.org/10.1021/jo900152n",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Spencer D. Dreher"
+}
+},
+{
+"author": {
+"display_name": "Siang‐Ee Lim"
+}
+},
+{
+"author": {
+"display_name": "Deidre L. Sandrock"
+}
+},
+{
+"author": {
+"display_name": "Gary Alan Molander"
+}
+}
+],
+"abstract": "Parallel microscale experimentation was used to develop general conditions for the Suzuki-Miyaura cross-coupling of diversely functionalized primary alkyltrifluoroborates with a variety of aryl chlorides. These conditions were found to be amenable to coupling with aryl bromides, iodides, and triflates as well. The conditions that were previously identified through similar techniques to promote the cross-coupling of secondary alkyltrifluoroborates with aryl chlorides were not optimal for the primary alkyltrifluoroborates, thus demonstrating the value of parallel experimentation to develop novel, substrate specific results.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo900152n",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2086005833",
+"title": "Suzuki-Miyaura Cross-Coupling in Acylation Reactions, Scope and Recent Developments",
+"publication_year": 2013,
+"cited_by_count": 167,
+"doi": "https://doi.org/10.3390/molecules18011188",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marco Blangetti"
+}
+},
+{
+"author": {
+"display_name": "Helèna Rosso"
+}
+},
+{
+"author": {
+"display_name": "Cristina Prandi"
+}
+},
+{
+"author": {
+"display_name": "Annamaria Deagostino"
+}
+},
+{
+"author": {
+"display_name": "Paolo Venturello"
+}
+}
+],
+"abstract": "Since the first report and due to its handiness and wide scope, the Suzuki-Miyaura (SM) cross coupling reaction has become a routine methodology in many laboratories worldwide. With respect to other common transition metal catalyzed cross couplings, the SM reaction has been so far less exploited as a tool to introduce an acyl function into a specific substrate. In this review, the various approaches found in the literature will be considered, starting from the direct SM acylative coupling to the recent developments of cross coupling between boronates and acyl chlorides or anhydrides. Special attention will be dedicated to the use of masked acyl boronates, alkoxy styryl and alkoxy dienyl boronates as coupling partners. A final section will be then focused on the acyl SM reaction as key synthetic step in the framework of natural products synthesis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/molecules18011188",
+"source": {
+"display_name": "Molecules"
+}
+}
+},
+{
+"id": "https://openalex.org/W2031167317",
+"title": "Selection of boron reagents for Suzuki–Miyaura coupling",
+"publication_year": 2014,
+"cited_by_count": 1750,
+"doi": "https://doi.org/10.1039/c3cs60197h",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alastair J. J. Lennox"
+}
+},
+{
+"author": {
+"display_name": "Guy C. Lloyd‐Jones"
+}
+}
+],
+"abstract": "Suzuki-Miyaura (SM) cross-coupling is arguably the most widely-applied transition metal catalysed carbon-carbon bond forming reaction to date. Its success originates from a combination of exceptionally mild and functional group tolerant reaction conditions, with a relatively stable, readily prepared and generally environmentally benign organoboron reagent. A variety of such reagents have been developed for the process, with properties that have been tailored for application under specific SM coupling conditions. This review analyses the seven main classes of boron reagent that have been developed. The general physical and chemical properties of each class of reagent are evaluated with special emphasis on the currently understood mechanisms of transmetalation. The methods to prepare each reagent are outlined, followed by example applications in SM coupling.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/c3cs60197h",
+"source": {
+"display_name": "Chemical Society Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2320117148",
+"title": "Suzuki-Miyaura Cross-Coupling Reactions of Unprotected Haloimidazoles",
+"publication_year": 2014,
+"cited_by_count": 55,
+"doi": "https://doi.org/10.1021/jo501326r",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiajing Tan"
+}
+},
+{
+"author": {
+"display_name": "Yonggang Chen"
+}
+},
+{
+"author": {
+"display_name": "Hongmei Li"
+}
+},
+{
+"author": {
+"display_name": "Nobuyoshi Yasuda"
+}
+}
+],
+"abstract": "An efficient protocol for the palladium-catalyzed Suzuki-Miyaura cross-coupling reaction of unprotected haloimidazoles is reported. The relatively mild reaction conditions allow for ready access to a wide array of functionalized imidazole derivatives in good to excellent yields. The synthetic utility of this method is demonstrated by the total synthesis of nortopsentin D.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo501326r",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W3154562384",
+"title": "Role of dppf Monoxide in the Transmetalation Step of the Suzuki–Miyaura Coupling Reaction",
+"publication_year": 2021,
+"cited_by_count": 31,
+"doi": "https://doi.org/10.1021/acs.organomet.1c00090",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Pierre‐Adrien Payard"
+}
+},
+{
+"author": {
+"display_name": "Antoine Bohn"
+}
+},
+{
+"author": {
+"display_name": "Damien Tocqueville"
+}
+},
+{
+"author": {
+"display_name": "Khaoula Jaouadi"
+}
+},
+{
+"author": {
+"display_name": "Émile Escoudé"
+}
+},
+{
+"author": {
+"display_name": "Sanaa Ajig"
+}
+},
+{
+"author": {
+"display_name": "Annie Dethoor"
+}
+},
+{
+"author": {
+"display_name": "Geoffrey Gontard"
+}
+},
+{
+"author": {
+"display_name": "Luca Alessandro Perego"
+}
+},
+{
+"author": {
+"display_name": "Maxime R. Vitale"
+}
+}
+],
+"abstract": "Diphosphine ligands are frequently used in palladium-catalyzed Suzuki–Miyaura (S-M) reactions. Despite their widespread application in both academic and industrial settings, their role in the B-to-Pd transmetalation has not been firmly established. We combined electrochemistry, NMR spectroscopy, and DFT calculations to elucidate the role of dppf (1,1′-bis(diphenylphosphino)ferrocene) in this key elementary step of the S-M reaction. We observed that excess dppf inhibits transmetalation involving PhB(OH) 2 and dppf-ligated arylpalladium(II) complexes, while an optimal [base]/[PhB(OH) 2 ] ratio maximizes the concentration of a [Pd–O–B] key intermediate. In situ oxidation of dppf to the diphosphine monoxide dppfO can take place in the presence of base, leading to dppfO-ligated arylpalladium(II) complexes, which readily undergo transmetalation at room temperature. These findings suggest guidelines for the rational optimization of diphosphine-promoted S-M reactions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acs.organomet.1c00090",
+"source": {
+"display_name": "Organometallics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3119226479",
+"title": "Suzuki–Miyaura cross coupling reaction: recent advancements in catalysis and organic synthesis",
+"publication_year": 2021,
+"cited_by_count": 247,
+"doi": "https://doi.org/10.1039/d0cy02059a",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brijesh S. Kadu"
+}
+}
+],
+"abstract": "Suzuki–Miyaura cross coupling reaction (SMCR) – A milestone in the synthesis of C–C coupled compounds.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/d0cy02059a",
+"source": {
+"display_name": "Catalysis Science & Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3043679140",
+"title": "Confirmation of Suzuki–Miyaura Cross-Coupling Reaction Mechanism through Synthetic Architecture of Nanocatalysts",
+"publication_year": 2020,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.1021/jacs.0c04804",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bo Sun"
+}
+},
+{
+"author": {
+"display_name": "Lulu Ning"
+}
+},
+{
+"author": {
+"display_name": "Hua Chun Zeng"
+}
+}
+],
+"abstract": "Despite widespread use of heterogeneous Pd catalysts in Suzuki-Miyaura coupling reactions, detailed roles of Pd, especially the nature of its active species, are still a topic of controversial debate. While some studies showed an active surface of Pd nanoparticles or nanoclusters acting heterogeneously, others claimed soluble Pd species leached from the metallic Pd to be active species which are homogeneous in nature. Besides, within the homogeneous mechanism, how the Pd leaches and promotes the cross-coupling reaction is then another question that needs to be addressed. It could be envisioned that if the soluble Pd species and solid-phase Pd are physically separated, the mechanism of Suzuki-Miyaura coupling could then be confirmed through examining the catalytic activity in different reaction regions. Herein we use microporous Stöber silica as a membrane to separate the soluble Pd species from solid Pd and conduct size-selective reactions which allow the passage of leaching Pd species, but not of reactants or products larger than the membrane aperture. With this strategy, we have been able to differentiate the surface reaction from the solution cross-coupling. We find that the leached Pd species are the only genuine catalytic intermediate in the cross-coupling reactions. We also confirm that oxidative addition of aryl halides to the solid Pd leads to leaching of the soluble Pd species which is necessary to promote Suzuki-Miyaura reactions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jacs.0c04804",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2274847069",
+"title": "Recent Advances in the Palladium Catalyzed Suzuki–Miyaura Cross-Coupling Reaction in Water",
+"publication_year": 2016,
+"cited_by_count": 236,
+"doi": "https://doi.org/10.1007/s10562-016-1707-8",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anamitra Chatterjee"
+}
+},
+{
+"author": {
+"display_name": "Thomas R. Ward"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s10562-016-1707-8",
+"source": {
+"display_name": "Catalysis Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2133703386",
+"title": "Suzuki–Miyaura Cross‐Coupling Reactions in Aqueous Media: Green and Sustainable Syntheses of Biaryls",
+"publication_year": 2010,
+"cited_by_count": 391,
+"doi": "https://doi.org/10.1002/cssc.200900221",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Vivek Polshettiwar"
+}
+},
+{
+"author": {
+"display_name": "Audrey Decottignies"
+}
+},
+{
+"author": {
+"display_name": "Christophe Len"
+}
+},
+{
+"author": {
+"display_name": "Aziz Fihri"
+}
+}
+],
+"abstract": "Carbon-carbon cross-coupling reactions are among the most important processes in organic chemistry, and Suzuki-Miyaura reactions are among the most widely used protocols for the formation of carbon-carbon bonds. These reactions are generally catalyzed by soluble palladium complexes with various ligands. However, the use of toxic organic solvents remains a scientific challenge and an aspect of economical and ecological relevance. This Review will summarize various recently developed significant methods by which the Suzuki-Miyaura coupling was conducted in aqueous media, and analyzes if they are \"real green\" protocols.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/cssc.200900221",
+"source": {
+"display_name": "ChemSusChem"
+}
+}
+},
+{
+"id": "https://openalex.org/W2013141466",
+"title": "Scope of the Suzuki−Miyaura Cross-Coupling Reaction of Potassium Trifluoroboratoketohomoenolates",
+"publication_year": 2009,
+"cited_by_count": 76,
+"doi": "https://doi.org/10.1021/jo802453m",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gary Alan Molander"
+}
+},
+{
+"author": {
+"display_name": "Ludivine Jean‐Gérard"
+}
+}
+],
+"abstract": "Potassium trifluoroboratoketohomoenolates were prepared in good yields from either the corresponding alpha,beta-unsaturated compounds or methyl ketones. These organoboron reagents were effectively cross-coupled with various aryl and heteroaryl chlorides.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo802453m",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2332520438",
+"title": "Synthesis of Enantiomerically Enriched Triarylmethanes by Enantiospecific Suzuki–Miyaura Cross-Coupling Reactions",
+"publication_year": 2014,
+"cited_by_count": 200,
+"doi": "https://doi.org/10.1021/ja412159g",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Smitha C. Matthew"
+}
+},
+{
+"author": {
+"display_name": "Ben W. Glasspoole"
+}
+},
+{
+"author": {
+"display_name": "Patrick Eisenberger"
+}
+},
+{
+"author": {
+"display_name": "Cathleen M. Crudden"
+}
+}
+],
+"abstract": "The Suzuki-Miyaura cross-coupling of chiral, enantiomerically enriched dibenzylic boronic esters is described. The reaction proceeds with almost complete retention of stereochemistry, providing access to triarylmethanes, compounds that have high biological activity and are difficult to prepare in enantiomerically pure form using other methods.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/ja412159g",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2175063038",
+"title": "Suzuki−Miyaura Cross-Coupling Reactions of Potassium Vinyltrifluoroborate with Aryl and Heteroaryl Electrophiles",
+"publication_year": 2006,
+"cited_by_count": 196,
+"doi": "https://doi.org/10.1021/jo0617013",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gary Alan Molander"
+}
+},
+{
+"author": {
+"display_name": "Adam R. Brown"
+}
+}
+],
+"abstract": "We have previously reported that the palladium-catalyzed cross-coupling reaction of potassium vinyltrifluoroborate with aryl electrophiles proceeds with good yields. Herein, we describe recent progress in optimizing the reaction, as well as outlining the scope and limitations of the reaction. The cross-coupling reaction can generally be effected using 2 mol % of PdCl2 and 6 mol % of PPh3 as a catalyst system in THF/H2O with Cs2CO3 as a base. Moderate to good yields are obtained in the presence of a variety of functional groups.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo0617013",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1983632513",
+"title": "Nanocatalysts for Suzuki cross-coupling reactions",
+"publication_year": 2011,
+"cited_by_count": 869,
+"doi": "https://doi.org/10.1039/c1cs15079k",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aziz Fihri"
+}
+},
+{
+"author": {
+"display_name": "Mohamed Bouhrara"
+}
+},
+{
+"author": {
+"display_name": "Bijan Nekoueishahraki"
+}
+},
+{
+"author": {
+"display_name": "Jean‐Marie Basset"
+}
+},
+{
+"author": {
+"display_name": "Vivek Polshettiwar"
+}
+}
+],
+"abstract": "This critical review deals with the applications of nanocatalysts in Suzuki coupling reactions, a field that has attracted immense interest in the chemical, materials and industrial communities. We intend to present a broad overview of nanocatalysts for Suzuki coupling reactions with an emphasis on their performance, stability and reusability. We begin the review with a discussion on the importance of Suzuki cross-coupling reactions, and we then discuss fundamental aspects of nanocatalysis, such as the effects of catalyst size and shape. Next, we turn to the core focus of this review: the synthesis, advantages and disadvantages of nanocatalysts for Suzuki coupling reactions. We begin with various nanocatalysts that are based on conventional supports, such as high surface silica, carbon nanotubes, polymers, metal oxides and double hydroxides. Thereafter, we reviewed nanocatalysts based on non-conventional supports, such as dendrimers, cyclodextrin and magnetic nanomaterials. Finally, we discuss nanocatalyst systems that are based on non-conventional media, i.e., fluorous media and ionic liquids, for use in Suzuki reactions. At the end of this review, we summarise the significance of nanocatalysts, their impacts on conventional catalysis and perspectives for further developments of Suzuki cross-coupling reactions (131 references).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/c1cs15079k",
+"source": {
+"display_name": "Chemical Society Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W3040170768",
+"title": "Suzuki–Miyaura Cross-Coupling of Sulfoxides",
+"publication_year": 2020,
+"cited_by_count": 46,
+"doi": "https://doi.org/10.1021/acscatal.0c01462",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qianwei Chen"
+}
+},
+{
+"author": {
+"display_name": "Shufeng Wu"
+}
+},
+{
+"author": {
+"display_name": "Shuqin Yan"
+}
+},
+{
+"author": {
+"display_name": "Chengxi Li"
+}
+},
+{
+"author": {
+"display_name": "Hayrul Abduhulam"
+}
+},
+{
+"author": {
+"display_name": "Yanhui Shi"
+}
+},
+{
+"author": {
+"display_name": "Yanfeng Dang"
+}
+},
+{
+"author": {
+"display_name": "Changsheng Cao"
+}
+}
+],
+"abstract": "The utilization of diphenyl sulfoxides as versatile electrophilic coupling partners for the Suzuki–Miyaura reaction via C–S bond cleavage was successfully developed under palladium- N -heterocyclic carbene catalysis. The reactions showed good functional group compatibility, proceeded well under mild conditions, and provided biaryls in yields of up to 96%. A wide range of useful functional groups, such as fluoro, chloro, ether, hydroxyl, amide, cyano, keto, trimethylsilyl (TMS), and ester were tolerated under the reaction conditions; however, the use of phenylboronic anhydride and arylboronic acid pinacol esters generally would lead low yields. Good regioselectivity for the electron-poor phenyl group was achieved when unsymmetrical diphenyl sulfoxides were used. The protocol is applicable at the gram scale even with half the amount of catalyst. Density functional theory calculations were performed to investigate the reaction mechanism, indicating that the reaction occurred through oxidative addition, transmetalation, and reductive elimination to provide the final coupling product.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acscatal.0c01462",
+"source": {
+"display_name": "ACS Catalysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2537845408",
+"title": "Suzuki–Miyaura cross-coupling optimization enabled by automated feedback",
+"publication_year": 2016,
+"cited_by_count": 217,
+"doi": "https://doi.org/10.1039/c6re00153j",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brandon J. Reizman"
+}
+},
+{
+"author": {
+"display_name": "Yi-Ming Wang"
+}
+},
+{
+"author": {
+"display_name": "Stephen L. Buchwald"
+}
+},
+{
+"author": {
+"display_name": "Klavs F. Jensen"
+}
+}
+],
+"abstract": "An automated, droplet-flow microfluidic system explores and optimizes Pd-catalyzed Suzuki-Miyaura cross-coupling reactions. A smart optimal DoE-based algorithm is implemented to increase the turnover number and yield of the catalytic system considering both discrete variables-palladacycle and ligand-and continuous variables-temperature, time, and loading-simultaneously. The use of feedback allows for experiments to be run with catalysts and under conditions more likely to produce an optimum; consequently complex reaction optimizations are completed within 96 experiments. Response surfaces predicting reaction performance near the optima are generated and validated. From the screening results, shared attributes of successful precatalysts are identified, leading to improved understanding of the influence of ligand selection upon transmetalation and oxidative addition in the reaction mechanism. Dialkylbiarylphosphine, trialkylphosphine, and bidentate ligands are assessed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/c6re00153j",
+"source": {
+"display_name": "Reaction Chemistry & Engineering"
+}
+}
+},
+{
+"id": "https://openalex.org/W2156185678",
+"title": "A Convenient Catalyst for Aqueous and Protein Suzuki−Miyaura Cross-Coupling",
+"publication_year": 2009,
+"cited_by_count": 516,
+"doi": "https://doi.org/10.1021/ja907150m",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Justin M. Chalker"
+}
+},
+{
+"author": {
+"display_name": "Charlotte S. C. Wood"
+}
+},
+{
+"author": {
+"display_name": "Benjamin G. Davis"
+}
+}
+],
+"abstract": "A phosphine-free palladium catalyst for aqueous Suzuki-Miyaura cross-coupling is presented. The catalyst is active enough to mediate hindered, ortho-substituted biaryl couplings but mild enough for use on peptides and proteins. The Suzuki-Miyaura couplings on protein substrates are the first to proceed in useful conversions. Notably, hydrophobic aryl and vinyl groups can be transferred to the protein surface without the aid of organic solvent since the aryl- and vinylboronic acids used in the coupling are water-soluble as borate salts. The convenience and activity of this catalyst prompts use in both general synthesis and bioconjugation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/ja907150m",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2098611656",
+"title": "CuI-Catalyzed Suzuki−Miyaura and Sonogashira Cross-Coupling Reactions Using DABCO as Ligand",
+"publication_year": 2007,
+"cited_by_count": 324,
+"doi": "https://doi.org/10.1021/jo0623742",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jin‐Heng Li"
+}
+},
+{
+"author": {
+"display_name": "Ji‐Lan Li"
+}
+},
+{
+"author": {
+"display_name": "De-Ping Wang"
+}
+},
+{
+"author": {
+"display_name": "Shao‐Feng Pi"
+}
+},
+{
+"author": {
+"display_name": "Ye‐Xiang Xie"
+}
+},
+{
+"author": {
+"display_name": "Man‐Bo Zhang"
+}
+},
+{
+"author": {
+"display_name": "Xiaoxin Hu"
+}
+}
+],
+"abstract": "In the presence of TBAB, CuI-catalyzed Suzuki-Miyaura cross-coupling of vinyl halides and aryl halides with arylboronic acids was conducted smoothly to afford the corresponding diarylethenes and polyaryls in moderate to good yields using DABCO (1,4-diazabicyclo[2.2.2]octane) as the ligand. We also found that the inexpensive CuI/DABCO catalytic system was effective for Sonogashira cross-couplings of aryl halides and vinyl halides. A variety of aryl halides and vinyl halides including activated aryl chlorides underwent the coupling with terminal alkynes in moderate to excellent yields.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo0623742",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2029703070",
+"title": "Suzuki–Miyaura cross coupling reactions with Phenoldiazonium salts",
+"publication_year": 2011,
+"cited_by_count": 43,
+"doi": "https://doi.org/10.1039/c1ob05256j",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bernd Schmidt"
+}
+},
+{
+"author": {
+"display_name": "Frank Hölter"
+}
+}
+],
+"abstract": "The Suzuki-Miyaura coupling of phenol diazonium salts and aryl trifluoroborates yields 4-hydroxybiaryls in a protecting group-free synthesis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/c1ob05256j",
+"source": {
+"display_name": "Organic & Biomolecular Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2122879967",
+"title": "Stereoselective Suzuki−Miyaura Cross-Coupling Reactions of Potassium Alkenyltrifluoroborates with Alkenyl Bromides",
+"publication_year": 2005,
+"cited_by_count": 175,
+"doi": "https://doi.org/10.1021/jo050286w",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gary Alan Molander"
+}
+},
+{
+"author": {
+"display_name": "Luciana A. Felix"
+}
+}
+],
+"abstract": "[reaction: see text] The stereoselective synthesis of conjugated dienes using air-stable potassium alkenyltrifluoroborates as coupling partners is described. The palladium-catalyzed cross-coupling reaction of potassium (E)- and (Z)-alkenyltrifluoroborates with either (E)- or (Z)-alkenyl bromides proceeds readily with moderate to excellent yields to give the corresponding (E,E)-, (E,Z)-, (Z,E)-, or (Z,Z)-conjugated dienes stereospecifically. The cross-coupling can generally be effected using 5 mol % of Pd(OAc)2, 10 mol % of PPh3, and 3 equiv of Cs2CO3 in THF-H2O (10:1). A variety of functional groups are tolerated in both coupling partners.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo050286w",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2563675585",
+"title": "Development of Versatile Sulfone Electrophiles for Suzuki–Miyaura Cross-Coupling Reactions",
+"publication_year": 2017,
+"cited_by_count": 105,
+"doi": "https://doi.org/10.1021/acscatal.6b03434",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Masakazu Nambo"
+}
+},
+{
+"author": {
+"display_name": "Eric C. Keske"
+}
+},
+{
+"author": {
+"display_name": "Jason P. G. Rygus"
+}
+},
+{
+"author": {
+"display_name": "Jacky C.‐H. Yim"
+}
+},
+{
+"author": {
+"display_name": "Cathleen M. Crudden"
+}
+}
+],
+"abstract": "The development of fluorinated sulfone derivatives as versatile electrophiles for Suzuki–Miyaura cross-coupling reactions is described. Introducing electron-withdrawing groups on the aryl ring of the sulfone facilitates the Pd-catalyzed activation of C–SO 2 bonds. Cross-coupling reactions with fluorinated sulfone electrophiles are reported, leading to a variety of multiply arylated products in good yields. The reactivity of this unusual electrophile is benchmarked versus common electrophiles and its use in iterative cross-couplings for concise synthesis of biologically active molecules is described.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acscatal.6b03434",
+"source": {
+"display_name": "ACS Catalysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2731969445",
+"title": "The Suzuki–Miyaura Coupling of Nitroarenes",
+"publication_year": 2017,
+"cited_by_count": 230,
+"doi": "https://doi.org/10.1021/jacs.7b03159",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M. Ramu Yadav"
+}
+},
+{
+"author": {
+"display_name": "Masahiro Nagaoka"
+}
+},
+{
+"author": {
+"display_name": "Myuto Kashihara"
+}
+},
+{
+"author": {
+"display_name": "Rong‐Lin Zhong"
+}
+},
+{
+"author": {
+"display_name": "Takanori Miyazaki"
+}
+},
+{
+"author": {
+"display_name": "Shigeyoshi Sakaki"
+}
+},
+{
+"author": {
+"display_name": "Yoshiaki Nakao"
+}
+}
+],
+"abstract": "Synthesis of biaryls via the Suzuki-Miyaura coupling (SMC) reaction using nitroarenes as an electrophilic coupling partners is described. Mechanistic studies have revealed that the catalytic cycle of this reaction is initiated by the cleavage of the aryl-nitro (Ar-NO2) bond by palladium, which represents an unprecedented elemental reaction.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jacs.7b03159",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2940828180",
+"title": "Nickel-catalyzed Suzuki–Miyaura cross-couplings of aldehydes",
+"publication_year": 2019,
+"cited_by_count": 98,
+"doi": "https://doi.org/10.1038/s41467-019-09766-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lin Guo"
+}
+},
+{
+"author": {
+"display_name": "Watchara Srimontree"
+}
+},
+{
+"author": {
+"display_name": "Chen Zhu"
+}
+},
+{
+"author": {
+"display_name": "Bholanath Maity"
+}
+},
+{
+"author": {
+"display_name": "Xiangqian Liu"
+}
+},
+{
+"author": {
+"display_name": "Luigi Cavallo"
+}
+},
+{
+"author": {
+"display_name": "Magnus Rueping"
+}
+}
+],
+"abstract": "Transition-metal-catalyzed cross-couplings have been extensively used in the pharmaceutical and agrochemical industries for the construction of diverse C-C bonds. Conventional cross-coupling reactions require reactive electrophilic coupling partners, such as organohalides or sulfonates, which are not environmentally friendly and not naturally abundant. Another disadvantage associated with these transformations is the need for an exogenous base to facilitate the key transmetalation step, and this reagent inevitably induces side reactions and limits the substrate scope. Here, we report an unconventional Suzuki-type approach to the synthesis of biaryls, through nickel-catalyzed deformylative cross coupling of aldehydes with organoboron reagents under base-free conditions. The transformation tolerates structurally diverse (hetero)aryl substituents on both coupling partners and shows high reactivity and excellent functional group tolerance. Furthermore, the protocol was carried out on gram scale and successfully applied to the functionalization of complex biologically active molecules. Mechanistic investigations support a catalytic cycle involving the oxidative addition of the nickel into the aldehyde C(acyl)-H bond with subsequent hydride transfer, transmetalation, decarbonylation and reductive elimination processes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41467-019-09766-x",
+"source": {
+"display_name": "Nature Communications"
+}
+}
+},
+{
+"id": "https://openalex.org/W2107810122",
+"title": "Aryl Diazonium versus Iodonium Salts: Preparation, Applications and Mechanisms for the Suzuki–Miyaura Cross‐Coupling Reaction",
+"publication_year": 2011,
+"cited_by_count": 143,
+"doi": "https://doi.org/10.1002/adsc.201100531",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hélène Bonin‐Dubarle"
+}
+},
+{
+"author": {
+"display_name": "Éric Fouquet"
+}
+},
+{
+"author": {
+"display_name": "François‐Xavier Felpin"
+}
+}
+],
+"abstract": "This review gives an overview of the use of unusual diazonium and iodonium salts as electrophiles for the Suzuki–Miyaura reaction. The discussion mainly focuses, with a critical view, on catalytic systems developed with these electrophiles. The review also discusses their general properties and preparation as well as mechanistic aspects. A last and brief comparison of diazonium versus iodonium salts, by highlighting advantages and drawbacks of both, gives the reader an understandable resumé.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adsc.201100531",
+"source": {
+"display_name": "Advanced Synthesis & Catalysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2001410941",
+"title": "Suzuki−Miyaura Cross-Coupling of Potassium Trifluoroboratohomoenolates",
+"publication_year": 2008,
+"cited_by_count": 94,
+"doi": "https://doi.org/10.1021/ol800357c",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gary Alan Molander"
+}
+},
+{
+"author": {
+"display_name": "Daniel E. Petrillo"
+}
+}
+],
+"abstract": "Ketone-, ester-, and amide-containing potassium trifluoroboratohomoenolates were prepared in good to excellent yields from the corresponding unsaturated carbonyl compounds. They were shown to be effective coupling partners in the Suzuki-Miyaura reaction with a variety of electrophiles including electron-rich and electron-poor aryl bromides and -chlorides.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/ol800357c",
+"source": {
+"display_name": "Organic Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W1992611280",
+"title": "Suzuki–Miyaura Cross‐Coupling With Quasi‐Heterogeneous Palladium",
+"publication_year": 2003,
+"cited_by_count": 154,
+"doi": "https://doi.org/10.1002/adsc.200303036",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David A. Conlon"
+}
+},
+{
+"author": {
+"display_name": "Brenda Pipik"
+}
+},
+{
+"author": {
+"display_name": "Simone Ferdinand"
+}
+},
+{
+"author": {
+"display_name": "Carl R. LeBlond"
+}
+},
+{
+"author": {
+"display_name": "John R. Sowa"
+}
+},
+{
+"author": {
+"display_name": "Bill Izzo"
+}
+},
+{
+"author": {
+"display_name": "Paul C. Collins"
+}
+},
+{
+"author": {
+"display_name": "Guo‐Jie Ho"
+}
+},
+{
+"author": {
+"display_name": "J. Michael Williams"
+}
+},
+{
+"author": {
+"display_name": "Yao‐Jun Shi"
+}
+}
+],
+"abstract": "The Suzuki–Miyaura cross‐coupling reaction using heterogeneous Pd/C has a homogeneous component. The soluble palladium concentration increases during the reaction reaching a maximum at ca. 90% conversion before falling to <4 ppm.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adsc.200303036",
+"source": {
+"display_name": "Advanced Synthesis & Catalysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2889065702",
+"title": "Combination of the Suzuki–Miyaura Cross‐Coupling Reaction with Engineered Transaminases",
+"publication_year": 2018,
+"cited_by_count": 55,
+"doi": "https://doi.org/10.1002/chem.201804366",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ayad W. H. Dawood"
+}
+},
+{
+"author": {
+"display_name": "Jonathan F. Bassut"
+}
+},
+{
+"author": {
+"display_name": "Rodrigo O. M. A. de Souza"
+}
+},
+{
+"author": {
+"display_name": "Uwe T. Bornscheuer"
+}
+}
+],
+"abstract": "The combination of enzymatic and chemical reaction steps is one important area of research in organic synthesis, preferentially as cascade reactions in one-pot to improve total conversion and achieve high operational stability. Here, the combination of the Suzuki-Miyaura reaction is described to synthesize biaryl compounds followed by a transamination reaction. Careful optimization of the reaction conditions required for the chemo- and biocatalysis reaction enabled an efficient two-step-one-pot reaction yielding the final chiral amines with excellent optical purity (>99 % ee) in up to 84 % total conversion. Key to the success was the protein engineering of the amine transaminases from Asperguillus fumigatus (4CHI-TA) where single alanine mutations increased the conversion up to 2.3-fold. Finally, the transfer to a continuous flow system after immobilization of the best 4CHI-TA variant is demonstrated.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/chem.201804366",
+"source": {
+"display_name": "Chemistry - A European Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W1967068624",
+"title": "The Origin of Shape Sensitivity in Palladium‐Catalyzed Suzuki–Miyaura Cross Coupling Reactions",
+"publication_year": 2014,
+"cited_by_count": 150,
+"doi": "https://doi.org/10.1002/anie.201400483",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gillian Collins"
+}
+},
+{
+"author": {
+"display_name": "Michael Schmidt"
+}
+},
+{
+"author": {
+"display_name": "Colm O’Dwyer"
+}
+},
+{
+"author": {
+"display_name": "Justin D. Holmes"
+}
+},
+{
+"author": {
+"display_name": "Gerard P. McGlacken"
+}
+}
+],
+"abstract": "The shape sensitivity of Pd catalysts in Suzuki-Miyaura coupling reactions is studied using nanocrystals enclosed by well-defined surface facets. The catalytic performance of Pd nanocrystals with cubic, cuboctahedral and octahedral morphologies are compared. Superior catalytic reactivity is observed for Pd NCs with {100} surface facets compared to {111} facets. The origin of the enhanced reactivity associated with a cubic morphology is related to the leaching susceptibility of the nanocrystals. Molecular oxygen plays a key role in facilitating the leaching of Pd atoms from the surface of the nanocrystals. The interaction of O2 with Pd is itself facet-dependent, which in turn gives rise to more efficient leaching from {100} facets, compared to {111} facets under the reaction conditions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/anie.201400483",
+"source": {
+"display_name": "Angewandte Chemie International Edition"
+}
+}
+},
+{
+"id": "https://openalex.org/W2002615609",
+"title": "Effectiveness of the Suzuki−Miyaura Cross-Coupling Reaction for Solid-Phase Peptide Modification",
+"publication_year": 2007,
+"cited_by_count": 143,
+"doi": "https://doi.org/10.1021/cc700128b",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ngoc‐Duc Doan"
+}
+},
+{
+"author": {
+"display_name": "Steve Bourgault"
+}
+},
+{
+"author": {
+"display_name": "Myriam Létourneau"
+}
+},
+{
+"author": {
+"display_name": "Alain Fournier"
+}
+}
+],
+"abstract": "The Suzuki-Miyaura (SM) cross-coupling reaction has recently become one of the most efficient methods for C-C bond construction opening a wide range of opportunities in organic synthesis. This study focused on the evaluation of the use of the SM reaction to modify peptides using a solid-phase synthesis approach, an avenue that was still not investigated intensively. We used as a peptide model [Ala (1,2,3), Leu (8)]Enk linked to a polystyrene support on which it was previously assembled. The aromatic residues Tyr (4) and Phe (7) of [Ala (1,2,3), Leu (8)]Enk were respectively substituted with p-iodo-Phe, and an SM-related strategy was developed. Results indicated that the reaction conditions involving K 3PO 4 or Na 2CO 3 (base), DMF (solvent), Pd(PPh 3) 4 (catalyst), and temperatures ranging from 50 to 80 degrees C during 20 h were found as optimal. Finally applying those optimal conditions, a series of [Ala (1,2,3), Leu (8)]Enk analogs modified at Tyr (4) or Phe (7) positions was synthesized using diverse boronic acid derivatives.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/cc700128b",
+"source": {
+"display_name": "Journal of Combinatorial Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2797849495",
+"title": "Taming Nickel-Catalyzed Suzuki-Miyaura Coupling: A Mechanistic Focus on Boron-to-Nickel Transmetalation",
+"publication_year": 2018,
+"cited_by_count": 134,
+"doi": "https://doi.org/10.1021/acscatal.8b00933",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Pierre‐Adrien Payard"
+}
+},
+{
+"author": {
+"display_name": "Luca Alessandro Perego"
+}
+},
+{
+"author": {
+"display_name": "Ilaria Ciofini"
+}
+},
+{
+"author": {
+"display_name": "Laurence Grimaud"
+}
+}
+],
+"abstract": "The mechanism of boron-to-nickel transmetalation, the key step of the nickel-catalyzed Suzuki-Miyaura (S-M) coupling, was examined both experimentally and theoretically. Dinuclear μ-hydroxo-bridged complexes formed by reaction of trans -[ArNi(PR 3 ) 2 X] with hydroxide are not directly involved in transmetalation, but they rather act as a resting state for the catalyst. The base/boronic acid ratio is the crucial parameter, as it modulates the extent of formation of these dinuclear species and thus tunes the catalytic activity. These findings explain some limitations encountered in practical applications of nickel-catalyzed S-M couplings and suggest how to tailor the experimental conditions in order to overcome these difficulties.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acscatal.8b00933",
+"source": {
+"display_name": "ACS Catalysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2617435961",
+"title": "Mechanism of the Suzuki–Miyaura Cross-Coupling Reaction Mediated by [Pd(NHC)(allyl)Cl] Precatalysts",
+"publication_year": 2017,
+"cited_by_count": 88,
+"doi": "https://doi.org/10.1021/acs.organomet.7b00114",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Giulia Magi Meconi"
+}
+},
+{
+"author": {
+"display_name": "Sai V. C. Vummaleti"
+}
+},
+{
+"author": {
+"display_name": "Jesús Antonio Luque‐Urrutia"
+}
+},
+{
+"author": {
+"display_name": "Paola Belanzoni"
+}
+},
+{
+"author": {
+"display_name": "Steven P. Nolan"
+}
+},
+{
+"author": {
+"display_name": "Heiko Jacobsen"
+}
+},
+{
+"author": {
+"display_name": "Luigi Cavallo"
+}
+},
+{
+"author": {
+"display_name": "Miquel Solà"
+}
+},
+{
+"author": {
+"display_name": "Albert Poater"
+}
+}
+],
+"abstract": "Density functional theory calculations have been used to investigate the activation mechanism for the precatalyst series [Pd]-X- 1 – 4 derived from [Pd(IPr)(R-allyl)X] species by substitutions at the terminal position of the allyl moiety ([Pd] = Pd(IPr); R = H ( 1 ), Me ( 2 ), gem -Me 2 ( 3 ), Ph ( 4 ), X = Cl, Br). Next, we have investigated the Suzuki–Miyaura cross-coupling reaction for the active catalyst species IPr-Pd(0) using 4-chlorotoluene and phenylboronic acid as substrates and isopropyl alcohol as a solvent. Our theoretical findings predict an upper barrier trend, corresponding to the activation mechanism for the [Pd]-Cl-1–4 series, in good agreement with the experiments. They indeed provide a quantitative explanation of the low yield (12%) displayed by [Pd]-Cl-1 species (Δ G ⧧ ≈ 30.0 kcal/mol) and of the high yields (≈90%) observed in the case of [Pd]-Cl-2–4 complexes (Δ G ⧧ ≈ 20.0 kcal/mol). Additionally, the studied Suzuki–Miyaura reaction involving the IPr-Pd(0) species is calculated to be thermodynamically favorable and kinetically facile. Similar investigations for the [Pd]-Br-1–4 series, derived from [Pd(IPr)(R-allyl)Br], indicate that the oxidative addition step for IPr-Pd(0) -mediated catalysis with 4-bromotoluene is kinetically more favored than that with 4-chlorotoluene. Finally, we have explored the potential of Ni-based complexes [Ni((IPr)(R-allyl)X] (X = Cl, Br) as Suzuki–Miyaura reaction catalysts. Apart from a less endergonic reaction energy profile for both precatalyst activation and catalytic cycle, a steep increase in the predicted upper energy barriers (by 2.0–15.0 kcal/mol) is calculated in the activation mechanism for the [Ni]-X-1–4 series compared to the [Pd]-X-1–4 series. Overall, these results suggest that Ni-based precatalysts are expected to be less active than the Pd-based precatalysts for the studied Suzuki–Miyaura reaction.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acs.organomet.7b00114",
+"source": {
+"display_name": "Organometallics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2122131528",
+"title": "Nanonickel‐Catalyzed Suzuki–Miyaura Cross‐Couplings in Water",
+"publication_year": 2015,
+"cited_by_count": 130,
+"doi": "https://doi.org/10.1002/anie.201505136",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sachin Handa"
+}
+},
+{
+"author": {
+"display_name": "Eric D. Slack"
+}
+},
+{
+"author": {
+"display_name": "Bruce H. Lipshutz"
+}
+}
+],
+"abstract": "Nickel nanoparticles, formed in situ and used in combination with micellar catalysis, catalyze Suzuki-Miyaura cross-couplings in water under very mild reaction conditions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/anie.201505136",
+"source": {
+"display_name": "Angewandte Chemie International Edition"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2031167317",
+"title": "Selection of boron reagents for Suzuki–Miyaura coupling",
+"publication_year": 2014,
+"cited_by_count": 1750,
+"doi": "https://doi.org/10.1039/c3cs60197h",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alastair J. J. Lennox"
+}
+},
+{
+"author": {
+"display_name": "Guy C. Lloyd‐Jones"
+}
+}
+],
+"abstract": "Suzuki-Miyaura (SM) cross-coupling is arguably the most widely-applied transition metal catalysed carbon-carbon bond forming reaction to date. Its success originates from a combination of exceptionally mild and functional group tolerant reaction conditions, with a relatively stable, readily prepared and generally environmentally benign organoboron reagent. A variety of such reagents have been developed for the process, with properties that have been tailored for application under specific SM coupling conditions. This review analyses the seven main classes of boron reagent that have been developed. The general physical and chemical properties of each class of reagent are evaluated with special emphasis on the currently understood mechanisms of transmetalation. The methods to prepare each reagent are outlined, followed by example applications in SM coupling.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/c3cs60197h",
+"source": {
+"display_name": "Chemical Society Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2081892602",
+"title": "Kinetic Data for the Transmetalation/Reductive Elimination in Palladium‐Catalyzed Suzuki–Miyaura Reactions: Unexpected Triple Role of Hydroxide Ions Used as Base",
+"publication_year": 2011,
+"cited_by_count": 496,
+"doi": "https://doi.org/10.1002/chem.201001911",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christian Andre Amatore"
+}
+},
+{
+"author": {
+"display_name": "Anny Jutand"
+}
+},
+{
+"author": {
+"display_name": "Gaëtan Le Duc"
+}
+}
+],
+"abstract": "The mechanism of the reaction of trans-[ArPdX(PPh(3))(2)] (Ar=p-Z-C(6)H(4); Z=CN, F, H; X=I, Br, Cl) with Ar'B(OH)(2) (Ar'=p-Z'-C(6)H(4); Z'=CN, H, OMe) has been established in DMF in the presence of the base OH(-) in the context of real palladium-catalyzed Suzuki-Miyaura reactions. The formation of the cross-coupling product ArAr' and [Pd(0)(PPh(3))(3)] has been followed through the application of electrochemical techniques. Kinetic data have been obtained for the first time, with determination of the observed rate constant, k(obs), of the overall reaction. trans-[ArPdX(PPh(3))(2)] is not reactive in the absence of the base. The base OH(-) plays three roles. It favors the reaction: 1) by formation of trans-[ArPd(OH)(PPh(3))(2)], a key complex which, in contrast to trans-[ArPdX(PPh(3))(2)], reacts with Ar'B(OH)(2) (rate-determining transmetalation), and 2) by unexpected promotion of the reductive elimination from the intermediate trans-[ArPdAr'(PPh(3))(2)], which generates ArAr' and a Pd(0) species. Conversely, the base OH(-) disfavors the reaction by formation of the unreactive anionic Ar'B(OH)(3)(-). As a consequence of these antagonistic effects of OH(-), the overall reactivity is controlled by the concentration of OH(-) and passes through a maximum as the concentration of OH(-) is increased. Therefore, the base favors the rate-determining transmetalation and unexpectedly also the reductive elimination.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/chem.201001911",
+"source": {
+"display_name": "Chemistry - A European Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2318661426",
+"title": "Computational Perspective on Pd-Catalyzed C–C Cross-Coupling Reaction Mechanisms",
+"publication_year": 2013,
+"cited_by_count": 448,
+"doi": "https://doi.org/10.1021/ar400080r",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Max García Melchor"
+}
+},
+{
+"author": {
+"display_name": "Ataualpa Albert Carmo Braga"
+}
+},
+{
+"author": {
+"display_name": "Agustí Lledós"
+}
+},
+{
+"author": {
+"display_name": "Gregori Ujaque"
+}
+},
+{
+"author": {
+"display_name": "Feliu Maseras"
+}
+}
+],
+"abstract": "Palladium-catalyzed C-C cross-coupling reactions (Suzuki-Miyaura, Negishi, Stille, Sonogashira, etc.) are among the most useful reactions in modern organic synthesis because of their wide scope and selectivity under mild conditions. The many steps involved and the availability of competing pathways with similar energy barriers cause the mechanism to be quite complicated. In addition, the short-lived intermediates are difficult to detect, making it challenging to fully characterize the mechanism of these reactions using purely experimental techniques. Therefore, computational chemistry has proven crucial for elucidating the mechanism and shaping our current understanding of these processes. This mechanistic elucidation provides an opportunity to further expand these reactions to new substrates and to refine the selectivity of these reactions. During the past decade, we have applied computational chemistry, mostly using density functional theory (DFT), to the study of the mechanism of C-C cross-coupling reactions. This Account summarizes the results of our work, as well as significant contributions from others. Apart from a few studies on the general features of the catalytic cycles that have highlighted the existence of manifold competing pathways, most studies have focused on a specific reaction step, leading to the analysis of the oxidative addition, transmetalation, and reductive elimination steps of these processes. In oxidative addition, computational studies have clarified the connection between coordination number and selectivity. For transmetalation, computation has increased the understanding of different issues for the various named reactions: the role of the base in the Suzuki-Miyaura cross-coupling, the factors distinguishing the cyclic and open mechanisms in the Stille reaction, the identity of the active intermediates in the Negishi cross-coupling, and the different mechanistic alternatives in the Sonogashira reaction. We have also studied the closely related direct arylation process and highlighted the role of an external base as proton abstractor. Finally, we have also rationalized the effect of ligand substitution on the reductive elimination process. Computational chemistry has improved our understanding of palladium-catalyzed cross-coupling processes, allowing us to identify the mechanistic complexity of these reactions and, in a few selected cases, to fully clarify their mechanisms. Modern computational tools can deal with systems of the size and complexity involved in cross-coupling and have a continuing role in solving specific problems in this field.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/ar400080r",
+"source": {
+"display_name": "Accounts of Chemical Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2089021470",
+"title": "A DFT Study of the Full Catalytic Cycle of the Suzuki−Miyaura Cross-Coupling on a Model System",
+"publication_year": 2006,
+"cited_by_count": 444,
+"doi": "https://doi.org/10.1021/om060380i",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ataualpa Albert Carmo Braga"
+}
+},
+{
+"author": {
+"display_name": "Gregori Ujaque"
+}
+},
+{
+"author": {
+"display_name": "Feliu Maseras"
+}
+}
+],
+"abstract": "A computational study with the Becke3LYP DFT functional is carried out on the cross-coupling reaction of vinyl bromide H 2 C CHBr and vinylboronic acid H 2 C CHB(OH) 2 catalyzed by palladium diphosphine [Pd(PH 3 ) 2 ] in the presence of an excess of base OH - . The full catalytic cycle is computed, starting from the separated reactants and the catalyst and finishing with the cross-coupled product and the regeneration of the catalyst. The different stages in the cycle (oxidative addition, isomerization, transmetalation, reductive elimination) are characterized through calculation of the corresponding intermediates and transition states. Different alternative mechanisms are considered, depending on the number of phosphine ligands at palladium, and on the cis or trans isomery around the metal center. The results indicate the existence of a number of competitive pathways of reasonably low energy.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/om060380i",
+"source": {
+"display_name": "Organometallics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2067037371",
+"title": "Computational Characterization of the Role of the Base in the Suzuki−Miyaura Cross-Coupling Reaction",
+"publication_year": 2005,
+"cited_by_count": 437,
+"doi": "https://doi.org/10.1021/ja050583i",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ataualpa Albert Carmo Braga"
+}
+},
+{
+"author": {
+"display_name": "Nelson H. Morgon"
+}
+},
+{
+"author": {
+"display_name": "Gregori Ujaque"
+}
+},
+{
+"author": {
+"display_name": "Feliu Maseras"
+}
+}
+],
+"abstract": "The role of the base in the transmetalation step of the Suzuki-Miyaura cross-coupling reaction is analyzed computationally by means of DFT calculations with the Becke3LYP functional. The model system studied consists of Pd(CH=CH2)(PH3)2Br as the starting catalyst complex, CH2=CHB(OH)2 as the organoboronic acid, and OH- as the base. The two main mechanistic proposals, consisting of the base attacking first either the palladium complex or the organoboronic acid, are evaluated through geometry optimization of the corresponding intermediates and transition states. Supplementary calculations are carried out on the uncatalyzed reaction and on a process where the starting complex is Pd(CH=CH2)(PH3)2(OH). These calculations, considered together with available experimental data, strongly suggest that the main mechanism of transmetalation in the catalytic cycle starts with the reaction of the base and the organoboronic acid.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/ja050583i",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2537845408",
+"title": "Suzuki–Miyaura cross-coupling optimization enabled by automated feedback",
+"publication_year": 2016,
+"cited_by_count": 217,
+"doi": "https://doi.org/10.1039/c6re00153j",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brandon J. Reizman"
+}
+},
+{
+"author": {
+"display_name": "Yi-Ming Wang"
+}
+},
+{
+"author": {
+"display_name": "Stephen L. Buchwald"
+}
+},
+{
+"author": {
+"display_name": "Klavs F. Jensen"
+}
+}
+],
+"abstract": "An automated, droplet-flow microfluidic system explores and optimizes Pd-catalyzed Suzuki-Miyaura cross-coupling reactions. A smart optimal DoE-based algorithm is implemented to increase the turnover number and yield of the catalytic system considering both discrete variables-palladacycle and ligand-and continuous variables-temperature, time, and loading-simultaneously. The use of feedback allows for experiments to be run with catalysts and under conditions more likely to produce an optimum; consequently complex reaction optimizations are completed within 96 experiments. Response surfaces predicting reaction performance near the optima are generated and validated. From the screening results, shared attributes of successful precatalysts are identified, leading to improved understanding of the influence of ligand selection upon transmetalation and oxidative addition in the reaction mechanism. Dialkylbiarylphosphine, trialkylphosphine, and bidentate ligands are assessed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/c6re00153j",
+"source": {
+"display_name": "Reaction Chemistry & Engineering"
+}
+}
+},
+{
+"id": "https://openalex.org/W1999754935",
+"title": "Computational study of the transmetalation process in the Suzuki–Miyaura cross-coupling of aryls",
+"publication_year": 2006,
+"cited_by_count": 184,
+"doi": "https://doi.org/10.1016/j.jorganchem.2006.02.015",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ataualpa Albert Carmo Braga"
+}
+},
+{
+"author": {
+"display_name": "Nelson H. Morgon"
+}
+},
+{
+"author": {
+"display_name": "Gregori Ujaque"
+}
+},
+{
+"author": {
+"display_name": "Agustí Lledós"
+}
+},
+{
+"author": {
+"display_name": "Feliu Maseras"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jorganchem.2006.02.015",
+"source": {
+"display_name": "Journal of Organometallic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2001371639",
+"title": "Role of the Base and Control of Selectivity in the Suzuki–Miyaura Cross‐Coupling Reaction",
+"publication_year": 2014,
+"cited_by_count": 151,
+"doi": "https://doi.org/10.1002/cctc.201301080",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Carlos F. R. A. C. Lima"
+}
+},
+{
+"author": {
+"display_name": "Ana S. M. C. Rodrigues"
+}
+},
+{
+"author": {
+"display_name": "Vera L. M. Silva"
+}
+},
+{
+"author": {
+"display_name": "Artur M. S. Silva"
+}
+},
+{
+"author": {
+"display_name": "Luís M. N. B. F. Santos"
+}
+}
+],
+"abstract": "The outcome of the Suzuki–Miyaura cross‐coupling for the direct competition reaction between two boronic acids was evaluated under routine synthesis conditions. The reaction selectivity was found to depend on the amount of the base used, with fewer bases favoring the reactivity of the boronic acid with lower p K a (stronger acid). The dependence of the reaction selectivity on base stoichiometry was found to increase with the increase in the difference in the p K a values of the competing boronic acids. These results confirm a relationship between acid–base chemistry and the Suzuki–Miyaura reaction catalytic cycle. Moreover, the results indicate that under these specific conditions, the most reactive organoboron species toward transmetalation is the borate anion RB(OH) 3 − instead of the neutral boronic acid RB(OH) 2. Hence, the main role of the base in the reaction mechanism is to increase the reactivity of the boronic acid toward the Pd–halide complex by converting it into the respective organoborate. In addition, boric acid, an important reaction byproduct, affects the selectivity in the Suzuki reaction because its gradual formation in the reaction medium disturbs the acid–base equilibrium.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/cctc.201301080",
+"source": {
+"display_name": "ChemCatChem"
+}
+}
+},
+{
+"id": "https://openalex.org/W2582260248",
+"title": "A Robust and Efficient Pd3Cluster Catalyst for the Suzuki Reaction and Its Odd Mechanism",
+"publication_year": 2017,
+"cited_by_count": 145,
+"doi": "https://doi.org/10.1021/acscatal.6b02527",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fangyu Fu"
+}
+},
+{
+"author": {
+"display_name": "Xiang Ling Ji"
+}
+},
+{
+"author": {
+"display_name": "Hao Cheng"
+}
+},
+{
+"author": {
+"display_name": "Longjiu Cheng"
+}
+},
+{
+"author": {
+"display_name": "Hanbao Chong"
+}
+},
+{
+"author": {
+"display_name": "Shuxin Wang"
+}
+},
+{
+"author": {
+"display_name": "Peng Li"
+}
+},
+{
+"author": {
+"display_name": "Shiqiang Wei"
+}
+},
+{
+"author": {
+"display_name": "Manzhou Zhu"
+}
+},
+{
+"author": {
+"display_name": "Yadong Li"
+}
+}
+],
+"abstract": "The palladium-catalyzed Suzuki–Miyaura coupling reaction is one of the most versatile and powerful tools for constructing synthetically useful unsymmetrical aryl–aryl bonds. In designing a Pd cluster as a candidate for efficient catalysis and mechanistic investigations, it was envisaged to study a case intermediate between, although very different from, the “classic” Pd(0)L n and Pd nanoparticle families of catalysts. In this work, the cluster [Pd 3 Cl(PPh 2 ) 2 (PPh 3 ) 3 ] + [SbF 6 ] − (abbreviated Pd 3 Cl ) was synthesized and fully characterized as a remarkably robust framework that is stable up to 170 °C and fully air-stable. Pd 3 Cl was found to catalyze the Suzuki–Miyaura C–C cross-coupling of a variety of aryl bromides and arylboronic acids under ambient aerobic conditions. The reaction proceeds while keeping the integrity of the cluster framework all along the catalytic cycle via the intermediate Pd 3 Ar, as evidenced by mass spectrometry and quick X-ray absorption fine structure. In the absence of the substrate under the reaction conditions, the Pd 3 OH species was detected by mass spectrometry, which strongly favors the “oxo-Pd” pathway for the transmetalation step involving substitution of the Cl ligand by OH followed by binding of the OH ligand with the arylboronic acid. The kinetics of the Suzuki–Miyaura reaction shows a lack of an induction period, consistent with the lack of cluster dissociation. This study may provide new perspectives for the catalytic mechanisms of C–C cross-coupling reactions catalyzed by metal clusters.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acscatal.6b02527",
+"source": {
+"display_name": "ACS Catalysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2729344465",
+"title": "Combined Theoretical and Experimental Studies of Nickel-Catalyzed Cross-Coupling of Methoxyarenes with Arylboronic Esters via C–O Bond Cleavage",
+"publication_year": 2017,
+"cited_by_count": 129,
+"doi": "https://doi.org/10.1021/jacs.7b04279",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Martin C. Schwarzer"
+}
+},
+{
+"author": {
+"display_name": "Ryosuke Konno"
+}
+},
+{
+"author": {
+"display_name": "Takayuki Hojo"
+}
+},
+{
+"author": {
+"display_name": "Akimichi Ohtsuki"
+}
+},
+{
+"author": {
+"display_name": "Keisuke Nakamura"
+}
+},
+{
+"author": {
+"display_name": "Ayaka Yasutome"
+}
+},
+{
+"author": {
+"display_name": "Hiroaki Takahashi"
+}
+},
+{
+"author": {
+"display_name": "Toshiaki Shimasaki"
+}
+},
+{
+"author": {
+"display_name": "Mamoru Tobisu"
+}
+},
+{
+"author": {
+"display_name": "Naoto Chatani"
+}
+}
+],
+"abstract": "Nickel(0)-catalyzed cross-coupling of methoxyarenes through C-O bond activation has been the subject of considerable research because of their favorable features compared with those of the cross-coupling of aryl halides, such as atom economy and efficiency. In 2008, we have reported nickel/PCy3-catalyzed cross-coupling of methoxyarenes with arylboronic esters in which the addition of a stoichiometric base such as CsF is essential for the reaction to proceed. Recently, we have also found that the scope of the substrate in the Suzuki-Miyaura-type cross-coupling of methoxyarenes can be greatly expanded by using 1,3-dicyclohexylimidazol-2-ylidene (ICy) as the ligand. Interestingly, a stoichiometric amount of external base is not required for the nickel/ICy-catalyzed cross-coupling. For the mechanism and origin of the effect of the external base to be elucidated, density functional theory calculations are conducted. In the nickel/PCy3-catalyzed reactions, the activation energy for the oxidative addition of the C(aryl)-OMe bond is too high to occur under the catalytic conditions. However, the oxidative addition process becomes energetically feasible when CsF and an arylboronic ester interact with a Ni(PCy3)2/methoxyarene fragment to form a quaternary complex. In the nickel/ICy-catalyzed reactions, the oxidative addition of the C(aryl)-OMe bond can proceed more easily without the aid of CsF because the nickel-ligand bonds are stronger and therefore stabilize the transition state. The subsequent transmetalation from an Ar-Ni-OMe intermediate is determined to proceed through a pathway with lower energies than those required for β-hydrogen elimination. The overall driving force of the reaction is the reductive elimination to form the carbon-carbon bond.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jacs.7b04279",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2038575171",
+"title": "The Transmetalation Process in Suzuki–Miyaura Reactions: Calculations Indicate Lower Barrier via Boronate Intermediate",
+"publication_year": 2014,
+"cited_by_count": 109,
+"doi": "https://doi.org/10.1002/cctc.201402326",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Manuel Á. Ortuño"
+}
+},
+{
+"author": {
+"display_name": "Agustí Lledós"
+}
+},
+{
+"author": {
+"display_name": "Feliu Maseras"
+}
+},
+{
+"author": {
+"display_name": "Gregori Ujaque"
+}
+}
+],
+"abstract": "Recent experimental reports have called into question the validity of the boronate mechanism (through a RB(OH)3− intermediate) for the transmetalation step in the Suzuki–Miyaura cross‐coupling, favoring instead the palladium hydroxo pathway (through an [LnPd(R′)(OH)] intermediate). Herein we report DFT calculations with the M06 functional performed on realistic model systems, including a combination of explicit solvent molecules along with a continuum method. These computational results support the boronate mechanism. The mechanistic proposal is shown to be compatible with the available experimental evidence.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/cctc.201402326",
+"source": {
+"display_name": "ChemCatChem"
+}
+}
+},
+{
+"id": "https://openalex.org/W3144449503",
+"title": "Stereoselective Palladium-Catalyzed Base-Free Suzuki–Miyaura Cross-Coupling of Tetrasubstituted gem-Difluoroalkenes: An Experimental and Computational Study",
+"publication_year": 2021,
+"cited_by_count": 93,
+"doi": "https://doi.org/10.1021/acscatal.0c05141",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yanhui Wang"
+}
+},
+{
+"author": {
+"display_name": "Xiaotian Qi"
+}
+},
+{
+"author": {
+"display_name": "Qiao Ma"
+}
+},
+{
+"author": {
+"display_name": "Peng Liu"
+}
+},
+{
+"author": {
+"display_name": "Gavin Chit Tsui"
+}
+}
+],
+"abstract": "Palladium-catalyzed Suzuki–Miyaura cross-coupling reactions are among the most powerful tools for constructing carbon–carbon bonds. Moreover, the selective coupling between gem -difluoroalkenes and boronic acids via the C–F bond activation can lead to pharmaceutically relevant monofluoroalkene compounds. Therefore, synthetic methods that produce multisubstituted monofluoroalkenes with high levels of stereocontrol are of significance. We herein describe the diastereoselective synthesis of a wide range of densely functionalized tetrasubstituted ( E )-monofluoroalkenes via Pd(0)-catalyzed base-free Suzuki–Miyaura cross-couplings. The reaction design was supported by computational studies of the key C–F bond activation step. Density functional theory (DFT) calculations elucidated an intriguing reaction pathway favoring a formal [4 + 1] cycloaddition of Pd(0), followed by 1,5-sigmatropic fluoride migration, assisted by the chelation of the ester-substituent group to Pd center. This mechanism fittingly rationalizes the decreased C–F bond strength for subsequent cleavage (rate-determining step) and the complete control of stereoselectivity, which are consistent with the experimental observations. The C–F bond activation generates a vinylpalladium(II) fluoride intermediate, which readily undergoes transmetalation with boronic acids and therefore does not require assistance from an extraneous base.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acscatal.0c05141",
+"source": {
+"display_name": "ACS Catalysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W1979846894",
+"title": "Mechanistic insights into the transmetalation step of a Suzuki–Miyaura reaction of 2(4)-bromopyridines: characterization of an intermediate",
+"publication_year": 2008,
+"cited_by_count": 80,
+"doi": "https://doi.org/10.1016/j.tet.2008.05.018",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cristina Sicre"
+}
+},
+{
+"author": {
+"display_name": "Ataualpa Albert Carmo Braga"
+}
+},
+{
+"author": {
+"display_name": "Feliu Maseras"
+}
+},
+{
+"author": {
+"display_name": "María Magdalena Cid"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.tet.2008.05.018",
+"source": {
+"display_name": "Tetrahedron"
+}
+}
+},
+{
+"id": "https://openalex.org/W4214831091",
+"title": "Potassium Trimethylsilanolate-Promoted, Anhydrous Suzuki–Miyaura Cross-Coupling Reaction Proceeds via the “Boronate Mechanism”: Evidence for the Alternative Fork in the Trail",
+"publication_year": 2022,
+"cited_by_count": 68,
+"doi": "https://doi.org/10.1021/jacs.1c08283",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Connor P. Delaney"
+}
+},
+{
+"author": {
+"display_name": "Daniel P. Marron"
+}
+},
+{
+"author": {
+"display_name": "Alexander S. Shved"
+}
+},
+{
+"author": {
+"display_name": "Richard N. Zare"
+}
+},
+{
+"author": {
+"display_name": "Robert M. Waymouth"
+}
+},
+{
+"author": {
+"display_name": "Scott E. Denmark"
+}
+}
+],
+"abstract": "Previous studies have shown that the critical transmetalation step in the Suzuki-Miyaura cross-coupling proceeds through a mechanism wherein an arylpalladium hydroxide complex reacts with an aryl boronic acid, termed the oxo-palladium pathway. Moreover, these same studies have established that the reaction between an aryl boronate and an arylpalladium halide complex (the boronate pathway) is prohibitively slow. Herein, studies on isolated intermediates, along with kinetic analysis, have demonstrated that the Suzuki-Miyaura reaction promoted by potassium trimethylsilanolate (TMSOK) proceeds through the boronate pathway, in contrast with other, established systems. Furthermore, an unprecedented, binuclear palladium(I) complex containing a μ-phenyl bridging ligand was characterized by NMR spectroscopy, mass spectrometry, and computational methods. Density functional theory (DFT) calculations suggest that the binuclear complex exhibits an open-shell ground electronic state, and reaction kinetics implicate the complex in the catalytic cycle. These results expand the breadth of potential mechanisms by which the Suzuki-Miyaura reaction can occur, and the novel binuclear palladium complex discovered has broad implications for palladium-mediated cross-coupling reactions of aryl halides.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jacs.1c08283",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2040380669",
+"title": "Melamine and Melamine-Formaldehyde Polymers as Ligands for Palladium and Application to Suzuki–Miyaura Cross-Coupling Reactions in Sustainable Solvents",
+"publication_year": 2014,
+"cited_by_count": 68,
+"doi": "https://doi.org/10.1021/jo402799t",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Grant A. Edwards"
+}
+},
+{
+"author": {
+"display_name": "Mitchell A. Trafford"
+}
+},
+{
+"author": {
+"display_name": "Alaina E. Hamilton"
+}
+},
+{
+"author": {
+"display_name": "Audrey M. Buxton"
+}
+},
+{
+"author": {
+"display_name": "Matthew C. Bardeaux"
+}
+},
+{
+"author": {
+"display_name": "Justin M. Chalker"
+}
+}
+],
+"abstract": "The Suzuki-Miyaura cross-coupling reaction is a foundation stone of modern organic synthesis, as evidenced by its widespread use in the preparation of pharmaceuticals, agrochemicals, polymers, and other functional materials. With the prevalence of this venerable reaction in industrial synthesis, it is prudent to ensure its application adheres to the tenets of green chemistry. The introduction of cross-coupling catalysts that are active in sustainable solvents is therefore an important endeavor. In this report, a melamine-palladium complex is introduced as a versatile catalyst for the Suzuki-Miyaura cross-coupling reaction. This catalyst is soluble and active in both water and the renewable organic solvent ethyl lactate. The melamine-palladium catalyst can also be cross-linked by reaction with formaldehyde to generate an insoluble polymeric catalyst that can be recovered after the cross-coupling. The melamine-palladium system is inexpensive, easy to handle, bench-stable, and effective in catalysis in the presence of a variety of impurities (high cross-coupling yields were obtained in reactions run in unfiltered river water to illustrate this final point). Additionally, investigations reported herein revealed an intriguing relationship between catalytic efficiency and the base employed in the cross-coupling reaction. Implications for the mechanism of transmetalation in aqueous Suzuki-Miyaura cross-coupling reaction are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jo402799t",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2546508381",
+"title": "Mechanism of Nickel-Catalyzed Selective C–N Bond Activation in Suzuki-Miyaura Cross-Coupling of Amides: A Theoretical Investigation",
+"publication_year": 2016,
+"cited_by_count": 62,
+"doi": "https://doi.org/10.1021/acs.joc.6b02093",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Liu Leo Liu"
+}
+},
+{
+"author": {
+"display_name": "Peng Chen"
+}
+},
+{
+"author": {
+"display_name": "Ying Sun"
+}
+},
+{
+"author": {
+"display_name": "Yile Wu"
+}
+},
+{
+"author": {
+"display_name": "Su Chen"
+}
+},
+{
+"author": {
+"display_name": "Jun Zhu"
+}
+},
+{
+"author": {
+"display_name": "Yufen Zhao"
+}
+}
+],
+"abstract": "In textbooks, the low reactivity of amides is attributed to the strong resonance stability. However, Garg and co-workers recently reported the Ni-catalyzed activation of robust amide C-N bonds, leading to conversions of amides into esters, ketones, and other amides with high selectivity. Among them, the Ni-catalyzed Suzuki-Miyaura coupling (SMC) of N-benzyl-N-tert-butoxycarbonyl (N-Bn-N-Boc) amides with pinacolatoboronate (PhBpin) was performed in the presence of K3PO4 and water. Water significantly enhanced the reaction. With the aid of density functional theory (DFT) calculations, the present study explored the mechanism of the aforementioned SMC reaction as well as analyzed the weakening of amide C-N bond by N-functionalization. The most favorable pathway includes four basic steps: oxidative addition, protonation, transmetalation, and reductive elimination. Comparing the base- and water-free process, the transmetalation step with the help of K3PO4 and water is significantly more facile. Water efficiently protonates the basic N(Boc) (Bn) group to form a neutral HN(Boc) (Bn), which is easily removed. The transmetalation step is the rate-determining step with an energy barrier of 25.6 kcal/mol. Further, a DFT prediction was carried out to investigate the full catalytic cycle of a cyclic (amino) (aryl)carbene in the Ni-catalyzed SMC of amides, which provided clues for further design of catalysts.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acs.joc.6b02093",
+"source": {
+"display_name": "The Journal of Organic Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2995503488",
+"title": "Ni-Catalyzed Enantioconvergent Coupling of Epoxides with Alkenylboronic Acids: Construction of Oxindoles Bearing Quaternary Carbons",
+"publication_year": 2019,
+"cited_by_count": 48,
+"doi": "https://doi.org/10.31635/ccschem.019.201900064",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Liang Wu"
+}
+},
+{
+"author": {
+"display_name": "Guoqiang Yang"
+}
+},
+{
+"author": {
+"display_name": "Wanbin Zhang"
+}
+}
+],
+"abstract": "Open AccessCCS ChemistryCOMMUNICATION1 Apr 2020Ni-Catalyzed Enantioconvergent Coupling of Epoxides with Alkenylboronic Acids: Construction of Oxindoles Bearing Quaternary Carbons Liang Wu†, Guoqiang Yang† and Wanbin Zhang Liang Wu† Shanghai Key Laboratory for Molecular Engineering of Chiral Drugs, School of Chemistry and Chemical Engineering, Shanghai Jiao Tong University, Shanghai 200240 (China) , Guoqiang Yang† Shanghai Key Laboratory for Molecular Engineering of Chiral Drugs, School of Chemistry and Chemical Engineering, Shanghai Jiao Tong University, Shanghai 200240 (China) and Wanbin Zhang *Corresponding author: E-mail Address: [email protected] Shanghai Key Laboratory for Molecular Engineering of Chiral Drugs, School of Chemistry and Chemical Engineering, Shanghai Jiao Tong University, Shanghai 200240 (China) https://doi.org/10.31635/ccschem.019.201900064 SectionsSupplemental MaterialAboutAbstractPDF ToolsAdd to favoritesTrack Citations ShareFacebookTwitterLinked InEmail We have developed a nickel- nickel/bisphosphine-catalyzed stereoconvergent cross-coupling reaction of epoxides with alkenylboronic acids. Racemic spiroepoxyoxindoles were converted to chiral homoallylic alcohols bearing quaternary carbon stereogenic centers via a stereoablative enantioconvergent transformation. The subsequently fabricated oxindoles-carrying quaternary carbon products were obtained in good yields and enantioselectivity. A wide range of substrates and alkenylboronic acids was tolerated under the catalytic system. This reaction provided a rare example of a nickel-catalyzed enantioselective cross-coupling reaction of tertiary alkyl electrophiles and an enantioconvergent transformation of racemic epoxides, beneficial as a low-cost, sustainable, and efficient catalyst in the preparation of chiral oxindole-containing natural and pharmaceutical compounds. Download figure Download PowerPoint Introduction Enantioconvergent coupling is an efficient process for converting a racemate directly into a product high in chemical yield and with high enantioselectivity during the construction of molecular skeleton via coupling reactions, which circumvent the drawback of stereospecific and kinetic resolution couplings. nickel-Catalyzed enantioconvergent couplings of racemic alkyl electrophiles have become important in the area of coupling reactions due to their ability to construct a wide variety of C–C(sp3) bonds while controlling stereochemistry.1–13 The enantioconvergent coupling of racemic alkyl electrophiles with organometallic reagents has been reported extensively.14–37 Also, the enantioconvergent reductive coupling of two distinguished organohalides has attracted much attention.38–41 However, in general, the alkyl electrophiles for Ni-catalyzed enantioconvergent coupling reactions are limited to secondary alkyl halides or their analogs, which leads to the generation of chiral tertiary carbon stereocenters (Scheme 1a).12–31,38,39 Quaternary carbon stereocenters exist in a wide assortment of natural and pharmaceutical compounds; therefore, the development of efficient methods for the construction of quaternary carbon stereocenters is desired considerably.42–44 The sole example of a highly enantioselective construction of quaternary carbon stereocenters via such reactions was reported very recently by the Fu group (Scheme 1b).45 α-Halo-α-alkyl-β-lactams were coupled with olefins in the presence of a hydrosilane to generate β-lactams bearing a quaternary carbon stereocenter. The Doyle group also reported an example of a Ni-catalyzed stereoconvergent cross-coupling of tertiary electrophiles (aziridine) with a single substrate.46 However, the desired product obtained possessed only 27% enantiomeric excess (ee). Thus, due to the low ee achieved, the consideration of a kinetic resolution process could not be precluded. Scheme 1 | Ni-Catalyzed enantioconvergent cross-coupling of racemic alkyl electrophiles. Download figure Download PowerPoint Taking the above issues into account, the Ni-catalyzed asymmetric couplings of tertiary alkyl electrophiles still impose a significant challenge, possibly due to the difficulty in differentiating between the two faces of the tertiary carbon radical and/or concomitantly controlling the formation of the alkyl–alkyl bonds and the stereochemistry.45–54 Herein, we present the first, favorable Ni-catalyzed enantioconvergent coupling of tertiary alkyl electrophiles with organoboron reagents (Scheme 1c).14–22 We took advantage of the following preexisting knowledge in our strategic experimental design for the Ni-catalyzed enantioconvergent coupling reaction: (1) Ring-opening reactions of epoxides have been recognized as useful transformations owing to their simplicity, high reactivity, and the broad applicability of the alcohol products in organic synthesis and bioactive molecules.55,56 The enantioselective ring-opening of epoxides is one of the most efficient methods for the construction of chiral alcohol compounds and so has attracted much attention from the chemical community. (2) Despite the considerable progress made in this field, the enantioconvergent transformation of racemic epoxides, which could be used to prepare chiral alcohol products with high conversion and high enantioselectivity in an atom economical manner, has not been widely studied.57–63 (3) With respect to the construction of quaternary stereocenters, Pd- and Cu-catalyzed enantioconvergent couplings of 1,1-disubstituted epoxides with nucleophiles were reported by Trost and Nishibayashi, respectively.57,58 A elegant example of redox-triggered C–C coupling of alcohols and 1,1-disubstituted epoxides via iridium catalysis, has been developed by Krische and co-workers.59 However, an installed alkynyl or alkenyl group was required for these examples because of their inherent SN2′ oxidative addition mechanism. (4) On the other hand, Weix and Zhao64 realized the first example of an enantioselective cross-coupling of epoxides with aryl halides catalyzed by a combination of nickel and a chiral titanocene. However, such a catalytic system is limited to meso-epoxides because the enantiodetermining step is the titanium-promoted ring-opening step. (5) With regards to the importance of chiral oxindole skeletons for the discovery of bioactive molecules65–67 and our current work concerning Ni-catalyzed enantioselective reactions,68–71 especially alkenylation, we sought to develop an enantioconvergent alkenylation of spiroepoxyoxindoles.72–75 Hereby, we report a Ni-catalyzed enantioconvergent ring-opening alkenylation of spiroepoxyoxindoles with alkenylboronic acids for the construction of chiral oxindoles bearing a homoallylic alcohol moiety and quaternary carbon stereocenter, in good yields and ees, and with excellent regioselectivity (Scheme 1c). Results and Discussion Spiroepoxyoxindole is an easily accessible and strained compound that has been used in organocatalytic kinetic resolutions previously.74,75 Thus, this compound represents an ideal substrate for testing our proposal. We chose spiroepoxyoxindole 1 and styrenyl boronic acid 10a as the coupling partners to screen reaction conditions. After initial optimization, we screened different chiral ligands systematically (Scheme 2). Unfortunately, Box and Pybox ligands, which showed excellent catalytic activity and enantio-inducing ability in previous reports,13,45 were not suitable for this reaction ( L1 and L2). Gratifyingly, we found that phosphine ligands promoted this reaction to afford the ring-opening alkenylation product 11 regioselectively ( L3– L12). Axially-chiral biphenyl bisphosphine ligands ( L4– L7) with ortho-oxygen substituents gave the desired product in good to excellent yields (62–95%), with good ees (74–78%), while very low ee value was obtained when Binap ( L3) was used as the ligand. Screening of the aryl groups on the phosphine showed that a phenyl group was the best choice ( L7– L9). Other types of chiral ligands, such as monophosphoramide ( L10), an electron-rich bisphosphine ligand bearing center-chirality ( L11), and phosphine–oxazoline ligands ( L12– L13), also enabled the coupling reaction (except L13), but with poor enantio-inducing ability. Thus, the 6,6′-dimethoxy ligand, L7 (MeO-Biphep), was used for the screening of different protecting groups on the nitrogen of the oxindole. A protecting group free substrate was also coupled to give the alkenylation product 12 (Scheme 2) in good yield (89%), but with moderate ee (65%). Several substrates, bearing simple alkyl groups, denoted as R, reacted with 10a to construct the stereocenter with good ee ( 13; 86%, and also see ), but these functional groups could not be removable. Accordingly, we decided to find a removable R group that was also capable of inducing a high level of ee. Thus, we tested allyl-, benzyl-, Boc-, and alkoxylmethyl-type as protecting groups ( 14–19a). To our delight, the reaction of a substrate bearing a benzyloxymethyl acetal (BOM) protecting group (—CH2OBn) gave the corresponding product 19a in good yield (74%) with high ee (84%). With increased ligand loading and employing calcium hydride (CaH2) as an additive (see ), the yield and ee were improved to 86% and 87%, respectively, signifying that CaH2 might function as a desiccant and a base to promote the transmetalation step. Scheme 2 | Condition optimization for the Ni-catalyzed enantioconvergent cross-coupling reactions. Notes: Reactions were carried out on a 0.10 mmol scale using Nickel(II) bromide ethylene glycol dimethyl ether ether complex (NiBr2•glyme; 10 mol %) and ligand (12 mol %) in analytical reagent (AR) grade acetonitrile (MeCN; 1.0 mL) under N2 at 30 °C for 24 h. Isolated yields are shown, as well as ees, determined by high-performance liquid chromatography using a chiral column.aL7 (20 mol %), and calcium hydride (CaH2; 100 mol %) was added as an additive. Download figure Download PowerPoint With the optimized conditions in hand, the substrate scope of this Ni-catalyzed enantioconvergent coupling was examined (Scheme 3). The reaction proceeded efficiently with substrates bearing electron-donating or electron-withdrawing substituents ( 19a– 19n). In general, substrates bearing 4-substituents gave the corresponding chiral oxindole products in good to high yields and ees, especially for substrates bearing halide, vinyl, and phenyl substituents ( 19b– 19i). We also obtained good ees for substrates bearing substituents at 5-positions ( 19j, 19k). Substituents at the 6- or 7-positions gave the corresponding alkenylation products with lower, yet synthetically useful enantioselectivities ( 19l– 19n). Substrates bearing two substituents at different positions of the benzene ring were also converted successfully to their corresponding products ( 19o– 19t). Substituents such as cyclopropanyl, vinyl, bromide, and iodide were tolerated well under the reaction conditions, with the aryl bromide and iodide being highly active for subsequent cross-coupling reactions. Scheme 3 | Scope of spiroepoxyoxindoles. Note: Unless stated otherwise, reactions were carried out on a 0.10 mmol scale using NiBr2•glyme (10 mol %) and (S)-(6,6′-dimethoxybiphenyl-2,2′-diyl)bis(diphenylphosphine) [(S)-MeO-Biphep; L7, 20 mol %)] in AR grade MeCN (1.0 mL) under N2 at 30 °C for 24 h. Isolated yields are shown and ees were determined by high-performance liquid chromatography using a chiral column.aL6 (20 mol %) instead of L7. bL4 (20 mol %) instead of L7. Download figure Download PowerPoint In consideration that halides can be converted into other functional group, we chose 9c as the standard substrate for the examination of the scope of the alkenylboronic acids (Scheme 4). First, substituted styrenylboronic acids were assessed, and the results showed that substituents on the benzene ring of the styrenylboronic acids, irrespective of their position, had no noticeable effect on the reaction ( 19u– 19aj). The enantioselectivity reduced slightly for styrenylboronic acids bearing electron-withdrawing substituents. Again, halide substituents were compatible with the catalytic system. A styrenylboronic acid bearing two substituents also gave the corresponding product in similar yield and ee ( 19ak). The compatibility of an aromatic heterocycle was also examined ( 19al), which showed high enantioselectivity, albeit with a lower yield, compared with the results of styrenylboronic acid. It was also possible to couple 2-alkyl and 2,2-disubstituted vinylboronic with the epoxide substrate with good reactivity and enantioselectivity ( 19am and 19an). However, the reaction of 1,2-disubstituted vinylboronic acid was unsuccessful ( 19ao), possibly due to steric interactions with the bulky tertiary alkyl-nickel species. Currently, we have not yet been able to demonstrate reactivity with alkyl- and phenylboronic acids under this catalytic system. Scheme 4 | Scope of alkenylboronic acids. Note: Reactions were carried out on a 0.10 mmol scale using NiBr2•glyme (10 mol %) and (S)-MeO-Biphep (L7, 20 mol %) in AR grade MeCN (1.0 mL) under N2 at 30 °C for 24 h. Isolated yields are shown under the structures; ees were determined by high-performance liquid chromatography using a chiral column. Download figure Download PowerPoint Further, several transformations of chiral product 19c were conducted to demonstrate the potential utility of this enantioselective coupling reaction (Scheme 5). The homoallylic alcohol moiety of 19c could be converted to chiral tetrahydrofuran skeletons. Using N-bromosuccinimide (NBS) or meta-chloroperoxybenzoic acid (mCPBA) as the electrophilic oxidants, spirofuran-oxindoles 20 and 21, bearing three chiral centers, were prepared in good (85%) and moderate (56%) yields, respectively, with good ees and excellent diastereoselectivities (92% ee, >20∶1 dr and 93% ee, >20∶1 dr, respectively). The N-BOM group could be altered or removed selectively. When 19c was treated with boron trichloride (BCl3), the benzyl (Bn) group of the BOM was removed to generate 22 bearing two hydroxyl groups, while the treatment of 19c with concentrated HCl in EtOH at high temperature yielded the BOM-removed product 23. Notably, both of these reaction conditions did not influence the chiral quaternary stereocenter. By employing a mild hydrogenation system, the olefin bond reduced selectively with deprotection of the Bn group ( 24). When ammonium formate (HCO2NH4) was used as the reductant at a higher temperature, the C–Cl bond was cleaved, giving rise to the oxindole 25, bearing a free N–H group, in good yield (82%) with no loss of ee (94%). Thus, the 4-Cl group could be considered as a protecting group. It is noteworthy that the stepwise alkenylation and reduction of the olefin bond could represent an alternative method for the enantioselective coupling of tertiary electrophiles with alkyl nucleophiles. Scheme 5 | Transformations of 19c using different reagents. Note: (a) NBS, dichloromethane (CH2Cl2), 30 °C; (b) mCPBA, dichloromethane (CH2Cl2), 30 °C; (c) BCl3, CH2Cl2, −78 °C; (d) concentrated hydrochloric acid (conc. HCl), ethanol (EtOH), 60 °C; (e) palladium on carbon (Pd/C), hydrogen balloons (H2 balloon), methanol (MeOH), at room temperature (rt); (f) Pd/C, HCO2NH4, EtOH, reflux. Download figure Download PowerPoint To gain more insight into the stereochemical course of this reaction, we carried out the following two reactions. (1) The enantiopure, (R)– 9c, was subjected to reaction conditions in which a racemic ligand was used with shorter reaction time (Scheme 6a, reaction equation [eq 1]). The results revealed that the ee of the recovered (R)– 9c remained >99%, whereas the ee obtained for the coupling product, (S)– 19c, was only 17%, suggesting that a stereoablative process occurred at or after the irreversible oxidative addition step.76 Based on these results, the regioselectivity of the reaction, and the results of the radical trapping reactions with 2,2,6,6-tetramethylpiperidine-1-oxyl (TEMPO), and 5,5-dimethyl-1-pyrroline N-oxide (DMPO) (see ), a single-electron transfer mechanism via a stabilized tertiary radical intermediate ( 26) is more likely to have occurred during the oxidative addition (Scheme 6b),46,77,78 rather than an SN2-type of oxidative addition of Ni to substrate 9, which would have been expected to favor the less-substituted site of the epoxide.79–81 (2) To understand the reason as to why (S)- 19c was obtained in 17% ee, we carried out the reaction of rac– 9c under standard conditions, but for shorter reaction time (Scheme 6a, eq 2). A slight kinetic resolution effect was observed, indicating (S)-MeO-Biphep matched slightly better with (S)– 9c (Scheme 6b); thus, the ring-opening step of (R)– 9c should be expected to match slightly better with (R)-Segphos to promote the generation of (S)– 19c. Therefore, the fact that (S)– 19c was obtained in 17% ee is reasonable (see Scheme 6a, eq 1). Scheme 6 | Stereochemical course-related experiments and the proposed mechanism for the generation of oxindoles bearing quaternary carbons by the Ni-catalyzed enantioconvergent coupling of epoxides with alkenylboronic acids. Download figure Download PowerPoint Conclusions We have developed a mild chiral bisphosphine ligand-promoted Ni-catalyzed enantioconvergent ring-opening alkenylation of racemic epoxides, to fabricate chiral oxindoles bearing a homoallylic alcohol moiety and quaternary carbon stereocenters, with good to excellent enantiopurity. The catalytic coupling reaction tolerated 2-aryl- and 2-alkyl-substituted vinylboronic acids and a wide range of substrates bearing different substituents. Our preliminary mechanistic study showed that this reaction proceeded via a single-electron transfer oxidative addition mechanism. The development of other challenging enantioselective coupling reactions for the construction of quaternary stereocenters is currently underway in our laboratory and would serve a vital purpose in the streamline fabrication of complex, and enantioenriched carbon framework. Supporting Information Supporting Information is available. Conflict of Interest The authors declare no competing interests. Acknowledgments This research was made possible as a result of a generous grant from the National Natural Science Foundation of China (nos. 21620102003, 21772119, and 21831005) and Shanghai Municipal Education Commission (no. 201701070002E00030). References 1. Rosen B. M.; Quasdorf K. W.; Wilson D. A.; Zhang N.; Resmerita A.-M.; Garg N. K.; Percec V.Nickel-Catalyzed Cross-Couplings Involving Carbon–Oxygen Bonds. Chem. Rev.2011, 111, 1346–1416. Google of A Chem. Google Fu in Google A.; Chem. Google A.; of with and of Chem. Google Fu of Reactions of and Chem. Google Fu Cross-Couplings of and Chem. Google A.; of with and with as Chem. Google of and with Chem. Google Coupling of with and by a the Coupling of Chem. Google Google N. and Reactions of to C–C Bonds. Chem. Google Fu of A to and Google Fu Cross-Couplings of Chem. Google M.; Fu Cross-Couplings of of Racemic Chem. Google Fu of via Chem. Google N. A.; Fu Cross-Couplings of Reactions of Racemic Chem. Google A.; Fu Reactions of Chem. Google A.; N. A.; Fu for Cross-Couplings of Chem. Google Fu Enantioconvergent of Racemic Chem. Google D. A.; Doyle of Google W.; Construction of by a Coupling of Chem. Google 23. Fu Cross-Couplings of with Chem. Google W.; Fu Cross-Couplings of Racemic with Chem. Google M.; Fu for the of Google Fu Reactions of Cross-Couplings of Racemic Chem. Google N. A.; Fu Cross-Couplings of Racemic Chem. Google Fu via with Chem. Google Reactions of with Racemic Chem. Google A.; of Chem. Google D. of of Chem. Google Coupling with A Chem. Google Zhang K.; and of Chem. Google of Chem. Google of Chem. Google of Chem. Google Ni-Catalyzed of and with Google N. of Chem. Google B. M.; Doyle of Chem. Google A.; Coupling Reactions of with Chem. Google Google Quasdorf K. W.; of Quaternary Google Reactions to Quaternary Chem. Google of Quaternary by Chem. Google Fu Enantioconvergent Coupling of and with Google Doyle of Quaternary Carbons by Ni-Catalyzed Chem. Google Liang Fu of Cross-Couplings of Racemic Chem. Google Fu Reactions of Chem. Google W.; Coupling of with Chem. Google K. M.; Cross-Couplings to Quaternary in Chem. Google of with Chem. Google B. Coupling of with Chem. Google M.; of Quaternary via of Chem. Google Zhang K.; A.; by of and Chem. Google and Epoxides in Google Doyle Chemistry of with Chem. Google Trost B. M.; of A of and Chem. Google A.; Reactions of Racemic Epoxides via to Chiral Google Krische C–C Coupling of and and of Quaternary via Chem. Google N.; K. of from Racemic Epoxides in Chem. Google Zhang of Racemic Epoxides for of by a 9, Google and for the Construction of Quaternary Chem. Google N. N.; Zhang to of Chem. Google Weix D. of with Chem. Google of Oxindoles Bearing a at the Google of via of Chem. Google K.; in of Chem. Google M.; Zhang of 9, Google M.; Zhang of Alkenylboronic to Google M.; Zhang and of to Chem. Google Zhang Zhang of Chem. Google D. K.; Doyle of Epoxides with Chem. Google Weix D. of Epoxides with Chem. Google W.; of with of Chem. Google W.; of with and of at the Google B. in from to and Chem. Google N. Fu of A Chem. Google of or Chem. Google B. of with and Reactions that and Chem. Google and of Chem. Google and Coupling of Epoxides and Google Information Chemical research was made possible as a result of a generous grant from the National Natural Science Foundation of China (nos. 21620102003, 21772119, and 21831005) and Shanghai Municipal Education Commission (no. 201701070002E00030).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.31635/ccschem.019.201900064",
+"source": {
+"display_name": "CCS Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W3040170768",
+"title": "Suzuki–Miyaura Cross-Coupling of Sulfoxides",
+"publication_year": 2020,
+"cited_by_count": 46,
+"doi": "https://doi.org/10.1021/acscatal.0c01462",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qianwei Chen"
+}
+},
+{
+"author": {
+"display_name": "Shufeng Wu"
+}
+},
+{
+"author": {
+"display_name": "Shuqin Yan"
+}
+},
+{
+"author": {
+"display_name": "Chengxi Li"
+}
+},
+{
+"author": {
+"display_name": "Hayrul Abduhulam"
+}
+},
+{
+"author": {
+"display_name": "Yanhui Shi"
+}
+},
+{
+"author": {
+"display_name": "Yanfeng Dang"
+}
+},
+{
+"author": {
+"display_name": "Changsheng Cao"
+}
+}
+],
+"abstract": "The utilization of diphenyl sulfoxides as versatile electrophilic coupling partners for the Suzuki–Miyaura reaction via C–S bond cleavage was successfully developed under palladium- N -heterocyclic carbene catalysis. The reactions showed good functional group compatibility, proceeded well under mild conditions, and provided biaryls in yields of up to 96%. A wide range of useful functional groups, such as fluoro, chloro, ether, hydroxyl, amide, cyano, keto, trimethylsilyl (TMS), and ester were tolerated under the reaction conditions; however, the use of phenylboronic anhydride and arylboronic acid pinacol esters generally would lead low yields. Good regioselectivity for the electron-poor phenyl group was achieved when unsymmetrical diphenyl sulfoxides were used. The protocol is applicable at the gram scale even with half the amount of catalyst. Density functional theory calculations were performed to investigate the reaction mechanism, indicating that the reaction occurred through oxidative addition, transmetalation, and reductive elimination to provide the final coupling product.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acscatal.0c01462",
+"source": {
+"display_name": "ACS Catalysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W4200095230",
+"title": "Transmetalation of boronic acids and their derivatives: mechanistic elucidation and relevance to catalysis",
+"publication_year": 2022,
+"cited_by_count": 45,
+"doi": "https://doi.org/10.1039/d1dt02986j",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kohtaro Osakada"
+}
+},
+{
+"author": {
+"display_name": "Yasushi Nishihara"
+}
+}
+],
+"abstract": "The Suzuki-Miyaura reaction (the cross-coupling reaction of boronic acids with organic halides catalysed by Pd complexes) has been recognised as a useful synthetic organic reaction that forms a C(sp2)-C(sp2) bond. The catalytic cycle of the reaction involves the transmetalation of aryl- and alkenylboronic acids with Pd(II) complexes. It migrates the aryl and alkenyl groups of boronic acid to Pd and produces a Pd-C bond. Many studies have investigated the mechanism of transmetalation. They elucidated the mechanism of the organometallic reaction and its role as a fundamental step in catalytic reactions. This perspective reviews studies on the transmetalation of aryl- and alkenylboronic acids with Pd(II) complexes. Emphasis was laid on the structures and chemical properties of the intermediate Pd complexes and the effects of OH- on the pathways of the catalytic Suzuki-Miyaura reaction. The reactions of arylboronic acids with Rh(I)-OH complexes were investigated, which are relevant to the mechanism of Rh-catalysed addition of aryl boronic acids to enones and aldehydes. Recent studies on the transmetalation of boronic acids with other late transition metals such as Fe(II), Co(I), Pt(II), Au(III), and Au(I) are presented with the related catalytic reactions and their utilisation in the synthesis of aromatic molecules and π-conjugated materials.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/d1dt02986j",
+"source": {
+"display_name": "Dalton Transactions"
+}
+}
+},
+{
+"id": "https://openalex.org/W3154318714",
+"title": "Chemo- and Enantioselective Arylation and Alkenylation of Aldehydes Enabled by Nickel/ N -Heterocyclic Carbene Catalysis",
+"publication_year": 2021,
+"cited_by_count": 41,
+"doi": "https://doi.org/10.31635/ccschem.021.202101001",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zi‐Chao Wang"
+}
+},
+{
+"author": {
+"display_name": "Jian Hua Gao"
+}
+},
+{
+"author": {
+"display_name": "Yuan Cai"
+}
+},
+{
+"author": {
+"display_name": "Xiaodong Ye"
+}
+},
+{
+"author": {
+"display_name": "Shi‐Liang Shi"
+}
+}
+],
+"abstract": "Open AccessCCS ChemistryCOMMUNICATION1 Apr 2022Chemo- and Enantioselective Arylation and Alkenylation of Aldehydes Enabled by Nickel/N-Heterocyclic Carbene Catalysis Zi-Chao Wang, Jian Gao, Yuan Cai, Xiaodong Ye and Shi-Liang Shi Zi-Chao Wang State Key Laboratory of Organometallic Chemistry, Center for Excellence in Molecular Synthesis, Shanghai Institute of Organic Chemistry, University of Chinese Academy of Sciences, Chinese Academy of Sciences, Shanghai 200032 , Jian Gao State Key Laboratory of Organometallic Chemistry, Center for Excellence in Molecular Synthesis, Shanghai Institute of Organic Chemistry, University of Chinese Academy of Sciences, Chinese Academy of Sciences, Shanghai 200032 , Yuan Cai State Key Laboratory of Organometallic Chemistry, Center for Excellence in Molecular Synthesis, Shanghai Institute of Organic Chemistry, University of Chinese Academy of Sciences, Chinese Academy of Sciences, Shanghai 200032 , Xiaodong Ye State Key Laboratory of Organometallic Chemistry, Center for Excellence in Molecular Synthesis, Shanghai Institute of Organic Chemistry, University of Chinese Academy of Sciences, Chinese Academy of Sciences, Shanghai 200032 and Shi-Liang Shi *Corresponding author: E-mail Address: [email protected] State Key Laboratory of Organometallic Chemistry, Center for Excellence in Molecular Synthesis, Shanghai Institute of Organic Chemistry, University of Chinese Academy of Sciences, Chinese Academy of Sciences, Shanghai 200032 School of Pharmacy, Fudan University, Shanghai 201203 https://doi.org/10.31635/ccschem.021.202101001 SectionsSupplemental MaterialAboutAbstractPDF ToolsAdd to favoritesDownload CitationsTrack Citations ShareFacebookTwitterLinked InEmail Herein, we report the first highly enantioselective Ni-catalyzed arylation and alkenylation of simple aldehydes using readily available and stable organoboronic esters. This protocol provides various chiral secondary alcohols in high yields and enantioselectivities (up to 97% ee) with a broad scope of substrates, functional groups, and heterocycles. The use of a bulky N-heterocyclic carbene (NHC) ligand for nickel catalyst is the key to high enantiocontrol. The competitive Ni-catalyzed transformations, including Tishchenko reaction, dehydrogenation/hydrogenation reaction, and Suzuki–Miyaura couplings, are avoided. The excellent chemoselectivity is likely due to the application of mild base CsF and η2-coordination of aldehydes with nickel. Download figure Download PowerPoint Introduction Optically active secondary alcohols are common structural motifs in pharmaceutical molecules, natural products, and fine chemicals (Figure 1a).1–3 They can undergo various selective transformations to afford a wide range of significant stereodefined compounds.4,5 Moreover, they also serve as key building blocks for chiral ligand designs for asymmetric catalysis.6 Therefore, asymmetric synthesis of them has attracted tremendous attention over the past few decades.7,8 Transition metal-catalyzed asymmetric additions of organometallic reagents to aldehydes have been recognized as fundamental and straightforward methods due to simultaneous construction of the carbon–carbon bond and stereocenter. Organometallic reagents, including organomagnesium,9,10 -zinc,11,12 -lithium,13 -silane,14,15 and -boron,16–25 have been used in these addition reactions. Particularly, organoborons remain one of the most attractive reagents because of their stability in air and moisture, easy availability, nontoxicity, low cost, and excellent tolerance of various functional groups. Figure 1 | (a–c) Construction of chiral secondary alcohols via asymmetric addition of organoboronic esters to aldehydes. Download figure Download PowerPoint In 1998, Miyaura and co-workers16 reported the first example of Rh(I)-catalyzed asymmetric 1,2-addition to aldehydes with arylboronic acids. Since then, important contributions of the asymmetric addition of organoboron reagents to aldehyde have been made from Zhou et al.,17 Hayashi et al.,18 Amii et al.,19 and Hu et al.20 through the design of chiral ligands for Rh(I) catalysts.8 Ru(II)-catalyzed asymmetric arylborations of aldehydes were also developed by the groups of Miyaura21 and Tang,22 respectively (Figure 1b). Moreover, Bolm and co-workers24,25 developed an efficient synthesis of diaryl secondary alcohols from aldehydes using arylzinc species generated in situ from arylboronic acids and diethylzinc. Despite this significant progress, considerable limitations remain in this field. For example, most of these methodologies require noble metal catalysts, and only a few examples use first-row transition metal catalysts.26,27 More importantly, the substrate scope of these reactions is usually limited to simple aryl groups for organoborons, simple benzaldehydes for the aldehyde partners, arylation of aliphatic aldehydes, or heteroaryl aldehydes with organoborons remain elusive. Furthermore, the asymmetric alkenylboration of aldehydes is rarely explored.28 These methods generally proceed through a traditional η1-coordinating activation of carbonyls by chiral Lewis acidic metal catalysts. While improving the electrophilicity of aldehyde, this activation manner might also facilitate deleterious coordination to heteroatom and enolization of alkyl aldehydes, leading to the limitations mentioned above. Different from Lewis acidic metals, and as an earth-abundant and cost-effective first-row transition metal, nickel has been widely applied to catalyze cross-coupling reactions. Moreover, low-valent nickel has been well-established to enable aldehyde η2-coordination and oxidative cyclization, although the corresponding enantioselective variant is relatively rare.29–39 Recently, Ogoshi and co-workers38 developed an elegant Ni(0)/N-heterocyclic carbene (NHC)-catalyzed enantioselective intramolecular arylation of organosilane reagent. However, Ni(0)-catalyzed intermolecular enantioselective arylboration of simple aldehydes remains elusive, probably due to the lack of suitable chiral ligands. In this context, our group has developed a series of bulky C2-symmetric chiral NHCs,40 termed 7,9-bis(4-methyl-2,6-bis((R)-1-phenylethyl)phenyl)-7H-acenaphtho[1,2-d]imidazol-9-ium-8-ide (ANIPE)- and 1,3-bis(4-methyl-2,6-bis((R)-1-phenylethyl)phenyl)-4,5-dihydro-1H-imidazol-3-ium-2-ide) (SIPE)-type ligands and applied to asymmetric nickel catalysis.41–49 Recently, we disclosed the first general asymmetric arylboration of simple ketones to prepare chiral tertiary alcohols using Ni/NHC catalysis and a rare enantioselective η2-coordinating activation of ketones.47,50–57 Given the importance of chiral secondary alcohols, we became interested in developing asymmetric aldehyde addition of organoborons as a general and efficient approach to prepare chiral secondary alcohols. Compared with ketone addition, Ni-catalyzed aldehyde addition seems trivial; however, it would confront considerable challenges in chemo- and enantiocontrol (Figure 1c). First, different from ketones, aldehydes are more likely to undergo the aldol reaction and would be readily transferred into esters via the Tishchenko reaction in the presence of Ni/NHC catalysis, as has been reported by Ogoshi and co-workers.58 Moreover, unlike tertiary alcohols, secondary alcohols would readily undergo dehydrogenation and further derivatization in the presence of Ni/NHC catalysts.42,59–64 Furthermore, Ni-catalyzed Suzuki–Miyaura couplings of various electrophiles are well-developed,65 posing further challenges for chemoselectivity control. Finally, it would be nontrivial to control enantioselectivity for an intermolecular arylation of aldehyde in a η2-activation manner.38 Herein, we describe a general and efficient Ni/NHC-catalyzed chemo- and enantioselective arylation and alkenylation of aldehydes with readily available organoboronic esters, delivering chiral secondary alcohols in high yields with excellent functional group tolerance and broad substrate scope (Figure 1c). This protocol could be applied for the synthesis of several biologically relevant molecules. Results and Discussion Reaction optimization To assess the feasibility, we evaluated the model reaction of 2-naphthaldehyde ( 1a) with 5,5-dimethyl-2-phenyl-1,3,2-dioxaborinane (PhBneo, 2a) in the presence of 2.0 mol % of Ni(COD)2 and chiral ligand. The reaction was performed in c-hexane at ambient temperature for 16 h using CsF and tBuONa as a base (Table 1). First, we tested some commercially available chiral privileged ligands and found none of them could efficiently deliver the desired product (see Supporting Information for details). However, when chiral NHC L1 [1,3-bis(4-methyl-2,6-bis((R)-1-phenylethyl)phenyl)-1H-imidazol-3-ium-2-ide) (IPE)] was used as the ligand, the desired product alcohol 3a was obtained in 79% yield with 65% ee (entry 1). When switching to the saturated SIPE-type ligand, the enantioselectivity was improved to 75% ee. Although the ligand backbone change to an acenaphthyl group did not affect the enantioselectivity ( L3, entry 3), further increases in the steric hindrance of N-substituents on NHC dramatically improved the enantioselectivity, delivering product 3a in 94% ee (entry 4). During reaction optimization, as expected, significant amounts of byproducts, including diaryl ketone ( B), 2-naphthalenemethanol ( C), and homocoupled esters ( D), were observed. A solvent screening (entries 5–13) proved that c-hexane is the best choice for this transformation, providing 3a with high chemoselectivity [90∶10, 3a∶( B + C + D)] and enantioselectivity (94% ee), although ether-type solvents lead to higher ee value (entries 5 and 6). Intensive examination of the base effect (entries 14–24) revealed that excellent chemoselectivity (97∶3) could be achieved when used CsF as the single base for in situ catalyst generation and activator of PhBneo, offering the product in nearly quantitative yield (95% isolated yield) with excellent enantioselectivity (94% ee). CsF presumably facilitates the transmetalation of organoboron to the Ni catalyst, thus retarding the formation of ester byproduct D. Moreover, the presence of CsF might inhibit the generation of undesired Ni–H complex, which leads to fewer amounts of B and C. Finally, controlled experiments using other organoboron [PhBpin or PhB(OH)2] gave low yield or no detectable products (entries 25 and 26). The use of a divalent nickel source (NiCl2) instead of Ni(COD)2 resulted in no conversions, indicating the critical role of a low-valent nickel for oxidative cyclization (entry 27). Table 1 | Reaction Optimization Entry NHC Solvent Base Conv. (%)a 3a∶ B∶ C∶ Da ee (%)b of 3a 1 L1 c-Hexane CsF >99 79∶10∶11∶0 65 2 L2 c-Hexane CsF >99 79∶8∶8∶5 75 3 L3 c-Hexane CsF >99 89∶4∶7∶0 74 4 L4 c-Hexane CsF >99 90∶5∶5∶0 94 5 L4 THF CsF >99 48∶12∶12∶28 95 6 L4 2-Me-THF CsF >99 53∶21∶21∶5 96 7 L4 CPME CsF 88 0∶44∶44∶12 — 8 L4 Toluene CsF 99 71∶13∶11∶5 89 9 L4 PhCF3 CsF 75 36∶33∶34∶25 91 10 L4 tBuOH CsF >99 52∶22∶22∶4 93 11 L4 Dioxane CsF >99 47∶21∶20∶13 92 12 L4 iPr2O CsF >99 75∶10∶10∶5 95 13 L4 TBME CsF 68 35∶46∶15∶4 96 14 L4 c-Hexane Cs2CO3 99 75∶10∶10∶6 96 15 L4 c-Hexane CsOH·H2O 99 28∶25∶47∶0 91 16 L4 c-Hexane tBuONa 99 24∶19∶21∶36 40 17 L4 c-Hexane Na2CO3 99 43∶21∶21∶15 73 18 L4 c-Hexane NaOH 99 25∶22∶28∶25 50 19 L4 c-Hexane KOH 99 22∶41∶37∶0 17 20 L4 c-Hexane CH3OK 99 45∶25∶15∶15 71 21 L4 c-Hexane K3PO4 60 12∶45∶43∶0 96 22 L4 c-Hexane Et3N 99 54∶13∶16∶17 85 23 L4 c-Hexane TMSOK 99 57∶15∶15∶13 11 24c L4 c-Hexane CsF >99(95) 97∶1.5∶1.5∶0 94 25c,d L4 c-Hexane CsF 44 0∶27∶27∶45 — 26c,e L4 c-Hexane CsF 34 22∶34∶34∶10 7 27c,f L4 c-Hexane CsF <2 — — Note: THF, tetrahydrofuran; CPME, cyclopentyl methyl ether; TMSOK, potassium trimethylsilanolate; TBME, methyl tert-butyl ether; HPLC, high-performance liquid chromatography. aDetermined by 1H NMR analysis of reaction crude mixture using 1,3,5-trimethylbenzene as an internal standard, isolated yield shown in the parenthesis. bDetermined by HPLC analysis with a chiral stationary phase. cWithout tBuONa. dUsing PhBpin. eUsing PhB(OH)2. fUsing NiCl2. Substrate scope With optimized reaction conditions in hand, we first investigated the substrate scope of aldehyde partners. As shown in Figure 2, various commercially available aldehydes efficiently underwent the arylation reaction, delivering chiral secondary alcohols in excellent chemo- and enantioselectivities (89–96% ee). The reaction was not sensitive to steric effect; bulky aromatic aldehydes bearing ortho-substituents worked well ( 3b– 3d and 4o). We found that both electron-donating groups on aromatic aldehydes, such as ether ( 3d and 3e), thioether ( 3i), dimethylamine ( 3f), and electron-withdrawing groups, including fluoride ( 3h), chloride ( 4p), BPin ( 3j), ketone ( 3k), amide ( 3l), and ester ( 3m), were well tolerated, delivering products in high yields and excellent enantioselectivities. Notably, an aldehyde was selectively arylated in a substrate possessing a ketone group ( 3k) because of the higher reactivity of aldehyde under the mild reaction condition. Interestingly, BPin was found intact under the reaction condition, illustrating the high selectivity between Bneo and BPin ( 3j), probably due to steric effects. In the case of methyl 2-formylbenzoate, lactonization product ( 3m) was obtained from the corresponding secondary alcohol in a single operation. Moreover, heteroaromatic aldehydes, such as pyridine ( 3n), pyrimidine ( 3o), benzofuran ( 3p), benzothiophene ( 3q), indole ( 3r), and carbazole ( 3s), efficiently participated in the reaction, furnishing products in excellent yields and enantioselectivities (89–94% ee). In addition to aromatic aldehydes, the use of challenging aliphatic aldehydes ( 3t– 3y) also delivered products in moderate to good yields and enantioselectivities (54–90% ee). The corresponding byproducts derived from the aldol reaction or Tishchenko reaction were not detected, indicating the mildness of this method. Finally, we successfully conducted a gram-scale reaction (6 mmol scale, 3a) to give the alcohol product in similar high yield and enantioselectivity (95%, 94% ee). Figure 2 | Substrate scope. aIsolated yields are reported. bUsing 5 mol % catalyst. Download figure Download PowerPoint Next, we surveyed the scope of organoboron components. A wide variety of arylboronic acids were readily converted to chiral diarylmethanols (86–97% ee). Many functional groups, such as trifluoromethyl ( 4a), cyano ( 4b), chloride ( 4c), ether ( 4s), thioether ( 4d), ketone ( 4e), ester ( 4f), amide ( 4g), bromide ( 4h), fluoride ( 4i and 4q), and alkenyl ( 4j), were found to be compatible. Several heteroaryl boronic acids, including thiophene ( 4l and 4p), benzothiophene ( 4o), furan ( 4n), and benzofuran ( 4m), were also competent substrates, affording chiral secondary alcohols in excellent enantioselectivities (90–96% ee). Importantly, this catalytic addition method is applicable to alkenylboron coupling components. Several chiral secondary allylic alcohols derived from aryl, heteroaryl, alkyl, or dialkyl-substituted alkenylboronates ( 5a– 5g) were furnished in high yields and enantioselectivities (82–91% ee). Also, aliphatic aldehydes ( 5h and 5i) could be used in this alkenylation method, although enantioselectivity is moderate for a challenging linear substrate (50–84% ee). It bears mentioning that the control of chemoselectivity in all reactions mentioned earlier was perfect. Except for the potential aldol reaction, Tishchenko reaction, and dehydrogenation reaction, this arylation reaction is orthogonal to Ni-catalyzed Suzuki–Miyaura cross-coupling. Many well-established electrophiles,65 including aryl chlorides, bromides, fluorides, ethers, esters, nitriles, amides, and benzylic alcohol and allylic alcohol derivatives, were compatible under these reaction conditions, providing opportunities for further transformations. We ascribe this exceptional chemoselectivity to the robust η2-coordination and oxidative cyclization of nickel and aldehydes.29–37 Synthetic application To further demonstrate the synthetic utility of the current arylation protocol, we applied it in the asymmetric synthesis or formal synthesis of several drugs. For example, chiral alcohol product 3c would be readily transformed to an anticholinergic drug (R)-orphenadrine through a known alkylation reaction66 (Figure 3a). Furthermore, chiral alcohol 6, a key intermediate for the synthesis of sleeping-inducing agent 7, was obtained in high enantioselectivity and efficiency using the arylation method (Figure 3b).67 CDP-840, a selective phosphodiesterase IV inhibitor, could be synthesized following the literature procedure68 from chiral alcohol 9. 9 was obtained in excellent enantioselectivity via the arylation of aldehyde 8, which was prepared through a Mitsunobu reaction (Figure 3c). Our method was also applied to a three-step synthesis of chiral benzo[c]chromene 12, for which only a few synthetic methods available.69 A Suzuki coupling of two commercially available reagents gave aldehyde 10, which, upon our asymmetric arylation reaction, furnished chiral alcohol 11 in 87% yield with 98% ee. Finally, cyclization with tBuOK yielded 12 in high enantioselectivity (96% ee) (Figure 3d). Figure 3 | (a–d) Synthetic applications of the asymmetric arylation reaction. Download figure Download PowerPoint Based on literature reports and our observations,29–39,47 we proposed catalytic cycles for this arylation reaction, as depicted in Figure 4. The use of electron-rich NHC ligands for Ni(0) catalysts would favor the enantioselective η2-coordination and oxidative cyclization to form an oxanickelacycle. CsF facilitates transmetalation of the organoboronic ester to nickel to form the Ni-alkyl species. Finally, reductive elimination of the Ni-alkyl species occurs to provide the chiral alcohol product with concomitant regeneration of the Ni(0) catalyst. Remarkably, aldol reaction and three other side reactions that also catalyzed by nickel catalyst are prevented: (1) ester formation through Tishchenko reaction,58 (2) dehydrogenation of the secondary alcohol to form a ketone, and (3) hydrogenation of aldehyde substance. Figure 4 | Proposed mechanisms of the product and byproducts. Download figure Download PowerPoint Conclusions We have developed the first general highly chemoselective and enantioselective Ni-catalyzed arylboration and alkenylboration of simple aldehydes to access a wide range of chiral secondary alcohols. This methodology displays a broad substrate scope and exceptional functional group compatibility. The use of bulky chiral NHC is critical for high levels of enantiocontrol; using aldehyde η2-coordination and mild base CsF is essential to sustain excellent chemoselectivity. Moreover, this methodology was successfully applied to the asymmetric (formal) syntheses of bioactive molecules. Further applications of this rare efficient enantioselective η2-coordinating activation of carbonyls are underway in our laboratory. Supporting Information Supporting Information is available and includes experimental procedures, spectroscopic data, and NMR spectra of products. Conflict of Interest There is no conflict of interest to report. Funding Information The the from the of and and the of the Chinese Academy of of 4. of C. of of The and of for of the 4. C. or in of with of with an Zhou of with of and Zhou and Bolm and 2, 9. of via of to 6, in Organometallic to and In Organometallic In Organometallic of to Alkenylation and by a Miyaura of to Shi Zhou of to Aldehydes 8, Hayashi of and to the Arylation of Amii with a for Arylation of 12, Hu of with to Miyaura for Enantioselective Arylation of Aldehydes with Hu Yuan for of to Shi Carbene (NHC) Arylation of Aldehydes with Bolm to Aldehydes with as Bolm and to Aldehydes by a A on the a and an of the Reaction of with Enantioselective of of and by a Enantioselective Alkenylation and Arylation of Enantioselective of and Ogoshi of Aldehydes with through and between and and Hayashi Suzuki Ogoshi of and through by Ogoshi of of and on Ni(0) by of Wang for and in Suzuki Ogoshi of with Key for of and Zhou C. Wang Zhou of and of and Enantioselective of and Ogoshi and of from to For an intermolecular reaction, the bulky group on benzaldehydes is Arylation of an with Carbene for Cai Shi Enantioselective of Enabled by a Carbene Cai Shi Carbene Enantioselective of and to Shi and Enantioselective of with Enabled by a Nickel/N-Heterocyclic Carbene Shi Carbene Enantioselective Suzuki–Miyaura for the of Cai Ye Shi of with of Shi Enantioselective of and with Cai Shi and Arylation of with Enabled by Nickel/N-Heterocyclic Carbene For a concomitant of Enantioselective Enabled by a Carbene Wang Shi via Enabled by a Wang Enantioselective of to of Wang Zhou of to Cai in Enantioselective of to and Hayashi of and to Enantioselective of to A of Optically of Based on the of Catalysis to a Ni Gao of to Enantioselective of Ogoshi of Different Aldehydes to D. and of at by of from by for the of to and by a of Shi of via of and Suzuki–Miyaura A from to D. of with Wang of for in the of D. at of 6, for the of Information Chinese secondary NHC",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.31635/ccschem.021.202101001",
+"source": {
+"display_name": "CCS Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W4322768923",
+"title": "Stereospecific Acylative Suzuki–Miyaura Cross-Coupling: General Access to Optically Active α-Aryl Carbonyl Compounds",
+"publication_year": 2023,
+"cited_by_count": 38,
+"doi": "https://doi.org/10.1021/jacs.3c00637",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Byeongdo Roh"
+}
+},
+{
+"author": {
+"display_name": "Abdikani Omar Farah"
+}
+},
+{
+"author": {
+"display_name": "Beomsu Kim"
+}
+},
+{
+"author": {
+"display_name": "Taisiia Feoktistova"
+}
+},
+{
+"author": {
+"display_name": "Finn Moeller"
+}
+},
+{
+"author": {
+"display_name": "Kyeong Do Kim"
+}
+},
+{
+"author": {
+"display_name": "Paul Ha‐Yeon Cheong"
+}
+},
+{
+"author": {
+"display_name": "Hong Geun Lee"
+}
+}
+],
+"abstract": "A novel strategy for the stereospecific Pd-catalyzed acylative cross-coupling of enantiomerically enriched alkylboron compounds has been developed. The protocol features an extremely high level of enantiospecificity to allow facile access to synthetically challenging and valuable chiral ketones and carboxylic acid derivatives. The use of a sterically encumbered and electron-rich phosphine ligand proved to be crucial for the success of the reaction. Furthermore, on the basis of experimental and computational studies, a unique mechanism for the transmetalation, assisted by the noncovalent interactions of the C(sp3)-based organoboron reagent, has been identified.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jacs.3c00637",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2280283374",
+"title": "Iron-Catalyzed Direct Suzuki–Miyaura Reaction: Theoretical and Experimental Studies on the Mechanism and the Regioselectivity",
+"publication_year": 2012,
+"cited_by_count": 35,
+"doi": "https://doi.org/10.1021/cs300028y",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Liang Dong"
+}
+},
+{
+"author": {
+"display_name": "Jun Wen"
+}
+},
+{
+"author": {
+"display_name": "Song Qin"
+}
+},
+{
+"author": {
+"display_name": "Na Yang"
+}
+},
+{
+"author": {
+"display_name": "Hua‐Qing Yang"
+}
+},
+{
+"author": {
+"display_name": "Zhishan Su"
+}
+},
+{
+"author": {
+"display_name": "Xiao‐Qi Yu"
+}
+},
+{
+"author": {
+"display_name": "Changwei Hu"
+}
+}
+],
+"abstract": "The mechanism of the Suzuki–Miyaura cross-coupling reaction between pyridine and phenylboronic acid catalyzed by the complex of iron salt combined with macrocyclic polyamine (iron–MCPA) was investigated theoretically and experimentally. It was found that the overall reaction includes three steps: C–H activation, transmetalation, and reductive elimination. The results indicate that the rate-determining step is the transmetalation step. The C–H activation of a different position on pyridine is the origin of the regioselectivity. The transmetalation step is the regio-determining step. Both the C–H activation and the transmetalation steps favor the regioselective formation of the ortho product. The oxoiron complex is predicted to be the active species theoretically and is confirmed by experiments. The calculations correctly reproduce the major product, 2-phenylpyridine, which is consistent with the experimental observation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/cs300028y",
+"source": {
+"display_name": "ACS Catalysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2792832480",
+"title": "Mechanistic Exploration of the Transmetalation and Reductive Elimination Events Involving PdIV–Abnormal NHC Complexes in Suzuki–Miyaura Coupling Reactions: A DFT Study",
+"publication_year": 2018,
+"cited_by_count": 32,
+"doi": "https://doi.org/10.1002/chem.201800024",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Totan Mondal"
+}
+},
+{
+"author": {
+"display_name": "Sriman De"
+}
+},
+{
+"author": {
+"display_name": "Sayan Dutta"
+}
+},
+{
+"author": {
+"display_name": "Debasis Koley"
+}
+}
+],
+"abstract": "A comprehensive DFT (M06-L-D3(SMD)/BS2//M06-L/BS1 level) investigation has been carried out to explore in detail the mechanism of the transmetalation and reductive elimination reactions of abnormal N-heterocyclic carbene (aNHC) palladium(IV) complexes within the framework of Suzuki-Miyaura cross-coupling reactions. Emphasis was placed on the role of base and the effect of countercations on the critical transmetalation and reductive elimination events involving palladium(IV) complexes. Of the two competing roles of the base, the route involving boronate formation followed by halide exchange prevails over that of direct halide exchange for the intermediates [PdIV (aNHC)(OMe)2 Cl]- Na+ (pathway A), [PdIV (aNHC)(OMe)(Cl)2 ]- Na+ (pathway B), and [PdIV (aNHC)Cl3 ]- Na+ (pathway C) emanating from the oxidative addition reaction. The results of the calculations are in accordance with our previous theoretical findings of favorable energetics for palladium intermediates incorporating two coordinated methoxy groups. The negative role played by the countercation in the transmetalation step is mainly due to the overstabilization of the pre-transmetalation intermediate, which is in line with experimental kinetic results. The anionic complexes exhibit greater affinity for the transmetalation and reductive elimination reactions than the neutral variants.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/chem.201800024",
+"source": {
+"display_name": "Chemistry - A European Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2755713070",
+"title": "DFT Investigation of Suzuki–Miyaura Reactions with Aryl Sulfamates Using a Dialkylbiarylphosphine-Ligated Palladium Catalyst",
+"publication_year": 2017,
+"cited_by_count": 31,
+"doi": "https://doi.org/10.1021/acs.organomet.7b00642",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patrick R. Melvin"
+}
+},
+{
+"author": {
+"display_name": "Ainara Nova"
+}
+},
+{
+"author": {
+"display_name": "David Balcells"
+}
+},
+{
+"author": {
+"display_name": "Nilay Hazari"
+}
+},
+{
+"author": {
+"display_name": "Mats Tilset"
+}
+}
+],
+"abstract": "Aryl sulfamates are valuable electrophiles for cross-coupling reactions because they can easily be synthesized from phenols and can act as directing groups for C-H bond functionalization prior to cross-coupling. Recently, it was demonstrated that (1-tBu-Indenyl)Pd(XPhos)Cl (XPhos = 2-dicyclohexylphosphino-2',4',6'-triisopropylbiphenyl) is a highly active precatalyst for room-temperature Suzuki-Miyaura couplings of a variety of aryl sulfamates. Herein, we report an in-depth computational investigation into the mechanism of Suzuki-Miyaura reactions with aryl sulfamates using an XPhos-ligated palladium catalyst. Particular emphasis is placed on the turnover-limiting oxidative addition of the aryl sulfamate C-O bond, which has not been studied in detail previously. We show that bidentate coordination of the XPhos ligand via an additional interaction between the biaryl ring and palladium plays a key role in lowering the barrier to oxidative addition. This result is supported by NBO and NCI-Plot analysis on the transition states for oxidative addition. After oxidative addition, the catalytic cycle is completed by transmetalation and reductive elimination, which are both calculated to be facile processes. Our computational findings explain a number of experimental results, including why elevated temperatures are required for the coupling of phenyl sulfamates without electron-withdrawing groups and why aryl carbamate electrophiles are not reactive with this catalyst.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acs.organomet.7b00642",
+"source": {
+"display_name": "Organometallics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3106993793",
+"title": "Palladium-Catalyzed Asymmetric Domino Heck/Carbocyclization/Suzuki Reaction: A Dearomatization of Nonactivated Naphthalenes",
+"publication_year": 2021,
+"cited_by_count": 30,
+"doi": "https://doi.org/10.31635/ccschem.021.202000596",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ming Chen"
+}
+},
+{
+"author": {
+"display_name": "Xucai Wang"
+}
+},
+{
+"author": {
+"display_name": "Zhi‐Hui Ren"
+}
+},
+{
+"author": {
+"display_name": "Zheng‐Hui Guan"
+}
+}
+],
+"abstract": "Open AccessCCS ChemistryCOMMUNICATION1 Dec 2021Palladium-Catalyzed Asymmetric Domino Heck/Carbocyclization/Suzuki Reaction: A Dearomatization of Nonactivated Naphthalenes Ming Chen†, Xucai Wang†, Zhi-Hui Ren and Zheng-Hui Guan Ming Chen† Key Laboratory of Synthetic and Nature Molecule of Ministry of Education, Department of Chemistry and Materials Science, Northwest University, Xi'an 710127 , Xucai Wang† Key Laboratory of Synthetic and Nature Molecule of Ministry of Education, Department of Chemistry and Materials Science, Northwest University, Xi'an 710127 , Zhi-Hui Ren Key Laboratory of Synthetic and Nature Molecule of Ministry of Education, Department of Chemistry and Materials Science, Northwest University, Xi'an 710127 and Zheng-Hui Guan *Corresponding author: E-mail Address: [email protected] Key Laboratory of Synthetic and Nature Molecule of Ministry of Education, Department of Chemistry and Materials Science, Northwest University, Xi'an 710127 https://doi.org/10.31635/ccschem.021.202000596 SectionsSupplemental MaterialAboutAbstractPDF ToolsAdd to favoritesDownload CitationsTrack Citations ShareFacebookTwitterLinked InEmail Herein, we report a novel palladium (Pd)-catalyzed asymmetric domino Heck/carbocyclization/Suzuki reaction of N-(2-bromoaryl)-2-naphthylacrylamides. The reaction involves a novel and enantioselective dearomative 1,2-insertion of the naphthalene group, thus providing a unique dearomatization strategy of nonactivated naphthalenes. A new phosphoramidite ligand L12, which displayed excellent reactivity and enantioselectivity in the reaction, has been developed. The reaction employs readily available starting materials, and provides straightforward access to a diverse array of spirooxindoles bearing three stereogenic centers in high yields under mild conditions. Download figure Download PowerPoint Introduction Dearomatization is an important reaction for the transformations of readily available planar aromatic compounds into complex three-dimentional (3D) structures such as spirocycles, polycycles, and bridged cycles.1–5 Recently, transition-metal-catalyzed dearomatization reactions of furans, pyrroles, indoles, pyridines, phenols, anilines, and naphthols have been developed as powerful strategies to construct complex structures,6–15 and catalytic asymmetric dearomatization (CADA) is an emerging concept in organic synthesis.16 However, due to the inherent stability and high resonance energy of nonactivated arenes, the dearomative transformation of nonactivated arenes remains an important challenge.1,17 Over the past years, several approaches, including high-pressure hydrogenations of arenes,18–20 photocycloadditions of arenes and alkenes,3 cyclopropanations of arenes and diazo compounds,21,22 stoichiometric reactions of transition-metal-arene complexes,2,23 and visible-light-mediated 1,4- and 1,2-cycloadditions of arenes with arenophiles,1,24,25 have been developed for the dearomatization of nonactivated arenes. Nevertheless, new protocols, especially for enantioselective dearomatization of nonactivated benzene or naphthalene, remain highly desirable. Palladium (Pd)-catalyzed asymmetric domino Heck reaction is one of the most powerful methods for the construction of quaternary stereocenters.26,27 Through trapping of the in situ generated alkyl-PdX intermediate, various enantioselective domino reactions, including Heck tandem coupling with azoles,28,29 (dearomative) Heck–Sonogashira reaction,30–32 Heck–Suzuki reaction,33,34 and Heck carbonylative reaction,35–38 have been developed for the synthesis of valuable structures (Scheme 1a). Alternatively, by switching the cross-coupling of alkyl-PdX to reductive elimination, intriguing reductive Heck and Heck carboiodination reactions have been reported (Scheme 1a).39–44 Recently, a dearomative rearrangement of biaryl phosphine ligated Pd(II) complexes, which was involved in a Pd(II)-mediated insertion of an aryl group into an unactivated arene, has been disclosed.45 Very recently, elegant examples of Pd-catalyzed dearomative 1,4-difunctionalization of naphthalenes for the diastereoselective formation of 1,4-dihydronaphthalene-based spirocycles have emerged (Scheme 1b).46,47 Based on our recent interest in the field,35,48 we hypothesized that the β-naphthyl group might be activated by the key alkyl-Pd species in domino Heck reaction through an intramolecular coordination interaction (Scheme 1c). As such, an intramolecular dearomative migratory insertion of the nonactivated naphthyl ring into the alkyl-Pd bond might be achieved in certain cases. If successful, the reaction would not only develop a new type of domino Heck reaction, but also open a complementary catalytic protocol for dearomatization of nonactivated naphthalenes. Herein, we report the development of a highly regio- and enantioselective Pd-catalyzed domino Heck/dearomative carbocyclization/Suzuki reaction of N-aryl-2-naphthylacrylamides (Scheme 1c). Scheme 1 | Pd-catalyzed asymmetric domino Heck reactions. Download figure Download PowerPoint Experimental Methods General procedure for Pd-catalyzed domino Heck/carbocyclization/Suzuki reaction: A 10 mL round-bottom flask was charged with acryamide 1 (0.1 mmol, 1.0 equiv), ArB(OH)2 (0.2 mmol, 2.0 equiv), Pd2(dba)3 (4 mol %), L12 (16 mol %), Cs2CO3 (3.0 equiv), H2O (50 equiv), and toluene (0.8 mL). The reaction in the flask was then heated in a 50 °C oil bath and stirred for 6–24 h under N2 atmosphere. After reaction completion, the mixture was cooled down to room temperature. The reaction was quenched with H2O (5 mL) and extracted with EtOAc (5 mL, three times). The combined organic layers were dried over anhydrous Na2SO4 and then evaporated in vacuo. The residue was purified by column chromatography on silica gel (hexanes:ethyl acetate = 10∶1 as the eluent) to afford the corresponding spirocycle 3. The enantiopurity of the product was analyzed by chiral high-performance liquid chromatography (HPLC). More experimental details and characterization are presented in the Supporting Information. Results and Discussion Reaction conditions and the outcome Initially, we conducted the Pd-catalyzed Heck dearomatization reaction of naphthyl-substituted acrylamide 1a with various trapping agents, including terminal alkynes, phenylboronic acids, amines, and alcohols. A variety of ligands were screened under different conditions. Happily, the Pd-catalyzed Heck dearomatization Suzuki coupling product 3a, an intriguing spirooxindole bearing three stereogenic centers, was observed in 5% yield when the P(2-MeC6H4)3 was used as the ligand (Table 1, entry 1), whereas no dearomatization product was obtained by using other coupling partners. Due to the vital role of the ligand, a series of monodentate ligands were further screened in the reaction (entries 2–7). Encouragingly, a phosphoramidite L4 showed improved yield and enantioselectivity in the reaction. Therefore, phosphoramidite ligands with different substituents on the 3,3′-position of H8-BINOL-framework ( L5– L10) were synthesized and tested in the reaction (entries 8–13). It was found that the 3,5-(CF3)2-aryl substituent ( L10) displays better results in terms of the reactivity and enantioselectivity.35 Next, fine-tuning the amino moiety of the phosphoramidite ligands suggested N-(3,5-dimethylbenzyl)-3-(trifluoromethyl)aniline ( L12) as optimal (entry 15). With L12 as the ligand, the corresponding dearomative coupling product 3a was obtained in 69% yield and 94% enantiomeric excess (ee). Finally, we found that the experiment result could be further improved to 90% yield and 96% ee by using water as the additive in 50 °C (entries 18 and 19).49 Table 1 | Optimization of the Reaction Conditionsa Entry Catalyst Ligand Yield (%) ee (%) 1 Pd2(dba)3 P(2-MeC6H4)3 5 — 2 Pd2(dba)3 P(2-MeOC6H4)3 0 — 3 Pd2(dba)3 P(2-CF3C6H4)3 0 — 4 Pd2(dba)3 L1 0 — 5 Pd2(dba)3 L2 0 — 6 Pd2(dba)3 L3 0 — 7 Pd2(dba)3 L4 8 17 8 Pd2(dba)3 L5 16 49 9 Pd2(dba)3 L6 19 41 10 Pd2(dba)3 L7 17 49 11 Pd2(dba)3 L8 45 84 12 Pd2(dba)3 L9 22 80 13 Pd2(dba)3 L10 52 85 14 Pd2(dba)3 L11 66 93 15 Pd2(dba)3 L12 69 94 16 Pd2(dba)3 L13 36 74 17 Pd2(dba)3 L14 51 68 18b Pd2(dba)3 L12 84 94 19bc Pd2(dba)3 L12 90 96 aConditions: 1a (0.1 mmol), 2a (2.0 equiv), Pd2(dba)3 (4 mol %), L1– L14 (16 mol %), Cs2CO3 (3.0 equiv), toluene (0.8 mL), 70 °C, 24 h, under N2. The ee is determined by HPLC analysis, isolated yield. bH2O (50 equiv) was added. c50 °C. Scope of the reaction With the optimal reaction conditions in hand, we have investigated the reaction scope of N-aryl acrylamides. As depicted in Table 2, this novel Pd-catalyzed asymmetric domino dearomatization reaction shows good functional-group tolerance. N-Aryl acrylamides bearing electron-donating groups, such as alkyl and alkoxyl, were tolerated under the conditions to afford the corresponding spirooxindoles 3a– 3k in 67–90% yields and 91–99% ee. N-(2-Bromoaryl)-N-acrylamides bearing an additional halide substituent, such as F and Cl, were also tolerated under the conditions to give the desired products 3l– 3n in 72–80% yields and 86–99% ee. Notably, the strong electron-withdrawing CF3 group was compatible with the conditions to produce 3o with 98% ee in 62% yield. Table 2 | Scope of N-Aryl Acrylamidesa aConditions: 1 (0.1 mmol), 2a (2.0 equiv), Pd2(dba)3 (4 mol %), L12 (16 mol %), Cs2CO3 (3.0 equiv), H2O (50 equiv), toluene (0.8 mL) at 50 °C for 6–24 h under N2. The ee is determined by chiral HPLC analysis, isolated yield. Furthermore, different arylboronic acids were investigated for extending the substrate scope. Arylboronic acids with methyl, sterically bulky isopropyl and t-butyl, and alkoxy groups on the phenyl ring reacted efficiently with 1a to afford the spirocycles 3p– 3u with 94–98% ee in 70–91% yields. Notably, 2-naphthyl boronic acid underwent the reaction smoothly to produce the spirocycle 3v with 96% ee in 73% yield. Halide-substituted arylboronic acids were compatible with the conditions to give the corresponding spirocycles 3w and 3x with 89–97% ee in high yields. And the absolute configuration of 3x was unambiguously confirmed by single-crystal X-ray crystallographic diffraction (see Supporting Information). Whereas the desired dearomative products 3y and 3z were obtained in very high ee values when strong electron-withdrawing group substituted arylboronic acids were employed in the reaction, the important Heck–Suzuki byproducts 3y′ and 3z′ were observed in 27–31% yield and 3–10% ee. Similar results were observed when 3-thiopheneboronic acid and cyclohexene-1-boronic acid were employed as the substrates in the reaction. In these cases, the Heck/carbocyclization/Suzuki products 3aa and 3ab accompanied by the Heck–Suzuki byproducts 3aa′ and 3ab′ were obtained. In this context, the significant difference in ee values between Heck/carbocyclization/Suzuki products ( 3y– 3ab) and Heck–Suzuki byproducts ( 3y′– 3ab′) indicated that the side reaction probably involved a different intermediate in the enantiodetermining alkenyl insertion step (Table 3). Table 3 | Scope of Arylboronic Acidsa aConditions: 1a (0.1 mmol), 2 (2.0 equiv), Pd2(dba)3 (4 mol %), L12 (16 mol %), Cs2CO3 (3.0 equiv), H2O (50 equiv), toluene (0.8 mL) at 50 °C for 6–24 h under N2. The ee is determined by chiral HPLC analysis, isolated yield. bThe data of Heck–Suzuki byproducts are shown within parentheses. Mechanistic investigation In principle, there are several possible mechanistic pathways for this domino Heck dearomatization reaction (Scheme 2, pathways a–d). First, the reaction is initiated by oxidative addition of the aryl bromide of acrylamide 1a to a Pd(0)/L* complex to generate the important intermediate A. Then, intramolecular migratory insertion of A forms the intermediate B. And intramolecular dearomative 1,2-insertion of the B forms the intermediate C. Transmetalation of the intermediate C and arylboronic acid sequential with reductive elimination of the D, gives the final product 3 (path a). The second pathway is that the intermolecular transmetalation of A and arylboronic acid for forming E occurred before the intramolecular Heck cyclization step ( A → E → F) (path b).50 In this way, the dearomative 1,2-insertion of the key intermediate F forms D, which proceeds through reductive elimination to give the final product 3. Alternatively, direct reductive elimination of the intermediate F generates the Heck–Suzuki coupling side-product 3′. The third plausible pathway lies in transmetalation of B and arylboronic acid to afford the intermediate F (path c). Apart from above pathways, the cationic mechanism should also be considered.45 Namely, the 1,2-insertion of naphthyl group might proceed through a cationic alkyl-Pd species G which is generated by the disassociation of Br anion from the intermediate B (path d). Scheme 2 | Possible pathways for the reaction. Download figure Download PowerPoint The path c should be ruled out principally because of the dramatic difference in ee between the Heck dearomative carbocyclization Suzuki products ( 3y– 3ab) and the Heck–Suzuki byproducts ( 3y′– 3ab′). Since the electron-withdrawing group on arylboronic acids might accelerate the rate of transmetalation,51,52 a reasonable assumption was that the domino dearomative reaction proceeded through path a or path d, while the side Heck–Suzuki reaction proceeded through path b. Indeed, the intermediate E could not have been involved in the formation of dearomative product 3 according to the halide effect investigation, because different ee values of 3a were observed when Br and I were employed in the reaction (Scheme 3, entries 2 and 3). To determine whether the dearomative reaction proceeded through a neutral or cationic mechanism (paths a and d), solvent effects on the reaction were examined. In comparison with toluene solvent, the same ee and lower yield of 3a were obtained in tetrahydrofuran (THF) (Scheme 3, entries 2 and 3). Because halide dissociation should be uniformly accelerated by the more coordinating THF solvent, these results are inconsistent with an ion-dissociation pathway (path d). Therefore, the domino Heck/dearomative/carbocyclization Suzuki reaction probably proceeded through path a ( 1 → A → B → C → D → 3). And path b ( 1 → A → E → F → 3′) was the possible route for the formation of the Heck–Suzuki byproducts 3y′– 3ab′. Scheme 3 | Control experiments. Download figure Download PowerPoint Further transformations were performed to demonstrate the synthetic utility of the reaction (Scheme 4). The alkenyl group on the spirooxindole 3a could be easily reduced by a Pd/C-catalyzed hydrogenation reaction with balloon pressure of H2. And the oxidative rearomatization of 3a can be easily achieved in high yield in the presence of 2,3-dichloro-5,6-dicyano-1,4-benzoquinone (DDQ) and catalytic p-toluenesulfonic acid (TsOH).53 In addition, the epoxidation of the alkenyl group on the spirooxindole 3a to form 6 was also achieved in 95% yield without loss of enantiomeric purity. Scheme 4 | Derivatization of spirocycle product. Download figure Download PowerPoint Conclusion We have developed an unprecedented Pd-catalyzed enantioselective domino Heck/dearomative carbocyclization/Suzuki reaction of naphthyl substituted acrylamides and arylboronic acids. A novel and effective phosphoramidite ligand L12 has been developed for this domino Heck dearomatization reaction. Mechanistic studies suggested that the reaction proceeded through an asymmetric Heck cyclization, 1,2-migratory insertion of the naphthyl group, transmetalation with arylboronic acid, and reductive elimination cascade steps. The reaction not only established a complementary catalytic protocol for dearomatization of nonactivated naphthalenes, but also provided a straightforward method for the synthesis of spirooxindoles bearing three stereogenic centers in high yields. Supporting Information Supporting Information is available and includes additional experimental procedures, characterization data, HPLC spectra, copies of NMR spectra, and X-ray data of 3x and 6. Conflict of Interest The authors declare no competing financial interests. Funding Information This work was supported by generous grants from the National Natural Science Foundation of China (nos. NSFC-21971204, 21622203, and 21702161) and the Innovation Capability Support Program of Shaanxi Province (no. 2020TD-022). References 1. Wertjes W. C.; Southgate E. H.; Sarlah D.Recent Advances in Chemical Dearomatization of Nonactivated Arenes. Chem. Soc. Rev.2018, 47, 7996–8017. Google Scholar 2. Liebov B. K.; Harman W. D.Group 6 Dihapto-Coordinate Dearomatization Agents for Organic Synthesis. Chem. Rev.2017, 117, 13721–13755. Google Scholar 3. Remy R.; Bochet C. G.Arene-Alkene Cycloaddition. Chem. Rev.2016, 116, 9816–9849. Google Scholar 4. Roche S. P.; Porco J. A.Dearomatization Strategies in the Synthesis of Complex Natural Products. Angew. Chem. Int. Ed.2011, 50, 4068–4093. Google Scholar 5. Pape A. R.; Kaliappan K. P.; Kündig E. P.Transition-Metal-Mediated Dearomatization Reactions. Chem. Rev.2000, 100, 2917–2940. Google Scholar 6. Xia Z.-L.; Xu-Xu Q.-F.; Zheng C.; You S.-L.Chiral Phosphoric Acid-Catalyzed Asymmetric Dearomatization Reactions. Chem. Soc. Rev.2020, 49, 286–300. Google Scholar 7. Huang G.; Yin B.Recent Developments in Transition Metal-Catalyzed Dearomative Cyclizations of Indoles as Dipolarophiles for the Construction of Indolines. Adv. Synth. Catal.2019, 361, 405–425. Google Scholar 8. Festa A. A.; Voskressensky L. G.; Van der Eycken E. V.Visible Light-Mediated Chemistry of Indoles and Related Heterocycles. Chem. Soc. Rev.2019, 48, 4401–4423. Google Scholar 9. Huang L.; Cai Y.; Zhang H.-J.; Zheng C.; Dai L.-X.; You S.-L.Highly Diastereo- and Enantioselective Synthesis of Quinuclidine Derivatives by an Iridium-Catalyzed Intramolecular Allylic Dearomatization Reaction.CCS Chem.2019, 1, 106–116. Abstract, Google Scholar 10. Gribble A. W.; Guo S.; Buchwald S. L.Asymmetric Cu-Catalyzed 1,4-Dearomatization of Pyridines and Pyridazines without Preactivation of the Heterocycle or Nucleophile.J. Am. Chem. Soc.2018, 140, 5057–5060. Google Scholar 11. Qin X.; Lee M. W. Y.; Zhou J. S.Nickel-Catalyzed Asymmetric Reductive Heck Cyclization of Aryl Halides to Afford Indolines.Angew.Chem. Int. Ed.2017, 56, 12723–12726. Google Scholar 12. Mu X.; Yu H.; Peng H.; Xiong W.; Wu T.; Tang of by Palladium Angew. Chem. Int. Google Scholar Y.; and Int. Google Scholar H.; Y.; Y.; Dearomatization Domino Reaction: A to Google Scholar P.; X.; Dearomatization of Derivatives with Allylic by and Angew. Chem. Int. Ed.2017, 56, Google Scholar Zhang W.; You Asymmetric Dearomatization Reactions. Angew. Chem. Int. Google Scholar R.; for the of Google Scholar Zhou of and Arenes. Chem. Google Scholar Y.; X.; of and by Am. Chem. Google Scholar M. P.; W.; of to Google Scholar K. L.; C. L.; W. J. Asymmetric Dearomative Synthesis of Complex a and Am. Chem. Google Scholar R.; S. for and Am. Chem. Google Scholar K. J. T.; S.; L. A.; Harman W. to a A for the of Am. Chem. Google Scholar W.; L. W.; G.; L.; Sarlah Synthesis of and Dearomative of Am. Chem. Google Scholar Southgate E. H.; R.; Sarlah with Google Scholar A. E. the Chem. Google Scholar Y.; Y.; of by Reactions. Angew. Chem. Int. Google Scholar W.; Enantioselective Domino and to the Synthesis of Am. Chem. Google Scholar S.; A.; Enantioselective with of A Angew. Chem. Int. Ed.2017, 56, Google Scholar Huang Dearomative of Indoles by Angew. Chem. Int. Ed.2017, 56, Google Scholar X.; Wu C.; S.; Enantioselective Asymmetric Synthesis of Angew. Chem. Int. Google Scholar Zhou L.; S.; Wu L.; Y.; Zhang Zhang of by a Angew. Chem. Int. Google Scholar Zhang Wu L.; Wu Y.; Y.; Zhou L.; Y.; Zhang of by Angew. Chem. Int. Google Scholar Zhou of by or Domino 2, Google Scholar X.; P.; X.; Ren Guan Enantioselective Heck with a Asymmetric Synthesis of and Angew. Chem. Int. Google Scholar H.; W.; S.; Synthesis of and and Angew. Chem. Int. Google Scholar Y.; Guan A.; Asymmetric of Google Scholar C.; C. Enantioselective Intramolecular by and Angew. Chem. Int. Google Scholar C.; Dearomatization of Indoles Intramolecular Reductive Heck Am. Chem. Google Scholar W.; as a in Enantioselective Reductive Heck Reactions. Angew. Chem. Int. Ed.2017, 56, Google Scholar Zhang Y.; Wu L.; Wu Y.; Zhou L.; Y.; Zhang Enantioselective Reductive Heck to Angew. Chem. Int. Google Scholar G.; K.; H.; Zhou Asymmetric Reductive Heck Reaction of Aryl Angew. Chem. Int. Google Scholar A.; H.; H.; in the of Angew. Chem. Int. Google Scholar Zhang Wu L.; Zhou L.; Y.; Zhang Enantioselective of Aryl Am. Chem. Google Scholar P.; Buchwald S. the Dearomative of Pd(II) Am. Chem. Google Scholar P.; Zheng C.; You Dearomative of Chem. Google Scholar Zhou H.; X.; of Naphthalenes Google Scholar Yu L.; Zhang Y.; X.; Ren Guan by and Acid-Catalyzed Reductive 2, Google Scholar A.; Dearomative of Chem. Google Scholar L.; C.; Construction of by of Chem. Google Scholar A. A.; H.; A. S. and of the in the Am. Chem. Google Scholar T.; B. S. T.; C. General for the Construction of Domino Heck Google Scholar C.; Google Scholar Zhou C and G of Nonactivated with Reductive Information Chemical Heck",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.31635/ccschem.021.202000596",
+"source": {
+"display_name": "CCS Chemistry"
+}
+}
+}
+]
+}

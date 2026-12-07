@@ -1,0 +1,2140 @@
+{
+"question": "Does raising the minimum wage reduce employment?",
+"terms": [
+"raising",
+"minimum",
+"wage",
+"reduce",
+"employment"
+],
+"fetched": "2026-12-06",
+"best_match": [
+{
+"id": "https://openalex.org/W1571659936",
+"title": "The Effect of the Minimum Wage on Employment and Unemployment",
+"publication_year": 1982,
+"cited_by_count": 866,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Charles Brown"
+}
+},
+{
+"author": {
+"display_name": "Curtis L. Gilroy"
+}
+},
+{
+"author": {
+"display_name": "Andrew I. Kohen"
+}
+}
+],
+"abstract": "Welch and Moses Abramovitz and two referees for help at various stages of our work. This survey represents a substantial revision of work originally supported by the Minimum Wage Study Commission.",
+"primary_location": {
+"landing_page_url": "https://ideas.repec.org/a/aea/jeclit/v20y1982i2p487-528.html",
+"source": {
+"display_name": "Journal of Economic Literature"
+}
+}
+},
+{
+"id": "https://openalex.org/W4230865396",
+"title": "Effects of the Minimum Wage on Employment Dynamics",
+"publication_year": 2015,
+"cited_by_count": 602,
+"doi": "https://doi.org/10.3368/jhr.51.2.0414-6298r1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan Meer"
+}
+},
+{
+"author": {
+"display_name": "Jeremy West"
+}
+}
+],
+"abstract": "The voluminous literature on minimum wages offers little consensus on the extent to which a wage floor impacts employment. We argue that the minimum wage will impact employment over time through changes in growth rather than an immediate drop in relative employment levels. We show that commonly used specifications in this literature, especially those that include state-specific time trends, will not accurately capture these effects. Using three separate state panels of administrative employment data, we find that the minimum wage reduces job growth over a period of several years. This finding is supported using several empirical specifications.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3368/jhr.51.2.0414-6298r1",
+"source": {
+"display_name": "The Journal of Human Resources"
+}
+}
+},
+{
+"id": "https://openalex.org/W2032095052",
+"title": "The effect of the minimum wage on employment and hours",
+"publication_year": 2000,
+"cited_by_count": 259,
+"doi": "https://doi.org/10.1016/s0927-5371(00)00021-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Madeline Zavodny"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0927-5371(00)00021-x",
+"source": {
+"display_name": "Labour Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2377939770",
+"title": "The Elusive Employment Effect of the Minimum Wage",
+"publication_year": 2021,
+"cited_by_count": 265,
+"doi": "https://doi.org/10.1257/jep.35.1.3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alan Manning"
+}
+}
+],
+"abstract": "It is hard to find a negative effect on the employment effect of rises in the minimum wage: the elusive employment effect. It is much easier to find an impact on wages. This paper argues the elusive employment effect is unlikely to be solved by better data, methodology, or specification. The reasons for the elusive employment effect are the factors contributing to why the link between higher minimum wages and higher labor costs are weaker than one might think and because imperfect competition is pervasive in the labor market.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1257/jep.35.1.3",
+"source": {
+"display_name": "The Journal of Economic Perspectives"
+}
+}
+},
+{
+"id": "https://openalex.org/W1926625387",
+"title": "Does the UK Minimum Wage Reduce Employment? A Meta‐Regression Analysis",
+"publication_year": 2013,
+"cited_by_count": 150,
+"doi": "https://doi.org/10.1111/bjir.12031",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Megan de Linde Leonard"
+}
+},
+{
+"author": {
+"display_name": "T. D. Stanley"
+}
+},
+{
+"author": {
+"display_name": "Hristos Doucouliagos"
+}
+}
+],
+"abstract": "The employment effect from raising the minimum wage has long been studied but remains in dispute. Our meta‐analysis of 236 estimated minimum wage elasticities and 710 partial correlation coefficients from 16 UK studies finds no overall practically significant adverse employment effect. Unlike US studies, there seems to be little, if any, overall reporting bias. Multivariate meta‐regression analysis identifies several research dimensions that are associated with differential employment effects. In particular, the residential home care industry may exhibit a genuinely adverse employment effect.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/bjir.12031",
+"source": {
+"display_name": "British Journal of Industrial Relations"
+}
+}
+},
+{
+"id": "https://openalex.org/W1967345625",
+"title": "The Employment Effects of the National Minimum Wage",
+"publication_year": 2004,
+"cited_by_count": 203,
+"doi": "https://doi.org/10.1111/j.0013-0133.2003.00200.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark B. Stewart"
+}
+}
+],
+"abstract": "This paper estimates the employment effects of the introduction of the UK National Minimum Wage in April 1999 and subsequent upratings in 2000 and 2001. It uses a difference‐in‐differences estimator based on position in the wage distribution. For the upratings an adjusted estimator is also introduced to allow for the possible differential response to the change in the macro employment trend. No significant adverse employment effects are found for any of these events for any of the estimators for any demographic group.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.0013-0133.2003.00200.x",
+"source": {
+"display_name": "The Economic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2758149295",
+"title": "The macroeconomic consequences of raising the minimum wage: Capital accumulation, employment and the wage distribution",
+"publication_year": 2017,
+"cited_by_count": 40,
+"doi": "https://doi.org/10.1016/j.euroecorev.2017.09.012",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sofía Bauducco"
+}
+},
+{
+"author": {
+"display_name": "Alexandre Janiak"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.euroecorev.2017.09.012",
+"source": {
+"display_name": "European Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W1541997140",
+"title": "Employment and the 1990-1991 Minimum-Wage Hike",
+"publication_year": 1995,
+"cited_by_count": 292,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Donald R. Deere"
+}
+},
+{
+"author": {
+"display_name": "Kevin Murphy"
+}
+},
+{
+"author": {
+"display_name": "Finis R. Welch"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://ideas.repec.org/a/aea/aecrev/v85y1995i2p232-37.html",
+"source": {
+"display_name": "American Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2165575983",
+"title": "Distribution and employment impacts of raising the minimum wage",
+"publication_year": 1999,
+"cited_by_count": 1,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kenneth A. Couch"
+}
+}
+],
+"abstract": "Employment (Economic theory); Minimum wage",
+"primary_location": {
+"landing_page_url": "https://econpapers.repec.org/RePEc:fip:fedfel:y:1999:i:feb19:n:99-06",
+"source": {
+"display_name": "FRB SF weekly letter"
+}
+}
+},
+{
+"id": "https://openalex.org/W2889654125",
+"title": "Determining the Employment Effect of Raising the Minimum Wage",
+"publication_year": 2014,
+"cited_by_count": 1,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Serah Hyde"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.questia.com/library/journal/1G1-364199524/determining-the-employment-effect-of-raising-the-minimum",
+"source": {
+"display_name": "Monthly labor review"
+}
+}
+},
+{
+"id": "https://openalex.org/W1965271135",
+"title": "Employment and the Introduction of a Minimum Wage in Britain",
+"publication_year": 1996,
+"cited_by_count": 113,
+"doi": "https://doi.org/10.2307/2235574",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stephen J. Machin"
+}
+},
+{
+"author": {
+"display_name": "Alan Manning"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2235574",
+"source": {
+"display_name": "The Economic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W4225156742",
+"title": "Minimum-Wage Increases and Low-Wage Employment: Evidence from Seattle",
+"publication_year": 2022,
+"cited_by_count": 178,
+"doi": "https://doi.org/10.1257/pol.20180578",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ekaterina Jardim"
+}
+},
+{
+"author": {
+"display_name": "Mark C. Long"
+}
+},
+{
+"author": {
+"display_name": "Robert D. Plotnick"
+}
+},
+{
+"author": {
+"display_name": "Emma van Inwegen"
+}
+},
+{
+"author": {
+"display_name": "Jacob L. Vigdor"
+}
+},
+{
+"author": {
+"display_name": "Hilary Wething"
+}
+}
+],
+"abstract": "Seattle raised its minimum wage to as much as $11 in 2015 and as much as $13 in 2016. We use Washington State administrative data to conduct two complementary analyses of its impact. Relative to outlying regions of the state identified by the synthetic control method, aggregate employment at wages less than twice the original minimum—measured by total hours worked—declined. A portion of this reduction reflects jobs transitioning to wages above the threshold; the aggregate analysis likely overstates employment effects. Longitudinal analysis of individual Seattle workers matched to counterparts in outlying regions reveals no change in the probability of continued employment but significant reductions in hours, particularly for less experienced workers. Job turnover declined, as did hiring of new workers into low-wage jobs. Analyses suggest aggregate employment elasticities in the range of —0.2 to —2.0, concentrated on the intensive margin in the short run and largest among inexperienced workers. (JEL J22, J23, J24, J31, J38, R23)",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1257/pol.20180578",
+"source": {
+"display_name": "American Economic Journal Economic Policy"
+}
+}
+},
+{
+"id": "https://openalex.org/W1571783914",
+"title": "Why minimum wage hikes may not reduce employment",
+"publication_year": 1998,
+"cited_by_count": 20,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Madeline Zavodny"
+}
+}
+],
+"abstract": "Recent research has challenged the conventional wisdom among economists that increases in the minimum wage reduce employment among low-wage workers. Although some studies continue to find negative effects, others suggest that moderately raising the minimum wage may not reduce employment. The author of this article describes and evaluates several models that may explain the controversial recent findings and proposes avenues for future research that would help determine the validity of these models. ; The author notes that if the recent findings that minimum wage increases do not always adversely affect employment are correct, economists may need to reconsider their views of how labor markets work. In addition, research on other effects of minimum wage increases is needed. For example, the distributional consequences are important, particularly if higher-skilled workers displace lower-skilled workers when the minimum wage is raised. The recent findings challenging traditional thinking about employment and the minimum wage should be taken as the starting point for a larger examination of the effects of the minimum wage rather than an end to the debate.",
+"primary_location": {
+"landing_page_url": "http://www.frbatlanta.org/frbatlanta/filelegacydocs/ACFA7.pdf",
+"source": {
+"display_name": "RePEc: Research Papers in Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2150726851",
+"title": "Has the National Minimum Wage Reduced UK Wage Inequality?",
+"publication_year": 2004,
+"cited_by_count": 214,
+"doi": "https://doi.org/10.1111/j.1467-985x.2004.aei2.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Richard Dickens"
+}
+},
+{
+"author": {
+"display_name": "Alan Manning"
+}
+}
+],
+"abstract": "Summary The paper investigates the effect on the wage distribution of the introduction, in April 1999, of the national minimum wage (NMW) in the UK. Because of the structure of UK earnings statistics, it is not straightforward to investigate this and various methods for adjusting the published statistics are discussed. The main conclusions are that the NMW does have a detectable effect on the wage distribution and that compliance with the NMW is widespread but the effect is limited because the NMW has been set at a level such that only 6–7% of workers are directly affected and the NMW has had virtually no effect on the pay of workers who are not directly affected. Furthermore, virtually all the changes occurred within 2 months of the introduction in April 1999 and its effect declined over time from April 1999 to September 2001 as the minimum wage was not uprated in line with the increase in average earnings. The more substantial increase in the NMW in October 2001 partially, but not wholly, restored some of this decline in impact.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1467-985x.2004.aei2.x",
+"source": {
+"display_name": "Journal of the Royal Statistical Society Series A (Statistics in Society)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1993467943",
+"title": "Minimum Wage Effects on Employment and School Enrollment",
+"publication_year": 1995,
+"cited_by_count": 150,
+"doi": "https://doi.org/10.1080/07350015.1995.10524594",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David Neumark"
+}
+},
+{
+"author": {
+"display_name": "William L. Wascher"
+}
+}
+],
+"abstract": "We argue in this article that the focus on employment effects in recent studies of minimum wages ignores an important interaction between schooling, employment, and the minimum wage. To study these linkages, we estimate a conditional logit model of employment and enrollment outcomes for teenagers using state–year observations for the period 1977 to 1989. The results show a negative influence of minimum wages on school enrollment and a positive effect on the proportion of teens neither employed nor in school. We further suggest that our results are consistent with substitution by employers of higher-for lower-skilled teenagers, with the displaced teens ending up both out of work and out of school.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/07350015.1995.10524594",
+"source": {
+"display_name": "Journal of Business and Economic Statistics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3122337130",
+"title": "The Effects of the Minimum Wage on the Employment and Earnings of Youth",
+"publication_year": 1983,
+"cited_by_count": 141,
+"doi": "https://doi.org/10.1086/298005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert H. Meyer"
+}
+},
+{
+"author": {
+"display_name": "David A. Wise"
+}
+}
+],
+"abstract": "The employment and earnings effects of the minimum wage are estimated by parameterizing a hypothesized relationship between underlying market employment and wage relationships versus observed wage and employment distributions in the presence of a legislated minimum. If there had been no minimum during the 1973-78 period, we estimate that employment among out-of-school men 16-24 would have been approximately 4% higher than it was. Among young men 16-19 employment would have been about 7% higher; among those 20-24, 2% higher. Employment among black youth 16-24 would have been almost 6% higher than it was, compared with somewhat less than 4% for white youth. Although it is sometimes argued that the adverse employment effects of the minimum are offset by increased earnings, we find virtually no earnings effect. Had the minimum not been raised over the 1973-78 period, inflation would have greatly moderated the adverse employment effects of the minimum, with approximately two-thirds of the potential employment gains from elimination of the minimum attained. The weight of our evidence is inconsistent with a general increase in youth wage rates with increases in the real minimum. Our findings support the hypothesis that the effects of the minimum are concentrated on youth with subminimum market wage rates.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/298005",
+"source": {
+"display_name": "Journal of Labor Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2109072432",
+"title": "Employment Effects of Minimum and Subminimum Wages: Panel Data on State Minimum Wage Laws",
+"publication_year": 1992,
+"cited_by_count": 855,
+"doi": "https://doi.org/10.1177/001979399204600105",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David Neumark"
+}
+},
+{
+"author": {
+"display_name": "William L. Wascher"
+}
+}
+],
+"abstract": "Using panel data on state minimum wage laws and economic conditions for the years 1973-89, the authors reevaluate existing evidence on the effects of a minimum wage on employment. Their estimates indicate that a 10% increase in the minimum wage causes a decline of 1-2% in employment among teenagers and a decline of 1.5-2% in employment for young adults, similar to the ranges suggested by earlier time-series studies. The authors also find evidence that youth subminimum wage provisions enacted by state legislatures moderate the disemployment effects of minimum wages on teenagers.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/001979399204600105",
+"source": {
+"display_name": "Industrial and Labor Relations Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2000838084",
+"title": "The Wage and Employment Dynamics of Minimum Wage Workers",
+"publication_year": 2003,
+"cited_by_count": 48,
+"doi": "https://doi.org/10.1002/j.2325-8012.2003.tb00520.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William E. Even"
+}
+},
+{
+"author": {
+"display_name": "David A. Macpherson"
+}
+}
+],
+"abstract": "This study uses panel data to examine the wage and employment dynamics of minimum wage workers. Compared with workers earning above the minimum, minimum wage workers are much more likely to be new entrants or to exit the labor market. Changes in industry, occupation, and access to job training are particularly important to improving the wages of minimum wage workers. Many minimum wage workers earn less than their potential wage temporarily because of nonwork circumstances that make higher-paying jobs less attractive.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/j.2325-8012.2003.tb00520.x",
+"source": {
+"display_name": "Southern Economic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W1516411653",
+"title": "The Effect of the Minimum Wage on Employment and Unemployment: A Survey",
+"publication_year": 1982,
+"cited_by_count": 143,
+"doi": "https://doi.org/10.3386/w0846",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Charles Brown"
+}
+},
+{
+"author": {
+"display_name": "Curtis L. Gilroy"
+}
+},
+{
+"author": {
+"display_name": "Andrew I. Kohen"
+}
+}
+],
+"abstract": "In this paper, we survey theoretical models of the effect of the minimum wage and, in somewhat greater detail, evidence of its effect on employment and unemployment. Our discussion of the theory emphasizes recent work using two-sector and heterogeneous-worker models. We then summarize and evaluate the large literature on employment and unemployment effects of the minimum on teenagers. Finally, we survey the evidence of the effect of the minimum wage on adult employment, and on employment in low-wage industries and areas.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3386/w0846",
+"source": {
+"display_name": "National Bureau of Economic Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W1527306769",
+"title": "The Impact of the Introduction of the U.K. Minimum Wage on the Employment Probabilities of Low-Wage Workers",
+"publication_year": 2004,
+"cited_by_count": 224,
+"doi": "https://doi.org/10.1162/154247604323015481",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark B. Stewart"
+}
+}
+],
+"abstract": "This paper uses longitudinal data from three contrasting data sets (matched Labor Force Surveys, the British Household Panel Survey, and matched New Earnings Surveys) to estimate the impact of the introduction of the U.K. minimum wage (in April 1999) on the probability of subsequent employment among those whose wages would have needed to be raised to comply with the minimum. A difference-in-differences estimator is used, based on position in the wage distribution. No significant adverse employment effects are found for any of the four demographic groups considered (adult and youth, men and women) or in any of the three data sets used.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1162/154247604323015481",
+"source": {
+"display_name": "Journal of the European Economic Association"
+}
+}
+},
+{
+"id": "https://openalex.org/W1605443294",
+"title": "Minimum Wages and Employment: A Review of Evidence from the New Minimum Wage Research",
+"publication_year": 2006,
+"cited_by_count": 350,
+"doi": "https://doi.org/10.3386/w12663",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David Neumark"
+}
+},
+{
+"author": {
+"display_name": "William L. Wascher"
+}
+}
+],
+"abstract": "We review the burgeoning literature on the employment effects of minimum wages -in the United States and other countries -that was spurred by the new minimum wage research beginning in the early 1990s.Our review indicates that there is a wide range of existing estimates and, accordingly, a lack of consensus about the overall effects on low-wage employment of an increase in the minimum wage. However, the oft-stated assertion that recent research fails to support the traditional view that the minimum wage reduces the employment of low-wage workers is clearly incorrect.A sizable majority of the studies surveyed in this monograph give a relatively consistent (although not always statistically significant) indication of negative employment effects of minimum wages. In addition, among the papers we view as providing the most credible evidence, almost all point to negative employment effects, both for the United States as well as for many other countries. Two other important conclusions emerge from our review. First, we see very few -if any -studies that provide convincing evidence of positive employment effects of minimum wages, especially from those studies that focus on the broader groups (rather than a narrow industry) for which the competitive model predicts disemployment effects. Second, the studies that focus on the least-skilled groups provide relatively overwhelming evidence of stronger disemployment effects for these groups.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3386/w12663",
+"source": {
+"display_name": "National Bureau of Economic Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W1599207538",
+"title": "The Minimum Wage and the Employment of Youth Evidence from the NLSY",
+"publication_year": 1996,
+"cited_by_count": 262,
+"doi": "https://doi.org/10.2307/146069",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Janet Currie"
+}
+},
+{
+"author": {
+"display_name": "Bruce Chelimsky Fallick"
+}
+}
+],
+"abstract": "Using panel data on individuals from the National Longitudinal Survey of Youth, we find that employed individuals who were affected by the increases in the federal minimum wage in 1979 and 1980 were about 3 percent less likely to be employed a year later, even after accounting for the fact that workers employed at the minimum wage may differ from their peers in unobserved ways.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/146069",
+"source": {
+"display_name": "The Journal of Human Resources"
+}
+}
+},
+{
+"id": "https://openalex.org/W2627661941",
+"title": "Minimum Wage Increases, Wages, and Low-Wage Employment: Evidence from Seattle",
+"publication_year": 2017,
+"cited_by_count": 191,
+"doi": "https://doi.org/10.3386/w23532",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ekaterina Jardim"
+}
+},
+{
+"author": {
+"display_name": "Mark C. Long"
+}
+},
+{
+"author": {
+"display_name": "Robert D. Plotnick"
+}
+},
+{
+"author": {
+"display_name": "Emma van Inwegen"
+}
+},
+{
+"author": {
+"display_name": "Jacob L. Vigdor"
+}
+},
+{
+"author": {
+"display_name": "Hilary Wething"
+}
+}
+],
+"abstract": "This paper evaluates the wage, employment, and hours effects of the first and second phase-in of the Seattle Minimum Wage Ordinance, which raised the minimum wage from $9.47 to as much as $11 in 2015 and to as much as $13 in 2016. Using a variety of methods to analyze employment in all sectors paying below a specified real hourly wage rate, we conclude that the second wage increase to $13 reduced hours worked in low-wage jobs by 6-7 percent, while hourly wages in such jobs increased by 3 percent. Consequently, total payroll for such jobs decreased, implying that the Ordinance lowered the amount paid to workers in low-wage jobs by an average of $74 per month per job in 2016. Evidence attributes more modest effects to the first wage increase. We estimate an effect of zero when analyzing employment in the restaurant industry at all wage levels, comparable to many prior studies.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3386/w23532",
+"source": {
+"display_name": "National Bureau of Economic Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W4303113410",
+"title": "Effects of the Minimum Wage on Employment Dynamics",
+"publication_year": 2013,
+"cited_by_count": 67,
+"doi": "https://doi.org/10.3386/w19262",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan Meer"
+}
+},
+{
+"author": {
+"display_name": "Jeremy West"
+}
+}
+],
+"abstract": "The voluminous literature on minimum wages offers little consensus on the extent to which a wage floor impacts employment. We argue that the minimum wage will impact employment over time, through changes in growth rather than an immediate drop in relative employment levels. We conduct simulations showing that commonly-used specifications in this literature, especially those that include state-specific time trends, will not accurately capture these effects. Using three separate state panels of administrative employment data, we find that the minimum wage reduces job growth over a period of several years. These effects are most pronounced for younger workers and in industries with a higher proportion of low-wage workers.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3386/w19262",
+"source": {
+"display_name": "National Bureau of Economic Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2136002330",
+"title": "Minimum Wage Shocks, Employment Flows, and Labor Market Frictions",
+"publication_year": 2016,
+"cited_by_count": 440,
+"doi": "https://doi.org/10.1086/685449",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Arindrajit Dubé"
+}
+},
+{
+"author": {
+"display_name": "T. William Lester"
+}
+},
+{
+"author": {
+"display_name": "Michael Reich"
+}
+}
+],
+"abstract": "We provide the first estimates of the effects of minimum wages on employment flows in the US labor market, identifying the impact by using policy discontinuities at state borders. We find that minimum wages have a sizable negative effect on employment flows but not on stocks. Separations and accessions fall among affected workers, especially those with low tenure. We do not find changes in the duration of nonemployment for separations or hires. This evidence is consistent with search models with endogenous separations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/685449",
+"source": {
+"display_name": "Journal of Labor Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2898105796",
+"title": "최저임금 인상이 중국노동시장에 미치는 영향",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.20436/oej.21.2.075",
+"type": "article",
+"language": "ko",
+"authorships": [
+{
+"author": {
+"display_name": "Xixi Fu"
+}
+},
+{
+"author": {
+"display_name": "Min Hong Oh"
+}
+},
+{
+"author": {
+"display_name": "Namki Chung"
+}
+}
+],
+"abstract": "이 연구는 중국 노동시장에서 최저임금이 고용 및 근로시간에 미치는 영향을 분석하였다. 실증분석에 사용된 자료는 중국 사회 조사(CGSS) 2013 데이터에 수록된 20~50세의 고등교육을 받지 못한 노동인구의 월간 최저임금이며, 추정방법은 로지스틱 회귀 분석과 성향 점수 매칭(Propensity Score Matching)이다. 분석결과는 중국 중부지방의 경우 최저임금의 인상이 고용과 노동시간에 미치는 영향은 모두 상당히 부정적으로 나타났다. 산서성의(山西省) 경우 최저 임금이 15% 상승하면 고용은 20% 감소하고 노동시간은 8시간까지 감소하였다. 그리고 중국 서부의 경우에는 표본이 기준을 충족시키지 못하기 때문에 최저임금의 변화가 고용 및 노동시간 미치는 효과를 명확히 언급할 수는 없지만, 산서성과는 달리 긍정적으로 나타났다. 주목해야할 점은 중국의 노동자들은 최저임금의 인상으로 노동시간이 단축되었더라도 중국 노동법에 규정된 노동시간보다 더 많은 시간을 일하고 있다는 것이다. 중국정부는 이러한 현실에 대해 어떠한 형태로든 관심을 기울일 필요가 있는 것으로 사료된다.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.20436/oej.21.2.075",
+"source": {
+"display_name": "Ordo Economics Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W1983224960",
+"title": "Minimum Wage Noncompliance and the Employment Decision",
+"publication_year": 2001,
+"cited_by_count": 57,
+"doi": "https://doi.org/10.1086/322074",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gideon Yaniv"
+}
+}
+],
+"abstract": "The employment effects of minimum wage noncompliance have been the focus of several theoretical contributions to the minimum wage literature, the dominating conclusion being that the noncomplying employer, while reducing employment below the free‐market level, will still employ more labor than he would if complying. Allowing, however, for partial compliance, this study applies a portfolio‐choice approach to the employer’s problem, concluding surprisingly that the minimum wage law may give rise to a full‐compliance employment effect even if it is partially evaded. This result is further shown to hold with regard to labor market laws in general.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/322074",
+"source": {
+"display_name": "Journal of Labor Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W1604935828",
+"title": "Effects of the Minimum Wage on the Employment Status of Youths: An Update",
+"publication_year": 1991,
+"cited_by_count": 168,
+"doi": "https://doi.org/10.2307/145715",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alison J. Wellington"
+}
+}
+],
+"abstract": "The large decline in the relative value of the minimum wage during the 1980s makes that period a valuable one for identifying the impact of variation in the minimum wage on youth employment. This study produces the robust finding that, when the experience of the 1980s is included, a 10 percent increase in the minimum wage is estimated to reduce teen employment by less than 1 percent-the lower end of the range of previous estimates. Because this small employment effect is offset by a labor force withdrawal effect, the study finds no discernible effect on measured unemployment. The study also finds no apparent effect of the minimum wage on the employment of young adults aged 20-24.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/145715",
+"source": {
+"display_name": "The Journal of Human Resources"
+}
+}
+},
+{
+"id": "https://openalex.org/W2097624350",
+"title": "Beschäftigungswirkungen von Lohnsubventionen und Mindestlöhnen – Zur Reform des Niedriglohnsektors in Deutschland",
+"publication_year": 2011,
+"cited_by_count": 24,
+"doi": "https://doi.org/10.1007/s12651-011-0073-7",
+"type": "article",
+"language": "de",
+"authorships": [
+{
+"author": {
+"display_name": "Kai‐Uwe Müller"
+}
+},
+{
+"author": {
+"display_name": "Viktor Steiner"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s12651-011-0073-7",
+"source": {
+"display_name": "Journal for Labour Market Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W3121742762",
+"title": "Revisiting the Minimum Wage—Employment Debate: Throwing Out the Baby with the Bathwater?",
+"publication_year": 2014,
+"cited_by_count": 639,
+"doi": "https://doi.org/10.1177/00197939140670s307",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David Neumark"
+}
+},
+{
+"author": {
+"display_name": "J. M. Ian Salas"
+}
+},
+{
+"author": {
+"display_name": "William L. Wascher"
+}
+}
+],
+"abstract": "The authors revisit the long-running minimum wage–employment debate to assess new studies claiming that estimates produced by the panel data approach commonly used in recent minimum wage research are flawed by that approach's failure to account for spatial heterogeneity. The new studies use research designs intended to control for this heterogeneity and conclude that minimum wages in the United States have not reduced employment. The authors explore the ability of the new research designs to isolate reliable identifying information, and they test the designs' untested assumptions about the construction of better control groups. Their analysis reveals problems with the new research designs. Moreover, using methods that let the data identify the appropriate control groups, their results reaffirm the evidence of disemployment effects, with teen employment elasticities near −0.15. This evidence, they conclude, still shows that minimum wages pose a tradeoff of higher wages for some against job losses for others.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/00197939140670s307",
+"source": {
+"display_name": "Industrial and Labor Relations Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W3022526710",
+"title": "Product Market Evidence on the Employment Effects of the Minimum Wage",
+"publication_year": 2006,
+"cited_by_count": 169,
+"doi": "https://doi.org/10.1086/508734",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel M. Aaronson"
+}
+},
+{
+"author": {
+"display_name": "Eric French"
+}
+}
+],
+"abstract": "We infer the employment response to a minimum wage change by calibrating a model of employment for the restaurant industry. Whereas perfect competition implies that employment falls and prices rise after a minimum wage increase, the monopsony model potentially implies the opposite. We show that estimated price responses are consistent with the competitive model. We place fairly tight bounds on the employment response, with the most plausible parameter values suggesting that a 10% increase in the minimum wage lowers low‐skill employment by 2%–4% and total restaurant employment by 1%–3%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/508734",
+"source": {
+"display_name": "Journal of Labor Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2377182626",
+"title": "The Effect of Minimum Wage on Average Wage and Employment",
+"publication_year": 2012,
+"cited_by_count": 26,
+"doi": null,
+"type": "article",
+"language": "zh",
+"authorships": [
+{
+"author": {
+"display_name": "M Universit"
+}
+}
+],
+"abstract": "This paper evaluates the relationship among minimum wage, average wage and employment in Chinese manufacturing firms based on the exogenous variation of city-level minimum wages from 1998—2007. It is found that if the minimum wages increase by 10%, then the average wages in firms would pick up by 0.4%—0.5%, though there are some heterogeneity in the effect of minimum wage on various firms in different industries and asset per capita levels. The minimum wage policy would contribute more to the average wages hikes of labor intensive firms or firms with lower asset per capita than to other firms. With regard to the employment, it is shown that every raise of minimum wage by 10% would lead to significant employment loss by 0.6% or so. The policy makers should balance the positive effect of minimum wage on the income distribution and its negative effect on the employment as far as the labor regulation is concerned.",
+"primary_location": {
+"landing_page_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=JJYJ201205012",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W576720541",
+"title": "Raising the floor : the effects of the minimum wage on low-wage workers",
+"publication_year": 1994,
+"cited_by_count": 60,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William E. Spriggs"
+}
+},
+{
+"author": {
+"display_name": "Bruce W. Klein"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA24622428",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W90295265",
+"title": "Raise the Minimum Wage",
+"publication_year": 2013,
+"cited_by_count": 1,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Evan Barrett"
+}
+}
+],
+"abstract": "A Montana Public Radio Commentary by Evan Barrett. Published newspaper columns written by Evan Barrett on this topic, which vary somewhat in content from this commentary, appeared in the following publications: Montana Standard, November 25, 2013 Missoulian, November, 28, 2013",
+"primary_location": {
+"landing_page_url": "https://digitalcommons.mtech.edu/lib_studies/8",
+"source": {
+"display_name": "Digital Commons - Montana Tech (Montana Tech of the University of Montana)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3124878014",
+"title": "The impact of differential payroll tax subsidies on minimum wage employment",
+"publication_year": 2001,
+"cited_by_count": 288,
+"doi": "https://doi.org/10.1016/s0047-2727(00)00137-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Françis Kramarz"
+}
+},
+{
+"author": {
+"display_name": "Thomas Philippon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0047-2727(00)00137-7",
+"source": {
+"display_name": "Journal of Public Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2014990940",
+"title": "Minimum Wage Legislation, Productivity and Employment",
+"publication_year": 1999,
+"cited_by_count": 52,
+"doi": "https://doi.org/10.1111/1468-0335.00184",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gianni De Fraja"
+}
+}
+],
+"abstract": "The effects of minimum wage legislation are analysed with the assumptions that firms are able to alter the working conditions of their employees, and that workers have different preferences about the characteristics of their job. The main findings tally with Card and Krueger’s (1995) recent somewhat puzzling empirical evidence about the effects of changes in minimum wage. I find that the effects of changes in the minimum wage on employment are limited, that there is a positive spillover on high‐wage workers, and that there is bunching of workers at the minimum wage.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/1468-0335.00184",
+"source": {
+"display_name": "Economica"
+}
+}
+},
+{
+"id": "https://openalex.org/W4388108434",
+"title": "Minimum Wage Raise",
+"publication_year": 1954,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4135/cqresrre1954012600",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Helen B. Shaffer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4135/cqresrre1954012600",
+"source": {
+"display_name": "CQ Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1842731430",
+"title": "Raising the Minimum Wage",
+"publication_year": 2014,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Erica Gordon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.dickinson.edu/events/event/344/raising_the_minimum_wage",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W3124143217",
+"title": "Does Raising the Minimum Wage Help the Poor?*",
+"publication_year": 2007,
+"cited_by_count": 50,
+"doi": "https://doi.org/10.1111/j.1475-4932.2007.00432.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andrew Leigh"
+}
+}
+],
+"abstract": "What is the impact of raising the minimum wage on family incomes? Using data from the 1994–1995 to 2002–2003 Survey of Income and Housing, the characteristics of low‐wage workers are analysed. Those who earn near‐minimum wages are disproportionately female, unmarried and young, without postschool qualifications and overseas born. About one‐third of near‐minimum‐wage workers are the sole worker in their household. Due to low labour force participation rates in the poorest households, minimum‐wage workers are most likely to be in middle‐income households. Under plausible parameters for the effect of minimum wages on hourly wages and employment, it appears unlikely that raising the minimum wage will significantly lower family income inequality.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1475-4932.2007.00432.x",
+"source": {
+"display_name": "Economic Record"
+}
+}
+},
+{
+"id": "https://openalex.org/W118021563",
+"title": "Why Does the Minimum Wage Have No Discernible Effect on Employment",
+"publication_year": 2013,
+"cited_by_count": 253,
+"doi": null,
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Schmitt"
+}
+}
+],
+"abstract": "The employment effect of the minimum wage is one of the most studied topics in all of economics. This report examines the most recent wave of this research -- roughly since 2000 -- to determine the best current estimates of the impact of increases in the minimum wage on the employment prospects of low-wage workers. The weight of that evidence points to little or no employment response to modest increases in the minimum wage. The report reviews evidence on eleven possible adjustments to minimum-wage increases that may help to explain why the measured employment effects are so consistently small. The strongest evidence suggests that the most important channels of adjustment are: reductions in labor turnover; improvements in organizational efficiency; reductions in wages of higher earners (\"wage compression\"); and small price increases. Given the relatively small cost to employers of modest increases in the minimum wage, these adjustment mechanisms appear to be more than sufficient to avoid employment losses, even for employers with a large share of low-wage workers.",
+"primary_location": {
+"landing_page_url": "http://www.cepr.net/documents/publications/min-wage-2013-02.pdf",
+"source": {
+"display_name": "RePEc: Research Papers in Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3121950571",
+"title": "Minimum Wage Employment Effects and Labour Market Concentration",
+"publication_year": 2023,
+"cited_by_count": 134,
+"doi": "https://doi.org/10.1093/restud/rdad091",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "José A. Azar"
+}
+},
+{
+"author": {
+"display_name": "Emiliano Huet-Vaughn"
+}
+},
+{
+"author": {
+"display_name": "Ioana Marinescu"
+}
+},
+{
+"author": {
+"display_name": "Bledi Taska"
+}
+},
+{
+"author": {
+"display_name": "Till von Wachter"
+}
+}
+],
+"abstract": "This paper shows that more highly concentrated labour markets experience more positive employment effects of the minimum wage. In the most concentrated labour markets, employment rises following a minimum wage increase. The paper establishes its main findings by studying the effects of local minimum wage increases on a key low-wage retail sector, and using data on labour market concentration that covers the entirety of the U.S. with fine spatial variation at the occupation level. The results carry over to the fast-food sector and the entire low-wage labour market and are robust to using proxies of labour market concentration available for a broader range of industries, such as the number of establishments and population density. A model of oligopsonistic competition can explain these effects: there is more room to increase wages in high-concentration areas where wages tend to be further below marginal productivity. These findings provide evidence supporting monopsonistic wage setting as an explanation for the near-zero minimum wage employment effect documented in prior work.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/restud/rdad091",
+"source": {
+"display_name": "The Review of Economic Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2784826941",
+"title": "The short-run employment effects of the German minimum wage reform",
+"publication_year": 2018,
+"cited_by_count": 220,
+"doi": "https://doi.org/10.1016/j.labeco.2018.07.002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marco Caliendo"
+}
+},
+{
+"author": {
+"display_name": "Alexandra Fedorets"
+}
+},
+{
+"author": {
+"display_name": "Malte Preuß"
+}
+},
+{
+"author": {
+"display_name": "Carsten Schröder"
+}
+},
+{
+"author": {
+"display_name": "Linda Wittbrodt"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.labeco.2018.07.002",
+"source": {
+"display_name": "Labour Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2143202278",
+"title": "Reasons for Supporting the Minimum Wage: Asking Signatories of the \"Raise the Minimum Wage\" Statement",
+"publication_year": 2007,
+"cited_by_count": 33,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel Benjamin Klein"
+}
+},
+{
+"author": {
+"display_name": "Stewart Dompe"
+}
+}
+],
+"abstract": "In October 2006, the Economic Policy Institute released a â€œRaise the Minimum Wageâ€ statement signed by more than 650 individuals. Using an open-ended, non-anonymous questionnaire, we asked the signatories to explain their thinking on the issue. The questionnaire asked about the specific mechanisms at work, possible downsides, and whether the minimum wage violates liberty. Ninety-five participated. This article reports the responses. It also summarizes findings from minimum-wage surveys since 1976.",
+"primary_location": {
+"landing_page_url": "https://econjwatch.org/235",
+"source": {
+"display_name": "RePEc: Research Papers in Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W1525973387",
+"title": "Does the Minimum Wage Affect Employment in Mexico",
+"publication_year": 1998,
+"cited_by_count": 74,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zadia M. Feliciano"
+}
+}
+],
+"abstract": "This paper estimates the impact of a more than 50 percent reduction in the minimum to average wage ratio in Mexico between 1970 and 1990 using panel data on minimum wages in thirty-two Mexican states. Minimum wages are found to have little effect on male employment but a negative employment effect on females. Estimated elasticities are between -.58 and -1.25. Minimum wages do not affect employment of young males but have a small positive impact on the employment of older males, ages 55 to 64. This evidence suggests that increases in minimum wages shift demand away from less skilled workers towards relatively more skilled workers.",
+"primary_location": {
+"landing_page_url": "https://econpapers.repec.org/article/eejeeconj/v_3a24_3ay_3a1998_3ai_3a2_3ap_3a165-180.htm",
+"source": {
+"display_name": "Eastern Economic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2065838332",
+"title": "Do minimum wage hikes reduce employment? State-level evidence from the low-wage retail sector",
+"publication_year": 1999,
+"cited_by_count": 63,
+"doi": "https://doi.org/10.1007/s12122-999-1007-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark D. Partridge"
+}
+},
+{
+"author": {
+"display_name": "Jamie S. Partridge"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s12122-999-1007-9",
+"source": {
+"display_name": "Journal of Labor Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W138405786",
+"title": "Increasing the minimum wage does not necessarily reduce employment",
+"publication_year": 2014,
+"cited_by_count": 0,
+"doi": null,
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alan Manning"
+}
+}
+],
+"abstract": "Recent months have seen President Obama make a renewed push to address inequality in the U.S., especially via one policy lever he has focused on previously- raising the minimum wage. For many, conventional economic wisdom states that raising the minimum wage costs jobs, as employers are less willing to take on staff at higher rates of pay. Alan Manning takes a close look at the economics and the evidence of these claims, finding that one of their basic assumptions, that labor markets are highly competitive, does not hold. He argues that in light of this, and of empirical evidence from academic studies of wages and employment, it is very difficult to claim that wages have a significant effect on employment in either direction.",
+"primary_location": {
+"landing_page_url": "http://eprints.lse.ac.uk/58465/",
+"source": {
+"display_name": "London School of Economics and Political Science Research Online (London School of Economics and Political Science)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3122196547",
+"title": "15 Years of Research on US Employment and the Minimum Wage",
+"publication_year": 2019,
+"cited_by_count": 117,
+"doi": "https://doi.org/10.1111/labr.12162",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul J. Wolfson"
+}
+},
+{
+"author": {
+"display_name": "Dale L. Belman"
+}
+}
+],
+"abstract": "Statistical analysis of the minimum wage and employment has been very active for the last quarter century, including more than 37 studies of US data since the December 2000 AER exchange involving Card, Krueger, Neumark and Wascher. In this meta‐analysis of the 37 that report results suitable for this technique, the most important finding is a considerable shift toward the origin in the ‘consensus range’: from the interval [−0.3, −0.1] to [−0.13, −0.07]. The minimum wage has negative employment effects, but these have become notably smaller and are largely localized to teenagers.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/labr.12162",
+"source": {
+"display_name": "Labour"
+}
+}
+},
+{
+"id": "https://openalex.org/W1553271321",
+"title": "Employment and distribution effects of the minimum wage",
+"publication_year": 2012,
+"cited_by_count": 33,
+"doi": "https://doi.org/10.1016/j.jebo.2012.03.005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fabián Slonimczyk"
+}
+},
+{
+"author": {
+"display_name": "Peter Skøtt"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jebo.2012.03.005",
+"source": {
+"display_name": "Journal of Economic Behavior & Organization"
+}
+}
+},
+{
+"id": "https://openalex.org/W1590770163",
+"title": "The impact of minimum wage on employment in Poland",
+"publication_year": 2012,
+"cited_by_count": 41,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aleksandra Majchrowska"
+}
+},
+{
+"author": {
+"display_name": "Zbigniew Żółkiewski"
+}
+}
+],
+"abstract": "El objetivo de este trabajo es verificar la hipótesis de que el salario mínimo puede tener un impacto negativo sobre el empleo en Polonia, por lo menos para algunos grupos de trabajadores y las regiones. Después de haber revisado la literatura teórica sobre el salario mínimo y de haber discutido los hechos estilizados del mercado de trabajo en Polonia, se especifica y estima un modelo econométrico para cuantificar el impacto del salario mínimo sobre el empleo en Polonia y, a continuación, discutir los resultados. Las principales conclusiones del estudio se pueden resumir de la siguiente manera: i) el salario mínimo ha tenido un impacto negativo sobre el empleo en 1999-2010; ii) el efecto negativo del salario mínimo sobre el empleo ha sido pronunciado para los trabajadores más jóvenes durante el período de aumento sustancial del salario mínimo (2005-2010), y iii) existe cierta evidencia de que un salario mínimo nacional uniforme puede ser particularmente perjudicial para el empleo en las regiones más pobres.",
+"primary_location": {
+"landing_page_url": "http://hdl.handle.net/10017/27084",
+"source": {
+"display_name": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2899446874",
+"title": "Minimum Wage Increases and Individual Employment Trajectories",
+"publication_year": 2018,
+"cited_by_count": 55,
+"doi": "https://doi.org/10.3386/w25182",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ekaterina Jardim"
+}
+},
+{
+"author": {
+"display_name": "Mark C. Long"
+}
+},
+{
+"author": {
+"display_name": "Robert D. Plotnick"
+}
+},
+{
+"author": {
+"display_name": "Emma van Inwegen"
+}
+},
+{
+"author": {
+"display_name": "Jacob L. Vigdor"
+}
+},
+{
+"author": {
+"display_name": "Hilary Wething"
+}
+}
+],
+"abstract": "Using administrative employment data from the state of Washington, we use short-duration longitudinal panels to study the impact of Seattle’s minimum wage ordinance on individuals employed in low-wage jobs immediately before a wage increase. We draw counterfactual observations using nearest-neighbor matching and derive effect estimates by comparing the “treated” cohort to a placebo cohort drawn from earlier data. We attribute significant hourly wage increases and hours reductions to the policy. On net, the minimum wage increase from $9.47 to as much as $13 per hour raised earnings by an average of $8-$12 per week. The entirety of these gains accrued to workers with above-median experience at baseline; less-experienced workers saw no significant change to weekly pay. Approximately one-quarter of the earnings gains can be attributed to experienced workers making up for lost hours in Seattle with work outside the city limits. We associate the minimum wage ordinance with an 8% reduction in job turnover rates as well as a significant reduction in the rate of new entries into the workforce.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3386/w25182",
+"source": {
+"display_name": "National Bureau of Economic Research"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W4239940141",
+"title": "Minimum Wages",
+"publication_year": 2008,
+"cited_by_count": 794,
+"doi": "https://doi.org/10.7551/mitpress/9780262141024.001.0001",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David Neumark"
+}
+},
+{
+"author": {
+"display_name": "William L. Wascher"
+}
+}
+],
+"abstract": "A comprehensive review of evidence on the effect of minimum wages on employment, skills, wage and income distributions, and longer-term labor market outcomes concludes that the minimum wage is not a good policy tool. Minimum wages exist in more than one hundred countries, both industrialized and developing. The United States passed a federal minimum wage law in 1938 and has increased the minimum wage and its coverage at irregular intervals ever since; in addition, as of the beginning of 2008, thirty-two states and the District of Columbia had established a minimum wage higher than the federal level, and numerous other local jurisdictions had in place “living wage” laws. Over the years, the minimum wage has been popular with the public, controversial in the political arena, and the subject of vigorous debate among economists over its costs and benefits. In this book, David Neumark and William Wascher offer a comprehensive overview of the evidence on the economic effects of minimum wages. Synthesizing nearly two decades of their own research and reviewing other research that touches on the same questions, Neumark and Wascher discuss the effects of minimum wages on employment and hours, the acquisition of skills, the wage and income distributions, longer-term labor market outcomes, prices, and the aggregate economy. Arguing that the usual focus on employment effects is too limiting, they present a broader, empirically based inquiry that will better inform policymakers about the costs and benefits of the minimum wage. Based on their comprehensive reading of the evidence, Neumark and Wascher argue that minimum wages do not achieve the main goals set forth by their supporters. They reduce employment opportunities for less-skilled workers and tend to reduce their earnings; they are not an effective means of reducing poverty; and they appear to have adverse longer-term effects on wages and earnings, in part by reducing the acquisition of human capital. The authors argue that policymakers should instead look for other tools to raise the wages of low-skill workers and to provide poor families with an acceptable standard of living.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7551/mitpress/9780262141024.001.0001",
+"source": {
+"display_name": "The MIT Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2891309674",
+"title": "Do Minimum Wages Reduce Employment? A Case Study of California, 1987-89",
+"publication_year": 1992,
+"cited_by_count": 588,
+"doi": "https://doi.org/10.1177/001979399204600104",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David Card"
+}
+}
+],
+"abstract": "In July 1988, California's minimum wage rose from $3.35 to $4.25. During the previous year, 11% of workers in the state and 50% of California teenagers had earned less than the new state minimum. Using published data and samples from the Current Population Survey, the author compares changes in the labor market outcomes of California workers to the corresponding changes in a group of states with no increase in the minimum wage. The minimum wage increase raised the earnings of low-wage workers by 5-10%. Contrary to conventional predictions, however, there was no decline in teenage employment, or any relative loss of jobs in retail trade.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/001979399204600104",
+"source": {
+"display_name": "Industrial and Labor Relations Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2103985836",
+"title": "Minimum Wages and Firm Profitability",
+"publication_year": 2008,
+"cited_by_count": 435,
+"doi": "https://doi.org/10.1257/app.3.1.129",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mirko Draca"
+}
+},
+{
+"author": {
+"display_name": "Stephen J. Machin"
+}
+},
+{
+"author": {
+"display_name": "John Michael Van Reenen"
+}
+}
+],
+"abstract": "Although there is a large literature on the economic effects of minimum wages on labour market outcomes (especially employment), there is much less evidence on their impact on firm performance. In this paper we consider a very under-studied area -the impact of minimum wages on firm profitability. The analysis exploits the changes induced by the introduction of a national minimum wage to the UK labour market in 1999, using pre-policy information on the distribution of wages to construct treatment and comparison groups and implement a difference in differences approach. We report evidence showing that firm profitability was significantly reduced (and wages significantly raised) by the minimum wage introduction. This emerges from separate analyses of two distinct types of firm level panel data (one on firms in a very low wage sector, UK residential care homes, and a second on firms across all sectors). We find that net entry rates have fallen, but that the changes in exit and entry rates are statistically insignificant.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1257/app.3.1.129",
+"source": {
+"display_name": "American Economic Journal Applied Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2004209085",
+"title": "Where the Minimum Wage Bites Hard: Introduction of Minimum Wages to a Low Wage Sector",
+"publication_year": 2003,
+"cited_by_count": 321,
+"doi": "https://doi.org/10.1162/154247603322256792",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stephen J. Machin"
+}
+},
+{
+"author": {
+"display_name": "Alan Manning"
+}
+},
+{
+"author": {
+"display_name": "Lupin Rahman"
+}
+}
+],
+"abstract": "Between 1993 and April 1999 there was no minimum wage in the United Kingdom (except in agriculture). In this paper we study the effects of the introduction of a National Minimum Wage (NMW) in April 1999 on one heavily affected sector, the residential care homes industry. This sector contains a large number of low paid workers and as such can be viewed as being very vulnerable to minimum wage legislation. We look at the impact on both wages and employment. Our results suggest that the minimum wage raised the wages of a large number of care home workers, causing a very big wage compression of the lower end of the wage distribution, thereby strongly reducing wage inequality. There is some evidence of employment and hours reductions after the minimum wage introduction, though the estimated effects are not that sizable given how heavily the wage structure was affected.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1162/154247603322256792",
+"source": {
+"display_name": "Journal of the European Economic Association"
+}
+}
+},
+{
+"id": "https://openalex.org/W2131521551",
+"title": "Minimum Wages for Ronald McDonald Monopsonies: a Theory of Monopsonistic Competition",
+"publication_year": 1999,
+"cited_by_count": 299,
+"doi": "https://doi.org/10.1111/1468-0297.00427",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "V. Bhaskar"
+}
+},
+{
+"author": {
+"display_name": "Ted To"
+}
+}
+],
+"abstract": "Recent empirical work on the effects of minimum wages has called into question the conventional wisdom that minimum wages invariably reduce employment. We develop a model of monopsonistic competition with free entry to analyse the effects of minimum wages, and our predictions fit the empirical results closely. Under monopsonistic competition, we find that a rise in the minimum wage raises employment per firm, causes firm exit and may increase or reduce industry employment. Minimum wages increase welfare if they raise industry employment but welfare effects are ambiguous if employment falls.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/1468-0297.00427",
+"source": {
+"display_name": "The Economic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W101141370",
+"title": "Institutions and Laws in the Labor Market",
+"publication_year": 1999,
+"cited_by_count": 256,
+"doi": "https://doi.org/10.1016/s1573-4463(99)03006-0",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Francine D. Blau"
+}
+},
+{
+"author": {
+"display_name": "Lawrence M. Kahn"
+}
+}
+],
+"abstract": "This chapter examines the impact of wage-setting institutions and government policies on wages and employment, focusing on the OECD countries. There is considerable evidence that centralized collective bargaining, minimum wages and antidiscrimination policies raise the relative wages of the low paid. Evidence of the impact of these institutions and other policies such as mandated severance pay, advance notice or unemployment insurance is more mixed with some studies finding negative employment effects while others do not. This may reflect the adoption by many OECD countries of off-setting policies, such as public employment, temporary employment contracts and active labor market programs, which, while they may have reduced the adverse relative employment effects of their less flexible labor market institutions on the low skilled, appear not to have prevented high overall unemployment. © 1999 Elsevier Science B.V. All rights reserved.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s1573-4463(99)03006-0",
+"source": {
+"display_name": "Handbook of labour economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2123256658",
+"title": "The prospects of creating ‘fiscal space’ for the health sector",
+"publication_year": 2006,
+"cited_by_count": 192,
+"doi": "https://doi.org/10.1093/heapol/czj013",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter Heller"
+}
+}
+],
+"abstract": "Never has there been a time when the visibility of the health problems of low-income countries (LICs) has been so prominent in the world's policy circles. Industrial governments have scaled up their aid for spending on HIV/AIDS treatment and prevention programmes; major foundations are providing major financing of immunization and vaccination programmes as well as research efforts to develop vaccines and cures for pervasive LIC diseases; non-governmental organizations (NGOs) have intensified their involvement in the delivery of health services; and government leaders now speak to the worry of a global flu pandemic. Overall spending in the health sector has increased dramatically in some cases, and countries are now grappling with how to staff clinics, hospitals and vaccination programmes. These efforts in the health sector are occurring in the context of the wider global concern about the financial costs of meeting the Millennium Development Goals (MDGs), since these will involve spending on education, water, sanitation and housing, as well as the physical infrastructure needed to foster rapid economic growth. In this environment, concerns have emerged as to how to find the fiscal resources (or ‘fiscal space’) required to finance the required spending on health. Will macroeconomic constraints prove an independent limiting factor on what governments can spend? In what follows, I will try to clarify the issues that are involved in the fiscal space debate – describing how fiscal space can be created, indicating the macro and microeconomic factors that may limit a government's capacity to expand health sector spending, and underscoring the importance of budget sustainability as a factor that needs careful consideration as governments elaborate scaling-up plans. I will use the cases of Malawi, Zambia and Tanzania to illustrate some of the issues involved. In the broadest sense, ‘fiscal space’ can be defined as the capacity of government to provide additional budgetary resources for a desired purpose without any prejudice to the sustainability of its financial position. The desire is to make additional resources available for some form of meritorious government spending (or tax reduction). In principle, there are different ways in which a government can create fiscal space. Additional revenues can be raised through tax measures or by strengthening tax administration. Low priority expenditures can be cut in order to make room for more desirable ones. Resources can be borrowed, either from domestic or from external sources. Fiscal space may also be obtained if a government receives grants from outside sources. And, finally, governments can use their ability to print money to finance public programmes. Raising the revenue share in Gross Domestic Product (GDP) is an obvious option for countries with low tax burdens. For LICs, raising the tax share to at least 15% of GDP should be seen as a minimum objective. Thus, in the case of Tanzania, with a tax ratio below 13%, some fiscal space from this source would appear possible. But for countries that have higher tax burdens (e.g. Zambia and Malawi at 17 and 21% of GDP, respectively), further increases may prove difficult. Often, raising the burden requires efforts to strengthen tax administration or reduce politically popular exemptions, since tax rates are already high (e.g. in Malawi and Zambia, the VAT rate is 17.5%, and in Tanzania, it is even higher at 20%). Even the most ambitious African countries have taken a number of years to raise their tax ratios to GDP by several percentage points. Mobilization of revenues for earmarked purposes (e.g. earmarking gasoline excises to road maintenance programmes) may be seen as an important vehicle for expanding fiscal space, but such earmarking also creates rigidities. It could result in resources being made available for purposes which may be less critical for growth or poverty reduction than other possible uses (e.g. primary education or health care). Earmarking may thus have the effect of crowding out other expenditures such that the fiscal space that is created may, in net terms, be significantly reduced. Reprioritization of expenditure, by reducing unproductive expenditures, should be the first option for a government seeking to expand meritorious programmes. In principal, this would appear appropriate for countries that already have high spending ratios to GDP (e.g. Malawi's spending ratio exceeds 40% of GDP and Zambia's is above 25% of GDP). But finding such fiscal space in this way is also difficult, as governments have significant shares of the budget which are of a largely nondiscretionary character, e.g. high interest and wage bills. Reprioritizing expenditure may require a change in subsidy programmes, cutbacks in spending on defence and internal security, reduced foreign travel or embassy expenses, and actions to address overstaffing or to weed out ghost workers. International Monetary Fund (IMF) programmes often confront the dilemma that overall wages and salaries of a government have reached an unsustainable level and yet there is a high return to employing additional staff in certain key sectors, e.g. education and health. In principle, this can be reconciled through reduced spending on wages and salaries in non-key sectors at the same time as spending for critical policy programmes is increased. In practice, realizing such a strategy may prove politically difficult to implement quickly. Fiscal space can also be created by an increase in the efficiency with which services are delivered or transfers targeted. Such strengthening would be appropriate even in favoured sectors (e.g. rationalizing the approach to delivering medical care). Policies that reduce corruption and improve governance also can create fiscal space. In a similar vein, the donor community increasingly recognizes the fiscal potential that can come from greater ‘alignment and harmonization’ of donor resources. If external resources can be used more efficiently (reducing donor conditionality, eliminating aid-tying, cutting administrative overheads, achieving greater consistency in the meshing of donor spending in a sector and reducing the administrative overload imposed on recipient country programme managers), the more fiscal space can be created. Government policies that foster significant improvements in the efficiency through which it allocates resources may also facilitate higher and more effective spending in both the public and private sectors. For example, if a government can improve the quality of its own health services, households, even if required to pay user fees, may be able to save resources by reducing spending on inefficient private sector health providers. Conversely, not spending enough in a sector such as health may weaken the sector to the extent that it would, in the future, be costly and time consuming to ‘rebuild’ it. Creating fiscal space by allowing cutbacks in a sector may ultimately be more costly in fiscal space over time. External grants can clearly provide fiscal space, in contrast to borrowing (which implies the obligation for future debt service payments). But a sustained and predictable flow of grants is essential, since it reduces the uncertainty as to whether the grant is simply of a one-time character and creates the potential for a scaling up of expenditure to be maintained in the future. Regrettably, few donors now are willing to make external assistance commitments for more than 1 or 2 years. Moreover, the experience of many countries is that grants can prove highly volatile, as a consequence not only of donor decisions and bureaucratic processes but also due to policy slippages by recipient governments (see below). Thus, the fiscal space entailed by additional grants (or concessional loans) may be less than is apparent on the surface. Expanding programmes that entail a ‘permanent’ employment of workers is subject to the risk that further assistance may not come or that the additional fiscal space from any growth-engendered increase in domestic revenues is insufficient. It is risky for government policy makers to assume there is scope for an easy downsizing of a programme or cutbacks elsewhere. Temporary employment contracts or the design of programmes that may facilitate flexible downsizing may be desirable, but are often precluded by labour legislation or political economy pressures. Note the difficulties encountered by Zambia in transferring contracts from the public service commission to hospital boards (a shift strongly opposed by the public service union). Perhaps more relevant, when programmes are implemented that have high costs of downsizing (e.g. antiretroviral treatment of AIDS patients), finance officials may be cautious about exploiting readily available, but only short-term assistance. Some have argued that external grants and loans may also reduce the incentive of governments to improve their revenue mobilization efforts and may create dependency and rent-seeking effects within government bureaucracies (see Gupta et al. 2004 or Moss et al. 2006). Assessments of fiscal sustainability necessarily must gauge such disincentive effects, particularly given uncertainties on the long-term sustainability of external assistance inflows. In effect, the fiscal space created in the short term may have a negative impact on available fiscal space in the future if it reduces domestic resource mobilization efforts. Borrowing represents another option for the financing of additional expenditure. But borrowing, whether domestic or external, implies the need to repay, thus raising the question of whether the return on the expenditure justifies the cost of borrowing, and perhaps even more relevant, whether the spending will enhance future government revenues that can be used to finance the repayment of the loan. Governments may borrow to finance an overall fiscal deficit, rather than with regard to a specific project or expenditure programme. But such borrowing must then be considered in the context of an assessment of the overall sustainability of a government's debt obligations, in terms of its capacity to service interest and principal repayments. Such assessments typically need to consider, inter alia, an economy's prospective growth rate, its potential for exports and remittances, the prospective interest rate environment, the elasticity of revenue to growth, the composition of existing debt (in terms of interest rate, maturity, currencies of borrowing), and the terms of any new debt being considered (see IMF 2004) (i.e. wheteher new borrowing is on concessional or at market terms). Certainly, borrowing to finance the recurrent cost of programmes, particularly in the health sector, is unlikely to be a reasonable strategy, since it would quickly build up the debt that would then need to be serviced, generating an increased interest burden on the budget. Domestic borrowing must be managed with particular care, since it can quickly lead to government budgets being overburdened with debt service obligations. No possibility exists for such borrowing to be forgiven by external donors through debt cancellation initiatives. And, as can be illustrated in the cases of Malawi and Zambia, thin domestic capital markets can quickly result in high real interest rates that can prove a heavy burden on a government budget in terms of debt service. Thus, in Malawi and Zambia, domestic debt as a share of GDP has risen sharply in recent years to around 20–25%, which, in view of the limited degree of monetization, has resulted in high interest rates of around 20%. In contrast, in Tanzania, domestic debt has halved in recent years, with a concomitant drop in the Treasury bill rate, thus creating fiscal space by the reduction in the overall interest bill. Printing money to finance additional government spending, i.e. seignorage, offers only limited room for the creation of fiscal space and should be subordinated to the broader objectives of monetary policy, viz. the creation of sufficient liquidity to support an economy's real growth, preferably on a relatively non-inflationary basis. In the normal course of growth, seignorage consistent with a modest single digit rate of inflation, perhaps in the order of 0.5–1.0% of GDP, is created annually, with the associated resources flowing to the government, usually in the form of the profit remittances from the central bank (see IMF 2005b). Some NGOs have advocated that higher rates of monetary creation, even at the cost of higher inflation, should be explored as a mechanism for financing increased health outlays. But there are dangers to this approach. Not only does an inflation rate above 10–12% of GDP disproportionately hurt the poor (because they are least able to adjust for the loss in their real income), but high inflation is also a deterrent to efficient investment policies.1 Except in situations where inflation is being gradually brought down from hyperinflationary levels, it would be unusual for the IMF to endorse a programme that explicitly targets an inflation rate above 10–12%. Thus, in the cases of Malawi and Zambia, the task remains to bring inflation rates down to single digits. 1Moreover, as inflation increases, the likely fall in the demand for money actually reduces the amount of fiscal space that can be created through seignorage for any given level of inflation. The foregoing discussion merely lays out the possibilities for how fiscal space can be created. But there are a number of issues that bear on the usability of the resources thereby created. Are there limits to the amount of grants and loans that a country can or should absorb? The finance ministry and central bank must contend operationally with judging the macroeconomic impact of higher grant flows on the exchange rate (the so-called ‘Dutch Disease’ concern that higher foreign exchange inflows lead to an appreciation of the currency). The government's financial authorities may be wary about such an appreciation because of its adverse effect on the competitiveness and profitability of export industries. Such an appraisal is not easy, since the extent of the impact is affected by how the grants are used – whether for imports or what economists call ‘non-traded’ goods and services. In this regard, these financial sector officials may have a different perspective than a minister of education or health on the relative benefits of higher grant flows. While the empirical evidence is mixed as to whether higher grants would lead to an appreciation of the currency, two points are worth noting. First, many countries act as if the Dutch Disease issue is a potential problem, as witnessed by their efforts to use monetary policy tools to prevent a currency appreciation (with adverse in terms of domestic interest (see IMF the of Dutch Disease problems can be if grants are used to finance the of imports or for that key particularly in sectors where capacity constraints be simply by it would be a to assume that higher external grants necessarily must create difficulties for a export and well policies can address many potential even with the Dutch Disease issue remains a its must be the long-term benefits of the spending that can be by higher foreign aid viz. that address key in capital or physical that limit the capacity of a economy to from a poverty The cost of some of competitiveness may be thus worth if the benefits are in the of fiscal space is the to the of fiscal to the capacity of a government, at least in the future, to finance its desired expenditure programmes as well as service any debt that may if the created fiscal space from government has a number of First, it that of fiscal space requires a that higher expenditure in the short and any associated future expenditures, can be from and future If an expenditure project is debt it should be in terms of its impact on the growth rate or by its effect on a capacity to the revenue needed to service that fiscal it is to issues of debt sustainability the of a government's expenditure in terms of budget recurrent expenditures of high such as education, medical care, security, associated with service public a government's to other fiscal (e.g. from government and the elasticity of government revenue to economic growth (see and the on the of the spending programmes for which fiscal space is created in a given Are the expenditures for which fiscal space is created likely to be in the are the desired expenditures likely to require future expenditures, in which case some fiscal space will be needed in the future as budgetary room could be made available in a given budget to finance a meritorious – a one-time programme for government there are many of government expenditures – particularly in the health sector, where the spending will have for spending on and maintenance that would require the of future budgetary resources. In for many of the programmes for which fiscal space is now being advocated in the health sector, the desire is for higher expenditures that can be sustained over a of e.g. antiretroviral treatment programmes for AIDS In either it would be to create fiscal space in the first without the creation of similar fiscal space in future years to these this that any consideration of fiscal space must be made in the context of at least a expenditure that has a perspective on the government's expenditure If there is a possibility that the fiscal space that for additional expenditure will not be in the future, governments may find that they are to either the new or cut on other expenditure programmes in the future. Thus, fiscal space should not be seen as an issue associated with a specific It is to the scope for higher spending within the context of a and fiscal and budgetary Governments have an obligation to the relative of spending different sectors, since in may ultimately have effects on critical of with regard to fiscal space is that there are for it. there are many the of the health sector, there are would also a higher priority to that will facilitate rapid economic growth. Even are by health concerns the importance of in water, and other sectors. in the overall fiscal a government must of the possibility that a higher level of spending in a sector, even if from external grant may have effects on spending in other sectors. Thus, an to improve the financial of health workers can create for wage increases in other of the public sector for which external grant flows are not the financial resources to these other programmes may overall fiscal resource The issue is often raised of whether a government can a higher level of external resource inflows for spending in a The term can be in many to concerns from the of the required to services, to the of staff to the scaling up of programmes, to the of critical physical to the governance capacity of a government to use resources to the of public expenditure these are less issues of fiscal space, and more of the potential associated with a rapid scaling up of expenditure, and the reduced of such But these factors may the effective of fiscal space, and may need to be with either or at least the efforts to up the delivery of services. Fiscal space can also be created by the of consistent and effective macroeconomic Some of the in external assistance by many countries has from the to implement macroeconomic policy programmes. has resulted in a of donor with the effective cutbacks in fiscal space dramatically a government's ability to the financing of its level of services. Malawi and Zambia illustrate this problem, where there high of grants the as a result of macroeconomic policy number of will from the effects of the recent in to debt to the financial In the cases of Zambia, Malawi and Tanzania, the debt to GDP ratios will fall sharply and to and there will be some additional fiscal space and this is particularly because it is a predictable of resources. But because of the debt already on concessional terms, and because of the debt service by new loans from the the additional resources available on a flow to these countries as a consequence of the debt cancellation will not dramatically enhance the capacity of countries for new spending of debt service to Zambia would amount to a about a more than the flow of budget support In Tanzania, the of the would save on about a in government external debt service to about of grant inflows to the budget. In the debt service through amount to about or about of will also significantly reduce the net of existing debt relative to such economic as GDP, exports or government Governments will now also have the to use the fiscal space for creating fiscal infrastructure that can enhance growth the and out of poverty But experience with borrowing for unproductive the need for any new to be by borrowing to be in order to they high rates of these may quickly find their future borrowing capacity to be on fiscal space are country assessments of a government's fiscal its revenue and expenditure the of its debt obligations, the of its the for external resource inflows and a perspective on the external an The of this is that for most LICs, of the fiscal space for increased health spending, particularly in the is likely to require external with a for the importance of greater and financing by donors if countries are to be to expand employment in the health for such fiscal space can be as countries confront many needs sectors. While macroeconomic policy constraints are unlikely to be encountered by health sector programmes such issues as inflation or the of a real exchange rate appreciation may if higher aid a country to up spending programmes a of sectors. is of the Fiscal of the International Monetary has on fiscal policy issues in countries as as and in the on and and the Millennium of the has in a number of to fiscal policy, economic poverty public expenditure policy and is the of will and other long-term fiscal",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/heapol/czj013",
+"source": {
+"display_name": "Health Policy and Planning"
+}
+}
+},
+{
+"id": "https://openalex.org/W2627661941",
+"title": "Minimum Wage Increases, Wages, and Low-Wage Employment: Evidence from Seattle",
+"publication_year": 2017,
+"cited_by_count": 191,
+"doi": "https://doi.org/10.3386/w23532",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ekaterina Jardim"
+}
+},
+{
+"author": {
+"display_name": "Mark C. Long"
+}
+},
+{
+"author": {
+"display_name": "Robert D. Plotnick"
+}
+},
+{
+"author": {
+"display_name": "Emma van Inwegen"
+}
+},
+{
+"author": {
+"display_name": "Jacob L. Vigdor"
+}
+},
+{
+"author": {
+"display_name": "Hilary Wething"
+}
+}
+],
+"abstract": "This paper evaluates the wage, employment, and hours effects of the first and second phase-in of the Seattle Minimum Wage Ordinance, which raised the minimum wage from $9.47 to as much as $11 in 2015 and to as much as $13 in 2016. Using a variety of methods to analyze employment in all sectors paying below a specified real hourly wage rate, we conclude that the second wage increase to $13 reduced hours worked in low-wage jobs by 6-7 percent, while hourly wages in such jobs increased by 3 percent. Consequently, total payroll for such jobs decreased, implying that the Ordinance lowered the amount paid to workers in low-wage jobs by an average of $74 per month per job in 2016. Evidence attributes more modest effects to the first wage increase. We estimate an effect of zero when analyzing employment in the restaurant industry at all wage levels, comparable to many prior studies.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3386/w23532",
+"source": {
+"display_name": "National Bureau of Economic Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W1538559256",
+"title": "A SURVEY OF THE EFFECTS OF THE MINIMUM WAGE ON PRICES",
+"publication_year": 2008,
+"cited_by_count": 184,
+"doi": "https://doi.org/10.1111/j.1467-6419.2007.00532.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sara Lemos"
+}
+}
+],
+"abstract": "It is well established in the literature that minimum wage increases compress the wage distribution. Firms respond to these higher labour costs by reducing employment, reducing profits, or raising prices. While there are hundreds of studies on the employment effect of the minimum wage, there are merely a handful of studies on its profit effects, and only a couple of dozen studies on its price effects. Furthermore, a comprehensive survey on minimum wage price effects is not available in the literature. Given the policy relevance of this neglected issue, in this paper we summarize and critically compare the available evidence on the effects of minimum wages on prices.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1467-6419.2007.00532.x",
+"source": {
+"display_name": "Journal of Economic Surveys"
+}
+}
+},
+{
+"id": "https://openalex.org/W1592805102",
+"title": "Labor Regulations, Unions, and Social Protection in Developing Countries: Market distortions or Efficient Institutions?",
+"publication_year": 2009,
+"cited_by_count": 164,
+"doi": "https://doi.org/10.3386/w14789",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Richard Barry Freeman"
+}
+}
+],
+"abstract": "This essay reviews what economists have learned about the impact of labor market institutions, defined broadly as government regulations and union activity on labor outcomes in developing countries. It finds that: 1) Labor institutions vary greatly among developing countries but less than they vary among advanced countries. Unions and collective bargaining are less important in developing than in advanced countries while government regulations are nominally as important.2) Many developing countries compliance with minimum wage regulations produce spikes in wage distributions around the minimum in covered sectors. Most studies find modest adverse effects of the minimum on employment so that the minimum raises the total income of low paid labor.3) In many countries minimum wages \"spill-over\" to the unregulated sector, producing spikes in the wage distributions there as well.4) Employment protection regulations and related laws shift output and employment to informal sectors and reduce gross labor mobility.5) Mandated benefits increase labor costs and reduce employment modestly while the costs of others are shifted largely to labor, with some variation among countries.6) Contrary to the Harris-Todaro two sector model in which rural-urban migration adjust to produce a positive relation between unemployment and wages across regions and sectors, wages and unemployment are inversely related by the \"wage curve\".7) Unions affect non-wage outcomes as well as wage outcomes.8) Cross-country regressions yield inconclusive results on the impact of labor regulations on growth while studies of country adjustments to economic shocks, such as balance of payments problems, find no difference in the responses of countries by the strength of labor institutions.9) Labor institution can be critical when countries experience great change, as in China's growth spurt and Argentina's preservation of social stability and democracy after its 2001-2002 economic collapse. Cooperative labor relations tend to produce better economic outcomes.10) The informal sector increased its share of the work force in the developing world in the past two decades. The persistence of large informal sectors throughout the developing world, including countries with high rates of growth, puts a premium on increasing our knowledge of how informal sector labor markets work and finding institutions and policies to deliver social benefits to workers in that sector.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3386/w14789",
+"source": {
+"display_name": "National Bureau of Economic Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W3122542261",
+"title": "Labor Regulations, Unions, and Social Protection in Developing Countries",
+"publication_year": 2010,
+"cited_by_count": 160,
+"doi": "https://doi.org/10.1016/b978-0-444-52944-2.00008-2",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Richard Barry Freeman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/b978-0-444-52944-2.00008-2",
+"source": {
+"display_name": "Handbook of development economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2147656877",
+"title": "Right to Work?: Assessing India's Employment Guarantee Scheme in Bihar",
+"publication_year": 2014,
+"cited_by_count": 152,
+"doi": "https://doi.org/10.1596/978-1-4648-0130-3",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Puja Vasudeva Dutta"
+}
+},
+{
+"author": {
+"display_name": "Rinku Murgai"
+}
+},
+{
+"author": {
+"display_name": "Martin Datt Ravallion"
+}
+},
+{
+"author": {
+"display_name": "Dominique van de Walle"
+}
+}
+],
+"abstract": "India’s ambitious National Rural Employment Guarantee Act creates a justiciable ‘right to work’ by promising up to 100 days of employment per year to all rural households whose adult members want unskilled manual work on public works projects at the stipulated minimum wage. Are the conditions stipulated by the Act met in practice, under the Mahatma Gandhi National Rural Employment Guarantee Scheme (MGNREGS)? What impact on poverty do the earnings from the scheme have? Does the scheme meet its potential? How can it do better? Right to Work? Assessing India’s Employment Guarantee Scheme in Bihar studies the MGNREGS’s impact across India, then focuses on Bihar, the country’s third largest and one of its poorest states. It shows that although the scheme has the potential to substantially reduce poverty through extra earnings for poor families, that potential is not realized in practice. Workers are not getting all the work they want, nor are they getting the full wages due. The intended recipients’ awareness of how to obtain work is low. In a controlled experiment, a specially designed fictional movie was used to show how knowledge of rights and processes can be enhanced. Although the movie effectively raised awareness and improved public perceptions of the scheme, it had little effect on actions such as seeking employment when needed. Supplyside constraints in responding to demand for work must also be addressed. A number of specific constraints to work provision are identified, including poor implementation capacity, weak financial management, and inadequate monitoring systems. Addressing these constraints would allow this major antipoverty program to come much closer to reaching its potential.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1596/978-1-4648-0130-3",
+"source": {
+"display_name": "World Bank, Washington, DC eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1926625387",
+"title": "Does the UK Minimum Wage Reduce Employment? A Meta‐Regression Analysis",
+"publication_year": 2013,
+"cited_by_count": 150,
+"doi": "https://doi.org/10.1111/bjir.12031",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Megan de Linde Leonard"
+}
+},
+{
+"author": {
+"display_name": "T. D. Stanley"
+}
+},
+{
+"author": {
+"display_name": "Hristos Doucouliagos"
+}
+}
+],
+"abstract": "The employment effect from raising the minimum wage has long been studied but remains in dispute. Our meta‐analysis of 236 estimated minimum wage elasticities and 710 partial correlation coefficients from 16 UK studies finds no overall practically significant adverse employment effect. Unlike US studies, there seems to be little, if any, overall reporting bias. Multivariate meta‐regression analysis identifies several research dimensions that are associated with differential employment effects. In particular, the residential home care industry may exhibit a genuinely adverse employment effect.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/bjir.12031",
+"source": {
+"display_name": "British Journal of Industrial Relations"
+}
+}
+},
+{
+"id": "https://openalex.org/W2331988151",
+"title": "Financial compensation of oocyte donors",
+"publication_year": 2007,
+"cited_by_count": 148,
+"doi": "https://doi.org/10.1016/j.fertnstert.2007.01.104",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "The Ethics Committee of the American Society for Reproductive Medicine"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.fertnstert.2007.01.104",
+"source": {
+"display_name": "Fertility and Sterility"
+}
+}
+},
+{
+"id": "https://openalex.org/W1981739276",
+"title": "The effect of minimum-wage laws on the distribution of employment: theory and evidence",
+"publication_year": 1998,
+"cited_by_count": 131,
+"doi": "https://doi.org/10.1016/s0047-2727(97)00085-6",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kevin Lang"
+}
+},
+{
+"author": {
+"display_name": "Shulamit Kahn"
+}
+}
+],
+"abstract": "Recent research casts doubt on the view that minimum-wage laws reduce employment. We show that in a simple model of bilateral search with heterogeneous workers, a minimum-wage law increases employment. However, the increased competition from higher productivity workers makes lower productivity workers worse off without making higher productivity workers better off. We provide evidence that minimum-wage laws shift employment from adults to teenagers and students. This raises concerns about the distributional consequences of minimum wages even when they increase employment.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0047-2727(97)00085-6",
+"source": {
+"display_name": "Journal of Public Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2584585361",
+"title": "Reducing health inequities: is universal basic income the way forward?",
+"publication_year": 2017,
+"cited_by_count": 125,
+"doi": "https://doi.org/10.1093/pubmed/fdx006",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Arne Rückert"
+}
+},
+{
+"author": {
+"display_name": "Chau Huynh"
+}
+},
+{
+"author": {
+"display_name": "Ronald Labonté"
+}
+}
+],
+"abstract": "The idea of a universal basic income (UBI) has recently resurfaced and risen to prominence in global policy discussions, with strong arguments from both proponents and opponents. UBI is defined as unconditional income granted to each citizen, irrespective of work criteria or a means test.1 The idea is far from new, yet it remains a controversial topic of debate in political and economic circles. The history of basic income includes past experiments in Europe, the Manitoba project in Canada in the 1970s and similar income experiments in the USA. In addition, recent basic income pilots have debuted in Kenya, Namibia and India; while in the UK, the provision of UBI has been promoted by the Green Party since 2015. This raises the question of whether UBI schemes can contribute to reducing health inequities, defined by the WHO as systematic differences in health, between and within countries, that are avoidable by reasonable action.2 Income is widely considered to be the most import social determinant of health (SDH), as it interacts with, and influences a number of other SDH pathways.3 Given the widespread acknowledgement of the importance of reducing health inequities, and how a surge in income inequalities that both preceded and followed the 2008 global financial crisis has undermined SDHs globally,4 we argue that UBI has the potential to counter-act this trend and significantly and sustainably reduce health inequities. The paper will first focus on what is known about UBI's impact on a range of specific health pathways, including: birth outcomes, educational attainment, housing and mental health. Given the existence of various UBI models, it will then discuss some of the advantages and drawbacks of different approaches to UBI from a health equity perspective. We finally address some of the main criticisms that have been raised about UBI in relation to work disincentives, gendered impacts and economic costs. Basic income support has a significantly positive effect on birth outcomes, exemplified by the experience of the US state of Alaska. Alaska has provided its citizens with income transfers, called the Alaska Permanent Fund, since the late 1970s and continues to be the sole provider of such transfers in the USA. Research on the health impacts of these transfers reported increased birth weight of 38.8 g for participants, and a 14% decreased likelihood of low birth weight, with results more significant for less-educated mothers. Other research findings are consistent with this data, including an income experiment in Indiana.5 In this case, income supplements enabled access to better neonatal nutrition and healthcare. It is well known that early child development is a significant factor influencing cognitive, behavioral and physical domains in children which, in turn, impact health results later in life.3 Education has a prominent role in shaping long-term economic, physical and mental health outcomes, and interacts with income over the life-course.6 A large number of studies indicate that provision of a basic income is associated with improved literacy scores, reduced dropout rates and improved grades. Higher levels of educational attainment have, in turn, been associated with better health outcomes, for example by improving labor market outcomes, and contributing to social support systems and a healthier life-style.6 Income maintenance experiments in the USA demonstrated only positive results. The North Carolina income support experiment found that children whose families were enrolled in the experiment experiencing test scores that were 22 points higher, on average, than children in the control group.7 In New Jersey-Pennsylvania, children were 20–90% more likely to graduate from high school.7 During the Manitoba income [Mincome] experiment, a notable outcome was that adolescent males delayed entering the workforce to continue attendance in school.8 More recent income pilots in Namibia and India show similarly positive results. In India, the school enrollment rate was 12% higher in participating villages, with most of the money spent toward shoes, uniforms and school supplies.9 In Namibia, 90% of school payment fees were paid in full, ‘an unprecedented achievement’10 for the school. An income transfer allocated to parents can lead to better school attendance and improved grades, while economic support can allow individuals to continue their education through to tertiary levels, improving their employability, income security and overall health. Persons with insecure income and lesser educational status can experience elevated risk of morbidity and stress. Both indirectly (through the educational pathway) and directly, another association with income benefits can be improved mental health. Although research data on this association are limited, there have been some encouraging results. In an unconditional cash transfer experiment in Malawi, schoolgirls were ~38% less likely to suffer psychological distress than the control group.11 A 1996 longitudinal study conducted on a tribal reservation in the USA examined the psychiatric outcomes following the opening of a casino, which lead to a rise of income in the reservation. The study results showed that drug dealing in adolescents declined, high school graduation rates increased and the youngest of the family were less likely to experience any psychiatric disorder.12 Research studies in Kenya present a multitude of mental health benefits from income supplements: youth experienced 24% less depressive symptoms, psychological well-being increased and the benefits played a buffering effect for the mental health of orphaned children. Young men reported feeling healthier and being more hopeful. In short, income security appears to be a key factor in protecting mental health. Affordable, accessible and quality housing is another crucial SDH.3 Differences between low-income and high-income residential areas are concrete and distinct. Living in economically deprived communities is associated with poorer health status, higher crime and school dropout rates, and juvenile misbehavior.13 A study on the Gary initiative, a negative tax UBI pilot in the USA, found that most individuals receiving income transfers moved to a different neighborhood with better housing and health-enhancing attributes, directing a portion of the income supplement toward improved housing consumption.14 Another study in Boston, ‘Moving to Opportunity’ examined the short-term impact of housing vouchers on residential changes for high-poverty families. Families which were offered housing vouchers to move to affluent neighborhoods exhibited improved physical health, mental health, family safety and reduced child misbehaviors.15 Significantly, the long-term impacts for the study showed improved college attendance and income for children whose families moved.16 Healthcare utilization, whether publicly or privately financed, is a significant cost to the economy. With the provision of income supplements, hospitalization and doctor visits can diminish. Results from the Manitoba Mincome experiment indicate a 8.5% decline in healthcare utilization and decreased doctor visits for psychiatric reasons.8 In India, the occurrences of common illnesses diminished amongst participants in its income pilot, particularly when accompanied by an incentive to attend regular preventative health check-ups, potentially minimizing more serious (and publicly or privately costly) health problems from developing.9 This is a rather important result considering the disproportionate use of healthcare services from low-income groups compared to higher-income groups, and with regards to high-cost hospital expenditures. Finally, although there is presently no empirical evidence surrounding this point, it is probable that a basic income could also guarantee more equitable access to drugs in countries where no public or private drug insurance plans are available. Considering the seemingly inexorable rise in the cost of drugs, access to appropriate medication is increasingly compromised, especially for vulnerable households. A universal income could mitigate the negative effects of such rising drug costs and improve universal access. The two most widely discussed varieties of UBI are the negative income tax (NIT) and the universal demogrant (UD) model. The NIT provides supplemental income to low-income families, and is clawed back as income rises, while the UD model is a non-taxable benefit to all citizens regardless of income level.17,18 Irrespective of whether UBI is dispensed through a NIT or a UD, the level of minimum income guaranteed should be defined in reference to the monetary resources necessary to lead a healthy and fulfilling life, and it should be targeted toward individuals, including children, with the clear goal of reducing poverty and inequalities by increasing income of the most marginalized groups in society. UBI transfers should be structured in a way that promotes social solidarity by demonstrating that everyone is valued, regardless of their personal assets or ability to work, to provide a sense of social security and wellbeing. Finally, it is also crucial that UBI remains accompanied by other policies designed to support redistribution of income and wealth, so as to avoid that UBI leads to a complete dismantling of other aspects of the welfare state, which could have unexpected negative health equity consequences. Finally, UBI should not become a subsidy scheme for low (poverty-level) wages, which implies that minimum wage and labor standards need to be upheld carefully after UBI is introduced. The health case for UBI appears to be straight-forward but a number of criticisms have been raised regarding its costs and negative externalities. From a health equity perspective, the most critical concern is that UBI could lead to a dismantling of other aspects of the welfare state infrastructure, such as universally accessible publicly provided or subsidized services (e.g. healthcare, education, transportation).19 This possibility, sometimes envisioned by Conservative supporters of UBI, would reduce welfare provision to an exchange between private providers and consumers, as first proposed by Milton Friedman.20 This outcome would be consistent with still dominant neoliberal economics and its emphasis on individual and not collective responsibility; but it would also allow private providers to raise prices commensurate with the (slightly) increased ability of individuals to pay. Transforming public welfare into income transfers alone undermines the ‘leveling up’ ability of UBI to raise the incomes of low-income households proportionately more than that of wealthier households (which also happens to be one of the targets for Goal 10 of the Sustainable Development Goals). One prominent argument against UBI is that basic income might encourage idleness and creates disincentives to work, which could undermine population health in the long run. However, a review of North American UBI experiments from the 1970s found that very few participants in UBI schemes actually withdrew from the labor market after qualifying for UBI, and that overall work efforts did not diminish significantly, with a 13% reduction in working hours on average per family.8 What is more, individuals who choose to reduce their work load are likely to be mothers and adolescent males who left school or university for financial reasons, and who can now return to enhance their employment opportunities and contribute to the accumulation of human capital. A second prominent concern regarding basic income is how it might reinforce traditional gender roles in the household. If women are given the option to pursue either paid work or unpaid work, there exists a tendency for women to choose unpaid work.21 UBI, by providing an income-incentive to this choice, might contribute to reinforcing traditional and gendered household roles. Although this might be true, UBI has also been viewed as a step toward promoting independence and empowerment of women, especially in developing countries where women often remain financially dependent on their husbands, and where an income transfer that they control begins to shift (if not always easily) some of this power imbalance.21 A third critique relates to the affordability of UBI in times of a constrained fiscal purse. It is quite true that building up a comprehensive NIT scheme in the UK could easily cost between ₤250 and ₤500 billion annually, depending on how generous it would be. However, given the large administrative savings that could result from the introduction of UBI, and the abolition of some welfare programs which would be made redundant by UBI (such as the personal allowance, negative tax credits and some benefit savings), the UK's Green Party costing plan comes to the conclusion that, if structured effectively, a NIT scheme could be revenue neutral.22 However, there is uncertainty whether such revenue neutrality can be achieved in reality, and whether achieving this would even be desirable since it could limit progress on health equity if it translates into inadequate levels of income support through UBI. We have set aside in this Commentary the ethically contentious issue of why, in an era of immense concentration of wealth in the control of a diminishing few, we should accept the notion of ‘a constrained fiscal purse’.23 Similarly, we have not engaged with the argument that rather than focus solely on post-market forms of redistribution there is a need to strengthen labor's collective bargaining powers to re-assert more equitable forms of market ‘pre-distribution’ and to reverse almost 40 years of a rising portion of economic product going to capital over labor.4 Our focus, instead, has been on a ‘realpolitik’ argument for what is possible with little political challenge to ruling elites. Thus, while providing a UBI will not resolve all of the social and economic problems associated with our modern era of high income inequalities, there is sufficient existing evidence to suggest that UBI can play an important role in reducing the increasingly unacceptably high levels of health inequities in the world, if it provides a level of income adequate to sustain or improve healthy living. It has been shown to have short-term and long-term implications for the SDH pathways of birth outcomes, education, psychological health, housing and healthcare utilization. These pathways are part of ‘the conditions and the wider set of forces and systems shaping the conditions of daily life’.24 We acknowledge, however, that a one limitation of our argument is that it is not based on a systematic review of all evidence, and a second limitation that findings on UBI effects within a developing country context might not be directly transferable to a developed country context. These limitations highlight the need for more empirical research in this area to systematically assess the impacts of UBI on health equity in different country contexts. We are now experiencing an era of growing employment insecurity. According to the International Labour Organization, global unemployment recently reached its highest level ever, standing at 197.1 million in 2015, and is expected to rise further in the upcoming years.25 In addition, a recent OECD study suggests that the immediate future will see an escalating rise in the use of robotic technology, leaving those with limited skills and education under threat of displacement by intelligent machines.26 In such a context, UBI assumes greater importance in the mix of public policies and programs to provide a sense of social security and well-being, and to ensure that health inequities are progressively reduced.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/pubmed/fdx006",
+"source": {
+"display_name": "Journal of Public Health"
+}
+}
+},
+{
+"id": "https://openalex.org/W2105185848",
+"title": "Do Minimum Wages Reduce Employment? A Case Study of California, 1987-89",
+"publication_year": 1991,
+"cited_by_count": 118,
+"doi": "https://doi.org/10.3386/w3710",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David Card"
+}
+}
+],
+"abstract": "In July 1988 California's minimum wage rose from $3.35 to $4.25. In the previous year, 11 percent of California workers and fully one-half of its teenage workers earned less than the new state minimum. The state-specific nature of the California increase provides a valuable opportunity to study the effects of minimum wage legislation. As in a conventional non-experimental program evaluation, labor market trends in other states can be used to infer what would have happened in California in the absence of the law. Drawing on published labor market statistics and microdata samples from the Current Population Survey, I apply this strategy to estimate the effects of the rise in the minimum wage on various groups and industries in the state. Special attention is paid to teenage workers and employees in retail trade. The results are striking. The increase in the minimum raised wages of teenagers and other low wage workers by 5-10 percent. Contrary to conventional predictions, however, the employment rate of teenage workers rose, while their school enrollment rate fell.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3386/w3710",
+"source": {
+"display_name": "National Bureau of Economic Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2098360130",
+"title": "Should Workers Represent Workers?",
+"publication_year": 2015,
+"cited_by_count": 106,
+"doi": "https://doi.org/10.1111/spsr.12160",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jane Jebb Mansbridge"
+}
+}
+],
+"abstract": "The evidence now seems clear that, once you look beyond roll call votes, Black legislators do a better job than Whites of representing Black constituents, women legislators do a better job than men of representing female constituents, and legislators from working-class backgrounds do a better job than others of representing working-class constituents.1 If there were no costs to increasing the representation of these constituents by legislators with the same personal background characteristics (\"descriptive\" representation), we should redesign our institutions to do so. But there are some costs. One broad cost derives from focusing citizens' attention on their own and legislators' background characteristics rather than the capacity and desire of those legislators to promote effective public policies. A narrower and less important cost arises when the funds required for increasing descriptive representation must be taken from some other worthy expenditure. I argue here that we should be more willing to pay the relevant costs when particular historical contexts make descriptive representation more democratically valuable. In my overall analysis, there are two primary criteria for whether any groups ought to be specifically represented, descriptively or otherwise. The first criterion for specific representation is that the members of these groups have conflicting interests. When interests conflict, the production of legitimate democratic coercion (Mansbridge 2014) requires that those interests be represented in approximate proportion to the number of interest-bearers. When the interests conflict but also cross-cut, majority rule in an assembly will often work out over time to produce a relatively fair and therefore relatively legitimate distribution of wins and losses across the population. Where interests conflict and are segmented, however, legitimate coercion may also require something approaching proportional outcomes.2 The second criterion for specific representation is that the members of the groups with a claim to be represented have different perspectives on common issues. In this case, the epistemic (or knowledge-generating) purposes of democracy are best served by at least a \"threshold\" presence (Kymlicka 1995) of representatives of the relevant groups in the decision-making body. Regarding descriptive representation, recent research has revealed that in the United States fairly subtle aspects of representatives' personal lives – such as whether they smoke cigarettes, have children in public school, or have female children – affect not only their more costly pre-voting activities but sometimes even their roll-call votes on legislation (Burden 2007; Washington 2008). For most such personal aspects of a representative's life, random variation produces proportional descriptive representation in the legislature. When such variation does not appear, we should ask what kind of bias might have intervened. If a particular group has once been excluded by law from the vote but is now included on the grounds that the former exclusion was unjust (as the working class was earlier excluded through property qualifications for voting), it is appropriate to ask whether a continuing unjust bias might affect the current process of selection for office. Beyond these overall criteria for representation in general, in an earlier work I also argued that in four distinct contexts – contexts of uncrystallized interests, a history of communicative mistrust, a social understanding of the group as \"unfit to rule,\" or diminished legitimacy of governmental decisions – descriptive representation becomes particularly important to the democratic process. When these historical conditions arise, we should be willing to incur more costs to our other values in order to achieve descriptive representation (Mansbridge 1999). None of the four contextual considerations that I identified in my earlier work applies as clearly to the descriptive representation of the working class as it does to Blacks or women, at least in the United States. However, a different contextual consideration does affect the importance of having legislators from working-class (or \"blue collar\") backgrounds represent working-class citizens. This factor is how well working-class citizens are represented in other ways in the larger representative system. When unions and parties representing the working class become less able to represent working-class interests, descriptive representation becomes correspondingly more important. This fifth factor – how well a group's interests are represented in the larger system through other mechanisms – may well be the most important overall factor in judging the relative importance of descriptive representation, not only for the working class but also for Blacks, women, and all groups that ought to have proportional representation of their interests in a legislature. The next sections will discuss these five contextual considerations. Descriptive representation is particularly crucial in the context of \"uncrystallized interests,\" where political parties have not formulated stances on an issue that might affect a group's interests, the issue has not been debated in the media, and neither citizens nor their representatives have well-articulated positions for and against particular policies on the issue. For women in the U.S., an excellent example comes from the 1991 hearings on Clarence Thomas's proposed appointment to the U.S. Supreme Court. These hearings occurred significantly after the start of what is usually called the \"second wave\" of the feminist movement in the late 1960s but before the issue of sexual harassment had become a political issue nationally or internationally. At this historical moment, when no one had run for office on a platform that even mentioned sexual harassment, and probably no one had even mentioned the problem in a political speech, it was a group of women representatives from the U.S. House of Representatives who charged up the steps of the Senate to demand that the committee considering Thomas's appointment take seriously the charges advanced by his former subordinate, Anita Hill. Sexual harassment was at the time a politically \"uncrystallized\" issue. The women representatives who ran up the Senate steps together had not run for office on this issue. Their parties had not taken stands on it. Yet because of their experiences as women, they recognized its importance and acted on that recognition. Had there been no women in the House of Representatives, women citizens who opposed sexual harassment would have had no active representation on the issue. In cases of uncrystallized interests, descriptive representation does not contrast with substantive representation; it is a particular mechanism for substantive representation. Class issues have traditionally been far more politically crystallized than gender issues were in 1991. Political battles have been fought over class issues since before Aristotle. In all advanced democracies one or more political parties is now, or at least has been, particularly identified with labor or the working class. Political party platforms have taken stances on issues such as the minimum wage, job security, and employment. Long-standing organizations such as unions have formulated policies to help the working class, have invested their membership's money and capacities in bringing those policies before the public, and have elected legislators who would back them. With the caveats that crystallization means articulation, formulation, and development, not petrification, and that issues are always changing in substance and valence, class may have produced the most crystallized set of interests in political history, with national identity a close second. For this reason, individuals who are not descriptively representative of the working class can relatively easily develop a good understanding of most working-class interests, become deeply committed to them, and act as excellent representatives of such constituents' substantive interests. Despite the high level of crystallization of these issues, however, representatives who have themselves lived through typically working-class experiences will be more likely than others to understand the nuances of these issues and thus be able to represent their working-class constituents more insightfully than even committed and well-meaning representatives who have not had similar experiences. Because key aspects of any legislation are always uncrystallized, the parliaments that debate and decide on that legislature should include representatives who can, as John Stuart Mill ([1861] 1991) put it, look at a question \"with the eyes of a working man.\" The deliberative forum should include at least threshold descriptive representation by individuals who can draw from their own experience to recognize aspects of the issues that others would not see and communicate their insights to others through stories and self-example as well as through purely cognitive arguments. The case for descriptive representation in contexts of uncrystallized interests is, however, stronger for gender, and to a lesser degree even race, than for class. Descriptive representation is also particularly important in contexts of communicative distrust. In the U.S., distrust of Whites has been and remains fairly high in the Black community. Black constituents accordingly feel more at ease contacting a Black representative than a White one. The communicative gap is not so great between women and men, at least in the U.S., because women have usually grown up in families with men, gone to school with men, married men, and worked closely with men on the job and raising children. Nor does the communicative gap seem as great between the working class and the middle or professional class as between Blacks and Whites in the U.S. If this is so, the argument for descriptive representation by class on the grounds of communicative distrust is correspondingly weaker. In any country, representatives who have personal backgrounds from the working class may be more able than others to communicate with their working-class constituents by drawing from their own experiences and signaling in other ways their openness to two-way discussion of the issues. Even in the U.S., a regional accent and personal habits may signal a background that is, if not working class itself, at least born of long-standing interaction with working class people. In more hierarchical cultures, such as Great Britain, where a listener can identify a speaker's class after the speaker's first few words, the communicative gap across class may have greater salience. In the traditional Labour Party in Britain, some representatives from union backgrounds continued to wear the clothes and cap and keep the accent of the working class in order to maintain both the trust of their constituents and their communicative connections. The more salient class or regional differences are, the more important it is for descriptive representatives to display the outward signs of being themselves members of the descriptive group, particularly when that group is marginalized in the larger polity. Similarly, the more mutable these differences are – that is, the easier it is for someone born into one class or region to become a member of and take on the interests of another class or region – the more important it may be to display the outward signs of common membership in a more marginalized group. As with cases of uncrystallized interests, in cases of communicative distrust descriptive representation does not contrast with substantive representation; it is a particular mechanism for substantive representation. To the degree that class differences impede communication between representatives and constituents, descriptive representation by class promotes democratic ends. In some historical contexts, the absence of descriptive representation in the legislative halls of the republic is a public mark of inability to rule. The society at large has made an implicit social judgment that a group is not, in the German phrase, regierungsfähig. When this is the case, descriptive representation breaks that mindset and begins to undermine the norm. In India, mandating that that one-third of the seats in randomly selected village councils be reserved for women seems to have caused a sea-change in the political meaning of gender. After experiencing women leaders in villages selected for mandated descriptive representation, the males in those villages no longer said on surveys that they considered male leaders more effective than female leaders. In addition, after the mandate was dropped, women continued to be elected to office. In the villages that had two mandated cycles of descriptive representation by gender, adolescent girls increased their career aspirations dramatically and began to get as much schooling as boys (Pande et al. 2009, 2012). Instituting greater descriptive representation by class may not have as strong an effect on the dimension of social meaning. At least in the United States, individuals with a working class background are not usually stigmatized as incapable of ruling. On the contrary, despite the fact that a majority of the members of the U.S. Congress are now millionaires, candidates running for office tend to emphasize their humble origins, even stretching the truth on occasion to suggest a working class background. Because class is mutable, unlike some other features of citizens that may be descriptively represented in a legislature, the social meaning of greater representation of the working class in the legislature may also be less clear than with race or gender. In the classic contrast between \"ascribed\" and \"achieved\" status (Linton 1936), one's class as a child is fixed socially in ways that are beyond one's control (\"ascribed\") in ways that parallel race or gender, but one's class as an adult is not. In most countries, the job of a legislator has most of the characteristics of a middle-class or professional job, including non-manual labor and a relatively high salary, so the individuals who become legislators are by definition and in practice no longer working class. Many legislators with working-class parents have themselves achieved middle-class or professional status even before they are recruited to run for the legislature. As a result of this relative fluidity, the disproportionally small percentage of legislators who have working-class origins or had working-class occupations before their entry into the legislature does not translate, at least in the U.S., into a strong social conclusion that individuals with a working-class background are not fully qualified to run the country. Some democracies are so divided that significant descriptive underrepresentation of certain groups in the national legislature undermines the legitimacy of the regime in the eyes of those less well represented. For this reason, in Switzerland and Belgium the governmental system has been explicitly designed to represent linguistic groups more or less proportionately. In the U.S., continuing underrepresentation by race has arguably undercut the perceived legitimacy of government among Black citizens. The same dynamic does not seem to hold for gender, in part because many citizens define most of their interests by what is good for their household and most households include both males and females. The descriptive underrepresentation of working-class citizens also may not have this delegitimizing effect, partly because class is somewhat fluid. Although empirical evidence on this question is sparse, the relative silence of working-class constituents themselves on the paucity of working-class representatives in the legislatures may indicate that this underrepresentation does not play a large role in undermining the perceived legitimacy of legislatures, even when that overall legitimacy is low, as it now is in the U.S. In short, the four contexts of uncrystallized interests, a history of communicative mistrust, a social understanding of the group as \"unfit to rule,\" and diminished legitimacy of governmental decisions are important in general but less crucial for the representation of working class interests than for the interests of Blacks and women, at least in the United States. The most important contextual question to ask in determining the relative importance of descriptive representation may be simply how well the larger representative system represents a group's interests through mechanisms other than descriptive representation. The last half century in both the U.S. and Europe has seen a decline in the strength of both labor unions and the political parties that organize and represent working class interests. Legislators from majority working-class constituencies and political parties on the left continue to promote working-class interests, but the number of districts where workers have enough political strength to elect a representative deeply committed to their interests and the number of parties primarily committed to those interests are declining. The less the working class is represented by political structures designed explicitly to further working-class interests, the more it needs other forms of representation. In descriptive representation, the question of legislators' motivation is central. In a \"sanction model\" of legislators' motivations, external sanctions produce the representative's behavior. In a contrasting \"selection model,\" internal (\"gyroscopic\") motivation determines representatives' behavior and voter power works through selecting such representatives and placing them in the legislature, thus affecting the legislature's direction. Because no actual representative is motivated solely by internal commitments or external sanctions, all real cases involve a \"selection core\" and a \"sanction periphery\" of varying weights (Mansbridge 2003, 2009, 2011). Arguments for the descriptive representation of substantive interests assume a model in which descriptive representatives have some internal motivation, conscious or unconscious, to pursue the interests of their descriptive group. This motivation affects bill sponsorship and committee membership as well as other actions not easily captured by quantifiable measures. In the case of the working class, the individual representatives who have at some point lived working-class lives should be in some way (even if only unconsciously) internally committed to furthering working-class interests if their backgrounds are to fill the functions of descriptive representation by class. When this motivation is not active (Dovi 2007), the case for descriptive representation is weakened. Descriptive representation comes in two forms, each with different costs. In \"microcosmic\" representation, promoted by some eighteenth century democratic theorists, the legislature should exactly mirror the citizenry (Pitkin [1967] 1972; Manin [1995] 1997). In 1970, Robert Dahl suggested instituting a third legislative chamber, selected randomly from among the citizenry, to advise the elected legislature (Dahl 1970, 149; see also Dahl 1977, 17; Dahl 1985, 86-89; Dahl 1992, 54-57; Barber 1984, 290-93; Leib 2004). Such a microcosmic randomly-selected assembly could model deliberation on important issues for the rest of the citizenry, develop citizen expertise on a few significant issues such as climate change and nuclear warfare, and suggest the results potentially achievable if money were less significant in politics. Many democracies have already experimented with representation by lot in randomly selected mini-publics such as small citizens' juries and larger citizens' assemblies and Deliberative Polls. Far more experimentation would be required, however, to identify potential costs of these mechanisms and accustom people to the workings of the lot before most citizens would consider such an advisory third assembly a plausible addition to current institutions of representation. If a microcosmic assembly selected by lot were not advisory but had binding legislative power, this particular form of descriptive representation would probably generate costs in the legislators having less ability, expertise, and possibly even commitment to the common good than legislators chosen through election – although New England town meetings are governed directly by their citizens without noticeable losses in good policy or efficiency (Mansbridge 1980, Bryan 2004). The mechanism of selection by lot would also have other costs: diminished accountability to the voters through eliminating the threat of not being re-elected and diminished consent of the sort that some voters feel they give through participating in an election. No political actor has, to my knowledge, ever proposed selection by lot either as a binding form of representation or as the only form of representation on a national or state level in any polity, so these considerations are purely speculative and future-oriented. \"Selective representation\" is the more common form of consciously-achieved descriptive representation. Selective representation uses electoral and other forms of institutional design to increase the representation of selected groups. Electoral design, for example, might involve moving from \"first-past-the-post\" single member districts to various forms of proportional representation or redrawing district boundaries. Other institutional designs might involve mandating parties to place certain numbers of representatives from each group on their party lists. All of these mechanisms can change the percentage of legislators from each region, religion, language, ethnic group, caste, or gender, and each has its well-known costs and benefits.3 A broader cost of selective representation may be that of encouraging citizens to see themselves primarily in terms of selected parts of their identities.4 Normatively, the analysis above suggests that only two characteristics entitle groups to proportional representation in a legislature – conflicting interests with other groups and useful perspectives on the common good (see also Mansbridge 1981, 2003). In addition, when the law in a particular nation has at some historical point specifically disbarred members of a group from voting, the case for expecting continuing bias against that group is strengthened, as is the normative case for affirmative action to promote descriptive representation for that group (Williams 1998). The five contextual reasons suggested in this paper are also relevant. Without this contextual analysis, however, any proposal to select some characteristics for conscious representation has the potential for encouraging a kind of essentialism in identities (Mansbridge 1999) that may then spread beyond the groups that can, for example, historical by being the of them from the As specific identity becomes the the identity of citizen may be As descriptive representation will by some form of selection is If the reasons for selection were to the to the of representation, then actions designed to increase descriptive representation from those groups could incur the cost of the overall capacity of the legislature. Legislators from working class for example, may well be in legislatures in large part because working-class do not develop the of and policy analysis that legislative people of working-class who have in school that are useful in are likely to have themselves into status occupations before they run for office. which is a to into a legislative career in the United States, this If these of selection for and were any democracy would incur significant costs them. No one however, either that the of in the are such as to select the best in the nation for the legislature or that the characteristics that make a good including well with constituents, are to the current middle and the the and in the No such external is to help the action of the working class. in and could the required to increase working-class representation, but the required although relatively might have to at the of other worthy The considerations that make descriptive representation democratically important for Blacks and women – uncrystallized interests, a history of communicative a social of the group caused in part by absence from the halls of power, or regime legitimacy – are not as for the working class. But the fact that members of the working class achieve a proportional representation of their interests and perspectives in the system a and strong argument for their descriptive representation. When working class interests are not represented in the representative both and deliberative democratic mandate affirmative attention to descriptive representation. The (or democratic is that in of conflicting each group interests conflict with those of others have votes proportional to their percentage in the population. The deliberative is that each group with a useful on a common problem have to the of its perspectives in all appropriate and other a demand that in the of the many in most legislatures requires in representation (Mansbridge 1999). for in descriptive representation from the most to the most Because needs for descriptive representation are contextual and contexts may change the institutions for descriptive in representation are best fluid. To current class in representation, for example, political parties could to class when candidates for office. and other institutions such as and could to working-class citizens in and them to run for office. a to in the U.S., could have for from working-class backgrounds with an in political office. political could be If the descriptive representation of the working class is to some conscious process of public political and selection for must current which are designed in ways that a paucity of such Mansbridge is of Political and at is the of Beyond an empirical and normative of and the a of in social on for an to the U.S. is also or of the Beyond Deliberative and in current work of representation, democratic and the public understanding of action",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/spsr.12160",
+"source": {
+"display_name": "Swiss Political Science Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2074441614",
+"title": "The Recent Performance of the UK Labour Market",
+"publication_year": 2002,
+"cited_by_count": 92,
+"doi": "https://doi.org/10.1093/oxrep/18.2.202",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stephen John Nickell"
+}
+}
+],
+"abstract": "We consider both the overall macroeconomic performance of the UK labour market since 1997, as well as some of the underlying micro problems, particularly those facing unskilled workers, On the macro front, we have seen unemployment decline to its lowest level for a generation without excessive inflationary pressure. The main factors behind this decline in equilibrium unemployment stem from actions taken by the previous government. Changes introduced in the labour market since 1997 are likely to have only small effects on equilibrium unemployment. Underlying this favourable aggregate labour‐market performance are serious problems facing unskilled men who have seen dramatic increases in their unemployment and inactivity rates, concentrated particularly in Wales and the northern regions of Britain. The policy response since 1997 has focused on encouraging the unskilled into work (the New Deal) while simultaneously raising the rewards for working (the minimum wage, tax credits). These policies have had a positive impact on youth employment and have significantly reduced child poverty. So far, however, existing policies do not seem likely to have a serious impact on the high levels of worklessness among unskilled men.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/oxrep/18.2.202",
+"source": {
+"display_name": "Oxford Review of Economic Policy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2114722590",
+"title": "The Middle Tier in American Federalism: State Government Policy Activism During the Bush Presidency",
+"publication_year": 2007,
+"cited_by_count": 78,
+"doi": "https://doi.org/10.1093/publius/pjm006",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dale Krane"
+}
+}
+],
+"abstract": "Demarcations and assessments of particular periods of American federalism typically focus attention on national–state relationships, and ignore the independent activities of the 50 states. Labels applied to a period are often based on the federalism stance taken by a president. One can think of Lyndon Johnson's “creative federalism,” Richard Nixon's “new federalism,” and Ronald Reagan's “new, new federalism.” President George W. Bush, unlike some of his recent predecessors, has not proclaimed his own distinct vision of federal relationships, and consequently efforts to describe and assess the character of federalism during his administration must rely on a review of policy actions (or inactions). Because a sole focus on national–state relations ignores the ability of state governments, either singly or in combination, to adopt policies different from those of the federal government, it is also necessary to examine this independent policy activism as part of any assessment of an era in American federalism. This article begins with a discussion of state government response to the centralizing thrust of Bush policy proposals and his reversal of his party's previous stance supportive of states’ rights. To capture more fully the condition of federalism during the Bush presidency, the analysis then moves to an examination of independent policy action by state governments, or what Elazar (1972, 174) termed “federalism without Washington.” The essay concludes with an effort to explain how and why the “middle tier” in American federalism has been so assertive during the George W. Bush presidency. Compared to the “Devolution Revolution” that proceeded with the support of recent presidents (Nathan 1996, 5–13; Schram and Weissert 1997), the Bush administration reversed course and pursued policies designed to enhance national government control over domestic policy. It is an understatement to say that state governments in various combinations vigorously opposed the centralizing course embodied in the many Bush policy initiatives. Beginning with the passage of the No Child Left Behind Act (NCLB) in 2001, bipartisan complaints grew year by year and turned rancorous at the 2006 annual National Governors Association conference at which the “… relationships between the governors and Washington [were described] as poisonous” (Broder 2006 August 9). The National Governors Association (NGA) and the National Conference of State Legislatures (NCSL) disagreed with the publicly popular elimination of taxes on dividends and on estates. The Medicare Modernization Act was opposed by NGA and NCSL as well as by the United States Conference of Mayors (USCM) and the National Association of County Officials (NACO). Joining NGA and NCSL in resisting passage of the REAL ID Act were the Council of State Governments (CSG) and the American Association of Motor Vehicle Administrators (AAMVA). The Food and Drug Administration's (FDA) ban on the importation of prescription drugs was defied by several states, including Illinois, Iowa, Kansas, Maine, Michigan, Minnesota, Missouri, Rhode Island, Vermont, and Wisconsin. In fact, it is hard to identify any significant Bush policy initiative that was welcomed with bipartisan enthusiasm from state and local officials. While space does not permit a detailed review of each Bush policy initiative, a brief examination of several important policies can highlight the sources of the strong opposition voiced by state officials. The No Child Left Behind Act, the premier legislative triumph of Bush's first term in office, aroused an immediate and intense negative reaction from many state and local education officials that was soon joined by governors and state legislators. The new law “transformed federal education policy from one of a broad-based distributive but supplemental program of federal dollars to a policy based on performance standards and backed up by penalties for failure to achieve the standards” (Krane 2002, 10). As state and local officials worked to implement NCLB, they soon objected strenuously to the act's programmatic mandates, penalties, and timetables (McGuinn 2005, 58). Because NCLB's accountability regime raised the real possibility that large numbers of schools might fail to meet the Adequate Yearly Progress (AYP) benchmarks, which in turn could lead to the loss of federal funds, the act was seen as “… punitive and designed to identify problem schools without really dealing with the problems that are to be uncovered” (Greenblatt 2004, 40). By 2004, debates on the Act became a common occurrence in many state legislatures, and state legislative resolutions demanding changes in or the repeal of NCLB quickly appeared. Some of the fiercest resistance emerged in strongly Republican states (Krane and Koenig 2005, 13). For example, Utah in April 2005 enacted legislation declaring the state's education law would have precedence over NCLB [the U.S. Constitution's supremacy clause notwithstanding]. Three dozen states proposed changes to relax the accountability standards and new lawsuits were filed by the nation's largest teachers union and by several school districts (Banchero 2005). This barrage of complaints forced the U.S. Department of Education to loosen the rules for calculating AYP scores, and after his reelection Bush replaced Secretary Paige with Margaret Spellings who signaled she was willing to engage in dialogue with state officials. These changes did not stop states from lobbying national officials for further modifications in the law's implementation. Each to the By the U.S. Department of Education that state the for and states were of for Secretary Spellings the states to that and the on the and she the in and to be This was by education as a “… and of the state While the states were with federal education officials over NCLB many state education and officials for the and the by which were the of was to the of schools to be of This of by the states from and who Secretary Spellings not to stance state One that the over the for school not soon was seen in Bush's of his state's program which schools to of NCLB's or is not to and to achieve to the federal accountability is really the to in Bush his in response to Secretary stance that NCLB was “… and Bush disagreed with Secretary Spellings by actions as well accountability as a The to schools in the as states and grew a national to standards and accountability as states in the not so of school and The national government this effort actions as and the the states’ NCLB's in education policy from dialogue to the of and changes in school that would be to achieve in the by national This from to action for the of state resistance and the over NCLB the of state government resistance to the centralizing thrust of federal policy is the 2005 REAL ID Act, which is part of the for the on and Act Because but one of the who the a officials in the Department of and of that state in the of a part of the over the of the and Act of the REAL ID Act standards for by states and but attention was during passage to the of the new State government of is an of the of American law The REAL ID Act not state control but also an large on the states. Because the act to the states to the of one of the nation's and by states have to more for some a of new and to national and at local 2006 by and the American Association of Motor Vehicle Administrators REAL to the states at more over of the analysis states to and the of The that the federal government the the and necessary for states to implement a and the Secretary to state government opposition by those who the new a national state government of REAL as as the American the and the the new federal has up an that with REAL is REAL REAL REAL and REAL particular of is a of some as a a The opposition state governments the national to governors and state the for the and of the and state over the the of administration and the of the has been by the State from different of the are resolutions to state from in the in a to the REAL ID Act, and in a various the Act were filed in at state While a states and are to with REAL state have not to the necessary NCSL at August 2006 annual repeal of the REAL ID Act does not by The resistance to REAL ID has a bipartisan effort in the U.S. to repeal the Secretary from state and local to states an a year and in which to with REAL ID action the of REAL ID to the While the over the and of NCLB efforts to the after the in his Bush a and the Republican in the as part of the Act of 2005 The new by the Bush administration were enacted over the bipartisan of governors and officials. State officials were not over the of of program to the states were they with the 2005 new that state government over state officials in the of State The new law the and of the would that the of the law has been is the to state and are the federal that the law in To the of state negative to the new of it is important to that the law was the of by the Republican as it to as the with and Weissert The and Act replaced the to with with the which state government over the of federal in for meet and for a of of for also state to those who are not from the and it federal in a a of actions taken by state governments during the as they with new to state Republican governors in particular as a of that was by a with to as The of and to the states would not have been to by it not been for the applied by Republican governors and Schram 1996, State officials to the program by and and also actions to and that of a to the of policies and or in states of and after several in of state The in state in the and the Department of and new many that a on and States have in to the but states’ are and must 50 for the year that in 2006 or the loss of and in state The the ability of states to be in the of the of who more to which are more to also state to to of as those by the of which is to it more to an in a and The Bush administration as a states could as the of school was as the for Bush for federal for NCLB, has the for states to any as of state government resistance to NCLB from the can be of states’ response to has that the states but to the and rules of a policy as by 2001, and it hard for states to and the of federal It be state officials are and with of the American she in for state have in for federal was not the in domestic policy the of the over NCLB, REAL and Because is a national–state unlike Medicare which is state governments are more in any many of which with the states. unlike are as and the has a significant in the The by of government is the to the in the which of state the of as by which is “… the of state as states have taken in recent to and in the of efforts to the of the of is the 2005 on which a to The bipartisan proposals not to control but also to the to state officials so that they could state's program without to “… significant in to changes to The federal government of on and it is to why the Bush administration was to the states of the proposals were in the 2005 and as a the changes in are seen as and over and after the of the 2005 legislative to the new Medicare prescription governors of hard the state or which states to to the federal government a of the states would have on for those who were in the and Medicare and state officials at with the over the of for the State states federal that would in and the NGA governors of to and the to Governors also opposition to the over in proposed in the over federal are what is important in policy is the to states to changes and to for the of as well as the The new state in with the by NCLB, REAL and negative by many state officials to the centralizing of Bush in and also policy as response and and to the Bush the era of federalism during the and and by the an era of federalism was well While between the states and Washington can be in some policy the of the of why have national–state relations so It is to the Republican governors during the of the Revolution” in of the states, including of the states, Republican and they the NGA as a for on to to the states as well as policy in federal the of the with [the Republican as in the of a for and Schram 1996, In to his on federalism and Reagan's state and local officials forced to his and it a year with one more to state governments and Weissert George W. Bush, by the Republican governors as in was to be to state and this on the 2001, in office, Bush's to as a government and to in state and local as well as to state opposition from state and local officials of The legislation by President Bush more the in federal his a that state and local governments are not to his policy Bush on an of federal to achieve his policy his recent predecessors, Bush has not a for relations the While Bush did a an on the has not any has Bush an to federalism. have not for state U.S. been to so in the United States who the of governors and to own The are as as at new and to for in 2005, the and can seen as to the to as did the and that relations are of in the U.S. federal they typically are in the by This of federalism,” as is a in which significant policy “… that can act as a to federal State policy activism has been a of American federalism 2002, and it to be at an so so some state policy activism to federal but it various to policy independent of the national government, states so to a policy by federal or to adopt policy that or state in federal or or problems to the federal government, or (or a policy by review of some important state government of policy during the George W. Bush presidency. In the and state government to of and to a national that forced the federal government to national during the Bush this has the on the is and can be by This to is also by and has been by opposition to the on as well as by for the nation's by more for and for (Krane 2004, the of federal to a from the on states and have action on States are for policies to and and action The of state policies has been efforts the the and the the the the and the Governors and policies taken by state governments the of for the of the of for to and on States have also policies to the by more standards for and in rules on states the of the states support and several states a significant of to or and have state for of by and on the of the so have Maine, Vermont, Rhode Island, and the for a between and the United of and for the United States government to act on the have to own in are states to on policies in the they to The for and are the of on states policies that not as a on but as an and are also to and In to and of on dividends policies to The that have state policies on and have in One can also with by the during the of and has state officials not to be of federal but has forced to and own course in the federal has been for the was in and Bush has strongly any to the period in which the has not been State in have to this the State of Washington in to each year the of states a federal has By the of states that more the federal with the that of the U.S. in states the state the federal for the and of in state and by state officials have to bipartisan for has strongly in April 2006 of the including of While the as the National Association opposed Republican governors and state by a of for the the Association for for and to the National Association for the to be as part of the effort to the national has been to the to the and the changes enacted as part of have a is also seen as necessary to those who for did not to 2005, 9). of the initiative to in several states, by in states during the 2006 The of has state officials in to that this is an the it as and in the 2006 a in the of in the the up with one one and efforts to the federal by quickly to a the to an over to Bush's that to by an in the federal be by passage of an The proposed by the were by the National of but the U.S. of large opposed the Compared to the states, the over the federal of in the nation's policies to have been the sole of the federal government, state governments are that This year state in states more to in federal law state policies then in and states from or penalties the federal This of state legislative and can be as a of Washington that state officials and many of are with the national to a new in policy. law states to various to in particular education and States and have to by as well as by to to state and including and As the of has have the states to of the the of is a new These new debates over they be to publicly and and to be a has a national of the for that and local and the in those states are up in over of is a for the states and in The of federal and on policy has been the in state of a of punitive that would to on of and it more for to or In have not and in states punitive have been an stance and officials on the are and to more on For example, in 2006 in that to in from punitive in and the state's proposals to from to as a and the to the federal government to of the at the national and state those who of and those who to a to as well as control of the of Each policy it as a up with the to for to who not be in the the it as a and to the as well as the new and as have for each of the can be in and in of the The in policy it to support several states for a so unlike state action in policy or actions on states Washington to a The of legislation on of independent policy action by state with a of in the nation's first legislation to the problem of The law that a on the and to by to 2005). As of became at an states quickly and various to and permit on By states a and It be that of the states with did not to government to those who might state or local first to act in the of opposition to federal standards on and Bush an to federal efforts by a to on how to several different which would state that to own and permit of to The would also the enacted by the states and state state federal legislation it state Because changes so state governments that they “… have but to act quickly and they to and control that are 2005, for of complaints states are to for and the To the policy one could many as state in funds, and This of state policy some to each of the state policy is bipartisan support in to the in The in the national are not the of a of with a government the the policy has been by significant that each as well as the While it is the that on the of legislation of in the and opposition to many of Bush's from different his party's It after in the of the policy are of the federal government, this government as it were a (Krane 2004, The in Washington does not at the state state governments as and that not to the federal the that on the national not as at the state to and 2005). for this can be seen in the states the to the in a state or a in a state 2005). his of policy as and one can identify governors who example, state governments as to the at the federal of the U.S. Conference of State recent as have seen in have seen the on the states to in many of American federalism to a which one to that “… different and to policy at different the by the and of and at the national the ability of to policy they to state and local State activism more as and or part of the national is by as it has been who to in policy are to at the state common of in American federalism a national the of national–state This of also as to the and of state governments the union of American federalism. at the states were more were and policy and and they were of national government an she the states did not “… a as governments, in which they of These assessments of American state governments how and why the states have been so assertive during the George W. Bush presidency. as a of American government has been part of the Republican party's but Bush's from his party's is an to American federalism. to and so they in with his for policy and the federal government an by which to policy not in Washington but also in state a of the Republican in the U.S. of his of the stance on federalism by Republican to own from to was a to government and the of federalism with the states. President Bush has a different and that vision has in education and policies that have the and of in 2005, 9). to the to federal policies further that Bush is in government and more in his policies on national and state One would not the states to Bush's in that actions by the national government actions by the states has been a of federal of state law in the of the states are think have from an era of federalism to an era of federalism in which the federal government is really to the states. has a really response of states to with this in April The bipartisan resistance of state government officials to Bush can be to his the of American As by an that the national government can or to the states, but it is not the that “… the states act or from that Washington is to without to the of the states are in own and states “… the federal performance permit the states “… to to Washington The bipartisan opposition of state officials to the actions of the Bush administration can be to that from the from Washington to national at with important at the state state government and states to a significant not of the one might state government officials to more The and of NCLB, and REAL ID several Bush and the negative state Each of policy opposed by at the state a state's to and the of state control over program As state officials engage in and resistance federal policies rely on and ignore from state and local officials it be that Bush's centralizing policies negative state in states with Republican governors and The ability of state governments to with the Bush and the new of state policy activism is a of the of American state government that in the to the and The did more the of state government, some also the ability of state officials to policy. For example, state policy by of of the and of and rights. In the states with term governors have at the of state (Greenblatt which in turn policy proposals that to the state's more to be enacted proposals that between state and federal governments also to independent state policy In to the of the U.S. to the U.S. the of state from governors to policy typically by The of by state has forced the to federal opposed national The of and singly or to and at new policy and 2005, in of the American states, have a of as by the by in In the were in states on as different as on of of the and of (Krane and Koenig 2005, It also not be that the of state policy activism has also been by of and by the and “new that the and and This policy activism not in states the lead in policy the national government but it also policy independent of the opposition of national officials. the of independent state during the Bush era so is that this policy activism has at a a the states. Beginning in the of state governments in to a in the and the the the new of an to state State government to not seen state officials to problems with a of and the did not to 2005 (Krane and Koenig 2005, State governors for federal to with the but Bush to a as a to the of for the (Krane By 2006 state were in the at for the state officials were to control of the and new and policies the of state governments to This for policy action by is not to for state government important is the of and problems by the states. of the policies and in this article are to problems that state or have the NCLB, the and to It has in the “new efforts to the so as to more This the and in that the states and to the national also many of the policy to state policy policies independent of is the between state in national state The that the is states a of state While some states are strongly or many states are and states one a of and the term states The and states in national and state in part different and the different (Krane and this as an is Republican in to but it has at the a of state and so on is it a Republican state or a in",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/publius/pjm006",
+"source": {
+"display_name": "Publius The Journal of Federalism"
+}
+}
+},
+{
+"id": "https://openalex.org/W2791699972",
+"title": "THE SHORT‐RUN EMPLOYMENT EFFECTS OF RECENT MINIMUM WAGE CHANGES: EVIDENCE FROM THE AMERICAN COMMUNITY SURVEY",
+"publication_year": 2018,
+"cited_by_count": 74,
+"doi": "https://doi.org/10.1111/coep.12279",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeffrey P. Clemens"
+}
+},
+{
+"author": {
+"display_name": "Michael R. Strain"
+}
+}
+],
+"abstract": "This paper presents early evidence on the employment effects of state minimum wage increases enacted between January 2013 and January 2015. As of 2015, we estimate that relatively large minimum wage increases (defined as those exceeding $1) reduced employment among low‐skilled population groups by just over 1 percentage point. Smaller minimum wage increases, as well as increases linked to inflation indexation provisions, appear to have had much smaller (and possibly positive) effects on employment over our sample period. The estimates thus raise the potential importance of nonlinearities in the minimum wage's effects, which are consistent with standard models of the labor market. (JEL H11, J08, J23)",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/coep.12279",
+"source": {
+"display_name": "Contemporary Economic Policy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2065838332",
+"title": "Do minimum wage hikes reduce employment? State-level evidence from the low-wage retail sector",
+"publication_year": 1999,
+"cited_by_count": 63,
+"doi": "https://doi.org/10.1007/s12122-999-1007-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark D. Partridge"
+}
+},
+{
+"author": {
+"display_name": "Jamie S. Partridge"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s12122-999-1007-9",
+"source": {
+"display_name": "Journal of Labor Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W1665886807",
+"title": "The Effect of the Minimum Wage on Prices",
+"publication_year": 2004,
+"cited_by_count": 61,
+"doi": "https://doi.org/10.2139/ssrn.524803",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sara Lemos"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2139/ssrn.524803",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2021115747",
+"title": "Do Minimum Wages Fight Poverty?",
+"publication_year": 1997,
+"cited_by_count": 56,
+"doi": "https://doi.org/10.3386/w6127",
+"type": "report",
+"language": "pl",
+"authorships": [
+{
+"author": {
+"display_name": "David Neumark"
+}
+},
+{
+"author": {
+"display_name": "William L. Wascher"
+}
+}
+],
+"abstract": "The primary goal of a national minimum wage floor is to raise the incomes of poor or near-poor families with members in the work force. However, estimates of employment effects of minimum wages tell us little about whether minimum wages are can achieve this goal; even if the disemployment effects of minimum wages are modest, minimum wage increases could result in net income losses for poor families. We present evidence on the effects of minimum wages on family incomes from matched March CPS surveys, focusing on the effectiveness of minimum wages in reducing poverty. The results show that over a one-to-two year period, minimum wages increase both the probability that poor families escape poverty and the probability that previously non-poor families fall into poverty. The estimated increase in the number of non-poor families that fall into poverty is larger than the estimated increase in the number of poor families that escape poverty, though this difference is not statistically significant. We also find that minimum wages tend to boost the incomes of poor families that remain below the poverty line. The evidence indicates that in the wake of minimum wage increases, some families gain and others lose. On net, the various tradeoffs created by minimum wage increases more closely resemble income redistribution among low-income families than income redistribution from high- to low-income families. Given these findings it is difficult to make a distributional or equity argument for minimum wages.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3386/w6127",
+"source": {
+"display_name": "National Bureau of Economic Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2090061297",
+"title": "Wage compression and the gender pay gap",
+"publication_year": 2015,
+"cited_by_count": 52,
+"doi": "https://doi.org/10.15185/izawol.150",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lawrence M. Kahn"
+}
+}
+],
+"abstract": "ProsWage-setting institutions that compress wages at the bottom of the distribution disproportionately raise the wages of low-paid workers, reducing inequality. Wage compression raises women's wages by more than men's because women are more likely to be at the bottom of the distribution. Wage floors can reduce exploitation of low-wage workers and enhance economic efficiency. Reducing occupational wage differentials may induce some men to enter female-dominated occupations, thus reducing the consequences of job segregation. eLeVaTOr PITchThere are large international differences in the gender pay gap. In some developed countries in 2010-2012, women were close to earnings parity with men, while in others large gaps remained. Since women and men have different average levels of education and experience and commonly work in different industries and occupations, multiple factors can influence the gender pay gap. Among them are skill supply and demand, unions, and minimum wages, which influence the economywide wage returns to education, experience, and occupational wage differentials. Systems of wage compression narrow the gender pay gap but may also lower demand for female workers. consReducing wage differentials based on skill may adversely affect an economy's resource allocation by reducing workers' incentives to acquire skills. Low-wage workers, such as women, may experience employment losses as a result of wage floors. Reducing occupational wage differentials may reduce women's incentives to enter male-dominated occupations and thus contribute to the continuation of occupational segregation by gender. If wage-setting institutions affect unemployment, they may also affect the sample used in measuring the gender wage gap. wage compression and the gender pay gapWage-setting institutions narrow the gender pay gap but may reduce employment for some women Keywords: gender,",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.15185/izawol.150",
+"source": {
+"display_name": "IZA World of Labor"
+}
+}
+}
+]
+}

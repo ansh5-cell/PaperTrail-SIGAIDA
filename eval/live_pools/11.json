@@ -1,0 +1,2257 @@
+{
+"question": "How did the reintroduction of wolves affect elk and vegetation in Yellowstone?",
+"terms": [
+"reintroduction",
+"wolves",
+"elk",
+"vegetation",
+"yellowstone"
+],
+"fetched": "2026-12-06",
+"best_match": [
+{
+"id": "https://openalex.org/W2172472671",
+"title": "Selection of Northern Yellowstone Elk by Gray Wolves and Hunters",
+"publication_year": 2006,
+"cited_by_count": 168,
+"doi": "https://doi.org/10.2193/0022-541x(2006)70[1070:sonyeb]2.0.co;2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "GREGORY J. WRIGHT"
+}
+},
+{
+"author": {
+"display_name": "Rolf O. Peterson"
+}
+},
+{
+"author": {
+"display_name": "Douglas W. Smith"
+}
+},
+{
+"author": {
+"display_name": "Thomas O. Lemke"
+}
+}
+],
+"abstract": "We compared selection of northern Yellowstone elk (Cervus elaphus) by hunters in the Gardiner Late Hunt and northern Yellowstone wolves (Canis lupus) with regard to sex, age, and impacts to recruitment. We compared harvest data from 1996–2001 with wolf-killed elk data from 1995–2001. We assessed the effects of hunting and wolf predation on reproductive female elk by constructing a life table and calculating reproductive values for females in the northern Yellowstone herd. We devised an index of total reproductive impact to measure impacts to calf production due to hunting and wolf predation. The age classes of female elk selected by wolves and hunters were significantly different. Hunters selected a large proportion of female elk with the greatest reproductive values, whereas wolves selected a large proportion of elk calves and older females with low reproductive values. The mean age of adult females killed by hunters throughout the study period was 6.5 years, whereas the mean age of adult females killed by wolves was 13.9 years. Hunting exerted a greater total reproductive impact on the herd than wolf predation. The combined effects of hunters killing prime-aged females (2–9 yr old), wolves killing calves, and predation by other predators has the potential to limit the elk population in the future. Yellowstone is unique in this regard because multiple predators that occur sympatrically, including hunters, wolves, grizzly bears (Ursus arctos), black bears (Ursus americanus), cougars (Felis concolor), and coyotes (Canis latrans), all prey on elk. Using an Adaptive Harvest Management process the known female elk harvest during the Gardiner Late Hunt has been reduced by 72% from 2,221 elk in 1997 to 620 elk in 2004. In the future, hunting harvest levels may be reduced further to partially offset elk losses to wolves, other predators, and environmental factors.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2193/0022-541x(2006)70[1070:sonyeb]2.0.co;2",
+"source": {
+"display_name": "Journal of Wildlife Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2074807536",
+"title": "Wolves, elk, and bison: reestablishing the \"landscape of fear\" in Yellowstone National Park, U.S.A.",
+"publication_year": 2001,
+"cited_by_count": 1570,
+"doi": "https://doi.org/10.1139/z01-094",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John W. Laundré"
+}
+},
+{
+"author": {
+"display_name": "Lucina Hernández"
+}
+},
+{
+"author": {
+"display_name": "Kelly B. Altendorf"
+}
+}
+],
+"abstract": "The elk or wapiti (Cervus elaphus) and bison (Bison bison) of Yellowstone National Park have lived in an environment free of wolves (Canis lupus) for the last 50 years. In the winter of 1994-1995, wolves were reintroduced into parts of Yellowstone National Park. Foraging theory predicts that elk and bison would respond to this threat by increasing their vigilance levels. We tested this prediction by comparing vigilance levels of elk and bison in areas with wolves with those of elk still in \"wolf-free\" zones of the Park. Male elk and bison showed no response to the reintroduction of wolves, maintaining the lowest levels of vigilance throughout the study ([Formula: see text]12 and 7% of the time was spent vigilant, respectively). Female elk and bison showed significantly higher vigilance levels in areas with wolves than in areas without wolves. The highest vigilance level (47.5 ± 4.1%; mean ± SE) was seen by the second year for female elk with calves in the areas with wolves and was maintained during the subsequent 3 years of the study. As wolves expanded into non-wolf areas, female elk with and without calves in these areas gradually increased their vigilance levels from initially 20.1 ± 3.5 and 11.5 ± 0.9% to 43.0 ± 5.9 and 30.5 ± 2.8% by the fifth year of the study, respectively. We discuss the possible reasons for the differences seen among the social groups. We suggest that these behavioural responses to the presence of wolves may have more far-reaching consequences for elk and bison ecology than the actual killing of individuals by wolves.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1139/z01-094",
+"source": {
+"display_name": "Canadian Journal of Zoology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2157553286",
+"title": "HABITAT SELECTION BY ELK BEFORE AND AFTER WOLF REINTRODUCTION IN YELLOWSTONE NATIONAL PARK",
+"publication_year": 2005,
+"cited_by_count": 323,
+"doi": "https://doi.org/10.2193/0022-541x(2005)69[1691:hsbeba]2.0.co;2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Julie S. Mao"
+}
+},
+{
+"author": {
+"display_name": "Mark S. Boyce"
+}
+},
+{
+"author": {
+"display_name": "Douglas W. Smith"
+}
+},
+{
+"author": {
+"display_name": "Francis J. Singer"
+}
+},
+{
+"author": {
+"display_name": "David J. Vales"
+}
+},
+{
+"author": {
+"display_name": "John M. Vore"
+}
+},
+{
+"author": {
+"display_name": "Evelyn H. Merrill"
+}
+}
+],
+"abstract": "Prey species are thought to select habitats to obtain necessary resources while also avoiding predation. We examined whether habitat selection by elk (Cervus elaphus) changed following the reintroduction of wolves (Canis lupus) into Yellowstone National Park in 1995. Using conditional fixed-effects logistic regression to build habitat-selection models, we compared seasonal habitat selection by elk based on weekly elk radiolocations taken in 1985–1990 (without wolves) and 2000–2002 (with wolves). Fire-related habitat changes and climate likely interacted with wolf avoidance in shaping habitat selection by elk. In summer, when wolf activity was centered around dens and rendezvous sites, elk apparently avoided wolves by selecting higher elevations, less open habitat, more burned forest, and, in areas of high wolf density, steeper slopes than they had before wolf reintroduction. In winter, elk did not spatially separate themselves from wolves. Compared to the pre-wolf period, elk selected more open habitats in winter after wolf reintroduction, but did not change their selection of snow water equivalents (SWE) or slope. Elk appear to select habitats that allow them to avoid wolves during summer, but they may rely on other behavioral antipredator strategies, such as grouping, in winter. This study provides evidence that wolves can alter seasonal elk distribution and habitat selection, and demonstrates how the return of wolves to Yellowstone restores important ecosystem processes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2193/0022-541x(2005)69[1691:hsbeba]2.0.co;2",
+"source": {
+"display_name": "Journal of Wildlife Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2064305418",
+"title": "Planning and Implementing a Reintroduction of Wolves to Yellowstone National Park and Central Idaho",
+"publication_year": 1997,
+"cited_by_count": 253,
+"doi": "https://doi.org/10.1046/j.1526-100x.1997.09702.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Steven H. Fritts"
+}
+},
+{
+"author": {
+"display_name": "Edward E. Bangs"
+}
+},
+{
+"author": {
+"display_name": "Joseph A. Fontaine"
+}
+},
+{
+"author": {
+"display_name": "Mark R. Johnson"
+}
+},
+{
+"author": {
+"display_name": "Michael K. Phillips"
+}
+},
+{
+"author": {
+"display_name": "Edward D. Koch"
+}
+},
+{
+"author": {
+"display_name": "J. R. Gunson"
+}
+}
+],
+"abstract": "The Northern Rocky Mountain Wolf Recovery plan proposed reintroduction of Canis lupus(gray wolf) to Yellowstone National Park and central Idaho as part of a wolf restoration plan for the northern Rocky Mountains of the United States. Strong opposition from some factions within the region forestalled the action for two decades. An environmental impact statement, conducted in 1992–1994 with extensive public input, culminated in a proposal to reintroduce wolves designated as “non‐essential—experimental” under Section 10 (j) of the federal Endangered Species Act. This approach, approved by the Secretary of the Interior in 1994, provided for wolf restoration while allowing management flexibility to deal with concerns of the local public. A reintroduction plan was developed in the summer and fall of 1994. Acquiring, holding, transporting, and releasing suitable wolves for reintroduction presented a myriad of technical and logistical challenges that required effective planning and coordination by all participants. In January 1995, 29 wolves were captured in Alberta and transported to Yellowstone National Park (14) and central Idaho (15). Idaho wolves were freed immediately upon arrival; Yellowstone wolves (three family groups) were held in acclimation pens in the park until late March. Most Idaho wolves traveled extensively within the area intended for them, averaging 82 km net distance away from release sites after 5 months (range = 30–220 km), and three male‐female pairs formed by July. After 5 months in the wild, at least 13 of 15 Idaho‐released wolves were alive within the intended area, as were 13 of 14 Yellowstone wolves; one wolf was known to have been illegally killed in each area. No livestock were killed. Wolves released into Yellowstone Park continued to live as packs, stayed closer to their release sites (x = 22 km at end of June), and settled into home ranges; two packs produced a total of nine pups. The progress of the reintroduction program in its first year far exceeded expectations. Reintroductions of about 15 wolves to each area for 2–4 more years are scheduled, but the project may be shortened because of early successes. Future reintroduction planners can expect sociocultural issues to pervade the effort, but they can be optimistic that, from a biological standpoint, reintroduction of wolves has strong potential as a restoration technique.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1046/j.1526-100x.1997.09702.x",
+"source": {
+"display_name": "Restoration Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2116505799",
+"title": "COTTONWOODS, ELK, AND WOLVES IN THE LAMAR VALLEY OF YELLOWSTONE NATIONAL PARK",
+"publication_year": 2003,
+"cited_by_count": 137,
+"doi": "https://doi.org/10.1890/02-5175",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+}
+],
+"abstract": "In September 2001, the diameter at breast height (dbh) of all cottonwood ( Populus spp.) ≥5 cm in diameter was measured within a 9.5‐km2 section of the Lamar Valley (elevation ∼2000 m), in northeastern Yellowstone National Park. A total of 700 trees were measured of which 71% were narrowleaf cottonwood ( P. angustifolia ) and 29% were black cottonwood ( P. trichocarpa ). Slightly more than half of the narrowleaf trees were growing on point bar landforms at three major meander bends of the Lamar River, with the remainder occurring in small groves spread across various floodplain surfaces within the valley. Almost all of the black cottonwood occurred on point bars at only two of the meander bend locations. Tree diameters for both species ranged mostly between 30 and 110 cm with a nearly total absence of cottonwoods between 5 and 29 cm in diameter. Age vs. diameter relationships were developed and used as a basis for estimating establishment dates for all narrowleaf cottonwoods. These relationships, in conjunction with the dbh data, indicated an absence of cottonwood recruitment (i.e., growth of seedlings/suckers into ≥5‐cm diameters trees) over approximately the last 60 years. The paucity of cottonwood recruitment appears to have occurred independently of fire history, flow regimes, channel migrations, or factors affecting normal stand development, but over the same period of time that wolves ( Canis lupus ) had been extirpated from Yellowstone National Park. With the removal of this wide‐ranging and keystone predator, elk ( Cervus elaphus ) populations were able to browse riparian plant communities unaffected by wolves.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1890/02-5175",
+"source": {
+"display_name": "Ecological Applications"
+}
+}
+},
+{
+"id": "https://openalex.org/W2028644412",
+"title": "WOLVES INFLUENCE ELK MOVEMENTS: BEHAVIOR SHAPES A TROPHIC CASCADE IN YELLOWSTONE NATIONAL PARK",
+"publication_year": 2005,
+"cited_by_count": 1670,
+"doi": "https://doi.org/10.1890/04-0953",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel Fortin"
+}
+},
+{
+"author": {
+"display_name": "Hawthorne L. Beyer"
+}
+},
+{
+"author": {
+"display_name": "Mark S. Boyce"
+}
+},
+{
+"author": {
+"display_name": "Douglas W. Smith"
+}
+},
+{
+"author": {
+"display_name": "Thierry Duchesne"
+}
+},
+{
+"author": {
+"display_name": "Julie S. Mao"
+}
+}
+],
+"abstract": "A trophic cascade recently has been reported among wolves, elk, and aspen on the northern winter range of Yellowstone National Park, Wyoming, USA, but the mechanisms of indirect interactions within this food chain have yet to be established. We investigated whether the observed trophic cascade might have a behavioral basis by exploring environmental factors influencing the movements of 13 female elk equipped with GPS radio collars. We developed a simple statistical approach that can unveil the concurrent influence of several environmental features on animal movements. Paths of elk traveling on their winter range were broken down into steps, which correspond to the straight-line segment between successive locations at 5-hour intervals. Each observed step was paired with 200 random steps having the same starting point, but differing in length and/or direction. Comparisons between the characteristics of observed and random steps using conditional logistic regression were used to model environmental features influencing movement patterns. We found that elk movements were influenced by multiple factors, such as the distance from roads, the presence of a steep slope along the step, and the cover type in which they ended. The influence of cover type on elk movements depended on the spatial distribution of wolves across the northern winter range of the park. In low wolf-use areas, the relative preference for end point locations of steps followed: aspen stands 􏰂 open areas 􏰂 conifer forests. As the risks of wolf encounter increased, the preference of elk for aspen stands gradually decreased, and selection became strongest for steps ending in conifer forests in high wolf-use areas. Our study clarifies the behavioral mechanisms involved in the trophic cascade of Yellowstone’s wolf–elk–aspen system: elk respond to wolves on their winter range by a shift in habitat selection, which leads to local reductions in the use of aspen by elk.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1890/04-0953",
+"source": {
+"display_name": "Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2191221691",
+"title": "Yellowstone after Wolves",
+"publication_year": 2003,
+"cited_by_count": 541,
+"doi": "https://doi.org/10.1641/0006-3568(2003)053[0330:yaw]2.0.co;2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Douglas W. Smith"
+}
+},
+{
+"author": {
+"display_name": "Rolf O. Peterson"
+}
+},
+{
+"author": {
+"display_name": "Douglas B. Houston"
+}
+}
+],
+"abstract": "With gray wolves restored to Yellowstone National Park, this ecosystem once again supports the full native array of large ungulates and their attendant large carnivores. We consider the possible ecological implications of wolf restoration in the context of another national park, Isle Royale, where wolves restored themselves a half-century ago. At Isle Royale, where resident mammals are relatively few, wolves completely eliminated coyotes and went on to influence moose population dynamics, which had implications for forest growth and composition. At Yellowstone, we predict that wolf restoration will have similar effects to a degree, reducing elk and coyote density. As at Isle Royale, Yellowstone plant communities will be affected, as will mesocarnivores, but to what degree is as yet undetermined. At Yellowstone, ecosystem response to the arrival of the wolf will take decades to unfold, and we argue that comprehensive ecological research and monitoring should be an essential long-term component of the management of Yellowstone National Park.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1641/0006-3568(2003)053[0330:yaw]2.0.co;2",
+"source": {
+"display_name": "BioScience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2116187739",
+"title": "Trophic cascades among wolves, elk and aspen on Yellowstone National Park’s northern range",
+"publication_year": 2001,
+"cited_by_count": 562,
+"doi": "https://doi.org/10.1016/s0006-3207(01)00107-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+},
+{
+"author": {
+"display_name": "Eric J. Larsen"
+}
+},
+{
+"author": {
+"display_name": "Roy Renkin"
+}
+},
+{
+"author": {
+"display_name": "Douglas W. Smith"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0006-3207(01)00107-0",
+"source": {
+"display_name": "Biological Conservation"
+}
+}
+},
+{
+"id": "https://openalex.org/W1513046941",
+"title": "Reintroduction of Wolves to Yellowstone National Park: History, Values and Ecosystem Restoration",
+"publication_year": 2009,
+"cited_by_count": 100,
+"doi": "https://doi.org/10.1002/9781444312034.ch5",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Douglas W. Smith"
+}
+},
+{
+"author": {
+"display_name": "Edward E. Bangs"
+}
+}
+],
+"abstract": "This chapter contains sections titled: Summary Introduction Background Study site Wolf reintroduction Wolf-elk relationships Effects on scavengers Surplus killing Other carnivores Ecosystem effects Livestock depredation Human impacts Conclusion Acknowledgements References",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/9781444312034.ch5",
+"source": {
+"display_name": "Wiley eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2124526182",
+"title": "Historic aspen recruitment, elk, and wolves in northern Yellowstone National Park, USA",
+"publication_year": 2000,
+"cited_by_count": 355,
+"doi": "https://doi.org/10.1016/s0006-3207(00)00014-8",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+},
+{
+"author": {
+"display_name": "Eric J. Larsen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0006-3207(00)00014-8",
+"source": {
+"display_name": "Biological Conservation"
+}
+}
+},
+{
+"id": "https://openalex.org/W2133735153",
+"title": "Parasite invasion following host reintroduction: a case study of Yellowstone's wolves",
+"publication_year": 2012,
+"cited_by_count": 147,
+"doi": "https://doi.org/10.1098/rstb.2011.0369",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Emily S. Almberg"
+}
+},
+{
+"author": {
+"display_name": "Paul C. Cross"
+}
+},
+{
+"author": {
+"display_name": "Andrew P. Dobson"
+}
+},
+{
+"author": {
+"display_name": "Douglas W. Smith"
+}
+},
+{
+"author": {
+"display_name": "Peter John Hudson"
+}
+}
+],
+"abstract": "Wildlife reintroductions select or treat individuals for good health with the expectation that these individuals will fare better than infected animals. However, these individuals, new to their environment, may also be particularly susceptible to circulating infections and this may result in high morbidity and mortality, potentially jeopardizing the goals of recovery. Here, using the reintroduction of the grey wolf (Canis lupus) into Yellowstone National Park as a case study, we address the question of how parasites invade a reintroduced population and consider the impact of these invasions on population performance. We find that several viral parasites rapidly invaded the population inside the park, likely via spillover from resident canid species, and we contrast these with the slower invasion of sarcoptic mange, caused by the mite Sarcoptes scabiei. The spatio-temporal patterns of mange invasion were largely consistent with patterns of host connectivity and density, and we demonstrate that the area of highest resource quality, supporting the greatest density of wolves, is also the region that appears most susceptible to repeated disease invasion and parasite-induced declines. The success of wolf reintroduction appears not to have been jeopardized by infectious disease, but now shows signs of regulation or limitation modulated by parasites.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1098/rstb.2011.0369",
+"source": {
+"display_name": "Philosophical Transactions of the Royal Society B Biological Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2363144935",
+"title": "Riparian vegetation recovery in Yellowstone: The first two decades after wolf reintroduction",
+"publication_year": 2016,
+"cited_by_count": 204,
+"doi": "https://doi.org/10.1016/j.biocon.2016.03.031",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+},
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.biocon.2016.03.031",
+"source": {
+"display_name": "Biological Conservation"
+}
+}
+},
+{
+"id": "https://openalex.org/W2143086806",
+"title": "Restoring Yellowstone’s aspen with wolves",
+"publication_year": 2007,
+"cited_by_count": 357,
+"doi": "https://doi.org/10.1016/j.biocon.2007.05.006",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+},
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.biocon.2007.05.006",
+"source": {
+"display_name": "Biological Conservation"
+}
+}
+},
+{
+"id": "https://openalex.org/W2081800440",
+"title": "Reintroduction and Genetic Structure: Rocky Mountain Elk in Yellowstone and the Western States",
+"publication_year": 2007,
+"cited_by_count": 69,
+"doi": "https://doi.org/10.1644/06-mamm-a-051r1.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jason F. Hicks"
+}
+},
+{
+"author": {
+"display_name": "Janet L. Rachlow"
+}
+},
+{
+"author": {
+"display_name": "Olin E. Rhodes"
+}
+},
+{
+"author": {
+"display_name": "Christen L. Williams"
+}
+},
+{
+"author": {
+"display_name": "Lisette P. Waits"
+}
+}
+],
+"abstract": "Translocation is a common tool for restoring wildlife populations; however, potential genetic consequences include reduced levels of diversity within and increased divergence among populations. Elk (Cervus elaphus) were extirpated across much of North America by the early 20th century, but subsequent translocation programs restored the species to much of its historic range. The effects of these reintroductions on current patterns of genetic diversity in the western United States are largely unknown. We predicted that populations initiated with few founders and those experiencing slow postreintroduction growth would exhibit lower levels of diversity than other reintroduced populations. We used 12 microsatellite markers to examine patterns of genetic variability across 5 reintroduced populations of elk and 2 source herds from the Greater Yellowstone Ecosystem. The northern and southern Yellowstone source herds, which migrate to wintering areas separated by more than 260 km, exhibited similar levels of genetic diversity and high levels of gene flow, identified through both direct (i.e., assignment tests) and indirect measures. Levels of genetic diversity also were relatively high in all populations (unbiased heterozygosity, HE = 0.51–0.60; allelic richness based on a sample size of 21, AR21 = 3.3–4.0) and did not differ significantly between source and reintroduced populations or among reintroduced populations. We observed low to moderate levels of differentiation (Weir and Cockerham's FST statistic, θ = 0.01–0.08) and small genetic distances (Nei's standard genetic distance, DS = 0.02–0.11) between populations. The relatively high levels of genetic diversity and low differentiation observed among our sampled populations are in stark contrast to observations of low diversity and high differentiation among isolated reintroduced populations of elk in the eastern United States. These results suggest that gene flow that includes other elk populations in the western United States may aid in preserving genetic diversity and limiting genetic divergence.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1644/06-mamm-a-051r1.1",
+"source": {
+"display_name": "Journal of Mammalogy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2133681478",
+"title": "ELK ALTER HABITAT SELECTION AS AN ANTIPREDATOR RESPONSE TO WOLVES",
+"publication_year": 2005,
+"cited_by_count": 945,
+"doi": "https://doi.org/10.1890/05-0032",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Scott R. Creel"
+}
+},
+{
+"author": {
+"display_name": "John A. Winnie"
+}
+},
+{
+"author": {
+"display_name": "Bruce D. Maxwell"
+}
+},
+{
+"author": {
+"display_name": "Ken Hamlin"
+}
+},
+{
+"author": {
+"display_name": "Michael Creel"
+}
+}
+],
+"abstract": "For elk (Cervus elaphus) in the Gallatin drainage of the Greater Yellowstone Ecosystem, Montana, USA, wolf movements caused local predation risk to vary substantially on a time scale of days. Spatially and temporally fine-scaled data from GPS radio collars show that elk moved into the protective cover of wooded areas when wolves were present, reducing their use of preferred grassland foraging habitats that had high predation risk. By constraining habitat selection, wolves may have greater effects on elk dynamics than would be predicted on the basis of direct predation alone. Based on changes in the woody vegetation following the reintroduction of wolves, it has been suggested that antipredator responses by elk may be driving a trophic cascade in the Yellowstone ecosystem. However, studies to date have been hampered by a lack of direct data on spatial variation in predation risk, and the ways in which elk respond to variation in risk. Our data support a central portion of the hypothesis that elk antipredator behavior could drive a trophic cascade, but changes in elk numbers are also likely to have affected elk–plant interactions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1890/05-0032",
+"source": {
+"display_name": "Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2798636970",
+"title": "The Wolves of Yellowstone",
+"publication_year": 1996,
+"cited_by_count": 69,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael K. Phillips"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://openlibrary.org/books/OL977115M/The_wolves_of_Yellowstone",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W1938020700",
+"title": "Aspen, Elk and Wolves in Yellowstone: Are Aspen Recovering Since the Return of Wolves",
+"publication_year": 2012,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.13001/uwnpsrc.2012.3947",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Luke E. Painter"
+}
+},
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+},
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+},
+{
+"author": {
+"display_name": "Eric J. Larsen"
+}
+}
+],
+"abstract": "We assessed aspen stand conditions in 2012 in 87 stands randomly located across the northern winter ungulate range of Yellowstone National Park (YNP), and compared these data to baseline conditions measured in 1997-98 shortly after wolves were reintroduced. In 1997-98, browsing rates (the percentage of leaders browsed annually) in aspen stands were consistently very high, averaging 88% of stems browsed; only 1% of young aspen in sample plots were taller than 100 cm and none were taller than 200 cm, the height at which aspen begin to escape from browsing by elk. Using the same methods in 2012, 17 years after wolf reintroduction, browsing rates were much lower averaging 44%, 34% of sampled young aspen were taller than 100 cm, and 5% taller than 200 cm. Mean heights of young aspen in 2012 were inversely correlated with browsing intensity (R2=0.64, p=",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.13001/uwnpsrc.2012.3947",
+"source": {
+"display_name": "The UW National Parks Service Research Station Annual Reports"
+}
+}
+},
+{
+"id": "https://openalex.org/W3103767516",
+"title": "Ecological Responses to the Reintroduction of Wolves in Yellowstone National Park",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": null,
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patricia Kenig"
+}
+},
+{
+"author": {
+"display_name": "Kristen Nearing"
+}
+}
+],
+"abstract": "Ever since the complete removal of gray wolves in Yellowstone National Park in 1926, the park’s ecosystem has seen drops in its diversity levels as well as its total abundance of its species. In the absence of the wolves, elk populations began to skyrocket, causing both flora and fauna species to plummet. Therefore, we must ask the question, how do wolves affect Yellowstone National Park’s ecosystem? To determine how exactly wolves affect the park’s ecosystem we used primary datasets to analyze the relationships between wolves and the number of elks, number of ravens, and amount of snowfall in the park itself. Data was analyzed by using JMP and examined by using linear regression as our choice of statistical analysis. By plotting the amount of wolves with the number of elks, the number of ravens, and average snowfall we were able to come up with three separate analyses. The findings of our study suggest that once wolves were reintroduced into the park, the park’s ecosystem began to change. Some aspects of the ecosystem began to wither, while other aspects began to flourish. It is important to keep in mind that not all aspects of the park’s ecosystem were able to be analyzed in this study, however. Overall, from the findings we obtained from our three analyses, our results suggest that wolves do play an important role in the park’s ecosystem and therefore should remain in the park.",
+"primary_location": {
+"landing_page_url": "https://digital.usfsp.edu/student_research_symposium/2020/Presentations/3",
+"source": {
+"display_name": "Digital Commons - University of South Florida (University of South Florida)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2120301040",
+"title": "Wolves, Elk, Bison, and Secondary Trophic Cascades in Yellowstone National Park",
+"publication_year": 2010,
+"cited_by_count": 43,
+"doi": "https://doi.org/10.2174/1874213001003030031",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+},
+{
+"author": {
+"display_name": "Luke E. Painter"
+}
+},
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+},
+{
+"author": {
+"display_name": "C. Cormack Gates"
+}
+}
+],
+"abstract": "Wolves were reintroduced into Yellowstone National Park in 1995/96, likely reestablishing a trophic cascade involving wolves, elk, and woody browse species. The return of wolves may have also triggered a secondary trophic cascade involving bison, which are generally a minor prey species for wolves in northern Yellowstone. We hypothesize a sequence of events in northern Yellowstone where: 1) wolves prey on elk, changing elk behavior and reducing elk numbers, 2) causing reduced elk herbivory and more forage available to bison, and 3) allowing higher bison densities and additional bison effects on the ecosystem. This secondary trophic cascade, whereby wolf predation may have indirectly allowed bison numbers to increase through a reduction in inter-specific competition with elk, may represent an example of an alternative top-down pathway by which predators can influence multiple trophic levels through mediating the competitive interaction between two prey species. Both wolves and bison can have important effects on ecosystems, and there is growing interest in restoring these animals to wider portions of their former range. However, there are many potential routes for interactions between species and it is important to consider the conservation implications of other cascading effects when reintroducing such ecologically influential species into wild landscapes. The potential benefits of bison to their native ecosystems may not be realized in situations with low predation pressure, high bison densities, and constraints on bison movement and migration, thus likely contributing to impairment of resources.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2174/1874213001003030031",
+"source": {
+"display_name": "The Open Ecology Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2061040423",
+"title": "Trophic cascades in Yellowstone: The first 15years after wolf reintroduction",
+"publication_year": 2011,
+"cited_by_count": 1166,
+"doi": "https://doi.org/10.1016/j.biocon.2011.11.005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+},
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.biocon.2011.11.005",
+"source": {
+"display_name": "Biological Conservation"
+}
+}
+},
+{
+"id": "https://openalex.org/W2807236091",
+"title": "The Challenge of Understanding Northern Yellowstone Elk Dynamics after Wolf Reintroduction",
+"publication_year": 2016,
+"cited_by_count": 28,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dan R. MacNulty"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://works.bepress.com/dan_macnulty/63/download/",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2893227058",
+"title": "Wolves for Yellowstone: dynamics in time and space",
+"publication_year": 2018,
+"cited_by_count": 93,
+"doi": "https://doi.org/10.1093/jmammal/gyy115",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark S. Boyce"
+}
+}
+],
+"abstract": "The reintroduction of gray wolves (Canis lupus) to Yellowstone National Park is the most celebrated ecological experiment in history. As predicted by population models, the rapid recovery of a wolf population caused both temporal and spatial variability in wolf–ungulate interactions that likewise generated temporal and spatial variation in the expression of trophic cascades. This has amplified spatial variation in vegetation in Yellowstone, particularly with willow (Salix spp.) and cottonwood (Populus spp.) in riparian areas, with associated changes in food webs. Increasing influences of grizzly bears (Ursus arctos), cougars (Puma concolor), and bison (Bison bison) are making what initially was predominantly an elk–wolf interaction into an increasingly complex system. Outside Yellowstone, however, humans have a dominant influence in western North America that overwhelms trophic cascades resulting in what appear to be bottom-up influences on community structure and function. Complex and unexpected ecosystem responses to wolf recovery in Yellowstone reinforce the value of national parks and other protected areas as ecological baseline reserves.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/jmammal/gyy115",
+"source": {
+"display_name": "Journal of Mammalogy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2084284018",
+"title": "Snowmobile Activity and Glucocorticoid Stress Responses in Wolves and Elk",
+"publication_year": 2002,
+"cited_by_count": 515,
+"doi": "https://doi.org/10.1046/j.1523-1739.2002.00554.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Scott R. Creel"
+}
+},
+{
+"author": {
+"display_name": "Jennifer E. Fox"
+}
+},
+{
+"author": {
+"display_name": "Amanda R. Hardy"
+}
+},
+{
+"author": {
+"display_name": "Jennifer L. Sands"
+}
+},
+{
+"author": {
+"display_name": "Bob Garrott"
+}
+},
+{
+"author": {
+"display_name": "Rolf O. Peterson"
+}
+}
+],
+"abstract": "The effect of human activities on animal populations is widely debated, particularly since a recent decision by the U.S. Department of the Interior to ban snowmobiles from national parks. Immunoassays of fecal glucocorticoid levels provide a sensitive and noninvasive method of measuring the physiological stress responses of wildlife to disturbances. We tested for associations between snowmobile activity and glucocorticoid levels in an elk (Cervus elaphus) population in Yellowstone National Park and wolf (Canis lupus) populations in Yellowstone, Voyageurs, and Isle Royale national parks. For wolves, comparisons among populations and years showed that fecal glucocorticoid levels were higher in areas and times of heavy snowmobile use. For elk, day‐to‐day variation in fecal glucocorticoid levels paralleled variation in the number of snowmobiles after we controlled for the effects of weather and age. Also for elk, glucocorticoid concentrations were higher in response to snowmobiles than to wheeled vehicles after we controlled for the effects of age, weather, and number of vehicles. Despite these stress responses, there was no evidence that current levels of snowmobile activity are affecting the population dynamics of either species in these locations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1046/j.1523-1739.2002.00554.x",
+"source": {
+"display_name": "Conservation Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2773433970",
+"title": "Reintroduction of gray wolves to Yellowstone National Park and Central Idaho",
+"publication_year": 1993,
+"cited_by_count": 7,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ed Bangs"
+}
+},
+{
+"author": {
+"display_name": "Steven H. Fritts"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://agris.fao.org/agris-search/search.do?recordID=US9441818",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W1546532916",
+"title": "Fine-scale predation risk on elk after wolf reintroduction in Yellowstone National Park, USA",
+"publication_year": 2008,
+"cited_by_count": 93,
+"doi": "https://doi.org/10.1007/s00442-007-0956-z",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joshua S. Halofsky"
+}
+},
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00442-007-0956-z",
+"source": {
+"display_name": "Oecologia"
+}
+}
+},
+{
+"id": "https://openalex.org/W2969334886",
+"title": "Library: Year 10 Biology: Yellowstone Wolves: Research Yellowstone Reintroduction Program",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "IT Support"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://lib.corpus.wa.edu.au/c.php?g=870691&p=6249877",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W1592020271",
+"title": "The wolves of Yellowstone",
+"publication_year": 1978,
+"cited_by_count": 24,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John L. Weaver"
+}
+}
+],
+"abstract": "Historical overview and population history of wolves in Yellowstone Park",
+"primary_location": {
+"landing_page_url": "http://cdm15999.contentdm.oclc.org/cdm/ref/collection/Yellowstone/id/9089",
+"source": {
+"display_name": "Digital Collections at BYU"
+}
+}
+},
+{
+"id": "https://openalex.org/W2170563059",
+"title": "Aspen, Elk, and Fire in Northern Yellowstone Park",
+"publication_year": 1995,
+"cited_by_count": 377,
+"doi": "https://doi.org/10.2307/1941684",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William H. Romme"
+}
+},
+{
+"author": {
+"display_name": "Monica G. Turner"
+}
+},
+{
+"author": {
+"display_name": "Linda L. Wallace"
+}
+},
+{
+"author": {
+"display_name": "Jennifer S. Walker"
+}
+}
+],
+"abstract": "Most stands of trembling aspen (Populus tremuloides) in northern Yellowstone National Park appear to have become established between 1870 and 1890, with little regeneration since 1900. There has been controversy throughout this century regarding the relative roles of browsing by elk (Cervus elaphus) and fire suppression in preventing aspen regeneration. Fires in 1988 burned 22% of the northern ungulate winter range in the park, and created an unusual opportunity to investigate interactions between fire, ungulate browsing, and aspen regeneration. We tested two hypotheses. (1) The fires would stimulate such prolific sprouting of new aspen stems in burned stands that many stems would escape ungulate browsing and regenerate a canopy of large aspen stems. (2) Browsing pressure would be so intense that it would inhibit aspen canopy regeneration in the burned stands, despite prolific sprouting, but increased forage production in the burned areas would attract elk so that they would not seek out remote aspen stands, and hence, aspen regeneration would occur in unburned aspen stands remote from the burned areas. We sampled aspen sprout density, height, growth form, and browsing intensity in six burned aspen stands six unburned stands close (< 1km) to the burned area, and six unburned stands remote (> 4 km) from the burned area. Density of sprouts was generally greater in the burned stands than in the unburned stands in spring 1990 (2 yr after the fires), but was approaching the density of unburned stands by fall 1991. There were no significant differences in browsing intensity (percent of aspen sprouts browsed by ungulates) in 1990 or 1991 among burned, unburned close, or unburned remote stands, nor were there differences in relation to growth form (juvenile vs. adult sprouts). Unbrowsed sprouts generally were lower than the depth of the snowpack, suggesting that elk browsed nearly all sprouts that were accessible. The age distribution of 15 aspen stands across the northern winter range indicated that regeneration of large canopy stems had been episodic even prior to the establishment of the park in 1872. The period 1870—1890, when the present—day aspen stands were generated, was historically unique: numbers of elk and other browsers were low, climate was relatively wet, extensive fires had recently occurred, and large mammalian predators of elk (e.g., wolf, Canis lupus) were present. This combination of events has not recurred since 1900. The recent paucity of aspen regeneration in northern Yellowstone National Park cannot be explained by any single factor (e.g., excessive elk numbers or fire suppression) but involves a complex interaction among factors.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1941684",
+"source": {
+"display_name": "Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W7205278071",
+"title": "The reintroduction of gray wolves to Yellowstone National Park and central Idaho.",
+"publication_year": 1993,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "U.S. Fish and Wildlife Service"
+}
+}
+],
+"abstract": "A summary of the enviromental impact on reintroduction of the gray wolf to Yellowstone Park",
+"primary_location": {
+"landing_page_url": "http://cdm15999.contentdm.oclc.org/cdm/ref/collection/Yellowstone/id/10313",
+"source": {
+"display_name": "Digital Collections at BYU"
+}
+}
+},
+{
+"id": "https://openalex.org/W2138179759",
+"title": "Effects of elk group size on predation by wolves",
+"publication_year": 2002,
+"cited_by_count": 264,
+"doi": "https://doi.org/10.1139/z02-059",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark Hebblewhite"
+}
+},
+{
+"author": {
+"display_name": "Daniel H. Pletscher"
+}
+}
+],
+"abstract": "Wolf-prey research has focused on single-prey systems in North America dominated by moose (Alces alces) or white-tailed deer (Odocoileus virginianus). Elk (Cervus elaphus) are social ungulates and the main prey item of wolves (Canis lupus) in Banff National Park (BNP), Alberta. Grouping behaviour may affect the functional response of predators by changing how predators encounter and kill prey. We studied wolf predation on elk in BNP during the winters of 19971998 and 19981999 and tested how elk group size affected the availability of and encounter rates with elk groups and attack success of wolves. Wolves encountered larger elk groups than expected based on availability, and killed more elk from large groups than expected based on numbers of encounters. Elk group size increased with elk density in BNP. Increased rates of encounter with and success of attacking large elk groups, and the positive group size  density relationship may be a mechanism for density-dependent predation. We developed a predation-risk model to test the prediction that grouping will benefit individual elk, given this predation regime. Elk appeared to adopt two different strategies to minimize predation risk: living in small herds that were rarely encountered by wolves or living in large herds that reduced their predation risk through dilution.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1139/z02-059",
+"source": {
+"display_name": "Canadian Journal of Zoology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2130009535",
+"title": "Captive breeding and the reintroduction of Mexican and red wolves",
+"publication_year": 2007,
+"cited_by_count": 162,
+"doi": "https://doi.org/10.1111/j.1365-294x.2007.03400.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Philip W. Hedrick"
+}
+},
+{
+"author": {
+"display_name": "Richard Fredrickson"
+}
+}
+],
+"abstract": "Mexican and red wolves were both faced with extinction in the wild until captive populations were established more than two decades ago. These captive populations have been successfully managed genetically to minimize mean kinship and retain genetic variation. Descendants of these animals were subsequently used to start reintroduced populations, which now number about 40-50 Mexican wolves in Arizona and New Mexico and about 100 red wolves in North Carolina. The original captive Mexican wolf population was descended from three founders. Merging this lineage with two other captive lineages, each with two founders, has been successfully carried out in the captive population and is in progress in the reintroduced population. This effort has resulted in increased fitness of cross-lineage wolves, or genetic rescue, in both the captive and reintroduced populations. A number of coyote-red wolf hybrid litters were observed in the late 1990s in the reintroduced red wolf population. Intensive identification and management efforts appear to have resulted in the elimination of this threat. However, population reintroductions of both Mexican and red wolves appear to have reached numbers well below the generally recommended number for recovery and there is no current effort to re-establish other populations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1365-294x.2007.03400.x",
+"source": {
+"display_name": "Molecular Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W654148510",
+"title": "Behavior of wolves hunting elk and bison in Yellowstone National Park",
+"publication_year": 2002,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dan R. MacNulty"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://digitalcommons.usu.edu/wild_facpub/1489",
+"source": {
+"display_name": "Digital Commons - USU (Utah State University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2126656958",
+"title": "The genealogy and genetic viability of reintroduced Yellowstone grey wolves",
+"publication_year": 2007,
+"cited_by_count": 268,
+"doi": "https://doi.org/10.1111/j.1365-294x.2007.03468.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bridgett M. vonHoldt"
+}
+},
+{
+"author": {
+"display_name": "Daniel R. Stahler"
+}
+},
+{
+"author": {
+"display_name": "Douglas W. Smith"
+}
+},
+{
+"author": {
+"display_name": "Dent A. Earl"
+}
+},
+{
+"author": {
+"display_name": "John P. Pollinger"
+}
+},
+{
+"author": {
+"display_name": "Robert K. Wayne"
+}
+}
+],
+"abstract": "The recovery of the grey wolf in Yellowstone National Park is an outstanding example of a successful reintroduction. A general question concerning reintroduction is the degree to which genetic variation has been preserved and the specific behavioural mechanisms that enhance the preservation of genetic diversity and reduce inbreeding. We have analysed 200 Yellowstone wolves, including all 31 founders, for variation in 26 microsatellite loci over the 10-year reintroduction period (1995-2004). The population maintained high levels of variation (1995 H(0) = 0.69; 2004 H(0) = 0.73) with low levels of inbreeding (1995 F(IS) = -0.063; 2004 F(IS) = -0.051) and throughout, the population expanded rapidly (N(1995) = 21; N(2004) = 169). Pedigree-based effective population size ratios did not vary appreciably over the duration of population expansion (1995 N(e)/N(g) = 0.29; 2000 N(e)/N(g) = 0.26; 2004 N(e)/N(g) = 0.33). We estimated kinship and found only two of 30 natural breeding pairs showed evidence of being related (average r = -0.026, SE = 0.03). We reconstructed the genealogy of 200 wolves based on genetic and field data and discovered that they avoid inbreeding through a wide variety of behavioural mechanisms including absolute avoidance of breeding with related pack members, male-biased dispersal to packs where they breed with nonrelatives, and female-biased subordinate breeding. We documented a greater diversity of such population assembly patterns in Yellowstone than previously observed in any other natural wolf population. Inbreeding avoidance is nearly absolute despite the high probability of within-pack inbreeding opportunities and extensive interpack kinship ties between adjacent packs. Simulations showed that the Yellowstone population has levels of genetic variation similar to that of a population managed for high variation and low inbreeding, and greater than that expected for random breeding within packs or across the entire breeding pool. Although short-term losses in variation seem minimal, future projections of the population at carrying capacity suggest significant inbreeding depression will occur without connectivity and migratory exchange with other populations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1365-294x.2007.03468.x",
+"source": {
+"display_name": "Molecular Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4243631361",
+"title": "Wolves, Elk, Bison, and Secondary Trophic Cascades in Yellowstone National Park",
+"publication_year": 2011,
+"cited_by_count": 11,
+"doi": "https://doi.org/10.2174/1874213001003040031",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2174/1874213001003040031",
+"source": {
+"display_name": "The Open Ecology Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2017583849",
+"title": "Gray Wolves as Climate Change Buffers in Yellowstone",
+"publication_year": 2005,
+"cited_by_count": 229,
+"doi": "https://doi.org/10.1371/journal.pbio.0030092",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christopher C. Wilmers"
+}
+},
+{
+"author": {
+"display_name": "Wayne Marcus Getz"
+}
+}
+],
+"abstract": "Understanding the mechanisms by which climate and predation patterns by top predators co-vary to affect community structure accrues added importance as humans exert growing influence over both climate and regional predator assemblages. In Yellowstone National Park, winter conditions and reintroduced gray wolves (Canis lupus) together determine the availability of winter carrion on which numerous scavenger species depend for survival and reproduction. As climate changes in Yellowstone, therefore, scavenger species may experience a dramatic reshuffling of food resources. As such, we analyzed 55 y of weather data from Yellowstone in order to determine trends in winter conditions. We found that winters are getting shorter, as measured by the number of days with snow on the ground, due to decreased snowfall and increased number of days with temperatures above freezing. To investigate synergistic effects of human and climatic alterations of species interactions, we used an empirically derived model to show that in the absence of wolves, early snow thaw leads to a substantial reduction in late-winter carrion, causing potential food bottlenecks for scavengers. In addition, by narrowing the window of time over which carrion is available and thereby creating a resource pulse, climate change likely favors scavengers that can quickly track food sources over great distances. Wolves, however, largely mitigate late-winter reduction in carrion due to earlier snow thaws. By buffering the effects of climate change on carrion availability, wolves allow scavengers to adapt to a changing environment over a longer time scale more commensurate with natural processes. This study illustrates the importance of restoring and maintaining intact food chains in the face of large-scale environmental perturbations such as climate change.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pbio.0030092",
+"source": {
+"display_name": "PLoS Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2105465249",
+"title": "Northern Yellowstone elk after wolf restoration",
+"publication_year": 2005,
+"cited_by_count": 120,
+"doi": "https://doi.org/10.2193/0091-7648(2005)33[942:nyeawr]2.0.co;2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patrick J. C. White"
+}
+},
+{
+"author": {
+"display_name": "Robert A. Garrott"
+}
+}
+],
+"abstract": "We analyzed counts, vital rates, and limiting factors for northern Yellowstone elk (Cervus elaphus) before and after wolf (Canis lupus) restoration in 1995–1996 to evaluate predictions that elk numbers would move to a lower equilibrium point with corresponding density-related changes in vital rates. Elk counts decreased from approximately 17,000 in 1995 to 8,335 in 2004. Pregnancy rates for prime-age females (3–15 years) during 2000–2003 were high (0.90) and similar to those during 1950–1967 when elk density was 30% lower (5–9 elk/km2). The survival rate for prime-aged females was 0.85 (95% Cl = 0.81–0.87) compared to 0.99 when harvests were low and wolves absent. The proportions of elk harvested each year increased as elk numbers decreased during 1990–2002 but departed from this anti-regulatory trend as permit levels were reduced in 2003–2004. Snow pack strongly influenced elk vulnerability to hunting by increasing migration to lower elevations. Thus, harvests removed a relatively constant proportion (27±5%) of animals that migrated out of the park each year, primarily prime-aged females with high reproductive value. Conservative estimates of wolf off-take (>1,000 elk) exceeded harvests by 2003, with wolves primarily selecting calves and older elk with lower reproductive value. Recruitment decreased as the ratio of wolves to elk increased, and wolves maintained high kill rates and rapid population growth despite a 50% decrease in elk counts. Elk numbers likely will continue to decrease until 1) levels of harvest and predation decrease sufficiently, 2) there is sufficient time for recruitment of calves to prime breeding age, and 3) there is a numerical response of wolves to fewer elk. We recommend that managers quickly adjust antlerless permit quotas to population size in a density-dependent manner so that harvests do not accelerate the decrease in elk numbers.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2193/0091-7648(2005)33[942:nyeawr]2.0.co;2",
+"source": {
+"display_name": "Wildlife Society Bulletin"
+}
+}
+},
+{
+"id": "https://openalex.org/W2520388002",
+"title": "Wolves, elk, and willows: alternate states and transition thresholds on Yellowstone's northern range",
+"publication_year": 2007,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.25675/3.023304",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kristin N. Marshall"
+}
+},
+{
+"author": {
+"display_name": "Cooper, David"
+}
+},
+{
+"author": {
+"display_name": "Hobbs, N. Thompson"
+}
+},
+{
+"author": {
+"display_name": "Hoeting, Jennifer"
+}
+},
+{
+"author": {
+"display_name": "Theobald, David"
+}
+}
+],
+"abstract": "The detection and prediction of alternate states of ecosystem configuration is of increasing importance in our changing world. Ecosystems may be perturbed by shifts in climate, or by human activity. Many perturbations to ecosystems can be reversed by reducing the initiating stressor. Sometimes shifts in ecosystem states are irreversible, and alternate configurations persist long after the initiating stressor is reduced. The reintroduction of wolves to Yellowstone National Park 17 years ago provided a rare opportunity to study whether the effects of predation could restore an ecosystem degraded by herbivory. Wolves were absent from the Yellowstone ecosystem for approximately 70 years. When wolves were absent, elk numbers increased and heavy herbivory degraded vegetation communities, particularly in riparian areas. Herbivory induced an alternate state in riparian vegetation, where willows, once dominant, were rare on the landscape and short in stature. My dissertation research describes how the top-down effects of predation and herbivory interact with the bottom-up effects of resource availability in northern range riparian areas. My research addressed three questions: 1) How do water table depth and browsing intensity constrain willow height and annual production? 2) What is the role of landscape heterogeneity in determining spatial variation in the configuration of alternate states? 3) How have climate patterns interacted with trophic effects of ungulates and wolves over the last 40 years to shape willow canopy cover, growth, and establishment? My work provides broad understanding of limitations to willow growth on the northern range, and revealed that wolf reintroduction has not restored riparian areas. A decade-long experiment showed that the effects of removing herbivory on willow height and production depend on water table depth. My second study showed that topography and temporal variation in water table depth influence willow height and growth more strongly than does herbivory. My third study found that bottom-up effects of growing season length and precipitation drive patterns in willow height over four decades. Far less support existed for the effects of elk and wolves on willows through time. All of these studies led to the conclusion that bottom-up effects of resource limitation influence northern range willows more strongly than top-down effects of top predators or herbivores. Results from my research show that wolf reintroduction has not uniformly restored riparian areas along small streams on the northern range. Instead, water table depth, topography, and climate drivers influence willows more strongly than herbivory or wolves.",
+"primary_location": {
+"landing_page_url": "http://hdl.handle.net/10217/67564",
+"source": {
+"display_name": "Digital Collections of Colorado (Colorado State University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2174863789",
+"title": "NUTRITIONAL CONDITION OF NORTHERN YELLOWSTONE ELK",
+"publication_year": 2004,
+"cited_by_count": 112,
+"doi": "https://doi.org/10.1644/brg-131",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rachel C. Cook"
+}
+},
+{
+"author": {
+"display_name": "John G. Cook"
+}
+},
+{
+"author": {
+"display_name": "L. David Mech"
+}
+}
+],
+"abstract": "We estimated nutritional condition for 96 female northern Yellowstone elk (Cervus elaphus nelsoni) during mid- to late winter 2000, 2001, and 2002. Neither year nor capture location significantly influenced any measure of condition (body fat, body mass, and longissimus dorsi thickness; P ≥ 0.14). Overall, age = 8.9 years ± 0.4 SE, body fat = 9.5% ± 0.4, body mass = 235.1 kg ± 2.2, and longissimus dorsi muscle thickness = 5.6 cm ± 0.1. Despite an age segregation pattern across the winter range (P = 0.016), we found no evidence of bias in our estimates of nutritional condition due to this pattern because condition was unrelated to age. Yearly pregnancy and lactation rates of all cows ranged from 78 to 84% and 8 to 16%, respectively, at the time of capture. Lactational status significantly influenced body condition (P = 0.003), with lactating cows having 50% less body fat than nonlactating cows. Probability of pregnancy observed for elk that we captured followed a logistic curve as a function of body fat levels. Based on mid- to late winter body fat levels, we would predict low mortality of adult cows during mild to normal winters. We suggest the possibility of nutritional limitations acting on this herd through summer–autumn forage conditions, in association with limitations during harsh winters.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1644/brg-131",
+"source": {
+"display_name": "Journal of Mammalogy"
+}
+}
+},
+{
+"id": "https://openalex.org/W7205581983",
+"title": "Yellowstone wolves.",
+"publication_year": 1996,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Norman Bishop"
+}
+}
+],
+"abstract": "In: Defenders of Wildlife: Wolves of America: Conference Proceedings, 14–16 November 1996, Albany, New York, pp. [14]-18. A historical overview of wolves in Yellowstone and their reintroduction in 1995.",
+"primary_location": {
+"landing_page_url": "http://cdm15999.contentdm.oclc.org/cdm/ref/collection/Yellowstone/id/563",
+"source": {
+"display_name": "Digital Collections at BYU"
+}
+}
+},
+{
+"id": "https://openalex.org/W2496255683",
+"title": "A quantitative summary of attitudes toward wolves and their reintroduction (1972-2000)",
+"publication_year": 2002,
+"cited_by_count": 443,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christopher K. Williams"
+}
+},
+{
+"author": {
+"display_name": "Göran Ericsson"
+}
+},
+{
+"author": {
+"display_name": "Thomas A. Heberlein"
+}
+}
+],
+"abstract": "This article was originally published in Wildlife Society Bulletin. The version of record is available at: https://www.jstor.org/stable/3784518",
+"primary_location": {
+"landing_page_url": "https://udspace.udel.edu/handle/19716/33331",
+"source": {
+"display_name": "Library, Museums and Press - UDSpace (University of Delaware)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2416864561",
+"title": "Scale and heterogeneity in habitat selection by elk in Yellowstone National Park",
+"publication_year": 2003,
+"cited_by_count": 491,
+"doi": "https://doi.org/10.1080/11956860.2003.11682790",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark S. Boyce"
+}
+},
+{
+"author": {
+"display_name": "Julie S. Mao"
+}
+},
+{
+"author": {
+"display_name": "Evelyn H. Merrill"
+}
+},
+{
+"author": {
+"display_name": "Daniel Fortin"
+}
+},
+{
+"author": {
+"display_name": "Monica G. Turner"
+}
+},
+{
+"author": {
+"display_name": "John M. Fryxell"
+}
+},
+{
+"author": {
+"display_name": "Peter Turchin"
+}
+}
+],
+"abstract": "Resource selection functions (RSF) can be used to explore the role of scale in determining patterns of habitat use. We estimated RSFs for 93 radiocollared adult female elk (Cervus canadensis) with resource availability defined at four spatial scales and two seasons in Yellowstone National Park. Habitat selection differed markedly among scales and seasonal ranges. During winter elk moved to ranges at lower elevations where snow water equivalents were low and selected landscapes with a mix of forest and open vegetation at all spatial scales. Areas of high vegetation diversity were selected at large spatial scales during summer, whereas elk selected less diverse areas on winter range. During summer elk selected forests that burned 12-14 y earlier, but they used these burns less than expected by chance during winter. Habitat selection by elk occurred at multiple spatial scales; thus, we cannot prescribe a single scale as being best for modelling habitat use by elk. Instead, selection of an appropriate scale will vary depending on the research question or management issue at hand.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/11956860.2003.11682790",
+"source": {
+"display_name": "Ecoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2328003384",
+"title": "Reproduction of Yellowstone Elk",
+"publication_year": 1953,
+"cited_by_count": 29,
+"doi": "https://doi.org/10.2307/3796713",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Walter H. Kittams"
+}
+}
+],
+"abstract": "Data pertaining to prenatal phases of reproduction are covered in this paper. Killing programs in Yellowstone Park have provided excellent opportunities for the collection of quantitative data. Mills (1935, 1936) and West (1937, 1941) published part of their data from the first two slaughters, and Murie (1951a) published his material from 1943. Relatively large samples taken between 1949 and 1951 in cooperation with the Montana Fish and Game Department added sufficient data to warrant this quantitative treatment. These recent records are first published in this report. Biologist Joe E. Gaab and Junior Biologist Bert Angstman, Montana Fish and Game Department, collected almost half of the field data in 19501951 and assisted in compiling data for that season. Special thanks are due the many people who assisted in the field between 1949 and 1951, especially District Park Ranger Rudolf L. Grimm of Yellowstone National Park and Ezra B. Richan, employee of the Montana department. Olaus J. Murie, Moose, Wyoming, and Philip L. Wright, Montana State University, helped determine the ages of several elk. For statistical analysis of data I am endebted to Rob rt L. Shotwell, U. S. Bureau of Entomology and Plant Quarantine, and Joe J. Livers, Montana State College. I also wish to thank Don C. Quimby, Montana State College, and the many others who helped in preparation of the manuscript.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/3796713",
+"source": {
+"display_name": "Journal of Wildlife Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2001111909",
+"title": "Yellowstone’s ungulates after wolves – expectations, realizations, and predictions",
+"publication_year": 2005,
+"cited_by_count": 143,
+"doi": "https://doi.org/10.1016/j.biocon.2005.01.048",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patrick J. C. White"
+}
+},
+{
+"author": {
+"display_name": "Robert A. Garrott"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.biocon.2005.01.048",
+"source": {
+"display_name": "Biological Conservation"
+}
+}
+},
+{
+"id": "https://openalex.org/W2114792438",
+"title": "A nutritionally mediated risk effect of wolves on elk",
+"publication_year": 2010,
+"cited_by_count": 146,
+"doi": "https://doi.org/10.1890/09-0221.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David Christianson"
+}
+},
+{
+"author": {
+"display_name": "Scott R. Creel"
+}
+}
+],
+"abstract": "Though it is widely argued that antipredator responses carry nutritional costs, or risk effects, these costs are rarely measured in wild populations. To quantify risk effects in elk, a species that strongly responds to the presence of wolves, we noninvasively monitored diet selection and nutrient balance in wintering elk in the Upper Gallatin, Montana, USA, over three winters while quantifying the local presence of wolves at a fine spatiotemporal scale. Standard nutritional indices based on the botanical and chemical composition of 786 fecal samples, 606 snow urine samples, and 224 forage samples showed that elk were generally malnourished throughout winter. Increased selection for dietary nitrogen within forage types (e.g., grasses) led to approximately 8% higher fecal nitrogen in the presence of wolves. However, urinary allantoin : creatinine and potassium : creatinine ratios decreased in the presence of wolves, suggesting large declines in energy intake, equal to 27% of maintenance requirements. Urinary nitrogen : creatinine ratios confirmed that deficiencies in nitrogen and/or energy were exacerbated in the presence of wolves, leading to increased endogenous protein catabolism. Overall, the nutritional effects of wolf presence may be of sufficient magnitude to reduce survival and reproduction in wintering elk. Nutritionally mediated risk effects may be important for understanding predator-prey dynamics in wild populations, but such effects could be masked as bottom-up forces if antipredator responses are not considered.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1890/09-0221.1",
+"source": {
+"display_name": "Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2023572308",
+"title": "Wolf reintroduction, predation risk, and cottonwood recovery in Yellowstone National Park",
+"publication_year": 2003,
+"cited_by_count": 486,
+"doi": "https://doi.org/10.1016/s0378-1127(03)00154-3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+},
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0378-1127(03)00154-3",
+"source": {
+"display_name": "Forest Ecology and Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2108469507",
+"title": "The Wolves of Yellowstone",
+"publication_year": 2002,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1580/1080-6032(2002)013[0174:br]2.0.co;2",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Luanne Freer"
+}
+}
+],
+"abstract": "The Wolves of Yellowstone tells the story of the 1995 wolf restoration project in Yellowstone National Park. As noted by the project's leaders in the book's introduction, “the actual arrival of wolves to Yellowstone was, more than anything, a celebration of the end of a great decade-long siege—arguably the greatest battle to date over the control and influence agribusiness has regarding policy on western public lands.” Once numerous natural inhabitants of the world's first national park, the last wolf pack disappeared from Yellowstone in the 1930s. Reintroduction of the gray wolf was an idea that began 3 decades later, when published park goals included a recommendation that “biotic associations within each park be maintained, or where necessary, recreated.” It took nearly 30 more years to generate the first plan for gray wolf recovery in the Yellowstone ecosystem. The authors chronicle the restoration project, giving fair time to opposing viewpoints. They let the reader in on everything from the last-minute legal setbacks to photos of the first wolf being released from its pen. Essays written by several authors, from those involved in the daily operations to the Secretary of the Interior, are insightful and add depth to this interesting chapter in American history. If the story can’t hold your interest (but it will!), the photography is sure to please. Graphics, maps, timelines, and photos make the book an easy, quick, educational, and interesting read. All proceeds from the sale of the book go to support the continuing Yellowstone wolf restoration program.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1580/1080-6032(2002)013[0174:br]2.0.co;2",
+"source": {
+"display_name": "Wilderness and Environmental Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W1998972362",
+"title": "The Northern Yellowstone Elk: Ecology and Management.",
+"publication_year": 1984,
+"cited_by_count": 94,
+"doi": "https://doi.org/10.2307/2403067",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Malcolm Coe"
+}
+},
+{
+"author": {
+"display_name": "Douglas B. Houston"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2403067",
+"source": {
+"display_name": "Journal of Applied Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W7205588630",
+"title": "Elk and vegetation research relevant to Yellowstone's Northern Range",
+"publication_year": null,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "National Park Service"
+}
+}
+],
+"abstract": "Range ecology of the northern range",
+"primary_location": {
+"landing_page_url": "http://cdm15999.contentdm.oclc.org/cdm/ref/collection/Yellowstone/id/11098",
+"source": {
+"display_name": "Digital Collections at BYU"
+}
+}
+},
+{
+"id": "https://openalex.org/W855226485",
+"title": "Trophic cascades from wolves to alders in Yellowstone",
+"publication_year": 2015,
+"cited_by_count": 45,
+"doi": "https://doi.org/10.1016/j.foreco.2015.06.007",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+},
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+},
+{
+"author": {
+"display_name": "Luke E. Painter"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.foreco.2015.06.007",
+"source": {
+"display_name": "Forest Ecology and Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2321202719",
+"title": "Observations on Yellowstone Elk",
+"publication_year": 1936,
+"cited_by_count": 22,
+"doi": "https://doi.org/10.2307/1374423",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Harlow B. Mills"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1374423",
+"source": {
+"display_name": "Journal of Mammalogy"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2133681478",
+"title": "ELK ALTER HABITAT SELECTION AS AN ANTIPREDATOR RESPONSE TO WOLVES",
+"publication_year": 2005,
+"cited_by_count": 945,
+"doi": "https://doi.org/10.1890/05-0032",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Scott R. Creel"
+}
+},
+{
+"author": {
+"display_name": "John A. Winnie"
+}
+},
+{
+"author": {
+"display_name": "Bruce D. Maxwell"
+}
+},
+{
+"author": {
+"display_name": "Ken Hamlin"
+}
+},
+{
+"author": {
+"display_name": "Michael Creel"
+}
+}
+],
+"abstract": "For elk (Cervus elaphus) in the Gallatin drainage of the Greater Yellowstone Ecosystem, Montana, USA, wolf movements caused local predation risk to vary substantially on a time scale of days. Spatially and temporally fine-scaled data from GPS radio collars show that elk moved into the protective cover of wooded areas when wolves were present, reducing their use of preferred grassland foraging habitats that had high predation risk. By constraining habitat selection, wolves may have greater effects on elk dynamics than would be predicted on the basis of direct predation alone. Based on changes in the woody vegetation following the reintroduction of wolves, it has been suggested that antipredator responses by elk may be driving a trophic cascade in the Yellowstone ecosystem. However, studies to date have been hampered by a lack of direct data on spatial variation in predation risk, and the ways in which elk respond to variation in risk. Our data support a central portion of the hypothesis that elk antipredator behavior could drive a trophic cascade, but changes in elk numbers are also likely to have affected elk–plant interactions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1890/05-0032",
+"source": {
+"display_name": "Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2034206179",
+"title": "Is science in danger of sanctifying the wolf?",
+"publication_year": 2012,
+"cited_by_count": 232,
+"doi": "https://doi.org/10.1016/j.biocon.2012.03.003",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "L. David Mech"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.biocon.2012.03.003",
+"source": {
+"display_name": "Biological Conservation"
+}
+}
+},
+{
+"id": "https://openalex.org/W2363144935",
+"title": "Riparian vegetation recovery in Yellowstone: The first two decades after wolf reintroduction",
+"publication_year": 2016,
+"cited_by_count": 204,
+"doi": "https://doi.org/10.1016/j.biocon.2016.03.031",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+},
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.biocon.2016.03.031",
+"source": {
+"display_name": "Biological Conservation"
+}
+}
+},
+{
+"id": "https://openalex.org/W2893227058",
+"title": "Wolves for Yellowstone: dynamics in time and space",
+"publication_year": 2018,
+"cited_by_count": 93,
+"doi": "https://doi.org/10.1093/jmammal/gyy115",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark S. Boyce"
+}
+}
+],
+"abstract": "The reintroduction of gray wolves (Canis lupus) to Yellowstone National Park is the most celebrated ecological experiment in history. As predicted by population models, the rapid recovery of a wolf population caused both temporal and spatial variability in wolf–ungulate interactions that likewise generated temporal and spatial variation in the expression of trophic cascades. This has amplified spatial variation in vegetation in Yellowstone, particularly with willow (Salix spp.) and cottonwood (Populus spp.) in riparian areas, with associated changes in food webs. Increasing influences of grizzly bears (Ursus arctos), cougars (Puma concolor), and bison (Bison bison) are making what initially was predominantly an elk–wolf interaction into an increasingly complex system. Outside Yellowstone, however, humans have a dominant influence in western North America that overwhelms trophic cascades resulting in what appear to be bottom-up influences on community structure and function. Complex and unexpected ecosystem responses to wolf recovery in Yellowstone reinforce the value of national parks and other protected areas as ecological baseline reserves.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/jmammal/gyy115",
+"source": {
+"display_name": "Journal of Mammalogy"
+}
+}
+},
+{
+"id": "https://openalex.org/W602239319",
+"title": "The Ecology of Large Mammals in Central Yellowstone - Sixteen Years of Integrated Field Studies",
+"publication_year": 2008,
+"cited_by_count": 78,
+"doi": "https://doi.org/10.1016/s1936-7961(08)x0003-x",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert A. Garrott"
+}
+},
+{
+"author": {
+"display_name": "P. J. White"
+}
+},
+{
+"author": {
+"display_name": "Fred G. R. Watson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s1936-7961(08)x0003-x",
+"source": {
+"display_name": "Elsevier eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2013848172",
+"title": "Recovering Riparian Plant Communities with Wolves in Northern Yellowstone, U.S.A.",
+"publication_year": 2008,
+"cited_by_count": 77,
+"doi": "https://doi.org/10.1111/j.1526-100x.2008.00450.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+},
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+}
+],
+"abstract": "Gray wolves (Canis lupus) were extirpated from Yellowstone National Park in the 1920s. The ensuing seven decades marked a period when wild ungulates, principally Elk (Cervus elaphus), extensively used woody browse species in the upper Gallatin and northern winter ranges, thus limiting the capability of establishing plants to grow more than 100 cm in height. Following the reintroduction of wolves in the mid-1990s, we evaluated patterns of woody browse species recovery within riparian areas of these winter ranges. Measurements indicated that cottonwood (Populus spp.) recruitment (growth of seedlings/sprouts into tall saplings and trees) was occurring for the first time in several decades. A spatially patchy increase in the heights of young willow (Salix sp.) and cottonwood in the upper Gallatin and northern winter ranges, respectively, was also found within riparian transects comprising nearly 20 km in total length. Within some transects, heights of woody species have begun to exceed 200 cm (the approximate upper browse level of Elk). Results are consistent with the reestablishment of a tri-level trophic cascade involving wolves, ungulates, and riparian vegetation. We additionally present conceptual models of vegetation recovery, illustrating differences in plant height responses to behaviorally and density-mediated trophic cascades. Northern Yellowstone’s “experiment in time,” whereby wolves were removed and then reintroduced, provides new insights regarding how top predators can influence the structure and biodiversity of terrestrial ecosystems. Restoration ecologists and policymakers should consider the potential benefits of large predators as an option for helping restore degraded ecosystems.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1526-100x.2008.00450.x",
+"source": {
+"display_name": "Restoration Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2053806884",
+"title": "Interactions among herbivory, climate, topography and plant age shape riparian willow dynamics in northern Y ellowstone N ational P ark, USA",
+"publication_year": 2014,
+"cited_by_count": 48,
+"doi": "https://doi.org/10.1111/1365-2745.12225",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kristin N. Marshall"
+}
+},
+{
+"author": {
+"display_name": "David J. Cooper"
+}
+},
+{
+"author": {
+"display_name": "N. Thompson Hobbs"
+}
+}
+],
+"abstract": "Summary Understanding how the environmental context modifies the strength of trophic interactions within food webs forms a central challenge in community ecology. Here, we demonstrate the necessity of considering the influence of climate, landscape heterogeneity and demographics for understanding trophic interactions in a well‐studied food web in Yellowstone National Park, USA. We studied riparian willow (Salix spp.) establishment and stem growth reconstructed from tree rings on the northern range of Yellowstone over a 30‐year period that included the reintroduction of a top predator, the grey wolf (Canis lupus). We used climate variables (annual precipitation, stream flow and growing season length), herbivore abundance and landscape descriptors (elevation and topographic wetness index) to predict establishment and growth processes through time before and after the reintroduction of wolves. We fitted Bayesian hierarchical models to establishment data and time series of individual stem heights from 1980 to 2008. Explaining variability in establishment required models with stream flow, annual precipitation and elk abundance. Climate, trophic and landscape covariates interacted with stem age to determine stem height and growth rate through time. Growth rates of most stems ages (2+) declined after the reintroduction of wolves. However, stem growth rates naturally declined with age, and the decline we observed was coincident with faster growth rates for the youngest stems. Mean stem heights at age have remained relatively stable through time for most age classes. Estimated effects of landscape topography had approximately the same magnitude of effect on stem growth rate at age as elk abundance. Synthesis. We show that the effects of modification of a food web cannot be predicted by studying trophic dynamics in isolation. No single driver explained patterns of willow establishment and growth over the past three decades in Yellowstone. Instead, interactions among trophic forces, interannual climate variability and landscape topography together shaped how the ecosystem responded to perturbations. Top‐down effects of ungulates on riparian woody vegetation must be considered in the context of plant age, and climate and landscape heterogeneity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/1365-2745.12225",
+"source": {
+"display_name": "Journal of Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2066742471",
+"title": "INCREASED WILLOW HEIGHTS ALONG NORTHERN YELLOWSTONE's BLACKTAIL DEER CREEK FOLLOWING WOLF REINTRODUCTION",
+"publication_year": 2007,
+"cited_by_count": 44,
+"doi": "https://doi.org/10.3398/1527-0904(2007)67[613:iwhany]2.0.co;2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+},
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+}
+],
+"abstract": "Gray wolves (Canis lupus) were reintroduced into Yellowstone National Park in 1995–1996. In August 2004 we measured plant architecture of Geyer willow (Salix geyeriana) stems along three 100-m reaches of Blacktail Deer Creek in Yellowstone's northern elk (Cervus elaphus) winter range to evaluate changes in patterns of browsing and height growth following wolf reintroduction. Average browsing intensities (n = 3 stream reaches) of 100% in 1997 decreased to 0%–55% by 2003, whereas average stem heights of 25–74 cm in 1997 increased to 149–268 cm by 2003, indicating that willow height growth was inversely related to browsing intensity. In addition, average willow canopy cover over the streams increased from <5% in 1997 to 14%–73% in 2004. These findings were consistent with a hypothesis that increased willow heights following the 1995–1996 wolf reintroduction represent a trophic cascade involving wolves, elk, and deciduous woody vegetation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3398/1527-0904(2007)67[613:iwhany]2.0.co;2",
+"source": {
+"display_name": "Western North American Naturalist"
+}
+}
+},
+{
+"id": "https://openalex.org/W4406362628",
+"title": "The strength of the Yellowstone trophic cascade after wolf reintroduction",
+"publication_year": 2025,
+"cited_by_count": 38,
+"doi": "https://doi.org/10.1016/j.gecco.2025.e03428",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William J. Ripple"
+}
+},
+{
+"author": {
+"display_name": "Robert L. Beschta"
+}
+},
+{
+"author": {
+"display_name": "Christopher Wolf"
+}
+},
+{
+"author": {
+"display_name": "Luke E. Painter"
+}
+},
+{
+"author": {
+"display_name": "Aaron J. Wirsing"
+}
+}
+],
+"abstract": "Trophic cascades, the indirect effects of predators propagating downward through food webs, play a critical role in shaping ecosystems. We evaluated the strength of a large carnivore-induced trophic cascade in northern Yellowstone National Park, focusing on riparian willows ( Salix spp . ) as primary producers. Using the log 10 response ratio, a standardized indicator of trophic cascade strength, we quantified changes in willow crown volume following the 1995–96 reintroduction of gray wolves ( Canis lupus ), which completed the large carnivore guild. Reduced herbivory pressure from Rocky Mountain elk ( Cervus canadensis ) followed their reintroduction, leading to increased growth in willows. Crown volume, a proxy for above-ground biomass, was calculated using a predictive model based on willow height and was used to index primary producer response. Data from a 20-year study (2001–2020) revealed a relatively strong trophic cascade, with a ∼1500 % increase in average willow crown volume and a log 10 ratio of 1.21. This ratio surpassed 82 % of those reported in a global meta-analysis of trophic cascades. These results emphasize the importance of long-term monitoring to capture gradual and nonlinear ecosystem responses following predator reintroductions. They also underscore the substantial effect restored large carnivores can have on riparian vegetation and highlight the utility of crown volume as a metric for assessing trophic cascade strength.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.gecco.2025.e03428",
+"source": {
+"display_name": "Global Ecology and Conservation"
+}
+}
+},
+{
+"id": "https://openalex.org/W4388000495",
+"title": "Investigating tritrophic interactions using bioenergetic demographic models",
+"publication_year": 2023,
+"cited_by_count": 13,
+"doi": "https://doi.org/10.1002/ecy.4197",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gioele Passoni"
+}
+},
+{
+"author": {
+"display_name": "Tim N Coulson"
+}
+},
+{
+"author": {
+"display_name": "Francesca Cagnacci"
+}
+},
+{
+"author": {
+"display_name": "Peter John Hudson"
+}
+},
+{
+"author": {
+"display_name": "Daniel R. Stahler"
+}
+},
+{
+"author": {
+"display_name": "Douglas W. Smith"
+}
+},
+{
+"author": {
+"display_name": "Shelly Lachish"
+}
+}
+],
+"abstract": "A central debate in ecology has been the long-running discussion on the role of apex predators in affecting the abundance and dynamics of their prey. In terrestrial systems, research has primarily relied on correlational approaches, due to the challenge of implementing robust experiments with replication and appropriate controls. A consequence of this is that we largely suffer from a lack of mechanistic understanding of the population dynamics of interacting species, which can be surprisingly complex. Mechanistic models offer an opportunity to examine the causes and consequences of some of this complexity. We present a bioenergetic mechanistic model of a tritrophic system where the primary vegetation resource follows a seasonal growth function, and the herbivore and carnivore species are modeled using two integral projection models (IPMs) with body mass as the phenotypic trait. Within each IPM, the demographic functions are structured according to bioenergetic principles, describing how animals acquire and transform resources into body mass, energy reserves, and breeding potential. We parameterize this model to reproduce the population dynamics of grass, elk, and wolves in northern Yellowstone National Park (USA) and investigate the impact of wolf reintroduction on the system. Our model generated predictions that closely matched the observed population sizes of elk and wolf in Yellowstone prior to and following wolf reintroduction. The introduction of wolves into our basal grass-elk bioenergetic model resulted in a population of 99 wolves and a reduction in elk numbers by 61% (from 14,948 to 5823) at equilibrium. In turn, vegetation biomass increased by approximately 25% in the growing season and more than threefold in the nongrowing season. The addition of wolves to the model caused the elk population to switch from being food-limited to being predator-limited and had a stabilizing effect on elk numbers across different years. Wolf predation also led to a shift in the phenotypic composition of the elk population via a small increase in elk average body mass. Our model represents a novel approach to the study of predator-prey interactions, and demonstrates that explicitly considering and linking bioenergetics, population demography and body mass phenotypes can provide novel insights into the mechanisms behind complex ecosystem processes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/ecy.4197",
+"source": {
+"display_name": "Ecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2945861012",
+"title": "The role of the American Society of Mammalogists in mammalian conservation: from politics to conservation genetics",
+"publication_year": 2019,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1093/jmammal/gyz028",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Amy B. Baird"
+}
+},
+{
+"author": {
+"display_name": "Michael J Robinson"
+}
+},
+{
+"author": {
+"display_name": "John W. Bickham"
+}
+}
+],
+"abstract": "The American Society of Mammalogists (ASM) was founded in an era of rapidly expanding understanding of the natural world amidst public disputes over exploitation and conservation, a situation not dissimilar in some respects to the era in which mammalogists, the broader scientific community, and American and global publics find themselves a century later. Beginning in 1902, mammalogist Hartley H. T. Jackson advocated the creation of a scientific body specializing in mammals, and after convincing his colleagues at the U.S. Bureau of Biological Survey (hereafter referred to as the Survey), the ASM became a reality in 1919 (Hoffmeister and Sterling 1994). By this time, however, the Survey had undergone a shift in emphasis, pivoting from founder C. Hart Merriam’s interest in identification of species and subspecies and their distributions to prioritizing aid to agriculturalists. In 1908, Merriam’s assistant at the Survey and later his replacement, H. W. Henshaw, stated: “The pursuit of science for its own sake, however commendable it may be, is not the spirit that animates our government in its support of scientific research. In its aims and ambitions this is a practical age” (Robinson 2005:77). In 1915, in response to urging by the livestock industry, Congress directed the Survey to spend “not less than $125,000 . . . on the National forests and the public domain in destroying wolves, coyotes, and other animals injurious to agriculture and animal husbandry” (McIntyre 1995:172). By April 1919 when the ASM met for the first time, the Survey’s budget and payroll had grown with hundreds of hunters supported by 4 years of annual congressional appropriations that would become perpetual. Moreover, the Survey was establishing the Eradication Methods Laboratory in Albuquerque to mass-produce poisons for its hunters to use against predatory mammals, and to a lesser extent against small herbivores such as rodents and lagomorphs (Robinson 2005). The intended eradication of large mammalian predators such as wolves (Canis spp.) and mountain lions (Puma concolor) followed the unorganized destruction of their prey such as bison (Bison bison), elk (Cervus canadensis), and deer (Odocoileus spp.), which in the late 1800s and early 1900s had been eliminated or significantly reduced in numbers as a result of hunting and outright destruction to reserve forage for livestock. Although the lagomorphs and rodents that serve as the primary prey of smaller predators such as coyotes (Canis latrans) and bobcats (Lynx rufus) probably had not suffered such catastrophic declines, it is possible that their numbers had also fallen due to organized persecution of jackrabbits (Lepus spp.) and because of reductions of vegetation from livestock. Later, in the 1920s and 1930s, with increases in funding for the Survey to kill rodents, prairie dogs (Cynomys spp.) were eliminated from most of their grassland ranges. Prior to changes in the mission of the Survey, the western livestock industry also had influenced the priorities of the Forest Service in another conflict, this one over land use. In 1891, Congress had authorized the president to designate from the un-appropriated public domain “forest reserves” (later renamed national forests) that would no longer be open to settlement and privatization. In 1894, the Secretary of the Interior banned all livestock from the reserves, but by 1897 cattlemen had persuaded a federal committee to allow cattle in the reserves; in 1902, sheep ranchers were given the same reprieve. In 1905, the newly formed Forest Service assigned rangers to kill wolves in the reserves. These compromises won the ranchers’ acceptance of nominal federal authority including the imposition of a token grazing fee. In innumerable policy battles, the early 20th-century livestock industry became adept at shaping government policies (Ise 1920; McCarthy 1977; Robinson 2005). In 1916, ASM founding member Joseph Grinnell of the University of California’s Museum of Vertebrate Zoology asserted that predators should remain “unmolested” in national parks (Grinnell and Storer 1916). Whether or not the founders of the ASM envisioned their creation not just as a scientific body, but also as a counterweight to the growing emphasis at the Survey on lethal agricultural service, the inherent conflict between the study of and the extermination of mammals became a cause of dispute at the 1924 ASM annual meeting, which was structured as a symposium on policy toward predators. This conflict over predator-control practices is detailed in Schmidly and Naples (2019). The outcome of the 1924 symposium led the Society to form a five-person committee consisting of E. A. Goldman and V. Bailey of the Survey and three non-Survey mammalogists to “formulate policies for the preservation of predatory mammals” and “recommend the location of certain wild life preserves suitable for the preservation of such animals” (Bailey et al. 1928:354). But the Survey was not forthcoming as to its ambitions; for example, in 1925, it renounced extermination as a goal and in 1928 permanently replaced use of the word “extermination” with “control,” even as it closed in on the goal of exterminating wolves and other large predators from the contiguous 48 states. Moreover, the Survey concealed the vast scale and virtual ubiquity of its use of strychnine, and never precisely identified the locations where predatory mammals might in fact be preserved (Robinson 2005). This dispute culminated in the bitterly contested passage of the 1931 Animal Damage Control Act over the objections of the mammalogists, including vigorous testimony before a congressional committee by E. Raymond Hall. In 1925, Hall had investigated the irruption of deer on the Kaibab Plateau north of the Grand Canyon, following the regional eradication of wolves and mountain lions, and 2 years later studied an irruption of mice in south-central California following the Survey’s poisoning of coyotes (Robinson 2005). The Animal Damage Control Act permanently authorized the Survey’s killing of wildlife beyond authorities conveyed in annual appropriation acts. Mammalogists subsequently sought to cut the Survey’s federal funding for animal control, particularly during the promising first years of the administration of President Franklin D. Roosevelt, an ardent conservationist. Ultimately, however, their political clout could not match that of the livestock industry. The poisoning, particularly of rodents that irrupted in the absence of their predators, expanded during the New Deal, although the same year that the Act became law the National Park Service banned the Survey from killing wildlife within the parks. Although this ban covered too small an area and was too late to save wolves, the move may have saved coyotes from the same fate (Robinson 2005). Nonetheless, the Survey’s poisoning program, and to a lesser extent its trapping, hound-hunting, and den-excavating activities, removed the bottom and top layers of many local faunal food webs in the western United States through the elimination of rodents and apex carnivores such as wolves, grizzly bears (Ursus arctos), and jaguars (Panthera onca) that had persisted through a previous era of public but not federal persecution. At mid-trophic levels, scavenging carnivores—primarily mammals, but including birds such as bald (Haliaeetus leucocephalus) and golden eagles (Aquila chrysaetos), and California condors (Gymnogyps californianus)—also declined as they consumed poison baits intended for coyotes. Wolverines (Gulo gulo), badgers (Taxidea taxus), and other mustelids were particularly to to the poisoning of prairie declined to a in which in the would be for with in and in the to it may to in which mammalogists and the broader public at of they of before was a A. to Hall in after Survey predator-control ASM was to the Survey’s of the by the of identified subspecies on but between animals in many subspecies were to be example, Goldman identified subspecies of wolves and Goldman including the (Canis that was as a result of These subspecies were later reduced to just with C. a broader of C. which would the of wolves in the In identified a of wolves the of C. and the et al. 2005). The bottom is that of wolves in was not by the of the which to be a and not a and in fact such a by is not to be some mammalian species lions in the and never had to be because they to on their own and baits were consumed by to mountain lions, the Survey the use of and mountain lions to Although the Survey and its after the U.S. and Service in wolves from the western United States and all of coyotes were never due to three over a prey that in the and not the and a on wolves before to to themselves as smaller that small including national parks 1931 when poisoning was and some to serve as and of at one than and other mammalogists in would have been to that in coyotes (Robinson 2005). The of mammals and other life is due in large to the scientific and to the of an E. Hall before Congress in and was supported by a of the public that and was over and passage of the Act in and many of his scientific colleagues in would have been that public years later would passage of a law with than most of no mammalogists the extermination of wolves, for example, and the Act that the shift of that led to this policy was at influenced by the of by ASM member would to the mammalogists at the they to the natural world they studied (Robinson 2005). in and species toward which its of to a for the of . . . species and the first of is to a the which species and species may be The Act and to the of species such as wolves that would be on the of and species to scientific and not or political had also that National Park could have in the of wolves from the livestock of and were not some of the animals to the it be when the the of and the form of the By the the law was on In response to livestock industry to of wolves, in Congress the to the to designate wildlife to be as and to the on animals in such and local This the and of wolves from National Park and By when the was through a congressional that the of the it had grown to over wolves and and to and Although it declined the as as the in and that due to the with to the predators, their and other animals and et al. for the of through of wolves and other large predators become as is that such predators may be although not to such by that be in is to be of understanding and the of et al. some of National where to with that were to food and for that than before and wolves the of of smaller such as and to from the and not to the small in because absence of predators from the the in a that was not by may not of et al. But to with to the the of et al. species from the of wolves due to their with coyotes. by wolves on coyotes have in the of in Grand National Park where the coyotes et al. and in and from reductions in in with wolves and et al. in the absence of wolves in in to to coyotes, were to suitable and their to prey et al. In rodents such as spp.) where wolves et al. By coyotes in the of wolves led to an in (Lepus which in may et al. broader of may a et al. in the vast of the no wolves or too to and in coyotes prey on or of deer and and and canadensis), and et al. growing understanding of the of they et al. that the of predators be most on just as at the founding of ASM a century but by a of mammalogists at the of the of the destruction of predators and urging changes in The of the ASM to mammals have never as by a of and by the the to The of the to and western New in the of policy and from scientific and the of the scientific The wolves from just wild of a in The were in and the United States between the or and and three which were in to to and during et al. In a and through of of at followed by of a in the United States or The however, that would not for and the to the later to years after in with the not the the at the The scientific C. A. and that the would to for changes were their were to the of wolves that of the area where they were the wolves in wolves in the National Forest in New some of the in the but where such were and livestock to of the of before wolves and as a to et al. the the of wolves New and the for wolves by an of in as a of and the to the of livestock wolves on In the to cattle ranchers national the too wolves to and removed too many through and and In the a of in a by ASM in at as as the same year that of wolves in the wild with reduced or of et al. the wolves removed were many with in the the and its and even in a in numbers between and when by led to a in and the of to animals at in early But in the same in which wolves were given to and their in New the also on killing and the wild the to the wild U.S. with from the which their the to which also the of numbers and In of the a federal is that when scientific within the area of it is at its most this is not a in which the was to between scientific the the science that of particularly the Moreover, this is in that the same C. and that by the their that the and in such a that the of the species is this was an by the for the of in the an to its In a the the to by But its in sought to the of of wolves to the numbers of wolves that would and the the is a at it is that its creation a years The for of a of wolves in three including in the as as north in the Grand and in the as In the when wolves in the with in where in but with no of In large the on of the wolves in the wild to also to and the of led to the that the wild U.S. from animals but just all animals in the on as to other as they were an but of from of wolves to Whether the is and the the or and is may be by a through the of the of be from the of the ASM and the Biological Survey, to the Act and other U.S. including the But expanded from a to a scientific the use of in the the of expanded to In with in to Although a of and is not possible broader on have been et al. et al. and and The of on an and in is by of the The use of in was by et al. as is an that in the of species on the of the species the identification of of conservation, the of the of priorities on the and of the of of and and the of that have influenced the and and of this it is that of open many of that the most and of is the of The species is the that been to be in the that it in This be but the of and for the of a species in and and that to be the most to mammalian et al. the of even in this species This is due to the fact that the is and for the first in But because of the of In the mammalian because of were in the and including and or of which with The our of to won the and all or that should as as another and have and to at an with a to and In to their in and the of have and the of not just numbers of but also with the for the of to the of and many of that in These in the of from wildlife to a in in such as on have to our understanding of the of on to a in the is no in of the after the and et al. The of such on is also by another example, the an in and the to from et al. a result of this of in the wild and in to and to and in identified many of the for including an of at et al. the of the the that the of in were not by on mammals have led to such as hunting and example, early on of in of a that reduced of the and Moreover, and were by et al. for hunting These were for understanding the of hunting on and and have been and for practices to and have become such of mammalian conservation, a of the of to in the of The use of of to such as and by that not many in the of the of the and to in the but were not in the during a when were a of to the our and the should that some of the same in for other that the in this not an of that may have all but to of for in the of the of the in the were for of the to the of an from the or was than one of and were in example, the in was the same that was with of for in the of the of the in the were for of the to the of an from the or was than one of and were in example, the in was the same that was with of the of in as by numbers of it be that the and early were a when were that on the species and and by the most in the of to et al. on in lions was one of the first in and the most on that in with than three to rodents, to mammals, and that to all the in the top most in for in a of not the of on mammalian and conservation, at that which been in been in and by on the of and is a in the et al. on the at A. D. D. W. A. and D. Schmidly 2 the most all of the These to mammalian such as and and Although some of the themselves not have a primary on conservation, many by a they a to a for and mammalian in the of from the most all of the is on from the of and may with than with the first and in the of from the most all of the is on from the of and may with than with the first and The of undergone Although many be to have the of in in a mammalian and as as a for their The from the early of and through of and to in such as of including and and such as of or on the of a era in that and of because of the of which of than the just a years in have led to a in and in such that over the have to of for many The to a declined in the years the first was in This is to which that the of 2 years and is reduced that to is to be The in the of that in was a result of the of by the National The National for which is an But is and the goal of the of all species of mammals be an of to be for understanding the of that et al. in and for the of within mammalian in the example, et al. in the of three an of to New for of of to be in to use of such a large of But the of mammalian and its to and and the of is This area of science to the of be in the of and have to the of mammalian and In of of the that this is one of the most of mammalian of mammalian is beyond the of this of many on a study from the many mammalian a of on the of that and to of and and et al. et al. Prior to with and that within the was a of This three referred to as and The of a species at three in in the and in have a of to the of of the by and the of The of that the and and et al. The and American were to have just over one years et al. but et al. for an of to the the three subspecies of et al. that it was most to subspecies of as a an also supported by their and A. and A. were to in the et al. et al. The of the its to the changes in et al. is an is Prior to et al. and et al. it was not that in the it been that and species et al. the of on the and the of in to and is the of and This the of the or as as the of the vast of by and as in the have not to in because the that have on wildlife to or and in of broader that this in the the of with on to study mammalian including from to of This is because the and of the and be the of of the or studied et al. and the and and to study and and use the in of and This a of of and in of than possible when one or a of the mammalian of the and of et al. and Prior to the of et al. were to a species of in such as body and were as et al. et al. and et al. et al. et al. et al. in prey as as with such as which led to that on mammals and that et al. et al. and et al. et al. such within and given their et al. that may have in the absence of to of of from the and from the the of the in between the including the extent of the the of T. of to of et al. of the from from the with no or study by et al. but also from These of as other of even the most of and the et al. from identified and a of to and as was between the and a including all other This with the the and on the of in the et al. that and of in the of the and support the of as and the of to and to subspecies that on and of which in be but they large large for example, et al. in for a of for a this in and most for a increases the of by to of This that on but in the to on wild mammals that of large numbers of This is possible by the fact that a is with and be with which the on be to in a or et al. the of three from the western that in the of and one from the were to during the early of the century by The to but the numbers the of the is due to the fact that a study from the of to the of the in et al. western were to and in in the The a of the and of is a in in the of In this a is the of the of by the of United this to be by the U.S. it a the U.S. Act and be a from the of of to where the to is some possible to the The that that the to be western or a of the of the of the have for the is in of a or the is even et al. the by at of the of the three that the of the than the This is with the small of the and by the of the other the could not the of the three and the was to the western than by These open the that a or that they a of the not or that they in fact the of the of western in from numbers of with to have the founding of natural in with in and have our understanding of the and of mammalian the that and in and The of and in that the of the the the of to have in many of mammalian ASM to an in mammalian of the the which the of mammals by and and the which of to by the This the most on and The have to the of mammals and their The Society also funding for in including conservation, also with and other to and with other mammalogists, particularly in The the and remain for in mammalian conservation, and other on in the of and a of on mammalian natural and their in T. for the of in and and D. for their on an of the",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/jmammal/gyz028",
+"source": {
+"display_name": "Journal of Mammalogy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2489860493",
+"title": "Fear Factor",
+"publication_year": 2016,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1093/biosci/biw082",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lesley Evans Ogden"
+}
+}
+],
+"abstract": "Radio signals suggested that the lions were on the move. So 22-year-old Alayne Cotterill moved faster. Tracking the carnivores on foot in Zimbabwe, she broke into a jog. As she burst into a clearing in the woodland savanna, she discovered that she was standing at the guts of a kill. “There was this jagged rib cage sticking up in front of me, with all the lions right there, just staring at me,” she recalls. The seven lions jumped back a few feet and kept their gaze on Cotterill. Her heart was racing. Although she was completely unarmed, the lions ambled off, leaving the carcass behind. Disturbing their dinner had been unintentional, “but it was a rather graphic example of how hardwired a fear of humans is, for most lions,” says Cotterill. Her more recent research into human–lion conflict investigates how fear of death at the hands of humans affects the behavior and space use of top carnivores. Now, she is applying that knowledge to inform decisionmaking in lion habitat conservation, aiming for what she and her colleagues have called a “Landscape of Coexistence” for large carnivores that are feared by their prey—but that also fear us. With even top carnivores making decisions influenced by the fear of death, scientists are finding fresh evidence that fear is a critical factor in how individuals behave and even how ecosystems function. Fear ecology is now a thriving research area—a fascinating new field with old roots. Fear of wolves, not just their direct killing of prey, appears to have cascading effects on their entire ecosystem. Photograph: C. Darimont, raincoast.org. Predators are not always successful in pursuit of prey. Prey often escapes, providing an opportunity to learn from near-death experiences. The idea that animals would behave and distribute themselves according to a “landscape of fear” was conceptualized as a three-dimensional spatial representation of fear combining the physical coordinates of an area with the level of predation risk in a 2010 paper by John Laundré (www.cof.orst.edu/leopold/papers/Laundre_etal2010.pdf) at the State University of New York, with colleagues at Oregon State University. It drew on earlier work by him and others, such as Altendorf and colleagues, in 2001. But the roots of fear ecology can be traced much earlier still to predator–prey studies, such as those looking at moose behavior in the presence of wolves. In 1990, Steven Lima and Larry Dill, then at Simon Fraser University, in Burnaby, British Columbia, published a review of the state of knowledge of behavioral decisions made under the risk of predation. At the time, the field was about 10 years old, says Lima, and “it was an opportune time to bring it all together.” He published another review of the growing research area in BioScience in 1998 (doi:10.2307/1313225). In the 1990s, Lima was one of many behavioral scientists recognizing that “getting killed was a hell of a lot worse than losing a meal” and that the nonlethal effects of predation could be more important than was previously realized. Fear ecology as an area of research emerged, in part, from behavioral ecology studies of optimal foraging—how animals make decisions about what, where, and when to eat. Lima, now at Indiana State University, and others thought that incorporating predator–prey dynamics could advance foraging ecology further. One engine that stimulated interest in the ecological implications of fear was the Kluane Boreal Forest Ecosystem Project, a long-term study of snowshoe hares in Canada's southwest Yukon. Co-led by Charles Krebs, an ecologist now retired from the University of British Columbia (UBC), Canadian ecologists divided the forested habitat into square-kilometer blocks and compared unaltered control sites with those that had experimental additions of food and the removal of predator access via fences. What they documented (http://faculty.weber.edu/jcavitt/Krebs.pdf) was that food supplementation tripled the number of snowshoe hares produced on the nonsupplemented sites. And in blocks where predators such as lynx were excluded, hare numbers were double those in squares where predators were not excluded. What the researchers expected, if the processes were simply additive, was that by combining food supplementation and predator exclusion, there would be five or six times as many hares. Instead, under these safer, food-rich conditions, they found 11 times as many. The results pointed to food and predators interacting as synergistic effects, with “some other thing—behavioral, physiological, or psychological—that's mediating their ability to take advantage of the resource,” says Michael Clinchy, adjunct professor at the University of Victoria. In short, “scared prey eat less,” explains Liana Zanette, who studies fear at Western University. “Behaviorally, everybody knows that animals drop what they do whenever there's a predator around and attend to the predator,” she explains. “But that's at the expense of other things, like eating.” Liana Zanette and her team studied what happened to the behavior and diet choice of coastal raccoons in an experiment in which the sounds of barking dogs brought fear of predators back into their community. Photograph: Michael Clinchy. Population ecologists have traditionally thought about biological communities as having a “top-down” or “bottom-up” structure. Top-down communities are structured from the top of the food chain. The classic example is the sea otter. As top predator, it keeps sea urchins in check, allowing all of the diversity of life in a kelp forest to flourish. Bottom-up communities are structured by the availability of plant food—such as grass for grazing herbivores on the African savanna. What Zanette studies “integrates those two ideas,” she says. In the Gulf Islands of British Columbia, in the early 2000s, Zanette and her colleagues, including the late James Smith at UBC, studied the dual effects of food and predation on the breeding success of song sparrows. In the experiment, song sparrows in the low-predator environment did 50 percent better. When the researchers added food to the high-predator environment, birds did 50 percent better. So if the factors were additive, they expected that when they added food to the low-predator environment, the birds would do 100 percent better. Instead, the combined effects of added food and lower predation meant birds had 200 percent better breeding success, with synergistic effects, just as with the snowshoe hares. That finding sparked Zanette's interest in quantifying the effect of predator fear alone. To do so, Zanette and her team experimentally removed actual predation. To protect song sparrow nests, they used electric fences and netting so that predation was reduced to zero. Then, they manipulated perceived predation by using playbacks of recorded predator sounds, hanging loudspeakers from trees. To one cohort of sparrows, they broadcast a suite of 12 different predator calls, including owls’ and raccoons’, to see how the sparrows would respond. To another group of sparrows, they played nonpredator calls. Nonpredator calls had frequency characteristics similar to those of the predator calls—matching raven caw with goose honk, for example. In this experiment, published in Science in 2011, Zanette and collaborators discovered that sparrows protected from actual predation but scared by predator calls produced 40 percent fewer offspring over the season. Cameras were used to confirm that no actual predation occurred. “So we know there is no direct predation. This is just terror,” says Clinchy. Mothers who heard the predator calls were “really skittish,” says Zanette. They also laid fewer eggs, incubated less, had lower hatching success, and fed their babies less often, so more of their young starved as compared with the sparrows played the nonpredator calls. But the effects went further, permanently disadvantaging the surviving young. The surviving sons of the predator-sound-scared parents also had a more limited song repertoire when they grew up to be adult males themselves. What is sexy to female song sparrows is the diversity of songs that a male can sing. This affects a male song sparrow's lifetime reproductive success. What Zanette's team found was an intergenerational effect of fear: Scared song sparrow parents may pass on their lower likelihood of reproductive success to subsequent generations through their song-reduced sons. Song sparrow nestlings in their nest. Liana Zanette and her colleagues removed actual predation and studied song sparrow response when only the sounds of predators were heard. Photograph: M. C. Allen. Researchers Aija White and Marek Allen erect a temporary electric fence to protect song sparrow nests from predators. Research has shown that song sparrows protected from real predators but scared by their sounds have 40 percent fewer offspring than their less fearful counterparts. Photograph: Liana Y. Zanette. The transgenerational effects of fear have also been studied in stickleback fish, with work by Alison Bell at the University of Illinois, Urbana-Champaign. In the natural habitats where these small fish live, “everybody loves to eat sticklebacks,” says Bell. Predation is their main source of mortality. Bell has long been intrigued by behavioral variation among individual sticklebacks in the presence of predators. In January 2016, Bell shared her work in a session on the genetics and neurobiology of fear at the Gordon Research Conference held in Ventura, California, on predator–prey interactions, part of a conference series created by Zanette, Clinchy, and Rhode Island University's Evan Preisser. Bell and Katie McGhee, a postdoc in the lab who is now at Sewanee University, investigated how the nonlethal effects of predators on stickleback parents transfer to their offspring. It is work inspired by research on zebra finches in the late 1990s and early 2000s that revealed that mother birds can influence the quantities of steroids incorporated into their eggs, shaping the development of their young. Bell knew from previous research that adult fish mount a cortisol response to predation, producing stress hormones when they are around predators. Bell wanted to find out whether this affected the next generation, so her lab conducted an experiment in which gravid females were exposed to unpredictable cues of predation. “We would come in with a model predator and chase them around the tank,” says Bell. They repeated these scare tactics daily with ecologically relevant predators, such as model pike or model sculpin, until the female was ready to spawn. Then, they compared the eggs and offspring of these predator-chased females with those from an unchased control group. They found a variety of effects. Fear treatments affected offspring metabolism, learning, schooling behavior, survival in the presence of a predator, and gene expression. There were “tons and tons of consequences,” says Bell. Cortisol seemed like the obvious mechanism, so Ryan Paitz, another postdoc in Bell's lab, tested its effects. Stickleback embryos did take up cortisol from the environment, as the team discovered via radioactive tracing studies. But within three days, “embryos seemed to be able to kick the cortisol back out of the egg” without metabolizing it, Bell says. So in sticklebacks, at least, the mechanism for the delivery of the fearful “message” about predation risk remains an enigma. Her lab is investigating whether these danger messages might be communicated via microRNA. A wealth of mammalian research also suggests that maternal stress, such as fear of predators, has negative effects on offspring cognition. Bell and McGhee have found evidence for this, too. In their experiments, individual offspring of predator-exposed sticklebacks took longer to learn color-discrimination tasks. But when they looked at learning in groups of six, they found something intriguing. The “offspring of predator-exposed moms really quickly learned to follow the leader,” says Bell. That meant that even though the first fish in the group took a long time to figure out the learning task, the “learning-cloud” environment meant that each subsequent fish in the group learned more quickly, with the net effect being that the experimental group, as a whole, was no slower than the control group. Stickleback fear can be transmitted across generations, via mechanisms being investigated by Alison Bell and her colleagues. Shown here is a gravid female stickleback. Photograph: Katie E. McGhee. “If you read the biomedical literature about maternal stress,” says Bell, “they'll tell you it's horrible,” referring to the many documented detrimental effects on offspring, including cognitive deficits. But in the behavioral ecology world, theory and data suggest that animals can adaptively prepare their offspring for living in a high-risk environment. Bell's research has revealed both adaptive and harmful nonlethal effects of predators, suggesting that the answer to whether fear is always a bad thing is “it depends.” One group in which the adaptive transgenerational effects of fear have been well studied is amphibians. Some salamanders and frogs, for example, appear to be able to customize their knowledge of predators to their environment, beginning in an embryonic state. This is one of the research areas of Alicia Mathis at Missouri State University. In the ringed salamanders (Ambystoma annulatum) she has studied, adults are terrestrial and find temporary ponds in which to breed and lay eggs. Eggs hatch into aquatic free-swimming larvae and then metamorphose into terrestrial juveniles before growing into adults. Salamanders breed in temporary ponds that dry up every year; these ponds do not contain fish. Amphibians do well in these fish-free ponds, but there are still a whole range of predators, including aquatic insects, snakes, wading birds, and other cannibalistic salamanders. Mortality in the ponds is very high, with survival rates often as low as 10 percent or less. Because many of the predators can eat the salamanders only when they are very small, salamanders are under pressure to grow quickly and “get out there and eat, eat, eat, eat,” says Mathis. Because the water in which these young salamanders swim contains chemical clues about their environment, potentially including what other species are in the pond, Mathis was curious to find out if young can learn from these cues to guide their behavior. She and collaborators conducted an experiment to examine the response of young from eggs raised in a risky versus a safe environment. “What we wondered was whether they would be able to take advantage of all of this information they are bathing in and adjust their behavior accordingly,” she says. Indeed, they did find these discrimination abilities, which appear to be so fine tuned that they allow salamanders to distinguish between fellow salamanders that have been cannibalistic—and are therefore dangerous—and noncannibalistic salamanders that are not a threat, says Mathis. Salamanders raised in riskier environments were less active and sought out shelter more frequently. Mathis's team also found that wood frog tadpoles learned to respond to chemical cues signaling the danger of unfamiliar predators. Both salamanders and frogs learn from the experiences they have while still in the egg or larval stage, she explains. It is a discovery that Mathis is now putting to use to aid conservation in the head starting—the term for captive rearing followed by release—of an endangered salamander species, the hellbender. By teaching the naive larvae of this species about the kinds of things to fear by using predator-flavored water for rearing rather than water with no social cues, she may be able to increase their chances of survival when captive-raised individuals are released into the wild. Exposing the hellbender (Cryptobranchus alleganiensis), a large endangered salamander, to predator-flavored water may give captive-reared larvae a better chance of survival in the wild. Photograph: Adam Crane. Raccoons in British Columbia's Gulf Islands wreak havoc on intertidal communities when there are no longer predators to fear. Photograph: Michael Clinchy. Recently, Clinchy and Zanette found that the effects of fear go far beyond single species. In the Gulf Islands, they examined whether fear can cause a trophic cascade—the ecological equivalent of a domino effect across a whole community. Their study location was ideal because on the west side of Vancouver raccoons are predators, habitat with predators such as and wolves. and to eat are a prey says Zanette. But on the side in the Gulf Islands, all three of these predators have been for a and raccoons have up as ecological The only these raccoons fear now is the The has used to examine the fear response of of and As a Gulf Island raccoons have their these raccoons have like to eat explains Zanette, but they also like to from the intertidal see them where there are no and no to she As a Gulf Island raccoons have been and a of to and Zanette and Clinchy to see what would to raccoons if an of fear were With colleagues, they broadcast from and the sounds of barking from What they published in in 2016, is that on not on even a less time on and more time being suggests that the fear of predators to a can to an says Zanette. That fear can have cascading effects through communities has also sparked the nonlethal of the of to At the time of to the in and numbers were an of food that the to grow As numbers numbers their numbers were by a and There is now evidence that in have their to in where are less This appears to have such as and that were previously to with effects such as an increase in But it is not just ecosystems and endangered species that may from better the ecology of fear. There is a growing by at such as the Gordon that ecological fear studies might of the that scientists are too. At the University of explains that the is one of the most used in research and research to in such as stress In the research are to a with a such as an electric quickly learn to fear the because of what they have learned to But about years an idea while up from at and the the had He was intrigued to find out what happened in the when lab animals were exposed to more ecologically So him a that used to examine the fear response of to the of its by a food would the to and its In for the of their nest. to the from the food learned that appear to a of By looking at the has found that the for many of behavior, evidence suggests fear that the and of the among others, are the and may fear without the That is the idea and in a recent review in in and it is important because the has long been thought to be the area affected by and to fear. has only interacting with ecologists who study fear. He is that between these may both areas of McGhee Bell and offspring ability to a learned in Lima decisions made under the risk of A review and Canadian of Mathis by embryos and the of predation of the What can studies tell about the fear in Clinchy Zanette Fear of large carnivores a trophic Zanette White Allen Clinchy M. predation risk the number of offspring Science three have Lima and pointed out in knowledge about the nonlethal effects of predation. They a of research on effects on the of predation and how animals much has been fear of predation, of predation has now been Now, an of fear as a is on how fear affects species, and making such fearful knowledge a conservation, and even only just beginning to be",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/biosci/biw082",
+"source": {
+"display_name": "BioScience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2520388002",
+"title": "Wolves, elk, and willows: alternate states and transition thresholds on Yellowstone's northern range",
+"publication_year": 2007,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.25675/3.023304",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kristin N. Marshall"
+}
+},
+{
+"author": {
+"display_name": "Cooper, David"
+}
+},
+{
+"author": {
+"display_name": "Hobbs, N. Thompson"
+}
+},
+{
+"author": {
+"display_name": "Hoeting, Jennifer"
+}
+},
+{
+"author": {
+"display_name": "Theobald, David"
+}
+}
+],
+"abstract": "The detection and prediction of alternate states of ecosystem configuration is of increasing importance in our changing world. Ecosystems may be perturbed by shifts in climate, or by human activity. Many perturbations to ecosystems can be reversed by reducing the initiating stressor. Sometimes shifts in ecosystem states are irreversible, and alternate configurations persist long after the initiating stressor is reduced. The reintroduction of wolves to Yellowstone National Park 17 years ago provided a rare opportunity to study whether the effects of predation could restore an ecosystem degraded by herbivory. Wolves were absent from the Yellowstone ecosystem for approximately 70 years. When wolves were absent, elk numbers increased and heavy herbivory degraded vegetation communities, particularly in riparian areas. Herbivory induced an alternate state in riparian vegetation, where willows, once dominant, were rare on the landscape and short in stature. My dissertation research describes how the top-down effects of predation and herbivory interact with the bottom-up effects of resource availability in northern range riparian areas. My research addressed three questions: 1) How do water table depth and browsing intensity constrain willow height and annual production? 2) What is the role of landscape heterogeneity in determining spatial variation in the configuration of alternate states? 3) How have climate patterns interacted with trophic effects of ungulates and wolves over the last 40 years to shape willow canopy cover, growth, and establishment? My work provides broad understanding of limitations to willow growth on the northern range, and revealed that wolf reintroduction has not restored riparian areas. A decade-long experiment showed that the effects of removing herbivory on willow height and production depend on water table depth. My second study showed that topography and temporal variation in water table depth influence willow height and growth more strongly than does herbivory. My third study found that bottom-up effects of growing season length and precipitation drive patterns in willow height over four decades. Far less support existed for the effects of elk and wolves on willows through time. All of these studies led to the conclusion that bottom-up effects of resource limitation influence northern range willows more strongly than top-down effects of top predators or herbivores. Results from my research show that wolf reintroduction has not uniformly restored riparian areas along small streams on the northern range. Instead, water table depth, topography, and climate drivers influence willows more strongly than herbivory or wolves.",
+"primary_location": {
+"landing_page_url": "http://hdl.handle.net/10217/67564",
+"source": {
+"display_name": "Digital Collections of Colorado (Colorado State University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4378193219",
+"title": "The Wolves of Yellowstone: Saviours of the Songbird or Pieces of the Puzzle?",
+"publication_year": 2023,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1017/9781805430551.025",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rene L. Beyers"
+}
+},
+{
+"author": {
+"display_name": "T. J. Clark"
+}
+},
+{
+"author": {
+"display_name": "Peter Kimball Brewitt"
+}
+},
+{
+"author": {
+"display_name": "Owen T. Nevin"
+}
+},
+{
+"author": {
+"display_name": "Ian Convery"
+}
+}
+],
+"abstract": "INTRODUCTION The contemporary story of the wolves of Yellowstone National Park (YNP) has become part of the fabric of the American west. The short film, How Wolves Change Rivers , which combines footage of Yellowstone with narration by journalist George Monbiot (Sustainable Human, 2014) has been viewed over 43 million times (including adoption by school curricula globally), and has contributed to popularising the concept that reintroducing wolves has caused ‘trophic cascades’ in YNP. This is an irresistible story, one which appeals to conservationists on many levels. Wolves are charismatic carnivores, and the film's narrative provides a simple explanation of trophic cascades and their potential. Monbiot's narration speaks of ‘bare valley sides’ becoming ‘forests of aspen and willow and cottonwood’, with wolves causing a ‘radical change’ in ungulate behaviour. This is known as the ‘ecology of fear’ effect, where the presence of a predator causes a behavioural change in another species. In Yellowstone the introduction of wolves leads ungulates to avoid areas where they are most vulnerable to predation. The decrease in valley herbivory has resulted not only in an increase in species diversity as available habitat increased, but also the increased vegetation cover led to a reduction in soil erosion. It is argued that the ‘instrumentally valuable’ wolves have also transformed the physical geography of YNP – or so the story goes. However, there is still considerable scientific debate regarding the ecological impact of the wolf reintroduction to YNP and the mechanisms by which impacts are mediated, as will be discussed later in the chapter. Emma Marris (2014, 2017), amongst others, has questioned the evidence that the re-introduction of wolves triggered the purported trophic cascades in Yellowstone. In a 2014 Nature paper she cites the work of Marshall et al (2013), who suggest that it is beavers, rather than wolves, that play a key role in helping willows thrive, adding that the removal of wolves in the 1920s allowed elk to eat so much willow that there was none left for the beavers, causing their decline. Marris's point is that the absence of a scientific consensus is not reflected in the popular press, with a simplistic version of the scientific story being reported far more often than the more complex, but more accurate, reality (Marris 2017).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/j.ctv37kck9r.29",
+"source": {
+"display_name": "Boydell and Brewer eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2950434377",
+"title": "The Spatial Ecology of Predator-Prey Interactions: A Case Study of Yellowstone Elk, Wolves, and Cougars",
+"publication_year": 2019,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.26076/q14r-cd11",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michel T. Kohl"
+}
+}
+],
+"abstract": "The loss of large apex predators, and their subsequent reintroduction, has been identified as a substantial driver on the structure and function of ecological communities through behavioral mediated trophic cascades (BMTCs). The reintroduction of wolves (Canis lupus) to Yellowstone National Park (YNP) has served as foundational case study of BMTCs. In our system, it has been suggested that wolves have established a ‘landscape of fear’ in which the primary prey, elk (Cervus elaphus), now avoid risky places, which ultimately led to the recovery of the vegetation community. Although this case is frequently cited as a well-understood example of a landscape of fear, researchers never quantified whether elk avoided risky places, a critical component of the BMTC hypothesis. Thus, I employed numerous quantitative approaches to evaluate the role of wolves and cougars on elk habitat selection in northern Yellowstone. The results from this work suggest that the daily activity schedule of wolves provide a temporally predictable period of risk that allows elk to use risky places during safe times. As such, diel predator activity flattened (i.e., made less risky) the landscape of fear for 16 hours per day, 7 days a week, which permitted elk to forage on deciduous woody plants despite the presence of wolves. Thus, suggests that any trophic cascade in northern Yellowstone is likely driven by the consumptive effects of wolves on elk. In addition, my results suggest that daily activity patterns are an important component of predation risk, and as such, provide a predictable avenue for elk to avoid predators despite residing in an environment spatially saturated with wolves and cougars. Thus, the ability of elk to avoid predators through fine-scale spatial decisions provides support for my findings that the current spatial distribution of prey is largely driven by the consumptive effects of predators on the prey population, rather than a landscape of fear. In combination, these results suggest that the landscape of fear, and more generally, fear effects, may be of less relevance to conservation and management than direct killing within free-living, large landscapes.",
+"primary_location": {
+"landing_page_url": "https://digitalcommons.usu.edu/etd/7441",
+"source": {
+"display_name": "Digital Commons - USU (Utah State University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7221551542",
+"title": "Wolf Reintroduction, Trophic Cascade Dynamics, and Riparian Vegetation Recovery in Yellowstone National Park: A 28-Year Post-Reintroduction Longitudinal Assessment",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.67698/pjpcr.2026.0190",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marcus T. Bowman"
+}
+},
+{
+"author": {
+"display_name": "Elsa K. Lindgren"
+}
+},
+{
+"author": {
+"display_name": "Priya N. Mehta"
+}
+}
+],
+"abstract": "This study investigates 28-year quantitative assessment of wolf reintroduction-driven trophic cascade effects on elk browsing behavior, riparian willow and aspen recovery, songbird diversity, and stream channel morphology in Yellowstone National Park within the context of wildlife ecology and trophic cascade research, an area of growing scientific importance given its implications for large predator reintroduction policy, rewilding program design, and long-term trophic cascade monitoring methodology for national park management. Using elk census data, wolf GPS telemetry, riparian willow/aspen height-density transects, songbird point count surveys, and stream channel cross-section measurements at 48 fixed sites on 10-year comparison intervals, we examine wolves suppressing elk density and inducing elk behavioral landscape of fear, reducing browsing pressure in riparian corridors and triggering willow/aspen height recovery, which in turn supports songbird nesting habitat and stabilizes stream banks reducing channel erosion and widening in 48 fixed monitoring transects across Yellowstone Northern Range with annual measurements 1995-2023; 28 summers of songbird point counts (n=240 stations); stream channel resurveyed 1995, 2005, 2015, 2023 drawn from Yellowstone National Park Northern Range (Lamar Valley, Blacktail Plateau, Gardiner Basin) — the primary wolf-elk interaction zone with continuous monitoring since 1995 reintroduction. Results indicate that riparian willow mean height increased 284% from 1995 to 2023 (0.48m to 1.84m), aspen recruitment increased 18-fold, riparian songbird species richness increased from 8.4 to 14.2 species, and stream channel width narrowed 24% at high-wolf-use sites versus 2% at low-use control sites (p < 0.001), with 284% willow height increase; 18x aspen recruitment; songbird richness +5.8 species; 24% stream narrowing as the primary quantitative benchmark. Concordance between primary and confirmatory measurement approaches exceeded 93%, validating the analytical framework. These findings contribute empirically to wildlife ecology and trophic cascade research and carry actionable implications for the design of programs and policies targeting large predator reintroduction policy, rewilding program design, and long-term trophic cascade monitoring methodology for national park management.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.67698/pjpcr.2026.0190",
+"source": {
+"display_name": "Princeton Journal of Pre-Collegiate Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W4417218903",
+"title": "Bridging Land and Sky: STELLA as a Tool of Plant Stress Analysis and Increasing Spatial Resolution of Satellite Spectroscopy Measurements",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1130/abs/2025am-7963",
+"type": "conference-abstract",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sparrow Hawke"
+}
+},
+{
+"author": {
+"display_name": "Barbra Sobhani"
+}
+},
+{
+"author": {
+"display_name": "Kayla Gill"
+}
+},
+{
+"author": {
+"display_name": "Christian Koch"
+}
+},
+{
+"author": {
+"display_name": "Maura Thomas"
+}
+}
+],
+"abstract": "Landsat provides invaluable data in the analysis of climate impacts on various ecosystems, but local measurement of plant health, via ground-based spectroscopy, can further aid plant conservation efforts. NASA’s STELLA (Science and Technology Education for Land/Life Assessment) device monitors plant health through measuring relative reflectance levels across twelve bands in the Visible and Near-Infrared spectrum. The Climate Adaptation and Resilience Monitoring Alliance (CARMA) utilizes STELLA to demonstrate how extreme ecosystem shifts, such as drought and over-grazing, affect at-risk environments. Prior to developing a research portfolio of applications for use, CARMA practiced data collection and analysis to become familiar with the capabilities and sensitivity of STELLA, and selected field locations to begin local and longitudinal measurements. Three distinct areas of research will be pursued as applications for STELLA use. (1) CARMA is studying the effects of drought in arid climate zones. With STELLA, CARMA is monitoring the native plant gardens within The Denver Audubon Kingery Nature Center (a primary stakeholder for CARMA). Continuous monitoring efforts are essential at this facility to conserve bird habitats and maintain natural migratory patterns. (2) CARMA is observing the benefits of overgrazing management in agricultural and wildlife settings. With STELLA, CARMA is documenting the ecological health of Rafter W. Ranch (a primary stakeholder for CARMA), following conservational ranching techniques, such as the management of cattle grazing patterns. As it pertains to wildlife settings, in Rocky Moutain National Park, the overgrazing from an abundant elk population continues to take significant tolls on the health of local riparian vegetation. Within Yellowstone National Park, a similar ecosystem imbalance was managed through the reintroduction of grey wolves, which created a trophic cascade and enabled the recovery of riparian vegetation. Through comparative analysis between aspen trees in both parks, CARMA can detail the impacts of overgrazing management through the reintroduction of key species on vegetational health. (3) CARMA will study how adaptations facilitate plant resilience. STELLA can monitor how specific adaptations enable plants to persist through extreme environmental stressors. Within Yellowstone’s geothermic wetlands, the grass, Dichanthelium lanuginosum can live with intense heat exposure due to the symbiotic relationship between it and the fungi, Curvularia. CARMA will compare the drought tolerance of D. lanuginosum with similar wetland plants to document the benefits of D. lanuginosum ’s adaptation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1130/abs/2025am-7963",
+"source": {
+"display_name": "Abstracts with programs - Geological Society of America"
+}
+}
+},
+{
+"id": "https://openalex.org/W3016460746",
+"title": "UNRAVELING THE GEOMORPHIC HISTORY OF BLACKTAIL DEER CREEK",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1130/abs/2020rm-346817",
+"type": "conference-abstract",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Trent Foky"
+}
+},
+{
+"author": {
+"display_name": "Alice Hinzmann"
+}
+},
+{
+"author": {
+"display_name": "Chantal Iosso"
+}
+},
+{
+"author": {
+"display_name": "Eliza Van Wetter"
+}
+},
+{
+"author": {
+"display_name": "Lyman P. Persico"
+}
+}
+],
+"abstract": "Wolves were eradicated from the Yellowstone ecosystem in the early 20th century and were subsequently reintroduced in 1995. There are a variety of ecological effects stemming from the loss and reintroduction of wolves that have been observed in Yellowstone. Ecologists state that the loss of wolves triggered an increase in elk populations and thus an increase in the amount of herbivory on willows along streams. Fewer willows means fewer roots anchoring a stream’s sediments in place, and thereby allowing incision to occur. Along streams in northern Yellowstone, these ecological effects potentially have altered stream dynamics by causing incision during the latter half of the 20th century. Our research objectives were to determine the Holocene fluvial history of both the east and west forks of Blacktail Deer Creek to provide context for stream behavior in the 20thcentury. We focused on surficial geologic mapping of valley floor landforms in the drainage basin. We identified kame terraces, active channels, paleo channels, alluvial fans, and floodplains. We identified and mapped these features via field mapping, RTK GPS surveyed cross sections, orthographic imagery, and a LiDAR-derived high-resolution DEM. Vegetation mapping was used to differentiate kame surfaces from fluvial deposits. Both streams are superimposed on meltwater channels associated with the retreat of the northern Yellowstone outlet glacier. The highest terrace (1.0-1.5m above the modern channel) is preserved along the margins of both valley floors. Terrace ages were constrained with a series of volcanic ash and radiocarbon dates. An ash layer, 1m below the surface of the highest terrace, is attributed to a Glacier Peak eruption ca. 11.2 ka. A radiocarbon date higher in the stratigraphy produced a date of 3.3ka. Thereby, the uppermost terrace was aggraded between 11-3.3ka. Another fan/terrace deposit on the west fork aggraded between 8.0-5.8 ka. Fluvial deposits inset within the high terrace date to the late Holocene, 1.0-1.4 ka. Thus, incision of the highest terrace and subsequent deposition of the inset material occurred between 1.4-3.3ka. Therefore, the channel incision in the study area predated the removal of wolves by a significant amount of time.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1130/abs/2020rm-346817",
+"source": {
+"display_name": "Abstracts with programs - Geological Society of America"
+}
+}
+},
+{
+"id": "https://openalex.org/W2123874676",
+"title": "Another Perspective On Yellowstone's Northern Range",
+"publication_year": 2008,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1641/b580214",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Monica G. Turner"
+}
+}
+],
+"abstract": "Yellowstone National Park (YNP) and its complement of native wildlife populations and diverse habitats have long fascinated both scientists and the public. Park management goals and methods have changed since this first national park was established in 1872, and ecological understanding has also evolved. Notable among many park issues that have elicited controversy is the state of Yellowstone's elk population and the elks' critical winter habitat, the northern range. “Natural regulation policy” lies at the heart of many of the concerns about YNP, and is the focus of Yellowstone's Destabilized Ecosystem, by Frederic H. Wagner. Wagner makes the key point that adaptive management requires a solid monitoring program and explicit criteria by which management can be evaluated. Wagner, professor emeritus in the Department of Forest, Range, and Wildlife Sciences at Utah State University, offers analysis, synthesis, and a personal perspective on elk effects and the science and policy conflicts surrounding Yellowstone's northern range. Wagner has also created a broader outlet for research conducted by his former student, Charles Kay, whose dissertation (Kay 1990) is one of Wagner's key sources. Wagner argues, in part on the basis of Kay's work, that ungulates were relatively scarce before the park's establishment, and this premise underpins the entire book. Also underpinning the book is Wagner's contention that science and policy have not been separated on the northern range, and that a “pernicious effect [of this lack of separation] is that policy implications color the objectivity of scientific inference.” Considered broadly, the saga of the northern range elk is a fascinating example of the scientific process and how different authors evaluate evidence and reach different interpretations. The book is organized into four major sections. Part 1 focuses on the history of the northern range dispute and provides a useful entrée for readers new to the subject. Wagner contends that the natural-regulation policy was adopted for political rather than scientific reasons. In this section, as in other places in the book, potential explanations for observed phenomena are correct but sometimes incomplete. For example, the movement of many elk (approximately 40 percent of the herd) out of the park in search of food during the winter of 1988–1989 is described as an exodus that established a tradition. Wagner mentions the extreme drought of 1988 as a catalyst for this change in movement, along with the return of a more severe winter, suggesting that forage depletion could be an important stimulus. However, the role of the 1988 fires, which burned about 34 percent of the northern range and 22 percent of the grasslands, in reducing the forage available at the outset of the 1988–1989 winter is not mentioned. Furthermore, the deep or dense snow associated with severe winters often makes the forage present on the range inaccessible to elk—thus, elk may move because they cannot get to the forage, rather than because they have depleted it. Finally, the Dome Mountain Wildlife Management area, to which many elk now migrate in winter, is managed to enhance winter forage for wildlife and may well have reinforced the initial migration. Thus, factors beyond those mentioned in the book may have played key roles. The long-term population dynamics of the northern Yellowstone elk are the subject of part 2. Wagner presents an excellent summary of how the population has changed during the period for which census records exist (1923–2003). For the prehistory period before YNP was established, Wagner relies on Kay's dissertation research. Kay (1990) inferred low elk population densities in pre-Columbian time and suggested that aboriginal hunting was an important control on elk populations. This notion certainly warrants consideration, but the prehistory size of the elk population has not been resolved in the scientific community, and even Wagner acknowledges the uncertainty of reconstructing the past. It is unfortunate that he considers differing views as “one-sided, negative arguments seeking to falsify Kay's hypothesis.” Nonetheless, Wagner's estimate of the elk population from 1850 to the present is nicely illustrated in figure 5.1, which merges the prehistory population inferences with the census record. Wagner raises the important question of whether the elk population is now entering a new phase, given the exodus of elk during winters and the 1995 reintroduction of wolves, and underscores the critical need for well-designed monitoring to evaluate the ecological consequences of these patterns. The effects of elk on ecosystem structure and function are the focus of part 3. The review of elk browsing in the context of aspen decline and the condition of sagebrush steppe is useful, although Wagner stresses his conclusion that “the weight of the evidence now points to low [elk] numbers in prehistory” as he interprets the vegetation record. Genetic analyses that bear on the frequency of establishment of aspen clones in the northern range were not mentioned (e.g., Tuskan et al. 1996). Interesting work by contributor Richard Kiegley on how the architecture of conifers may be altered under browsing pressure is also reviewed. The role of fire for the conifers is mentioned tangentially, but the slow reestablishment of Engelmann spruce stands burned in the 1988 fires may reflect the natural course of succession in this forest type rather than browsing by elk. The discussion of interactions among species that make up the ungulate guild is nicely presented. In keeping with his premise, Wagner asserts that the biomass of animals wintering on the northern range in the 1880s was very likely no more than one-third of the biomass in the 1990s. Further, he suggests that herbivory pressure in the 1990s must have been around six times the pressure in 1872. The discussion of riparian systems reviews the multiple arguments regarding willow decline and includes a nice section on the riparian fauna. A chapter on erosion coauthored by Kiegley includes a careful reanalysis of experimental data that demonstrates increased runoff in the presence of grazing. Regarding bioenergetics, Wagner disputes results from previous published studies that suggest compensatory plant growth in response to grazing. A concise chapter on nitrogen biogeochemistry rounds out this third part of the book, which concludes with a synthesis of Wagner's primary conclusions about the ecology of the northern range. The final part of the book addresses the general role of science in policy. Wagner asserts that YNP research since the 1970s has not provided an accurate and objective assessment of the northern range ecosystem. This part of the book is largely a critique of park science that mixes some worthwhile and valid points with others that are anecdotal and not widely held. Furthermore, the dark description of park oversight of science does not hold for many scientists who have conducted research in YNP and published widely in peer-reviewed journals. As a scientist who has conducted research in Yellowstone for nearly 20 years (with external funding), I can assert from personal experience that the park staff has never attempted to direct our research, to influence the interpretation of our data, or to discount findings that differ from their a priori expectations. Although I do not discount the veracity of others' experiences, readers should be wary about their generality. Examples of how different scientists can reach different conclusions are also found in these final chapters—for instance, Wagner's conclusion that aboriginal hunting was a key influence in Yellowstone during pre-Columbian times, and Boyce's (1998) inference that such effects are “essentially untestable and highly unlikely.” Science must consider multiple interpretations, and scholarly disagreements can ultimately advance understanding. Wagner makes the key point that adaptive management requires a solid monitoring program and explicit criteria by which management can be evaluated. Some disputes regarding the northern range might have been resolved had a long-term, rigorous effort been in place; however, even the best of monitoring programs will be unable to resolve the question of what constitutes “natural.” In summary, Wagner's book includes new and informative analyses; an extensive, albeit not complete, synthesis of relevant literature; and strong personal opinion. His main thesis is nicely encapsulated in a concluding statement: “The subsequent [after 1967] laissez-faire implementation of natural regulation by the park has been contrary to…the goal of restoring and maintaining the natural state of the northern range” (p. 333). Scientists and managers who have followed the northern range controversies will want to read this book. Students interested in science-policy interactions would find it valuable to read Wagner's book along with other publications on the subject (e.g., Boyce 1998, National Research Council 2002) that have differing perspectives. Collectively, these would provide a useful example of the importance of ongoing dialogue within science and between science and policy.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1641/b580214",
+"source": {
+"display_name": "BioScience"
+}
+}
+}
+]
+}

@@ -1,0 +1,2127 @@
+{
+"question": "How did the hukou system affect rural-urban migration and inequality in China?",
+"terms": [
+"hukou",
+"system",
+"rural",
+"urban",
+"migration",
+"inequality",
+"china"
+],
+"fetched": "2026-12-06",
+"best_match": [
+{
+"id": "https://openalex.org/W2156861904",
+"title": "The Hukou System and Rural-Urban Migration in China: Processes and Changes",
+"publication_year": 1999,
+"cited_by_count": 1709,
+"doi": "https://doi.org/10.1017/s0305741000001351",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kam Wing Chan"
+}
+},
+{
+"author": {
+"display_name": "Li Zhang"
+}
+}
+],
+"abstract": "Until recently, few people in mainland China would dispute the significance of the hukou(household registration) system in affecting their lives – indeed, in determining their fates. At the macro level, the centrality of this system has led some to argue that the industrialization strategy and the hukou system were the crucial organic parts of the Maoist model: the strategy could not have been implemented without the system. A number of China scholars in the West, notably Christiansen, Chan, Cheng and Seiden, Solinger, and Mallee, have begun in recent years to study this important subject in relation to population mobility and its social and economic ramifications. Unlike population registration systems in many other countries, the Chinese system was designed not merely to provide population statistics and identify personal status, but also directly to regulate population distribution and serve many other important objectives desired by the state. In fact, the hukou system is one of the major tools of social control employed by the state. Its functions go far beyond simply controlling population mobility.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s0305741000001351",
+"source": {
+"display_name": "The China Quarterly"
+}
+}
+},
+{
+"id": "https://openalex.org/W2021710070",
+"title": "Institution and inequality: the hukou system in China",
+"publication_year": 2004,
+"cited_by_count": 680,
+"doi": "https://doi.org/10.1016/j.jce.2004.11.001",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhiqiang Liu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jce.2004.11.001",
+"source": {
+"display_name": "Journal of Comparative Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4399406961",
+"title": "The Hukou System and Rural-Urban Migration in China: Processes and Changes *",
+"publication_year": 2023,
+"cited_by_count": 81,
+"doi": "https://doi.org/10.4324/9781315194646-16",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kam Wing Chan"
+}
+},
+{
+"author": {
+"display_name": "Li Zhang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.4324/9781315194646-16",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2155871595",
+"title": "Educational Inequality under China's Rural–Urban Divide: The Hukou System and Return to Education",
+"publication_year": 2010,
+"cited_by_count": 163,
+"doi": "https://doi.org/10.1068/a42101",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qiang Fu"
+}
+},
+{
+"author": {
+"display_name": "Qiang Ren"
+}
+}
+],
+"abstract": "We use microsample data from the 2005 (1%) National Population Sample Survey in southeast China and examine the relationship between the effect of hukou status on income and return to education under China's rural–urban divide. For labor-market return we find that: (1) the influence of hukou status is deeply rooted in an indivdual's other key features (occupation, years of schooling, and working location) in the labor market, and (2) hukou status affects labor-market return primarily through its influence on people's return to education. Assisted by spline regression models, we find that the gap of return to education among people with different hukou status increases as years of schooling decrease, and reaches its peak in primary education. The data overwhelmingly suggest that individuals' human capital was largely determined by the place (rural versus urban) where they were born and received their compulsory education, which highlights the role of China's rural–urban divide in shaping people's labor-market return.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1068/a42101",
+"source": {
+"display_name": "Environment and Planning A Economy and Space"
+}
+}
+},
+{
+"id": "https://openalex.org/W1514678062",
+"title": "Social identity and inequality: The impact of China's hukou system",
+"publication_year": 2014,
+"cited_by_count": 565,
+"doi": "https://doi.org/10.1016/j.jpubeco.2014.12.011",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Farzana Afridi"
+}
+},
+{
+"author": {
+"display_name": "Sherry Xin Li"
+}
+},
+{
+"author": {
+"display_name": "Yufei Ren"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jpubeco.2014.12.011",
+"source": {
+"display_name": "Journal of Public Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2048311021",
+"title": "Inequality, the Urban-Rural Gap, and Migration*",
+"publication_year": 2013,
+"cited_by_count": 673,
+"doi": "https://doi.org/10.1093/qje/qjt025",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alwyn Young"
+}
+}
+],
+"abstract": "Using population and product consumption data from the Demographic and Health Surveys, I construct comparable measures of inequality and migration for 65 countries, including some of the poorest countries in the world. I find that the urban-rural gap accounts for 40% of mean country inequality and much of its cross-country variation. One out of every four or five individuals raised in rural areas moves to urban areas as a young adult, where they earn much higher incomes than nonmigrant rural permanent residents. Equally, one out of every four or five individuals raised in urban areas moves to rural areas as a young adult, where they earn much lower incomes than their nonmigrant urban cousins. These flows and relative incomes are suggestive of a world where the population sorts itself geographically on the basis of its human capital and skill. I show that a simple model of this sort explains the urban-rural gap in living standards.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/qje/qjt025",
+"source": {
+"display_name": "The Quarterly Journal of Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W1966091578",
+"title": "Discrimination against Rural-to-Urban Migrants: The Role of the Hukou System in China",
+"publication_year": 2012,
+"cited_by_count": 175,
+"doi": "https://doi.org/10.1371/journal.pone.0046932",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lei Kuang"
+}
+},
+{
+"author": {
+"display_name": "Li Liu"
+}
+}
+],
+"abstract": "China's rural-urban dual society system is instituted by its unique hukou system. This system causes inequalities in social status between permanent urban and rural residents, and discrimination against rural-to-urban migrants is thus prevalent. A series of studies, based on system justification theory, sought to address the impact of the hukou system on the discrimination against rural-to-urban migrants. Study 1 showed that the justification of the hukou system could predict discrimination operationalized using a social distance measure. Study 2 found that priming of the proposed abolishment of the current hukou system led to reduced social distance. Study 3, using a recruiting scenario, further demonstrated that priming of the proposed abolishment of the system led to reduced discrimination in salary decision. Consistent with our predictions, discrimination against rural-to-urban migrants could be triggered by justifying the current hukou system, while priming of the abolishment of the system serves to decrease discrimination. The present research thereby sheds light on China's reform of its hukou system to achieve social justice and equality from a psychological perspective.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0046932",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+},
+{
+"id": "https://openalex.org/W2546537723",
+"title": "China's Hukou Puzzle: Why Don't Rural Migrants Want Urban Hukou?",
+"publication_year": 2016,
+"cited_by_count": 241,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chuanbo Chen"
+}
+},
+{
+"author": {
+"display_name": "C. Cindy Fan"
+}
+}
+],
+"abstract": "Despite the fact that urban hukou is understood to be far superior to rural hukou and that rural migrants have strong intention to stay in cities for many years, responses to hukou reforms that increase opportunities to obtain urban hukou have been less than enthusiastic. This article addresses this puzzle by showing how the respective values of rural hukou and urban hukou have changed in recent decades. The access and benefits that are tied to rural hukou—including farming and housing land, compensation for land requisition, and more relaxed birth control—are considered increasingly valuable. Thus, many migrants are opting to straddle and circulate between the city and countryside rather than giving up their rural hukou. Meanwhile, the competitive advantage of urban hukou has declined as China seeks to expand basic public services to all and as the market’s role in distributing food, housing, and other needs increases. The mismatch between rural migrants’ preference for large cities and hukou reforms’ focus on medium-sized and small cities and towns also undermines the reforms’ effectiveness. From a policy point of view, this article’s findings suggest that China’s urbanization strategy should take multilocality seriously and should focus on rural migrants’ livelihood and well-being in cities, rather than on hukou conversion alone.",
+"primary_location": {
+"landing_page_url": "https://muse.jhu.edu/pub/250/article/634713",
+"source": {
+"display_name": "Project Muse (Johns Hopkins University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4225319024",
+"title": "Hukou System Influencing the Structural, Institutional Inequalities in China: The Multifaceted Disadvantages Rural Hukou Holders Face",
+"publication_year": 2022,
+"cited_by_count": 109,
+"doi": "https://doi.org/10.3390/socsci11050194",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jason Hung"
+}
+}
+],
+"abstract": "In this paper, the author investigates rural Chinese citizens’ encounters of structural and institutional inequalities and social (im)mobility. The author addresses social (im)mobility from a holistic perspective (i.e., in institutional, occupational, social, educational, cultural and political dimensions). In this regard, the author explores if a range of parental disadvantages serve as significant hindrances to the acquisition of social mobilising opportunities among the next generations in rural Chinese contexts. Here a holistic presentation helps understand the nuanced relationship between institutional barriers (i.e., rural hukou status) and alternative obstacles to social mobility; and explore, in part, how parental inheritance of rural hukou status would bar individuals’ from socially mobilising and result in some forms of unsustainability. Previous research on China restrictively measures social (im)mobility from limited perspectives, failing to fully and accurately reflect the extent of social (im)mobility Chinese populations face. This paper is a comprehensive literature review where relevant Chinese literature, exclusively found in the e-library system of the University of Cambridge, is included and thoroughly discussed. Articles that include the keywords of “hukou”, “China”, “social mobility” and (a) “economic”, (b) “social”, (c) “cultural”, (d) “linguistic” or (e) “political” are extensively studied, in a hope to understand the existing scholarship on multifaceted social (im)mobility in Chinese contexts. The author argues that, despite the 2014 hukou reform, further loosening the requirements for rural-to-urban hukou conversion should be prioritised by the Central Government of China in order to ensure the rural-urban divide and structural and institutional inequalities rural hukou holders face can curtain.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/socsci11050194",
+"source": {
+"display_name": "Social Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2053246807",
+"title": "Hukou and non-hukou migrations in China: comparisons and contrasts",
+"publication_year": 1999,
+"cited_by_count": 206,
+"doi": "https://doi.org/10.1002/(sici)1099-1220(199911/12)5:6<425::aid-ijpg158>3.0.co;2-8",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kam Wing Chan"
+}
+},
+{
+"author": {
+"display_name": "Ta Liu"
+}
+},
+{
+"author": {
+"display_name": "Yunyan Yang"
+}
+}
+],
+"abstract": "This paper uses China's 1990 Census 1% microdata and studies interprovincial migration with reference to a core Chinese socioeconomic institution, the household registration (hukou) system. We first compared the socioeconomic characteristics and geographical patterns of long-distance hukou and non-hukou migratory flows, and developed a framework of dual migration circuits. With this framework, we used a statistical model to evaluate migration rates in relation to both origin and destination variables. It was found that these two types of migrants shared some general demographic characteristics, but displayed substantial socioeconomic differences. Hukou migrants tended to originate in urban areas, had an extremely high share of the college-educated and were employed in more skilled jobs, while non-hukou migrants were mostly from rural areas with much lower education attainment. Hukou labour migrants tended to move through government and formal channels, while non-hukou migrants relied on their own, often informal, sources for jobs. We used a set of place-to-place migration models to assess the differential effect of the same variables on different types of migration. While hukou and non-hukou migration (including rural labour migration) were, as expected, deterred by distance and moved mostly to more economically developed coastal provinces, the migration mechanisms and degree of the impact were not the same. Non-hukou migration rates were tied positively to the migration stock, a process consistent with a networked migration hypothesis, while hukou migration rates were not. Rural labour migrants moved away from provinces of high population pressure to those with more favourable ratios of land per labourer, in line with neoclassical predictions. Hukou migration moved in the opposite direction, reflecting a different set of factors at work. Our analysis indicates that the hukou system remained a relatively powerful institution in structuring migration in the 1980s. The study also illustrates the usefulness and limitations of applying existing migration models in a different sociopolitical context. Copyright © 1999 John Wiley & Sons, Ltd.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/(sici)1099-1220(199911/12)5:6<425::aid-ijpg158>3.0.co;2-8",
+"source": {
+"display_name": "International Journal of Population Geography"
+}
+}
+},
+{
+"id": "https://openalex.org/W1979597490",
+"title": "Is China Abolishing the Hukou System?",
+"publication_year": 2008,
+"cited_by_count": 1285,
+"doi": "https://doi.org/10.1017/s0305741008000787",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kam Wing Chan"
+}
+},
+{
+"author": {
+"display_name": "Will Buckingham"
+}
+}
+],
+"abstract": "In recent years, China has instituted a variety of reforms to its hukou system, an institution with the power to restrict population mobility and access to state-sponsored benefits for the majority of China's rural population. A wave of newspaper stories published in late 2005 understood the latest round of reform initiatives to suggest that the hukou is set to be abolished, and that rural residents will soon be “granted urban rights.” This article clarifies the basic operations of the hukou system in light of recent reforms to examine the validity of these claims. We point out that confusion over the functional operations of the hukou system and the nuances of the hukou lexicon have contributed to the overstated interpretation of the initiative. The cumulative effect of these reforms is not abolition of the hukou, but devolution of responsibility for hukou policies to local governments, which in many cases actually makes permanent migration of peasants to cities harder than before. At the broader level, the hukou system, as a major divide between the rural and urban population, remains potent and intact.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s0305741008000787",
+"source": {
+"display_name": "The China Quarterly"
+}
+}
+},
+{
+"id": "https://openalex.org/W2889208511",
+"title": "Urbanization with Chinese Characteristics: The Hukou System and Migration",
+"publication_year": 2018,
+"cited_by_count": 115,
+"doi": "https://doi.org/10.4324/9781315159003",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kam Wing Chan"
+}
+},
+{
+"author": {
+"display_name": "Fang Cai"
+}
+},
+{
+"author": {
+"display_name": "Guanghua Wan"
+}
+},
+{
+"author": {
+"display_name": "Man Wang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781315159003",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2171836179",
+"title": "Hukou System Reform and Unification of Rural–urban Social Welfare",
+"publication_year": 2011,
+"cited_by_count": 182,
+"doi": "https://doi.org/10.1111/j.1749-124x.2011.01241.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fang Cai"
+}
+}
+],
+"abstract": "Using a political economy analytical framework, the present paper examines the hukou system reform in China. The potential unification of the social welfare system of rural and urban areas is discussed. The paper reviews the progress of hukou system reform since 2004. It is suggested that since China met its Lewis turning point in about 2004, and a labor shortage became a limiting factor in production, there has been stronger demand for hukou system reform. In the meantime, various levels of government have a point where incentives are compatibile for carrying out reforms. The paper also explores some limitations of the currently implemented reform in certain regions and puts forward relevant policy suggestions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1749-124x.2011.01241.x",
+"source": {
+"display_name": "China & World Economy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2076630689",
+"title": "THE URBAN–RURAL INCOME GAP AND INEQUALITY IN CHINA",
+"publication_year": 2007,
+"cited_by_count": 799,
+"doi": "https://doi.org/10.1111/j.1475-4991.2007.00219.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Terry Sicular"
+}
+},
+{
+"author": {
+"display_name": "Ximing Yue"
+}
+},
+{
+"author": {
+"display_name": "Bjorn Anders Gustafsson"
+}
+},
+{
+"author": {
+"display_name": "Shi Li"
+}
+}
+],
+"abstract": "Using new household survey data for 1995 and 2002, we investigate the size of China's urban–rural income gap, the gap's contribution to overall inequality in China, and the factors underlying the gap. Our analysis improves on past estimates by using a fuller measure of income, adjusting for spatial price differences and including migrants. Our methods include inequality decomposition by population subgroup and the Oaxaca–Blinder decomposition. Several key findings emerge. First, the adjustments substantially reduce China's urban–rural income gap and its contribution to inequality. Nevertheless, the gap remains large and has increased somewhat over time. Second, after controlling for household characteristics, location of residence remains the most important factor underlying the urban–rural income gap. The only household characteristic that contributes substantially to the gap is education. Differences in the endowments of, and returns to, other household characteristics such as family size and composition, landholdings, and Communist Party membership are relatively unimportant.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1475-4991.2007.00219.x",
+"source": {
+"display_name": "Review of Income and Wealth"
+}
+}
+},
+{
+"id": "https://openalex.org/W2951867278",
+"title": "Hukou system, mechanisms, and health stratification across the life course in rural and urban China",
+"publication_year": 2019,
+"cited_by_count": 177,
+"doi": "https://doi.org/10.1016/j.healthplace.2019.102150",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qian Song"
+}
+},
+{
+"author": {
+"display_name": "James Patrick Smith"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.healthplace.2019.102150",
+"source": {
+"display_name": "Health & Place"
+}
+}
+},
+{
+"id": "https://openalex.org/W2075622818",
+"title": "Inequality and Equality under Chinese Socialism: The Hukou System and Intergenerational Occupational Mobility",
+"publication_year": 2007,
+"cited_by_count": 408,
+"doi": "https://doi.org/10.1086/518905",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaogang Wu"
+}
+},
+{
+"author": {
+"display_name": "Donald J. Treiman"
+}
+}
+],
+"abstract": "Data from a 1996 national probability sample of Chinese men is used to analyze the effect of family background on occupational mobility in contemporary China, with particular attention to the rural‐urban institutional divide. China has an unusually high degree of mobility into agriculture and also, apparently, unusual “openness” in the current urban population. Both patterns are explained by China’s distinctive population registration system, which simultaneously fails to protect rural‐origin men from downward mobility and permits only the best educated to attain urban registration status, resulting in severe sample selection bias in previous studies restricted to the urban population. New light is shed on the relationships between the socialist state and social fluidity and between inequality and mobility.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/518905",
+"source": {
+"display_name": "American Journal of Sociology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2028420130",
+"title": "The Chinese Hukou System at 50",
+"publication_year": 2009,
+"cited_by_count": 859,
+"doi": "https://doi.org/10.2747/1539-7216.50.2.197",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kam Wing Chan"
+}
+}
+],
+"abstract": "A noted American authority on urbanization in China presents a retrospective analysis of China's hukou (household registration) system on the occasion of the 50th anniversary of its promulgation, reviewing the history of that system from a broad socio-political perspective. More specifically, the paper focuses on revealing trends in the development of the system over time and identifying many of its important ramifications for modern Chinese society, as well as on the impact of hukou on the country's industrialization, urbanization, and social and spatial stratification. The author argues that the hukou system now presents a major obstacle to China's quest to become a modern, first-world nation and global leader. Journal of Economic Literature, Classification Numbers: O180, O530, P200, R120. 2 figures, 3 tables, 111 references.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2747/1539-7216.50.2.197",
+"source": {
+"display_name": "Eurasian Geography and Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4416431273",
+"title": "Citizenization and urban–rural income inequality: Evidence from the reform of hukou system in China",
+"publication_year": 2025,
+"cited_by_count": 16,
+"doi": "https://doi.org/10.1016/j.worlddev.2025.107238",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anbang Wang"
+}
+},
+{
+"author": {
+"display_name": "Junqiao Ma"
+}
+},
+{
+"author": {
+"display_name": "Ke He"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.worlddev.2025.107238",
+"source": {
+"display_name": "World Development"
+}
+}
+},
+{
+"id": "https://openalex.org/W2984237820",
+"title": "China’s hukou system and city economic growth: from the aspect of rural–urban migration",
+"publication_year": 2019,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.1108/caer-03-2019-0057",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kunling Zhang"
+}
+},
+{
+"author": {
+"display_name": "Chunlai Chen"
+}
+},
+{
+"author": {
+"display_name": "Jian Ding"
+}
+},
+{
+"author": {
+"display_name": "Zhinan Zhang"
+}
+}
+],
+"abstract": "Purpose The purpose of this paper is to evaluate the economic impacts of China’s hukou system and propose the possible direction for future reform. Design/methodology/approach The study develops a framework to incorporate the hukou system into the economic growth model. Using prefecture city-level panel data covering 241 cities over the period 2004–2016 and applying the fixed effects and instrumental variable regression techniques, the authors investigated empirically the impacts of the hukou system on city economic growth. Findings The study provides three main findings. First, the city sector conditionally benefits from labour mobility deregulation that allows migrants to work in cities. Second, the hukou system has different impacts on economic growth among cities with different sizes and administrative levels. Third, to offset the costs of providing exclusive public services to the migrants, the big or high-administrative-level cities can use their high-valued hukou to attract the high-skilled migrants, but the small- or low-administrative-level cities do not have this advantage. Practical implications This study suggests that the key for further hukou system reform is how to deal with the hukou–welfare binding relationship. Originality/value The authors developed a theoretical framework and conducted an empirical analysis on the direct relationship between the hukou system and economic growth to reveal the mechanism of how does the hukou system influence the city economic growth and answer the question of why is the hukou system reform so hard in China. The framework also sheds some lights on explaining the success and failure of the hukou system reforms in the past 40 years.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/caer-03-2019-0057",
+"source": {
+"display_name": "China Agricultural Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2079475089",
+"title": "The Household Registration System and Rural-Urban Educational Inequality in Contemporary China",
+"publication_year": 2011,
+"cited_by_count": 176,
+"doi": "https://doi.org/10.2753/csa2162-0555440202",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaogang Wu"
+}
+}
+],
+"abstract": "This article examines the effect on educational inequality in contemporary China of the household registration (hukou) system, based on which Chinese citizens were designated as having either rural or urban status and entitled to different life chances. Analyses of data from a national representative survey in 2005 consistently reveal a significant educational gap between people of different hukou status, even after controlling for other covariates. Furthermore, to rule out the selectivity effect of hukou assignment based on education, endogenous switching regression models are employed to demonstrate a causal impact of hukou status on educational attainment. The article thus calls for attention to be paid to the hukou institution in studying educational stratification and the reassessment of the role of the socialist state in generating social inequality in contemporary China.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2753/csa2162-0555440202",
+"source": {
+"display_name": "Chinese Sociological Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2507515272",
+"title": "The Hukou System and China's Rural Development",
+"publication_year": 1999,
+"cited_by_count": 35,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Han Dong-ping"
+}
+}
+],
+"abstract": "The dismantling of collective agriculture and the consequent decline of the hukou system have been welcomed by many Western scholars as a liberation of China's peasantry. In these scholars' accounts, the collective/hukou system by binding peasants to their home village formalized, rigidified, and perpetuated rural/urban inequality. These scholars see the hukou system mainly as a system of social control that (like baojia)I imposed a second-class status on the peasantry (some have even likened it to a caste system). They further claim that the collective system retarded rural economic development and by limiting peasant mobility also retarded national economic development, thus perpetuating poverty in the countryside. I grew up in rural China during the collective era and acutely felt the injustice of rural/urban inequality as well as the limitations imposed by having a rural hukou. On entering college in 1977, after working five years on a collective farm and in a village factory, I was exasperated to find that my classmates who had a nonagricultural hukou and had worked five years continued to receive salaries while studying in college. Those with an agricultural hukou like myself did not have salaries even though we had worked as long as they did. This different treatment was not the result of different job experiences. It was simply that those with a nonagricultural hukou had had their stay in the rural areas during shangshan xiaxiang yuandong (going up the mountains and down to the village movement) credited for their salary. Nevertheless, current scholarly discussion is one-sided. By presenting the dismantling of the collectives and the hukou system only as the liberation of the",
+"primary_location": {
+"landing_page_url": "https://www.jstor.org/stable/pdfplus/4192870.pdf",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W3008413007",
+"title": "Rural-Urban Migration and Social Inequality in Urban China",
+"publication_year": 2020,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.4324/9781315180243-12",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roberta Zavoretti"
+}
+}
+],
+"abstract": "This chapter provides an outline of the main issues related to the presence of rural-to-urban migrants in the cities of Mainland China and attempts to paint a more nuanced picture of China’s urban landscape. The direct connection between urban hukou and privileged living conditions was a hallmark of Maoist social and economic life, which rested on a neat conceptual division between “rural” and “urban” areas. A comprehensive social security system provided Chinese urban residents with a considerable number of services, administered by the work units of state-owned and collective enterprises. The need for a comprehensive, nationwide reform of the hukou system highlights the growing distance between the state leadership’s continued concern for social control and, on the other hand, the evolving realities of Chinese urban centres. Maoist rustication movements responded to the state’s wish to maintain social control by keeping young intellectuals away from the political centres of the country.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781315180243-12",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2914225424",
+"title": "Transformations in China’s Internal Labor Migration and Hukou System",
+"publication_year": 2019,
+"cited_by_count": 68,
+"doi": "https://doi.org/10.1007/s12122-019-9283-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark Colas"
+}
+},
+{
+"author": {
+"display_name": "Suqin Ge"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s12122-019-9283-5",
+"source": {
+"display_name": "Journal of Labor Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2034770097",
+"title": "THE REGULATION OF MIGRATION IN A TRANSITION ECONOMY: CHINA'S HUKOU SYSTEM",
+"publication_year": 2010,
+"cited_by_count": 86,
+"doi": "https://doi.org/10.1111/j.1465-7287.2010.00224.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shuming Bao"
+}
+},
+{
+"author": {
+"display_name": "Örn B. Bodvarsson"
+}
+},
+{
+"author": {
+"display_name": "Jack W. Hou"
+}
+},
+{
+"author": {
+"display_name": "Yaohui Zhao"
+}
+}
+],
+"abstract": "Unlike most countries, China regulates internal migration. Access to public schools, health services, low-cost housing, and attractive jobs by those who do not have local registration (Hukou) is often limited. Coincident with the deepening of economic reforms, Hukou has gradually been relaxed since the 1980s, contributing to a migration surge. In this study of interprovincial Chinese migration, we address two questions. First, what is a sensible way of incorporating Hukou into theoretical and empirical models of migration in China? Second, to what extent has Hukou influenced the scale and structure of migration? We incorporate two different measures of Hukou into a modified gravity model nuanced to fit the Chinese case: (1) the migrant's perceived probability of securing Hukou and (2) the perceived joint probability of securing Hukou and a job available only to a registered person. Our tests include a much wider variety of controls especially important for the Chinese case. Using census data for 1985–90, 1995–2000, and 2000–05, we find that migration is very sensitive to Hukou, with the greatest sensitivity occurring during the middle period. (JEL J61)",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1465-7287.2010.00224.x",
+"source": {
+"display_name": "Contemporary Economic Policy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2010089649",
+"title": "Reformed Migration Control and New Targeted People: China's Hukou System in the 2000s",
+"publication_year": 2004,
+"cited_by_count": 275,
+"doi": "https://doi.org/10.1017/s0305741004000074",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fei-Ling Wang"
+}
+}
+],
+"abstract": "This article outlines the latest reforms of China's hukou system in 1997–2002 and reports the system's functional changes and continuities. Today's hukou system still performs two leading functions: the widely discussed internal migration control with reformed mechanisms and the previously scarcely examined socio-political management of the targeted people (zhongdian renkou). An adapted and adjusted hukou system is expected to continue as a key component of China's institutional framework, playing a crucial role to determine socio-political stability, facilitate a rapid but uneven economic growth, and shape socio-economic stratification and spatial inequality in the PRC.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s0305741004000074",
+"source": {
+"display_name": "The China Quarterly"
+}
+}
+},
+{
+"id": "https://openalex.org/W2752193564",
+"title": "Rural-Urban Migration and Rural Inequality in China",
+"publication_year": 2017,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mohammad Taimur Ali Ahmad"
+}
+}
+],
+"abstract": "Rural-urban inequality in China has been increasing over the past few decades, with the prospects of higher wages in urban centers leading to mass rural-urban migration. I examine how rural inequality affects the household decision to invest in domestic migration. I capture the effect of inequality with two measures of relative deprivation and find that ordinal relative deprivation pushes households to invest in migration. I also estimate the impact of rural-urban migration on rural inequality in China. Considering that remotely-earned income is a substitute for income that would have otherwise been locally earned, a counterfactual income distribution is simulated using quantile regressions. Inequality, defined as the gap between the 80th and 20th percentiles, is measured in the two distributions and used to check whether inequality would have been higher without migration. I find that inequality would be higher in the counterfactual without migration, and would be lower in the counterfactual where all households have field a migrant.",
+"primary_location": {
+"landing_page_url": "http://hdl.handle.net/10822/1044252",
+"source": {
+"display_name": "DigitalGeorgetown (Georgetown University Library)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4200390416",
+"title": "The hukou system and selective internal migration in China",
+"publication_year": 2021,
+"cited_by_count": 55,
+"doi": "https://doi.org/10.1111/pirs.12651",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiantao Zhou"
+}
+},
+{
+"author": {
+"display_name": "Eddie C.M. Hui"
+}
+}
+],
+"abstract": "This paper investigates the role of selective migration policies in the self-selection of migrants, taking China's specific household registration (hukou) system as a case study. We first incorporate the hukou system into the self-selection framework, demonstrating that it leads to a U-shaped selection pattern of migrants from inland to coastal regions. Based on four periods of census data in China, we further employed the binary logit and conditional logit models to verify our proposed theory. The results imply that the hukou system influences migrant selection through restricting hukou-related social amenities and distorting return to education by wage discrimination.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/pirs.12651",
+"source": {
+"display_name": "Papers of the Regional Science Association"
+}
+}
+},
+{
+"id": "https://openalex.org/W4211216054",
+"title": "Separate and unequal: hukou, school segregation, and educational inequality in urban China",
+"publication_year": 2022,
+"cited_by_count": 98,
+"doi": "https://doi.org/10.1080/21620555.2021.2019007",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Duoduo Xu"
+}
+},
+{
+"author": {
+"display_name": "Xiaogang Wu"
+}
+}
+],
+"abstract": "Competition for educational resources between local citizens and new arrivals in receiving cities can lead to severe school segregation, thereby generating great educational inequality. In this paper, we focus on a special form of segregation in urban China that is based on the holding of a local hukou, which is a crucial criterion for school enrollment. Using data from a nationally representative school-based student panel survey, we find that migrants are disproportionally sorted into low-quality schools, which contributes to a sizeable achievement gap between migrants and locals. We further adopt school and individual fixed effect models to disentangle the influence of peer exposure from that of school quality and find no adverse impact of migrant concentration per se on student outcomes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/21620555.2021.2019007",
+"source": {
+"display_name": "Chinese Sociological Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W1968556901",
+"title": "Systems Approach to a Theory of Rural‐Urban Migration",
+"publication_year": 1970,
+"cited_by_count": 986,
+"doi": "https://doi.org/10.1111/j.1538-4632.1970.tb00140.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Akin L. Mabogunje"
+}
+}
+],
+"abstract": "Systems Approach to a Theory of Rural-Urban MigrationIn the growing literature on the study of migration, two theoretical issues have attracted the greatest attention, namely, why people migrate and how far they move.A simple model for explaining the reasons why people move has been formulated in terms of the \"pullpush\" hypothesis [Id, 191. This has been elaborated variously to take account of internal migration movements of the rural-rural, ruralurban, or urban-urban types and international migrations. The issue of how far people move has, in turn, given rise to the formulation of a surprisingly large number of models of varying degrees of statistical or mathematical sophistication. In most of these models the distance covered is treated as either the sole independent variable or as one of many independent variables explaining the number of migrants moving to particular destinations. Morrill [ d l ] has provided a valuable summary of these models and suggests that they can be classified broadly into deterministic and probabilistic models. Most of these theoretical formulations have been applied to conditions in the developed countries of the world and especially to urbanto-urban migrations. Their relevance for handling migratory movements from rural to urban areas and particularly in the circumstances of underdeveloped countries has hardly been considered. Yet, it is these areas of the world where rural-urban migrations are presently taking place that afford the best opportunity for testing theoretical notions about this class of movements. It is suggested that Africa, in particular, is a unique area from which to draw important empirical evidence about this type of movements. Similarly valuable data, however, can also be derived from examining the history of some of the advanced countries of the world. It is, of course, true that in Africa attention to date has been focussed to a disproportionate extent on seasonal and other non-permanent transfers of population from rural to urban areas, that is, on what has been referred to as a \"constant circulatory movement\" between the two",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1538-4632.1970.tb00140.x",
+"source": {
+"display_name": "Geographical Analysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2059548139",
+"title": "Rural‐to‐Urban Migration in China*",
+"publication_year": 1996,
+"cited_by_count": 73,
+"doi": "https://doi.org/10.1111/j.1467-8411.1996.tb00016.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Harry Xiaoying Wu"
+}
+},
+{
+"author": {
+"display_name": "Li Zhou"
+}
+}
+],
+"abstract": "\"One consequence of economic reform in China has been the greatly accelerated migration of labour from rural areas to cities. Estimates suggest an annual migrant labour flow of around 50-60 million people, of whom 10-15 million have settled permanently in cities. This article surveys the information that has become available from a number of population and labour surveys. It covers the volume, spatial and temporal dimension of rural-to-urban migration, the characteristics of migrant labourers, the determinants of migration and the impact of migration on China's rural and urban economy.\"",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1467-8411.1996.tb00016.x",
+"source": {
+"display_name": "Asian-Pacific Economic Literature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2507672617",
+"title": "Hukou system reforms and skilled-unskilled wage inequality in China",
+"publication_year": 2016,
+"cited_by_count": 66,
+"doi": "https://doi.org/10.1016/j.chieco.2016.08.009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiancai Pi"
+}
+},
+{
+"author": {
+"display_name": "Pengqing Zhang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.chieco.2016.08.009",
+"source": {
+"display_name": "China Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2033581041",
+"title": "Leaving the Countryside: Rural-to-Urban Migration Decisions in China",
+"publication_year": 1999,
+"cited_by_count": 621,
+"doi": "https://doi.org/10.1257/aer.89.2.281",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yaohui Zhao"
+}
+}
+],
+"abstract": "This paper employs a simple theoretical model of labor allocation within rural households given existing land arrangements in an attempt to explain why rural Chinese do not fully participate in labor migration. It first explores the mechanisms by which individual household and community characteristics affect the migration decision. Empirical results are then presented to substantiate the derived hypotheses. The paper further explores the question of whether the migration decision is permanent by analyzing the responses of household consumption to income from migration. (EXCERPT)",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1257/aer.89.2.281",
+"source": {
+"display_name": "American Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2176133094",
+"title": "Land Tenure Arrangements and Rural–Urban Migration in China",
+"publication_year": 2010,
+"cited_by_count": 374,
+"doi": "https://doi.org/10.1016/j.worlddev.2010.08.009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Katrina Mullan"
+}
+},
+{
+"author": {
+"display_name": "Pauline A. Grosjean"
+}
+},
+{
+"author": {
+"display_name": "Andreas Kontoleon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.worlddev.2010.08.009",
+"source": {
+"display_name": "World Development"
+}
+}
+},
+{
+"id": "https://openalex.org/W7153639991",
+"title": "Hukou: Labor, Property, and Urban-Rural Inequalities",
+"publication_year": 2012,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.5790/9789882208360-009",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jia Ching Chen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5790/9789882208360-009",
+"source": {
+"display_name": "Hong Kong University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2499850571",
+"title": "China's Hukou System",
+"publication_year": 2013,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.1057/9781137277312",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jason Young"
+}
+}
+],
+"abstract": "By 2010, 260 million citizens were living outside of their permanent hukou location, a major challenge to the constrictive Mao-era system of migration and settlement planning. Jason Young shows how th",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1057/9781137277312",
+"source": {
+"display_name": "Palgrave Macmillan UK eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2161567172",
+"title": "Migration and urban poverty and inequality in China",
+"publication_year": 2010,
+"cited_by_count": 85,
+"doi": "https://doi.org/10.1080/17538963.2010.487351",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Albert Francis Park"
+}
+},
+{
+"author": {
+"display_name": "Dewen Wang"
+}
+}
+],
+"abstract": "Using data from recent surveys of migrants and local residents in ten cities in 2005, this paper examines how migration influences measurements of urban poverty and inequality in China, and also compares how other indicators of well-being differ for migrants and local residents. Contrary to previous studies that report that the income poverty rate of migrant households is 1.5 times that of local resident households, we find relatively small differences in the poverty rates of migrants and local residents. Although the hourly wages of migrants are much lower than those of local residents, migrant workers work longer hours and have lower dependency ratios and higher labor force participation rates. Including migrants increases somewhat measures of urban income inequality. Significant differences between migrants and local residents are found for non-income welfare indicators such as housing conditions and access to social insurance programs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/17538963.2010.487351",
+"source": {
+"display_name": "China Economic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2937578394",
+"title": "Wage inequality and the hukou system in China",
+"publication_year": 2019,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1145/3306500.3306582",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rui Wang"
+}
+}
+],
+"abstract": "In this paper, we describe the formatting guidelines for ACM SIG Proceedings. Abstract This project aims to investigate the factors which vitally influence the wage inequality issues brought by the unique Hukou, or Household Registration System in China at the moment. Distinct from many developed economies, the gender and racial wage disparity problems are quite moderate in China, however, it has its own issues. In 1970s, Chinese government has introduced this Household Registration system (dubbed as Hukou) to impede the migration flow from rural to urban areas due to the imbalanced development. Basically, Hukou states people's legal registration place to live and work, and if workers move to other cities, the full rights cannot be guaranteed. Gradually, it develops as a certificate in the working place and actually segments the labour market. In this project, we classify the Hukou status based on its two properties: the location property and agriculture property. The first one divides workers into two types by looking at if they have a local or migrant Hukou status; and the latter one segments the labour force based on if workers have a rural or non-rural Hukou status. By using a national data set, we empirically verified that the Hukou system has indeed initiated the wage gaps among different types of workers. Moreover, we find that these two properties have a different impact on the wage inequality issues by decomposing the overall income disparity into two parts: an \"Endowment Component\" and a \"Discrimination Component\". In the end, by looking at the pay differential at different quantiles along the distribution, we also find that the agricultural property of the Hukou has imposed a \"glass-ceiling\" effect on rural workers, which indicates the wage gap is larger between rural and non-rural labour for the high-wage earners than the low-income earners.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3306500.3306582",
+"source": {
+"display_name": "International Conference on e-Education, e-Business, e-Management and e-Learning"
+}
+}
+},
+{
+"id": "https://openalex.org/W2095047073",
+"title": "The Origins and Social Consequences of China's Hukou System",
+"publication_year": 1994,
+"cited_by_count": 1274,
+"doi": "https://doi.org/10.1017/s0305741000043083",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tiejun Cheng"
+}
+},
+{
+"author": {
+"display_name": "Mark Selden"
+}
+}
+],
+"abstract": "Throughout the 1950s China implemented a code of laws, regulations and programmes whose effect was formally to differentiate residential groups as a means to control population movement and mobility and to shape state developmental priorities. The hukou system, which emerged in the course of a decade, was integral to the collective transformation of the countryside, to a demographic strategy that restricted urbanization, and to the redefinition of city-countryside and state-society relations. This article offers a documentary study tracing the origins and development of the hukou system of population registration and control, and scrutinizes its relationship to a host of connected institutions, for clues to understanding distinctive features of China's developmental trajectory and social structure in the era of mobilizational collectivism. It considers the farreaching social consequences of the hukou system with particular attention to its implications for the creation of spatial hierarchies, especially its consequences for defining the position of villagers in the Chinese social system.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s0305741000043083",
+"source": {
+"display_name": "The China Quarterly"
+}
+}
+},
+{
+"id": "https://openalex.org/W3091985164",
+"title": "How does rural homestead influence the hukou transfer intention of rural-urban migrants in China?",
+"publication_year": 2020,
+"cited_by_count": 128,
+"doi": "https://doi.org/10.1016/j.habitatint.2020.102267",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hengyu Gu"
+}
+},
+{
+"author": {
+"display_name": "Yingkai Ling"
+}
+},
+{
+"author": {
+"display_name": "Tiyan Shen"
+}
+},
+{
+"author": {
+"display_name": "Lindong Yang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.habitatint.2020.102267",
+"source": {
+"display_name": "Habitat International"
+}
+}
+},
+{
+"id": "https://openalex.org/W2337775495",
+"title": "Hukou and land: market reform and rural displacement in China",
+"publication_year": 2015,
+"cited_by_count": 215,
+"doi": "https://doi.org/10.1080/03066150.2015.1078317",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joel Andreas"
+}
+},
+{
+"author": {
+"display_name": "Shaohua Zhan"
+}
+}
+],
+"abstract": "Scholarship about the Chinese hukou (household registration) system has focused on the advantages and entitlements associated with urban hukou. This paper shifts attention to the key entitlement provided by rural hukou – village land. While early hukou reforms were mainly designed to open up urban labor markets to rural migrants, recent reforms have also begun to open up rural land markets, by replacing hukou-based land rights with market-based rights. These reforms are designed to facilitate land concentration and the transfer of land to outside developers and agribusiness companies, which has been hindered by hukou-based land rights. Underlying the reforms is the government's agenda of promoting large-scale agriculture and urbanization, both of which require the removal of a large portion of the rural population from the land. By focusing on land rights rather than urban benefits, this paper provides a new perspective on the evolution of the hukou system, and highlights the negative implications of recent reforms for livelihood security in the countryside.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/03066150.2015.1078317",
+"source": {
+"display_name": "The Journal of Peasant Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2416404872",
+"title": "Left-behind women: gender exclusion and inequality in rural-urban migration in China†",
+"publication_year": 2016,
+"cited_by_count": 87,
+"doi": "https://doi.org/10.1080/03066150.2016.1157584",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jingzhong Ye"
+}
+},
+{
+"author": {
+"display_name": "Huifang Wu"
+}
+},
+{
+"author": {
+"display_name": "Jing Rao"
+}
+},
+{
+"author": {
+"display_name": "Baoyin Ding"
+}
+},
+{
+"author": {
+"display_name": "Keyun Zhang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/03066150.2016.1157584",
+"source": {
+"display_name": "The Journal of Peasant Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W1910780893",
+"title": "Rural-Urban Inequality in China",
+"publication_year": 2008,
+"cited_by_count": 25,
+"doi": null,
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Albert Francis Park"
+}
+}
+],
+"abstract": "share of income inequality.1 In part, today’s rural–urban gap reflects the institutional legacies of socialism. Beginning in the 1950s, Communist Party leaders clearly separated urban and rural residents through a strictly enforced residential permit (hukou) system (see chapter 3), establishing urban and industrial development as the main objective of economic planning. Urban workers were provided with an “iron rice bowl” of lifetime employment, as well as health care, housing, and pension benefits. Rural residents were organized into collectives, in which access to basic health care and education was substantially improved. However, in order to subsidize rapid industrialization, the planning system set prices and directed investments in a manner that discriminated against agriculture and rural areas, leading to sharp differences in the living standards of urban and rural residents. C H A P T E R 2",
+"primary_location": {
+"landing_page_url": "http://economics.ouls.ox.ac.uk/12364/",
+"source": {
+"display_name": "Oxford University Research Archive (ORA) (University of Oxford)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2029496443",
+"title": "Circular migration, or permanent stay? Evidence from China's rural–urban migration",
+"publication_year": 2010,
+"cited_by_count": 277,
+"doi": "https://doi.org/10.1016/j.chieco.2010.09.007",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Feng Hu"
+}
+},
+{
+"author": {
+"display_name": "Zhaoyuan Xu"
+}
+},
+{
+"author": {
+"display_name": "Yuyu Chen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.chieco.2010.09.007",
+"source": {
+"display_name": "China Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2528548799",
+"title": "Gender, Rural-Urban Inequality, and Intermarriage in China",
+"publication_year": 2016,
+"cited_by_count": 66,
+"doi": "https://doi.org/10.1093/sf/sow076",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lake Lui"
+}
+}
+],
+"abstract": "This study examines the marriage market in urban China through the lens of intersectionality, investigating how structural inequalities shape rural-urban intermarriage preferences and opportunities. Using 134 semistructured interviews with participants from migrant-sending and -receiving regions of China, I find that China's household registration system (hukou), which assigns people to “rural” or “urban,” creates a social hierarchy favorable to urban people. This hierarchy, in turn, creates a hukou-based gender system in which various types of masculinities and femininities are constructed along rural-urban lines. These masculinities and femininities then guide preferences for intermarriage among different groups. The urban form of masculinity is revered by most women, while rural migrant men find urban femininity undesirable. Rural femininity is agreeable to most urban and rural hukou holders, yet less so among urban local men for fear of status loss. I find that urban local husbands who marry rural migrant women either live on the social margins or are paired with rural wives that display urban ideals of beauty and manners, compensating for their “rural” disadvantages. Overall, people's intermarriage preferences illuminate the persistence of hukou barriers and gender inequalities.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/sf/sow076",
+"source": {
+"display_name": "Social Forces"
+}
+}
+},
+{
+"id": "https://openalex.org/W3123091450",
+"title": "Social Identity and Inequality: The Impact of China's Hukou System",
+"publication_year": 2012,
+"cited_by_count": 21,
+"doi": "https://doi.org/10.2139/ssrn.2028297",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Farzana Afridi"
+}
+},
+{
+"author": {
+"display_name": "Sherry Xin Li"
+}
+},
+{
+"author": {
+"display_name": "Yufei Ren"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2139/ssrn.2028297",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2076516729",
+"title": "Barriers to the Acquisition of Urban Hukou in Chinese Cities",
+"publication_year": 2012,
+"cited_by_count": 127,
+"doi": "https://doi.org/10.1068/a4551",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Li Zhang"
+}
+},
+{
+"author": {
+"display_name": "Tao Li"
+}
+}
+],
+"abstract": "The hukou system is one of the most enduring legacies of the 20th-century Chinese socialist control instruments. The hukou in the Chinese context is an official identity of residency rights in a given geographic unit. Cities use the hukou policy to impede the urban hukou of migrants who are deemed unworthy in terms of socioeconomic attributes. Based on policy documents and data collected from forty-five sample cities, this paper offers statistical measures and explanations for barriers to urban hukou nationwide. The paper introduces the city's entry barrier (CEB) index to rank the degree of difficulty of acquiring urban hukou and performs factor analysis to identify the key determinants that significantly explain the various levels of the CEB index across cities. Our empirical findings suggest that a more developed city tends to develop a higher entry barrier to its hukou. The intention of city governments to impose barriers to urban hukou is enshrined largely in their progrowth mentality and their metaphors on the political economy of urbanization.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1068/a4551",
+"source": {
+"display_name": "Environment and Planning A Economy and Space"
+}
+}
+},
+{
+"id": "https://openalex.org/W2489375865",
+"title": "Shifting Two-tiered Boundaries of Belonging: A Study of the Hukou System and Rural-Urban Migration in China",
+"publication_year": 2013,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.1057/9780230369726_6",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jijiao Zhang"
+}
+}
+],
+"abstract": "Generally, a feeling of belonging to a country, region, religion, ethnic group and local community can influence a migrant’s sense of identity and the extent to which that migrant participates in society. A strong sense of belonging is positively associated with better self-reported physical and mental health. A strong sense of belonging also contributes to individual, ethnic group and community well-being.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1057/9780230369726_6",
+"source": {
+"display_name": "Palgrave Macmillan UK eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4367173775",
+"title": "Precautionary savings and rural‐to‐urban migration: Evidence from Chinese hukou status",
+"publication_year": 2023,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1111/ecot.12368",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Guowen Chen"
+}
+},
+{
+"author": {
+"display_name": "Stephen B. DeLoach"
+}
+},
+{
+"author": {
+"display_name": "T. M. Tonmoy Islam"
+}
+}
+],
+"abstract": "Rural‐to‐urban migrants account for more than one‐third of the total population in China. However, because of China's hukou system, urban migrants can have limited access to different public services in urban areas. Consequently, this can affect their consumption and savings behaviour. However, little is known about how the hukou system changes migrants' allocation of savings across different savings instruments. In this study, we utilize the 2013 round of the Urban and Rural Residents Income Distribution and Living Conditions Survey of China to see if migrants' hukou status affects allocation between short‐term and long‐term assets. Propensity score matching is used to match migrants with migrants who have obtained urban hukou. When comparing the urban migrants having rural hukou with hukou holders who converted their hukou from rural to urban, we find that the migrants hold significantly higher proportions of savings in cash and other short‐term assets. Those who have obtained urban hukou, appear to hold a greater share of their portfolio in long‐term, higher returning assets. The differences in portfolio allocations appear to be larger for migrants with lower household income. We argue that these results are consistent with savings behaviour driven by a precautionary motive.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/ecot.12368",
+"source": {
+"display_name": "Economics of Transition and Institutional Change"
+}
+}
+},
+{
+"id": "https://openalex.org/W4210488209",
+"title": "Organizing Through Division and Exclusion: China’s Hukou System",
+"publication_year": 2005,
+"cited_by_count": 498,
+"doi": "https://doi.org/10.1515/9780804767484",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fei-Ling Wang"
+}
+}
+],
+"abstract": "This book is the first comprehensive examination of China's hukou (household registration) system. The hukou system registers and governs the 1.3 billion Chinese, while creating deep and rigid divisions and exclusions; in many domains the system determines how the Chinese live and shapes China's sociopolitical structure and socioeconomic development. This book shows that the system has made both positive and negative contributions to contemporary Chinese society: it has helped foster rapid economic growth and political stability, but also has reinforced social stratification, the rural-urban divide, regional inequalities, and discrimination and injustice. Using rich new materials, this book traces the history and development of the hukou system. It describes the functions, impact, and operational mechanisms of the system. It also analyzes the hukou in comparison with the systems of exclusion and discrimination in other nations, notably Brazil and India. This book presents important insights for understanding China's past, present, and future.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1515/9780804767484",
+"source": {
+"display_name": "Stanford University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4405520561",
+"title": "Rural-to-Urban Migration in China and Late-Life Cognitive Trajectories: A Perspective From the Hukou System",
+"publication_year": 2024,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1177/01640275241309414",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yizhi Zhang"
+}
+},
+{
+"author": {
+"display_name": "Lin Yu"
+}
+},
+{
+"author": {
+"display_name": "Peipei Tang"
+}
+}
+],
+"abstract": "Migrating to urban areas profoundly shapes later-life cognitive function. However, it is unclear whether the acquisition of urban citizenship matters in old age and how the rural-urban hukou differences in cognition change over time. In particular, the existing literature has overlooked the need to differentiate between the effects of health selection and urban hukou attainment. To address these gaps, we use data from five waves of the China Health and Retirement Longitudinal Study. The results indicate that those who have obtained urban hukou through policies have better cognitive outcomes later in life compared to hukou non-converters, and these hukou-related differences grow with age. However, their cognitive abilities are lower when compared to merit-based hukou converters, who exhibit similar trajectories to lifelong urban citizens. These findings encourage not only a further breakdown of the urban-rural segregation structure in China, but more importantly, an improvement in the cognitive reserve of individuals.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/01640275241309414",
+"source": {
+"display_name": "Research on Aging"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2021710070",
+"title": "Institution and inequality: the hukou system in China",
+"publication_year": 2004,
+"cited_by_count": 680,
+"doi": "https://doi.org/10.1016/j.jce.2004.11.001",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhiqiang Liu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jce.2004.11.001",
+"source": {
+"display_name": "Journal of Comparative Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2125481795",
+"title": "A numerical simulation analysis of (Hukou) labour mobility restrictions in China",
+"publication_year": 2006,
+"cited_by_count": 229,
+"doi": "https://doi.org/10.1016/j.jdeveco.2006.08.003",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Whalley"
+}
+},
+{
+"author": {
+"display_name": "Shunming Zhang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jdeveco.2006.08.003",
+"source": {
+"display_name": "Journal of Development Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2599486598",
+"title": "Opportunity or new poverty trap: Rural-urban education disparity and internal migration in China",
+"publication_year": 2017,
+"cited_by_count": 206,
+"doi": "https://doi.org/10.1016/j.chieco.2017.03.011",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Huafeng Zhang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.chieco.2017.03.011",
+"source": {
+"display_name": "China Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4391722941",
+"title": "Regional inequality in China's educational development: An urban-rural comparison",
+"publication_year": 2024,
+"cited_by_count": 134,
+"doi": "https://doi.org/10.1016/j.heliyon.2024.e26249",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuanzhi Guo"
+}
+},
+{
+"author": {
+"display_name": "Xuhong Li"
+}
+}
+],
+"abstract": "In the past two decades, regional inequality in China's educational development, especially between urban and rural areas, has continued to narrow. An in-depth discussion of this phenomenon and the mechanisms behind it will not only help China build a high-quality educational system, but also draw lessons from Chinese practices to guide the reduction of global educational inequality. The comprehensive evaluation results show that China's rural EDL surpassed urban EDL in 2013; in 2003-2019, the urban/rural EDL increased from 0.29 to 0.22 to 0.50 and 0.54, respectively, and the urban-rural EII decreased from 1.31 to 0.92. Spatially, urban/rural EDL in the eastern and northeastern regions is higher than that in the central and western regions, the urban-rural EII in the eastern and northeastern regions is lower than that in the central and western regions. The CV and Theil index show that regional disparity in national urban/rural EDL has been narrowing, and regional inequality in urban-rural EII has also been declining; the decomposition of the Theil index indicates that these decreases in inequality are mainly from the reduction of the urban/rural educational development gap within the regions. The large-scale population migration driven by rapid industrialization and urbanization, and the adjustment of urban-rural and regional relationship promoted by the transformation of national policies such as regional coordinated development strategy and hukou system reform, are the main reasons for the evolution of regional inequality in China's urban and rural educational development.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.heliyon.2024.e26249",
+"source": {
+"display_name": "Heliyon"
+}
+}
+},
+{
+"id": "https://openalex.org/W1998455513",
+"title": "Migration, class and environmental inequality: Exposure to pollution in China's Jiangsu Province",
+"publication_year": 2012,
+"cited_by_count": 120,
+"doi": "https://doi.org/10.1016/j.ecolecon.2012.01.015",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ethan D. Schoolman"
+}
+},
+{
+"author": {
+"display_name": "Chunbo Ma"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ecolecon.2012.01.015",
+"source": {
+"display_name": "Ecological Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2416465729",
+"title": "The Inheritance of Inequality: Hukou and Related Barriers to Compulsory Education for China's Migrant Children",
+"publication_year": 2012,
+"cited_by_count": 81,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jessica L. Montgomery"
+}
+}
+],
+"abstract": "I. IntroductionChina's rapid urbanization and robust economic growth have spurred a massive internal migration from rural villages to urban centers. Rural residents move to cities to take advantage of diverse employment opportunities, higher wages, and higher standards of living. However, rural migrants face a serious institutional barrier upon their arrival: the hukou system. The hukou system, sometimes referred to as household registration, separates Chinese citizens into urban and rural residents-a distinction that carries social, economic, and political implications.1China implemented its modern hukou system in the 1950s to carry out two main functions: controlling rural-urban migration and determining access to social services.2 It also serves an administrative purpose by providing the government with census-like information that can be used for various social and political objectives.3 The hukou system has undergone many reforms since its inception,4 but the system still serves these same basic purposes. The People's Republic of China established the modern hukou system during a time when cooperative living was the norm and the state controlled all aspects of industry and commerce.5 At the height of central planning, the hukou system played an important and sensible role in controlling the population's mobility.6 However, as a result of the more market-oriented policies China has embraced in the past several decades, the hukou system, which continues to control mobility and opportunity for urban and rural residents,7 is increasingly out of touch with the country's current sociopolitical structure. The hukou system has been accused of many things: creating a rural- urban apartheid, building cities with invisible walls, and discriminating against the same workers who made China's economic boom possible.8 Many criticisms of the hukou system are based on its effects on access to social services, such as education. As a result of this relationship, the large populations of rural migrant children living in Chinese cities without urban hukou are effectively shut out of the public school system with few other viable options. 9 This comment will examine the legal framework surrounding the education of rural /m&ow-holding children living in China's cities (hereafter referred to as migrant children) and set forth suggestions for fixing the current inequity in compulsory education. The hukou system is not applied evenhandedly across China. After years of reforms, local governments now exercise significant discretion over hukou policy, leading certain cities to adopt differing standards to acquireurban hukou w It is important to keep this in mind because although this comment makes generalizations about hukou policy and its implications, policies across China differ, especially as they relate to education and treatment of migrant children. Growing decentralization of school administration has compromised national legislative measures to improve educational access to migrant children. Although the central government revised the Compulsory Education Act in 2006 to ensure rural migrant children free access to compulsory education (encompassing six years of primary and three years of junior secondary education) in state schools, wide-scale demolition of private schools continues while migrant children are still turned away from the state school system in large numbers.11 It is in China's economic and political interest to incorporate migrant children into the state's compulsory education system, but the central government must overcome the barriers that decentralization presents in order to realize this goal. Migrant workers already feel mistreated by the state, resulting in social unrest that can be witnessed across China.12 If the government continues to deny educational opportunities to migrant children, it is likely to fuel further social turmoil. Social unrest among migrant workers also exists because China is moving away from an economy based on low-cost manufacturing. …",
+"primary_location": {
+"landing_page_url": "http://digital.law.washington.edu/dspace-law/bitstream/handle/1773.1/1165/21PRPLJ591.pdf?sequence=1",
+"source": {
+"display_name": "Pacific Rim law & policy journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2159328600",
+"title": "Inequality Change in China and (Hukou) Labour Mobility Restrictions",
+"publication_year": 2004,
+"cited_by_count": 72,
+"doi": "https://doi.org/10.3386/w10683",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Whalley"
+}
+},
+{
+"author": {
+"display_name": "Shunming Zhang"
+}
+}
+],
+"abstract": "We analyze the Hukou system of permanent registration in China which many believe has supported growing relative inequality over the last 20 years by restraining labour migration both between the countryside and urban areas and between regions and cities. Our aim is to inject economic modelling into the debate on sources of inequality in China which thus far has been largely statistical. We first use a model with homogeneous labour in which wage inequality across various geographical divides in China is supported solely by quantity based migration restrictions (urban --rural areas, rich -poor regions, eastern coastal --central and western (noncoastal) zones, eastern and central --western development zones, eastern --central --western zones, more disaggregated 6 regional classifications, and an all 31 provincal classification). We calibrate this model to base case data and when we remove migration restrictions all wage and most income inequality disappears. Results from this model structure point to a significant role for Hukou restrictions in supporting inequality in China, and show how economic rather than statistical modelling can be used to decompose inequality change. We then modify the model to capture labour efficiency differences across regions, calibrating the modified model to estimates of both national and regional Gini coefficients. Removal of migration barriers is again inequality improving but now less so. Finally, we present a further model extension in which urban house price rises retard rural -urban migration. The impacts of removing of migration restrictions on inequality are smaller, but are still significant.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3386/w10683",
+"source": {
+"display_name": "National Bureau of Economic Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W4238298902",
+"title": "The Education of Migrant Children and China's Future: The Urban Left Behind",
+"publication_year": 2013,
+"cited_by_count": 55,
+"doi": "https://doi.org/10.4324/9780203097786",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Holly H. Ming"
+}
+}
+],
+"abstract": "There are more than 225 million rural-to-urban migrant workers, and some 20 million migrant children in Chinese cities. Because of policies related to the household registration (hukou) system, migrant students are not allowed a public high school education in the cities, so their urban education stops abruptly at the end of middle school. This book investigates the post-middle school education and labor market decisions of migrant students in Beijing and Shanghai, and provides a glimpse into the future of a crucial link in China’s development. The stories of how these migrant students seek upward mobility and urban citizenship also reveal one of the most intricate structural inequalities in China today. Based on quantitative data collected from middle schools in Beijing and Shanghai, and ethnographic data drawing on in-depth interviews with migrant children, their parents, and teachers, this book offers a portrait of the migration and educational experiences and prospects of second generation migrant youth in China today. It explores the urban experience of migrant students, contrasting it with that of local city youngsters, examining the migrant students’ family backgrounds, family dynamics, neighborhood and school experience, and interaction with locals. It goes on to look at the migrant students’ education and career aspirations, the structural obstacles preventing their fulfilment, and how migrant families respond to institutional constraints on educational opportunity. Finally, the book concludes with a discussion of policy implications and offers proposals for resolving the dilemmas of migrant youth. This book will of great interest to students and scholars of Chinese studies, Asian education, migration and social development.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9780203097786",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2806955068",
+"title": "Implication of rural urbanization with place-based entitlement for social inequality in China",
+"publication_year": 2018,
+"cited_by_count": 53,
+"doi": "https://doi.org/10.1016/j.cities.2018.05.007",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yan Guo"
+}
+},
+{
+"author": {
+"display_name": "Jieming Zhu"
+}
+},
+{
+"author": {
+"display_name": "Xuan Liu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cities.2018.05.007",
+"source": {
+"display_name": "Cities"
+}
+}
+},
+{
+"id": "https://openalex.org/W3083729035",
+"title": "Rural Migration and Urbanization in China: Historical Evolution and Coupling Pattern",
+"publication_year": 2020,
+"cited_by_count": 40,
+"doi": "https://doi.org/10.3390/su12187307",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuanzhi Guo"
+}
+},
+{
+"author": {
+"display_name": "Weifeng Qiao"
+}
+}
+],
+"abstract": "Using a population dataset of China, this study analyzes the spatial pattern of rural migration and urbanization and their coupling coordination relationship and investigates the causes of their spatial heterogeneity. Results show that rural migration and urbanization from 1978 to 2017 can be divided into three stages, i.e., the recovery and development stage, the stable and rapid development stage, and the stage of promoting the citizenization of the rural migrant population. From 2000 to 2010, counties with average annual growth rates of the ratio of rural migration (GRM) ranging from 0 to 5.00% showed a spatial pattern of ubiquitous distribution, while there were significant spatial inequalities in the average annual growth rates of the urbanization rate of the residential population (GUR) and hukou-registered population (GUH). Since urbanization and rural migration are two synergistic processes, coupling coordination degrees (CCDs) between GRM and GRU as well as GRM and GUH were generally between 0.60 and 0.80. Due to the gaps in socioeconomic development, spatial distance, and the policy system, they also showed regional heterogeneity, and there were notable differences in CCD between rural migration and urbanization of residential and hukou-registered populations. Finally, we propose that China should implement targeted and people-oriented measures to guide rural migration, promote new-type urbanization, and achieve integrated urban–rural development.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/su12187307",
+"source": {
+"display_name": "Sustainability"
+}
+}
+},
+{
+"id": "https://openalex.org/W2942313554",
+"title": "Modeling migration barriers in a two-sector framework: A welfare analysis of the hukou reform in China",
+"publication_year": 2019,
+"cited_by_count": 40,
+"doi": "https://doi.org/10.1016/j.econmod.2019.04.019",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gary S. Fields"
+}
+},
+{
+"author": {
+"display_name": "Yang Song"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.econmod.2019.04.019",
+"source": {
+"display_name": "Economic Modelling"
+}
+}
+},
+{
+"id": "https://openalex.org/W4411048944",
+"title": "Rethinking Gender Inequality in China's Rural‐to‐Urban Migration: An Intersectionality Approach",
+"publication_year": 2025,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1111/soc4.70075",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuying Tong"
+}
+},
+{
+"author": {
+"display_name": "Rachael Keyi Chen"
+}
+}
+],
+"abstract": "This review article examines the intersection of rural‐to‐urban migration and gender inequality in China, situating these issues within institutional and socio‐cultural contexts. While internal migration has become increasingly feminized since migration policy relaxaion from the 1980s, migrant women face disproportionate challenges stemming from the hukou system, labor market segmentation and patriarchal norms. There are relatively few studies that have fully embraced intersectionaltiy framework to unpack the situation of female migrants. Drawing on key migration theories and gender scholarship, this article integrates an intersectionality framework to uncover how migration perpetuates or challenges gender inequality across various domains. The review highlights critical areas of inquiry, including labor market disparities, health and well‐being, social integration, and the domestic division of labor, as well as the dual impacts of migration for left‐behind women. Methodological gaps, such as the need for longitudinal and intersectional approaches, are identified to enhance the understanding of these dynamics. The article concludes by proposing future research directions, including the exploration of men's migration experiences, the intersection of migration with family, and the implications of emerging trends such as digitalization and remote work. By highlighting critical inquires, this study contributes to a nuanced understanding of migration's role in shaping gender inequality in China.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/soc4.70075",
+"source": {
+"display_name": "Sociology Compass"
+}
+}
+},
+{
+"id": "https://openalex.org/W3152604004",
+"title": "Transport Poverty in Chinese Cities: A Systematic Literature Review",
+"publication_year": 2021,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.3390/su13094707",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Weichang Kong"
+}
+},
+{
+"author": {
+"display_name": "Dorina Pojani"
+}
+},
+{
+"author": {
+"display_name": "Neil Sipe"
+}
+},
+{
+"author": {
+"display_name": "Dominic Stead"
+}
+}
+],
+"abstract": "The widening income gap in post-reform China has given rise to social inequality. Among those, transport poverty and inequality have significantly affected the daily life of low-income groups. While important, this is an under-researched topic in China. This gap in the academic literature is glaring given the country’s urbanization rates, sprawling cities and income differentials. Most previous studies have only focused on two aspects of transport poverty—job-housing imbalance and accessibility. A comprehensive understanding of the causes and impacts of transport inequality is currently lacking. Therefore, a systematic review of academic literature based on keywords relevant to transport poverty in China was conducted to provide a more complete assessment of the situation in Chinese cities. In total, 62 relevant studies were identified after close examination of the articles (including titles, abstracts, and full-texts). This set of articles allowed a number of general patterns to be identified. It was found that the most common causes of transport poverty include: a lack of access to private vehicles; uneven access to alternative transport options; inadequate public transport provision; jobs-housing imbalance; and the hukou system (a system of household registration which aims to regulate population distribution and rural-to-urban migration). The main impacts of transport poverty include: curtailed mobility and longer travel times; higher household expenditures on travel; reduced access to jobs and essential services; higher household expenditures on travel; and health and environmental issues.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/su13094707",
+"source": {
+"display_name": "Sustainability"
+}
+}
+},
+{
+"id": "https://openalex.org/W1909716041",
+"title": "The Great Migration: Rural-Urban Migration in China and Indonesia",
+"publication_year": 2013,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.25336/p6d03v",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zongli Tang"
+}
+}
+],
+"abstract": "Rapid economic growth and industrialization in China have stimulated more and more peasants to move to urban regions since the 1990s.World Bank estimated the figure to reach 130 million in 2005. And according to the Chinese government, more than 200 million peasants now live and work in cities. The largest scale of rural-urban migration in human history has quickly changed China, and it has also caught attentions of both Western and Chinese anthropologists, sociologists, and economists. Meanwhile, Indonesia, another Asian-country with a large population, has experienced a fast urbanization process similar to China. In 2005, 43 per cent of Indonesians inhabited cities. However, in 1980, the rate was only 22 per cent. The speed of urbanization in the two countries is faster than most developed countries including the UK and Japan during their process of industrialization. For instance, it took China for 10 years (between 1995 and 2005) to increase to 130 million from 40 million of peasants who moved to cities, whereas during the 60 years of 1841-1901, the height of Industrial Revolution in the UK, only 3 million moved from rural to urban areas. To understand the migration processes in China and Indonesia and provide the most recent information for governments in their policymaking, researchers at the Australian National University, the Queensland University of Technology, the Beijing Normal University and Gadjah Mada University, initiated the project of Rural-Urban Migration in China and Indonesia (RUMiCI). This project plans to conduct five waves of surveys in the two countries over a five year span. This book reports findings of the first wave, which was conducted in early 2008. This book consists of two parts in addition to Chapter 1, which briefly demonstrates the whole research project and gives an overview of findings in the two countries. The six chapters in the first part focus on rural-urban migration issues in China. In Chapter 2, Leng Lee and Xin Meng, using data from the Urban Migrant Survey, examine what sort of people migrated from rural areas, and why some peasants chose not to migrate. According to their analyses, most of these rural migrants were young people aged 18-35, better educated than those who did not move. Monetary impulse was the main push factor. Age and need to look after children and elderly at home were the main factors in discouraging migration among certain groups. In Chapter 3, Paul Frijters, Leng Lee and Xin Meng make comparisons of remuneration packages between rural migrants and urban workers who hold hukou (i.e., official permission to live in the city). In addition to lower starting salaries as compared with urban workers, rural migrants were paid lower weekly wages and worked longer. Rural migrants also received less percentage of non-wage remunerations including unemployment insurance, pension insurance, health insurance, work injury insurance, and housing funds than urban hukou holders. This was another factor in discouraging peasant moving to cities. In Chapter 4, Deng Quheng and Li Shi discuss the inequality of wages and careers between migrants and native urban workers as brought by the hukou system (i.e., household registration system). Under this system, only those who held an urban hukou were eligible to obtain certain types of jobs. Therefore, urban hukou holders concentrated largely on professional and managerial jobs, but most migrants, by contrast, were blue-collar workers. The children of migrants either moved to cities with their parents or stayed behind in villages, cared for by their grandparents or relatives. In Chapter 5, Sherry Tao Kong and Xin Meng look into the educational and health outcomes of these children. Based on the survey data, they concluded that as compared with their urban fellows, the children of migrants were less likely to have good school performance. Besides, the long-term health status of these children was not as good as that of urban children, even worse than that of rural children whose parents did not move to cities. \"Historical Studies on Mortality,\" special issue, Canadian Studies in Population 39, no.3-4 (2012): 129-130.\" Historical Studies on Mortality,\" special issue, Canadian Studies in Population 39, no.3-4 (Fall/Winter 2012)",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.25336/p6d03v",
+"source": {
+"display_name": "Canadian Studies in Population"
+}
+}
+},
+{
+"id": "https://openalex.org/W2991393765",
+"title": "Chinese Hukou Policy and Rural-to-Urban Migrants’ Health: Evidence from Matching Methods",
+"publication_year": 2019,
+"cited_by_count": 19,
+"doi": "https://doi.org/10.1057/s41302-019-00158-z",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marta Bengoa"
+}
+},
+{
+"author": {
+"display_name": "Christopher Rick"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1057/s41302-019-00158-z",
+"source": {
+"display_name": "Eastern Economic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2920103144",
+"title": "Migration premium? The economic returns to youth inter-province migration in post-reform China",
+"publication_year": 2019,
+"cited_by_count": 19,
+"doi": "https://doi.org/10.1080/13676261.2019.1587153",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mengyao Zhao"
+}
+},
+{
+"author": {
+"display_name": "Yang Hu"
+}
+}
+],
+"abstract": "Every year, millions of young people migrate away from their home provinces for higher education and employment in China. However, less is known about the extent to which Chinese young people may benefit economically from their migration. Analyzing nationally representative data from the new China College Student Survey, this paper examines the impact of inter-province migration on the starting salaries of Chinese young people after undergraduate studies. Utilizing the method of propensity score matching, this research reveals differences in the economic returns to migration for higher education and for work, and between young people of rural and urban hukou origins. The economic premium attached to inter-province education migration is largely mediated and thus explained by socioeconomic disparities across Chinese provinces. By contrast, young people’s work migration generates a positive economic premium, over and above the wage disparity between sending and host provinces. Underlining the context-dependent nature of the migration premium, the results draw attention to China’s institutional features – i.e. the structural configurations of education and work migration and the hukou system – in shaping the economic returns to youth migration. Rural and urban young people’s differential access to the migration premium may also exacerbate socioeconomic inequalities in post-reform China.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/13676261.2019.1587153",
+"source": {
+"display_name": "Journal of Youth Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2810761607",
+"title": "Educating the children of migrants in China and the United States: a common challenge?",
+"publication_year": 2018,
+"cited_by_count": 19,
+"doi": "https://doi.org/10.1007/s42379-018-0005-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jennifer Holdaway"
+}
+}
+],
+"abstract": "The education of the children of migrants is a policy issue of great importance in both China and the United States. While first generation migrants have generally completed their education in the place of origin, and some may return, their children will generally remain in the receiving place. Both pragmatic and moral considerations therefore require that schools equip them to participate fully in society as workers and citizens. This paper considers what we know about the education of children of low-skilled international labor migrants in the United States and the children of rural–urban migrants in China. It finds that although one migration flow is international and the other internal, the similar background characteristics of migrants create common challenges in both contexts; and the structure of both education systems serves to exacerbate underlying socio-economic inequalities. Residential segregation, unequal funding and formal and informal tracking processes concentrate migrant children in poor quality schools, resulting in low average levels of attainment and high drop-out rates. There are some obvious steps that could be taken in China to expand opportunities for migrant children, especially with regard to the transition to post-compulsory education, which is still constrained by their parents’ household registration status ( hukou ). However, the experience of the United States shows that expanding access , while necessary, is not sufficient to level the playing field. To do this, targeted investments must be made to meet the specific educational needs of migrant children.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s42379-018-0005-0",
+"source": {
+"display_name": "China Population and Development Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2801485946",
+"title": "Hukou Status and Sentencing in the Wake of Internal Migration: The Penalty Effect of Being Rural‐to‐Urban Migrants in China",
+"publication_year": 2018,
+"cited_by_count": 18,
+"doi": "https://doi.org/10.1111/lapo.12101",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jize Jiang"
+}
+},
+{
+"author": {
+"display_name": "Kai Kuang"
+}
+}
+],
+"abstract": "While the disparate legal treatment of immigrants in Western jurisdictions has been well documented in sociolegal scholarship, the potential legal inequality experienced by rural‐to‐urban migrants in China, who have become China's largest disadvantaged social group, has not garnered much attention. To fill the gap, this article empirically examines sentencing disparities related to the Hukou status of criminal offenders by employing quantitative data on criminal case processing in China. The results of our analysis reveal that rural‐to‐urban migrant defendants are more likely to be sentenced to prison than their urban counterparts. In addition, the penalty effect of being a rural‐to‐urban migrant is further magnified in jurisdictions with a larger concentration of migrants. Our findings suggest that discrimination against rural‐to‐urban migrants has become an emerging, significant form of legal inequality in China's criminal justice system, refracting and reinforcing the deep‐seated structural inequality associated with Hukou status in China. The research and policy implications of these findings are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/lapo.12101",
+"source": {
+"display_name": "Law & Policy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2805176611",
+"title": "Hukou and Highways: The Impact of China's Spatial Development Policies on Urbanization and Regional Inequality",
+"publication_year": 2015,
+"cited_by_count": 18,
+"doi": "https://doi.org/10.1596/1813-9450-7350",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maarten Bosker"
+}
+},
+{
+"author": {
+"display_name": "Uwe Deichmann"
+}
+},
+{
+"author": {
+"display_name": "Mark Roberts"
+}
+}
+],
+"abstract": "China has used two main spatial policies to shape its geographic patterns of development: restricted labor mobility through the Hukou residential registration system and massive infrastructure investment, notably a 96,000 kilometer national expressway network. This paper develops a structural new economic geography model to examine the impacts of these policies. Fitting the model to available data allows simulating counterfactual scenarios comparing each policy's respective impact on regional economic development and urbanization patterns across China. The results suggest large overall economic benefits from constructing the national expressway network and abolishing the Hukou system. Yet, the spatial impacts of the two policies are very different. The construction of the national expressway network reinforced existing urbanization patterns. The initially lagging regions not connected to the network have not benefitted much from its construction. By contrast, removal of the Hukou restrictions, which Chinese policy makers are considering, would result in much more widespread welfare gains, allowing everyone to gain by moving to where he or she is most productive. Removal of the Hukou restrictions would also promote urbanization in currently lagging (inland) regions, mostly by stimulating rural to urban migration.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1596/1813-9450-7350",
+"source": {
+"display_name": "World Bank, Washington, DC eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4206494412",
+"title": "Labor Market Distortions, Rural-Urban Inequality, and the Opening of China’s Economy",
+"publication_year": 2004,
+"cited_by_count": 16,
+"doi": "https://doi.org/10.1596/1813-9450-3455",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas W. Hertel"
+}
+},
+{
+"author": {
+"display_name": "Fan Zhai"
+}
+}
+],
+"abstract": "Hertel and Zhai evaluate the impact of two key factor market distortions in China on rural-urban inequality and income distribution. They find that creation of a fully functioning land market has a significant impact on rural-urban inequality. This reform permits agricultural households to focus solely on the differential between farm and nonfarm returns to labor in determining whether to work on or off-farm. This gives rise to an additional 10 million people moving out of agriculture by 2007 and lends a significant boost to the incomes of those remaining in agriculture. This off-farm migration also contributes to a significant rise in rural-urban migration, thereby lowering urban wages, particularly for unskilled workers. As a consequence, rural-urban inequality declines significantly. The authors find that reform of the Hukou system has the most significant impact on aggregate economic activity, as well as income distribution. Whereas the land market reform primarily benefits the agricultural households, this reform’s primary beneficiaries are the rural households currently sending temporary migrants to the city. By reducing the implicit tax on temporary migrants, Hukou reform boosts their welfare and contributes to increased rural-urban migration. The combined effect of both factor market reforms is to reduce the urban-rural income ratio dramatically, from 2.59 in 2007 under the authors’ baseline scenario to 2.27. When viewed as a combined policy package, along with WTO accession, rather than increasing inequality in China, the combined impact of product and factor market reforms significantly reduces rural-urban income inequality. This is an important outcome in an economy currently experiencing historic levels of rural-urban inequality. This paper—a product of the Trade Team, Development Research Group—is part of a larger effort in the group to evaluate the poverty impacts of trade policy reforms.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1596/1813-9450-3455",
+"source": {
+"display_name": "World Bank, Washington, DC eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2577260477",
+"title": "Vocational Status, Hukou and Housing Migrants in the New Century: Evidence from a Multi-city Study of Housing Inequality",
+"publication_year": 2017,
+"cited_by_count": 12,
+"doi": "https://doi.org/10.1007/s11205-017-1562-z",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Junhua Chen"
+}
+},
+{
+"author": {
+"display_name": "Ying Wu"
+}
+},
+{
+"author": {
+"display_name": "Hui‐Jia Li"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s11205-017-1562-z",
+"source": {
+"display_name": "Social Indicators Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W3006575738",
+"title": "Private Educational Expenditure Inequality between Migrant and Urban Households in China’s Cities",
+"publication_year": 2024,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.3390/economies12100277",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yiwen Chen"
+}
+},
+{
+"author": {
+"display_name": "Ioana Sălăgean"
+}
+},
+{
+"author": {
+"display_name": "Benteng Zou"
+}
+}
+],
+"abstract": "This paper studies households’ expenditure on the education of children in China’s cities to assess how internal migrant families’ investment in the human capital of their offspring differs from that of local urban families. The private education-related expenditure reflects both households’ willingness to invest in human capital and institutional constraints, as China’s household registration (hukou) system prevents children without a local city hukou from enrolling in urban public schools. In-school fees (consisting of statutory tuition and institutional tuition fees) are commonly topped-up with substantial private tutoring expenditure. We apply multiple regression to the 2008 “Rural–Urban Migration Survey in China” data to analyze the average expenditure differences between temporary migrants, permanent migrants and locals. The findings are, after controlling for social and economic characteristics, that: (1) the overall spending on education of migrant households overwhelmingly exceeds that of locals, which is expected since migrants must finance privately all education-related expenses their children incur; (2) migrant households spend more on institutional tuition fees compared to households with a local city hukou, reflecting the varying severity of administrative hurdles faced by families; and (3) temporary migrants spend more on institutional tuition fees than permanent migrant households, but less in private tutoring.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/economies12100277",
+"source": {
+"display_name": "Economies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2913470193",
+"title": "Segregated and not equal? Occupation, earnings gap between urban residents and rural migrants in Vietnam",
+"publication_year": 2019,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.1108/ijm-06-2017-0114",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Amy Y.C. Liu"
+}
+}
+],
+"abstract": "Purpose The purpose of this paper is to examine the earnings differentials between the locals and the rural–urban migrants in urban labor market in Vietnam. Design/methodology/approach Using the new Vietnam Rural-Urban Migration Survey 2013 (VRUMS2013) that is specifically designed for rural–urban migration, the author applies Appleton et al. ’s (1999) procedure correcting for potential selectivity to decompose the offered earnings gap between the locals and the rural–urban migrants into within- and between-occupation pay differential. Bootstrapping is used to derive the standard errors for the decomposition results. The author further applies the propensity score matching (PSM) method to check whether the results are robust by restricting the sample to the “common support.” Findings Within-job difference, particularly, the favorable treatment toward urban workers contributes significantly to the overall and total unexplained earnings gap. Further, between-job pay differential attributed to the over-representation of urban workers in high-paying job also helps to widen the gap. These results are robust restricting to the “common support” sample using PSM. Research limitations/implications Due to the sample size, occupations are only classified into three broad categories. Finer classification will allow a better comparison between the contributions of between and within-occupation to earning inequality. The data are only limited to a few cities and do not include other urban centers that also receive rural–urban migrants. Practical implications Policies to promote equal pay and alleviate within-job “discrimination,” especially the preferential treatment favoring the locals (rather than to provide equal access to different jobs) are crucial for migrants’ labor outcome. Moreover, this study can, to some extent, be seen as a timely contribution for the debate on household registration reform in general and in Vietnam specifically. Given China’s announcement to grant permanent household registration (hukou) to unregistrated migrants in late 2015, investigating whether there is a two-tier labor market in the cities in Vietnam is particularly important for the ongoing debate regarding future of household registration system (ho khau). Originality/value This is the first study in Vietnam on rural–urban migration and occupation segregation – an area that has been relatively less well studied in developing/transitional countries. Vietnam is also one of the few developing countries who have household registration system in place. This has made it an interesting case. The author uses a new survey data to apply the Appleton et al. (1999) decomposition on the offered wage gap rather than observed wage gap. Standard errors of the decomposition results are bootstrapped and a robust check using propensity score method is conducted.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/ijm-06-2017-0114",
+"source": {
+"display_name": "International Journal of Manpower"
+}
+}
+},
+{
+"id": "https://openalex.org/W4220920123",
+"title": "China's efficient urban bias",
+"publication_year": 2022,
+"cited_by_count": 6,
+"doi": "https://doi.org/10.1111/1468-0106.12385",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter Coia Rangazas"
+}
+},
+{
+"author": {
+"display_name": "Xiaobing Wang"
+}
+},
+{
+"author": {
+"display_name": "Yuxiang Zou"
+}
+}
+],
+"abstract": "This paper develops a dynamic general equilibrium model with endogenous rural–urban migration to analyse the provision of rural and urban government services in China, with special emphasis on the role of the household registration (hukou) system in shaping its urbanization process. It argues that China's urban bias policy, which is enabled by the hukou system restricting rural–urban migration, did not necessarily reduce economic efficiency. Rather, it might have only raised urban welfare at the expense of rural residents. As the hukou system also ties people to particular geographical locations, this paper argues that China's continuous bias towards coastal and big cities has started to cause economic inefficiency as well as inequality. It suggests that progressive hukou reform reducing barriers to cross‐region migration would improve economic efficiency and welfare.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/1468-0106.12385",
+"source": {
+"display_name": "Pacific Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4283786473",
+"title": "Child education-induced migration and its impact on the economic behaviors of migrated households in China",
+"publication_year": 2022,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1080/00036846.2022.2094328",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Weibo Yan"
+}
+},
+{
+"author": {
+"display_name": "Peng Nie"
+}
+}
+],
+"abstract": "Using the 2011–2013 China Migrants Dynamic Survey, this paper utilizes the quarter of the year in which a child was born as an instrumental variable to measure child education shock and explores its impact on migrated households. We only find significant education-induced migration among boys, which we attribute to son preference in China. Due to child education-induced migration, the per capita household consumption increases by 56.7%, the savings rate decreases by 40.3%, and remittances sent home decline by about 1.3 monthly household incomes, however, there are no effects on income, food consumption, and house rent. After exploring the mechanisms underlying child education-induced migration, we find that children migrate with their parents are less likely to pursue a better education in urban areas. Because of the closure and consolidation of rural primary schools, children are forced to migrate due to their education needs. The accessibility of primary schools in urban areas is also responsible for migration decisions regarding children. This paper facilitates understanding of how Hukou influences gender inequality in China. We also provide evidence to show that the segregation of the education system through Hukou is a possible explanation for the low consumption rate of migrants.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/00036846.2022.2094328",
+"source": {
+"display_name": "Applied Economics"
+}
+}
+}
+]
+}

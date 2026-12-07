@@ -1,0 +1,3063 @@
+{
+"question": "Does the gut microbiome influence depression?",
+"terms": [
+"gut",
+"microbiome",
+"depression"
+],
+"fetched": "2026-12-06",
+"best_match": [
+{
+"id": "https://openalex.org/W2769787189",
+"title": "Anxiety, Depression, and the Microbiome: A Role for Gut Peptides",
+"publication_year": 2017,
+"cited_by_count": 651,
+"doi": "https://doi.org/10.1007/s13311-017-0585-0",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gilliard Lach"
+}
+},
+{
+"author": {
+"display_name": "Harriët Schellekens"
+}
+},
+{
+"author": {
+"display_name": "Timothy G. Dinan"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s13311-017-0585-0",
+"source": {
+"display_name": "Neurotherapeutics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2947170763",
+"title": "The role of inflammation and the gut microbiome in depression and anxiety",
+"publication_year": 2019,
+"cited_by_count": 553,
+"doi": "https://doi.org/10.1002/jnr.24476",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jason M. Peirce"
+}
+},
+{
+"author": {
+"display_name": "Karina Alviña"
+}
+}
+],
+"abstract": "The study of the gut microbiome has increasingly revealed an important role in modulating brain function and mental health. In this review, we underscore specific pathways and mechanisms by which the gut microbiome can promote the development of mental disorders such as depression and anxiety. First, we review the involvement of the stress response and immune system activation in the development of depression and anxiety. Then, we examine germ-free murine models used to uncover the role of the gut microbiome in developing and modulating pertinent activity in the brain and the immune system. We also document multiple pathways by which stress-induced inflammation harms brain function and ultimately affects mental health, and review how probiotic and prebiotic treatments have shown to be beneficial. Lastly, we provide an overview of gut microbiome-derived compounds (short-chain fatty acids, tryptophan catabolites, microbial pattern recognition) and related mechanisms (vagal nerve activity and fecal microbiota transplants) involved in mediating the influence of the gut microbiome to mental health. Overall, a picture of the gut microbiome playing a facilitating role between stress response, inflammation, and depression, and anxiety is emerging. Future research is needed to firmly establish the microbiome's causal role, to further elucidate the mechanisms by which gut microbes influence brain function and mental health, and to possibly develop treatments that improve mental health through microbiotic targets.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/jnr.24476",
+"source": {
+"display_name": "Journal of Neuroscience Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W1984285653",
+"title": "The gut microbiome and diet in psychiatry: focus on depression",
+"publication_year": 2014,
+"cited_by_count": 474,
+"doi": "https://doi.org/10.1097/yco.0000000000000117",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sarah R. Dash"
+}
+},
+{
+"author": {
+"display_name": "Gerard A. Clarke"
+}
+},
+{
+"author": {
+"display_name": "Michael Berk"
+}
+},
+{
+"author": {
+"display_name": "Felice N. Jacka"
+}
+}
+],
+"abstract": "PURPOSE OF REVIEW: With depressive disorders the leading source of disability globally, the identification of new targets for prevention and management is imperative. A rapidly emerging field of research suggests that the microbiome-gut-brain axis is of substantial relevance to mood and behaviour. Similarly, unhealthy diet has recently emerged as a significant correlate of and risk factor for depression. This review provides evidence for the gut microbiota as a key factor mediating the link between diet and depressive illness. RECENT FINDINGS: The development of new technologies is affording a better understanding of how diet influences gut microbiota composition and activity and how this may, in turn, influence depressive illness. New interventions are also suggesting the possible utility of pre and probiotic formulations and fermented food in influencing mental health. SUMMARY: Although in its early stages, the emerging field of research focused on the human microbiome suggests an important role for the gut microbiota in influencing brain development, behaviour and mood in humans. The recognition that the gut microbiota interacts bidirectionally with other environmental risk factors, such as diet and stress, suggests promise in the development of interventions targeting the gut microbiota for the prevention and treatment of common mental health disorders.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1097/yco.0000000000000117",
+"source": {
+"display_name": "Current Opinion in Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2984140747",
+"title": "A review of antibiotics, depression, and the gut microbiome",
+"publication_year": 2019,
+"cited_by_count": 151,
+"doi": "https://doi.org/10.1016/j.psychres.2019.112691",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wenzhi Hao"
+}
+},
+{
+"author": {
+"display_name": "Xiaojuan Li"
+}
+},
+{
+"author": {
+"display_name": "Pei-Wen Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jiaxu Chen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.psychres.2019.112691",
+"source": {
+"display_name": "Psychiatry Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W3010636850",
+"title": "Current Perspectives on Gut Microbiome Dysbiosis and Depression",
+"publication_year": 2020,
+"cited_by_count": 237,
+"doi": "https://doi.org/10.1007/s12325-020-01272-7",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexander Capuco"
+}
+},
+{
+"author": {
+"display_name": "Ivan Urits"
+}
+},
+{
+"author": {
+"display_name": "Jamal J. Hasoon"
+}
+},
+{
+"author": {
+"display_name": "Rebecca Chun"
+}
+},
+{
+"author": {
+"display_name": "Brittany Gerald"
+}
+},
+{
+"author": {
+"display_name": "Jason K. Wang"
+}
+},
+{
+"author": {
+"display_name": "Hisham Kassem"
+}
+},
+{
+"author": {
+"display_name": "Anh L. Ngo"
+}
+},
+{
+"author": {
+"display_name": "Alaa A Abd-Elsayed"
+}
+},
+{
+"author": {
+"display_name": "Thomas T Simopoulos"
+}
+}
+],
+"abstract": "The human gut microbiome partakes in a bidirectional communication pathway with the central nervous system (CNS), named the microbiota-gut-brain axis. The microbiota-gut-brain axis is believed to modulate various central processes through the vagus nerve as well as production of microbial metabolites and immune mediators which trigger changes in neurotransmission, neuroinflammation, and behavior. Little is understood about the utilization of microbiome manipulation to treat disease. Though studies exploring the role of the microbiome in various disease processes have shown promise, mechanisms remain unclear and evidence-based treatments for most illnesses have not yet been developed. The animal studies reviewed here offer an excellent array of basic science research that continues to clarify mechanisms by which the microbiome may affect mental health. More evidence is needed, particularly as it relates to translating this work to human subjects. The studies presented in this paper largely demonstrate encouraging results in the treatment of depression. Limitations include small sample sizes and heterogeneous methodology. The exact mechanism by which the gut microbiota causes or alters neuropsychiatric disease states is not fully understood. In this review, we focus on recent studies investigating the relationship between gut microbiome dysbiosis and the pathogenesis of depression. This article is based on previously conducted studies and does not contain any studies with human participants or animals performed by any of the authors.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s12325-020-01272-7",
+"source": {
+"display_name": "Advances in Therapy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2132929849",
+"title": "Gut–brain axis: how the microbiome influences anxiety and depression",
+"publication_year": 2013,
+"cited_by_count": 2944,
+"doi": "https://doi.org/10.1016/j.tins.2013.01.005",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jane Allyson Foster"
+}
+},
+{
+"author": {
+"display_name": "Karen‐Anne McVey Neufeld"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.tins.2013.01.005",
+"source": {
+"display_name": "Trends in Neurosciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W3166364874",
+"title": "Gut microbiome in adolescent depression",
+"publication_year": 2021,
+"cited_by_count": 51,
+"doi": "https://doi.org/10.1016/j.jad.2021.05.107",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Santosh Thapa"
+}
+},
+{
+"author": {
+"display_name": "Jessica C. Sheu"
+}
+},
+{
+"author": {
+"display_name": "Alamelu Venkatachalam"
+}
+},
+{
+"author": {
+"display_name": "Jessica K. Runge"
+}
+},
+{
+"author": {
+"display_name": "Ruth Ann Luna"
+}
+},
+{
+"author": {
+"display_name": "Chadi Albert Calarge"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jad.2021.05.107",
+"source": {
+"display_name": "Journal of Affective Disorders"
+}
+}
+},
+{
+"id": "https://openalex.org/W4405725192",
+"title": "Gut microbiome-gut brain axis-depression: interconnection",
+"publication_year": 2024,
+"cited_by_count": 50,
+"doi": "https://doi.org/10.1080/15622975.2024.2436854",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ruhina Afroz Patel"
+}
+},
+{
+"author": {
+"display_name": "Archana N. Panche"
+}
+},
+{
+"author": {
+"display_name": "Sanjay N. Harke"
+}
+}
+],
+"abstract": "OBJECTIVES: The relationship between the gut microbiome and mental health, particularly depression, has gained significant attention. This review explores the connection between microbial metabolites, dysbiosis, and depression. The gut microbiome, comprising diverse microorganisms, maintains physiological balance and influences health through the gut-brain axis, a communication pathway between the gut and the central nervous system. METHODS: Dysbiosis, an imbalance in the gut microbiome, disrupts this axis and worsens depressive symptoms. Factors like diet, antibiotics, and lifestyle can cause this imbalance, leading to changes in microbial composition, metabolism, and immune responses. This imbalance can induce inflammation, disrupt neurotransmitter regulation, and affect hormonal and epigenetic processes, all linked to depression. RESULTS: Microbial metabolites, such as short-chain fatty acids and neurotransmitters, are key to gut-brain communication, influencing immune regulation and mood. The altered production of these metabolites is associated with depression. While progress has been made in understanding the gut-brain axis, more research is needed to clarify causative relationships and develop new treatments. The emerging field of psychobiotics and microbiome-targeted therapies shows promise for innovative depression treatments by harnessing the gut microbiome's potential. CONCLUSIONS: Epigenetic mechanisms, including DNA methylation and histone modifications, are crucial in how the gut microbiota impacts mental health. Understanding these mechanisms offers new prospects for preventing and treating depression through the gut-brain axis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/15622975.2024.2436854",
+"source": {
+"display_name": "The World Journal of Biological Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1551543102",
+"title": "The Gut Microbiome and the Brain",
+"publication_year": 2014,
+"cited_by_count": 758,
+"doi": "https://doi.org/10.1089/jmf.2014.7000",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Leo Galland"
+}
+}
+],
+"abstract": "The human gut microbiome impacts human brain health in numerous ways: (1) Structural bacterial components such as lipopolysaccharides provide low-grade tonic stimulation of the innate immune system. Excessive stimulation due to bacterial dysbiosis, small intestinal bacterial overgrowth, or increased intestinal permeability may produce systemic and/or central nervous system inflammation. (2) Bacterial proteins may cross-react with human antigens to stimulate dysfunctional responses of the adaptive immune system. (3) Bacterial enzymes may produce neurotoxic metabolites such as D-lactic acid and ammonia. Even beneficial metabolites such as short-chain fatty acids may exert neurotoxicity. (4) Gut microbes can produce hormones and neurotransmitters that are identical to those produced by humans. Bacterial receptors for these hormones influence microbial growth and virulence. (5) Gut bacteria directly stimulate afferent neurons of the enteric nervous system to send signals to the brain via the vagus nerve. Through these varied mechanisms, gut microbes shape the architecture of sleep and stress reactivity of the hypothalamic-pituitary-adrenal axis. They influence memory, mood, and cognition and are clinically and therapeutically relevant to a range of disorders, including alcoholism, chronic fatigue syndrome, fibromyalgia, and restless legs syndrome. Their role in multiple sclerosis and the neurologic manifestations of celiac disease is being studied. Nutritional tools for altering the gut microbiome therapeutically include changes in diet, probiotics, and prebiotics.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1089/jmf.2014.7000",
+"source": {
+"display_name": "Journal of Medicinal Food"
+}
+}
+},
+{
+"id": "https://openalex.org/W4390737450",
+"title": "Gut microbiome in atypical depression",
+"publication_year": 2024,
+"cited_by_count": 12,
+"doi": "https://doi.org/10.1016/j.jad.2024.01.060",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anne Busch"
+}
+},
+{
+"author": {
+"display_name": "Sagnik Roy"
+}
+},
+{
+"author": {
+"display_name": "Dario Lucas Helbing"
+}
+},
+{
+"author": {
+"display_name": "Lejla Čolić"
+}
+},
+{
+"author": {
+"display_name": "Nils Opel"
+}
+},
+{
+"author": {
+"display_name": "Bianca Besteher"
+}
+},
+{
+"author": {
+"display_name": "Martin Walter"
+}
+},
+{
+"author": {
+"display_name": "Michael W Bauer"
+}
+},
+{
+"author": {
+"display_name": "Alexander Refisch"
+}
+}
+],
+"abstract": "BACKGROUND: Recent studies showed that immunometabolic dysregulation is related to unipolar major depressive disorder (MDD) and that it more consistently maps to MDD patients endorsing an atypical symptom profile, characterized by energy-related symptoms including increased appetite, weight gain, and hypersomnia. Despite the documented influence of the microbiome on immune regulation and energy homeostasis, studies have not yet investigated microbiome differences among clinical groups in individuals with MDD. METHODS: Fifteen MDD patients with atypical features according to the Diagnostic and Statistical Manual of Mental Disorders (DSM-5)-5, forty-four MDD patients not fulfilling the DSM-5 criteria for the atypical subtype, and nineteen healthy controls were included in the study. Participants completed detailed clinical assessment and stool samples were collected. Samples were sequenced for the prokaryotic 16S rRNA gene, in the V3-V4 variable regions. Only samples with no antibiotic exposure in the previous 12 months and a minimum of >2000 quality-filtered reads were included in the analyses. RESULTS: There were no statistically significant differences in alpha- and beta-diversity between the MDD groups and healthy controls. However, within the atypical MDD group, there was an increase in the Verrucomicrobiota phylum, with Akkermansia as the predominant bacterial genus. LIMITATIONS: Cross-sectional data, modest sample size, and significantly increased body mass index in the atypical MDD group. CONCLUSIONS: There were no overall differences among the investigated groups. However, differences were found at several taxonomic levels. Studies in larger longitudinal samples with relevant confounders are needed to advance the understanding of the microbial influences on the clinical heterogeneity of depression.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jad.2024.01.060",
+"source": {
+"display_name": "Journal of Affective Disorders"
+}
+}
+},
+{
+"id": "https://openalex.org/W4220993523",
+"title": "The gut microbiome",
+"publication_year": 2022,
+"cited_by_count": 235,
+"doi": "https://doi.org/10.1016/j.cub.2022.02.023",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gavin A. Kuziel"
+}
+},
+{
+"author": {
+"display_name": "Seth Rakoff-Nahoum"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cub.2022.02.023",
+"source": {
+"display_name": "Current Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2516451787",
+"title": "Microbiome-Gut-Brain Axis: Probiotics and Their Association With Depression",
+"publication_year": 2016,
+"cited_by_count": 109,
+"doi": "https://doi.org/10.1176/appi.neuropsych.15120410",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M. Soledad Cepeda"
+}
+},
+{
+"author": {
+"display_name": "Eva G. Katz"
+}
+},
+{
+"author": {
+"display_name": "Clair Blacketer"
+}
+}
+],
+"abstract": "To assess the association of probiotics with depression, a large population-based cross-sectional study was conducted. National Health and Nutrition Examination Survey adult participants from 2005 through 2012 were included. Exposure was defined as having consumed any probiotic food or supplement on any of the interview days. Subjects were classified as depressed if Patient Health Questionnaire scores were ≥10. Of the 18,019 subjects included, 14.11% consumed probiotics. Unadjusted analysis suggested that subjects who consumed probiotics had lower odds of depression (OR=0.58, 95% CI=0.45-0.75). After adjustment for characteristics associated with depression and probiotic exposure, the effect was attenuated (OR=0.82, 95% CI=0.61-1.1) and no longer significant. Use of probiotics is not associated with lower rates of depression in this national sample.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1176/appi.neuropsych.15120410",
+"source": {
+"display_name": "Journal of Neuropsychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2888997326",
+"title": "Das Darmmikrobiom bei der Parkinson-Krankheit",
+"publication_year": 2018,
+"cited_by_count": 28,
+"doi": "https://doi.org/10.1007/s00115-018-0601-6",
+"type": "review",
+"language": "de",
+"authorships": [
+{
+"author": {
+"display_name": "Janis R. Bedarf"
+}
+},
+{
+"author": {
+"display_name": "Falk Hildebrand"
+}
+},
+{
+"author": {
+"display_name": "Felix Goeser"
+}
+},
+{
+"author": {
+"display_name": "Peer Bork"
+}
+},
+{
+"author": {
+"display_name": "Ullrich Wüllner"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00115-018-0601-6",
+"source": {
+"display_name": "Der Nervenarzt"
+}
+}
+},
+{
+"id": "https://openalex.org/W4283731082",
+"title": "The microbiome and gut homeostasis",
+"publication_year": 2022,
+"cited_by_count": 493,
+"doi": "https://doi.org/10.1126/science.abp9960",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jee‐Yon Lee"
+}
+},
+{
+"author": {
+"display_name": "Renée M. Tsolis"
+}
+},
+{
+"author": {
+"display_name": "Andreas J. Bäumler"
+}
+}
+],
+"abstract": "Changes in the composition of the gut microbiota are associated with many human diseases. So far, however, we have failed to define homeostasis or dysbiosis by the presence or absence of specific microbial species. The composition and function of the adult gut microbiota is governed by diet and host factors that regulate and direct microbial growth. The host delivers oxygen and nitrate to the lumen of the small intestine, which selects for bacteria that use respiration for energy production. In the colon, by contrast, the host limits the availability of oxygen and nitrate, which results in a bacterial community that specializes in fermentation for growth. Although diet influences microbiota composition, a poor diet weakens host control mechanisms that regulate the microbiota. Hence, quantifying host parameters that control microbial growth could help define homeostasis or dysbiosis and could offer alternative strategies to remediate dysbiosis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.abp9960",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2787646573",
+"title": "Gut microbiome and depression: what we know and what we need to know",
+"publication_year": 2018,
+"cited_by_count": 442,
+"doi": "https://doi.org/10.1515/revneuro-2017-0072",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gal Winter"
+}
+},
+{
+"author": {
+"display_name": "Robert A. de J. Hart"
+}
+},
+{
+"author": {
+"display_name": "Richard P.G. Charlesworth"
+}
+},
+{
+"author": {
+"display_name": "Christopher Francis Sharpley"
+}
+}
+],
+"abstract": "Gut microbiome diversity has been strongly associated with mood-relating behaviours, including major depressive disorder (MDD). This association stems from the recently characterised bi-directional communication system between the gut and the brain, mediated by neuroimmune, neuroendocrine and sensory neural pathways. While the link between gut microbiome and depression is well supported by research, a major question needing to be addressed is the causality in the connection between the two, which will support the understanding of the role that the gut microbiota play in depression. In this article, we address this question by examining a theoretical 'chronology', reviewing the evidence supporting two possible sequences of events. First, we discuss that alterations in the gut microbiota populations of specific species might contribute to depression, and secondly, that depressive states might induce modification of specific gut microbiota species and eventually contribute to more severe depression. The feasibility of both sequences is supported by pre-clinical trials. For instance, research in rodents has shown an onset of depressive behaviour following faecal transplantations from patients with MDD. On the other hand, mental induction of stress and depressive behaviour in rodents resulted in reduced gut microbiota richness and diversity. Synthesis of these chronology dynamics raises important research directions to further understand the role that gut microbiota play in mood-relating behaviours, which holds substantial potential clinical outcomes for persons who experience MDD or related depressive disorders.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1515/revneuro-2017-0072",
+"source": {
+"display_name": "Reviews in the Neurosciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2032230795",
+"title": "Enterotypes of the human gut microbiome",
+"publication_year": 2011,
+"cited_by_count": 8733,
+"doi": "https://doi.org/10.1038/nature09944",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Manimozhiyan Arumugam"
+}
+},
+{
+"author": {
+"display_name": "Jeroen Raes"
+}
+},
+{
+"author": {
+"display_name": "Éric Pelletier"
+}
+},
+{
+"author": {
+"display_name": "Denis Le Paslier"
+}
+},
+{
+"author": {
+"display_name": "Takuji Yamada"
+}
+},
+{
+"author": {
+"display_name": "Daniel R. Mende"
+}
+},
+{
+"author": {
+"display_name": "Gabriel da Rocha Fernandes"
+}
+},
+{
+"author": {
+"display_name": "Julien Tap"
+}
+},
+{
+"author": {
+"display_name": "Thomas Brüls"
+}
+},
+{
+"author": {
+"display_name": "Jean-Michel Batto"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nature09944",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W4293561756",
+"title": "The gut microbiome and depression: a review",
+"publication_year": 2022,
+"cited_by_count": 10,
+"doi": "https://doi.org/10.1080/1028415x.2022.2111745",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Clare Schrodt"
+}
+},
+{
+"author": {
+"display_name": "Anika Mahavni"
+}
+},
+{
+"author": {
+"display_name": "Griffin P.J. McNamara"
+}
+},
+{
+"author": {
+"display_name": "Morgan D. Tallman"
+}
+},
+{
+"author": {
+"display_name": "Bryanna T. Bruger"
+}
+},
+{
+"author": {
+"display_name": "Lauren R. Schwarz"
+}
+},
+{
+"author": {
+"display_name": "Anjan Kumar Bhattacharyya"
+}
+}
+],
+"abstract": "BACKGROUND: Recent explorations into the gut microbiome of humans and animals reveal implications in chronic physical and mental health disorders. Relatively little is known regarding the relationship of gut microbiome and depression. In the current review, we reviewed existing scientific data related to the gut microbiome and healthy patients versus patients with depression. Additionally, scientific literature containing the utility of microbiome interventions to improve depression symptoms was reviewed. METHODS: A PubMed and Clinical Key literature search combined the key terms 'gut,' 'microbiome,' 'bacteria,' and 'depression' to identify studies investigating these relationships. RESULTS: 76 relevant articles were identified. Human and animal studies reviewed examined marked alterations in the dominant bacterial phyla in the gut of individuals with depression, the connection between leaky gut and neuroinflammation in depression, brain regulatory centers impacted by changes in the gut microbiome, and the benefits of the addition of a probiotic/prebiotic for gut and mental health. CONCLUSIONS: The current review confirmed the suspected direct communication between the gut microbiome, brain functioning, and depression. Additionally, studies suggest antibiotics disrupt the gut microbiome. There are important implications for psychiatrists in providing opportunities for intervention and enhancement of current treatments for individuals with depression.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/1028415x.2022.2111745",
+"source": {
+"display_name": "Nutritional Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2987356303",
+"title": "The gut microbiome in neurological disorders",
+"publication_year": 2019,
+"cited_by_count": 1529,
+"doi": "https://doi.org/10.1016/s1474-4422(19)30356-4",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+},
+{
+"author": {
+"display_name": "Kenneth J. O’Riordan"
+}
+},
+{
+"author": {
+"display_name": "Kiran V. Sandhu"
+}
+},
+{
+"author": {
+"display_name": "Veronica L. Peterson"
+}
+},
+{
+"author": {
+"display_name": "Timothy G. Dinan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s1474-4422(19)30356-4",
+"source": {
+"display_name": "The Lancet Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2884935659",
+"title": "The gut microbiome in obesity",
+"publication_year": 2018,
+"cited_by_count": 317,
+"doi": "https://doi.org/10.1016/j.jfma.2018.07.009",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ching-Hung Tseng"
+}
+},
+{
+"author": {
+"display_name": "Chun‐Ying Wu"
+}
+}
+],
+"abstract": "Obesity is worldwide epidemic given its rapid growth in global prevalence. Among the risk factors contributing to obesity, human gut microbiome recently emerges with unprecedented intimacy in host metabolism and inflammation. With the advances in sequencing technology, more and more detailed understandings towards the intricate relationships linking gut microbiome and obesity have been continuously disclosed. Herein, we review studies resolving associations between gut microbiome and obesity, and then mechanistic studies tackling the roles played by gut microbes in obesogenic physiology.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jfma.2018.07.009",
+"source": {
+"display_name": "Journal of the Formosan Medical Association"
+}
+}
+},
+{
+"id": "https://openalex.org/W2020398205",
+"title": "The gut microbiome in health and in disease",
+"publication_year": 2014,
+"cited_by_count": 2046,
+"doi": "https://doi.org/10.1097/mog.0000000000000139",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andrew B. Shreiner"
+}
+},
+{
+"author": {
+"display_name": "John Y. Kao"
+}
+},
+{
+"author": {
+"display_name": "Vincent Bensan Young"
+}
+}
+],
+"abstract": "PURPOSE OF REVIEW: Recent technological advancements and expanded efforts have led to a tremendous growth in the collective knowledge of the human microbiome. This review will highlight some of the important recent findings in this area of research. RECENT FINDINGS: Studies have described the structure and functional capacity of the bacterial microbiome in the healthy state and in a variety of disease states. Downstream analyses of the functional interactions between the host and its microbiome are starting to provide mechanistic insights into these interactions. These data are anticipated to lead to new opportunities for diagnosis, prognosis, and treatment of a variety of human diseases. SUMMARY: There is a fast growing collection of data describing the structure and functional capacity of the microbiome in a variety of conditions available to the research community for consideration and further exploration. Ongoing efforts to further characterize the functions of the microbiome and the mechanisms underlying host-microbe interactions will provide a better understanding of the role of the microbiome in health and disease.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1097/mog.0000000000000139",
+"source": {
+"display_name": "Current Opinion in Gastroenterology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4406807646",
+"title": "Role of Gut Microbiome in Depression",
+"publication_year": 2025,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1007/s11940-025-00825-x",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Leena Grace Beslin"
+}
+},
+{
+"author": {
+"display_name": "Fathima Humtha S"
+}
+},
+{
+"author": {
+"display_name": "Anju R.F"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s11940-025-00825-x",
+"source": {
+"display_name": "Current Treatment Options in Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2413207665",
+"title": "The Gut Microbiome and Obesity",
+"publication_year": 2016,
+"cited_by_count": 350,
+"doi": "https://doi.org/10.1007/s11912-016-0528-7",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "George Kunnackal John"
+}
+},
+{
+"author": {
+"display_name": "Gerard E. Mullin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s11912-016-0528-7",
+"source": {
+"display_name": "Current Oncology Reports"
+}
+}
+},
+{
+"id": "https://openalex.org/W4315647119",
+"title": "The gut microbiome and hypertension",
+"publication_year": 2023,
+"cited_by_count": 332,
+"doi": "https://doi.org/10.1038/s41581-022-00654-0",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joanne A. O’Donnell"
+}
+},
+{
+"author": {
+"display_name": "Tenghao Zheng"
+}
+},
+{
+"author": {
+"display_name": "Guillaume Méric"
+}
+},
+{
+"author": {
+"display_name": "Francine Z. Marques"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41581-022-00654-0",
+"source": {
+"display_name": "Nature Reviews Nephrology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2796212438",
+"title": "Microbiome and Gut Dysbiosis",
+"publication_year": 2018,
+"cited_by_count": 311,
+"doi": "https://doi.org/10.1007/978-3-319-74932-7_13",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "José Ernesto Belizário"
+}
+},
+{
+"author": {
+"display_name": "Joel Faintuch"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-319-74932-7_13",
+"source": {
+"display_name": "Experientia supplementum"
+}
+}
+},
+{
+"id": "https://openalex.org/W2049506766",
+"title": "Bile acids and the gut microbiome",
+"publication_year": 2014,
+"cited_by_count": 1528,
+"doi": "https://doi.org/10.1097/mog.0000000000000057",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jason M. Ridlon"
+}
+},
+{
+"author": {
+"display_name": "Dae J. Kang"
+}
+},
+{
+"author": {
+"display_name": "Phillip B. Hylemon"
+}
+},
+{
+"author": {
+"display_name": "Jasmohan Singh Bajaj"
+}
+}
+],
+"abstract": "PURPOSE OF REVIEW: We examine the latest research on the emerging bile acid-gut microbiome axis and its role in health and disease. Our focus revolves around two key microbial pathways for degrading bile salts, and the impact of bile acid composition in the gut on the gut microbiome and host physiology. RECENT FINDINGS: Bile acid pool size has recently been shown to be a function of microbial metabolism of bile acids in the intestines. Recent studies have shown potential mechanisms explaining how perturbations in the microbiome affect bile acid pool size and composition. Bile acids are emerging as regulators of the gut microbiome at the highest taxonomic levels. The role of bile acids as hormones and potentiators of liver cancer is also emerging. SUMMARY: The host and microbiome appear to regulate bile acid pool size. The host produces a large, conjugated hydrophilic bile acid pool, maintained through positive-feedback antagonism of farnesoid X receptor (FXR) in intestine and liver. Members of the microbiome utilize bile acids and their conjugates resulting in agonism of FXR in intestine and liver resulting in a smaller, unconjugated hydrophobic bile acid pool. Hydrophilicity of the bile acid pool is associated with disease states. Reduced bile acid levels in the gut are associated with bacterial overgrowth and inflammation. Diet, antibiotic therapy, and disease states affect the balance of the microbiome-bile acid pool.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1097/mog.0000000000000057",
+"source": {
+"display_name": "Current Opinion in Gastroenterology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3194812684",
+"title": "Depression: A Gut “Microbiome” Feeling!",
+"publication_year": 2021,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1097/nmd.0000000000001365",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ahmed Naguy"
+}
+},
+{
+"author": {
+"display_name": "Saxby A. Pridmore"
+}
+},
+{
+"author": {
+"display_name": "Mohamed Y. Abuzeid"
+}
+},
+{
+"author": {
+"display_name": "Sri Haricharan Thiguti"
+}
+},
+{
+"author": {
+"display_name": "Bibi Alamiri"
+}
+}
+],
+"abstract": "ABSTRACT: Burgeoning body of evidence from neuroscience is pouring in highlighting a potential association between gut microbiota with the pathophysiology of depression and anxiety. Manipulation of gut microbiota may be then useful to decode this role and to provide novel therapeutics for major depressive disorder (MDD), developing microbiota-related biomarkers to stratify patients at risk and to delineate more homogeneous biotypes of MDD.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1097/nmd.0000000000001365",
+"source": {
+"display_name": "The Journal of Nervous and Mental Disease"
+}
+}
+},
+{
+"id": "https://openalex.org/W4307338134",
+"title": "Toward a Deeper Understanding of Gut Microbiome in Depression: The Promise of Clinical Applicability",
+"publication_year": 2022,
+"cited_by_count": 179,
+"doi": "https://doi.org/10.1002/advs.202203707",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lanxiang Liu"
+}
+},
+{
+"author": {
+"display_name": "Haiyang Wang"
+}
+},
+{
+"author": {
+"display_name": "Hanping Zhang"
+}
+},
+{
+"author": {
+"display_name": "Xueyi Chen"
+}
+},
+{
+"author": {
+"display_name": "Yangdong Zhang"
+}
+},
+{
+"author": {
+"display_name": "Ji Yuan Wu"
+}
+},
+{
+"author": {
+"display_name": "Libo Zhao"
+}
+},
+{
+"author": {
+"display_name": "Dongfang Wang"
+}
+},
+{
+"author": {
+"display_name": "Juncai Pu"
+}
+},
+{
+"author": {
+"display_name": "Ping Ji"
+}
+}
+],
+"abstract": "The emergence of the coronavirus disease 2019 pandemic has dramatically increased the global prevalence of depression. Unfortunately, antidepressant drugs benefit only a small minority of patients. Thus, there is an urgent need to develop new interventions. Accumulating evidence supports a causal relationship between gut microbiota dysbiosis and depression. To advance microbiota-based diagnostics and therapeutics of depression, a comprehensive overview of microbial alterations in depression is presented to identify effector microbial biomarkers. This procedure generated 215 bacterial taxa from humans and 312 from animal models. Compared to controls, depression shows significant differences in β-diversity, but no changes in microbial richness and diversity. Additionally, species-specific microbial changes are identified like increased Eggerthella in humans and decreased Acetatifactor in rodent models. Moreover, a disrupted microbiome balance and functional changes, characterized by an enrichment of pro-inflammatory bacteria (e.g., Desulfovibrio and Escherichia/Shigella) and depletion of anti-inflammatory butyrate-producing bacteria (e.g., Bifidobacterium and Faecalibacterium) are consistently shared across species. Confounding effects of geographical region, depression type, and intestinal segments are also investigated. Ultimately, a total of 178 species and subspecies probiotics are identified to alleviate the depressive phenotypes. Current findings provide a foundation for developing microbiota-based diagnostics and therapeutics and advancing microbiota-oriented precision medicine for depression.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/advs.202203707",
+"source": {
+"display_name": "Advanced Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2797402052",
+"title": "The Brain-Gut-Microbiome Axis",
+"publication_year": 2018,
+"cited_by_count": 1500,
+"doi": "https://doi.org/10.1016/j.jcmgh.2018.04.003",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Clair R. Martin"
+}
+},
+{
+"author": {
+"display_name": "Vadim Osadchiy"
+}
+},
+{
+"author": {
+"display_name": "Amir Kalani"
+}
+},
+{
+"author": {
+"display_name": "Emeran A. Mayer"
+}
+}
+],
+"abstract": "Preclinical and clinical studies have shown bidirectional interactions within the brain-gut-microbiome axis. Gut microbes communicate to the central nervous system through at least 3 parallel and interacting channels involving nervous, endocrine, and immune signaling mechanisms. The brain can affect the community structure and function of the gut microbiota through the autonomic nervous system, by modulating regional gut motility, intestinal transit and secretion, and gut permeability, and potentially through the luminal secretion of hormones that directly modulate microbial gene expression. A systems biological model is proposed that posits circular communication loops amid the brain, gut, and gut microbiome, and in which perturbation at any level can propagate dysregulation throughout the circuit. A series of largely preclinical observations implicates alterations in brain-gut-microbiome communication in the pathogenesis and pathophysiology of irritable bowel syndrome, obesity, and several psychiatric and neurologic disorders. Continued research holds the promise of identifying novel therapeutic targets and developing treatment strategies to address some of the most debilitating, costly, and poorly understood diseases.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jcmgh.2018.04.003",
+"source": {
+"display_name": "Cellular and Molecular Gastroenterology and Hepatology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2978191106",
+"title": "The gut microbiome and metabolic syndrome",
+"publication_year": 2019,
+"cited_by_count": 753,
+"doi": "https://doi.org/10.1172/jci129194",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kruttika Dabke"
+}
+},
+{
+"author": {
+"display_name": "Gustaf Hendrick"
+}
+},
+{
+"author": {
+"display_name": "Suzanne Devkota"
+}
+}
+],
+"abstract": "The metabolic syndrome (MetS) is a constellation of risk factors that, if left untreated, will often progress to greater metabolic defects such as type 2 diabetes and nonalcoholic fatty liver disease. While these risk factors have been established for over 40 years, the definition of MetS warrants reconsideration in light of the substantial data that have emerged from studies of the gut microbiome. In this Review we present the existing recent literature that supports the gut microbiome's potential influence on the various risk factors of MetS. The interplay of the intestinal microbiota with host metabolism has been shown to be mediated by a myriad of factors, including a defective gut barrier, bile acid metabolism, antibiotic use, and the pleiotropic effects of microbially produced metabolites. These data show that events that start in the gut, often in response to external cues such as diet and circadian disruption, have far-reaching effects beyond the gut.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1172/jci129194",
+"source": {
+"display_name": "Journal of Clinical Investigation"
+}
+}
+},
+{
+"id": "https://openalex.org/W3080122692",
+"title": "Gut Microbiome and Depression: How Microbes Affect the Way We Think",
+"publication_year": 2020,
+"cited_by_count": 152,
+"doi": "https://doi.org/10.7759/cureus.9966",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Therese Anne Limbaña"
+}
+},
+{
+"author": {
+"display_name": "Farah Khan"
+}
+},
+{
+"author": {
+"display_name": "Noha Eskander"
+}
+}
+],
+"abstract": "The gut microbiome serves an important role in the human body. Reportedly, one of the benefits of these microflora is on mental health. Once established, food and other dietary sources that enhance quality microbiome content in our gastrointestinal system will be a significant consideration in individuals' day to day lives. This literature review conducted a PubMed search for studies about the gut microbiome and its relation to depression. In using several Medical Subject Heading (MeSH) keywords, relevant literature was selected. A total of 26 articles were selected after applying the inclusion and exclusion criteria, and after checking the articles' accessibility. This literature would like to establish the role of the gut microbiome in depression. This study's findings showed that there is a strong association of microbiome function to mental well-being.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7759/cureus.9966",
+"source": {
+"display_name": "Cureus"
+}
+}
+},
+{
+"id": "https://openalex.org/W2139166152",
+"title": "Gut microbiome and liver diseases",
+"publication_year": 2016,
+"cited_by_count": 581,
+"doi": "https://doi.org/10.1136/gutjnl-2016-312729",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Herbert Tilg"
+}
+},
+{
+"author": {
+"display_name": "Patrice D. Cani"
+}
+},
+{
+"author": {
+"display_name": "Emeran A. Mayer"
+}
+}
+],
+"abstract": "The gut microbiota has recently evolved as a new important player in the pathophysiology of many intestinal and extraintestinal diseases. The liver is the organ which is in closest contact with the intestinal tract, and is exposed to a substantial amount of bacterial components and metabolites. Various liver disorders such as alcoholic liver disease, non-alcoholic liver disease and primary sclerosing cholangitis have been associated with an altered microbiome. This dysbiosis may influence the degree of hepatic steatosis, inflammation and fibrosis through multiple interactions with the host's immune system and other cell types. Whereas few results from clinical metagenomic studies in liver disease are available, evidence is accumulating that in liver cirrhosis an oral microbiome is overrepresented in the lower intestinal tract, potentially contributing to disease process and severity. A major role for the gut microbiota in liver disorders is also supported by the accumulating evidence that several complications of severe liver disease such as hepatic encephalopathy are efficiently treated by various prebiotics, probiotics and antibiotics. A better understanding of the gut microbiota and its components in liver diseases might provide a more complete picture of these complex disorders and also form the basis for novel therapies.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1136/gutjnl-2016-312729",
+"source": {
+"display_name": "Gut"
+}
+}
+},
+{
+"id": "https://openalex.org/W2548933161",
+"title": "The Central Nervous System and the Gut Microbiome",
+"publication_year": 2016,
+"cited_by_count": 1720,
+"doi": "https://doi.org/10.1016/j.cell.2016.10.027",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gil Sharon"
+}
+},
+{
+"author": {
+"display_name": "Timothy Robert Sampson"
+}
+},
+{
+"author": {
+"display_name": "Daniel H. Geschwind"
+}
+},
+{
+"author": {
+"display_name": "Sarkis K. Mazmanian"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cell.2016.10.027",
+"source": {
+"display_name": "Cell"
+}
+}
+},
+{
+"id": "https://openalex.org/W3140225247",
+"title": "The gut microbiome.",
+"publication_year": 2017,
+"cited_by_count": 113,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mayenaaz Sidhu"
+}
+},
+{
+"author": {
+"display_name": "David van der Poorten"
+}
+}
+],
+"abstract": "BACKGROUND: More than a trillion, mostly good, microbes live within our gastrointestinal tract and are responsible for vital metabolic, immune and nutritional functions. Dysbiosis, meaning a maladaptive imbalance of the microbiome, is associated with many common diseases and is a target for therapy. OBJECTIVE: This article provides an overview of the gut microbiome in health and disease, highlighting conditions such as Clostridium difficile infection, inflammatory bowel disease, irritable bowel syndrome, obesity and non-alcoholic fatty liver disease, with which dysbiosis is associated. Information about treatments that affect the gut microbiome, including probiotics and faecal microbiota transplant, are discussed. DISCUSSION: As our knowledge of the microbiome increases, we are likely to better understand the complex interactions that cause disease, and develop new and more effective treatments for many common conditions.",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/28376573",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W2947443559",
+"title": "The gut microbiome and epilepsy",
+"publication_year": 2019,
+"cited_by_count": 238,
+"doi": "https://doi.org/10.1016/j.ebiom.2019.05.024",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maria G. Dahlin"
+}
+},
+{
+"author": {
+"display_name": "Stefanie Prast‐Nielsen"
+}
+}
+],
+"abstract": "Recently, evidence from both animal studies and human cases has emerged that a dysbiosis in the gut may be associated with certain forms of epilepsy. The ketogenic diet is an alternative treatment of drug-resistant epilepsy, although its precise mechanism of action has been unclear. It has now been shown that the ketogenic diet changes the composition and function of the gut microbiome in epilepsy patients. Studies in mice have demonstrated that the gut microbiota was necessary for the therapeutic effect of the diet and a mechanism of action has been proposed, providing new potential strategies for treatment. Further studies are needed to confirm the clinical relevance of this discovery. Below, we will discuss the scientific evidence of the role of the microbiome in seizure disorders, the impact of the ketogenic diet on the intestinal microbiota as well as the interactions described between commonly used antiepileptic drugs and intestinal microbial communities. We also discuss the potential of modulators of the gut microbiota as possible future anti-seizure therapeutics.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ebiom.2019.05.024",
+"source": {
+"display_name": "EBioMedicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389151036",
+"title": "Gut feelings: the relations between depression, anxiety, psychotropic drugs and the gut microbiome",
+"publication_year": 2023,
+"cited_by_count": 61,
+"doi": "https://doi.org/10.1080/19490976.2023.2281360",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Siobhan Brushett"
+}
+},
+{
+"author": {
+"display_name": "Ranko Gaćeša"
+}
+},
+{
+"author": {
+"display_name": "Arnau Vich Vila"
+}
+},
+{
+"author": {
+"display_name": "Milla F. Brandao Gois"
+}
+},
+{
+"author": {
+"display_name": "Sergio Andreu‐Sánchez"
+}
+},
+{
+"author": {
+"display_name": "Johann Casper Swarte"
+}
+},
+{
+"author": {
+"display_name": "Marjolein A. Y. Klaassen"
+}
+},
+{
+"author": {
+"display_name": "Valerie Collij"
+}
+},
+{
+"author": {
+"display_name": "Trishla Sinha"
+}
+},
+{
+"author": {
+"display_name": "Laura A. Bolte"
+}
+}
+],
+"abstract": "The gut microbiome is involved in the bi-directional relationship of the gut - brain axis. As most studies of this relationship are small and do not account for use of psychotropic drugs (PTDs), we explored the relations of the gut microbiome with several internalizing disorders, while adjusting for PTDs and other relevant medications, in 7,656 Lifelines participants from the Northern Netherlands (5,522 controls and 491 participants with at least one internalizing disorder). Disorders included dysthymia, major depressive disorder (MDD), any depressive disorder (AnyDep: dysthymia or MDD), generalized anxiety disorder (GAD) and any anxiety disorder (AnyAnx: GAD, social phobia and panic disorder). Compared to controls, 17 species were associated with depressive disorders and 3 were associated with anxiety disorders. Around 90% of these associations remained significant (FDR <0.05) after adjustment for PTD use, suggesting that the disorders, not PTD use, drove these associations. Negative associations were observed for the butyrate-producing bacteria Ruminococcus bromii in participants with AnyDep and for Bifidobacterium bifidum in AnyAnx participants, along with many others. Tryptophan and glutamate synthesis modules and the 3,4-Dihydroxyphenylacetic acid synthesis module (related to dopamine metabolism) were negatively associated with MDD and/or dysthymia. After additional adjustment for functional gastrointestinal disorders and irritable bowel syndrome, these relations remained either statistically (FDR <0.05) or nominally (P < 0.05) significant. Overall, multiple bacterial species and functional modules were associated with internalizing disorders, including gut - brain relevant components, while associations to PTD use were moderate. These findings suggest that internalizing disorders rather than PTDs are associated with gut microbiome differences relative to controls.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/19490976.2023.2281360",
+"source": {
+"display_name": "Gut Microbes"
+}
+}
+},
+{
+"id": "https://openalex.org/W3003571560",
+"title": "The gut microbiome",
+"publication_year": 2020,
+"cited_by_count": 108,
+"doi": "https://doi.org/10.1038/d41586-020-00194-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Herb Brody"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/d41586-020-00194-2",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2808249516",
+"title": "The Gut Microbiome as a Major Regulator of the Gut-Skin Axis",
+"publication_year": 2018,
+"cited_by_count": 855,
+"doi": "https://doi.org/10.3389/fmicb.2018.01459",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Iman Salem"
+}
+},
+{
+"author": {
+"display_name": "Amy E. Ramser"
+}
+},
+{
+"author": {
+"display_name": "Nancy C. Isham"
+}
+},
+{
+"author": {
+"display_name": "Mahmoud Afif Ghannoum"
+}
+}
+],
+"abstract": "The adult intestine hosts a myriad of diverse bacterial species that reside mostly in the lower gut maintaining a symbiosis with the human habitat. In the current review, we describe the neoteric advancement in our comprehension of how the gut microbiota communicates with the skin as one of the main regulators in the gut-skin axis. We attempted to explore how this potential link affects skin differentiation and keratinization, its influence on modulating the cutaneous immune response in various diseases, and finally how to take advantage of this communication in the control of different skin conditions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fmicb.2018.01459",
+"source": {
+"display_name": "Frontiers in Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2748937739",
+"title": "Alterations of the Gut Microbiome in Hypertension",
+"publication_year": 2017,
+"cited_by_count": 556,
+"doi": "https://doi.org/10.3389/fcimb.2017.00381",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qiulong Yan"
+}
+},
+{
+"author": {
+"display_name": "Yifang Gu"
+}
+},
+{
+"author": {
+"display_name": "Xiangchun Li"
+}
+},
+{
+"author": {
+"display_name": "Wei Qiang Yang"
+}
+},
+{
+"author": {
+"display_name": "Liqiu Jia"
+}
+},
+{
+"author": {
+"display_name": "Changming Chen"
+}
+},
+{
+"author": {
+"display_name": "Xiuyan Han"
+}
+},
+{
+"author": {
+"display_name": "Yukun Huang"
+}
+},
+{
+"author": {
+"display_name": "Lizhe Zhao"
+}
+},
+{
+"author": {
+"display_name": "Peng Li"
+}
+}
+],
+"abstract": "Introduction: Human gut microbiota is believed to be directly or indirectly involved in cardiovascular diseases and hypertension. However, the identification and functional status of the hypertension-related gut microbe(s) have not yet been surveyed in a comprehensive manner. Methods: Here we characterized the gut microbiome in hypertension status by comparing fecal samples of 60 patients with primary hypertension and 60 gender-, age-, and body weight-matched healthy controls based on whole-metagenome shotgun sequencing. Results: Hypertension implicated a remarkable gut dysbiosis with significant reduction in within-sample diversity and shift in microbial composition. Metagenome-wide association study (MGWAS) revealed 53,953 microbial genes that differ in distribution between the patients and healthy controls (false discovery rate, 0.05) and can be grouped into 68 clusters representing bacterial species. Opportunistic pathogenic taxa, such as, Klebsiella spp., Streptococcus spp., and Parabacteroides merdae were frequently distributed in hypertensive gut microbiome, whereas the short-chain fatty acid producer, such as, Roseburia spp. and Faecalibacterium prausnitzii, were higher in controls. The number of hypertension-associated species also showed stronger correlation to the severity of disease. Functionally, the hypertensive gut microbiome exhibited higher membrane transport, lipopolysaccharide biosynthesis and steroid degradation, while in controls the metabolism of amino acid, cofactors and vitamins was found to be higher. We further provided the microbial markers for disease discrimination and achieved an area under the receiver operator characteristic curve (AUC) of 0.78, demonstrating the potential of gut microbiota in prediction of hypertension. Conclusion: These findings represent specific alterations in microbial diversity, genes, species and functions of the hypertensive gut microbiome. Further studies on the causality relationship between hypertension and gut microbiota will offer new prospects for treating and preventing the hypertension and its associated diseases.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fcimb.2017.00381",
+"source": {
+"display_name": "Frontiers in Cellular and Infection Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2771596715",
+"title": "Gut Microbiome and Antibiotics",
+"publication_year": 2017,
+"cited_by_count": 222,
+"doi": "https://doi.org/10.1016/j.arcmed.2017.11.004",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tadasu Iizumi"
+}
+},
+{
+"author": {
+"display_name": "Thomas Battaglia"
+}
+},
+{
+"author": {
+"display_name": "Victoria E Ruiz"
+}
+},
+{
+"author": {
+"display_name": "Guillermo I. Perez Perez"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.arcmed.2017.11.004",
+"source": {
+"display_name": "Archives of Medical Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2475440896",
+"title": "Darmmikrobiom und Psyche: der Paradigmenwechsel im Konzept der Hirn-Darm-Achse",
+"publication_year": 2016,
+"cited_by_count": 12,
+"doi": "https://doi.org/10.1007/s15006-016-8304-z",
+"type": "article",
+"language": "de",
+"authorships": [
+{
+"author": {
+"display_name": "Peter C. Konturek"
+}
+},
+{
+"author": {
+"display_name": "Yurdagül Zopf"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s15006-016-8304-z",
+"source": {
+"display_name": "MMW - Fortschritte der Medizin"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385240643",
+"title": "Antibiotic perturbations to the gut microbiome",
+"publication_year": 2023,
+"cited_by_count": 537,
+"doi": "https://doi.org/10.1038/s41579-023-00933-y",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Skye R. S. Fishbein"
+}
+},
+{
+"author": {
+"display_name": "Bejan Mahmud"
+}
+},
+{
+"author": {
+"display_name": "Gautam Dantas"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41579-023-00933-y",
+"source": {
+"display_name": "Nature Reviews Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2153615941",
+"title": "The gut microbiome as therapeutic target",
+"publication_year": 2011,
+"cited_by_count": 431,
+"doi": "https://doi.org/10.1016/j.pharmthera.2011.01.012",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patrice D. Cani"
+}
+},
+{
+"author": {
+"display_name": "Nathalie M. Delzenne"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.pharmthera.2011.01.012",
+"source": {
+"display_name": "Pharmacology & Therapeutics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2125784987",
+"title": "Human Genetics Shape the Gut Microbiome",
+"publication_year": 2014,
+"cited_by_count": 3691,
+"doi": "https://doi.org/10.1016/j.cell.2014.09.053",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Julia K. Goodrich"
+}
+},
+{
+"author": {
+"display_name": "Jillian L. Waters"
+}
+},
+{
+"author": {
+"display_name": "Angela C. Poole"
+}
+},
+{
+"author": {
+"display_name": "Jessica L. Sutter"
+}
+},
+{
+"author": {
+"display_name": "Omry Koren"
+}
+},
+{
+"author": {
+"display_name": "Ran Blekhman"
+}
+},
+{
+"author": {
+"display_name": "Michelle Beaumont"
+}
+},
+{
+"author": {
+"display_name": "Will Van Treuren"
+}
+},
+{
+"author": {
+"display_name": "Rob D. Knight"
+}
+},
+{
+"author": {
+"display_name": "Jordana T. Bell"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cell.2014.09.053",
+"source": {
+"display_name": "Cell"
+}
+}
+},
+{
+"id": "https://openalex.org/W3108994080",
+"title": "The Healthy Microbiome—What Is the Definition of a Healthy Gut Microbiome?",
+"publication_year": 2020,
+"cited_by_count": 442,
+"doi": "https://doi.org/10.1053/j.gastro.2020.09.057",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fergus Shanahan"
+}
+},
+{
+"author": {
+"display_name": "Tarini Shankar Ghosh"
+}
+},
+{
+"author": {
+"display_name": "Paul William O’Toole"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1053/j.gastro.2020.09.057",
+"source": {
+"display_name": "Gastroenterology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2761210275",
+"title": "Gut microbiome alterations in Alzheimer’s disease",
+"publication_year": 2017,
+"cited_by_count": 2422,
+"doi": "https://doi.org/10.1038/s41598-017-13601-y",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nicholas M. Vogt"
+}
+},
+{
+"author": {
+"display_name": "Robert L. Kerby"
+}
+},
+{
+"author": {
+"display_name": "Kimberly A. Dill‐McFarland"
+}
+},
+{
+"author": {
+"display_name": "Sandra J. Harding"
+}
+},
+{
+"author": {
+"display_name": "Andrew P. Merluzzi"
+}
+},
+{
+"author": {
+"display_name": "Sterling C. Johnson"
+}
+},
+{
+"author": {
+"display_name": "Cynthia M. Carlsson"
+}
+},
+{
+"author": {
+"display_name": "Sanjay Asthana"
+}
+},
+{
+"author": {
+"display_name": "Henrik Zetterberg"
+}
+},
+{
+"author": {
+"display_name": "Kaj Blennow"
+}
+}
+],
+"abstract": "Alzheimer's disease (AD) is the most common form of dementia. However, the etiopathogenesis of this devastating disease is not fully understood. Recent studies in rodents suggest that alterations in the gut microbiome may contribute to amyloid deposition, yet the microbial communities associated with AD have not been characterized in humans. Towards this end, we characterized the bacterial taxonomic composition of fecal samples from participants with and without a diagnosis of dementia due to AD. Our analyses revealed that the gut microbiome of AD participants has decreased microbial diversity and is compositionally distinct from control age- and sex-matched individuals. We identified phylum- through genus-wide differences in bacterial abundance including decreased Firmicutes, increased Bacteroidetes, and decreased Bifidobacterium in the microbiome of AD participants. Furthermore, we observed correlations between levels of differentially abundant genera and cerebrospinal fluid (CSF) biomarkers of AD. These findings add AD to the growing list of diseases associated with gut microbial alterations, as well as suggest that gut bacterial communities may be a target for therapeutic intervention.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41598-017-13601-y",
+"source": {
+"display_name": "Scientific Reports"
+}
+}
+},
+{
+"id": "https://openalex.org/W2568103666",
+"title": "Molekulare Darmmikrobiomdiagnostik: Einblick in unser anderes Genom",
+"publication_year": 2017,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1007/s11377-016-0129-x",
+"type": "article",
+"language": "de",
+"authorships": [
+{
+"author": {
+"display_name": "Philip C Rosenstiel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s11377-016-0129-x",
+"source": {
+"display_name": "Die Gastroenterologie"
+}
+}
+},
+{
+"id": "https://openalex.org/W2549009399",
+"title": "Nutrition and the gut microbiome in the elderly",
+"publication_year": 2016,
+"cited_by_count": 339,
+"doi": "https://doi.org/10.1080/19490976.2016.1256525",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nuria Salazar"
+}
+},
+{
+"author": {
+"display_name": "Lorena Valdés-Varela"
+}
+},
+{
+"author": {
+"display_name": "Sónia González"
+}
+},
+{
+"author": {
+"display_name": "Miguel Gueimonde"
+}
+},
+{
+"author": {
+"display_name": "Clara G. de los Reyes‐Gavilán"
+}
+}
+],
+"abstract": "The gut microbiota is the assembly of microorganisms living in our intestine and their genomes are known as the microbiome. The correct composition and functionality of this microbiome is essential for maintaining a \"healthy status.\" Aging is related to changes in the gut microbiota which are frequently associated with physiological modifications of the gastrointestinal tract, as well as, to changes in dietary patterns, together with a concomitant decline in cognitive and immune function, all together contributing to frailty. Therefore, nutritional strategies directed at restoring the microbiota in the elderly have to be addressed from a global perspective, considering not only the microbiota but also other extra-intestinal targets of action. The present review aims at summarizing the current knowledge on intestinal microbiota alterations and other functions impaired in the elderly and to analyze tools for implementing nutritional strategies, through the use of probiotics, prebiotics or specific nutrients in order to counterbalance such alterations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/19490976.2016.1256525",
+"source": {
+"display_name": "Gut Microbes"
+}
+}
+},
+{
+"id": "https://openalex.org/W2087278385",
+"title": "Gut microbiome of the Hadza hunter-gatherers",
+"publication_year": 2014,
+"cited_by_count": 1510,
+"doi": "https://doi.org/10.1038/ncomms4654",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stephanie L. Schnorr"
+}
+},
+{
+"author": {
+"display_name": "Marco Candela"
+}
+},
+{
+"author": {
+"display_name": "Simone Rampelli"
+}
+},
+{
+"author": {
+"display_name": "Manuela Centanni"
+}
+},
+{
+"author": {
+"display_name": "Clarissa Consolandi"
+}
+},
+{
+"author": {
+"display_name": "Giulia Basaglia"
+}
+},
+{
+"author": {
+"display_name": "Silvia Turroni"
+}
+},
+{
+"author": {
+"display_name": "Elena Biagi"
+}
+},
+{
+"author": {
+"display_name": "Clelia Peano"
+}
+},
+{
+"author": {
+"display_name": "Marco Severgnini"
+}
+}
+],
+"abstract": "Human gut microbiota directly influences health and provides an extra means of adaptive potential to different lifestyles. To explore variation in gut microbiota and to understand how these bacteria may have co-evolved with humans, here we investigate the phylogenetic diversity and metabolite production of the gut microbiota from a community of human hunter-gatherers, the Hadza of Tanzania. We show that the Hadza have higher levels of microbial richness and biodiversity than Italian urban controls. Further comparisons with two rural farming African groups illustrate other features unique to Hadza that can be linked to a foraging lifestyle. These include absence of Bifidobacterium and differences in microbial composition between the sexes that probably reflect sexual division of labour. Furthermore, enrichment in Prevotella, Treponema and unclassified Bacteroidetes, as well as a peculiar arrangement of Clostridiales taxa, may enhance the Hadza's ability to digest and extract valuable nutrition from fibrous plant foods.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/ncomms4654",
+"source": {
+"display_name": "Nature Communications"
+}
+}
+},
+{
+"id": "https://openalex.org/W4210377299",
+"title": "Gut microbiome and health: mechanistic insights",
+"publication_year": 2022,
+"cited_by_count": 2803,
+"doi": "https://doi.org/10.1136/gutjnl-2021-326789",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Willem M. de Vos"
+}
+},
+{
+"author": {
+"display_name": "Herbert Tilg"
+}
+},
+{
+"author": {
+"display_name": "Matthias Van Hul"
+}
+},
+{
+"author": {
+"display_name": "Patrice D. Cani"
+}
+}
+],
+"abstract": "The gut microbiota is now considered as one of the key elements contributing to the regulation of host health. Virtually all our body sites are colonised by microbes suggesting different types of crosstalk with our organs. Because of the development of molecular tools and techniques (ie, metagenomic, metabolomic, lipidomic, metatranscriptomic), the complex interactions occurring between the host and the different microorganisms are progressively being deciphered. Nowadays, gut microbiota deviations are linked with many diseases including obesity, type 2 diabetes, hepatic steatosis, intestinal bowel diseases (IBDs) and several types of cancer. Thus, suggesting that various pathways involved in immunity, energy, lipid and glucose metabolism are affected. In this review, specific attention is given to provide a critical evaluation of the current understanding in this field. Numerous molecular mechanisms explaining how gut bacteria might be causally linked with the protection or the onset of diseases are discussed. We examine well-established metabolites (ie, short-chain fatty acids, bile acids, trimethylamine N-oxide) and extend this to more recently identified molecular actors (ie, endocannabinoids, bioactive lipids, phenolic-derived compounds, advanced glycation end products and enterosynes) and their specific receptors such as peroxisome proliferator-activated receptor alpha (PPARα) and gamma (PPARγ), aryl hydrocarbon receptor (AhR), and G protein-coupled receptors (ie, GPR41, GPR43, GPR119, Takeda G protein-coupled receptor 5). Altogether, understanding the complexity and the molecular aspects linking gut microbes to health will help to set the basis for novel therapies that are already being developed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1136/gutjnl-2021-326789",
+"source": {
+"display_name": "Gut"
+}
+}
+},
+{
+"id": "https://openalex.org/W2155882037",
+"title": "Experimental models of the gut microbiome",
+"publication_year": 2013,
+"cited_by_count": 317,
+"doi": "https://doi.org/10.1016/j.bpg.2013.03.002",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Koen Venema"
+}
+},
+{
+"author": {
+"display_name": "Pieter Van den Abbeele"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.bpg.2013.03.002",
+"source": {
+"display_name": "Best Practice & Research Clinical Gastroenterology"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2132929849",
+"title": "Gut–brain axis: how the microbiome influences anxiety and depression",
+"publication_year": 2013,
+"cited_by_count": 2944,
+"doi": "https://doi.org/10.1016/j.tins.2013.01.005",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jane Allyson Foster"
+}
+},
+{
+"author": {
+"display_name": "Karen‐Anne McVey Neufeld"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.tins.2013.01.005",
+"source": {
+"display_name": "Trends in Neurosciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W1977804070",
+"title": "Altered fecal microbiota composition in patients with major depressive disorder",
+"publication_year": 2015,
+"cited_by_count": 2584,
+"doi": "https://doi.org/10.1016/j.bbi.2015.03.016",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hai‐yin Jiang"
+}
+},
+{
+"author": {
+"display_name": "Zongxin Ling"
+}
+},
+{
+"author": {
+"display_name": "Yonghua Zhang"
+}
+},
+{
+"author": {
+"display_name": "Hongjin Mao"
+}
+},
+{
+"author": {
+"display_name": "Zhanping Ma"
+}
+},
+{
+"author": {
+"display_name": "Yan Yin"
+}
+},
+{
+"author": {
+"display_name": "Weihong Wang"
+}
+},
+{
+"author": {
+"display_name": "Wenxin Tang"
+}
+},
+{
+"author": {
+"display_name": "Zhonglin Tan"
+}
+},
+{
+"author": {
+"display_name": "Jianfei Shi"
+}
+}
+],
+"abstract": "Studies using animal models have shown that depression affects the stability of the microbiota, but the actual structure and composition in patients with major depressive disorder (MDD) are not well understood. Here, we analyzed fecal samples from 46 patients with depression (29 active-MDD and 17 responded-MDD) and 30 healthy controls (HCs). High-throughput pyrosequencing showed that, according to the Shannon index, increased fecal bacterial α-diversity was found in the active-MDD (A-MDD) vs. the HC group but not in the responded-MDD (R-MDD) vs. the HC group. Bacteroidetes, Proteobacteria, and Actinobacteria strongly increased in level, whereas that of Firmicutes was significantly reduced in the A-MDD and R-MDD groups compared with the HC group. Despite profound interindividual variability, levels of several predominant genera were significantly different between the MDD and HC groups. Most notably, the MDD groups had increased levels of Enterobacteriaceae and Alistipes but reduced levels of Faecalibacterium. A negative correlation was observed between Faecalibacterium and the severity of depressive symptoms. These findings enable a better understanding of changes in the fecal microbiota composition in such patients, showing either a predominance of some potentially harmful bacterial groups or a reduction in beneficial bacterial genera. Further studies are warranted to elucidate the temporal and causal relationships between gut microbiota and depression and to evaluate the suitability of the microbiome as a biomarker.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.bbi.2015.03.016",
+"source": {
+"display_name": "Brain Behavior and Immunity"
+}
+}
+},
+{
+"id": "https://openalex.org/W2913620138",
+"title": "The neuroactive potential of the human gut microbiota in quality of life and depression",
+"publication_year": 2019,
+"cited_by_count": 2273,
+"doi": "https://doi.org/10.1038/s41564-018-0337-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mireia Valles‐Colomer"
+}
+},
+{
+"author": {
+"display_name": "Gwen Falony"
+}
+},
+{
+"author": {
+"display_name": "Youssef Darzi"
+}
+},
+{
+"author": {
+"display_name": "Ettje F. Tigchelaar"
+}
+},
+{
+"author": {
+"display_name": "Jun Wang"
+}
+},
+{
+"author": {
+"display_name": "Raul Yhossef Tito"
+}
+},
+{
+"author": {
+"display_name": "Carmen Schiweck"
+}
+},
+{
+"author": {
+"display_name": "Alexander M Kurilshikov"
+}
+},
+{
+"author": {
+"display_name": "Marie Joossens"
+}
+},
+{
+"author": {
+"display_name": "Cisca Wijmenga"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41564-018-0337-x",
+"source": {
+"display_name": "Nature Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2337492846",
+"title": "Gut microbiome remodeling induces depressive-like behaviors through a pathway mediated by the host’s metabolism",
+"publication_year": 2016,
+"cited_by_count": 2264,
+"doi": "https://doi.org/10.1038/mp.2016.44",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peng Zheng"
+}
+},
+{
+"author": {
+"display_name": "Benhua Zeng"
+}
+},
+{
+"author": {
+"display_name": "Chunjiang Zhou"
+}
+},
+{
+"author": {
+"display_name": "Menghan Liu"
+}
+},
+{
+"author": {
+"display_name": "Z Fang"
+}
+},
+{
+"author": {
+"display_name": "X Xu"
+}
+},
+{
+"author": {
+"display_name": "Li Zeng"
+}
+},
+{
+"author": {
+"display_name": "J Chen"
+}
+},
+{
+"author": {
+"display_name": "S Fan"
+}
+},
+{
+"author": {
+"display_name": "Xin Du"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/mp.2016.44",
+"source": {
+"display_name": "Molecular Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W3026296114",
+"title": "The Genus Alistipes: Gut Bacteria With Emerging Implications to Inflammation, Cancer, and Mental Health",
+"publication_year": 2020,
+"cited_by_count": 1951,
+"doi": "https://doi.org/10.3389/fimmu.2020.00906",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bianca J. Parker"
+}
+},
+{
+"author": {
+"display_name": "Pamela A. Wearsch"
+}
+},
+{
+"author": {
+"display_name": "A.C.M. Veloo"
+}
+},
+{
+"author": {
+"display_name": "Alexander Rodriguez‐Palacios"
+}
+}
+],
+"abstract": "Alistipes is a relatively new genus of bacteria isolated primarily from medical clinical samples, although at a low rate compared to other genus members of the Bacteroidetes phylum, which are highly relevant in dysbiosis and disease. According to the taxonomy database at The National Center for Biotechnology Information, the genus consists of 13 species: Alistipes finegoldii, Alistipes putredinis, Alistipes onderdonkii, Alistipes shahii, Alistipes indistinctus, Alistipes senegalensis, Alistipes timonensis, Alistipes obesi, Alistipes ihumii, Alistipes inops, Alistipes megaguti, Alistipes provencensis, and Alistipes massiliensis. Alistipes communis and A. dispar, and the subspecies A. Onderdonkii subspecies vulgaris (vs. onderdonkii subsp.) are the newest strains featured outside that list. Although typically isolated from the human gut microbiome various species of this genus have been isolated from patients suffering from appendicitis, and abdominal and rectal abscess. It is possible that as Alistipes spp. emerge, their identification in clinical samples may be underrepresented as novel MS-TOF methods may not be fully capable to discriminate distinct species as separate since it will require the upgrading of MS-TOF identification databases. In terms of pathogenicity, there is contrasting evidence indicating that Alistipes may have protective effects against some diseases, including liver fibrosis, colitis, cancer immunotherapy, and cardiovascular disease. In contrast, other studies indicate Alistipes is pathogenic in colorectal cancer and is associated with mental signs of depression. Gut dysbiosis seems to play a role in determining the compositional abundance of Alistipes in the feces (e.g., in non-alcoholic steatohepatitis, hepatic encephalopathy, and liver fibrosis). Since Alistipes is a relatively recent sub-branch genus of the Bacteroidetes phylum, and since Bacteroidetes are commonly associated with chronic intestinal inflammation, this narrative review illustrates emerging immunological and mechanistic implications by which Alistipes spp. correlate with human health.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fimmu.2020.00906",
+"source": {
+"display_name": "Frontiers in Immunology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2548933161",
+"title": "The Central Nervous System and the Gut Microbiome",
+"publication_year": 2016,
+"cited_by_count": 1720,
+"doi": "https://doi.org/10.1016/j.cell.2016.10.027",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gil Sharon"
+}
+},
+{
+"author": {
+"display_name": "Timothy Robert Sampson"
+}
+},
+{
+"author": {
+"display_name": "Daniel H. Geschwind"
+}
+},
+{
+"author": {
+"display_name": "Sarkis K. Mazmanian"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cell.2016.10.027",
+"source": {
+"display_name": "Cell"
+}
+}
+},
+{
+"id": "https://openalex.org/W2597385024",
+"title": "Stress & the gut-brain axis: Regulation by the microbiome",
+"publication_year": 2017,
+"cited_by_count": 1460,
+"doi": "https://doi.org/10.1016/j.ynstr.2017.03.001",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jane Allyson Foster"
+}
+},
+{
+"author": {
+"display_name": "Linda Rinaman"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+}
+],
+"abstract": "The importance of the gut-brain axis in regulating stress-related responses has long been appreciated. More recently, the microbiota has emerged as a key player in the control of this axis, especially during conditions of stress provoked by real or perceived homeostatic challenge. Diet is one of the most important modifying factors of the microbiota-gut-brain axis. The routes of communication between the microbiota and brain are slowly being unravelled, and include the vagus nerve, gut hormone signaling, the immune system, tryptophan metabolism, and microbial metabolites such as short chain fatty acids. The importance of the early life gut microbiota in shaping later health outcomes also is emerging. Results from preclinical studies indicate that alterations of the early microbial composition by way of antibiotic exposure, lack of breastfeeding, birth by Caesarean section, infection, stress exposure, and other environmental influences - coupled with the influence of host genetics - can result in long-term modulation of stress-related physiology and behaviour. The gut microbiota has been implicated in a variety of stress-related conditions including anxiety, depression and irritable bowel syndrome, although this is largely based on animal studies or correlative analysis in patient populations. Additional research in humans is sorely needed to reveal the relative impact and causal contribution of the microbiome to stress-related disorders. In this regard, the concept of psychobiotics is being developed and refined to encompass methods of targeting the microbiota in order to positively impact mental health outcomes. At the 2016 Neurobiology of Stress Workshop in Newport Beach, CA, a group of experts presented the symposium \"The Microbiome: Development, Stress, and Disease\". This report summarizes and builds upon some of the key concepts in that symposium within the context of how microbiota might influence the neurobiology of stress.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ynstr.2017.03.001",
+"source": {
+"display_name": "Neurobiology of Stress"
+}
+}
+},
+{
+"id": "https://openalex.org/W2113842526",
+"title": "Breaking down the barriers: the gut microbiome, intestinal permeability and stress-related psychiatric disorders",
+"publication_year": 2015,
+"cited_by_count": 1341,
+"doi": "https://doi.org/10.3389/fncel.2015.00392",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Richard Kelly"
+}
+},
+{
+"author": {
+"display_name": "Paul J. Kennedy"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+},
+{
+"author": {
+"display_name": "Timothy G. Dinan"
+}
+},
+{
+"author": {
+"display_name": "Gerard A. Clarke"
+}
+},
+{
+"author": {
+"display_name": "Niall P. Hyland"
+}
+}
+],
+"abstract": "The emerging links between our gut microbiome and the central nervous system (CNS) are regarded as a paradigm shift in neuroscience with possible implications for not only understanding the pathophysiology of stress-related psychiatric disorders, but also their treatment. Thus the gut microbiome and its influence on host barrier function is positioned to be a critical node within the brain-gut axis. Mounting preclinical evidence broadly suggests that the gut microbiota can modulate brain development, function and behavior by immune, endocrine and neural pathways of the brain-gut-microbiota axis. Detailed mechanistic insights explaining these specific interactions are currently underdeveloped. However, the concept that a \"leaky gut\" may facilitate communication between the microbiota and these key signaling pathways has gained traction. Deficits in intestinal permeability may underpin the chronic low-grade inflammation observed in disorders such as depression and the gut microbiome plays a critical role in regulating intestinal permeability. In this review we will discuss the possible role played by the gut microbiota in maintaining intestinal barrier function and the CNS consequences when it becomes disrupted. We will draw on both clinical and preclinical evidence to support this concept as well as the key features of the gut microbiota which are necessary for normal intestinal barrier function.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fncel.2015.00392",
+"source": {
+"display_name": "Frontiers in Cellular Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2568352511",
+"title": "The Microbiome-Gut-Brain Axis in Health and Disease",
+"publication_year": 2017,
+"cited_by_count": 1334,
+"doi": "https://doi.org/10.1016/j.gtc.2016.09.007",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Timothy G. Dinan"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+}
+],
+"abstract": "Gut microbes are capable of producing most neurotransmitters found in the human brain. While these neurotransmitters primarily act locally in the gut, modulating the enteric nervous system, evidence is now accumulating to support the view that gut microbes through multiple mechanisms can influence central neurochemistry and behavior. This has been described as a fundamental paradigm shift in neuroscience. Bifidobacteria for example can produce and increase plasma levels of the serotonin precursor tryptophan, which is fundamental in regulating mood, appetite and gastrointestinal function. Certain Lactobacilli have been shown to produce gamma-aminobutyric acid (GABA) and to alter brain GABA receptor expression and behavior.IBS is regarded as the prototypic disorder of the brain-gut-microbiota axis which can be responsive to probiotic therapy. Recently, the concept of a psychobiotic has been introduced in the literature.A psychobiotic is a bacteria which when ingested in adequate amounts can have a positive mental health benefit. Translational studies indicate that certain bacteria may impact upon stress responses and cognitive functioning. Manipulating the gut microbiota with psychobiotics, prebiotics or even antibiotics offers a novel approach to altering brain function and treating gut-brain axis disorders such as depression and autism. Key Points• Gut microbes can communicate with the brain through a variety of routes including the vagus nerve, short chain fatty acids, cytokines and tryptophan • Psychobiotics are bacteria which when ingested in adequate amounts produce a positive mental health benefit.• The brain-gut-microbiota axis represents a paradigm shift in neuroscience and provides a novel target for treating not just IBS but conditions such as depression, autism and Parkinson's disease.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.gtc.2016.09.007",
+"source": {
+"display_name": "Gastroenterology Clinics of North America"
+}
+}
+},
+{
+"id": "https://openalex.org/W2957585395",
+"title": "Gut Microbiome: Profound Implications for Diet and Disease",
+"publication_year": 2019,
+"cited_by_count": 1329,
+"doi": "https://doi.org/10.3390/nu11071613",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ronald D. Hills"
+}
+},
+{
+"author": {
+"display_name": "Benjamin Pontefract"
+}
+},
+{
+"author": {
+"display_name": "Hillary R. Mishcon"
+}
+},
+{
+"author": {
+"display_name": "Cody A. Black"
+}
+},
+{
+"author": {
+"display_name": "Steven C. Sutton"
+}
+},
+{
+"author": {
+"display_name": "Cory R. Theberge"
+}
+}
+],
+"abstract": "The gut microbiome plays an important role in human health and influences the development of chronic diseases ranging from metabolic disease to gastrointestinal disorders and colorectal cancer. Of increasing prevalence in Western societies, these conditions carry a high burden of care. Dietary patterns and environmental factors have a profound effect on shaping gut microbiota in real time. Diverse populations of intestinal bacteria mediate their beneficial effects through the fermentation of dietary fiber to produce short-chain fatty acids, endogenous signals with important roles in lipid homeostasis and reducing inflammation. Recent progress shows that an individual's starting microbial profile is a key determinant in predicting their response to intervention with live probiotics. The gut microbiota is complex and challenging to characterize. Enterotypes have been proposed using metrics such as alpha species diversity, the ratio of Firmicutes to Bacteroidetes phyla, and the relative abundance of beneficial genera (e.g., Bifidobacterium, Akkermansia) versus facultative anaerobes (E. coli), pro-inflammatory Ruminococcus, or nonbacterial microbes. Microbiota composition and relative populations of bacterial species are linked to physiologic health along different axes. We review the role of diet quality, carbohydrate intake, fermentable FODMAPs, and prebiotic fiber in maintaining healthy gut flora. The implications are discussed for various conditions including obesity, diabetes, irritable bowel syndrome, inflammatory bowel disease, depression, and cardiovascular disease.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.3390/nu11071613",
+"source": {
+"display_name": "Nutrients"
+}
+}
+},
+{
+"id": "https://openalex.org/W1998585277",
+"title": "Gut Microbes and the Brain: Paradigm Shift in Neuroscience",
+"publication_year": 2014,
+"cited_by_count": 1257,
+"doi": "https://doi.org/10.1523/jneurosci.3299-14.2014",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Emeran A. Mayer"
+}
+},
+{
+"author": {
+"display_name": "Rob D. Knight"
+}
+},
+{
+"author": {
+"display_name": "Sarkis K. Mazmanian"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+},
+{
+"author": {
+"display_name": "Kirsten Tillisch"
+}
+}
+],
+"abstract": "The discovery of the size and complexity of the human microbiome has resulted in an ongoing reevaluation of many concepts of health and disease, including diseases affecting the CNS. A growing body of preclinical literature has demonstrated bidirectional signaling between the brain and the gut microbiome, involving multiple neurocrine and endocrine signaling mechanisms. While psychological and physical stressors can affect the composition and metabolic activity of the gut microbiota, experimental changes to the gut microbiome can affect emotional behavior and related brain systems. These findings have resulted in speculation that alterations in the gut microbiome may play a pathophysiological role in human brain diseases, including autism spectrum disorder, anxiety, depression, and chronic pain. Ongoing large-scale population-based studies of the gut microbiome and brain imaging studies looking at the effect of gut microbiome modulation on brain responses to emotion-related stimuli are seeking to validate these speculations. This article is a summary of emerging topics covered in a symposium and is not meant to be a comprehensive review of the subject.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1523/jneurosci.3299-14.2014",
+"source": {
+"display_name": "Journal of Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W3153993009",
+"title": "Does the epithelial barrier hypothesis explain the increase in allergy, autoimmunity and other chronic conditions?",
+"publication_year": 2021,
+"cited_by_count": 1173,
+"doi": "https://doi.org/10.1038/s41577-021-00538-7",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cezmi A. Akdiş"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41577-021-00538-7",
+"source": {
+"display_name": "Nature reviews. Immunology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2590245531",
+"title": "Targeting the Microbiota-Gut-Brain Axis: Prebiotics Have Anxiolytic and Antidepressant-like Effects and Reverse the Impact of Chronic Stress in Mice",
+"publication_year": 2017,
+"cited_by_count": 1087,
+"doi": "https://doi.org/10.1016/j.biopsych.2016.12.031",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aurelijus Burokas"
+}
+},
+{
+"author": {
+"display_name": "Silvia Arboleya"
+}
+},
+{
+"author": {
+"display_name": "Rachel D. Moloney"
+}
+},
+{
+"author": {
+"display_name": "Veronica L. Peterson"
+}
+},
+{
+"author": {
+"display_name": "Kiera Murphy"
+}
+},
+{
+"author": {
+"display_name": "Gerard A. Clarke"
+}
+},
+{
+"author": {
+"display_name": "Catherine Stanton"
+}
+},
+{
+"author": {
+"display_name": "Timothy G. Dinan"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+}
+],
+"abstract": "BACKGROUND: The realization that the microbiota-gut-brain axis plays a critical role in health and disease, including neuropsychiatric disorders, is rapidly advancing. Nurturing a beneficial gut microbiome with prebiotics, such as fructo-oligosaccharides (FOS) and galacto-oligosaccharides (GOS), is an appealing but underinvestigated microbiota manipulation. Here we tested whether chronic prebiotic treatment modifies behavior across domains relevant to anxiety, depression, cognition, stress response, and social behavior. METHODS: C57BL/6J male mice were administered FOS, GOS, or a combination of FOS+GOS for 3 weeks prior to testing. Plasma corticosterone, microbiota composition, and cecal short-chain fatty acids were measured. In addition, FOS+GOS- or water-treated mice were also exposed to chronic psychosocial stress, and behavior, immune, and microbiota parameters were assessed. RESULTS: Chronic prebiotic FOS+GOS treatment exhibited both antidepressant and anxiolytic effects. Moreover, the administration of GOS and the FOS+GOS combination reduced stress-induced corticosterone release. Prebiotics modified specific gene expression in the hippocampus and hypothalamus. Regarding short-chain fatty acid concentrations, prebiotic administration increased cecal acetate and propionate and reduced isobutyrate concentrations, changes that correlated significantly with the positive effects seen on behavior. Moreover, FOS+GOS reduced chronic stress-induced elevations in corticosterone and proinflammatory cytokine levels and depression-like and anxiety-like behavior in addition to normalizing the effects of stress on the microbiota. CONCLUSIONS: Taken together, these data strongly suggest a beneficial role of prebiotic treatment for stress-related behaviors. These findings strengthen the evidence base supporting therapeutic targeting of the gut microbiota for brain-gut axis disorders, opening new avenues in the field of nutritional neuropsychopharmacology.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.biopsych.2016.12.031",
+"source": {
+"display_name": "Biological Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2460515486",
+"title": "The neuropharmacology of butyrate: The bread and butter of the microbiota-gut-brain axis?",
+"publication_year": 2016,
+"cited_by_count": 1044,
+"doi": "https://doi.org/10.1016/j.neuint.2016.06.011",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roman Manuel Stilling"
+}
+},
+{
+"author": {
+"display_name": "Marcel van de Wouw"
+}
+},
+{
+"author": {
+"display_name": "Gerard A. Clarke"
+}
+},
+{
+"author": {
+"display_name": "Catherine Stanton"
+}
+},
+{
+"author": {
+"display_name": "Timothy G. Dinan"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.neuint.2016.06.011",
+"source": {
+"display_name": "Neurochemistry International"
+}
+}
+},
+{
+"id": "https://openalex.org/W2159036260",
+"title": "Inflammation: Depression Fans the Flames and Feasts on the Heat",
+"publication_year": 2015,
+"cited_by_count": 974,
+"doi": "https://doi.org/10.1176/appi.ajp.2015.15020152",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Janice K. Kiecolt‐Glaser"
+}
+},
+{
+"author": {
+"display_name": "Heather M. Derry"
+}
+},
+{
+"author": {
+"display_name": "Christopher P. Fagundes"
+}
+}
+],
+"abstract": "Depression and inflammation fuel one another. Inflammation plays a key role in depression's pathogenesis for a subset of depressed individuals; depression also primes larger cytokine responses to stressors and pathogens that do not appear to habituate. Accordingly, treatment decisions may be informed by attention to questions of how (pathways) and for whom (predispositions) these links exist, which are the focus of this article. When combined with predisposing factors (moderators such as childhood adversity and obesity), stressors and pathogens can lead to exaggerated or prolonged inflammatory responses. The resulting sickness behaviors (e.g., pain, disturbed sleep), depressive symptoms, and negative health behaviors (e.g., poor diet, a sedentary lifestyle) may act as mediating pathways that lead to further, unrestrained inflammation and depression. Depression, childhood adversity, stressors, and diet can all influence the gut microbiome and promote intestinal permeability, another pathway to enhanced inflammatory responses. Larger, more frequent, or more prolonged inflammatory responses could have negative mental and physical health consequences. In clinical practice, inflammation provides a guide to potential targets for symptom management by signaling responsiveness to certain therapeutic strategies. For example, a theme across research with cytokine antagonists, omega-3 fatty acids, celecoxib, and exercise is that anti-inflammatory interventions have a substantially greater impact on mood in individuals with heightened inflammation. Thus, when inflammation and depression co-occur, treating them in tandem may enhance recovery and reduce the risk of recurrence. The bidirectional links between depression, inflammation, and disease suggest that effective depression treatments could have a far-reaching impact on mood, inflammation, and health.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1176/appi.ajp.2015.15020152",
+"source": {
+"display_name": "American Journal of Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2523444109",
+"title": "Gut instincts: microbiota as a key regulator of brain development, ageing and neurodegeneration",
+"publication_year": 2016,
+"cited_by_count": 947,
+"doi": "https://doi.org/10.1113/jp273106",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Timothy G. Dinan"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+}
+],
+"abstract": "There is a growing realisation that the gut-brain axis and its regulation by the microbiota may play a key role in the biological and physiological basis of neurodevelopmental, age-related and neurodegenerative disorders. The routes of communication between the microbiota and brain are being unravelled and include the vagus nerve, gut hormone signalling, the immune system, tryptophan metabolism or by way of microbial metabolites such as short chain fatty acids. The importance of early life gut microbiota in shaping future health outcomes is also emerging. Disturbances of this composition by way of antibiotic exposure, lack of breastfeeding, infection, stress and the environmental influences coupled with the influence of host genetics can result in long-term effects on physiology and behaviour, at least in animal models. It is also worth noting that mode of delivery at birth influences microbiota composition with those born by Caesarean section having a distinctly different microbiota in early life to those born per vaginum. At the other extreme of life, ageing is associated with a narrowing in microbial diversity and healthy ageing correlates with a diverse microbiome. Recently, the gut microbiota has been implicated in a variety of conditions including depression, autism, schizophrenia and Parkinson's disease. There is still considerable debate as to whether or not the gut microbiota changes are core to the pathophysiology of such conditions or are merely epiphenomenal. It is plausible that such neuropsychiatric disorders might be treated in the future by targeting the microbiota either by microbiota transplantation, antibiotics or psychobiotics.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1113/jp273106",
+"source": {
+"display_name": "The Journal of Physiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1991521547",
+"title": "The role of microbiome in central nervous system disorders",
+"publication_year": 2013,
+"cited_by_count": 933,
+"doi": "https://doi.org/10.1016/j.bbi.2013.12.015",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yan Wang"
+}
+},
+{
+"author": {
+"display_name": "Lloyd H. Kasper"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.bbi.2013.12.015",
+"source": {
+"display_name": "Brain Behavior and Immunity"
+}
+}
+},
+{
+"id": "https://openalex.org/W2552747592",
+"title": "Exercise-induced stress behavior, gut-microbiota-brain axis and diet: a systematic review for athletes",
+"publication_year": 2016,
+"cited_by_count": 728,
+"doi": "https://doi.org/10.1186/s12970-016-0155-6",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Allison P. Clark"
+}
+},
+{
+"author": {
+"display_name": "Núria Mach"
+}
+}
+],
+"abstract": "Fatigue, mood disturbances, under performance and gastrointestinal distress are common among athletes during training and competition. The psychosocial and physical demands during intense exercise can initiate a stress response activating the sympathetic-adrenomedullary and hypothalamus-pituitary-adrenal (HPA) axes, resulting in the release of stress and catabolic hormones, inflammatory cytokines and microbial molecules. The gut is home to trillions of microorganisms that have fundamental roles in many aspects of human biology, including metabolism, endocrine, neuronal and immune function. The gut microbiome and its influence on host behavior, intestinal barrier and immune function are believed to be a critical aspect of the brain-gut axis. Recent evidence in murine models shows that there is a high correlation between physical and emotional stress during exercise and changes in gastrointestinal microbiota composition. For instance, induced exercise-stress decreased cecal levels of Turicibacter spp and increased Ruminococcus gnavus, which have well defined roles in intestinal mucus degradation and immune function. Diet is known to dramatically modulate the composition of the gut microbiota. Due to the considerable complexity of stress responses in elite athletes (from leaky gut to increased catabolism and depression), defining standard diet regimes is difficult. However, some preliminary experimental data obtained from studies using probiotics and prebiotics studies show some interesting results, indicating that the microbiota acts like an endocrine organ (e.g. secreting serotonin, dopamine or other neurotransmitters) and may control the HPA axis in athletes. What is troubling is that dietary recommendations for elite athletes are primarily based on a low consumption of plant polysaccharides, which is associated with reduced microbiota diversity and functionality (e.g. less synthesis of byproducts such as short chain fatty acids and neurotransmitters). As more elite athletes suffer from psychological and gastrointestinal conditions that can be linked to the gut, targeting the microbiota therapeutically may need to be incorporated in athletes' diets that take into consideration dietary fiber as well as microbial taxa not currently present in athlete's gut.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1186/s12970-016-0155-6",
+"source": {
+"display_name": "Journal of the International Society of Sports Nutrition"
+}
+}
+},
+{
+"id": "https://openalex.org/W2912729292",
+"title": "Systematic Review of Gut Microbiota and Major Depression",
+"publication_year": 2019,
+"cited_by_count": 701,
+"doi": "https://doi.org/10.3389/fpsyt.2019.00034",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stephanie G. Cheung"
+}
+},
+{
+"author": {
+"display_name": "Ariel R. Goldenthal"
+}
+},
+{
+"author": {
+"display_name": "Anne‐Catrin Uhlemann"
+}
+},
+{
+"author": {
+"display_name": "J. John Mann"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey Morris Miller"
+}
+},
+{
+"author": {
+"display_name": "M. Elizabeth Sublette"
+}
+}
+],
+"abstract": "Background: Recently discovered relationships between the gastrointestinal microbiome and the brain have implications for psychiatric disorders, including major depressive disorder (MDD). Bacterial transplantation from MDD patients to rodents produces depression-like behaviors. In humans, case-control studies have examined the gut microbiome in healthy and affected individuals. We systematically reviewed existing studies comparing gut microbial composition in MDD and healthy volunteers. Methods: A PubMed literature search combined the terms \"depression,\" \"depressive disorder,\" \"stool,\" \"fecal,\" \"gut,\" and \"microbiome\" to identify human case-control studies that investigated relationships between MDD and microbiota quantified from stool. We evaluated the resulting studies, focusing on bacterial taxa that were different between MDD and healthy controls. Results: Six eligible studies were found in which 50 taxa exhibited differences (p < 0.05) between patients with MDD and controls. Patient characteristics and methodologies varied widely between studies. Five phyla-Bacteroidetes, Firmicutes, Actinobacteria, Fusobacteria, and Protobacteria-were represented; however, divergent results occurred across studies for all phyla. The largest number of differentiating taxa were within phylum Firmicutes, in which nine families and 12 genera differentiated the diagnostic groups. The majority of these families and genera were found to be statistically different between the two groups in two identified studies. Family Lachnospiraceae differentiated the diagnostic groups in four studies (with an even split in directionality). Across all five phyla, nine genera were higher in MDD (Anaerostipes, Blautia, Clostridium, Klebsiella, Lachnospiraceae incertae sedis, Parabacteroides, Parasutterella, Phascolarctobacterium, and Streptococcus), six were lower (Bifidobacterium, Dialister, Escherichia/Shigella, Faecalibacterium, and Ruminococcus), and six were divergent (Alistipes, Bacteroides, Megamonas, Oscillibacter, Prevotella, and Roseburia). We highlight mechanisms and products of bacterial metabolism as they may relate to the etiology of depression. Conclusions: No consensus has emerged from existing human studies of depression and gut microbiome concerning which bacterial taxa are most relevant to depression. This may in part be due to differences in study design. Given that bacterial functions are conserved across taxonomic groups, we propose that studying microbial functioning may be more productive than a purely taxonomic approach to understanding the gut microbiome in depression.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fpsyt.2019.00034",
+"source": {
+"display_name": "Frontiers in Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2313364663",
+"title": "Regulation of prefrontal cortex myelination by the microbiota",
+"publication_year": 2016,
+"cited_by_count": 683,
+"doi": "https://doi.org/10.1038/tp.2016.42",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alan E. Hoban"
+}
+},
+{
+"author": {
+"display_name": "Roman Manuel Stilling"
+}
+},
+{
+"author": {
+"display_name": "Feargal J. Ryan"
+}
+},
+{
+"author": {
+"display_name": "Fergus Shanahan"
+}
+},
+{
+"author": {
+"display_name": "Timothy G. Dinan"
+}
+},
+{
+"author": {
+"display_name": "Marcus Joakim Claesson"
+}
+},
+{
+"author": {
+"display_name": "Gerard A. Clarke"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+}
+],
+"abstract": "The prefrontal cortex (PFC) is a key region implicated in a range of neuropsychiatric disorders such as depression, schizophrenia and autism. In parallel, the role of the gut microbiota in contributing to these disorders is emerging. Germ-free (GF) animals, microbiota-deficient throughout life, have been instrumental in elucidating the role of the microbiota in many aspects of physiology, especially the role of the microbiota in anxiety-related behaviours, impaired social cognition and stress responsivity. Here we aim to further elucidate the mechanisms of the microbial influence by investigating changes in the homeostatic regulation of neuronal transcription of GF mice within the PFC using a genome-wide transcriptome profiling approach. Our results reveal a marked, concerted upregulation of genes linked to myelination and myelin plasticity. This coincided with upregulation of neural activity-induced pathways, potentially driving myelin plasticity. Subsequent investigation at the ultrastructural level demonstrated the presence of hypermyelinated axons within the PFC of GF mice. Notably, these changes in myelin and activity-related gene expression could be reversed by colonization with a conventional microbiota following weaning. In summary, we believe we demonstrate for the first time that the microbiome is necessary for appropriate and dynamic regulation of myelin-related genes with clear implications for cortical myelination at an ultrastructural level. The microbiota is therefore a potential therapeutic target for psychiatric disorders involving dynamic myelination in the PFC.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/tp.2016.42",
+"source": {
+"display_name": "Translational Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2938142558",
+"title": "Prebiotics and probiotics for depression and anxiety: A systematic review and meta-analysis of controlled clinical trials",
+"publication_year": 2019,
+"cited_by_count": 682,
+"doi": "https://doi.org/10.1016/j.neubiorev.2019.03.023",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Richard T. Liu"
+}
+},
+{
+"author": {
+"display_name": "Rachel F.L. Walsh"
+}
+},
+{
+"author": {
+"display_name": "Ana E. Sheehan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.neubiorev.2019.03.023",
+"source": {
+"display_name": "Neuroscience & Biobehavioral Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2159809460",
+"title": "Regulation of the stress response by the gut microbiota: Implications for psychoneuroendocrinology",
+"publication_year": 2012,
+"cited_by_count": 666,
+"doi": "https://doi.org/10.1016/j.psyneuen.2012.03.007",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Timothy G. Dinan"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.psyneuen.2012.03.007",
+"source": {
+"display_name": "Psychoneuroendocrinology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2799891707",
+"title": "Effect of probiotic and prebiotic vs placebo on psychological outcomes in patients with major depressive disorder: A randomized clinical trial",
+"publication_year": 2018,
+"cited_by_count": 659,
+"doi": "https://doi.org/10.1016/j.clnu.2018.04.010",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Asma Kazemi"
+}
+},
+{
+"author": {
+"display_name": "Ahmad Ali Noorbala"
+}
+},
+{
+"author": {
+"display_name": "Kamal Azam"
+}
+},
+{
+"author": {
+"display_name": "Mohammad Hadi Eskandari"
+}
+},
+{
+"author": {
+"display_name": "Kurosh Djafarian"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.clnu.2018.04.010",
+"source": {
+"display_name": "Clinical Nutrition"
+}
+}
+},
+{
+"id": "https://openalex.org/W2769787189",
+"title": "Anxiety, Depression, and the Microbiome: A Role for Gut Peptides",
+"publication_year": 2017,
+"cited_by_count": 651,
+"doi": "https://doi.org/10.1007/s13311-017-0585-0",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gilliard Lach"
+}
+},
+{
+"author": {
+"display_name": "Harriët Schellekens"
+}
+},
+{
+"author": {
+"display_name": "Timothy G. Dinan"
+}
+},
+{
+"author": {
+"display_name": "John F. Cryan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s13311-017-0585-0",
+"source": {
+"display_name": "Neurotherapeutics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2593775879",
+"title": "The Microbiome and Host Behavior",
+"publication_year": 2017,
+"cited_by_count": 629,
+"doi": "https://doi.org/10.1146/annurev-neuro-072116-031347",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Helen E. Vuong"
+}
+},
+{
+"author": {
+"display_name": "Jessica M. Yano"
+}
+},
+{
+"author": {
+"display_name": "Thomas C. Fung"
+}
+},
+{
+"author": {
+"display_name": "Elaine Y. Hsiao"
+}
+}
+],
+"abstract": "The microbiota is increasingly recognized for its ability to influence the development and function of the nervous system and several complex host behaviors. In this review, we discuss emerging roles for the gut microbiota in modulating host social and communicative behavior, stressor-induced behavior, and performance in learning and memory tasks. We summarize effects of the microbiota on host neurophysiology, including brain microstructure, gene expression, and neurochemical metabolism across regions of the amygdala, hippocampus, frontal cortex, and hypothalamus. We further assess evidence linking dysbiosis of the gut microbiota to neurobehavioral diseases, such as autism spectrum disorder and major depression, drawing upon findings from animal models and human trials. Finally, based on increasing associations between the microbiota, neurophysiology, and behavior, we consider whether investigating mechanisms underlying the microbiota-gut-brain axis could lead to novel approaches for treating particular neurological conditions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1146/annurev-neuro-072116-031347",
+"source": {
+"display_name": "Annual Review of Neuroscience"
+}
+}
+}
+]
+}
