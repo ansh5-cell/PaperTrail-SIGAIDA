@@ -545,8 +545,8 @@ available. Only the title is known." The request to the model is otherwise uncha
 - Candidates are ranked as of the year they were fetched, so a run next year gives the same answer.
 - The stored candidates for 7 of the 12 questions were fetched with queries the search no longer
   sends. The report says so. They still measure the ranking.
-- The report is printed. `--write` puts it in `eval/LIVE_RESULTS.md`, which still holds the report
-  from after the first review.
+- The report is printed. `--write` puts it in `eval/LIVE_RESULTS.md`, regenerated after the second
+  round of fixes.
 
 ### Still not covered
 

@@ -101,8 +101,8 @@ papers, niche subjects, law, the humanities, one asked in Spanish, three nobody 
 in `eval/live_questions.json` with no candidates stored yet: no OpenAlex requests were left to fetch
 them. `python -m papertrail.evaluate_live --fetch-missing` fetches them (40 requests) and the report
 then scores them apart. Five of the twelve questions show no landmark at all, because OpenAlex's
-keyword search doesn't return it for those words. `eval/LIVE_RESULTS.md` holds the report as it was
-after the first review; `--write` replaces it.
+keyword search doesn't return it for those words. `eval/LIVE_RESULTS.md` holds the current report
+(`--write` regenerates it).
 `docs/superpowers/specs/2026-12-06-all-research-live-search-design.md` has the reasoning. The
 numbers under "Measure search quality" below are for the curated LLMs & RAG collection only.
 
