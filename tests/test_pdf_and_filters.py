@@ -175,7 +175,7 @@ def test_api_topics_search_and_ask_filters(monkeypatch, local):
     topics_resp = client.get("/topics")
     assert topics_resp.status_code == 200
     assert topics_resp.json() == {"topics": [
-        {"topic": "All research", "collection": None, "count": None, "live": True, "sources": ["openalex"]},  # looked up live, so nothing to count
+        {"topic": "All research", "collection": None, "count": None, "live": True, "sources": ["openalex"], "optional_sources": ["arxiv", "semantic_scholar"]},  # looked up live, so nothing to count
         {"topic": "LLMs & RAG", "collection": "papers", "count": 42},
     ]}
 

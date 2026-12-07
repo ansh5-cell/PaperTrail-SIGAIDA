@@ -101,17 +101,20 @@ def whole_number_setting(name: str) -> int:
     return int(value) if value.isascii() and value.isdecimal() else 0
 
 
-def switched_on(name: str, environ=os.environ) -> bool:
-    """Whether a setting that is a switch is on: 1, true, yes or on, in any case. Unset is off."""
-    return environ.get(name, "").strip().lower() in ("1", "true", "yes", "on")
+def allowed_unless_off(name: str, environ=os.environ) -> bool:
+    """Whether a setting that is a permission holds: yes, unless it is set to 0, false, no or off."""
+    return environ.get(name, "").strip().lower() not in ("0", "false", "no", "off")
 
 
-# Whether the live search also asks Semantic Scholar. Off unless switched on. On the deploy
-# Semantic Scholar refused every request the logs show (HTTP 429, eight of eight, with a key), so
-# asking it bought a wait of up to three seconds and results that changed on the rare occasion
-# it answered. With it off a live search depends on OpenAlex alone and gives the same papers
-# each time. The collectors (python -m papertrail.pipeline) use Semantic Scholar regardless.
-LIVE_SEMANTIC_SCHOLAR = switched_on("LIVE_SEMANTIC_SCHOLAR")
+# Whether a live search may also ask arXiv and Semantic Scholar when a visitor ticks them (the
+# page's "Also search" boxes; arxiv=1 and semantic_scholar=1 on /search and /ask). Both are
+# allowed unless set to 0. Nothing asks either one unless a search says so: left alone, a live
+# search asks OpenAlex only, which gives the same papers each time. Set one to 0 and its box is
+# not shown and the parameter is refused. On the deploy Semantic Scholar refused every request
+# the logs show (HTTP 429, eight of eight, with a key), so its box mostly buys a wait and a note.
+# The collectors (python -m papertrail.pipeline) use both regardless.
+LIVE_ARXIV = allowed_unless_off("LIVE_ARXIV")
+LIVE_SEMANTIC_SCHOLAR = allowed_unless_off("LIVE_SEMANTIC_SCHOLAR")
 
 # The most OpenAlex requests one running instance makes in a day for the live search. 0 leaves it
 # to papertrail/live.py, which picks a number a little under what OpenAlex allows.

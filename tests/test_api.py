@@ -197,9 +197,9 @@ def test_known_filter_values_still_pass(monkeypatch):
     seen = {}
     monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", True)
     monkeypatch.setattr(api, "search", lambda q, k, **filters: seen.update(filters) or [])
-    params = {"q": "x" * 500, "source": "semantic_scholar", "section": "Related Work", "min_citations": 10_000_000}
+    params = {"q": "x" * 500, "source": "semantic_scholar", "semantic_scholar": 1, "section": "Related Work", "min_citations": 10_000_000}
     assert client.get("/search", params=params).status_code == 200
-    assert seen == {"source": "semantic_scholar", "section": "Related Work", "min_citations": 10_000_000}
+    assert seen == {"source": "semantic_scholar", "semantic_scholar": True, "section": "Related Work", "min_citations": 10_000_000}
     assert client.get("/search", params={"q": "rag", "source": "", "section": ""}).status_code == 200
 
 
@@ -326,7 +326,7 @@ def test_a_422_does_not_repeat_a_field_name_the_caller_made_up(local):
     response = local.post("/ask", json={"q": "rag", "sk-proj-PASTEDasAfieldNAME0123456789": 1, "another": 2})
     assert response.status_code == 422
     assert "PASTEDasAfieldNAME" not in response.text and "another" not in response.text
-    assert response.json() == {"detail": [{"type": "extra_forbidden", "loc": ["body"], "msg": "Unknown field. /ask takes q, k, topic, min_year, max_year, min_citations, source and section."}]}
+    assert response.json() == {"detail": [{"type": "extra_forbidden", "loc": ["body"], "msg": "Unknown field. /ask takes q, k, topic, min_year, max_year, min_citations, source, section, arxiv and semantic_scholar."}]}
 
 
 @pytest.mark.parametrize("size", [api.MAX_ASK_BODY_BYTES + 1, 3_000_000])

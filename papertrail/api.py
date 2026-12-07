@@ -20,7 +20,7 @@ from papertrail import access, config, logsafe
 from papertrail.answer import AnswerError, answer
 from papertrail.collectors.common import without_secrets
 from papertrail.config import topic_to_collection
-from papertrail.retrieve import LiveSearchError, is_live, live_sources, live_topic, nothing_found, search, worth_repeating
+from papertrail.retrieve import EXTRA_SOURCES, LiveSearchError, allowed_extra_sources, is_live, live_sources, live_topic, nothing_found, search, sources_missed, worth_repeating
 from papertrail.search import index_size, list_topics
 
 log = logging.getLogger(__name__)
@@ -42,12 +42,11 @@ MAX_TOPIC_CHARS = 100
 # The largest valid /ask body (500 four-byte characters and every filter) is under 3 KB
 MAX_ASK_BODY_BYTES = 16_384
 TOO_LARGE = "The request is too large. A question is at most 500 characters."
-UNKNOWN_FIELD = "Unknown field. /ask takes q, k, topic, min_year, max_year, min_citations, source and section."
-NO_LIVE_ARXIV = (
-    "All research looks papers up on OpenAlex. "
-    "arXiv is only a source in the collections: pick one of those, or another source."
-)
-NO_LIVE_SEMANTIC_SCHOLAR = "All research isn't searching Semantic Scholar at the moment. Leave the source out, or choose a topic."
+UNKNOWN_FIELD = "Unknown field. /ask takes q, k, topic, min_year, max_year, min_citations, source, section, arxiv and semantic_scholar."
+SOURCE_NAMES = {"arxiv": "arXiv", "semantic_scholar": "Semantic Scholar"}
+# All research asks OpenAlex, and arXiv or Semantic Scholar only when the search says so
+SOURCE_NOT_ASKED = "All research searches {name} only when asked to: add {parameter}=1 (the Also search box on the page), or leave the source out."
+SOURCE_NOT_ALLOWED = "This server doesn't search {name} live. Leave {parameter} out, or choose a topic."
 
 
 
@@ -222,7 +221,15 @@ def _filter_kwargs(
     min_citations: int | None,
     source: str | None,
     section: str | None,
+    arxiv: bool | None = None,
+    semantic_scholar: bool | None = None,
 ) -> dict:
+    """The filters of a request that were set, checked against the scope they are for.
+
+    `arxiv` and `semantic_scholar` say which extra sources a live search asks. One this server
+    doesn't allow is refused in words, and so is a source filter for one the search didn't ask:
+    either could only ever find nothing. For a collection the two mean nothing and are dropped.
+    """
     raw = {
         "topic": topic,
         "min_year": min_year,
@@ -232,10 +239,15 @@ def _filter_kwargs(
         "section": section,
     }
     _check_topic(topic)
-    if is_live(topic) and source == "arxiv":
-        raise HTTPException(status_code=422, detail=NO_LIVE_ARXIV)
-    if is_live(topic) and source and source not in live_sources():
-        raise HTTPException(status_code=422, detail=NO_LIVE_SEMANTIC_SCHOLAR)
+    if is_live(topic):
+        for name, asked in (("arxiv", arxiv), ("semantic_scholar", semantic_scholar)):
+            if asked and name not in allowed_extra_sources():
+                raise HTTPException(status_code=422, detail=SOURCE_NOT_ALLOWED.format(name=SOURCE_NAMES[name], parameter=name))
+            if asked is not None:
+                raw[name] = asked
+        if source in EXTRA_SOURCES and source not in live_sources(arxiv, semantic_scholar):
+            sentence = SOURCE_NOT_ASKED if source in allowed_extra_sources() else SOURCE_NOT_ALLOWED
+            raise HTTPException(status_code=422, detail=sentence.format(name=SOURCE_NAMES[source], parameter=source))
     return {k: v for k, v in raw.items() if v is not None and v != ""}
 
 
@@ -266,6 +278,8 @@ def search_papers(
     min_citations: int | None = Query(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count"),
     source: str | None = Query(None, pattern=SOURCE_PATTERN, description="Filter by source (arxiv, semantic_scholar, openalex)"),
     section: str | None = Query(None, pattern=SECTION_PATTERN, description="Filter by matched section (abstract, methodology, results, etc.)"),
+    arxiv: bool | None = Query(None, description="All research only: also search arXiv (1 or true). Left out, it isn't asked"),
+    semantic_scholar: bool | None = Query(None, description="All research only: also search Semantic Scholar (1 or true). Left out, it isn't asked"),
 ) -> JSONResponse:
     """Papers for a question, from all research (looked up now) or from one collection.
 
@@ -276,7 +290,7 @@ def search_papers(
     A reply that would be the same if asked again may be kept by a shared cache for a day.
     One made while a source was failing may not: asking again is how to get a better one.
     """
-    filters = _filter_kwargs(topic, min_year, max_year, min_citations, source, section)
+    filters = _filter_kwargs(topic, min_year, max_year, min_citations, source, section, arxiv, semantic_scholar)
     try:
         papers = search(q, k, **filters)
     except LiveSearchError as error:
@@ -287,8 +301,11 @@ def search_papers(
     if not papers and is_live(topic):
         # Why the list is empty, in words, so that it isn't mistaken for a failure or for "there
         # is no such research": usually the sources answered and nothing they had was close.
-        payload["note"] = nothing_found(q, source, section, min_year, max_year, min_citations)
-    repeatable = worth_repeating(q, topic, min_year, max_year, min_citations, section)
+        payload["note"] = nothing_found(q, source, section, min_year, max_year, min_citations, arxiv, semantic_scholar)
+    elif is_live(topic) and (missed := sources_missed(q, min_year, max_year, min_citations, arxiv, semantic_scholar)):
+        # Papers, but not from every source that was asked for: say whose they are
+        payload["note"] = missed
+    repeatable = worth_repeating(q, topic, min_year, max_year, min_citations, section, arxiv, semantic_scholar)
     return JSONResponse(payload, headers=SHARED_CACHE if repeatable else NO_STORE)
 
 
@@ -307,6 +324,8 @@ class Question(BaseModel):
     min_citations: int | None = Field(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count")
     source: str | None = Field(None, pattern=SOURCE_PATTERN, description="Filter by source (arxiv, semantic_scholar, openalex)")
     section: str | None = Field(None, pattern=SECTION_PATTERN, description="Filter by matched section (abstract, methodology, results, etc.)")
+    arxiv: bool | None = Field(None, description="All research only: also search arXiv")
+    semantic_scholar: bool | None = Field(None, description="All research only: also search Semantic Scholar")
 
 
 @app.post("/ask")
@@ -325,7 +344,7 @@ def ask(question: Question, request: Request) -> JSONResponse:
 
     try:
         filters = _filter_kwargs(
-            question.topic, question.min_year, question.max_year, question.min_citations, question.source, question.section
+            question.topic, question.min_year, question.max_year, question.min_citations, question.source, question.section, question.arxiv, question.semantic_scholar
         )
         result = answer(question.q, question.k, **filters, provider=allowed.provider, api_key=allowed.api_key)
     except (AnswerError, LiveSearchError) as error:

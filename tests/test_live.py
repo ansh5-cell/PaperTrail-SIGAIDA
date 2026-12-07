@@ -30,6 +30,7 @@ client = TestClient(api.app)
 
 OPENALEX_HOST = "https://api.openalex.org/works"
 SEMANTIC_SCHOLAR_HOST = "https://api.semanticscholar.org/graph/v1/paper/search"
+ARXIV_HOST = "https://export.arxiv.org/api/query"
 MOST_CITED = OPENALEX_HOST + " (every word, most cited first)"  # OpenAlex's second search: the same address
 RESULT_FIELDS = {
     "paper_id", "title", "abstract", "matched_chunk", "matched_section", "authors", "year", "source", "citation_count", "url", "similarity",
@@ -97,6 +98,25 @@ def reply(payload=None, status: int = 200, body: bytes | None = None, headers: d
     return response
 
 
+def entry(title: str, number: str = "2101.00001v2", about: str | None = None, published: str = "2021-01-04T18:00:00Z", authors=("Ada Author", "Ben Writer"), doi: str | None = None) -> str:
+    """One arXiv paper, as an Atom entry."""
+    names = "".join(f"<author><name>{name}</name></author>" for name in authors)
+    journal = f'<arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">{doi}</arxiv:doi>' if doi else ""
+    return (
+        f"<entry><id>http://arxiv.org/abs/{number}</id><updated>{published}</updated><published>{published}</published>"
+        f"<title>{title}</title><summary>  {abstract(about or title)}\n</summary>{names}{journal}"
+        f'<link href="http://arxiv.org/abs/{number}" rel="alternate" type="text/html"/>'
+        f'<link title="pdf" href="http://arxiv.org/pdf/{number}" rel="related" type="application/pdf"/>'
+        '<category term="hep-th" scheme="http://arxiv.org/schemas/atom"/></entry>'
+    )
+
+
+def atom(*entries: str) -> bytes:
+    """An arXiv reply: an Atom feed of entries."""
+    feed = '<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>ArXiv Query</title>' + "".join(entries) + "</feed>"
+    return feed.encode()
+
+
 class Refused:
     """A reply that isn't a 200, with the headers it came with."""
 
@@ -112,13 +132,14 @@ class Sources:
     fails otherwise, which is what one OpenAlex being down looks like.
     """
 
-    def __init__(self, monkeypatch, openalex=(), semantic_scholar=(), most_cited=None):
+    def __init__(self, monkeypatch, openalex=(), semantic_scholar=(), most_cited=None, arxiv=()):
         papers = isinstance(openalex, (list, tuple))
         self.openalex = {"results": list(openalex)} if papers else openalex
         if most_cited is None:
             most_cited = [] if papers or isinstance(openalex, dict) else openalex
         self.most_cited = {"results": list(most_cited)} if isinstance(most_cited, (list, tuple)) else most_cited
         self.semantic_scholar = {"data": list(semantic_scholar)} if isinstance(semantic_scholar, (list, tuple)) else semantic_scholar
+        self.arxiv = atom(*arxiv) if isinstance(arxiv, (list, tuple)) else arxiv  # arXiv answers in Atom, not JSON
         self.calls: list[dict] = []
         self._lock = threading.Lock()
         monkeypatch.setattr(live, "http_get", self.get)
@@ -128,7 +149,7 @@ class Sources:
         which = MOST_CITED if url == OPENALEX_HOST and "sort" in how["params"] else url
         with self._lock:
             self.calls.append({"url": url, "which": which, **how})
-        answer = {OPENALEX_HOST: self.openalex, MOST_CITED: self.most_cited, SEMANTIC_SCHOLAR_HOST: self.semantic_scholar}[which]
+        answer = {OPENALEX_HOST: self.openalex, MOST_CITED: self.most_cited, SEMANTIC_SCHOLAR_HOST: self.semantic_scholar, ARXIV_HOST: self.arxiv}[which]
         if callable(answer):
             answer = answer(url, how)
         if isinstance(answer, Exception):
@@ -160,8 +181,9 @@ def in_order(question, texts) -> list[float]:
 def simple_models(monkeypatch):
     """The reranker keeps the order it is given and every vector is the same, unless a test says otherwise.
 
-    No title is closer in meaning to the question than another, and Semantic Scholar is switched
-    on: most of these tests are about a search that asks both sources.
+    No title is closer in meaning to the question than another, and a search that doesn't say
+    asks Semantic Scholar too: most of these tests are about a search that asks both sources.
+    The tests of the "Also search" switches say arxiv= and semantic_scholar= themselves.
     """
     monkeypatch.setattr(live, "rerank_scores", in_order)
     monkeypatch.setattr(live, "embed", lambda texts: [[1.0, 0.0] for _ in texts])
@@ -169,6 +191,8 @@ def simple_models(monkeypatch):
     monkeypatch.setattr(config, "OPENALEX_API_KEY", "")
     monkeypatch.setattr(config, "SEMANTIC_SCHOLAR_API_KEY", "")
     monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", True)
+    monkeypatch.setattr(config, "LIVE_ARXIV", True)
+    monkeypatch.setattr(live, "ASKED_UNLESS_SAID", frozenset({"semantic_scholar"}))
     monkeypatch.setattr(config, "OPENALEX_DAILY_CALLS", 1_000_000)  # the tests of the allowance set their own
 
 
@@ -286,14 +310,23 @@ def test_the_index_search_itself_never_goes_live(monkeypatch):
 def test_topics_lists_all_research_first_and_marks_it_live(monkeypatch):
     monkeypatch.setattr(api, "list_topics", lambda: [{"topic": "LLMs & RAG", "collection": "papers", "count": 190}])
     listed = client.get("/topics").json()["topics"]
-    assert listed[0] == {"topic": "All research", "collection": None, "count": None, "live": True, "sources": ["openalex", "semantic_scholar"]}
+    monkeypatch.setattr(live, "ASKED_UNLESS_SAID", frozenset())  # as the code ships
+    listed = client.get("/topics").json()["topics"]
+    assert listed[0] == {
+        "topic": "All research", "collection": None, "count": None, "live": True,
+        "sources": ["openalex"], "optional_sources": ["arxiv", "semantic_scholar"],
+    }  # fmt: skip
     assert listed[1:] == [{"topic": "LLMs & RAG", "collection": "papers", "count": 190}]
 
 
-def test_topics_says_all_research_asks_openalex_alone_while_semantic_scholar_is_switched_off(monkeypatch):
-    """The page offers a source filter from this list, so one that could only find nothing isn't offered."""
+def test_topics_leaves_out_an_extra_source_this_server_does_not_allow(monkeypatch):
+    """The page draws its "Also search" boxes from this list, so a box that could only be refused isn't drawn."""
+    monkeypatch.setattr(live, "ASKED_UNLESS_SAID", frozenset())
     monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", False)
-    assert client.get("/topics").json()["topics"][0]["sources"] == ["openalex"]
+    assert client.get("/topics").json()["topics"][0]["optional_sources"] == ["arxiv"]
+    monkeypatch.setattr(config, "LIVE_ARXIV", False)
+    live_scope = client.get("/topics").json()["topics"][0]
+    assert live_scope["sources"] == ["openalex"] and live_scope["optional_sources"] == []
 
 
 @pytest.mark.parametrize("name", ["All research", " all RESEARCH "])
@@ -1378,12 +1411,13 @@ def test_the_source_filter_keeps_papers_that_source_found_including_merged_ones(
 
 
 @pytest.mark.parametrize("path", ["/search", "/ask"])
-def test_asking_all_research_for_arxiv_papers_is_refused_with_the_reason(monkeypatch, local, path):
+def test_asking_all_research_for_arxiv_papers_without_asking_it_to_search_arxiv_is_refused_with_the_reason(monkeypatch, local, path):
+    """A source filter for a source that wasn't searched could only find nothing, so it says what to add."""
     sources = Sources(monkeypatch, openalex=[work("A paper")])
     params = {"q": "anything", "source": "arxiv"}
     response = local.post(path, json=params) if path == "/ask" else local.get(path, params=params)
     assert response.status_code == 422
-    assert "arXiv is only a source in the collections" in response.json()["detail"]
+    assert response.json()["detail"] == "All research searches arXiv only when asked to: add arxiv=1 (the Also search box on the page), or leave the source out."
     assert sources.calls == []
 
 
@@ -2351,7 +2385,7 @@ def test_asking_for_semantic_scholars_papers_when_it_did_not_answer_says_so(monk
     assert response.json()["note"] == live.SEMANTIC_SCHOLAR_SILENT == "Semantic Scholar didn't respond. Try again or use All sources."
     # The other source's filter, and no filter, are not Semantic Scholar's business
     assert titles(client.get("/search", params={"q": "q", "source": "openalex"}).json()["papers"]) == ["Found by OpenAlex"]
-    assert "note" not in client.get("/search", params={"q": "q"}).json()
+    assert "note" not in client.get("/search", params={"q": "q", "semantic_scholar": 0}).json()
 
 
 def test_semantic_scholar_is_only_blamed_for_the_search_that_was_made(monkeypatch):
@@ -2408,7 +2442,7 @@ def test_the_deploys_models_start_loading_while_the_sources_are_asked_and_only_o
     monkeypatch.setattr(live, "_models_loading", None)
     real_fetch = live.fetch_candidates
     monkeypatch.setattr(live, "start_loading_models", lambda start=live.start_loading_models: order.append("models") or start())
-    monkeypatch.setattr(live, "fetch_candidates", lambda *a: order.append("sources") or real_fetch(*a))
+    monkeypatch.setattr(live, "fetch_candidates", lambda *a, **more: order.append("sources") or real_fetch(*a, **more))
     Sources(monkeypatch, openalex=[work("Paper")])
 
     live.live_search("one question")
@@ -2475,10 +2509,12 @@ def test_with_semantic_scholar_switched_off_it_is_not_asked_and_openalex_alone_m
     assert response.headers["cache-control"] == A_DAY and len(live.recent) == 1
 
 
-def test_the_switch_for_semantic_scholar_is_off_unless_it_is_set_to_a_word_for_on():
-    assert not config.switched_on("LIVE_SEMANTIC_SCHOLAR", {})
-    assert not any(config.switched_on("LIVE_SEMANTIC_SCHOLAR", {"LIVE_SEMANTIC_SCHOLAR": value}) for value in ("", "0", "false", "off", "no", "maybe"))
-    assert all(config.switched_on("LIVE_SEMANTIC_SCHOLAR", {"LIVE_SEMANTIC_SCHOLAR": value}) for value in ("1", "true", " ON ", "Yes"))
+@pytest.mark.parametrize("name", ["LIVE_ARXIV", "LIVE_SEMANTIC_SCHOLAR"])
+def test_an_extra_source_is_allowed_unless_its_switch_is_set_to_a_word_for_off(name):
+    """Or the page's "Also search" boxes would do nothing on a deploy that never heard of the switch."""
+    assert config.allowed_unless_off(name, {})
+    assert all(config.allowed_unless_off(name, {name: value}) for value in ("", "1", "true", " ON ", "Yes", "maybe"))
+    assert not any(config.allowed_unless_off(name, {name: value}) for value in ("0", "false", " OFF ", "No"))
 
 
 def test_asking_all_research_for_semantic_scholars_papers_while_it_is_off_is_refused_with_a_sentence(monkeypatch):
@@ -2490,7 +2526,7 @@ def test_asking_all_research_for_semantic_scholars_papers_while_it_is_off_is_ref
     assert response.status_code == 422 and "Semantic Scholar" in response.json()["detail"]
     assert sources.calls == []
     assert client.get("/search", params={"q": "q", "source": "openalex"}).status_code == 200
-    assert live.nothing_found("q", source="semantic_scholar") == live.SEMANTIC_SCHOLAR_OFF
+    assert live.nothing_found("q", source="semantic_scholar") == live.SOURCE_NOT_ASKED.format(name="Semantic Scholar")
 
 
 @pytest.mark.parametrize(
@@ -2563,3 +2599,376 @@ def test_a_search_of_a_collection_may_be_kept_by_a_shared_cache_and_an_answer_ne
 
     assert client.get("/search", params={"q": "q", "topic": "LLMs & RAG"}).headers["cache-control"] == A_DAY
     assert local.post("/ask", json={"q": "q", "topic": "LLMs & RAG"}).headers["cache-control"] == "no-store"
+
+
+# --- arXiv, when a search asks for it ----------------------------------------------------------
+
+# A reply as export.arxiv.org sends one, cut to two entries: a new-style id with a version, and
+# an old-style one. The title and summary are wrapped over lines, as arXiv wraps them.
+ARXIV_REPLY = b"""<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <link href="http://arxiv.org/api/query?search_query%3Dti%3A%22holography%22%26id_list%3D%26start%3D0%26max_results%3D20" rel="self" type="application/atom+xml"/>
+  <title type="html">ArXiv Query: search_query=ti:"holography"&amp;id_list=&amp;start=0&amp;max_results=20</title>
+  <id>http://arxiv.org/api/cHxbiOdZaP56ODnBPIenZhzg5f8</id>
+  <updated>2026-12-07T00:00:00-05:00</updated>
+  <opensearch:totalResults xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">2</opensearch:totalResults>
+  <opensearch:startIndex xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">0</opensearch:startIndex>
+  <opensearch:itemsPerPage xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">20</opensearch:itemsPerPage>
+  <entry>
+    <id>http://arxiv.org/abs/2101.00001v3</id>
+    <updated>2021-06-11T09:12:44Z</updated>
+    <published>2021-01-01T18:00:01Z</published>
+    <title>Holographic entanglement entropy
+  and the shape of spacetime</title>
+    <summary>  We study how the entanglement entropy of a boundary region is fixed by a minimal surface
+in the bulk, and we show that the first law of entanglement gives the linearised Einstein
+equations for small perturbations of the vacuum state.
+</summary>
+    <author>
+      <name>Ada Author</name>
+    </author>
+    <author>
+      <name>Ben Writer</name>
+    </author>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">32 pages, 4 figures</arxiv:comment>
+    <link href="http://arxiv.org/abs/2101.00001v3" rel="alternate" type="text/html"/>
+    <link title="pdf" href="http://arxiv.org/pdf/2101.00001v3" rel="related" type="application/pdf"/>
+    <arxiv:primary_category xmlns:arxiv="http://arxiv.org/schemas/atom" term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/hep-th/9711200v3</id>
+    <updated>1998-01-22T15:25:11Z</updated>
+    <published>1997-11-27T23:53:13Z</published>
+    <title>The Large N Limit of Superconformal Field Theories and Supergravity</title>
+    <summary>  We show that the large N limit of certain conformal field theories in various dimensions
+include in their Hilbert space a sector describing supergravity on the product of Anti-deSitter
+spacetimes, spheres and other compact manifolds.
+</summary>
+    <author>
+      <name>Juan M. Maldacena</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1023/A:1026654312961</arxiv:doi>
+    <link title="doi" href="http://dx.doi.org/10.1023/A:1026654312961" rel="related"/>
+    <link href="http://arxiv.org/abs/hep-th/9711200v3" rel="alternate" type="text/html"/>
+    <link title="pdf" href="http://arxiv.org/pdf/hep-th/9711200v3" rel="related" type="application/pdf"/>
+    <arxiv:primary_category xmlns:arxiv="http://arxiv.org/schemas/atom" term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+</feed>
+"""
+
+
+@pytest.fixture
+def only_when_asked(monkeypatch):
+    """As the code ships: a search that doesn't say asks OpenAlex and nothing else."""
+    monkeypatch.setattr(live, "ASKED_UNLESS_SAID", frozenset())
+
+
+def test_an_arxiv_reply_becomes_preprints_under_arxivs_own_doi_with_the_version_left_off():
+    first, second = live.candidates_from(live.arxiv_entries(ARXIV_REPLY), live.arxiv_candidate)
+
+    assert first.paper.title == "Holographic entanglement entropy and the shape of spacetime"  # one line, as a title is
+    assert first.paper.abstract.startswith("We study how the entanglement entropy") and "\n" not in first.paper.abstract
+    assert first.paper.authors == ["Ada Author", "Ben Writer"] and first.paper.year == 2021
+    assert first.paper.source == "arxiv" and first.paper.citation_count is None
+    assert first.paper.url == "https://arxiv.org/abs/2101.00001"  # the page about the paper, not one version's PDF
+    assert first.doi == "10.48550/arxiv.2101.00001" and first.ids == {"10.48550/arxiv.2101.00001"}
+    assert (first.kind, first.venue, first.place) == ("preprint", "arXiv preprint", 1)
+    # An id from before 2007 names its archive
+    assert second.doi == "10.48550/arxiv.hep-th/9711200" and second.paper.url == "https://arxiv.org/abs/hep-th/9711200"
+    assert second.paper.year == 1997 and second.place == 2
+
+
+def test_an_entry_that_is_not_a_paper_on_arxiv_is_left_out():
+    """arXiv reports a bad query as a feed with one entry whose id is a link to its help pages."""
+    error = "<entry><id>http://arxiv.org/api/errors#incorrect_id_format_for_1</id><title>Error</title><summary>incorrect id format for 1</summary></entry>"
+    elsewhere = entry("Hosted somewhere else").replace("http://arxiv.org/abs/2101.00001v2", "https://evil.example/abs/2101.00001v2")
+    found = live.candidates_from(live.arxiv_entries(atom(error, elsewhere, entry("A real one", "2202.12345v1"))), live.arxiv_candidate)
+    assert [c.paper.title for c in found] == ["A real one"] and found[0].paper.url == "https://arxiv.org/abs/2202.12345"
+
+
+def test_arxiv_is_asked_for_any_of_the_questions_words_in_titles_and_abstracts_at_its_fixed_address(monkeypatch, only_when_asked):
+    sources = Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=[entry("From arXiv")])
+
+    found = live.live_search("How do black holes evaporate?", arxiv=True)
+
+    assert titles(found) == ["From OpenAlex", "From arXiv"]
+    (call,) = sources.asked(ARXIV_HOST)
+    assert call["url"] == "https://export.arxiv.org/api/query" and call["allow_redirects"] is False and call["stream"] is True
+    assert call["params"] == {
+        "search_query": 'ti:"black" OR abs:"black" OR ti:"holes" OR abs:"holes" OR ti:"evaporate" OR abs:"evaporate"',
+        "start": 0, "max_results": 20, "sortBy": "relevance", "sortOrder": "descending",
+    }  # fmt: skip
+    assert call["headers"] is None  # arXiv takes no key, so nothing of ours goes with the question
+    assert call["timeout"] == (live.CONNECT_TIMEOUT, 6.0)
+
+
+def test_nothing_a_visitor_types_reaches_arxiv_as_query_syntax(monkeypatch, only_when_asked):
+    """arXiv's query language has fields (ti:, cat:), brackets, quotes and AND/OR/ANDNOT. Only words are sent, each between quotes."""
+    sources = Sources(monkeypatch, openalex=[work("A paper")])
+
+    live.live_search('cat:cs.AI AND (all:"quantum" ANDNOT ti:gravity) OR submittedDate:[2020 TO 2021] "; id_list=1', arxiv=True)
+
+    query = sources.params(ARXIV_HOST)["search_query"]
+    for part in query.split(" OR "):
+        field, _, word = part.partition(":")
+        assert field in ("ti", "abs") and word.startswith('"') and word.endswith('"') and word[1:-1].isalnum(), part
+    assert "ANDNOT" not in query and "[" not in query and "(" not in query and "cat:" not in query
+    assert sources.params(ARXIV_HOST)["max_results"] == 20  # and no other parameter changed
+
+
+def test_a_year_filter_goes_to_arxiv_as_a_range_of_submission_dates(monkeypatch, only_when_asked):
+    sources = Sources(monkeypatch, openalex=[work("A paper")])
+    live.live_search("dark matter", min_year=2019, arxiv=True)
+    assert sources.params(ARXIV_HOST)["search_query"] == '(ti:"dark" OR abs:"dark" OR ti:"matter" OR abs:"matter") AND submittedDate:[201901010000 TO 220012312359]'
+
+
+def test_arxiv_is_not_asked_unless_the_search_says_so(monkeypatch, only_when_asked):
+    sources = Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=[entry("From arXiv")], semantic_scholar=[item("From Semantic Scholar")])
+
+    plain = client.get("/search", params={"q": "q"})
+    said_no = client.get("/search", params={"q": "another", "arxiv": 0, "semantic_scholar": "false"})
+
+    assert titles(plain.json()["papers"]) == titles(said_no.json()["papers"]) == ["From OpenAlex"]
+    assert sources.asked(ARXIV_HOST) == [] and sources.asked(SEMANTIC_SCHOLAR_HOST) == []
+    assert "note" not in plain.json() and plain.headers["cache-control"] == A_DAY
+
+
+@pytest.mark.parametrize("yes", [1, "1", "true"])
+def test_search_asks_arxiv_and_semantic_scholar_when_their_parameters_say_so(monkeypatch, only_when_asked, yes):
+    sources = Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=[entry("From arXiv")], semantic_scholar=[item("From Semantic Scholar")])
+
+    with_arxiv = client.get("/search", params={"q": "q", "arxiv": yes})
+    assert titles(with_arxiv.json()["papers"]) == ["From OpenAlex", "From arXiv"]
+    assert len(sources.asked(ARXIV_HOST)) == 1 and sources.asked(SEMANTIC_SCHOLAR_HOST) == []
+    assert "note" not in with_arxiv.json() and with_arxiv.headers["cache-control"] == A_DAY  # every source asked answered
+
+    with_both = client.get("/search", params={"q": "another", "semantic_scholar": yes})
+    assert titles(with_both.json()["papers"]) == ["From OpenAlex", "From Semantic Scholar"]
+
+    shown = with_arxiv.json()["papers"][1]
+    assert (shown["source"], shown["type"], shown["venue"], shown["citation_count"]) == ("arxiv", "preprint", "arXiv preprint", None)
+    assert shown["url"] == "https://arxiv.org/abs/2101.00001" and set(shown) == RESULT_FIELDS
+
+
+def test_ask_takes_the_same_two_switches_in_its_body(monkeypatch, local, only_when_asked):
+    sources = Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=[entry("From arXiv")])
+    monkeypatch.setattr(config, "ANTHROPIC_API_KEY", "offline-test-key")
+    install(monkeypatch, "anthropic", server_key="offline-test-key", reply="It does [2].")
+
+    body = local.post("/ask", json={"q": "q", "arxiv": True, "semantic_scholar": False}).json()
+
+    assert titles(body["papers"]) == ["From OpenAlex", "From arXiv"] and len(sources.asked(ARXIV_HOST)) == 1
+    assert local.post("/ask", json={"q": "q", "arxiv": "perhaps"}).status_code == 422
+
+
+def test_a_search_with_arxiv_and_one_without_are_kept_apart(monkeypatch, only_when_asked):
+    """Or ticking the box would show the papers found before it was ticked, for ten minutes."""
+    sources = Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=[entry("From arXiv")])
+
+    assert titles(live.live_search("q")) == ["From OpenAlex"]
+    assert titles(live.live_search("q", arxiv=True)) == ["From OpenAlex", "From arXiv"]
+    assert titles(live.live_search("q")) == ["From OpenAlex"] and titles(live.live_search("q", arxiv=True)) == ["From OpenAlex", "From arXiv"]
+
+    assert len(sources.asked(OPENALEX_HOST)) == 2 and len(sources.asked(ARXIV_HOST)) == 1 and len(live.recent) == 2
+    keys = {live.cache_key("q", also=also) for also in ((), ("arxiv",), ("semantic_scholar",), ("arxiv", "semantic_scholar"))}
+    assert len(keys) == 4
+
+
+def test_arxivs_copy_and_openalexs_copy_of_a_preprint_are_one_result(monkeypatch, only_when_asked):
+    """OpenAlex lists an arXiv paper under the DOI arXiv gave it, and writes it with a capital X."""
+    Sources(
+        monkeypatch,
+        openalex=[work("Attention is all you need", doi="10.48550/arXiv.1706.03762", cites=900, type="preprint")],
+        arxiv=[entry("Attention Is All You Need", "1706.03762v7", published="2017-06-12T17:57:34Z")],
+    )
+
+    (paper,) = live.live_search("q", arxiv=True)
+
+    assert paper["source"] == "openalex,arxiv" and paper["citation_count"] == 900 and paper["title"] == "Attention is all you need"
+
+
+def test_a_published_paper_is_kept_over_arxivs_preprint_of_it():
+    published = candidate("Bounded gaps between primes", doi="10.4007/annals.2014.179.3.7", year=2014, cites=600, kind="article", venue="Annals of Mathematics")
+    (preprint,) = live.candidates_from(live.arxiv_entries(atom(entry("Bounded Gaps Between Primes", "1311.4600v3", published="2013-11-19T00:00:00Z", authors=("Ada Author",)))), live.arxiv_candidate)
+
+    for order in ([published, preprint], [preprint, published]):
+        (kept,) = live.merge_candidates(order)
+        assert kept.doi == "10.4007/annals.2014.179.3.7" and kept.kind == "article" and kept.paper.citation_count == 600
+        assert set(kept.paper.source.split(",")) == {"openalex", "arxiv"}
+
+
+def test_two_searches_within_arxivs_three_seconds_send_it_one_request_and_the_second_says_so(monkeypatch, only_when_asked):
+    """arXiv asks for one request every three seconds. The second search isn't made to wait: it goes without, and says how to get the rest."""
+    clock = {"now": 1000.0}
+    monkeypatch.setattr(live, "now", lambda: clock["now"])
+    sources = Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=[entry("From arXiv")])
+
+    first = client.get("/search", params={"q": "one question", "arxiv": 1})
+    clock["now"] += 2.9
+    second = client.get("/search", params={"q": "another question", "arxiv": 1})
+
+    assert titles(first.json()["papers"]) == ["From OpenAlex", "From arXiv"] and "note" not in first.json()
+    assert titles(second.json()["papers"]) == ["From OpenAlex"]
+    assert second.json()["note"] == "arXiv was busy, so these results are from OpenAlex. Try again in a few seconds."
+    assert len(sources.asked(ARXIV_HOST)) == 1
+    # "Try again" has to reach the server, and find nothing kept
+    assert second.headers["cache-control"] == "no-store" and len(live.recent) == 1
+
+    clock["now"] += 0.2
+    again = client.get("/search", params={"q": "another question", "arxiv": 1})
+    assert titles(again.json()["papers"]) == ["From OpenAlex", "From arXiv"] and "note" not in again.json()
+    assert len(sources.asked(ARXIV_HOST)) == 2 and again.headers["cache-control"] == A_DAY
+
+
+def test_wanting_only_arxivs_papers_while_arxiv_is_busy_says_so_rather_than_no_matches(monkeypatch, only_when_asked):
+    Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=[entry("From arXiv")])
+    live.live_search("one question", arxiv=True)
+
+    response = client.get("/search", params={"q": "another question", "arxiv": 1, "source": "arxiv"})
+
+    assert response.json()["papers"] == [] and response.json()["note"] == "arXiv didn't respond. Try again or use All sources."
+    assert response.headers["cache-control"] == "no-store"
+
+
+@pytest.mark.parametrize("failure", [Refused(429), 503, requests.Timeout("read timed out"), requests.ConnectionError("no route")], ids=["429", "503", "slow", "unreachable"])
+def test_arxiv_refusing_or_failing_costs_only_its_papers_and_it_is_left_alone_for_a_minute(monkeypatch, only_when_asked, failure):
+    clock = {"now": 1000.0}
+    monkeypatch.setattr(live, "now", lambda: clock["now"])
+    sources = Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=failure)
+
+    response = client.get("/search", params={"q": "one question", "arxiv": 1})
+
+    assert response.status_code == 200 and titles(response.json()["papers"]) == ["From OpenAlex"]
+    assert response.json()["note"] == "arXiv didn't respond, so these results are from OpenAlex. Try again in a minute."
+    assert response.headers["cache-control"] == "no-store" and len(live.recent) == 0
+
+    sources.arxiv = atom(entry("From arXiv"))
+    clock["now"] += 30
+    resting = client.get("/search", params={"q": "one question", "arxiv": 1})
+    assert len(sources.asked(ARXIV_HOST)) == 1 and "didn't respond" in resting.json()["note"]
+    clock["now"] += 31
+    assert titles(client.get("/search", params={"q": "one question", "arxiv": 1}).json()["papers"]) == ["From OpenAlex", "From arXiv"]
+    assert len(sources.asked(ARXIV_HOST)) == 2
+
+
+BILLION_LAUGHS = b"""<?xml version="1.0"?>
+<!DOCTYPE lolz [<!ENTITY lol "lol"><!ENTITY lol2 "&lol;&lol;&lol;&lol;&lol;&lol;&lol;&lol;&lol;&lol;">]>
+<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>http://arxiv.org/abs/2101.00001v1</id><title>&lol2;</title></entry></feed>"""
+EXTERNAL_ENTITY = b"""<?xml version="1.0"?><!DOCTYPE feed [<!ENTITY xxe SYSTEM "file:///etc/passwd">]><feed xmlns="http://www.w3.org/2005/Atom"><title>&xxe;</title></feed>"""
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        b"<html><body>Rate exceeded.</body></html>",
+        b"<feed xmlns='http://www.w3.org/2005/Atom'><entry><title>cut off",
+        b"",
+        b'{"papers": []}',
+        b"<feed><entry><id>http://arxiv.org/abs/2101.00001v1</id><title>Not Atom</title></entry></feed>",
+        BILLION_LAUGHS,
+        EXTERNAL_ENTITY,
+        atom(entry("Too much", about="x" * (live.MAX_RESPONSE_BYTES + 1))),
+    ],
+    ids=["a-web-page", "cut-off", "empty", "json", "no-atom-namespace", "entities", "external-entity", "huge"],
+)
+def test_a_reply_from_arxiv_that_is_not_its_feed_is_a_source_that_failed_not_an_error(monkeypatch, only_when_asked, body):
+    sources = Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=body)
+
+    response = client.get("/search", params={"q": "q", "arxiv": 1})
+
+    assert response.status_code == 200 and titles(response.json()["papers"]) == ["From OpenAlex"]
+    assert "arXiv didn't respond" in response.json()["note"] and response.headers["cache-control"] == "no-store"
+    assert len(sources.asked(ARXIV_HOST)) == 1 and live._arxiv.resting_for() > 50
+
+
+def test_a_document_type_in_arxivs_reply_is_refused_before_anything_parses_it():
+    for body in (BILLION_LAUGHS, EXTERNAL_ENTITY, b"<! doctype feed><feed/>"):
+        with pytest.raises(live.SourceFailed, match="document type"):
+            live.arxiv_entries(body)
+
+
+def test_an_arxiv_abstract_is_bounded_and_cleaned_like_any_other_sources(monkeypatch, only_when_asked):
+    Sources(monkeypatch, openalex=[], arxiv=[entry("A long one", about="y " * 9000)])
+    (paper,) = live.live_search("q", arxiv=True)
+    assert len(paper["abstract"]) <= live.MAX_ABSTRACT_CHARS + 1 and paper["source"] == "arxiv"
+
+
+def test_openalex_failing_while_arxiv_answers_still_gives_arxivs_papers_and_is_not_kept(monkeypatch, only_when_asked):
+    Sources(monkeypatch, openalex=503, arxiv=[entry("Only arXiv had this")])
+    response = client.get("/search", params={"q": "q", "arxiv": 1})
+    assert titles(response.json()["papers"]) == ["Only arXiv had this"] and response.headers["cache-control"] == "no-store"
+
+
+def test_the_source_filter_can_ask_for_arxivs_papers_once_arxiv_is_searched(monkeypatch, only_when_asked):
+    Sources(monkeypatch, openalex=[work("From OpenAlex"), work("In both", doi="10.48550/arxiv.2202.00002")], arxiv=[entry("From arXiv"), entry("In both", "2202.00002v1")])
+
+    response = client.get("/search", params={"q": "q", "arxiv": 1, "source": "arxiv"})
+
+    assert sorted(titles(response.json()["papers"])) == ["From arXiv", "In both"]
+    assert titles(client.get("/search", params={"q": "q", "arxiv": 1, "source": "openalex"}).json()["papers"]) == ["From OpenAlex", "In both"]
+
+
+@pytest.mark.parametrize("path", ["/search", "/ask"])
+@pytest.mark.parametrize(("switch", "name"), [("LIVE_ARXIV", "arxiv"), ("LIVE_SEMANTIC_SCHOLAR", "semantic_scholar")])
+def test_a_source_this_server_does_not_allow_is_refused_in_words_and_nothing_is_asked(monkeypatch, local, only_when_asked, path, switch, name):
+    monkeypatch.setattr(config, switch, False)
+    sources = Sources(monkeypatch, openalex=[work("A paper")])
+    shown = {"arxiv": "arXiv", "semantic_scholar": "Semantic Scholar"}[name]
+
+    for params in ({"q": "q", name: True}, {"q": "q", "source": name}):
+        response = local.post(path, json=params) if path == "/ask" else local.get(path, params=params)
+        assert response.status_code == 422
+        assert response.json()["detail"] == f"This server doesn't search {shown} live. Leave {name} out, or choose a topic."
+    assert sources.calls == []
+    # Saying no to it is always fine
+    assert local.get("/search", params={"q": "q", name: 0}).status_code == 200
+
+
+def test_a_collection_takes_no_notice_of_the_two_switches(monkeypatch, only_when_asked):
+    """The page sends what is ticked whatever the scope. A collection is a file: there is nothing extra to ask."""
+    seen = {}
+    monkeypatch.setattr(config, "LIVE_ARXIV", False)
+    monkeypatch.setattr(api, "list_topics", lambda: [{"topic": "LLMs & RAG", "collection": "papers", "count": 190}])
+    monkeypatch.setattr(retrieve.index, "search", lambda question, k, **filters: seen.update(filters) or [])
+    sources = Sources(monkeypatch)
+
+    response = client.get("/search", params={"q": "q", "topic": "LLMs & RAG", "arxiv": 1, "semantic_scholar": 1, "source": "arxiv"})
+
+    assert response.status_code == 200 and seen == {"topic": "LLMs & RAG", "source": "arxiv"} and sources.calls == []
+
+
+def test_with_a_minimum_number_of_citations_arxiv_is_not_asked_and_nothing_is_said_to_be_missing(monkeypatch, only_when_asked):
+    """arXiv counts no citations, so none of its papers could pass the filter."""
+    sources = Sources(monkeypatch, openalex=[work("Cited", cites=500)], arxiv=[entry("From arXiv")])
+
+    response = client.get("/search", params={"q": "q", "arxiv": 1, "min_citations": 100})
+
+    assert titles(response.json()["papers"]) == ["Cited"] and "note" not in response.json()
+    assert sources.asked(ARXIV_HOST) == [] and response.headers["cache-control"] == A_DAY
+
+
+def test_both_extra_sources_missing_are_named_together(monkeypatch, only_when_asked):
+    Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=503, semantic_scholar=Refused(429))
+    note = client.get("/search", params={"q": "q", "arxiv": 1, "semantic_scholar": 1}).json()["note"]
+    assert note == "arXiv and Semantic Scholar didn't respond, so these results are from OpenAlex. Try again in a minute."
+
+    live.forget()
+    Sources(monkeypatch, openalex=[work("From OpenAlex")], arxiv=[entry("From arXiv")], semantic_scholar=Refused(429))
+    note = client.get("/search", params={"q": "q", "arxiv": 1, "semantic_scholar": 1}).json()["note"]
+    assert note == "Semantic Scholar didn't respond, so these results are from OpenAlex and arXiv. Try again in a minute."
+
+
+def test_a_preprint_arxiv_returned_is_not_ranked_lower_for_being_a_preprint_and_can_come_first(monkeypatch):
+    """Ticking arXiv asks for preprints. Ranked lower, with no citations to count, arXiv's own stood twelfth at best for their own subject."""
+    monkeypatch.setattr(live, "rerank_scores", lambda question, texts: [7.0 if "holograph" in text.lower() else 5.0 for text in texts])
+    from_arxiv = replace(candidate("Holographic entropy", doi="10.48550/arxiv.2101.00001", cites=None, source="arxiv", kind="preprint"), place=1)
+    cited = replace(candidate("A survey of everything", doi="10.1/survey", year=2015, cites=40, kind="article"), place=1)
+    elsewhere = replace(candidate("Holographic entropy elsewhere", doi="10.1101/x", cites=None, kind="preprint"), place=1)
+
+    assert not live.ranked_lower(from_arxiv) and live.ranked_lower(elsewhere)
+    assert titles(live.rank("holography", [cited, elsewhere, from_arxiv], this_year=2026))[0] == "Holographic entropy"
+    joined_copy = replace(elsewhere, paper=replace(elsewhere.paper, source="openalex,arxiv"))
+    assert not live.ranked_lower(joined_copy)  # OpenAlex's record of a paper arXiv also returned

@@ -1,19 +1,20 @@
 """Look papers up when the question is asked, on any subject.
 
 Try it with:  python -m papertrail.live "do statins prevent a first heart attack?"
+              python -m papertrail.live --arxiv "what bounds are known on gaps between primes?"
 
 The curated collections hold a few hundred AI papers collected ahead of time. This is the other
-scope, "All research": the question's words go to OpenAlex, which covers every field (and to
-Semantic Scholar too when LIVE_SEMANTIC_SCHOLAR is switched on; it is off unless asked for,
-see papertrail/config.py). They search by keyword, so what comes
+scope, "All research": the question's words go to OpenAlex, which covers every field, and to
+arXiv and Semantic Scholar as well when the search asks for them (the page's "Also search"
+boxes; arxiv=1 and semantic_scholar=1 on /search and /ask). They search by keyword, so what comes
 back shares words with the question and is a pool of candidates, not a ranking. The same
 cross-encoder that reranks the curated search reads each candidate next to the question, and
 the pool is put in order from that, how close each title is in meaning to the question, how
 often each paper is cited and where the source placed it.
 
     search_terms       the question's content words, with every trace of query syntax removed
-    fetch_candidates   two searches of OpenAlex, and one of Semantic Scholar if it is on, side by side
-    merge_candidates   the same paper from both sources becomes one (DOI, then a careful title match)
+    fetch_candidates   two searches of OpenAlex, and one each of arXiv and Semantic Scholar if asked for, side by side
+    merge_candidates   the same paper from two sources becomes one (DOI, then a careful title match)
     rank               filters, a relevance floor, and the order
     live_search        the above behind a short-lived cache, returning what search() returns
 
@@ -44,9 +45,11 @@ import requests
 import requests.adapters
 import urllib3
 import urllib3.connection
+import xml.etree.ElementTree as ET
 
 from papertrail import config
 from papertrail.clean import ABSTRACT_PREFIX, CITATION
+from papertrail.collectors import arxiv as arxiv_collector
 from papertrail.collectors import openalex, semantic_scholar
 from papertrail.collectors.common import phrase, without_secrets
 from papertrail.embeddings import embed
@@ -60,6 +63,7 @@ log = logging.getLogger(__name__)
 # The only two addresses this module ever requests. The question is sent as a URL parameter.
 OPENALEX_URL = openalex.API_URL
 SEMANTIC_SCHOLAR_URL = semantic_scholar.API_URL
+ARXIV_URL = arxiv_collector.API_URL
 
 # What OpenAlex is asked for. Type, language and the venue are shown on each result and used in
 # the ranking. Works with no abstract are asked for too: publishers keep many abstracts out of
@@ -90,8 +94,17 @@ DEMOTED_TYPES = frozenset({"preprint", "report", "other", "letter", "reference-e
 OPENALEX_CANDIDATES = 40
 OPENALEX_CITED_CANDIDATES = 20
 SEMANTIC_SCHOLAR_CANDIDATES = 15
+ARXIV_CANDIDATES = 20
+# The sources a visitor can add to a search, beside OpenAlex which is always asked. Each is asked
+# only when the search says so (the page's "Also search" boxes; arxiv=1 and semantic_scholar=1
+# on /search and /ask) and when config allows it (LIVE_ARXIV, LIVE_SEMANTIC_SCHOLAR).
+EXTRA_SOURCES = ("arxiv", "semantic_scholar")
+SOURCE_NAMES = {"openalex": "OpenAlex", "arxiv": "arXiv", "semantic_scholar": "Semantic Scholar"}
+# The extra sources a search asks when it doesn't say either way. None: a search that says
+# nothing asks OpenAlex alone, which answers the same thing each time.
+ASKED_UNLESS_SAID: frozenset[str] = frozenset()
 # The most candidates the reranker reads: all three searches' worth, so in practice every one
-# (about 55 once merged). The reranker is where the CPU goes: with onnxruntime on one thread of
+# (about 55 once merged; with arXiv ticked 68 to 80 were seen, and shortlist() cuts past 75). The reranker is where the CPU goes: with onnxruntime on one thread of
 # a laptop, about 0.5 seconds for those 55 at the text length below, where the first 30 at 1,200
 # characters took 0.4. A Vercel function is several times slower: about 3.5 to 5.5 seconds for
 # the whole search (estimated from the laptop, not measured there).
@@ -102,6 +115,7 @@ CONNECT_TIMEOUT = 3.0
 READ_TIMEOUT = 6.0
 OPENALEX_SECONDS = 8.0  # the whole call, however slowly the bytes arrive
 SEMANTIC_SCHOLAR_SECONDS = 3.0  # a bonus source isn't worth waiting longer for
+ARXIV_SECONDS = 6.0  # it usually answers in under a second; the visitor asked for it, so it gets as long as OpenAlex's read
 # The most that is read from one response, after decompression. Fifty works with every author
 # and affiliation come to about 600 KB; a reply much larger than that is not what was asked for.
 MAX_RESPONSE_BYTES = 4_000_000
@@ -113,6 +127,11 @@ READ_CHUNK = 65536
 # that is down or busy slows one search and not every search.
 SEMANTIC_SCHOLAR_GAP_SECONDS = 1.1
 SEMANTIC_SCHOLAR_REST_SECONDS = 60.0
+# arXiv asks for no more than one request every three seconds from one client, and the
+# collector keeps to it. Here that is per running instance. A search that arrives sooner goes
+# without arXiv and says so; after a refusal or a timeout it is left alone for a minute.
+ARXIV_GAP_SECONDS = 3.0
+ARXIV_REST_SECONDS = 60.0
 
 # OpenAlex answers 429 for two reasons: a burst (it says to retry in a second or two) and the
 # day's budget being spent (it doesn't). A short wait is taken once. Anything else closes OpenAlex
@@ -241,8 +260,12 @@ ABSTRACTS_ONLY = "No matches. All research looks through abstracts only, so no o
 NOT_FROM_THAT_SOURCE = "No close matches from that source. Try it without the source filter, or with other words."
 # Semantic Scholar is the source that often doesn't answer (it refuses when busy, with a key too).
 # Then a search for its papers alone has nothing to show, and "no close matches" would be untrue.
-SEMANTIC_SCHOLAR_SILENT = "Semantic Scholar didn't respond. Try again or use All sources."
-SEMANTIC_SCHOLAR_OFF = "Semantic Scholar isn't searched in All research at the moment. Use All sources, or choose a topic."
+SOURCE_SILENT = "{name} didn't respond. Try again or use All sources."
+SEMANTIC_SCHOLAR_SILENT = SOURCE_SILENT.format(name="Semantic Scholar")
+SOURCE_NOT_ASKED = "{name} wasn't searched. Tick it under Also search, or use All sources."
+# With papers to show, when a source that was asked for isn't among them
+SOURCE_BUSY = "{missing} was busy, so these results are from {answered}. Try again in a few seconds."
+SOURCE_MISSING = "{missing} didn't respond, so these results are from {answered}. Try again in a minute."
 
 
 class LiveSearchError(Exception):
@@ -422,6 +445,23 @@ def semantic_scholar_params(terms: list[str], min_year: int | None = None, max_y
     return params
 
 
+def arxiv_params(terms: list[str], min_year: int | None = None, max_year: int | None = None) -> dict:
+    """What is sent to arXiv: any of the words, in the title or the abstract, best match first.
+
+    Any subject arXiv holds, where the collector asks for four computer-science categories. The
+    words are the question's content words, already stripped of query syntax, and go through the
+    collector's phrase() as well, each between quotes. Asking for all of the words finds nothing
+    for most questions; with any of them arXiv's own ordering puts the papers that have most
+    of them first. The whole query is one URL parameter.
+    """
+    words = [word for word in (phrase(term) for term in terms) if word]
+    query = " OR ".join(f'ti:"{word}" OR abs:"{word}"' for word in words)
+    if min_year is not None or max_year is not None:
+        first, last = int(min_year or 1900), int(max_year or 2200)
+        query = f"({query}) AND submittedDate:[{first:04d}01010000 TO {last:04d}12312359]"
+    return {"search_query": query, "start": 0, "max_results": ARXIV_CANDIDATES, "sortBy": "relevance", "sortOrder": "descending"}
+
+
 # --- Fetching ----------------------------------------------------------------------------------
 
 
@@ -522,7 +562,7 @@ def http_get(url: str, deadline: Deadline, **how) -> requests.Response:
         return session.get(url, **how)
 
 
-def get_json(url: str, params: dict, headers: dict | None, seconds: float) -> dict:
+def get_body(url: str, params: dict, headers: dict | None, seconds: float) -> bytes:
     """One GET, no retries, no redirects, at most MAX_RESPONSE_BYTES read, and done within `seconds`.
 
     `requests` times each wait for bytes, not the whole call. So a Deadline hangs up after
@@ -559,7 +599,12 @@ def get_json(url: str, params: dict, headers: dict | None, seconds: float) -> di
                     raise SourceFailed("the response was larger than any search result should be")
     finally:
         deadline.cancel()
-    data = json.loads(bytes(body))
+    return bytes(body)
+
+
+def get_json(url: str, params: dict, headers: dict | None, seconds: float) -> dict:
+    """get_body, for a source that answers with a JSON object."""
+    data = json.loads(get_body(url, params, headers, seconds))
     if not isinstance(data, dict):
         raise SourceFailed("the response wasn't a JSON object")
     return data
@@ -748,6 +793,50 @@ def semantic_scholar_candidate(item: dict) -> Candidate | None:
     return Candidate(paper, doi, venue=text(item.get("venue"), MAX_VENUE_CHARS), ids=frozenset({doi} - {""}))
 
 
+# Where an Atom entry says which paper it is: http://arxiv.org/abs/2101.00001v2, or the older
+# http://arxiv.org/abs/hep-th/9901001v1. The version is not part of the paper's identity.
+ARXIV_ENTRY_ID = re.compile(r"^https?://arxiv\.org/abs/([a-z\-]+(?:\.[a-z\-]+)?/\d{7}|\d{4}\.\d{4,5})(?:v\d+)?$", re.IGNORECASE)
+DECLARES_A_DOCUMENT_TYPE = re.compile(rb"<!\s*(?:DOCTYPE|ENTITY)", re.IGNORECASE)
+ATOM_FEED = "{http://www.w3.org/2005/Atom}feed"
+
+
+def arxiv_entries(body: bytes) -> list[ET.Element]:
+    """The entries of arXiv's Atom reply. Anything that isn't such a reply is a failure, not "nothing found".
+
+    A reply that declares a document type is refused unread: that is where XML's entities are
+    defined, which a parser can be made to expand without end, and arXiv's feed has none.
+    ElementTree fetches nothing from outside the document either way.
+    """
+    if DECLARES_A_DOCUMENT_TYPE.search(body):
+        raise SourceFailed("the response declared a document type")
+    try:
+        feed = ET.fromstring(body)
+    except ET.ParseError:
+        raise SourceFailed("the response wasn't XML") from None
+    if feed.tag != ATOM_FEED:
+        raise SourceFailed("the response wasn't an Atom feed")
+    return feed.findall("atom:entry", arxiv_collector.NS)
+
+
+def arxiv_candidate(entry: ET.Element) -> Candidate | None:
+    """One entry as a candidate: a preprint, linked to its page on arXiv, under arXiv's own DOI.
+
+    Every arXiv paper has the DOI 10.48550/arXiv.<id>, and OpenAlex lists its copy under the
+    same one, so the two merge by DOI. A published version has another DOI and merges by title
+    and author, and since arXiv's is a preprint DOI the published record is the one kept.
+    An entry that is arXiv reporting an error has no paper id and is left out.
+    """
+    named = ARXIV_ENTRY_ID.match(arxiv_collector.clean(entry.findtext("atom:id", "", arxiv_collector.NS)))
+    if named is None:
+        return None
+    number = named.group(1)
+    paper = tidy(replace(arxiv_collector.parse_entry(entry), url=f"https://arxiv.org/abs/{number}"))
+    if paper is None:
+        return None
+    doi = f"10.48550/arxiv.{number.lower()}"
+    return Candidate(paper, doi, kind="preprint", venue="arXiv preprint", ids=frozenset({doi}))
+
+
 def candidates_from(items: list, parse) -> list[Candidate]:
     """Parse each item a source returned, leaving out any that isn't shaped like a paper."""
     found: list[Candidate] = []
@@ -789,6 +878,20 @@ class Pacing:
     def reset(self) -> None:
         with self._lock:
             self._free_at = 0.0
+
+    def turn_or_why_not(self, gap: float) -> str | None:
+        """None if a request may go now (and the turn is taken). Otherwise why it may not.
+
+        "busy" when another request has just gone and the gap between two isn't over, which a
+        few seconds cure; "silent" when the source is being left alone after failing, which
+        takes about a minute.
+        """
+        with self._lock:
+            waiting = self._free_at - now()
+            if waiting <= 0:
+                self._free_at = now() + gap
+                return None
+            return "busy" if waiting <= gap else "silent"
 
 
 class DailyCount:
@@ -849,6 +952,7 @@ class InARow:
 
 
 _semantic_scholar = Pacing()
+_arxiv = Pacing()
 _openalex = Pacing()  # only ever rests: after a 429, for as long as OpenAlex asked
 _openalex_most_cited = Pacing()  # the same, for the search that can be done without
 _openalex_today = DailyCount()
@@ -912,6 +1016,34 @@ def fetch_semantic_scholar(terms: list[str], min_year: int | None = None, max_ye
     return candidates_from(found, semantic_scholar_candidate)
 
 
+def fetch_arxiv(terms: list[str], min_year: int | None = None, max_year: int | None = None) -> list[Candidate]:
+    try:
+        entries = arxiv_entries(get_body(ARXIV_URL, arxiv_params(terms, min_year, max_year), None, ARXIV_SECONDS))
+    except Exception:
+        # Refused, unreachable, slow or not making sense: whichever it is, give it a minute
+        _arxiv.rest(ARXIV_REST_SECONDS)
+        raise
+    finally:
+        # Three seconds from the end of a request too, which is how arXiv counts
+        _arxiv.rest(ARXIV_GAP_SECONDS)
+    return candidates_from(entries, arxiv_candidate)
+
+
+def allowed_extra_sources() -> tuple[str, ...]:
+    """The extra sources this server lets a search ask: all of them unless config switches one off."""
+    allowed = {"arxiv": config.LIVE_ARXIV, "semantic_scholar": config.LIVE_SEMANTIC_SCHOLAR}
+    return tuple(name for name in EXTRA_SOURCES if allowed[name])
+
+
+def extra_sources(arxiv: bool | None = None, semantic_scholar: bool | None = None) -> tuple[str, ...]:
+    """The extra sources one search asks, in a fixed order: those it said yes to, of those allowed.
+
+    None for a source means the search didn't say, and then ASKED_UNLESS_SAID decides.
+    """
+    said = {"arxiv": arxiv, "semantic_scholar": semantic_scholar}
+    return tuple(name for name in allowed_extra_sources() if (name in ASKED_UNLESS_SAID if said[name] is None else said[name]))
+
+
 def _outcome(name: str, call: Future | None, wait: float) -> tuple[list[Candidate] | None, Exception | None]:
     """What a source returned, or None and the reason when it didn't.
 
@@ -944,16 +1076,19 @@ def over_limit(seconds: float | None = None) -> str:
     return OVER_LIMIT.format(when="in a minute" if seconds > 45 else f"in about {max(int(math.ceil(seconds / 5.0)) * 5, 5)} seconds")
 
 
-def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> tuple[list[Candidate], bool, bool]:
-    """Make the searches at once. Returns the candidates, OpenAlex's first, whether every search answered, and whether Semantic Scholar did.
+def fetch_candidates(
+    terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None, also: tuple[str, ...] = ()
+) -> tuple[list[Candidate], bool, dict[str, str]]:
+    """Make the searches at once. Returns the candidates, OpenAlex's first; whether every search answered; and the extra sources that didn't, with why.
 
     OpenAlex's best-match search is the one that has to answer. Its most-cited search adds
-    candidates when it answers too (it isn't asked for a while after a 429 of its own), and so
-    does Semantic Scholar when it is switched on (config.LIVE_SEMANTIC_SCHOLAR), is allowed a
-    turn and replies within its few seconds; otherwise the search goes on without them. If the
-    best-match search fails, whatever the others found is used; if that is nothing, the search
-    has failed. While OpenAlex has said to stay away, or today's allowance is spent, nothing is
-    asked at all.
+    candidates when it answers too (it isn't asked for a while after a 429 of its own). `also`
+    names the extra sources this search asked for (see extra_sources): each adds candidates
+    when it is allowed a turn and replies within its few seconds; otherwise the search goes on
+    without it, and it is in the last value as "busy" (its turn hadn't come round, or it is being
+    left alone after a failure) or "silent" (asked, and no usable answer). If the best-match
+    search fails, whatever the others found is used; if that is nothing, the search has failed.
+    While OpenAlex has said to stay away, or today's allowance is spent, nothing is asked at all.
 
     "Every search answered" is what makes a result worth keeping: one made while a search that
     should have contributed was failing, slow or being left alone is the best that could be done
@@ -965,32 +1100,51 @@ def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: in
         raise LiveSearchError(over_limit())
 
     started = now()
-    workers = ThreadPoolExecutor(max_workers=3, thread_name_prefix="live-search")
+    workers = ThreadPoolExecutor(max_workers=4, thread_name_prefix="live-search")
     try:
         primary = workers.submit(fetch_openalex, terms, min_year, max_year, min_citations)
         cited = None
         if _openalex_most_cited.resting_for() <= 0:
             cited = workers.submit(fetch_openalex, terms, min_year, max_year, min_citations, True)
+        missing: dict[str, str] = {}
         bonus = None
-        if config.LIVE_SEMANTIC_SCHOLAR and _semantic_scholar.take_turn(SEMANTIC_SCHOLAR_GAP_SECONDS):
-            bonus = workers.submit(fetch_semantic_scholar, terms, min_year, max_year, min_citations)
+        if "semantic_scholar" in also:
+            not_now = _semantic_scholar.turn_or_why_not(SEMANTIC_SCHOLAR_GAP_SECONDS)
+            if not_now:
+                missing["semantic_scholar"] = not_now
+            else:
+                bonus = workers.submit(fetch_semantic_scholar, terms, min_year, max_year, min_citations)
+        # arXiv counts no citations, so with a minimum set none of its papers could be shown: it isn't asked
+        preprints = None
+        if "arxiv" in also and not min_citations:
+            not_now = _arxiv.turn_or_why_not(ARXIV_GAP_SECONDS)
+            if not_now:
+                missing["arxiv"] = not_now
+            else:
+                preprints = workers.submit(fetch_arxiv, terms, min_year, max_year)
         # Each wait is measured from the start: time spent waiting for one is time the other had too
         from_openalex, failure = _outcome("OpenAlex", primary, started + OPENALEX_SECONDS + 1.0 - now())
         most_cited, _ = _outcome("OpenAlex (most cited)", cited, started + OPENALEX_SECONDS + 1.0 - now())
         from_semantic_scholar, _ = _outcome("Semantic Scholar", bonus, started + SEMANTIC_SCHOLAR_SECONDS - now())
+        from_arxiv, _ = _outcome("arXiv", preprints, started + ARXIV_SECONDS + 0.5 - now())
         if bonus is not None and not bonus.done():
             _semantic_scholar.rest(SEMANTIC_SCHOLAR_REST_SECONDS)
+        if preprints is not None and not preprints.done():
+            _arxiv.rest(ARXIV_REST_SECONDS)
     finally:
         # A call still running is left to reach its own time limit; nobody is waiting for it
         workers.shutdown(wait=False, cancel_futures=True)
 
-    if from_openalex is None and not most_cited and not from_semantic_scholar:
+    if from_openalex is None and not most_cited and not from_semantic_scholar and not from_arxiv:
         if getattr(failure, "status", None) != 429:
             raise LiveSearchError(UNAVAILABLE)
         raise LiveSearchError(over_limit() if _openalex_today.spent() else over_limit(_openalex.resting_for() or OPENALEX_CLOSED_SECONDS))
-    semantic_scholar_answered = from_semantic_scholar is not None
-    whole = from_openalex is not None and most_cited is not None and (semantic_scholar_answered or not config.LIVE_SEMANTIC_SCHOLAR)
-    return (from_openalex or []) + (most_cited or []) + (from_semantic_scholar or []), whole, semantic_scholar_answered
+    if bonus is not None and from_semantic_scholar is None:
+        missing["semantic_scholar"] = "silent"
+    if preprints is not None and from_arxiv is None:
+        missing["arxiv"] = "silent"
+    whole = from_openalex is not None and most_cited is not None and not missing
+    return (from_openalex or []) + (most_cited or []) + (from_arxiv or []) + (from_semantic_scholar or []), whole, missing
 
 
 # --- Merging -----------------------------------------------------------------------------------
@@ -1208,8 +1362,16 @@ def citation_bonus(paper: Paper, this_year: int, relevance: float) -> float:
 
 
 def ranked_lower(candidate: Candidate) -> bool:
-    """Whether this is a kind of thing that is rarely what a reader wants: see DEMOTED_TYPES and PERIODICAL."""
-    if candidate.kind in DEMOTED_TYPES or candidate.language not in ("", "en"):
+    """Whether this is a kind of thing that is rarely what a reader wants: see DEMOTED_TYPES and PERIODICAL.
+
+    A preprint that arXiv itself returned is not one of them. The reader ticked arXiv to get its
+    preprints, and arXiv counts no citations, so ranked lower as well its papers stood twelfth at
+    best for a question about their own subject, behind anything cited. (OpenAlex alone never
+    labels a record as arXiv's, so a search without arXiv ranks as it did.)
+    """
+    if candidate.language not in ("", "en"):
+        return True
+    if candidate.kind in DEMOTED_TYPES and not (candidate.kind == "preprint" and "arxiv" in candidate.paper.source.split(",")):
         return True
     return bool(PERIODICAL.search(candidate.venue)) and len(candidate.paper.abstract.split()) < SHORT_ABSTRACT_WORDS
 
@@ -1289,7 +1451,7 @@ class Kept:
 
     ranked: list[dict]
     similarity: dict[str, float] = field(default_factory=dict)
-    semantic_scholar_answered: bool = True  # False: it refused, was slow, was being left alone, or is switched off
+    missing: dict[str, str] = field(default_factory=dict)  # the extra sources asked for that didn't contribute: "busy" or "silent"
     whole: bool = True  # False: a search that should have contributed didn't, so this isn't kept or repeated
 
 
@@ -1343,16 +1505,17 @@ _in_flight: dict[tuple, Future] = {}
 _in_flight_lock = threading.Lock()
 
 
-def cache_key(question: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> tuple:
-    """What decides the ranked pool: the words of the question and the filters sent upstream.
+def cache_key(question: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None, also: tuple[str, ...] | None = None) -> tuple:
+    """What decides the ranked pool: the words of the question, the filters sent upstream and the extra sources asked.
 
     Case, spacing and punctuation don't count: "Do statins work?" and "do statins work" are one
     search (the reranker ignores case too, and what is sent to the sources has no punctuation).
     The search terms are part of the key because capitals can change them: "IT" is kept as an
-    abbreviation where "it" is dropped. k, source and section are applied to the pool afterwards,
-    so they aren't part of the key.
+    abbreviation where "it" is dropped. A search that also asked arXiv has another pool than one
+    that didn't. k, source and section are applied to the pool afterwards, so they aren't part
+    of the key.
     """
-    return (plain_query(question), tuple(search_terms(question)), min_year, max_year, min_citations or None)
+    return (plain_query(question), tuple(search_terms(question)), min_year, max_year, min_citations or None, extra_sources() if also is None else tuple(also))
 
 
 # The deploy loads its two models (90 MB each) the first time they are used, which on a new
@@ -1395,6 +1558,7 @@ def forget() -> None:
     recent.clear()
     _answered_from.set(None)
     _semantic_scholar.reset()
+    _arxiv.reset()
     _openalex.reset()
     _openalex_most_cited.reset()
     _openalex_refusals.none()
@@ -1403,14 +1567,14 @@ def forget() -> None:
         _in_flight.clear()
 
 
-def find_and_rank(question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None) -> Kept:
+def find_and_rank(question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None, also: tuple[str, ...] = ()) -> Kept:
     """Fetch, merge and rank. The pool says whether it is whole, which is whether it is worth keeping."""
     start_loading_models()
-    candidates, whole, semantic_scholar_answered = fetch_candidates(terms, min_year, max_year, min_citations)
+    candidates, whole, missing = fetch_candidates(terms, min_year, max_year, min_citations, also)
     wait_for_models()
     try:
         ranked = rank(question, merge_candidates(candidates), min_year, max_year, min_citations)
-        return Kept(ranked, semantic_scholar_answered=semantic_scholar_answered, whole=whole)
+        return Kept(ranked, missing=missing, whole=whole)
     except Exception:
         # A bug, or text from a source that nothing above foresaw. The caller gets a sentence and
         # nothing is cached, so one bad reply can't break this question for ten minutes.
@@ -1418,15 +1582,15 @@ def find_and_rank(question: str, terms: list[str], min_year: int | None, max_yea
         raise LiveSearchError(WENT_WRONG) from None
 
 
-def ranked_pool(question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None) -> Kept:
+def ranked_pool(question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None, also: tuple[str, ...] = ()) -> Kept:
     """The ranked pool for a search: from the cache, from an identical search under way, or made now."""
-    key = cache_key(question, min_year, max_year, min_citations)
-    kept = _pool_for(key, question, terms, min_year, max_year, min_citations)
+    key = cache_key(question, min_year, max_year, min_citations, also)
+    kept = _pool_for(key, question, terms, min_year, max_year, min_citations, also)
     _answered_from.set((key, kept))
     return kept
 
 
-def _pool_for(key: tuple, question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None) -> Kept:
+def _pool_for(key: tuple, question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None, also: tuple[str, ...]) -> Kept:
     with _in_flight_lock:
         kept = recent.get(key)
         if kept is not None:
@@ -1440,7 +1604,7 @@ def _pool_for(key: tuple, question: str, terms: list[str], min_year: int | None,
         except TimeoutError:
             raise LiveSearchError(UNAVAILABLE) from None
     try:
-        kept = find_and_rank(question, terms, min_year, max_year, min_citations)
+        kept = find_and_rank(question, terms, min_year, max_year, min_citations, also)
         if kept.whole:  # one made while a source was failing isn't kept: asking again may do better
             recent.put(key, kept)
         mine.set_result(kept)
@@ -1484,8 +1648,10 @@ def live_search(
     min_citations: int | None = None,
     source: str | None = None,
     section: str | None = None,
+    arxiv: bool | None = None,
+    semantic_scholar: bool | None = None,
 ) -> list[dict]:
-    """The papers that best answer the question, at most k, found on OpenAlex (and Semantic Scholar, if it is on) just now.
+    """The papers that best answer the question, at most k, found on OpenAlex just now, and on arXiv and Semantic Scholar if asked.
 
     Returns what papertrail.search.search() returns, each paper with its venue, type and language
     as well. Fewer than k, or none, when the sources had nothing close. Raises LiveSearchError
@@ -1496,10 +1662,16 @@ def live_search(
     terms = search_terms(question)
     if not terms:
         return []
-    kept = ranked_pool(question, terms, min_year, max_year, min_citations)
+    kept = ranked_pool(question, terms, min_year, max_year, min_citations, extra_sources(arxiv, semantic_scholar))
     wanted = (source or "").strip().lower()
     top = [paper for paper in kept.ranked if not wanted or wanted in paper["source"].split(",")][:k]
     return with_similarity(question, kept, top)
+
+
+def named(sources) -> str:
+    """Sources as a reader would list them: "arXiv", "arXiv and Semantic Scholar"."""
+    names = [SOURCE_NAMES[name] for name in sources]
+    return names[0] if len(names) == 1 else f"{', '.join(names[:-1])} and {names[-1]}"
 
 
 def nothing_found(
@@ -1509,13 +1681,15 @@ def nothing_found(
     min_year: int | None = None,
     max_year: int | None = None,
     min_citations: int | None = None,
+    arxiv: bool | None = None,
+    semantic_scholar: bool | None = None,
 ) -> str:
     """The sentence that goes with an empty live result: why it is empty.
 
     "The sources had no paper close enough" is only true when a pool of papers was ranked and
     none passed. A question of punctuation, a section other than the abstract and a source
-    filter each empty the list for a reason of their own. So does Semantic Scholar being
-    switched off, or not having answered, when its papers alone were asked for: the pool this
+    filter each empty the list for a reason of their own. So does an extra source not having
+    been asked, or not having answered, when its papers alone were wanted: the pool this
     request was answered from is looked at to see.
     """
     if not searches_abstracts(section):
@@ -1525,22 +1699,55 @@ def nothing_found(
     wanted = (source or "").strip().lower()
     if not wanted:
         return NO_CLOSE_MATCHES
-    if wanted == "semantic_scholar" and not config.LIVE_SEMANTIC_SCHOLAR:
-        return SEMANTIC_SCHOLAR_OFF
-    kept = answered_from(question, min_year, max_year, min_citations)
-    if wanted == "semantic_scholar" and kept is not None and not kept.semantic_scholar_answered:
-        return SEMANTIC_SCHOLAR_SILENT
+    also = extra_sources(arxiv, semantic_scholar)
+    if wanted in EXTRA_SOURCES and wanted not in also:
+        return SOURCE_NOT_ASKED.format(name=SOURCE_NAMES[wanted])
+    kept = answered_from(question, min_year, max_year, min_citations, also)
+    if kept is not None and wanted in kept.missing:
+        return SOURCE_SILENT.format(name=SOURCE_NAMES[wanted])
     return NOT_FROM_THAT_SOURCE
 
 
-def answered_from(question: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> Kept | None:
+def sources_missed(
+    question: str,
+    min_year: int | None = None,
+    max_year: int | None = None,
+    min_citations: int | None = None,
+    arxiv: bool | None = None,
+    semantic_scholar: bool | None = None,
+) -> str:
+    """A sentence for results that lack a source the search asked for, or "" when none is lacking.
+
+    The visitor ticked arXiv and is looking at five papers: without this nothing says they are
+    OpenAlex's alone, or that asking again in a few seconds would add arXiv's.
+    """
+    if not search_terms(question):
+        return ""
+    also = extra_sources(arxiv, semantic_scholar)
+    kept = answered_from(question, min_year, max_year, min_citations, also)
+    if kept is None or not kept.missing:
+        return ""
+    answered = ["openalex", *(name for name in also if name not in kept.missing)]
+    sentence = SOURCE_BUSY if all(why == "busy" for why in kept.missing.values()) else SOURCE_MISSING
+    return sentence.format(missing=named(name for name in EXTRA_SOURCES if name in kept.missing), answered=named(answered))
+
+
+def answered_from(question: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None, also: tuple[str, ...] | None = None) -> Kept | None:
     """The pool the search just made for this question was answered from, or None if none was made."""
-    key = cache_key(question, min_year, max_year, min_citations)
+    key = cache_key(question, min_year, max_year, min_citations, also)
     latest = _answered_from.get()
     return latest[1] if latest is not None and latest[0] == key else recent.get(key)
 
 
-def settled(question: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None, section: str | None = None) -> bool:
+def settled(
+    question: str,
+    min_year: int | None = None,
+    max_year: int | None = None,
+    min_citations: int | None = None,
+    section: str | None = None,
+    arxiv: bool | None = None,
+    semantic_scholar: bool | None = None,
+) -> bool:
     """Whether the search just made for this question would give the same papers if made again.
 
     That is one whose every search answered (see fetch_candidates): only then may a cache, this
@@ -1551,18 +1758,21 @@ def settled(question: str, min_year: int | None = None, max_year: int | None = N
     """
     if not search_terms(question) or not searches_abstracts(section):
         return True
-    kept = answered_from(question, min_year, max_year, min_citations)
+    kept = answered_from(question, min_year, max_year, min_citations, extra_sources(arxiv, semantic_scholar))
     return kept is not None and kept.whole
 
 
 if __name__ == "__main__":
-    asked = " ".join(sys.argv[1:]) or "do statins prevent a first heart attack?"
+    extras = {name: True for name in EXTRA_SOURCES if f"--{name.replace('_', '-')}" in sys.argv[1:]}  # --arxiv, --semantic-scholar
+    asked = " ".join(word for word in sys.argv[1:] if not word.startswith("--")) or "do statins prevent a first heart attack?"
     try:
-        found = live_search(asked)
+        found = live_search(asked, **extras)
     except LiveSearchError as error:
         raise SystemExit(str(error)) from error
     if not found:
-        print(nothing_found(asked))
+        print(nothing_found(asked, **extras))
+    elif sources_missed(asked, **extras):
+        print(sources_missed(asked, **extras))
     for i, paper in enumerate(found, 1):
         where = ", ".join(part for part in (paper["venue"], paper["type"], paper["source"]) if part)
         print(f"{i}. {paper['title']} ({paper['year']}, {paper['citation_count']} citations) [{where}]\n   {paper['url']}")

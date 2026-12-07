@@ -122,6 +122,8 @@ def answer(
     min_citations: int | None = None,
     source: str | None = None,
     section: str | None = None,
+    arxiv: bool | None = None,
+    semantic_scholar: bool | None = None,
     provider: str = DEFAULT_PROVIDER,
     api_key: str | None = None,
 ) -> dict:
@@ -140,6 +142,8 @@ def answer(
             "min_citations": min_citations,
             "source": source,
             "section": section,
+            "arxiv": arxiv,
+            "semantic_scholar": semantic_scholar,
         }.items()
         if val is not None
     }
