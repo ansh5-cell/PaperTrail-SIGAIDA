@@ -19,7 +19,7 @@ ones marked "held_out" were written afterwards and nothing may be tuned on them;
 reported separately.
 
 The ones marked "floor_tuning" were written to set the relevance floor, after a made-up question
-came back with five papers. Eight are made up and should show nothing. Nine are "word traps":
+came back with five papers. Eight are made up and should show nothing. Eleven are "word traps":
 real questions with a word that also belongs to another subject (intermittent fasting, and
 intermittent exercise). Those have no landmarks; "on_subject" and "trap" are patterns, and a
 result is counted as off the subject when it doesn't match the first, or matches the second

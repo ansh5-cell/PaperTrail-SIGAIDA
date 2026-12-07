@@ -96,5 +96,9 @@
   {"field": "word trap", "floor_tuning": true, "question": "How did the Great Depression of the 1930s compare with the 2008 financial crisis?",
    "landmarks": [], "on_subject": "great depression|1930|financial crisis|great recession", "trap": "depressive|antidepress|mental health"},
   {"field": "word trap", "floor_tuning": true, "question": "How do cells sense oxygen levels?",
-   "landmarks": [], "on_subject": "hypoxi|oxygen.sens|\\bHIF\\b|oxygen", "trap": "fuel cell|solar cell|battery"}
+   "landmarks": [], "on_subject": "hypoxi|oxygen.sens|\\bHIF\\b|oxygen", "trap": "fuel cell|solar cell|battery"},
+  {"field": "word trap", "floor_tuning": true, "question": "How do vaccines train the immune system?",
+   "landmarks": [], "on_subject": "vaccin|immuni[sz]ation", "trap": "nanoparticle|cancer|tumou?r|exercise"},
+  {"field": "word trap", "floor_tuning": true, "question": "How do lock-free queues avoid the ABA problem?",
+   "landmarks": [], "on_subject": "lock.free|non.?blocking|wait.free|concurrent|\\bABA\\b", "trap": "abscisic|autism|applied behavio|queueing theory"}
 ]

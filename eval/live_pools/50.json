@@ -1,0 +1,1313 @@
+{
+"question": "How do lock-free queues avoid the ABA problem?",
+"terms": [
+"lock",
+"free",
+"queues",
+"avoid",
+"aba",
+"problem"
+],
+"required": [
+"lock",
+"free",
+"queues",
+"avoid",
+"aba",
+"problem"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2125614039",
+"title": "Understanding and Effectively Preventing the ABA Problem in Descriptor-Based Lock-Free Designs",
+"publication_year": 2010,
+"cited_by_count": 96,
+"doi": "https://doi.org/10.1109/isorc.2010.10",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Damian Dechev"
+}
+},
+{
+"author": {
+"display_name": "Peter Pirkelbauer"
+}
+},
+{
+"author": {
+"display_name": "Bjarne Stroustrup"
+}
+}
+],
+"abstract": "An increasing number of modern real-time systems and the nowadays ubiquitous multicore architectures demand the application of programming techniques for reliable and efficient concurrent synchronization. Some recently developed Compare-And-Swap (CAS) based nonblocking techniques hold the promise of delivering practical and safer concurrency. The ABA problem is a fundamental problem to many CAS-based designs. Its significance has increased with the suggested use of CAS as a core atomic primitive for the implementation of portable lock-free algorithms. The ABA problem's occurrence is due to the intricate and complex interactions of the application's concurrent operations and, if not remedied, ABA can significantly corrupt the semantics of a nonblocking algorithm. The current state of the art leaves the elimination of the ABA hazards to the ingenuity of the software designer. In this work we provide the first systematic and detailed analysis of the ABA problem in lock-free Descriptor-based designs. We study the semantics of Descriptor-based lock-free data structures and propose a classification of their operations that helps us better understand the ABA problem and subsequently derive an effective ABA prevention scheme. Our ABA prevention approach outperforms by a large factor the use of the alternative CAS-based ABA prevention schemes. It offers speeds comparable to the use of the architecture-specific CAS2 instruction used for version counting. We demonstrate our ABA prevention scheme by integrating it into an advanced nonblocking data structure, a lock-free dynamically resizable array.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/isorc.2010.10",
+"source": {
+"display_name": "IEEE International Symposium on Real-Time Distributed Computing (ISORC)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1543144164",
+"title": "An Optimistic Approach to Lock-Free FIFO Queues",
+"publication_year": 2004,
+"cited_by_count": 87,
+"doi": "https://doi.org/10.1007/978-3-540-30186-8_9",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Edya Ladan-Mozes"
+}
+},
+{
+"author": {
+"display_name": "Nir Shavit"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-540-30186-8_9",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2787794676",
+"title": "A persistent lock-free queue for non-volatile memory",
+"publication_year": 2018,
+"cited_by_count": 118,
+"doi": "https://doi.org/10.1145/3178487.3178490",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michal Friedman"
+}
+},
+{
+"author": {
+"display_name": "Maurice P. Herlihy"
+}
+},
+{
+"author": {
+"display_name": "Virendra J. Marathe"
+}
+},
+{
+"author": {
+"display_name": "Erez Petrank"
+}
+}
+],
+"abstract": "Non-volatile memory is expected to coexist with (or even displace) volatile DRAM for main memory in upcoming architectures. This has led to increasing interest in the problem of designing and specifying durable data structures that can recover from system crashes. Data structures may be designed to satisfy stricter or weaker durability guarantees to provide a balance between the strength of the provided guarantees and performance overhead. This paper proposes three novel implementations of a concurrent lock-free queue. These implementations illustrate algorithmic challenges in building persistent lock-free data structures with different levels of durability guarantees. In presenting these challenges, the proposed algorithmic designs, and the different durability guarantees, we hope to shed light on ways to build a wide variety of durable data structures. We implemented the various designs and compared their performance overhead to a simple queue design for standard (volatile) memory.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3178487.3178490",
+"source": {
+"display_name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming"
+}
+}
+},
+{
+"id": "https://openalex.org/W1540997098",
+"title": "Formal Verification of a Practical Lock-Free Queue Algorithm",
+"publication_year": 2004,
+"cited_by_count": 125,
+"doi": "https://doi.org/10.1007/978-3-540-30232-2_7",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Simon Doherty"
+}
+},
+{
+"author": {
+"display_name": "Lindsay J. Groves"
+}
+},
+{
+"author": {
+"display_name": "Victor Luchangco"
+}
+},
+{
+"author": {
+"display_name": "Mark Moir"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-540-30232-2_7",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2809249415",
+"title": "BQ: A Lock-Free Queue with Batching",
+"publication_year": 2018,
+"cited_by_count": 29,
+"doi": "https://doi.org/10.1145/3210377.3210388",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gal Sela"
+}
+},
+{
+"author": {
+"display_name": "Alex Kogan"
+}
+},
+{
+"author": {
+"display_name": "Yossi Lev"
+}
+},
+{
+"author": {
+"display_name": "Victor Luchangco"
+}
+},
+{
+"author": {
+"display_name": "Erez Petrank"
+}
+}
+],
+"abstract": "Concurrent data structures provide fundamental building blocks for concurrent programming. Standard concurrent data structures may be extended by allowing a sequence of operations to be submitted as a batch for later execution. A sequence of such operations can then be executed more efficiently than the standard execution of one operation at a time. In this paper we develop a novel algorithmic extension to the prevalent FIFO queue data structure that exploits such batching scenarios. An implementation in C++ on a multicore demonstrates a significant performance improvement of up to 16x (depending on batch lengths), compared to previous queue implementations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3210377.3210388",
+"source": {
+"display_name": "ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4233696372",
+"title": "Queues, memory management, and the ABA problem",
+"publication_year": 2020,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1016/b978-0-12-415950-1.00020-3",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maurice P. Herlihy"
+}
+},
+{
+"author": {
+"display_name": "Nir Shavit"
+}
+},
+{
+"author": {
+"display_name": "Victor Luchangco"
+}
+},
+{
+"author": {
+"display_name": "Michael Spear"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/b978-0-12-415950-1.00020-3",
+"source": {
+"display_name": "Elsevier eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W7122507310",
+"title": "Time-Stamp with Window Decoupled: A Fast and Practical Lock-Free Relaxed Queue",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.9708/jksci.2025.30.12.001",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yong-Joon Cho"
+}
+},
+{
+"author": {
+"display_name": "Nai-Hoon Jung"
+}
+}
+],
+"abstract": "Relaxed Queue는 d-Choice Balanced Operations Queue보다 60.67% 높은 Throughput을 보였다. To address the limitations of strict FIFO lock-free queues, relaxed queues have been actively studied as a way to loosen the FIFO constraint and improve parallelism. In this work, we present the Time-Stamped Window Decoupled Queue, a novel relaxed queue that integrates time-stamping with the window-decoupled approach. Experimental results demonstrate that our design outperforms existing relaxed queues in both micro- and macro-benchmarks. Notably, in microbenchmarks, the proposed queue achieves significantly higher performance as the enqueue rate increases, surpassing other relaxed queues. In a microbenchmark with 72 threads, our queue delivers 60.67% higher throughput than the d-Choice Balanced Operations Queue.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.9708/jksci.2025.30.12.001",
+"source": {
+"display_name": "Journal of the Korea Society of Computer and Information"
+}
+}
+},
+{
+"id": "https://openalex.org/W2009600579",
+"title": "Using elimination to implement scalable and lock-free FIFO queues",
+"publication_year": 2005,
+"cited_by_count": 137,
+"doi": "https://doi.org/10.1145/1073970.1074013",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark Moir"
+}
+},
+{
+"author": {
+"display_name": "Daniel A. Nussbaum"
+}
+},
+{
+"author": {
+"display_name": "Ori Shalev"
+}
+},
+{
+"author": {
+"display_name": "Nir Shavit"
+}
+}
+],
+"abstract": "This paper shows for the first time that elimination, a scaling technique formerly applied only to counters and LIFO structures, can be applied to FIFO data structures, specifically, to linearizable FIFO queues. We show how to transform existing nonscalable FIFO queue implementations into scalable implementations using the elimination technique, while preserving lock-freedom and linearizablity. We apply our transformation to the FIFO queue algorithm of Michael and Scott, which is included in the Java™ Concurrency Package. Empirical evaluation on a state-of-the-art CMT multiprocessor chip shows that by using elimination as a backoff technique for the Michael and Scott queue algorithm, we can achieve comparable performance at low loads, and improved scalability as load increases.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/1073970.1074013",
+"source": {
+"display_name": "ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1994484216",
+"title": "An optimistic approach to lock-free FIFO queues",
+"publication_year": 2007,
+"cited_by_count": 43,
+"doi": "https://doi.org/10.1007/s00446-007-0050-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Edya Ladan-Mozes"
+}
+},
+{
+"author": {
+"display_name": "Nir Shavit"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00446-007-0050-0",
+"source": {
+"display_name": "Distributed Computing"
+}
+}
+},
+{
+"id": "https://openalex.org/W2129017891",
+"title": "Fast and lock-free concurrent priority queues for multi-thread systems",
+"publication_year": 2005,
+"cited_by_count": 141,
+"doi": "https://doi.org/10.1016/j.jpdc.2004.12.005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Håkan Sundell"
+}
+},
+{
+"author": {
+"display_name": "Philippas Tsigas"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jpdc.2004.12.005",
+"source": {
+"display_name": "Journal of Parallel and Distributed Computing"
+}
+}
+},
+{
+"id": "https://openalex.org/W3106712384",
+"title": "Lock-free Fill-in Queue",
+"publication_year": 2020,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1109/iccis49240.2020.9257673",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Basem Assiri"
+}
+}
+],
+"abstract": "One of the fundamental data structure that is commonly used in parallel and concurrent systems is first-in-first-out queue. Many studies propose lock-based concurrent queue algorithms to satisfy correctness property. However, the use of locks results in delays, contention, deadlock and some other issues. Instead, lock-free algorithms are introduced to overcome such issues and improve performance. Some lock-free algorithms use an atomic operation compare-and-swap (CAS) while some others replace it with fetch-and-add (FAA), to improve the performance. From implementation perspective, some queue algorithms use array data structure to ease the enqueuing and dequeuing processes but the size of queue is static. On the other hand, many queue algorithms use linked data structure where the size of queue is dynamic but the enqueuing and dequeuing processes are complicated. In this paper, we introduce new algorithms for concurrent queue that merge the ideas of array and linked data structure to get the advantages of both. Actually, our queue consists of circular linked list with k empty (dummy) nodes. Therefore, in normal case it works like array. The enqueue process places the data in one of the empty nodes (at tail position), while the dequeue process deletes the data from a non-empty node (at head position), and no need to maintain the linked list queue. However, our queue is dynamic such that we change the queue size by either creating new node and connect it to the linked-list, or deleting some exist nodes. Our algorithm eases the enqueue and dequeue processes, and reduces the use of CAS operations. Therefore, it improves the performance comparing to existing queue algorithms that use CAS, and almost matches the performances of the algorithms that use FAA.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/iccis49240.2020.9257673",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2256063247",
+"title": "An Efficient Unbounded Lock-Free Queue for Multi-core Systems",
+"publication_year": 2012,
+"cited_by_count": 79,
+"doi": "https://doi.org/10.1007/978-3-642-32820-6_65",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marco Aldinucci"
+}
+},
+{
+"author": {
+"display_name": "Marco Danelutto"
+}
+},
+{
+"author": {
+"display_name": "Peter Kilpatrick"
+}
+},
+{
+"author": {
+"display_name": "Massimiliano Meneghin"
+}
+},
+{
+"author": {
+"display_name": "Massimo Torquati"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-642-32820-6_65",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W1607723",
+"title": "Fast and Scalable, Lock-Free k-FIFO Queues",
+"publication_year": 2013,
+"cited_by_count": 52,
+"doi": "https://doi.org/10.1007/978-3-642-39958-9_18",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christoph Meyer Kirsch"
+}
+},
+{
+"author": {
+"display_name": "Michael Lippautz"
+}
+},
+{
+"author": {
+"display_name": "Hannes Payer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-642-39958-9_18",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2087530649",
+"title": "The lock-free k-LSM relaxed priority queue",
+"publication_year": 2015,
+"cited_by_count": 50,
+"doi": "https://doi.org/10.1145/2688500.2688547",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Martin Wimmer"
+}
+},
+{
+"author": {
+"display_name": "Jakob Gruber"
+}
+},
+{
+"author": {
+"display_name": "Jesper Larsson Träff"
+}
+},
+{
+"author": {
+"display_name": "Philippas Tsigas"
+}
+}
+],
+"abstract": "We present a new, concurrent, lock-free priority queue that relaxes the delete-min operation to allow deletion of any of the ρ smallest keys instead of only a minimal one, where ρ is a parameter that can be configured at runtime. It is built from a logarithmic number of sorted arrays, similar to log-structured merge-trees (LSM). For keys added and removed by the same thread the behavior is identical to a non-relaxed priority queue. We compare to state-of-the-art lock-free priority queues with both relaxed and non-relaxed semantics, showing high performance and good scalability of our approach.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/2688500.2688547",
+"source": {
+"display_name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming"
+}
+}
+},
+{
+"id": "https://openalex.org/W4307470453",
+"title": "Optimised Lock-Free FIFO Queue",
+"publication_year": 2001,
+"cited_by_count": 7,
+"doi": null,
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dominique Fober"
+}
+},
+{
+"author": {
+"display_name": "Yann Orlarey"
+}
+},
+{
+"author": {
+"display_name": "Stéphane Letz"
+}
+}
+],
+"abstract": "Concurrent access to shared data in preemptive multi-tasks environment and in multi-processors architecture have been subject to many works. Based on these works, we present a new algorithm to implements lock-free fifo stacks with a minimum constraints on the data structure. Compared to the previous solutions, this algorithm is more simple and more efficient. We'll present its implementation and it's performances.",
+"primary_location": {
+"landing_page_url": "https://hal.science/hal-02158792",
+"source": {
+"display_name": "HAL"
+}
+}
+},
+{
+"id": "https://openalex.org/W4220818318",
+"title": "BQ: A Lock-Free Queue with Batching",
+"publication_year": 2022,
+"cited_by_count": 7,
+"doi": "https://doi.org/10.1145/3512757",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gal Sela"
+}
+},
+{
+"author": {
+"display_name": "Alex Kogan"
+}
+},
+{
+"author": {
+"display_name": "Yossi Lev"
+}
+},
+{
+"author": {
+"display_name": "Victor Luchangco"
+}
+},
+{
+"author": {
+"display_name": "Erez Petrank"
+}
+}
+],
+"abstract": "Concurrent data structures provide fundamental building blocks for concurrent programming. Standard concurrent data structures may be extended by allowing a sequence of operations to be submitted as a batch for later execution. A sequence of such operations can then be executed more efficiently than the standard execution of one operation at a time. In this article, we develop a novel algorithmic extension to the prevalent FIFO queue data structure that exploits such batching scenarios. An implementation in C++ on a multicore demonstrates significant performance improvement of more than an order of magnitude (depending on the batch lengths and the number of threads) compared to previous queue implementations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3512757",
+"source": {
+"display_name": "ACM Transactions on Parallel Computing"
+}
+}
+},
+{
+"id": "https://openalex.org/W2417424512",
+"title": "Queues with locking: the multiclass problem",
+"publication_year": 1986,
+"cited_by_count": 1,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "François Baccelli"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://dl.acm.org/citation.cfm?id=20878",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2128294826",
+"title": "FastForward for efficient pipeline parallelism: a cache-optimized concurrent lock-free queue",
+"publication_year": 2008,
+"cited_by_count": 178,
+"doi": "https://doi.org/10.1145/1345206.1345215",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Giacomoni"
+}
+},
+{
+"author": {
+"display_name": "Tipp Moseley"
+}
+},
+{
+"author": {
+"display_name": "Manish Vachharajani"
+}
+}
+],
+"abstract": "Low overhead core-to-core communication is critical for efficient pipeline-parallel software applications. This paper presents FastForward, a cache-optimized single-producer/single-consumer concurrent lock-free queue for pipeline parallelism on multicore architectures, with weak to strongly ordered consistency models. Enqueue and dequeue times on a 2.66 GHz Opteron 2218 based system are as low as 28.5 ns, up to 5x faster than the next best solution. FastForward's effectiveness is demonstrated for real applications by applying it to line-rate soft network processing on Gigabit Ethernet with general purpose commodity hardware.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/1345206.1345215",
+"source": {
+"display_name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming"
+}
+}
+},
+{
+"id": "https://openalex.org/W2551733116",
+"title": "A Portable Lock-Free Bounded Queue",
+"publication_year": 2016,
+"cited_by_count": 6,
+"doi": "https://doi.org/10.1007/978-3-319-49583-5_4",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter Pirkelbauer"
+}
+},
+{
+"author": {
+"display_name": "Reed M. Milewicz"
+}
+},
+{
+"author": {
+"display_name": "Juan Felipe González"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-319-49583-5_4",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3003414027",
+"title": "A persistent lock-free queue for non-volatile memory",
+"publication_year": 2018,
+"cited_by_count": 33,
+"doi": "https://doi.org/10.1145/3200691.3178490",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michal Friedman"
+}
+},
+{
+"author": {
+"display_name": "Maurice P. Herlihy"
+}
+},
+{
+"author": {
+"display_name": "Virendra J. Marathe"
+}
+},
+{
+"author": {
+"display_name": "Erez Petrank"
+}
+}
+],
+"abstract": "Non-volatile memory is expected to coexist with (or even displace) volatile DRAM for main memory in upcoming architectures. This has led to increasing interest in the problem of designing and specifying durable data structures that can recover from system crashes. Data structures may be designed to satisfy stricter or weaker durability guarantees to provide a balance between the strength of the provided guarantees and performance overhead. This paper proposes three novel implementations of a concurrent lock-free queue. These implementations illustrate algorithmic challenges in building persistent lock-free data structures with different levels of durability guarantees. In presenting these challenges, the proposed algorithmic designs, and the different durability guarantees, we hope to shed light on ways to build a wide variety of durable data structures. We implemented the various designs and compared their performance overhead to a simple queue design for standard (volatile) memory.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3200691.3178490",
+"source": {
+"display_name": "ACM SIGPLAN Notices"
+}
+}
+},
+{
+"id": "https://openalex.org/W2140904292",
+"title": "Avoiding shear locking for the Timoshenko beam problem via isogeometric collocation methods",
+"publication_year": 2012,
+"cited_by_count": 192,
+"doi": "https://doi.org/10.1016/j.cma.2012.05.020",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "L. Beirão da Veiga"
+}
+},
+{
+"author": {
+"display_name": "Carlo Lovadina"
+}
+},
+{
+"author": {
+"display_name": "Alessandro Reali"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cma.2012.05.020",
+"source": {
+"display_name": "Computer Methods in Applied Mechanics and Engineering"
+}
+}
+},
+{
+"id": "https://openalex.org/W3159773302",
+"title": "A Memory Efficient Lock-Free Circular Queue",
+"publication_year": 2021,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.1109/iscas51556.2021.9401239",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Narasinga Rao Miniskar"
+}
+},
+{
+"author": {
+"display_name": "Frank Liu"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey S. Vetter"
+}
+}
+],
+"abstract": "Hardware queues are import in many applications, such as data transfer, synchronization of concurrent modules with the need of mutual exclusion constructs. State of the art bounded (of a fixed size) lock free circular queues are implemented either by read/write atomic operations, or barrier conditions, or by separating dequeue and enqueue operations. However, these queues always require an unused element at all the times to safeguard the front and rear pointers of the queue, so as to avoid data race conditions, which leads to the waste of memory. The waste of memory is especially disadvantageous in applications such as I/O data transfer, and image transfer between processing filters, when large element size is needed, We propose a lock- free solution of the bounded circular queue through read/write atomic operations, but without the need of an extra element in the queue. The proposed solution is implemented and verified in both Verilog and 'C' languages. We also demonstrate its effectiveness by comparing its area and delay metrics with the implementations of other existing designs of queue.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/iscas51556.2021.9401239",
+"source": {
+"display_name": "IEEE International Symposium on Circuits and Systems proceedings"
+}
+}
+},
+{
+"id": "https://openalex.org/W2950343219",
+"title": "The lock-free k-LSM relaxed priority queue",
+"publication_year": 2015,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1145/2858788.2688547",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Martin Wimmer"
+}
+},
+{
+"author": {
+"display_name": "Jakob Gruber"
+}
+},
+{
+"author": {
+"display_name": "Jesper Larsson Träff"
+}
+},
+{
+"author": {
+"display_name": "Philippas Tsigas"
+}
+}
+],
+"abstract": "We present a new, concurrent, lock-free priority queue that relaxes the delete-min operation to allow deletion of any of the ρ smallest keys instead of only a minimal one, where ρ is a parameter that can be configured at runtime. It is built from a logarithmic number of sorted arrays, similar to log-structured merge-trees (LSM). For keys added and removed by the same thread the behavior is identical to a non-relaxed priority queue. We compare to state-of-the-art lock-free priority queues with both relaxed and non-relaxed semantics, showing high performance and good scalability of our approach.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/2858788.2688547",
+"source": {
+"display_name": "ACM SIGPLAN Notices"
+}
+}
+},
+{
+"id": "https://openalex.org/W2148672856",
+"title": "A lock-free, array-based priority queue",
+"publication_year": 2012,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.1145/2145816.2145876",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yujie Liu"
+}
+},
+{
+"author": {
+"display_name": "Michael Spear"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/2145816.2145876",
+"source": {
+"display_name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming"
+}
+}
+},
+{
+"id": "https://openalex.org/W2555198020",
+"title": "CBPQ: High Performance Lock-Free Priority Queue",
+"publication_year": 2016,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1007/978-3-319-43659-3_34",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anastasia Braginsky"
+}
+},
+{
+"author": {
+"display_name": "Nachshon Cohen"
+}
+},
+{
+"author": {
+"display_name": "Erez Petrank"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-319-43659-3_34",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4299973286",
+"title": "Understanding and Effectively Preventing the ABA Problem in Descriptor-based Lock-free Designs.",
+"publication_year": 2016,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Damian Dechev"
+}
+},
+{
+"author": {
+"display_name": "Peter Pirkelbauer"
+}
+},
+{
+"author": {
+"display_name": "Bjarne Stroustrup"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.osti.gov/biblio/1124348",
+"source": {
+"display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7163175399",
+"title": "Packed-Ring Queues: Lock-Free and Wait-Free Concurrent Queues on GPU",
+"publication_year": 2026,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.48550/arxiv.2606.01693",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Pratheek Prakash Shetty"
+}
+},
+{
+"author": {
+"display_name": "Tom Scogland"
+}
+},
+{
+"author": {
+"display_name": "Wu-chun Feng"
+}
+}
+],
+"abstract": "Concurrent queues are a foundational building block of parallel programming. On CPUs, decades of research have produced queue designs with well-understood correctness and progress guarantees -- from lock-free rings to wait-free constructions. On GPUs, where queues increasingly sit on the critical path of device-side task graphs and GPU-initiated I/O, no comparable foundation exists: SIMT execution serializes divergent retries across a warp; tens of thousands of threads contend on the same counter words; the double-width atomics that several CPU designs assume are absent; and GPU memory models are weakly ordered, so the classical algorithms do not transfer unchanged. We present the packed-ring queues (PRQs) -- two linearizable, bounded GPU queues that represent each compound atomic state in one native word of at most 64 bits: (1) PRQ-LF, a lock-free ring whose warp-batched fast path issues one atomic per warp on each of the queue's contended words, and (2) PRQ-WF, a wait-free ring in which peer threads cooperatively complete any operation that falls behind. To the best of our knowledge, PRQ-WF is the first GPU concurrent queue whose wait-freedom is proved as a theorem, with no assumption about how the GPU schedules threads. Across four GPUs from two vendors (NVIDIA A100 and GH200, AMD MI210 and MI300A), PRQ-LF outperforms the blocking Broker Queue by 5.0-20.4x at 32K threads, and PRQ-WF sustains throughput under producer/consumer imbalance where a prior design completes fewer than 0.1% of its attempts.",
+"primary_location": {
+"landing_page_url": "https://arxiv.org/abs/2606.01693",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W1706983970",
+"title": "A Hierarchical CLH Queue Lock",
+"publication_year": 2006,
+"cited_by_count": 97,
+"doi": "https://doi.org/10.1007/11823285_84",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Victor Luchangco"
+}
+},
+{
+"author": {
+"display_name": "Daniel A. Nussbaum"
+}
+},
+{
+"author": {
+"display_name": "Nir Shavit"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/11823285_84",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3016070919",
+"title": "A lock-free, array-based priority queue",
+"publication_year": 2012,
+"cited_by_count": 6,
+"doi": "https://doi.org/10.1145/2370036.2145876",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yujie Liu"
+}
+},
+{
+"author": {
+"display_name": "Michael Spear"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/2370036.2145876",
+"source": {
+"display_name": "ACM SIGPLAN Notices"
+}
+}
+},
+{
+"id": "https://openalex.org/W1847396493",
+"title": "Fast and lock-free concurrent priority queues for multi-thread systems",
+"publication_year": 2004,
+"cited_by_count": 52,
+"doi": "https://doi.org/10.1109/ipdps.2003.1213189",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hkan Sundell"
+}
+},
+{
+"author": {
+"display_name": "Philippas Tsigas"
+}
+}
+],
+"abstract": "We present an efficient and practical lock-free implementation of a concurrent priority queue that is suitable for both fully concurrent (large multi-processor) systems as well as pre-emptive (multi-process) systems. Many algorithms for concurrent priority queues are based on mutual exclusion. However, mutual exclusion causes blocking which has several drawbacks and degrades the system's overall performance. Non-blocking algorithms avoid blocking, and are either lock-free or wait-free. Previously known non-blocking algorithms of priority queues did not perform well in practice because of their complexity, and they are often based on non-available atomic synchronization primitives. Our algorithm is based on the randomized sequential list structure called Skiplist, and a real-time extension of our algorithm is also described. In our performance evaluation we compare our algorithm with some of the most efficient implementations of priority queues known. The experimental results clearly show that our lock-free implementation outperforms the other lock-based implementations in all cases for 3 threads and more, both on fully concurrent as well as on pre-emptive systems.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/ipdps.2003.1213189",
+"source": {
+"display_name": "IEEE International Parallel and Distributed Processing Symposium (IPDPS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2003383582",
+"title": "SnapQueue: lock-free queue with constant time snapshots",
+"publication_year": 2015,
+"cited_by_count": 16,
+"doi": "https://doi.org/10.1145/2774975.2774976",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aleksandar Prokopec"
+}
+}
+],
+"abstract": "We introduce SnapQueues - concurrent, lock-free queues with a linearizable, lock-free global-state transition operation. This transition operation can atomically switch between arbitrary SnapQueue states, and is used by enqueue, dequeue, snapshot and concatenation operations. We show that implementing these operations efficiently depends on the persistent data structure at the core of the SnapQueue. This immutable support data structure is an interchangeable kernel of the SnapQueue, and drives its performance characteristics. The design allows reasoning about concurrent operation running time in a functional way, absent from concurrency considerations. We present a support data structure that enables O(1) queue operations, O(1) snapshot and O(log n) atomic concurrent concatenation. We show that the SnapQueue enqueue operation achieves up to 25% higher performance, while the dequeue operation has performance identical to standard lock-free concurrent queues.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/2774975.2774976",
+"source": {
+"display_name": "Symposium on Scala"
+}
+}
+},
+{
+"id": "https://openalex.org/W4287188456",
+"title": "A Memory Efficient Lock-Free Circular Queue",
+"publication_year": 2021,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Narasinga Rao Miniskar"
+}
+},
+{
+"author": {
+"display_name": "Frank Liu"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey S. Vetter"
+}
+}
+],
+"abstract": "Hardware queues are import in many applications, such as data transfer, synchronization of concurrent modules with the need of mutual exclusion constructs. State of the art bounded (of a fixed size) lock free circular queues are implemented either by read/write atomic operations, or barrier conditions, or by separating dequeue and enqueue operations. However, these queues always require an unused element at all the times to safe-guard the front and rear pointers of the queue, so as to avoid data race conditions, which leads to the waste of memory. The waste of memory is especially disadvantageous in applications such as I/O data transfer, and image transfer between processing filters, when large element size is needed, We propose a lock-free solution of the bounded circular queue through read/write atomic operations, but without the need of an extra element in the queue. The proposed solution is implemented and verified in both Verilog and ’C’ languages. We also demonstrate its effectiveness by comparing its area and delay metrics with the implementations of other existing designs of queue.",
+"primary_location": {
+"landing_page_url": "https://www.osti.gov/biblio/1783005",
+"source": {
+"display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4408029522",
+"title": "Boost Lock-free Queue and Stack with Batching",
+"publication_year": 2025,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1145/3710848.3710880",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ao Li"
+}
+},
+{
+"author": {
+"display_name": "Wenhai Li"
+}
+},
+{
+"author": {
+"display_name": "Yuan Chen"
+}
+},
+{
+"author": {
+"display_name": "Linfeng Deng"
+}
+}
+],
+"abstract": "Concurrent queues and stacks are important components of many software systems. They are well-known contended data structures due to intense contention on hotspots, resulting in limited performance and poor scalability. To achieve higher performance, several attempts applied the batching technique, which packs a group of standard operations into a single batch for execution, to lock-free queues and stacks built upon the linked list, but still inherited the contended compare-and-swap (CAS). In this paper, we construct the lock-free queue and stack to support linearizable batch operations, which benefit from fetch-and-add (FAA) primitive and get rid of the inherent CAS contention. In our evaluation, our new design has a significant performance advantage over the competitors.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3710848.3710880",
+"source": {
+"display_name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming"
+}
+}
+},
+{
+"id": "https://openalex.org/W4416236425",
+"title": "No Cords Attached: Coordination-Free Concurrent Lock-Free Queues",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.48550/arxiv.2511.09410",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yusuf Motiwala"
+}
+}
+],
+"abstract": "The queue is conceptually one of the simplest data structures-a basic FIFO container. However, ensuring correctness in the presence of concurrency makes existing lock-free implementations significantly more complex than their original form. Coordination mechanisms introduced to prevent hazards such as ABA, use-after-free, and unsafe reclamation often dominate the design, overshadowing the queue itself. Many schemes compromise strict FIFO ordering, unbounded capacity, or lock-free progress to mask coordination overheads. Yet the true source of complexity lies in the pursuit of infinite protection against reclamation hazards--theoretically sound but impractical and costly. This pursuit not only drives unnecessary complexity but also creates a protection paradox where excessive protection reduces system resilience rather than improving it. While such costs may be tolerable in conventional workloads, the AI era has shifted the paradigm: training and inference pipelines involve hundreds to thousands of concurrent threads per node, and at this scale, protection and coordination overheads dominate, often far heavier than the basic queue operations themselves. This paper introduces Cyclic Memory Protection (CMP), a coordination-free queue that preserves strict FIFO semantics, unbounded capacity, and lock-free progress while restoring simplicity. CMP reclaims the strict FIFO that other approaches sacrificed through bounded protection windows that provide practical reclamation guarantees. We prove strict FIFO and safety via linearizability and bounded reclamation analysis, and show experimentally that CMP outperforms state-of-the-art lock-free queues by up to 1.72-4x under high contention while maintaining scalability to hundreds of threads. Our work demonstrates that highly concurrent queues can return to their fundamental simplicity without weakening queue semantics.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2511.09410",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W2038021526",
+"title": "Toward Concurrent Lock-Free Queues on GPUs",
+"publication_year": 2014,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1587/transinf.e97.d.1901",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiangyu Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yangdong Steve Deng"
+}
+},
+{
+"author": {
+"display_name": "Shuai Mu"
+}
+}
+],
+"abstract": "General purpose computing on GPU (GPGPU) has become a popular computing model for high-performance, data-intensive applications. Accordingly, there is a strong need to develop highly efficient data structures to ease the development of GPGPU applications. In this work, we proposed an efficient concurrent queue data structure for GPU computing. The GPU based provably correct, lock-free FIFO queue allows a massive number of concurrent producers and consumers. Warp-centric en-queue and de-queue procedures are introduced to better match the underlying Single-Instruction, Multiple-Thread execution model of modern GPUs. It outperforms the best previous GPU queues by up to 40 fold. The correctness of the proposed queue operations is formally validated by linearizability criteria.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1587/transinf.e97.d.1901",
+"source": {
+"display_name": "IEICE Transactions on Information and Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2950769680",
+"title": "Optimized Lock-Free FIFO Queue continued",
+"publication_year": 2005,
+"cited_by_count": 1,
+"doi": null,
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dominique Fober"
+}
+},
+{
+"author": {
+"display_name": "Stéphane Letz"
+}
+},
+{
+"author": {
+"display_name": "Yann Orlarey"
+}
+}
+],
+"abstract": "We have proposed algorithms for lock-free lifo and fifo queue management. This technical report proposes an improved version of the lock-free fifo management algorithm previously defined.",
+"primary_location": {
+"landing_page_url": "https://hal.science/hal-02158802",
+"source": {
+"display_name": "HAL"
+}
+}
+},
+{
+"id": "https://openalex.org/W2136490233",
+"title": "Locking-free DGFEM for elasticity problems in polygons",
+"publication_year": 2004,
+"cited_by_count": 62,
+"doi": "https://doi.org/10.1093/imanum/24.1.45",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas P. Wihler"
+}
+}
+],
+"abstract": "The h‐version of the discontinuous Galerkin finite element method (h‐DGFEM) for nearly incompressible linear elasticity problems in polygons is analysed. It is proved that the scheme is robust (locking‐free) with respect to volume locking, even in the absence of H2‐regularity of the solution. Furthermore, it is shown that an appropriate choice of the finite element meshes leads to robust and optimal algebraic convergence rates of the DGFEM even if the exact solutions do not belong to H2.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/imanum/24.1.45",
+"source": {
+"display_name": "IMA Journal of Numerical Analysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2967414324",
+"title": "A Scalable, Portable, and Memory-Efficient Lock-Free FIFO Queue",
+"publication_year": 2019,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.4230/lipics.disc.2019.28",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ruslan Nikolaev"
+}
+}
+],
+"abstract": "We present a new lock-free multiple-producer and multiple-consumer (MPMC) FIFO queue design which is scalable and, unlike existing high-performant queues, very memory efficient. Moreover, the design is ABA safe and does not require any external memory allocators or safe memory reclamation techniques, typically needed by other scalable designs. In fact, this queue itself can be leveraged for object allocation and reclamation, as in data pools. We use FAA (fetch-and-add), a specialized and more scalable than CAS (compare-and-set) instruction, on the most contended hot spots of the algorithm. However, unlike prior attempts with FAA, our queue is both lock-free and linearizable. We propose a general approach, SCQ, for bounded queues. This approach can easily be extended to support unbounded FIFO queues which can store an arbitrary number of elements. SCQ is portable across virtually all existing architectures and flexible enough for a wide variety of uses. We measure the performance of our algorithm on the x86-64 and PowerPC architectures. Our evaluation validates that our queue has exceptional memory efficiency compared to other algorithms and its performance is often comparable to, or exceeding that of state-of-the-art scalable algorithms.",
+"primary_location": {
+"landing_page_url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2019.28",
+"source": {
+"display_name": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2020514554",
+"title": "Trace-based Derivation of a Lock-Free Queue Algorithm",
+"publication_year": 2008,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1016/j.entcs.2008.02.016",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lindsay J. Groves"
+}
+}
+],
+"abstract": "Lock-free algorithms have been developed to avoid various problems associated with using locks to control access to shared data structures. Instead of preventing interference between processes using mutual exclusion, lock-free algorithms must ensure correct behaviour in the presence of interference. While this avoids the problems with locks, the resulting algorithms are typically more intricate than lock-based algorithms, and allow more complex interactions between processes. The result is that even when the basic idea is easy to understand, the code implementing lock-free algorithms is typically very subtle, hard to understand, and hard to get right. In this paper, we consider the well-known lock-free queue implementation due to Michael and Scott, and show how a slightly simplified version of this algorithm can be derived from an abstract specification via a series of verifiable refinement steps. Reconstructing a design history in this way allows us to examine the kinds of design decisions that underlie the algorithm as describe by Michael and Scott, and to explore the consequences of some alternative design choices. Our derivation is based on a refinement calculus with concurrent composition, combined with a reduction approach, based on that proposed by Lipton, Lamport, Cohen, and others, which we have previously used to derive a scalable stack algorithm. The derivation of Michael and Scott's queue algorithm introduces some additional challenges because it uses a “helper” mechanism which means that part of an enqueue operation can be performed by any process, also in a simulation proof the treatment of dequeue on an empty queue requires the use of backward simulation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.entcs.2008.02.016",
+"source": {
+"display_name": "Electronic Notes in Theoretical Computer Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389386380",
+"title": "A Conflict-Resilient Lock-Free Linearizable Calendar Queue",
+"publication_year": 2024,
+"cited_by_count": 13,
+"doi": "https://doi.org/10.1145/3635163",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Romolo Marotta"
+}
+},
+{
+"author": {
+"display_name": "Mauro Ianni"
+}
+},
+{
+"author": {
+"display_name": "Alessandro Pellegrini"
+}
+},
+{
+"author": {
+"display_name": "Francesco Quaglia"
+}
+}
+],
+"abstract": "In the last two decades, great attention has been devoted to the design of non-blocking and linearizable data structures, which enable exploiting the scaled-up degree of parallelism in off-the-shelf shared-memory multi-core machines. In this context, priority queues are highly challenging. Indeed, concurrent attempts to extract the highest-priority item are prone to create detrimental thread conflicts that lead to abort/retry of the operations. In this article, we present the first priority queue that jointly provides: (i) lock-freedom and linearizability; (ii) conflict resiliency against concurrent extractions; (iii) adaptiveness to different contention profiles; and (iv) amortized constant-time access for both insertions and extractions. Beyond presenting our solution, we also provide proof of its correctness based on an assertional approach. Also, we present an experimental study on a 64-CPU machine, showing that our proposal provides performance improvements over state-of-the-art non-blocking priority queues.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3635163",
+"source": {
+"display_name": "ACM Transactions on Parallel Computing"
+}
+}
+}
+],
+"most_cited": []
+}
