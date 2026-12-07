@@ -54,15 +54,29 @@ question ─► content words ─┼─► OpenAlex: all of the words, most cite
    not being in English (the model was trained on English) and for having no abstract. Without the
    citations, fifteen papers that are all on the subject come out in an order that is chance. The
    citation bonus is a tie-break and is kept one: it is capped at 3 points, it counts in full only for
-   a paper the cross-encoder scores 2 or more and not at all at 0 or less, and a paper from this year
-   or last is given half the cap, since it has had no time to be cited.
-4. **Leave out what isn't close.** A candidate the cross-encoder scores under a floor is not shown, so a
+   a paper the cross-encoder scores 4.5 or more and not at all at 2.5 or less, and a paper from this
+   year or last is given half the cap, since it has had no time to be cited. Two papers with the same
+   score are put in order of title, so the same candidates always come out in the same order.
+4. **Leave out what isn't close.** A candidate the cross-encoder scores under 2.5 is not shown, and one
+   with no abstract must also name at least half of the question's subject words in its title. So a
    live search can return fewer papers than asked for, or none. An empty result says "No close matches"
    (a `note` in the `/search` reply), which is truer than five papers that share a word with the
    question. The note says so when the list is empty for another reason: a question with no words in it,
-   a section other than the abstract, or a source filter.
+   a section other than the abstract, a source filter, or Semantic Scholar not having answered when
+   only its papers were asked for ("Semantic Scholar didn't respond. Try again or use All sources.").
 5. **Remember for ten minutes.** The ranked pool of a search is kept in memory, so searching and then
    asking the same thing, or changing how many papers to show, fetches and ranks nothing again.
+   Capitals, spacing and the punctuation at the end don't make it a different search. On Vercel each
+   instance has its own memory, so `/search` also lets Vercel's CDN keep a reply for ten minutes
+   (`Cache-Control: s-maxage=600`) when it is one that would come out the same again: a collection
+   search, or a live one OpenAlex answered. A reply that depended on a source being down is not kept.
+
+Semantic Scholar answers only some of the time (it refuses most requests from a shared address, with
+or without a key), and when it does it adds up to 15 candidates and can change the abstract or the
+citation count of a paper OpenAlex also found. So the same question can come back in a slightly
+different order once the ten minutes have passed. The questions are best asked in English: the
+ranking model was trained on English, and the one held-out question asked in Spanish found nothing
+useful.
 
 Each result says where it was published and what kind of work it is. A paper OpenAlex has no abstract for
 (many of Elsevier's, so most of The Lancet) is still shown, ranked on its title, and says so. `/ask`
@@ -70,10 +84,11 @@ answers from the papers that have an abstract while there are enough of them, si
 written from a title.
 
 A live search takes between one and two seconds on a laptop: about a second waiting for OpenAlex and
-0.4 to 0.8 seconds of ranking. On the Vercel deploy the whole search is expected to take about 3.5 to
-5.5 seconds of CPU (see [`DEPLOY.md`](DEPLOY.md); estimated, not measured there). A repeat within ten minutes takes a millisecond or two. If no source can be
-reached, `/search` and `/ask` answer 502 with a sentence that says so. These were measured without
-an OpenAlex or Semantic Scholar key, because none was set when they were taken.
+0.4 to 0.8 seconds of ranking (measured without an OpenAlex or Semantic Scholar key, because none was
+set then). On the Vercel preview a new search took 1.9 to 4.1 seconds on a warm instance, 4.4 to 6.5
+as the first search of a new instance, and 13 to 14 when the instance had to start first; a repeat on
+the same instance took 5 to 17 milliseconds (see [`DEPLOY.md`](DEPLOY.md)). If no source can be
+reached, `/search` and `/ask` answer 502 with a sentence that says so.
 
 Nothing fetched while serving is saved. Quality is measured on twelve labelled questions from twelve
 fields, each naming the one to three papers somebody in the field would expect to see
@@ -102,7 +117,18 @@ in `eval/live_questions.json`, fetched on 2026-12-07 with the current query and 
 seventeen with landmarks, 8 show one in the top five (12 of 25 landmarks are among the candidates, mean
 reciprocal rank 0.38). Medicine, the sciences, AI and recent work do well; law, the humanities and the
 question asked in Spanish mostly don't. One of the three questions nobody has written about came back
-empty as it should; the other two showed 2 and 12 papers. Five of the twelve questions show no landmark at all, because OpenAlex's
+empty as it should; the other two showed 2 and 12 papers.
+
+A test of the preview in a browser then found made-up questions answered with papers that shared a
+word with them ("Jazz cats" for left-handed cats and jazz). Seventeen new questions were written to set
+the floor on, eight made up and nine real ones with a word that belongs to another subject too, and
+the floor was moved from −3 to 2.5 while looking at those and not at the held-out twenty. On their
+stored candidates the made-up questions went from 1 of 8 empty (37 papers shown) to 7 of 8 (1 paper),
+and all nine real ones are still answered. The twelve tuned questions score as in the table above.
+The held-out set was then run once: the same 8 of 17
+questions with a landmark in the top five, mean reciprocal rank 0.38, and all three of its made-up
+questions now empty. What it cost: fewer papers are shown for most questions (5 where there were 18,
+for one), and a paper on the subject that the reranker doubts is no longer shown. Five of the twelve questions show no landmark at all, because OpenAlex's
 keyword search doesn't return it for those words. `eval/LIVE_RESULTS.md` holds the current report
 (`--write` regenerates it).
 `docs/superpowers/specs/2026-12-06-all-research-live-search-design.md` has the reasoning. The
@@ -362,7 +388,7 @@ PAPERTRAIL_BACKEND=onnx python -m papertrail.evaluate
 |---|---|
 | `GET /search?q=...&k=5` | The `k` most related papers (1–20). `q` can be up to 500 characters. Each has title, abstract, authors, year, source, citation count, URL, similarity score, and the section and text that matched. With no `topic` the papers are looked up live; the shape is the same, plus `venue`, `type` and `language`. A live search returns only papers close to the question, so there can be fewer than `k`, or none, and then the reply has a `note` saying why ("No close matches", usually). It answers 502 with a sentence in `detail` when neither OpenAlex nor Semantic Scholar could be reached or both are over their limits. |
 | `POST /ask` | A cited answer. The JSON body holds `q`, `k` (1–10, default 5) and the filters below. Credentials are request headers (next table). Returns `answer` with inline `[n]` citations, the `papers` it was given, `cited` (the numbers of the papers the answer actually cites), `model`, and `provider`. When no papers match, it says so without calling a model (`model` and `provider` are `null`). |
-| `GET /topics` | What can be searched. First `All research`, marked `"live": true` with no count; then the collections and how many chunks each one holds (0 means not built yet). |
+| `GET /topics` | What can be searched. First `All research`, marked `"live": true` with no count; then the collections, how many chunks each one holds (0 means not built yet) and the `sections` those chunks come from, which is what the page offers under "Matched section". |
 | `GET /health` | 200 with the number of indexed chunks in the default collection (LLMs & RAG), or 503 if that index is empty. In production the 200 is only `{"status": "ok"}`. It doesn't load a model or call a provider or a paper source, so it says nothing about the live search, which works with no index at all. |
 
 `/ask` is a `POST` so that the question, the key and the passcode never appear in a URL, the browser
@@ -515,4 +541,6 @@ replies. The live steps check provider access and the quality of actual answers.
 - [ ] Deploy the live search (it needs `OPENALEX_API_KEY` set on Vercel first; see [`DEPLOY.md`](DEPLOY.md))
 - [x] A labelled test set for the live search (`python -m papertrail.evaluate_live`, twelve questions)
 - [x] Fetch and score the twenty held-out questions (2026-12-07: 8 of 17 with a landmark in the top five)
+- [x] Show nothing for a made-up question (floor set on seventeen new questions; 7 of 8 made-up ones come back empty)
+- [ ] Check on Vercel that a repeated `/search` is served by the CDN (`x-vercel-cache: HIT`)
 - [ ] Find the landmark papers OpenAlex's keyword search misses (5 of the 12 questions)

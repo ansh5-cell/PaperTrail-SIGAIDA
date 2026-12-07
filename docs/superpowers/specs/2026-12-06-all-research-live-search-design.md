@@ -347,6 +347,8 @@ which score above the floor and are shown. That is a better answer than nothing.
 truly nothing behind it ("Do left-handed octopuses prefer listening to jazz over opera?") gets 49
 candidates, none above the floor, and "No close matches".
 
+The floor was later moved to 2.5: see "After the browser test" at the end.
+
 **What the reranker reads.** The title, then the first 600 and the last 600 characters of the
 abstract, since a structured abstract ends with its conclusion.
 
@@ -560,3 +562,107 @@ available. Only the title is known." The request to the model is otherwise uncha
 During this round about 32 requests reached OpenAlex by mistake, when a review script that replaced
 `requests.get` was run after the call had moved to `live.http_get`. Six were answered and the rest
 refused. Nothing was measured from them.
+
+## After the browser test
+
+The owner tested the preview of this branch in a real browser on 2026-12-07. This section is what was
+found to be the cause of each thing reported, and what was done.
+
+### Made-up questions got papers
+
+"Do left-handed cats prefer jazz?" came back with "Cats prefer species-appropriate music" and "Jazz
+cats". The reranker gives a paper that shares two of a question's words a score of about 2, well above
+the floor of −3, and the citation bonus, which began at 0, lifted the much-cited ones further.
+
+The held-out twenty had been looked at once and were not to be tuned on, so seventeen new questions
+were added to `eval/live_questions.json` as a third set, `floor_tuning`: eight made up ("Do penguins
+prefer watching romantic comedies?") and nine real ones chosen because a word in them belongs to
+another subject too (Python, mercury, transformers, apple, depression, cells). Their candidates were
+fetched once and stored like the others.
+
+- **The floor is 2.5.** Papers on a question score 3.5 to 10 on these sets; papers that share words
+  score up to about 2.
+- **Citations count from 2.5 and in full from 4.5** (they were 0 and 2), so a paper just over the floor
+  is not carried up the list by its citation count.
+- **A paper with only a title must name half the question's subject words in it.** A title gives the
+  reranker a dozen words, and it scored "Husbands, lovers and penguins: ... romantic comedy" 4.7.
+  Words are compared by stem, so "economies" covers "economy".
+
+| | before | after |
+|---|---|---|
+| Made-up questions that come back empty (of 8) | 1 | 7 |
+| Papers shown for the made-up questions | 37 | 1 |
+| Word-trap questions answered (of 9) | 9 | 9 |
+| Tuned twelve: questions / landmarks in the top five, MRR | 5 / 5, 0.29 | 5 / 5, 0.29 |
+| Held-out: questions with a landmark in the top five (of 17) | 8 | 8 |
+| Held-out: landmarks in the top five (of 25) | 8 | 8 |
+| Held-out: mean reciprocal rank | 0.383 | 0.382 |
+| Held-out: made-up questions that come back empty (of 3) | 1 | 3 |
+
+The held-out numbers were computed once, after the constants were fixed. The paper still shown for a
+made-up question is "Influence of Employees' Perceptions of Colour Preferences on Productivity", for a
+question about the colour of staplers. The report also counts top-five results that match a pattern of
+off-subject words written with each word-trap question; it found 0 before and after and tells little.
+Read the titles in the report instead.
+
+The price is that fewer papers are shown. On the held-out set one question went from 18 to 5 and one
+from 25 to 2. The neighbourhood-poverty question of the tuned twelve shows nothing on its stored
+candidates, which were fetched with the earlier query; fetched today it shows two, the Moving to
+Opportunity paper first. A book a field starts from, whose abstract is about something else, was shown
+at −2 and no longer is.
+
+### Results that changed between identical searches
+
+Three causes, all confirmed in the preview's logs.
+
+1. **Instances.** Seven instances served one tester in eleven minutes. The cache is in each one's
+   memory, so a repeat often reached an instance that had not seen the question and fetched again.
+2. **Semantic Scholar.** It answered 429 to all eight requests in the logs. When it does answer, it
+   adds up to 15 candidates and its abstract or citation count can replace OpenAlex's for a shared
+   paper, so the list differs from one fetch to the next. This was kept: its candidates are worth
+   having when they come. A result is not made to wait for it.
+3. **Ties.** Equal scores were ordered by where the candidates happened to be in the pool.
+
+What was done: the cache key is the question in lower case without its spacing or closing
+punctuation, plus the words searched for (capitals can change those: "IT" is kept as an abbreviation),
+plus the filters. Scores are rounded to six places and ties are broken by title and then id. And a
+`/search` reply that would be the same if made again is marked cacheable by Vercel's CDN for ten
+minutes, which is the one cache every instance shares without a new dependency. Vercel's Runtime
+Cache was the alternative; `DEPLOY.md` says why it was not used.
+
+### "No close matches from that source" for Semantic Scholar
+
+The source filter is applied to the pool that was fetched, and the pool had nothing from Semantic
+Scholar because it had refused the request. The filter and the cache key were right. The pool now
+remembers whether Semantic Scholar answered, and when it didn't the note is "Semantic Scholar didn't
+respond. Try again or use All sources." That reply is not cacheable.
+
+### Thirteen seconds
+
+A cold start (5.1 to 8.7 s, of which 1.1 to 2.4 installing packages) followed by the first search of
+an instance (4.4 to 6.5 s, which loads both models). A warm search took 1.9 to 4.1 s and a cached one
+5 to 17 ms. The models now begin loading on a thread while the sources are asked. `DEPLOY.md` has the
+measurements and what was left alone.
+
+### "Error 401" from Ask
+
+The preview is behind Vercel Authentication. The page sends `/ask` without cookies, so Vercel refused
+it before the app saw it, with a JSON body that has no `detail`, and the page fell back to "Error
+401". The page now checks for a key or passcode before sending, keeps the results on screen, and has a
+sentence for a refusal by the host and for any status it doesn't know.
+
+### The page
+
+Search is the first button and the one Enter presses. Changing a filter or the topic clears the results and says to search again, so nothing on screen is from other settings. The
+"Matched section" menu holds only what can match: `/topics` now lists each collection's sections, and
+a live search offers the abstract alone. Before, the others were disabled, which a script setting the
+menu's value could get past. The filters are closed to begin with and say how many are set.
+
+### Still not covered
+
+- The CDN header, the model warm-up and everything else in this section on Vercel: nothing was
+  deployed.
+- `eval/LIVE_RESULTS.md` has not been regenerated with the third set. `python -m
+  papertrail.evaluate_live --write` does it.
+- The questions rerun from the browser test were reworded from its description, not copied.
+- Whether a review is a review: the label is OpenAlex's.

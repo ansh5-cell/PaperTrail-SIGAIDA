@@ -142,7 +142,8 @@ RERANK_TAIL_CHARS = 300
 # that share a word with it, and the reranker scores a paper that shares two of them ("Jazz cats"
 # for "do left-handed cats prefer jazz?") at 2 or so, where a paper on the question scores 3.5 to
 # 10. The line was at -3 until a made-up question came back with five such papers: on eight
-# made-up questions (eval/live_tuning_questions.json) it showed 42 papers and now shows 1.
+# made-up questions (the floor_tuning set in eval/live_questions.json) it showed 37 papers and
+# now shows 1.
 # The price: a paper on the subject that the reranker doubts (a book the field starts from,
 # whose abstract talks about something else, scored -2) is no longer shown either.
 RELEVANCE_FLOOR = 2.5

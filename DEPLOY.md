@@ -207,10 +207,31 @@ for the function:
   and 0.79 at most, against 0.51 for a search of a collection; parsing the replies adds to that. When
   30 candidates were read at 1,200 characters it was 0.45 on average, and that was estimated at 3 to
   4.5 seconds on the deploy. A collection search takes 2.3 to 3.4 seconds there, so expect **about 3.5
-  to 5.5 seconds of CPU for a live search**, plus about a second of waiting for OpenAlex. This is an
-  estimate from the laptop ratio: it has not been measured on Vercel. Measure it on the first preview.
-- **The cache is per instance.** A repeat of a question within ten minutes costs no request and no
-  reranking, but only on the instance that answered it first. It holds 64 searches, about 10 MB at most.
+  to 5.5 seconds of CPU for a live search**, plus about a second of waiting for OpenAlex. That was the
+  estimate from the laptop ratio. On the preview (2026-12-07, `vercel logs`, about twenty searches) a
+  new search on a warm instance took 1.9 to 4.1 seconds in all, a few 5.9 to 6.4, so the estimate was
+  on the high side. CPU time per search still has to be read from the Usage page.
+- **Two caches.** Each instance remembers 64 searches for ten minutes (about 10 MB at most): a repeat
+  there costs no request and no reranking and took 5 to 17 ms on the preview. But instances come and go.
+  Seven different ones served the preview within eleven minutes of one person testing, each with its
+  own memory, which is why a repeated search was sometimes slow and sometimes came back in another
+  order. So `/search` now also answers with `Cache-Control: public, max-age=0, s-maxage=600`, which
+  lets Vercel's CDN keep the reply for ten minutes and answer a repeat of the same URL without starting
+  the function. It is sent only for a reply that would be the same if made again: a collection search,
+  or a live one whose pool was kept because OpenAlex answered. A 502, an empty result because Semantic
+  Scholar didn't answer, and everything from `/ask` are `no-store`. **This has not been seen working on
+  Vercel**, since nothing was deployed after the change: on the next preview, search twice and look for
+  `x-vercel-cache: HIT` on the second reply. The CDN's key is the URL, so "Statins?" and "statins" are
+  two entries there and one in the instance's memory. A reply the CDN serves doesn't appear in the
+  function's logs.
+- **Vercel's Runtime Cache was looked at and not used.** It would be a cache all instances share,
+  under the app's own key. It is available on Hobby (1 million reads and 200,000 writes a month, 2 MB an
+  item, one cache for all the team's projects), and there is a Python client (`vercel-cache`). Not
+  adopted because: the client reports telemetry to `telemetry.vercel.com` unless turned off, a host
+  outside the two this app is allowed to call; its timeout is a fixed 30 seconds, on the path of every
+  search; pools would have to be turned into JSON and back; and none of it could be tried without a
+  deploy. The CDN header needs no package and covers the repeat a visitor actually makes. If the CDN
+  turns out not to be enough, this is the next thing to try.
 - **Keys.** `OPENALEX_API_KEY` goes in the URL of the request to OpenAlex (that is how OpenAlex takes
   it) and `SEMANTIC_SCHOLAR_API_KEY` in a header. Neither is logged or returned: a failed call is
   logged through `without_secrets()`, and the visitor gets a fixed sentence.
@@ -229,6 +250,13 @@ for the function:
 - **Semantic Scholar's limit is per key, not per instance.** Each instance keeps one request every 1.1
   seconds. Two instances serving at once can send two in a second; Semantic Scholar answers the second
   with a 429, that instance leaves it alone for a minute, and the search uses OpenAlex alone.
+- **Expect Semantic Scholar to be missing most of the time.** On the preview, with the key set, all
+  eight requests the logs show were answered 429, on seven instances in eleven minutes. From the laptop
+  it answered about 8 of 23. A search still works, on OpenAlex's candidates. Choosing "Semantic
+  Scholar" as the source then finds nothing, and the reply now says why: "Semantic Scholar didn't
+  respond. Try again or use All sources." (That reply is not cached by the CDN.) When it does answer,
+  it adds candidates and can move results, so the same question is not guaranteed the same list after
+  the ten minutes are up.
 - **Visitors' questions leave the server.** A live search sends the question's words to OpenAlex and
   Semantic Scholar. They see Vercel's address, not the visitor's.
 
@@ -262,7 +290,7 @@ Hobby is free and has hard stops instead of bills.
 
 | Limit (Hobby, per month) | Roughly what it means here |
 |---|---|
-| 4 hours of active CPU | A search of a collection takes 2.3 to 3.4 seconds on the deploy, nearly all of it CPU, so about 4,000 to 6,000 searches. A live search is expected to cost more (3.5 to 5.5 seconds, not yet measured there), so roughly 2,600 to 4,100. A repeat within ten minutes on the same instance costs almost nothing. `/ask` adds a search (free if it was just made) plus a little CPU while it waits for the provider. |
+| 4 hours of active CPU | A search of a collection takes 2.3 to 3.4 seconds on the deploy, nearly all of it CPU, so about 4,000 to 6,000 searches. A live search was estimated at 3.5 to 5.5 seconds of CPU, so roughly 2,600 to 4,100; on the preview a whole live search took 1.9 to 4.1 seconds including the wait for OpenAlex, so the real number is probably better, but CPU time itself has not been read from the Usage page. A repeat within ten minutes costs almost nothing on the same instance and nothing at all when the CDN answers it. `/ask` adds a search (free if it was just made) plus a little CPU while it waits for the provider. |
 | OpenAlex: 1,000 requests a day with a free key (not a Vercel limit) | Every new live question is two, so about 500 questions. Each instance stops itself at 900 requests (about 450 questions); past the 1,000 OpenAlex answers 429 until the next day. A search that is refused returns Semantic Scholar's papers if it answered; otherwise, and for every search arriving while OpenAlex is being left alone, the reply is "over their request limit". The sentence says "try again in about 30 seconds" for the first two refusals and "later today or tomorrow" from the third in a row. The collections still work. A 429 can also be a short burst limit (too many requests in a second), which passes in seconds: the sentence the visitor gets says how long to wait. Without a key the budget is about 100 a day shared with whoever else is on the same address. Figures read from OpenAlex's response headers on 2026-12-06. |
 | 360 GB-hours of provisioned memory | 180 hours of an instance being alive at 2 GB. A slow `/ask` holds an instance for up to 3 minutes. |
 | 1 million function invocations | Every request counts, the page and `/topics` included. |
@@ -288,6 +316,24 @@ Other things that behave differently from the laptop:
   before it answers. The first search on a fresh deployment took 4.9 seconds, against 2.3 to 3.4 once
   warm (0.5 on the laptop). A live search adds its wait for OpenAlex on top. The page says it is still
   working after 8 seconds and gives up after 60.
+
+  Measured on the preview on 2026-12-07 (`vercel logs`, which on Hobby reach back 30 minutes): starting
+  an instance took 5.1 to 8.7 seconds, of which 1.1 to 2.4 was installing 38 packages (onnxruntime and
+  numpy are the big ones; they are installed at start because the bundle is over the size that can
+  carry them). The first live search on that instance then took 4.4 to 6.5 seconds, because it also
+  loads the models. Together that is the 13 to 14 seconds a visitor saw. Memory peaked at 770 to 830 MB
+  of 2,048. And a new instance is common: one sometimes started 30 to 50 seconds after the last
+  request. What was done: the models now start loading while the search waits for OpenAlex, which
+  should take one to two seconds off a first search (not measured on Vercel), and a repeat the CDN
+  answers needs no instance at all. What was not: getting the packages into the bundle so nothing is
+  installed at start, which means making the bundle smaller, and reading fewer candidates, which
+  changes the ranking.
+- **A protected preview refuses Ask.** With Vercel Authentication on, a preview answers `POST /ask`
+  itself with a 401 before the app sees it, because the page sends that request without cookies
+  (`credentials: "omit"`, on purpose: the request carries a key) and so without the sign-in cookie.
+  `/search` is sent with cookies and works. For that 401 the page now says "This address is protected
+  by its host, which refused the request before it reached Paper Trail. If it is a preview link, use
+  the public address." A public production address is not affected.
 - **Logs.** Request logs are in the Vercel dashboard and are kept for a short time on Hobby. The app logs
   no keys and no passcode.
 - **Hobby is for personal, non-commercial use.**
