@@ -12,7 +12,7 @@ check them again before relying on a number.
 | App | `uvicorn papertrail.api:app` | The same FastAPI app as one Vercel Function (`pyproject.toml`: `[tool.vercel] entrypoint`) |
 | Search of a collection | torch, sentence-transformers, Chroma in `data/chroma` | onnxruntime, numpy, and the exported index in `serving/index/` |
 | Search of all research | Calls OpenAlex and Semantic Scholar, reranks with torch | The same calls, reranked with onnxruntime. Nothing new is installed or bundled. |
-| Installed from | `requirements.txt` | `pyproject.toml` (eight pinned packages, no torch, no Chroma, no PDF parser) |
+| Installed from | `requirements.txt` | `pyproject.toml` (nine pinned packages, no torch, no Chroma, no PDF parser) |
 | Models | Downloaded by sentence-transformers on first use | Two ONNX files fetched during the build, pinned to a commit and checked by SHA-256 (`papertrail/serving/fetch_models.py`) |
 | Collecting papers, building an index | Yes | No. The deploy only reads. |
 
@@ -20,7 +20,7 @@ The default scope, "All research", is looked up live and needs no data on the de
 the deploy"). Beside it the deploy serves four collections, abstracts only: LLMs & RAG (190 papers), Graph Neural Networks (59),
 Retrieval Dense Passage (29) and AI Agents & Reasoning (17). On the laptop the AI Agents index holds full
 text (512 chunks); the deploy searches the abstracts of the same 17 papers, so a question answered deep in
-a paper can rank differently there. The other topic buttons show as empty until their indexes are built.
+a paper can rank differently there. The other topics in the picker show as empty until their indexes are built.
 
 ## First-time setup
 
@@ -65,7 +65,8 @@ Secrets live in Vercel only. Nothing here goes in the repository, `vercel.json` 
 | `OWNER_PROVIDER` | `openai` | Which provider the passcode unlocks. |
 | `PAPERTRAIL_ENV` | `production` | Turns the local-development fallback off. The app treats a missing value as production too, and anything running on Vercel, so this is a second lock, not the only one. |
 | `OPENAI_MODEL` | Unset | Only to override the default model in `papertrail/config.py`. |
-| `OPENALEX_API_KEY` | A free key from openalex.org/settings/api | **Set this before deploying the live search.** Without it OpenAlex counts requests per IP address, about 100 searches a day, and a Vercel function shares its addresses with other people's functions. A key has its own 1,000 a day. |
+| `OPENALEX_API_KEY` | A free key from openalex.org/settings/api | **Set this before deploying the live search, for production and for preview.** Without it OpenAlex counts requests per IP address, about 100 searches a day, and a Vercel function shares its addresses with other people's functions. A key has its own 1,000 a day. A live search makes two requests, so that is about 500 new questions a day. |
+| `OPENALEX_DAILY_CALLS` | Optional, a whole number | The most OpenAlex requests one running instance makes in a UTC day before it stops asking and says so. Default 900 with a key and 90 without. Each instance counts for itself, so this stops a runaway instance, not the whole deploy; OpenAlex's own 429 is the limit for that. |
 | `SEMANTIC_SCHOLAR_API_KEY` | Optional | Without it Semantic Scholar mostly answers 429 and the live search uses OpenAlex alone, which works. With it, one request a second is allowed, and each function instance keeps to that on its own. |
 
 Not set, on purpose: `ANTHROPIC_API_KEY` (visitors can still use Claude with their own key),
@@ -80,11 +81,13 @@ vercel env add OPENAI_API_KEY --environment production --sensitive
 vercel env add OWNER_PASSCODE --environment production --sensitive
 vercel env add OWNER_PROVIDER --environment production --value openai
 vercel env add PAPERTRAIL_ENV --environment production,preview --value production
-vercel env add OPENALEX_API_KEY --environment production --sensitive
+vercel env add OPENALEX_API_KEY --environment production,preview --sensitive
+vercel env add SEMANTIC_SCHOLAR_API_KEY --environment production,preview --sensitive   # optional
 ```
 
-Previews: with only `PAPERTRAIL_ENV` set for preview, a preview deployment searches and accepts visitors'
-keys but has no passcode and no server key, so nothing on it can spend your money. To test the passcode on
+Previews: with `PAPERTRAIL_ENV` and the two source keys set for preview, a preview deployment searches
+(all research included, on the key's own budget and not a shared address's) and accepts visitors'
+keys but has no passcode and no provider key, so nothing on it can spend your money. To test the passcode on
 a preview, add `OPENAI_API_KEY`, `OWNER_PASSCODE` and `OWNER_PROVIDER` to the preview environment as well,
 and keep Vercel Authentication on for previews (it is on by default).
 
@@ -140,7 +143,8 @@ Checking a preview (it is behind Vercel Authentication, so use `vercel curl`, wh
 ```bash
 vercel curl /health --deployment <url>                     # {"status":"ok"}
 vercel curl /topics --deployment <url>
-vercel curl "/search?q=evaluating+RAG&k=5" --deployment <url>
+vercel curl "/search?q=evaluating+RAG&k=5&topic=LLMs+%26+RAG" --deployment <url>   # a collection: no network needed
+vercel curl "/search?q=do+statins+prevent+a+first+heart+attack" --deployment <url>  # all research: OpenAlex results
 vercel curl /ask --deployment <url> -- --request POST --header 'content-type: application/json' \
   --data '{"q":"What is RAG?"}'                            # 401: no credentials
 ```
@@ -189,24 +193,31 @@ are the whole process.
 "All research" is the default scope, so most searches on the deploy will be live ones. What that means
 for the function:
 
-- **Outbound calls.** Each new question makes one HTTPS request to `api.openalex.org` and, when Semantic
-  Scholar is due a turn, one to `api.semanticscholar.org`. Nothing else is contacted, redirects are not
-  followed, and nothing is retried. OpenAlex is given 8 seconds and Semantic Scholar 3; a Vercel function
-  can make outbound requests with no configuration. The time spent waiting for them is not billed as CPU,
-  but it does count as memory time.
-- **CPU per search.** The reranker reads about 30 abstracts (up to 45 when Semantic Scholar adds its 15),
-  cut to 1,200 characters each, then five are embedded for the similarity score. On the laptop with
-  onnxruntime on one thread that is 0.43 to 0.66 seconds of CPU, mean 0.57, against 0.51 for a search of
-  a collection. A collection search takes 2.3 to 3.4 seconds on the deploy, so expect **about 2.5 to 4
-  seconds of CPU for a live search**, plus about a second of waiting for OpenAlex. This is an estimate
-  from the laptop ratio: it has not been measured on Vercel. Measure it on the first preview.
+- **Outbound calls.** Each new question makes two HTTPS requests to `api.openalex.org` (best match, and
+  most cited) and, when Semantic Scholar is due a turn, one to `api.semanticscholar.org`. Nothing else
+  is contacted and redirects are not followed. The only retry is one, when OpenAlex answers 429 and asks
+  for a wait of two seconds or less. OpenAlex is given 8 seconds for a whole reply and Semantic Scholar
+  3, however slowly the bytes arrive; a Vercel function can make outbound requests with no
+  configuration. The time spent waiting for them is not billed as CPU, but it does count as memory time.
+- **CPU per search.** The replies are parsed (about 900 KB of JSON), the 30 candidates placed highest
+  are read by the reranker, each cut to its title and about 1,200 characters of abstract, and five are
+  embedded for the similarity score. On the laptop with onnxruntime on one thread three live searches
+  took 0.39, 0.59 and 0.98 seconds of CPU, against 0.51 for a search of a collection. A collection search
+  takes 2.3 to 3.4 seconds on the deploy, so expect **about 3 to 4.5 seconds of CPU for a live search**,
+  plus one to two seconds of waiting for OpenAlex. This is an estimate from the laptop ratio: it has not
+  been measured on Vercel. Measure it on the first preview.
 - **The cache is per instance.** A repeat of a question within ten minutes costs no request and no
   reranking, but only on the instance that answered it first. It holds 64 searches, about 10 MB at most.
 - **Keys.** `OPENALEX_API_KEY` goes in the URL of the request to OpenAlex (that is how OpenAlex takes
   it) and `SEMANTIC_SCHOLAR_API_KEY` in a header. Neither is logged or returned: a failed call is
   logged through `without_secrets()`, and the visitor gets a fixed sentence.
 - **When the sources are down or over budget.** `/search` and `/ask` answer 502 with a sentence that
-  suggests the collections, which keep working because they need no network.
+  suggests the collections, which keep working because they need no network. After a 429 from OpenAlex
+  the instance asks nothing for as long as OpenAlex said (30 seconds if it didn't say, a minute at
+  most) and searches in that time fail at once with "try again in about N seconds". When an instance
+  has spent its own count for the day (`OPENALEX_DAILY_CALLS`) the sentence says "tomorrow".
+- **Fewer than five results is normal.** A live search shows only papers close to the question, and
+  says "No close matches" when there are none.
 - **Semantic Scholar's limit is per key, not per instance.** Each instance keeps one request every 1.1
   seconds. Two instances serving at once can send two in a second; Semantic Scholar answers the second
   with a 429, that instance leaves it alone for a minute, and the search uses OpenAlex alone.
@@ -243,8 +254,8 @@ Hobby is free and has hard stops instead of bills.
 
 | Limit (Hobby, per month) | Roughly what it means here |
 |---|---|
-| 4 hours of active CPU | A search of a collection takes 2.3 to 3.4 seconds on the deploy, nearly all of it CPU, so about 4,000 to 6,000 searches. A live search is expected to cost about the same or a little more (2.5 to 4 seconds, not yet measured there), so roughly 3,500 to 5,500. A repeat within ten minutes on the same instance costs almost nothing. `/ask` adds a search (free if it was just made) plus a little CPU while it waits for the provider. |
-| OpenAlex: 1,000 searches a day with a free key (not a Vercel limit) | Every new live question is one. Past it OpenAlex answers 429 and live searches return "over their request limit" until the next day; the collections still work. Without a key the budget is about 100 a day shared with whoever else is on the same address. Figures read from OpenAlex's response headers on 2026-12-06. |
+| 4 hours of active CPU | A search of a collection takes 2.3 to 3.4 seconds on the deploy, nearly all of it CPU, so about 4,000 to 6,000 searches. A live search is expected to cost a little more (3 to 4.5 seconds, not yet measured there), so roughly 3,200 to 4,800. A repeat within ten minutes on the same instance costs almost nothing. `/ask` adds a search (free if it was just made) plus a little CPU while it waits for the provider. |
+| OpenAlex: 1,000 searches a day with a free key (not a Vercel limit) | Every new live question is two, so about 500 questions. Each instance stops itself at 900 requests; past the 1,000 OpenAlex answers 429 and live searches return "over their request limit" until the next day; the collections still work. A 429 can also be a short burst limit (too many requests in a second), which passes in seconds: the sentence the visitor gets says how long to wait. Without a key the budget is about 100 a day shared with whoever else is on the same address. Figures read from OpenAlex's response headers on 2026-12-06. |
 | 360 GB-hours of provisioned memory | 180 hours of an instance being alive at 2 GB. A slow `/ask` holds an instance for up to 3 minutes. |
 | 1 million function invocations | Every request counts, the page and `/topics` included. |
 | 100 GB of data transfer | Not a concern at this size. |
@@ -252,7 +263,7 @@ Hobby is free and has hard stops instead of bills.
 **Going over any of them pauses every deployment on the account, not only this one.** Your two other
 projects go down with it, and stay down until you contact Vercel's support or move to Pro
 ([Fluid compute pricing](https://vercel.com/docs/functions/usage-and-pricing)).
-Nothing in the app or the firewall stops `/search` from being called in a loop, and since the live search
+Nothing in the app or the firewall stops `/search` from being called in a loop, and with the live search
 a loop of made-up questions also runs down the day's OpenAlex budget, so:
 
 - Look at the Usage page in the first days and after sharing the link anywhere public. Set a usage
