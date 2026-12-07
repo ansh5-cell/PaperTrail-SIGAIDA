@@ -449,6 +449,7 @@ def test_a_word_that_is_usually_filler_is_kept_when_it_is_most_of_the_question(q
         ("WHO guidelines on IT in the US", ["who", "guidelines", "it", "us"]),
         ("How does the WHO define a pandemic and its phases?", ["who", "define", "pandemic", "phases"]),
         ("WHAT DOES THE WHO SAY ABOUT HAND HYGIENE?", ["say", "hand", "hygiene"]),  # all capitals says nothing about any one word
+        ("AM radio", ["am", "radio"]),  # a function word in lower case
         ("Is A better than B?", ["better", "b"]),  # one letter is not an abbreviation
         ("cats AND dogs OR NOT birds", ["cats", "dogs", "birds"]),  # OpenAlex's operators stay plain function words
     ],
@@ -719,6 +720,13 @@ def test_two_papers_with_one_title_have_their_own_ids_and_their_own_similarity(m
 
     assert len({paper["paper_id"] for paper in found}) == 4
     assert len({paper["similarity"] for paper in found}) == 4
+
+
+def test_two_papers_alike_in_title_author_and_year_are_told_apart_by_their_dois():
+    first = candidate("Introduction", doi="10.1/intro-a", year=None)
+    second = candidate("Introduction", doi="10.1/intro-b", year=None)
+    assert live.paper_id(first) != live.paper_id(second)
+    assert live.paper_id(first) == live.paper_id(candidate("Another title for it", doi="10.1/intro-a", year=2001))
 
 
 def test_a_paper_with_no_doi_or_openalex_id_is_told_apart_by_its_first_author_and_year():
