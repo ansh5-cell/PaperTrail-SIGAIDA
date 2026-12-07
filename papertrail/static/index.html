@@ -54,6 +54,10 @@
 
   * { box-sizing: border-box; }
 
+  /* Nothing may be wider than a phone's screen: a long topic name or link breaks, the page doesn't scroll sideways */
+  body { max-width: 100%; overflow-x: clip; }
+  select, input, button { max-width: 100%; }
+
   body {
     margin: 0;
     min-height: 100vh;
@@ -113,6 +117,8 @@
     display: flex;
     align-items: center;
     gap: 8px;
+    min-width: 0;
+    max-width: 100%;
     background: var(--panel-subtle);
     border: 1px solid var(--border);
     border-radius: 999px;
@@ -128,12 +134,15 @@
   }
 
   .topic-control label {
+    white-space: nowrap;
     font-size: 12.5px;
     font-weight: 500;
     color: var(--muted);
   }
 
   .topic-control select {
+    min-width: 0;
+    text-overflow: ellipsis;
     border: none;
     background: transparent;
     color: var(--text);
@@ -335,6 +344,13 @@
     display: none;
   }
 
+  /* One line under the search box when a fixed set of papers is being searched, not all research */
+  .scope-hint {
+    margin: 10px 4px 0;
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+
   .filter-field {
     display: flex;
     flex-direction: column;
@@ -465,6 +481,18 @@
     opacity: 0.75;
   }
 
+  /* Something to do next that isn't a failure: add a key, or press Search again */
+  .notice {
+    margin-top: 20px;
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    background: var(--accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
   .error-banner {
     margin-top: 20px;
     padding: 12px 16px;
@@ -581,6 +609,25 @@
     justify-content: space-between;
     align-items: flex-start;
     gap: 12px;
+  }
+
+  .paper-top > div:first-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  /* On a phone the badges beside the title left it a column a few words wide: they go under it */
+  @media (max-width: 640px) {
+    .paper-top {
+      flex-direction: column;
+      gap: 8px;
+    }
+    .paper {
+      padding: 16px;
+    }
+    main {
+      padding: 28px 14px 60px;
+    }
   }
 
   .paper-index {
@@ -734,7 +781,7 @@
 <main>
   <div class="hero">
     <h1>Research backed by real papers.</h1>
-    <p>Ask about any field. Papers are looked up live on OpenAlex and Semantic Scholar and ranked by how well they answer, or pick a curated collection above. Claude or OpenAI can write a cited answer from them.</p>
+    <p>Ask about any field. Papers are looked up live on OpenAlex and Semantic Scholar and ranked by how well they answer, or choose a curated topic from Search in at the top. Claude or OpenAI can write a cited answer from them. Questions in English find the most.</p>
   </div>
 
   <form id="form">
@@ -746,28 +793,31 @@
         <input id="q" type="text" aria-label="Research question or keywords" placeholder="Ask a research question or search keywords..." autocomplete="off" required>
         <span class="kbd-hint" title="Press / to focus">/</span>
         <div class="btn-group">
-          <button type="submit" class="primary" data-mode="ask">
+          <!-- Search comes first: Enter in the box presses a form's first submit button, and Tab reaches it first -->
+          <button type="submit" class="primary" data-mode="search">Search</button>
+          <button type="submit" class="secondary" data-mode="ask">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M5.6 18.4l2.1-2.1m8.6-8.6 2.1-2.1"/>
+              <path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
             </svg>
             <span id="askLabel">Ask Claude</span>
           </button>
-          <button type="submit" class="secondary" data-mode="search">Search</button>
         </div>
       </div>
     </div>
 
     <div class="filter-toolbar">
-      <button type="button" id="toggleFilters" class="ghost" aria-expanded="true" aria-controls="filterDrawer">
+      <button type="button" id="toggleFilters" class="ghost" aria-expanded="false" aria-controls="filterDrawer">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
         </svg>
-        Filters
+        <span id="filtersLabel">Filters</span>
       </button>
       <div class="active-chips" id="activeChips"></div>
     </div>
 
-    <div class="filter-drawer" id="filterDrawer" role="group" aria-label="Search filters">
+    <p class="scope-hint" id="scopeHint" hidden></p>
+
+    <div class="filter-drawer hidden" id="filterDrawer" role="group" aria-label="Search filters">
       <div class="filter-field">
         <label for="minYear">Min Year</label>
         <input id="minYear" type="number" min="1900" max="2100" placeholder="Any">
@@ -784,7 +834,6 @@
         <label for="source">Source</label>
         <select id="source">
           <option value="">All sources</option>
-          <option id="arxivOption" value="arxiv" disabled hidden>arXiv</option>
           <option value="openalex">OpenAlex</option>
           <option value="semantic_scholar">Semantic Scholar</option>
         </select>
@@ -794,14 +843,6 @@
         <select id="section">
           <option value="">Any section</option>
           <option value="abstract">Abstract</option>
-          <optgroup id="paperSections" label="Inside the paper" disabled hidden>
-            <option value="introduction">Introduction</option>
-            <option value="methodology">Methodology</option>
-            <option value="experiments">Experiments</option>
-            <option value="results">Results</option>
-            <option value="limitations">Limitations</option>
-            <option value="conclusion">Conclusion</option>
-          </optgroup>
         </select>
       </div>
       <div class="filter-field">
@@ -900,11 +941,28 @@
       }
     }
     activeChipsEl.innerHTML = chips.join("");
+    // The drawer starts closed, so its button says how many filters are at work inside it
+    document.getElementById("filtersLabel").textContent = chips.length ? `Filters · ${chips.length}` : "Filters";
+  }
+
+  // What is on screen answers the settings it was searched with. When one of them changes, the
+  // papers (or the "no matches" message) are for a search nobody is looking at any more: they
+  // go, with a line saying how to get the new ones. Nothing is searched until Search is pressed.
+  const SETTINGS_CHANGED = "The settings changed. Press Search to see results for them.";
+  let busy = false;
+  let lastSearch = null;  // the query whose papers are on screen, and those papers
+  function settingsChanged() {
+    if (busy) return;
+    const stale = Boolean(results.innerHTML);
+    results.innerHTML = "";
+    lastSearch = null;
+    statusEl.innerHTML = stale ? `<div class="notice" role="status">${SETTINGS_CHANGED}</div>` : "";
   }
 
   FILTER_FIELDS.forEach(f => {
-    document.getElementById(f.id).addEventListener("input", renderFilterChips);
-    document.getElementById(f.id).addEventListener("change", renderFilterChips);
+    for (const type of ["input", "change"]) {
+      document.getElementById(f.id).addEventListener(type, () => { renderFilterChips(); settingsChanged(); });
+    }
   });
 
   activeChipsEl.addEventListener("click", e => {
@@ -912,6 +970,7 @@
     if (clearId) {
       document.getElementById(clearId).value = "";
       renderFilterChips();
+      settingsChanged();
     }
   });
 
@@ -928,6 +987,7 @@
   document.getElementById("resetFilters").addEventListener("click", () => {
     FILTER_FIELDS.forEach(f => { document.getElementById(f.id).value = ""; });
     renderFilterChips();
+    settingsChanged();
   });
 
   // Keyboard shortcut "/" to focus search bar
@@ -953,26 +1013,40 @@
     return !topicSelect.value || liveTopics.has(topicSelect.value);
   }
 
-  // Two filters have choices that only a collection can match. arXiv is a source there, and a live
-  // search asks OpenAlex and Semantic Scholar. The sections inside a paper are indexed there, and
-  // a live search reads abstracts. Those choices are there while a collection is picked and gone,
-  // with any choice of them, otherwise.
+  // Two filters have choices that only some scopes can match. arXiv is a source in the curated
+  // topics, and a live search asks OpenAlex and Semantic Scholar. A live search reads abstracts,
+  // and a curated topic can match the sections its papers were indexed with, which the server
+  // lists: on the deploy that is the abstract too. A choice that could only find nothing is not
+  // in the list at all, so it can't be picked by hand or by a script, and one made earlier goes.
   const sourceSelect = document.getElementById("source");
   const sectionSelect = document.getElementById("section");
-  const arxivOption = document.getElementById("arxivOption");
-  const paperSections = document.getElementById("paperSections");
+  const scopeHintEl = document.getElementById("scopeHint");
+  const SOURCES = [["openalex", "OpenAlex"], ["semantic_scholar", "Semantic Scholar"]];
+  // What a topic is taken to hold when the server doesn't say
+  const USUAL_SECTIONS = ["abstract", "introduction", "methodology", "experiments", "results", "limitations", "conclusion"];
+  const topicSections = new Map();
+
+  function sectionsInScope() {
+    if (searchingLive()) return ["abstract"];
+    return topicSections.get(topicSelect.value) || USUAL_SECTIONS;
+  }
+
+  // Fill a filter's list with the choices that fit, keeping the one picked if it still does
+  function offer(select, first, choices) {
+    const picked = select.value;
+    select.innerHTML = `<option value="">${first}</option>` + choices.map(([value, label]) => `<option value="${escapeHtml(value)}">${escapeHtml(label)}</option>`).join("");
+    select.value = choices.some(([value]) => value === picked) ? picked : "";
+  }
+
   function fitFiltersToScope() {
     const live = searchingLive();
-    for (const choice of [arxivOption, paperSections]) {
-      choice.disabled = live;
-      choice.hidden = live;
-    }
-    if (!live) return;
-    if (sourceSelect.value === "arxiv") sourceSelect.value = "";
-    if (!["", "abstract"].includes(sectionSelect.value)) sectionSelect.value = "";
+    offer(sourceSelect, "All sources", live ? SOURCES : [["arxiv", "arXiv"], ...SOURCES]);
+    offer(sectionSelect, "Any section", sectionsInScope().map(name => [name, name.charAt(0).toUpperCase() + name.slice(1)]));
     renderFilterChips();
+    scopeHintEl.textContent = live ? "" : `Searching a fixed set of papers on ${topicSelect.value}. Switch to All research for any field.`;
+    scopeHintEl.hidden = live;
   }
-  topicSelect.addEventListener("change", fitFiltersToScope);
+  topicSelect.addEventListener("change", () => { fitFiltersToScope(); settingsChanged(); });
 
   async function loadTopics() {
     try {
@@ -982,8 +1056,11 @@
       if (!data.topics?.length) return;
       topicSelect.innerHTML = data.topics.map(t => {
         if (t.live) liveTopics.add(String(t.topic));
-        const suffix = t.live ? " · live" : Number(t.count) > 0 ? ` · ${escapeHtml(Number(t.count))} chunks` : " · empty";
-        return `<option value="${escapeHtml(t.topic)}">${escapeHtml(t.topic)}${suffix}</option>`;
+        // Only plain section names are offered: they go into the page and into a request
+        if (Array.isArray(t.sections)) topicSections.set(String(t.topic), t.sections.filter(name => typeof name === "string" && /^[a-z ]{1,40}$/.test(name)));
+        const empty = !t.live && !(Number(t.count) > 0);
+        const suffix = t.live ? " · live" : empty ? " · coming soon" : ` · ${escapeHtml(Number(t.count))} passages`;
+        return `<option value="${escapeHtml(t.topic)}"${empty ? " disabled" : ""}>${escapeHtml(t.topic)}${suffix}</option>`;
       }).join("");
     } catch (_) {}
     fitFiltersToScope();
@@ -994,10 +1071,9 @@
     return `<div class="skeleton-group">${answerSkel}<div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div>`;
   }
 
-  // What OpenAlex calls a kind of work, as a reader would say it. An article is the usual kind and gets no label.
+  // What OpenAlex calls a kind of work, as a reader would say it. A collection's papers have none.
   function formatType(type) {
-    const kind = String(type ?? "").trim().toLowerCase();
-    return !kind || kind === "article" ? "" : kind.replace(/-/g, " ");
+    return String(type ?? "").trim().toLowerCase().replace(/-/g, " ");
   }
 
   // What a live search with nothing to show says. The server sends its own sentence when it knows
@@ -1011,15 +1087,21 @@
 
   // What is said, not shown, when a search has answered: a screen reader announces it from #status
   function resultsSummary(papers, answered) {
-    const count = papers.length === 1 ? "1 paper found" : `${papers.length} papers found`;
-    return papers.length ? `${answered ? "Answer ready. " : ""}${count}.` : "No papers found.";
+    return papers.length ? `${answered ? "Answer ready. " : ""}${paperCount(papers.length)}.` : "No papers found.";
+  }
+
+  // The page asks for five. Five back are the best five of more, and "5 papers found" read as all there are.
+  const PAPERS_ASKED_FOR = 5;
+  function paperCount(count) {
+    if (count >= PAPERS_ASKED_FOR) return `Top ${count} papers`;
+    return count === 1 ? "1 paper" : `${count} papers`;
   }
 
   // `live` is the scope the search was made in, not the one the picker shows by the time it answers
   function renderPapers(papers, cited = [], live = searchingLive(), note = "") {
     if (!papers.length) {
       // A live search shows only papers close to the question, so nothing is a finding, not a fault
-      const [heading, rest] = live ? emptyNote(note) : ["No matching papers found", "Try loosening your year, citation, or section filters, or search all research above."];
+      const [heading, rest] = live ? emptyNote(note) : ["No matching papers found", "Try loosening your year, citation, or section filters, or switch Search in to All research."];
       return `
         <div class="empty-state">
           <strong>${escapeHtml(heading)}</strong>
@@ -1029,10 +1111,13 @@
 
     const items = papers.map((p, i) => {
       const authors = p.authors.slice(0, 4).join(", ") + (p.authors.length > 4 ? " et al." : "");
+      // What isn't known is left out, separator and all. arXiv gives no venue and no citation
+      // count, so a paper only it found says what it is instead.
+      const venue = p.venue || (String(p.source ?? "").trim().toLowerCase() === "arxiv" ? "arXiv preprint" : "");
       const metaBits = [
         p.year ? `<span>${escapeHtml(p.year)}</span>` : "",
         authors ? `<span>${escapeHtml(authors)}</span>` : "",
-        p.venue ? `<span>${escapeHtml(p.venue)}</span>` : "",
+        venue ? `<span>${escapeHtml(venue)}</span>` : "",
         p.citation_count != null ? `<span>${escapeHtml(p.citation_count)} citations</span>` : "",
       ].filter(Boolean).join(`<span class="meta-sep">•</span>`);
       const typeLabel = formatType(p.type);
@@ -1062,7 +1147,7 @@
             ${typeLabel ? `<span class="pill">${escapeHtml(typeLabel)}</span>` : ""}
             ${language && language !== "en" ? `<span class="pill" title="Language of the paper">${escapeHtml(language)}</span>` : ""}
             ${sourceLabel ? `<span class="pill">${escapeHtml(sourceLabel)}</span>` : ""}
-            <span class="pill ${isFullText ? "fulltext" : ""}">${escapeHtml(section)}</span>
+            ${isFullText || p.abstract ? `<span class="pill ${isFullText ? "fulltext" : ""}">${escapeHtml(section)}</span>` : ""}
           </div>
         </div>
         <div class="meta">${metaBits}</div>
@@ -1070,13 +1155,13 @@
         ${p.abstract
           ? `<p class="abstract" id="abstract-${i + 1}" data-abstract>${escapeHtml(p.abstract)}</p>
         <button type="button" class="expand-hint" data-toggle-abstract aria-expanded="false" aria-controls="abstract-${i + 1}">Show full abstract</button>`
-          : `<p class="no-abstract">The sources have no abstract for this paper.</p>`}
+          : `<p class="no-abstract">No abstract available.</p>`}
       </li>`;
     }).join("");
 
     return `
       <div class="section-header">
-        <h2 class="section-title">Retrieved Sources (${papers.length})</h2>
+        <h2 class="section-title">${paperCount(papers.length)}</h2>
       </div>
       <ol class="papers">${items}</ol>`;
   }
@@ -1129,10 +1214,14 @@
     passcodeInput.value = "";
   }
 
+  function savedPasscode() {
+    return tab.get(STORE.passcode);
+  }
+
   function renderKeyState() {
     const label = providerLabel(currentProvider());
     const hasKey = Boolean(savedKey());
-    const hasPasscode = !hasKey && Boolean(tab.get(STORE.passcode));
+    const hasPasscode = !hasKey && Boolean(savedPasscode());
     document.getElementById("askLabel").textContent = hasPasscode ? "Ask" : `Ask ${label}`;
     document.getElementById("apiKeyLabel").textContent = `Your ${label} API key`;
     keyStateEl.textContent = hasKey ? `${label} key saved for this tab` : hasPasscode ? "Owner passcode saved for this tab" : "No key yet";
@@ -1172,7 +1261,7 @@
   function askHeaders() {
     const headers = { "Content-Type": "application/json", "X-Provider": currentProvider() };
     const key = savedKey();
-    const passcode = tab.get(STORE.passcode);
+    const passcode = savedPasscode();
     if (key) headers["X-Api-Key"] = key;
     else if (passcode) headers["X-Owner-Passcode"] = passcode;
     return headers;
@@ -1238,8 +1327,17 @@
   const SLOW_LIVE_SEARCH = "Still working. Papers are being looked up live, and a source may be slow to answer. The first search after a quiet spell takes a little longer too.";
   const TOO_SLOW_ASK = "The answer took too long, so the page stopped waiting. Try again, or ask a narrower question.";
   const TOO_SLOW_SEARCH = "The search took too long, so the page stopped waiting. Try again.";
-  // Replies that come from the hosting platform and not from the app have no sentence of their own
+  // Asking with no key and no passcode is not sent: the server would only refuse it. This says what to do instead.
+  const NEEDS_KEY = "To get a written answer, add your Claude or OpenAI key, or the owner passcode. Search works without one.";
+  // Replies that come from the hosting platform and not from the app have no sentence of their own.
+  // A 401 or 403 with none is the host's: a preview address that only its owner may open.
+  const HOST_REFUSED = "This address is protected by its host, which refused the request before it reached Paper Trail. If it is a preview link, use the public address.";
+  function statusMessage(status) {
+    return STATUS_MESSAGES[status] || `The server answered with an error (${Number(status)}). Try again in a minute.`;
+  }
   const STATUS_MESSAGES = {
+    401: HOST_REFUSED,
+    403: HOST_REFUSED,
     413: "The request is too large. A question is at most 500 characters.",
     429: "Too many requests from this address. Wait a minute and try again.",
     500: "Something went wrong on the server. Try again.",
@@ -1269,7 +1367,8 @@
 
   form.addEventListener("submit", async event => {
     event.preventDefault();
-    const mode = event.submitter?.dataset.mode || "ask";
+    // Enter in the box, and anything else that submits without saying which button, is a search
+    const mode = event.submitter?.dataset.mode || "search";
     const q = input.value.trim();
     if (!q) return;
 
@@ -1277,10 +1376,22 @@
     if (mode === "ask") {
       if (keyInput.value.trim()) saveKey();
       else if (passcodeInput.value.trim()) savePasscode();
+      if (!savedKey() && !savedPasscode()) {
+        // Nothing is sent and nothing on screen is touched: the papers already found stay where they are
+        statusEl.innerHTML = `<div class="notice" role="status">${NEEDS_KEY}</div>`;
+        keyDrawer.classList.remove("hidden");
+        markExpanded(toggleKeyBtn, keyDrawer);
+        return;
+      }
     }
 
+    const query = buildQuery(q);
+    const asked = JSON.stringify(query);
+    // The papers on screen, if they are this question's: a failed Ask puts them back
+    const papersShown = lastSearch && lastSearch.asked === asked ? lastSearch.html : "";
     startersEl.style.display = "none";
     form.querySelectorAll("button").forEach(b => b.disabled = true);
+    busy = true;
     statusEl.innerHTML = "";
     results.innerHTML = renderSkeleton(mode);
 
@@ -1296,7 +1407,6 @@
       statusEl.innerHTML = `<div class="slow-note" role="status">${mode === "ask" ? SLOW_ASK : slowSearch}</div>`;
     }, SLOW_NOTE_MS);
     try {
-      const query = buildQuery(q);
       // Asking is a POST: the question goes in the body and the key in a header, so neither is in
       // the address, the history or an access log. The path is fixed and relative: this site only.
       const response = mode === "ask"
@@ -1304,19 +1414,25 @@
         : await fetch("/search?" + new URLSearchParams(query), { signal: patience.signal });
       const data = await response.json().catch(() => ({}));
       if (!response.ok) {
-        needsKey = mode === "ask" && [400, 401, 403].includes(response.status);
         const detail = Array.isArray(data.detail) ? data.detail[0]?.msg : data.detail;
-        // The app's own errors carry a sentence. The hosting platform's (a rate limit, a timeout) don't.
-        throw new Error(typeof detail === "string" && detail ? detail : STATUS_MESSAGES[response.status] || `Error ${response.status}`);
+        const sentence = typeof detail === "string" && detail ? detail : "";
+        // The app's own errors carry a sentence. The hosting platform's (a rate limit, a timeout,
+        // a protected preview) don't, and only the app's are about the key.
+        needsKey = mode === "ask" && Boolean(sentence) && [400, 401, 403].includes(response.status);
+        throw new Error(sentence || statusMessage(response.status));
       }
       if (!Array.isArray(data.papers)) throw new Error("The server sent a reply this page couldn't read. Try again.");
       statusEl.innerHTML = `<span class="visually-hidden">${escapeHtml(resultsSummary(data.papers, Boolean(data.answer)))}</span>`;
-      results.innerHTML = (data.answer ? renderAnswer(data.answer, data.papers.length, data.provider) : "") + renderPapers(data.papers, data.cited, live, data.note);
+      const papersHtml = renderPapers(data.papers, data.cited, live, data.note);
+      results.innerHTML = (data.answer ? renderAnswer(data.answer, data.papers.length, data.provider) : "") + papersHtml;
+      lastSearch = { asked, html: mode === "ask" ? renderPapers(data.papers, [], live, data.note) : papersHtml };
     } catch (error) {
       let message = error.message;
       if (patience.signal.aborted) message = mode === "ask" ? TOO_SLOW_ASK : TOO_SLOW_SEARCH;
       else if (error instanceof TypeError) message = "Couldn't reach the server. Check your connection and try again.";
-      results.innerHTML = "";
+      // A search that failed has nothing to show. An answer that failed still has the papers it was to be written from.
+      results.innerHTML = mode === "ask" ? papersShown : "";
+      if (!results.innerHTML) lastSearch = null;
       statusEl.innerHTML = `<div class="error-banner" role="alert">${escapeHtml(message)}</div>`;
       // A missing, malformed or refused credential: open the drawer where it can be fixed
       if (needsKey) {
@@ -1326,6 +1442,7 @@
     } finally {
       clearTimeout(giveUp);
       clearTimeout(stillWorking);
+      busy = false;
       form.querySelectorAll("button").forEach(b => b.disabled = false);
     }
   });

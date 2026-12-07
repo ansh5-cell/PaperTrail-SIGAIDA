@@ -52,7 +52,7 @@ async function advance(ms) {
 }
 
 function makeElement(id) {
-  const classes = new Set(id === "keyDrawer" ? ["hidden"] : []);
+  const classes = new Set(id === "keyDrawer" || id === "filterDrawer" ? ["hidden"] : []);  // both drawers start closed, as in the page
   const handlers = {};
   const attributes = {};
   return {

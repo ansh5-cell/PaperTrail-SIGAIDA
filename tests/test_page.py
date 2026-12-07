@@ -55,6 +55,11 @@ def asks(result: dict) -> list[dict]:
     return [request for request in result["requests"] if request["url"].startswith("/ask")]
 
 
+# The first steps of a scenario that asks: without a key or a passcode the page sends nothing
+KEYED = (["type", "apiKey", KEY], ["click", "saveKey"])
+NEEDS_KEY = "To get a written answer, add your Claude or OpenAI key, or the owner passcode. Search works without one."
+
+
 # --- What the page is made of ----------------------------------------------------------------------
 
 
@@ -89,7 +94,7 @@ def test_the_script_keeps_secrets_in_session_storage_and_sends_them_only_to_ask(
     assert "X-Api-Key" not in script.replace('headers["X-Api-Key"] = key', "")
     # The saved key is read in one function; nothing writes it into HTML or an address
     assert script.count("tab.get(STORE.key)") == 1
-    assert script.count("tab.get(STORE.passcode)") == 2  # the state label (as a yes/no) and askHeaders
+    assert script.count("tab.get(STORE.passcode)") == 1  # in savedPasscode, which the state label, the check before asking and askHeaders call
 
 
 # --- The key flow, executed ------------------------------------------------------------------------
@@ -124,25 +129,87 @@ def test_saving_a_key_keeps_it_in_the_tab_and_sends_it_only_in_the_ask_headers(p
     assert result["shown"]["forgetKey"]["hidden"] is False
 
 
-def test_forget_my_key_empties_the_tab_and_the_next_ask_carries_nothing(play):
+def test_forget_my_key_empties_the_tab_and_the_next_ask_is_not_sent(play):
     result = play(
         ["type", "apiKey", KEY],
         ["key", "apiKey", "Enter"],
         ["click", "forgetKey"],
         ["type", "q", "what helps?"],
-        ["reply", 401, {"detail": "Asking needs an API key."}],
         ["submit", "ask"],
     )
     assert "papertrail.key" not in result["session"] and "papertrail.keyProvider" not in result["session"]
     assert "papertrail.passcode" not in result["session"]
     assert KEY not in json.dumps(result["session"])
-    (ask,) = asks(result)
-    assert ask["headers"] == {"Content-Type": "application/json", "X-Provider": "anthropic"}
+    assert asks(result) == []
     assert result["shown"]["forgetKey"]["hidden"] is True
     assert result["shown"]["keyState"]["text"] == "No key yet"
-    # The refusal is shown, and the drawer opens so a key can be added
-    assert "Asking needs an API key." in result["shown"]["status"]["html"]
+    # What to do is said, and the drawer opens so a key can be added
+    assert NEEDS_KEY in result["shown"]["status"]["html"]
     assert result["shown"]["keyDrawer"]["drawerClosed"] is False
+
+
+def test_asking_without_a_key_sends_nothing_keeps_the_papers_and_says_what_to_do(play):
+    """Ask with no key showed a bare "Error 401" and cleared the results that a search had just found."""
+    result = play(
+        ["type", "q", "what helps?"],
+        ["reply", 200, {"query": "what helps?", "papers": PAPERS}],
+        ["submit", "search"],
+        ["snapshot"],
+        ["submit", "ask"],
+    )
+    (found,) = result["snapshots"]
+    assert asks(result) == [] and len(result["requests"]) == 2  # /topics and the search
+    assert result["shown"]["results"]["html"] == found["results"] and "Paper 1" in found["results"]
+    assert result["shown"]["status"]["html"] == f'<div class="notice" role="status">{NEEDS_KEY}</div>'
+    assert "error-banner" not in result["shown"]["status"]["html"]
+    assert result["shown"]["keyDrawer"]["drawerClosed"] is False and result["shown"]["toggleKey"]["attributes"] == {"aria-expanded": "true"}
+    assert f'const NEEDS_KEY = "{NEEDS_KEY}";' in page()
+
+
+def test_pressing_enter_searches_and_search_is_the_first_and_the_primary_button(play):
+    """Both buttons submit the form. Ask came first, so Enter asked, and Tab reached Ask before Search."""
+    form = page()[page().index('<form id="form">') : page().index("</form>")]
+    buttons = re.findall(r'<button type="submit" class="(\w+)" data-mode="(\w+)">', form)
+    assert buttons == [("primary", "search"), ("secondary", "ask")]  # a form's first submit button is the one Enter presses
+    assert "tabindex" not in form
+
+    result = play(["type", "q", "do statins work?"], ["reply", 200, {"query": "x", "papers": PAPERS}], ["submit", None])  # Enter: no button was pressed
+    assert [request["url"] for request in result["requests"] if not request["url"].startswith("/topics")] == ["/search?q=do+statins+work%3F&k=5"]
+
+
+def test_the_ask_button_has_a_still_icon():
+    """Eight short lines around a centre read as a spinner, on a button that wasn't doing anything."""
+    form = page()[page().index('<form id="form">') : page().index("</form>")]
+    ask = form[form.index('data-mode="ask"') :]
+    assert "<svg" in ask and "M12 3v3m0 12v3" not in page()
+    assert "animation" not in ask and "<animate" not in page()
+
+
+def test_a_failed_answer_leaves_the_papers_it_was_to_be_written_from(play):
+    result = play(
+        *KEYED,
+        ["type", "q", "what helps?"],
+        ["reply", 200, {"query": "what helps?", "papers": PAPERS}],
+        ["submit", "search"],
+        ["snapshot"],
+        ["reply", 502, {"detail": "Claude could not be reached."}],
+        ["submit", "ask"],
+        ["snapshot"],
+        ["type", "q", "something else"],
+        ["submit", "ask"],
+    )
+    found, failed = result["snapshots"]
+    assert failed["results"] == found["results"] and "Claude could not be reached." in failed["status"]
+    # A different question has no papers of its own on screen to go back to
+    assert result["shown"]["results"]["html"] == "" and "Claude could not be reached." in result["shown"]["status"]["html"]
+
+
+def test_a_failed_search_shows_no_papers_from_the_search_before(play):
+    result = play(
+        ["type", "q", "x"], ["reply", 200, {"query": "x", "papers": PAPERS}], ["submit", "search"],
+        ["reply", 502, {"detail": "The paper sources couldn't be reached."}], ["submit", "search"],
+    )  # fmt: skip
+    assert result["shown"]["results"]["html"] == "" and "error-banner" in result["shown"]["status"]["html"]
 
 
 def test_switching_provider_drops_a_key_saved_for_the_other_one(play):
@@ -152,14 +219,12 @@ def test_switching_provider_drops_a_key_saved_for_the_other_one(play):
         ["click", "saveKey"],
         ["change", "provider", "openai"],
         ["type", "q", "what helps?"],
-        ["reply", 401, {"detail": "Asking needs an API key."}],
         ["submit", "ask"],
         ["change", "provider", "anthropic"],
         ["submit", "ask"],
     )
-    first, second = asks(result)
-    assert first["headers"] == {"Content-Type": "application/json", "X-Provider": "openai"}
-    assert second["headers"] == {"Content-Type": "application/json", "X-Provider": "anthropic"}  # gone, not hidden
+    assert asks(result) == []  # gone, not hidden: there is nothing to ask with under either name
+    assert KEY not in json.dumps(result["requests"])
     assert "papertrail.key" not in result["session"]
     assert result["session"]["papertrail.provider"] == "anthropic"
 
@@ -219,9 +284,8 @@ def test_the_passcode_is_sent_instead_of_a_key_and_can_be_forgotten(play):
         ["click", "forgetKey"],
         ["submit", "ask"],
     )
-    with_passcode, after_forgetting = asks(result)
+    (with_passcode,) = asks(result)  # once forgotten there is nothing to ask with, and nothing is sent
     assert with_passcode["headers"] == {"Content-Type": "application/json", "X-Provider": "anthropic", "X-Owner-Passcode": PASSCODE}
-    assert after_forgetting["headers"] == {"Content-Type": "application/json", "X-Provider": "anthropic"}
     assert result["session"] == {} or set(result["session"]) <= {"papertrail.provider"}
     assert PASSCODE not in json.dumps(result["shown"]) and KEY not in json.dumps(result["shown"])
 
@@ -236,8 +300,8 @@ def test_with_storage_switched_off_the_key_still_works_for_this_page_load(play):
         ["click", "forgetKey"],
         ["submit", "ask"],
     )
-    first, second = asks(result)
-    assert first["headers"]["X-Api-Key"] == KEY and "X-Api-Key" not in second["headers"]
+    (only,) = asks(result)
+    assert only["headers"]["X-Api-Key"] == KEY and NEEDS_KEY in result["shown"]["status"]["html"]
 
 
 @pytest.mark.parametrize(
@@ -254,15 +318,19 @@ def test_with_storage_switched_off_the_key_still_works_for_this_page_load(play):
         (429, "not json", "Too many requests from this address. Wait a minute and try again.", False),
         (504, "not json", "The answer took too long and the server gave up.", False),
         (500, {"detail": {"nested": "object"}}, "Something went wrong on the server.", False),
-        (418, "not json", "Error 418", False),
+        (418, "not json", "The server answered with an error (418). Try again in a minute.", False),
+        # A preview address behind its host's sign-in answers 401 itself, with nothing of the app's: not a question of keys
+        (401, {"message": "Protected by Vercel Authentication", "error": {"code": "401"}}, "protected by its host", False),
+        (401, "not json", "If it is a preview link, use the public address.", False),
+        (403, "not json", "protected by its host", False),
         (200, {"unexpected": "shape"}, "couldn&#39;t read", False),
     ],
 )
 def test_error_states_render_as_text(play, status, body, shown, opens_drawer):
-    result = play(["type", "q", "x"], ["reply", status, body], ["submit", "ask"])
+    result = play(*KEYED, ["type", "q", "x"], ["reply", status, body], ["submit", "ask"])
     banner = result["shown"]["status"]["html"]
     assert shown in banner and "<img" not in banner and "[object Object]" not in banner
-    assert result["shown"]["results"]["html"] == ""
+    assert result["shown"]["results"]["html"] == "" and not re.search(r"Error \d", banner)
     assert result["shown"]["keyDrawer"]["drawerClosed"] is (not opens_drawer)
 
 
@@ -270,6 +338,7 @@ def test_error_states_render_as_text(play, status, body, shown, opens_drawer):
 def test_citations_link_to_the_right_cards_whoever_answered(play, provider):
     answer = "First [1]. Both [2][3]. Out of range [4] and [0]. Not a citation: x[12]."
     result = play(
+        *KEYED,
         ["type", "q", "x"],
         ["reply", 200, {"answer": answer, "papers": PAPERS, "cited": [1, 2, 3], "provider": provider}],
         ["submit", "ask"],
@@ -287,6 +356,7 @@ def test_every_citation_the_server_counts_is_linked_by_the_page(play):
     """The server counts [1, 3] and [02] as citations; the page left the first as text and gave the second a dead link."""
     answer = "Grouped [1, 3]. Padded [02]. Spaced [ 1 ] is not a citation. Mixed [2, 9] and [0, 1]."
     result = play(
+        *KEYED,
         ["type", "q", "x"],
         ["reply", 200, {"answer": answer, "papers": PAPERS, "cited": [1, 3, 2], "provider": "openai"}],
         ["submit", "ask"],
@@ -332,6 +402,7 @@ def test_searching_does_not_touch_a_half_typed_key(play):
 @pytest.mark.parametrize(("mode", "note"), [("ask", "A long answer can take a minute or two."), ("search", "The first search after a quiet spell")])
 def test_a_slow_request_says_it_is_still_working_and_then_shows_the_result(play, mode, note):
     result = play(
+        *KEYED,
         ["type", "q", "x"],
         ["reply", "hang"],
         ["start", mode],
@@ -351,7 +422,7 @@ def test_a_slow_request_says_it_is_still_working_and_then_shows_the_result(play,
     [("ask", 170_000, "The answer took too long, so the page stopped waiting."), ("search", 60_000, "The search took too long, so the page stopped waiting.")],
 )
 def test_a_request_that_never_comes_back_is_given_up_on(play, mode, limit, message):
-    result = play(["type", "q", "x"], ["reply", "hang"], ["start", mode], ["advance", limit - 1000], ["snapshot"], ["advance", 2000], ["snapshot"])
+    result = play(*KEYED, ["type", "q", "x"], ["reply", "hang"], ["start", mode], ["advance", limit - 1000], ["snapshot"], ["advance", 2000], ["snapshot"])
     assert "error-banner" not in result["snapshots"][0]["status"]  # not yet
     assert message in result["snapshots"][1]["status"] and "aborted" not in result["snapshots"][1]["status"]
     assert result["snapshots"][1]["results"] == ""  # the loading cards are gone
@@ -359,7 +430,7 @@ def test_a_request_that_never_comes_back_is_given_up_on(play, mode, limit, messa
 
 
 def test_a_request_that_cannot_reach_the_server_says_so(play):
-    result = play(["type", "q", "x"], ["reply", "network"], ["submit", "ask"])
+    result = play(*KEYED, ["type", "q", "x"], ["reply", "network"], ["submit", "ask"])
     banner = result["shown"]["status"]["html"]
     assert "Couldn&#39;t reach the server." in banner and "Failed to fetch" not in banner
     assert result["shown"]["results"]["html"] == ""
@@ -368,6 +439,7 @@ def test_a_request_that_cannot_reach_the_server_says_so(play):
 
 def test_a_quick_answer_leaves_no_note_and_no_timer_behind(play):
     result = play(
+        *KEYED,
         ["type", "q", "x"],
         ["reply", 200, {"answer": "Fine [1].", "papers": PAPERS, "cited": [1], "provider": "openai"}],
         ["submit", "ask"],
@@ -412,9 +484,10 @@ def test_the_picker_lists_all_research_first_as_live_and_the_collections_with_th
     options = re.findall(r'<option value="([^"]*)">([^<]*)</option>', result["shown"]["topic"]["html"])
     assert options == [
         ("All research", "All research · live"),
-        ("LLMs &amp; RAG", "LLMs &amp; RAG · 190 chunks"),
-        ("Robotics &amp; Embodied AI", "Robotics &amp; Embodied AI · empty"),
+        ("LLMs &amp; RAG", "LLMs &amp; RAG · 190 passages"),  # "chunks" is the indexer's word, not a reader's
     ]
+    # A topic with nothing in it yet can be seen and not picked
+    assert '<option value="Robotics &amp; Embodied AI" disabled>Robotics &amp; Embodied AI · coming soon</option>' in result["shown"]["topic"]["html"]
 
 
 def test_a_search_sends_the_scope_the_picker_shows(play):
@@ -461,13 +534,13 @@ def test_a_live_search_that_cannot_reach_its_sources_shows_the_servers_sentence(
     [
         ("All research", "No close matches", "no paper that addresses this question closely enough to show. Try other words"),
         ("", "No close matches", "Try other words"),
-        ("LLMs & RAG", "No matching papers found", "or search all research above"),
+        ("LLMs & RAG", "No matching papers found", "or switch Search in to All research"),
     ],
 )
 @pytest.mark.parametrize("mode", ["search", "ask"])
 def test_finding_nothing_says_what_fits_the_scope(play, mode, topic, heading, advice):
     reply = {"query": "x", "papers": []} if mode == "search" else {"answer": "Nothing to answer from.", "papers": [], "cited": []}
-    result = play(["type", "q", "x"], ["change", "topic", topic], ["reply", 200, reply], ["submit", mode])
+    result = play(*KEYED, ["type", "q", "x"], ["change", "topic", topic], ["reply", 200, reply], ["submit", mode])
     shown = result["shown"]["results"]["html"]
     assert f"<strong>{heading}</strong>" in shown and advice in shown
 
@@ -505,22 +578,23 @@ def test_a_collection_with_nothing_to_show_does_not_borrow_the_live_searchs_note
 @pytest.mark.parametrize(
     ("mode", "reply", "said"),
     [
-        ("search", {"query": "x", "papers": LIVE_PAPERS}, "2 papers found."),
-        ("search", {"query": "x", "papers": LIVE_PAPERS[:1]}, "1 paper found."),
+        ("search", {"query": "x", "papers": LIVE_PAPERS}, "2 papers."),
+        ("search", {"query": "x", "papers": LIVE_PAPERS[:1]}, "1 paper."),
+        ("search", {"query": "x", "papers": LIVE_PAPERS * 3}, "Top 6 papers."),
         ("search", {"query": "x", "papers": []}, "No papers found."),
-        ("ask", {"answer": "Fine [1].", "papers": LIVE_PAPERS, "cited": [1], "provider": "openai"}, "Answer ready. 2 papers found."),
+        ("ask", {"answer": "Fine [1].", "papers": LIVE_PAPERS, "cited": [1], "provider": "openai"}, "Answer ready. 2 papers."),
     ],
 )
 def test_a_screen_reader_is_told_when_the_results_are_in_and_how_many(play, mode, reply, said):
     """The results replace loading cards in a region that isn't announced, so nothing said the search had finished."""
-    result = play(["type", "q", "x"], ["reply", 200, reply], ["submit", mode])
+    result = play(*KEYED, ["type", "q", "x"], ["reply", 200, reply], ["submit", mode])
     assert result["shown"]["status"]["html"] == f'<span class="visually-hidden">{said}</span>'
     assert re.search(r'<div id="status" aria-live="polite">', page()) and ".visually-hidden {" in page()
 
 
 def test_each_drawer_has_a_role_for_its_label_to_belong_to():
     """aria-label on a plain div is not announced."""
-    assert '<div class="filter-drawer" id="filterDrawer" role="group" aria-label="Search filters">' in page()
+    assert '<div class="filter-drawer hidden" id="filterDrawer" role="group" aria-label="Search filters">' in page()
     assert 'id="keyDrawer" role="group" aria-label="API key for answers">' in page()
 
 
@@ -533,52 +607,154 @@ def test_the_empty_state_is_for_the_scope_that_was_searched_not_the_one_picked_s
     assert "<strong>No close matches</strong>" in result["shown"]["results"]["html"]
 
 
+def options(html: str) -> list[str]:
+    return re.findall(r'<option value="([^"]*)"', html)
+
+
 def test_arxiv_can_only_be_picked_as_a_source_while_a_collection_is_searched(play):
     """The server refuses source=arxiv for a live search. The page doesn't offer what would be refused."""
-    option = re.search(r'<option id="arxivOption"[^>]*>', page()).group(0)
-    assert " disabled" in option and " hidden" in option  # the page starts on all research
+    source = re.search(r'<select id="source">(.*?)</select>', page(), re.DOTALL).group(1)
+    assert options(source) == ["", "openalex", "semantic_scholar"]  # the page starts on all research
 
     result = play(["topics", TOPICS], ["reload"])
-    assert result["shown"]["arxivOption"]["disabled"] is True and result["shown"]["arxivOption"]["hidden"] is True
+    assert options(result["shown"]["source"]["html"]) == ["", "openalex", "semantic_scholar"]
 
     result = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"])
-    assert result["shown"]["arxivOption"]["disabled"] is False and result["shown"]["arxivOption"]["hidden"] is False
+    assert options(result["shown"]["source"]["html"]) == ["", "arxiv", "openalex", "semantic_scholar"]
 
     result = play(
         ["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "source", "arxiv"], ["change", "minYear", "2020"],
         ["change", "topic", "All research"],
         ["type", "q", "x"], ["submit", "search"],
     )  # fmt: skip
-    assert result["shown"]["arxivOption"]["disabled"] is True and result["shown"]["source"]["value"] == ""
+    assert "arxiv" not in options(result["shown"]["source"]["html"]) and result["shown"]["source"]["value"] == ""
     assert "Source" not in result["shown"]["activeChips"]["html"] and "2020" in result["shown"]["activeChips"]["html"]
     assert result["requests"][-1]["url"] == "/search?q=x&k=5&topic=All+research&min_year=2020"
 
+    result = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "source", "openalex"], ["change", "topic", "All research"])
+    assert result["shown"]["source"]["value"] == "openalex"  # a choice that still means something is kept
 
-def test_sections_inside_a_paper_can_only_be_picked_while_a_collection_is_searched(play):
-    """A live search reads abstracts, so "Methodology" could only ever find nothing. The page doesn't offer it."""
-    group = re.search(r'<optgroup id="paperSections"[^>]*>(.*?)</optgroup>', page(), re.DOTALL)
-    assert " disabled" in group.group(0).split(">")[0] and " hidden" in group.group(0).split(">")[0]  # the page starts on all research
-    assert re.findall(r'value="(\w+)"', group.group(1)) == ["introduction", "methodology", "experiments", "results", "limitations", "conclusion"]
+
+SECTIONED = [
+    TOPICS[0],
+    {"topic": "LLMs & RAG", "collection": "papers", "count": 190, "sections": ["abstract"]},
+    {"topic": "AI Agents & Reasoning", "collection": "papers_ai_agents_reasoning", "count": 512, "sections": ["abstract", "experimental setup", "method", "results"]},
+]
+
+
+def test_only_the_sections_a_scope_can_match_are_offered(play):
+    """Results could be picked under All research, and under a topic whose index holds abstracts only: either found nothing."""
     section = re.search(r'<select id="section">(.*?)</select>', page(), re.DOTALL).group(1)
-    assert section.index('value="abstract"') < section.index("<optgroup")  # the abstract is a choice in either scope
+    assert options(section) == ["", "abstract"] and "optgroup" not in page()  # the page starts on all research
 
-    result = play(["topics", TOPICS], ["reload"])
-    assert result["shown"]["paperSections"]["disabled"] is True and result["shown"]["paperSections"]["hidden"] is True
+    live = play(["topics", SECTIONED], ["reload"])
+    assert options(live["shown"]["section"]["html"]) == ["", "abstract"]
 
-    result = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"])
-    assert result["shown"]["paperSections"]["disabled"] is False and result["shown"]["paperSections"]["hidden"] is False
+    abstracts_only = play(["topics", SECTIONED], ["reload"], ["change", "topic", "LLMs & RAG"])
+    assert options(abstracts_only["shown"]["section"]["html"]) == ["", "abstract"]
 
+    read_in_full = play(["topics", SECTIONED], ["reload"], ["change", "topic", "AI Agents & Reasoning"])
+    assert options(read_in_full["shown"]["section"]["html"]) == ["", "abstract", "experimental setup", "method", "results"]
+    assert '<option value="experimental setup">Experimental setup</option>' in read_in_full["shown"]["section"]["html"]
+
+
+def test_a_section_that_the_new_scope_cannot_match_is_dropped_with_its_chip(play):
     result = play(
-        ["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "section", "methodology"], ["change", "minYear", "2020"],
-        ["change", "topic", "All research"],
+        ["topics", SECTIONED], ["reload"], ["change", "topic", "AI Agents & Reasoning"], ["change", "section", "results"], ["change", "minYear", "2020"],
+        ["change", "topic", "LLMs & RAG"],
         ["type", "q", "x"], ["submit", "search"],
     )  # fmt: skip
-    assert result["shown"]["paperSections"]["disabled"] is True and result["shown"]["section"]["value"] == ""
+    assert result["shown"]["section"]["value"] == ""
     assert "Section" not in result["shown"]["activeChips"]["html"] and "2020" in result["shown"]["activeChips"]["html"]
-    assert result["requests"][-1]["url"] == "/search?q=x&k=5&topic=All+research&min_year=2020"
+    assert result["requests"][-1]["url"] == "/search?q=x&k=5&topic=LLMs+%26+RAG&min_year=2020"
 
-    result = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "section", "abstract"], ["change", "topic", "All research"])
-    assert result["shown"]["section"]["value"] == "abstract"  # a choice that still means something is kept
+    kept = play(["topics", SECTIONED], ["reload"], ["change", "topic", "AI Agents & Reasoning"], ["change", "section", "abstract"], ["change", "topic", "All research"])
+    assert kept["shown"]["section"]["value"] == "abstract"  # a choice that still means something is kept
+
+
+def test_a_topic_whose_sections_the_server_does_not_list_is_offered_the_usual_ones(play):
+    result = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"])
+    assert options(result["shown"]["section"]["html"]) == ["", "abstract", "introduction", "methodology", "experiments", "results", "limitations", "conclusion"]
+
+
+def test_a_section_name_that_is_not_plain_words_is_not_offered(play):
+    hostile = [TOPICS[0], {"topic": "X", "collection": "papers_x", "count": 3, "sections": ["abstract", '"><img src=x onerror=alert(1)>', 7, "Results", "x" * 41, "related work"]}]
+    result = play(["topics", hostile], ["reload"], ["change", "topic", "X"])
+    assert options(result["shown"]["section"]["html"]) == ["", "abstract", "related work"]
+    assert "<img" not in result["shown"]["section"]["html"]
+
+
+def test_a_curated_topic_says_that_it_is_a_fixed_set_of_papers(play):
+    assert '<p class="scope-hint" id="scopeHint" hidden></p>' in page()
+
+    live = play(["topics", TOPICS], ["reload"])
+    assert live["shown"]["scopeHint"]["hidden"] is True and live["shown"]["scopeHint"]["text"] == ""
+
+    curated = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"])
+    assert curated["shown"]["scopeHint"]["hidden"] is False
+    assert curated["shown"]["scopeHint"]["text"] == "Searching a fixed set of papers on LLMs & RAG. Switch to All research for any field."
+
+    back = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "topic", "All research"])
+    assert back["shown"]["scopeHint"]["hidden"] is True
+
+
+def test_the_filters_start_closed_and_their_button_counts_the_ones_at_work(play):
+    """The open panel was the first thing on the page. Closed, nothing said that a filter was set."""
+    assert '<span id="filtersLabel">Filters</span>' in page()
+
+    result = play(["change", "minYear", "2015"], ["change", "source", "openalex"])
+    assert result["shown"]["filterDrawer"]["drawerClosed"] is True
+    assert result["shown"]["filtersLabel"]["text"] == "Filters · 2"
+
+    cleared = play(["change", "minYear", "2015"], ["click", "resetFilters"])
+    assert cleared["shown"]["filtersLabel"]["text"] == "Filters"
+
+
+@pytest.mark.parametrize("change", [["change", "topic", "LLMs & RAG"], ["change", "maxYear", "1989"], ["change", "source", "openalex"], ["click", "resetFilters"]])
+@pytest.mark.parametrize("papers", [[], LIVE_PAPERS])
+def test_what_is_on_screen_goes_when_the_scope_or_a_filter_changes(play, change, papers):
+    """After "No matches", switching scope still showed the advice for the old one; a max year of 1989 left the 2025 papers up."""
+    result = play(["topics", TOPICS], ["reload"], ["type", "q", "x"], ["reply", 200, {"query": "x", "papers": papers}], ["submit", "search"], ["snapshot"], change)
+    (before,) = result["snapshots"]
+    assert before["results"] != ""
+    assert result["shown"]["results"]["html"] == ""
+    assert result["shown"]["status"]["html"] == '<div class="notice" role="status">The settings changed. Press Search to see results for them.</div>'
+    assert len([request for request in result["requests"] if request["url"].startswith("/search")]) == 1  # nothing is searched until Search is pressed
+
+
+def test_changing_a_setting_with_nothing_on_screen_says_nothing(play):
+    result = play(["topics", TOPICS], ["reload"], ["change", "minYear", "2015"], ["change", "topic", "LLMs & RAG"])
+    assert result["shown"]["status"]["html"] == "" and result["shown"]["results"]["html"] == ""
+
+    after_error = play(["type", "q", "x"], ["reply", 502, {"detail": "The paper sources couldn't be reached."}], ["submit", "search"], ["change", "minYear", "2015"])
+    assert after_error["shown"]["status"]["html"] == ""  # the error was for the old settings too
+
+
+def test_a_setting_changed_while_a_search_is_on_its_way_does_not_clear_it(play):
+    result = play(["type", "q", "x"], ["reply", "hang"], ["start", "search"], ["change", "minYear", "2015"], ["snapshot"])
+    assert "skeleton" in result["snapshots"][0]["results"]
+
+
+def test_the_results_are_headed_by_how_many_there_are_and_five_are_the_top_five(play):
+    """"5 papers found." read as "there are five", when five is all the page asks for."""
+    five = play(["type", "q", "x"], ["reply", 200, {"query": "x", "papers": (LIVE_PAPERS * 3)[:5]}], ["submit", "search"])
+    assert '<h2 class="section-title">Top 5 papers</h2>' in five["shown"]["results"]["html"]
+    three = play(["type", "q", "x"], ["reply", 200, {"query": "x", "papers": PAPERS}], ["submit", "search"])
+    assert '<h2 class="section-title">3 papers</h2>' in three["shown"]["results"]["html"]
+    assert "found" not in five["shown"]["results"]["html"] + three["shown"]["results"]["html"]
+
+
+def test_on_a_phone_the_badges_go_under_the_title_and_nothing_is_wider_than_the_screen():
+    css = page().split("<style>")[1].split("</style>")[0]
+    narrow = css[css.index("@media (max-width: 640px) {\n    .paper-top") :]
+    assert "flex-direction: column" in narrow[: narrow.index("}")]
+    assert "overflow-x: clip" in css and "overflow-wrap: anywhere" in css
+
+
+def test_the_page_says_where_the_curated_topics_are_and_that_english_finds_the_most():
+    hero = page()[page().index('<div class="hero">') : page().index('<form id="form">')]
+    assert "choose a curated topic from Search in at the top" in hero and "pick a curated collection above" not in page()
+    assert "Questions in English find the most." in hero
 
 
 def test_a_topic_count_that_is_not_a_number_is_not_written_into_the_page(play):
@@ -586,7 +762,7 @@ def test_a_topic_count_that_is_not_a_number_is_not_written_into_the_page(play):
     result = play(["topics", hostile], ["reload"])
     picker = result["shown"]["topic"]["html"]
     assert "<img" not in picker and "onerror" not in picker
-    assert ">X · empty<" in picker and ">Y · 12 chunks<" in picker
+    assert ">X · coming soon<" in picker and ">Y · 12 passages<" in picker
 
 
 def test_the_year_filters_accept_any_year_the_server_does():
@@ -606,17 +782,21 @@ def test_each_live_result_says_where_it_was_published_and_what_kind_of_work_it_i
     ]
     result = play(["type", "q", "x"], ["reply", 200, {"query": "x", "papers": papers}], ["submit", "search"])
     first, second, third, fourth = result["shown"]["results"]["html"].split('<li class="paper"')[1:]
-    assert "<span>The Lancet &lt;b&gt;</span>" in first and '<span class="pill">article</span>' not in first
+    assert "<span>The Lancet &lt;b&gt;</span>" in first and '<span class="pill">article</span>' in first  # every live result says what kind of work it is
     assert '<span class="pill">book chapter</span>' in second and '<span class="pill" title="Language of the paper">de</span>' in second
     assert "<span>bioRxiv</span>" in third and '<span class="pill">&lt;i&gt;preprint</span>' in third and "Language of the paper" not in third
     assert "Language of the paper" not in first + fourth and "undefined" not in fourth and "null" not in fourth
+    # A collection's paper has no kind to show, and one only arXiv found has no venue or citation count: it says what it is
+    assert fourth.count('class="pill') == 2 and "<span>arXiv preprint</span>" in fourth and "citations" not in fourth
+    assert '<span class="meta-sep">•</span></div>' not in fourth and '<div class="meta"><span class="meta-sep">' not in fourth
 
 
 def test_a_result_with_no_abstract_says_so_and_offers_nothing_to_expand(play):
     papers = [{**LIVE_PAPERS[0], "abstract": ""}, LIVE_PAPERS[1]]
     result = play(["type", "q", "x"], ["reply", 200, {"query": "x", "papers": papers}], ["submit", "search"])
     without, with_one = result["shown"]["results"]["html"].split('<li class="paper"')[1:]
-    assert "The sources have no abstract for this paper." in without and "data-toggle-abstract" not in without and "data-abstract" not in without
+    assert '<p class="no-abstract">No abstract available.</p>' in without and "data-toggle-abstract" not in without and "data-abstract" not in without
+    assert ">abstract</span>" not in without and ">abstract</span>" in with_one  # no "abstract" badge on a paper that has none
     assert '<p class="abstract" id="abstract-2" data-abstract>Text.</p>' in with_one
     assert '<button type="button" class="expand-hint" data-toggle-abstract aria-expanded="false" aria-controls="abstract-2">Show full abstract</button>' in with_one
 
@@ -625,17 +805,17 @@ def test_the_page_names_its_controls_for_a_screen_reader(play):
     html = page()
     assert re.search(r'<input id="q"[^>]*aria-label="[^"]+"', html)
     assert '<div id="status" aria-live="polite"></div>' in html
-    assert re.search(r'<button type="button" id="toggleFilters"[^>]*aria-expanded="true" aria-controls="filterDrawer"', html)
+    assert re.search(r'<button type="button" id="toggleFilters"[^>]*aria-expanded="false" aria-controls="filterDrawer"', html)  # closed until asked for
     assert re.search(r'<button type="button" id="toggleKey"[^>]*aria-expanded="false" aria-controls="keyDrawer"', html)
     assert 'id="filterDrawer"' in html and 'id="keyDrawer"' in html
 
-    closed = play(["click", "toggleFilters"], ["click", "toggleKey"])
-    assert closed["shown"]["toggleFilters"]["attributes"] == {"aria-expanded": "false"} and closed["shown"]["filterDrawer"]["drawerClosed"]
-    assert closed["shown"]["toggleKey"]["attributes"] == {"aria-expanded": "true"} and not closed["shown"]["keyDrawer"]["drawerClosed"]
-    reopened = play(["click", "toggleFilters"], ["click", "toggleFilters"], ["click", "toggleKey"], ["type", "apiKey", KEY], ["click", "saveKey"])
-    assert reopened["shown"]["toggleFilters"]["attributes"] == {"aria-expanded": "true"}
-    assert reopened["shown"]["toggleKey"]["attributes"] == {"aria-expanded": "false"}  # saving a key closes its drawer
-    refused = play(["type", "q", "x"], ["reply", 401, {"detail": "That key was refused."}], ["submit", "ask"])
+    opened = play(["click", "toggleFilters"], ["click", "toggleKey"])
+    assert opened["shown"]["toggleFilters"]["attributes"] == {"aria-expanded": "true"} and not opened["shown"]["filterDrawer"]["drawerClosed"]
+    assert opened["shown"]["toggleKey"]["attributes"] == {"aria-expanded": "true"} and not opened["shown"]["keyDrawer"]["drawerClosed"]
+    closed_again = play(["click", "toggleFilters"], ["click", "toggleFilters"], ["click", "toggleKey"], ["type", "apiKey", KEY], ["click", "saveKey"])
+    assert closed_again["shown"]["toggleFilters"]["attributes"] == {"aria-expanded": "false"} and closed_again["shown"]["filterDrawer"]["drawerClosed"]
+    assert closed_again["shown"]["toggleKey"]["attributes"] == {"aria-expanded": "false"}  # saving a key closes its drawer
+    refused = play(*KEYED, ["type", "q", "x"], ["reply", 401, {"detail": "That key was refused."}], ["submit", "ask"])
     assert refused["shown"]["toggleKey"]["attributes"] == {"aria-expanded": "true"} and not refused["shown"]["keyDrawer"]["drawerClosed"]
 
     chips = play(["change", "minYear", "2015"], ["change", "minCitations", "50"])["shown"]["activeChips"]["html"]
