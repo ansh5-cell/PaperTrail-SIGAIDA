@@ -564,7 +564,17 @@ def test_a_semantic_scholar_that_does_not_answer_in_time_is_not_waited_for(monke
         let_go.wait(5)
         return {"data": [item("Too late")]}
 
+    finished = threading.Event()
+    fetch = live.fetch_semantic_scholar
+
+    def fetch_and_say_when_done(*args):
+        try:
+            return fetch(*args)
+        finally:
+            finished.set()
+
     monkeypatch.setattr(live, "SEMANTIC_SCHOLAR_SECONDS", 0.05)
+    monkeypatch.setattr(live, "fetch_semantic_scholar", fetch_and_say_when_done)
     Sources(monkeypatch, openalex=[work("From OpenAlex")], semantic_scholar=hangs)
     try:
         assert titles(live.live_search("q")) == ["From OpenAlex"]
@@ -572,6 +582,9 @@ def test_a_semantic_scholar_that_does_not_answer_in_time_is_not_waited_for(monke
         assert not live._semantic_scholar.take_turn(0)
     finally:
         let_go.set()
+        # The abandoned call is still running in its thread. Wait for it, or it would touch the
+        # pacing in the middle of the next test.
+        assert finished.wait(5)
 
 
 def test_when_openalex_fails_semantic_scholar_alone_still_answers_but_is_not_remembered(monkeypatch):
