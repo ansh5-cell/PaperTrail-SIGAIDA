@@ -309,6 +309,28 @@ def test_ask_answers_from_live_papers_through_the_same_prompt(monkeypatch, local
     assert len(sources.asked(OPENALEX_HOST)) == 1
 
 
+def test_ask_answers_from_papers_that_have_an_abstract_while_there_are_enough(monkeypatch, local):
+    """A paper with only a title went into the prompt as "Abstract:" and nothing, and the model could cite it."""
+    Sources(monkeypatch, openalex=[
+        work("The trial everyone cites", abstract_inverted_index=None),
+        work("Second"), work("Another with no abstract", abstract_inverted_index=None), work("Fourth"), work("Fifth"),
+    ])  # fmt: skip
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [9.0, 5.0, 8.0, 4.0, 3.0])  # the two with only a title are the best matches
+    monkeypatch.setattr(config, "ANTHROPIC_API_KEY", "offline-test-key")
+    provider = install(monkeypatch, "anthropic", server_key="offline-test-key", reply="An answer [1].")
+
+    enough = local.post("/ask", json={"q": "q", "k": 2}).json()
+    assert titles(enough["papers"]) == ["Second", "Fourth"]  # two with something to read, in ranked order
+    assert "Abstract: \n" not in provider.bodies[0]["messages"][0]["content"]
+
+    too_few = local.post("/ask", json={"q": "q", "k": 4}).json()
+    assert titles(too_few["papers"]) == ["The trial everyone cites", "Second", "Fourth", "Fifth"]  # three have one; the best of the rest fills in
+    prompt = provider.bodies[1]["messages"][0]["content"]
+    assert f'<paper number="1">\n[1] The trial everyone cites (2020)\nAuthors: Ada Author, Ben Writer\nAbstract: {answer_module.NO_ABSTRACT}\n</paper>' in prompt
+
+    assert titles(local.get("/search", params={"q": "q", "k": 2}).json()["papers"]) == ["The trial everyone cites", "Another with no abstract"]  # /search shows them as ranked
+
+
 def test_ask_calls_no_model_when_the_live_search_finds_nothing(monkeypatch, local):
     Sources(monkeypatch)
     monkeypatch.setattr(config, "ANTHROPIC_API_KEY", "offline-test-key")

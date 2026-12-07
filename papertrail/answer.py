@@ -18,7 +18,7 @@ import re
 import sys
 
 from papertrail.providers import PROVIDERS, AnswerError
-from papertrail.retrieve import LiveSearchError, search
+from papertrail.retrieve import LiveSearchError, is_live, search
 
 # What /ask and the command line use when nothing names a provider: Claude, as before
 DEFAULT_PROVIDER = "anthropic"
@@ -61,6 +61,25 @@ def paper_text(value) -> str:
     return CITATION.sub(lambda match: f"(ref {match.group(1)})", text)
 
 
+# What the prompt says of a paper the live search found without an abstract (publishers keep many
+# out of OpenAlex), so that the model isn't handed "Abstract:" and nothing, as if it were a claim.
+NO_ABSTRACT = "No abstract available. Only the title is known."
+# How many more papers than asked for a live search is asked for, so that ones with nothing to
+# read can be passed over.
+SPARE_PAPERS = 5
+
+
+def readable_first(papers: list[dict], k: int) -> list[dict]:
+    """The k papers to answer from: ones with an abstract while there are enough, in the order they were ranked.
+
+    An answer can't be written from a title, however good the paper. One with no abstract is
+    used only when there aren't k that have one.
+    """
+    chosen = [p for p in papers if p.get("abstract")][:k]
+    chosen += [p for p in papers if not p.get("abstract")][: k - len(chosen)]
+    return [p for p in papers if any(p is c for c in chosen)]
+
+
 def format_papers(papers: list[dict]) -> str:
     blocks = []
     for i, paper in enumerate(papers, 1):
@@ -72,7 +91,7 @@ def format_papers(papers: list[dict]) -> str:
             f'<paper number="{i}">\n'
             f"[{i}] {paper_text(paper['title'])} ({paper_text(paper['year'])})\n"
             f"Authors: {paper_text(authors)}\n"
-            f"Abstract: {paper_text(paper['abstract'])}"
+            f"Abstract: {paper_text(paper['abstract']) or NO_ABSTRACT}"
         )
         if matched_chunk and section != "abstract" and matched_chunk != paper["abstract"]:
             entry += f"\nRelevant Excerpt ({paper_text(section)}): {paper_text(matched_chunk)}"
@@ -125,7 +144,10 @@ def answer(
         if val is not None
     }
     backend = PROVIDERS[provider]
-    papers = search(question, k, **filter_kwargs)
+    if is_live(topic):
+        papers = readable_first(search(question, k + SPARE_PAPERS, **filter_kwargs), k)
+    else:
+        papers = search(question, k, **filter_kwargs)
     if not papers:
         # Nothing to answer from. Calling a model anyway would be paid for and could only produce
         # an answer from the model's memory, which is what this service exists to avoid.
