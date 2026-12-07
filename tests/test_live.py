@@ -39,7 +39,7 @@ FIXED_FILTER = (
     "is_retracted:false,type:!dissertation,type:!paratext,type:!editorial,type:!erratum,type:!retraction,type:!peer-review,"
     "type:!dataset,type:!software,type:!supplementary-materials,type:!study-registration,type:!standard"
 )
-REAL_GET = requests.api.get
+REAL_GET = live.http_get
 REAL_RERANK, REAL_EMBED = live.rerank_scores, live.embed
 
 
@@ -121,7 +121,7 @@ class Sources:
         self.semantic_scholar = {"data": list(semantic_scholar)} if isinstance(semantic_scholar, (list, tuple)) else semantic_scholar
         self.calls: list[dict] = []
         self._lock = threading.Lock()
-        monkeypatch.setattr(live.requests, "get", self.get)
+        monkeypatch.setattr(live, "http_get", self.get)
         monkeypatch.setattr(live, "wait", lambda seconds: None)  # the one pause is before a retry
 
     def get(self, url, **how):
@@ -371,7 +371,23 @@ def test_query_syntax_is_stripped_before_the_question_reaches_a_source(monkeypat
 def test_a_question_with_no_words_finds_nothing_and_asks_nobody(monkeypatch, typed):
     sources = Sources(monkeypatch, openalex=[work("A paper")])
     assert live.live_search(typed) == [] and sources.calls == []
-    assert client.get("/search", params={"q": typed}).json() == {"query": typed, "papers": [], "note": live.NO_CLOSE_MATCHES}
+    assert client.get("/search", params={"q": typed}).json() == {"query": typed, "papers": [], "note": live.NO_WORDS}
+
+
+def test_an_empty_result_says_why_it_is_empty_and_blames_the_sources_only_when_they_were_asked(monkeypatch):
+    """"The sources had no paper close enough" was said of a question of question marks, with nobody asked."""
+    sources = Sources(monkeypatch, openalex=[work("Only on OpenAlex")])
+
+    def note(**params):
+        return client.get("/search", params=params).json().get("note")
+
+    assert note(q="x", section="methodology") == live.ABSTRACTS_ONLY and sources.calls == []
+    assert note(q="???", section="methodology") == live.ABSTRACTS_ONLY
+    assert note(q="x", source="semantic_scholar") == live.NOT_FROM_THAT_SOURCE  # there was a close match, from the other source
+    assert note(q="x", source="openalex") is None and note(q="x", section="abstract") is None
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [-10.0] * len(texts))
+    assert note(q="another question") == live.NO_CLOSE_MATCHES
+    assert "sources had no paper" not in live.NO_WORDS + live.ABSTRACTS_ONLY + live.NOT_FROM_THAT_SOURCE
 
 
 def test_words_that_say_nothing_about_the_subject_are_not_searched_for(monkeypatch):
@@ -429,9 +445,10 @@ def test_a_key_pasted_with_spaces_or_a_newline_around_it_is_read_without_them(mo
     try:
         importlib.reload(config)
         assert (config.OPENALEX_API_KEY, config.SEMANTIC_SCHOLAR_API_KEY, config.OPENALEX_DAILY_CALLS) == ("oa-key", "s2-key", 250)
-        monkeypatch.setenv("OPENALEX_DAILY_CALLS", "lots")
-        importlib.reload(config)
-        assert config.OPENALEX_DAILY_CALLS == 0
+        for not_a_count in ("lots", "²", "١٢", "-5", "1.5", ""):  # "²".isdigit() is true, and int("²") raises
+            monkeypatch.setenv("OPENALEX_DAILY_CALLS", not_a_count)
+            importlib.reload(config)
+            assert config.OPENALEX_DAILY_CALLS == 0
     finally:
         monkeypatch.undo()
         importlib.reload(config)
@@ -1207,7 +1224,7 @@ def test_a_reply_that_arrives_too_slowly_is_given_up_on(monkeypatch):
         return b" "
 
     monkeypatch.setattr(live, "now", lambda: clock["now"])
-    monkeypatch.setattr(live.requests, "get", lambda url, **how: unending(Unending(a_byte_every_three_seconds)))
+    monkeypatch.setattr(live, "http_get", lambda url, **how: unending(Unending(a_byte_every_three_seconds)))
 
     with pytest.raises(live.SourceFailed, match="too long"):
         live.get_json(OPENALEX_HOST, {}, None, seconds=8.0)
@@ -1260,12 +1277,63 @@ def test_a_real_server_that_sends_a_byte_at_a_time_is_cut_off_at_the_time_limit(
             if local_server.stop.wait(0.1):
                 return
 
-    monkeypatch.setattr(live.requests, "get", REAL_GET)
+    monkeypatch.setattr(live, "http_get", REAL_GET)
     with LocalServer(drips) as local_server:
         started = time.monotonic()
         with pytest.raises(live.SourceFailed, match="too long"):
             live.get_json(local_server.url, {"search": "q"}, None, seconds=0.5)
         assert time.monotonic() - started < 2.0
+
+
+@pytest.mark.parametrize("sends", [b"HTTP/1.1 200 OK\r\nX-Slow: ", b"H"])
+def test_a_real_server_that_drips_its_status_line_or_headers_is_hung_up_on(monkeypatch, sends):
+    """Until the headers are in there is no response to read or close, and each byte restarts the read timeout.
+
+    A reviewer held one call for 81.7 seconds on a 2 second limit this way.
+    """
+
+    def drips(handler):
+        handler.wfile.write(sends)
+        while not local_server.stop.is_set():
+            handler.wfile.write(b"a")
+            handler.wfile.flush()
+            time.sleep(0.05)
+
+    monkeypatch.setattr(live, "http_get", REAL_GET)
+    with LocalServer(drips) as local_server:
+        started = time.monotonic()
+        # No reply at all, or one cut off in its headers: either way the call is over
+        with pytest.raises((requests.RequestException, live.SourceFailed)):
+            live.get_json(local_server.url, {"search": "q"}, None, seconds=0.5)
+        assert time.monotonic() - started < 2.0
+
+
+def test_the_deadline_shuts_a_socket_opened_after_the_time_was_up():
+    class Socket:
+        shut = False
+
+        def shutdown(self, how):
+            self.shut = True
+
+    early, late = Socket(), Socket()
+    deadline = live.Deadline(60)
+    deadline.note(early)
+    assert not early.shut
+    deadline.hang_up()
+    deadline.note(late)
+    deadline.cancel()
+    assert early.shut and late.shut
+
+
+def test_a_call_that_finished_in_time_leaves_no_timer_running(monkeypatch):
+    Sources(monkeypatch, openalex=[work("P")])
+    before = threading.active_count()
+    live.get_json(OPENALEX_HOST, {}, None, seconds=30)
+    for _ in range(100):  # a cancelled timer's thread takes a moment to end
+        if threading.active_count() <= before:
+            break
+        time.sleep(0.01)
+    assert threading.active_count() <= before
 
 
 def test_a_real_server_that_stops_sending_is_cut_off_by_the_read_timeout(monkeypatch):
@@ -1276,7 +1344,7 @@ def test_a_real_server_that_stops_sending_is_cut_off_by_the_read_timeout(monkeyp
         handler.wfile.flush()
         local_server.stop.wait(10)
 
-    monkeypatch.setattr(live.requests, "get", REAL_GET)
+    monkeypatch.setattr(live, "http_get", REAL_GET)
     with LocalServer(stalls) as local_server:
         started = time.monotonic()
         with pytest.raises(live.SourceFailed, match="connection failed") as failure:
@@ -1304,7 +1372,7 @@ def test_a_real_compressed_reply_is_read_whole_and_decompressed(monkeypatch):
         handler.send_header("Retry-After", "7")
         handler.end_headers()
 
-    monkeypatch.setattr(live.requests, "get", REAL_GET)
+    monkeypatch.setattr(live, "http_get", REAL_GET)
     with LocalServer(answers) as local_server:
         assert live.get_json(local_server.url, {"search": "a b", "filter": "x:>1"}, None, seconds=5.0) == payload
         assert seen["path"] == "/works?search=a+b&filter=x%3A%3E1"
@@ -1568,7 +1636,36 @@ def test_a_retry_that_is_refused_again_is_not_retried_a_second_time(monkeypatch)
 
     with pytest.raises(live.LiveSearchError, match="over their request limit"):
         live.live_search("q")
-    assert len(sources.asked(OPENALEX_HOST)) == len(sources.asked(MOST_CITED)) == 2 and waited == [2.0, 2.0]
+    assert len(sources.asked(OPENALEX_HOST)) == 2 and waited == [2.0]
+    assert len(sources.asked(MOST_CITED)) == 1  # the search that can be done without isn't retried at all
+
+
+def test_a_429_to_the_most_cited_search_alone_closes_nothing_but_that_search_for_a_while(monkeypatch):
+    """It is the optional one of the two. Closing OpenAlex over it turned every visitor away for half a minute."""
+    clock = {"now": 100.0}
+    monkeypatch.setattr(live, "now", lambda: clock["now"])
+    sources = Sources(monkeypatch, openalex=[work("Best match")], most_cited=Refused(429, **{"Retry-After": "20"}))
+
+    assert titles(live.live_search("first")) == ["Best match"]
+    assert live._openalex.resting_for() == 0 and live._openalex_most_cited.resting_for() == 20.0
+
+    clock["now"] += 19
+    assert titles(live.live_search("second, while it rests")) == ["Best match"]
+    assert len(sources.asked(OPENALEX_HOST)) == 2 and len(sources.asked(MOST_CITED)) == 1  # not asked again yet
+
+    clock["now"] += 1.5
+    sources.most_cited = {"results": [work("Most cited")]}
+    assert titles(live.live_search("third, after it")) == ["Best match", "Most cited"]
+
+
+@pytest.mark.parametrize("header", ["²", "١٢", "1.5", "-3", "", " 7 "])
+def test_a_retry_after_that_is_not_plain_whole_seconds_is_read_as_none_given(header):
+    """"²".isdigit() is true and float("²") raises."""
+
+    class Response:
+        headers = {"Retry-After": header}
+
+    assert live.seconds_asked_for(Response()) == (7.0 if header == " 7 " else None)
 
 
 @pytest.mark.parametrize(
@@ -1624,6 +1721,55 @@ def test_an_allowance_that_runs_out_between_the_two_openalex_searches_still_give
     assert len(live.live_search("q")) == 1 and len(sources.calls) == 2  # one of the two, and Semantic Scholar
     with pytest.raises(live.LiveSearchError, match="tomorrow"):
         live.live_search("another")
+
+
+def test_the_retry_is_counted_against_the_days_allowance_too(monkeypatch):
+    monkeypatch.setattr(config, "OPENALEX_DAILY_CALLS", 3)
+    answers = iter([Refused(429, **{"Retry-After": "1"}), {"results": [work("After the retry")]}])
+    sources = Sources(monkeypatch, openalex=lambda url, how: next(answers), most_cited=[])
+
+    assert titles(live.live_search("q")) == ["After the retry"]
+    assert len(sources.asked(OPENALEX_HOST)) + len(sources.asked(MOST_CITED)) == 3  # the refusal, the retry, and the other search
+
+    with pytest.raises(live.LiveSearchError, match="tomorrow"):  # all three were counted
+        live.live_search("another")
+
+
+@pytest.mark.parametrize("no_reply", [requests.ConnectionError("refused"), requests.Timeout("read timed out")])
+def test_a_request_that_got_no_reply_is_not_counted_against_the_days_allowance(monkeypatch, no_reply):
+    """OpenAlex never saw it. Counting it let a network fault here spend the whole day's searches."""
+    monkeypatch.setattr(config, "OPENALEX_DAILY_CALLS", 2)
+    sources = Sources(monkeypatch, openalex=no_reply, semantic_scholar=[])
+
+    for question in ("one", "two", "three"):
+        with pytest.raises(live.LiveSearchError, match="couldn't be reached"):
+            live.live_search(question)
+
+    sources.openalex = sources.most_cited = {"results": [work("Reached")]}
+    assert titles(live.live_search("four")) == ["Reached"]  # the allowance is untouched
+    with pytest.raises(live.LiveSearchError, match="tomorrow"):
+        live.live_search("five")  # and those two were counted
+
+
+def test_a_reply_that_was_an_error_or_made_no_sense_is_counted(monkeypatch):
+    monkeypatch.setattr(config, "OPENALEX_DAILY_CALLS", 2)
+    Sources(monkeypatch, openalex=500, semantic_scholar=[])
+    with pytest.raises(live.LiveSearchError, match="couldn't be reached"):
+        live.live_search("one")
+    with pytest.raises(live.LiveSearchError, match="tomorrow"):
+        live.live_search("two")
+
+
+def test_giving_a_request_back_never_takes_the_count_below_nothing_or_into_another_day(monkeypatch):
+    day = {"today": "2026-12-06"}
+    monkeypatch.setattr(live, "today", lambda: day["today"])
+    monkeypatch.setattr(config, "OPENALEX_DAILY_CALLS", 1)
+    count = live.DailyCount()
+    count.give_one_back()
+    assert count.count_one() and not count.count_one()
+    day["today"] = "2026-12-07"
+    count.give_one_back()  # yesterday's request: today's count is not its to change
+    assert count.count_one() and not count.count_one()
 
 
 def test_the_daily_allowance_is_a_little_under_what_openalex_gives_unless_it_is_set(monkeypatch):

@@ -97,7 +97,8 @@ OPENALEX_API_KEY = os.getenv("OPENALEX_API_KEY", "").strip()
 def whole_number_setting(name: str) -> int:
     """A setting that is a count. 0 when it is unset or isn't a positive whole number."""
     value = os.getenv(name, "").strip()
-    return int(value) if value.isdigit() else 0
+    # isdigit() is also true of "²", which int() can't read: a typo would stop the app at import
+    return int(value) if value.isascii() and value.isdecimal() else 0
 
 
 # The most OpenAlex requests one running instance makes in a day for the live search. 0 leaves it

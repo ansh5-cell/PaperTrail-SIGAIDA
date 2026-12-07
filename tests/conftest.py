@@ -45,7 +45,7 @@ def no_network_and_no_memory_of_other_tests(monkeypatch):
     def refuse(url, *args, **kwargs):
         raise AssertionError(f"A test tried to make a real request to {url}")
 
-    monkeypatch.setattr(live.requests, "get", refuse)
+    monkeypatch.setattr(live, "http_get", refuse)
     live.forget()
     yield
     live.forget()

@@ -20,7 +20,7 @@ from papertrail import access, config, logsafe
 from papertrail.answer import AnswerError, answer
 from papertrail.collectors.common import without_secrets
 from papertrail.config import topic_to_collection
-from papertrail.retrieve import LIVE_TOPIC, NO_CLOSE_MATCHES, LiveSearchError, is_live, search
+from papertrail.retrieve import LIVE_TOPIC, LiveSearchError, is_live, nothing_found, search
 from papertrail.search import index_size, list_topics
 
 log = logging.getLogger(__name__)
@@ -174,7 +174,8 @@ def health() -> dict:
     """Readiness check for deploys and uptime monitors.
 
     It only opens the index, so it stays fast and free: no model is loaded and no provider is
-    called. An empty index is a failure, because every search would come back with nothing.
+    called. An empty index is a failure, because every search of a collection would come back
+    with nothing. It says nothing about All research, which needs OpenAlex and is not asked here.
     On a public deploy the answer is only "ok" or "not ready": how much is indexed is nobody's
     business but the owner's (SECURITY_AUDIT.md F15).
     """
@@ -258,9 +259,9 @@ def search_papers(
     if filters:
         payload["filters"] = filters
     if not papers and is_live(topic):
-        # The sources answered and nothing they had was close to the question. Said in words, so
-        # that an empty list isn't mistaken for a failure, or for "there is no such research".
-        payload["note"] = NO_CLOSE_MATCHES
+        # Why the list is empty, in words, so that it isn't mistaken for a failure or for "there
+        # is no such research": usually the sources answered and nothing they had was close.
+        payload["note"] = nothing_found(q, source, section)
     return payload
 
 

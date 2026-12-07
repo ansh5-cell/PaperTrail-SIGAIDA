@@ -28,6 +28,7 @@ import json
 import logging
 import math
 import re
+import socket
 import sys
 import threading
 import time
@@ -37,7 +38,9 @@ from concurrent.futures import Future, ThreadPoolExecutor
 from dataclasses import dataclass, field, replace
 
 import requests
+import requests.adapters
 import urllib3
+import urllib3.connection
 
 from papertrail import config
 from papertrail.clean import ABSTRACT_PREFIX, CITATION
@@ -178,6 +181,10 @@ NO_CLOSE_MATCHES = (
     "No close matches. The sources had no paper that addresses this question closely enough to show. "
     "Try other words, a broader question, or looser filters."
 )
+# The other reasons a live search can come back empty. None of them means the sources were short of papers.
+NO_WORDS = "Nothing to search for. The question has no words in it."
+ABSTRACTS_ONLY = "No matches. All research looks through abstracts only, so no other section of a paper can match. Choose a topic to search inside papers."
+NOT_FROM_THAT_SOURCE = "No close matches from that source. Try it without the source filter, or with other words."
 
 
 class LiveSearchError(Exception):
@@ -312,38 +319,137 @@ def semantic_scholar_params(terms: list[str], min_year: int | None = None, max_y
 def seconds_asked_for(response) -> float | None:
     """The whole seconds a Retry-After header asks for, or None if it is missing or a date."""
     asked = str(response.headers.get("Retry-After", "")).strip()
-    return float(asked) if asked.isdigit() else None
+    # isdigit() is also true of "²", which float() can't read
+    return float(asked) if asked.isascii() and asked.isdecimal() else None
+
+
+class Deadline:
+    """Hangs up on a call that is still going when its time is up.
+
+    A timeout in `requests` is for each wait for bytes, so a server that sends one byte of its
+    status line every few seconds can hold a call for as long as it likes, and until the headers
+    are in there is no response to close. This keeps the sockets a call opens and, when the time
+    is up, shuts them, which ends whatever read is waiting on them.
+    """
+
+    def __init__(self, seconds: float):
+        self._lock = threading.Lock()
+        self._sockets: list = []
+        self._over = False
+        self._timer = threading.Timer(seconds, self.hang_up)
+        self._timer.daemon = True
+        self._timer.start()
+
+    def note(self, sock) -> None:
+        """A socket the call has just opened. One opened after the time is up is shut at once."""
+        with self._lock:
+            self._sockets.append(sock)
+            if self._over:
+                self._shut(sock)
+
+    def hang_up(self) -> None:
+        with self._lock:
+            self._over = True
+            for sock in self._sockets:
+                self._shut(sock)
+
+    def over(self) -> bool:
+        with self._lock:
+            return self._over
+
+    def cancel(self) -> None:
+        self._timer.cancel()
+
+    @staticmethod
+    def _shut(sock) -> None:
+        try:
+            sock.shutdown(socket.SHUT_RDWR)
+        except OSError:
+            pass  # already closed
+
+
+class _NotedSockets(requests.adapters.HTTPAdapter):
+    """The ordinary adapter, except that every socket it opens is shown to a Deadline.
+
+    urllib3 makes the socket in HTTPConnection._new_conn, before any TLS handshake, so a
+    handshake that drips is covered too. That method is urllib3's own business: urllib3 is
+    pinned, and the test with a server that drips its headers fails if an upgrade moves it.
+    """
+
+    def __init__(self, deadline: Deadline):
+        self._deadline = deadline
+        super().__init__()
+
+    def init_poolmanager(self, *args, **kwargs) -> None:
+        super().init_poolmanager(*args, **kwargs)
+        deadline = self._deadline
+
+        class Plain(urllib3.connection.HTTPConnection):
+            def _new_conn(self):
+                sock = super()._new_conn()
+                deadline.note(sock)
+                return sock
+
+        class Secure(urllib3.connection.HTTPSConnection):
+            def _new_conn(self):
+                sock = super()._new_conn()
+                deadline.note(sock)
+                return sock
+
+        class PlainPool(urllib3.HTTPConnectionPool):
+            ConnectionCls = Plain
+
+        class SecurePool(urllib3.HTTPSConnectionPool):
+            ConnectionCls = Secure
+
+        self.poolmanager.pool_classes_by_scheme = {"http": PlainPool, "https": SecurePool}
+
+
+def http_get(url: str, deadline: Deadline, **how) -> requests.Response:
+    """requests.get, with the sockets it opens shown to the deadline. The one place the network is touched; tests replace it."""
+    with requests.Session() as session:
+        session.mount("https://", _NotedSockets(deadline))
+        session.mount("http://", _NotedSockets(deadline))
+        return session.get(url, **how)
 
 
 def get_json(url: str, params: dict, headers: dict | None, seconds: float) -> dict:
     """One GET, no retries, no redirects, at most MAX_RESPONSE_BYTES read, and done within `seconds`.
 
-    `requests` times each wait for bytes, not the whole download, so a server that sends a byte
-    every few seconds could hold the call open for as long as it liked. The body is therefore read
-    as it arrives (read1 returns what one read of the socket gave, it doesn't wait to fill a
-    buffer) and the clock is checked after every read. The longest the call can outlive `seconds`
-    is one read timeout.
+    `requests` times each wait for bytes, not the whole call. So a Deadline hangs up after
+    `seconds` wherever the call has got to, the status line and headers included, and the body is
+    read as it arrives (read1 returns what one read of the socket gave, it doesn't wait to fill a
+    buffer) with the clock checked after every read.
+
+    Raises SourceFailed for a reply that can't be used, and whatever `requests` raises when no
+    reply arrived at all.
     """
     give_up_at = now() + seconds
-    with requests.get(
-        url, params=params, headers=headers, timeout=(CONNECT_TIMEOUT, min(READ_TIMEOUT, seconds)), allow_redirects=False, stream=True
-    ) as response:
-        if response.status_code != 200:
-            raise SourceFailed(f"HTTP {response.status_code}", response.status_code, seconds_asked_for(response))
-        body = bytearray()
-        while True:
-            if now() > give_up_at:
-                raise SourceFailed("the response took too long to arrive")
-            try:
-                chunk = response.raw.read1(READ_CHUNK, decode_content=True)
-            except (urllib3.exceptions.HTTPError, OSError) as error:
-                # Reading past requests means its errors aren't translated; say no more than the kind
-                raise SourceFailed(f"the connection failed while the response was being read ({type(error).__name__})") from None
-            if not chunk:
-                break
-            body += chunk
-            if len(body) > MAX_RESPONSE_BYTES:
-                raise SourceFailed("the response was larger than any search result should be")
+    deadline = Deadline(seconds)
+    try:
+        with http_get(
+            url, deadline=deadline, params=params, headers=headers, timeout=(CONNECT_TIMEOUT, min(READ_TIMEOUT, seconds)), allow_redirects=False, stream=True
+        ) as response:
+            if response.status_code != 200:
+                raise SourceFailed(f"HTTP {response.status_code}", response.status_code, seconds_asked_for(response))
+            body = bytearray()
+            while True:
+                if now() > give_up_at:
+                    raise SourceFailed("the response took too long to arrive")
+                try:
+                    chunk = response.raw.read1(READ_CHUNK, decode_content=True)
+                except (urllib3.exceptions.HTTPError, OSError) as error:
+                    # Reading past requests means its errors aren't translated; say no more than the kind
+                    raise SourceFailed(f"the connection failed while the response was being read ({type(error).__name__})") from None
+                if not chunk:
+                    if deadline.over():
+                        raise SourceFailed("the response took too long to arrive")  # hung up on: this is not its end
+                    break
+                body += chunk
+                if len(body) > MAX_RESPONSE_BYTES:
+                    raise SourceFailed("the response was larger than any search result should be")
+    finally:
+        deadline.cancel()
     data = json.loads(bytes(body))
     if not isinstance(data, dict):
         raise SourceFailed("the response wasn't a JSON object")
@@ -523,6 +629,11 @@ class DailyCount:
             self._made += 1
             return True
 
+    def give_one_back(self) -> None:
+        """Uncount a request that never got a reply."""
+        with self._lock:
+            self._made = max(self._made - 1, 0)
+
     def reset(self) -> None:
         with self._lock:
             self._day, self._made = "", 0
@@ -530,12 +641,22 @@ class DailyCount:
 
 _semantic_scholar = Pacing()
 _openalex = Pacing()  # only ever rests: after a 429, for as long as OpenAlex asked
+_openalex_most_cited = Pacing()  # the same, for the search that can be done without
 _openalex_today = DailyCount()
 
 
 def fetch_openalex(
     terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None, every_word: bool = False
 ) -> list[Candidate]:
+    """One of the two OpenAlex searches, counted against the day's allowance.
+
+    Every request that gets a reply is counted, the retry too. One that got none (no connection,
+    or nothing came back in time) is given back: OpenAlex didn't count it either.
+
+    A 429 to the best-match search closes OpenAlex to every search for as long as it asked, after
+    one retry if it asked for two seconds or less. A 429 to the most-cited search, which the
+    search can do without, only stops that one being asked for a while.
+    """
     params = openalex_params(terms, min_year, max_year, min_citations, every_word)
     for attempt in (1, 2):
         if not _openalex_today.count_one():
@@ -543,14 +664,21 @@ def fetch_openalex(
         try:
             data = get_json(OPENALEX_URL, params, None, OPENALEX_SECONDS)
             break
+        except requests.RequestException:
+            _openalex_today.give_one_back()
+            raise
         except SourceFailed as failure:
             if failure.status != 429:
                 raise
             asked = failure.retry_after
+            closed_for = min(OPENALEX_CLOSED_SECONDS if asked is None else asked, OPENALEX_CLOSED_AT_MOST)
+            if every_word:
+                _openalex_most_cited.rest(closed_for)
+                raise
             if attempt == 1 and asked is not None and asked <= OPENALEX_RETRY_WITHIN_SECONDS:
                 wait(asked)
                 continue
-            _openalex.rest(min(OPENALEX_CLOSED_SECONDS if asked is None else asked, OPENALEX_CLOSED_AT_MOST))
+            _openalex.rest(closed_for)
             raise
     return candidates_from(results_in(data, "results"), openalex_candidate)
 
@@ -600,8 +728,9 @@ def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: in
     """Make the three searches at once. Returns the candidates, OpenAlex's first, and whether OpenAlex answered.
 
     OpenAlex's best-match search is the one that has to answer. Its most-cited search adds
-    candidates when it answers too, and so does Semantic Scholar when it is allowed a turn and
-    replies within its few seconds; otherwise the search goes on without them. If the best-match
+    candidates when it answers too (it isn't asked for a while after a 429 of its own), and so
+    does Semantic Scholar when it is allowed a turn and replies within its few seconds; otherwise
+    the search goes on without them. If the best-match
     search fails, whatever the others found is used; if that is nothing, the search has failed.
     While OpenAlex has said to stay away, or today's allowance is spent, nothing is asked at all.
     """
@@ -614,7 +743,9 @@ def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: in
     workers = ThreadPoolExecutor(max_workers=3, thread_name_prefix="live-search")
     try:
         primary = workers.submit(fetch_openalex, terms, min_year, max_year, min_citations)
-        cited = workers.submit(fetch_openalex, terms, min_year, max_year, min_citations, True)
+        cited = None
+        if _openalex_most_cited.resting_for() <= 0:
+            cited = workers.submit(fetch_openalex, terms, min_year, max_year, min_citations, True)
         bonus = None
         if _semantic_scholar.take_turn(SEMANTIC_SCHOLAR_GAP_SECONDS):
             bonus = workers.submit(fetch_semantic_scholar, terms, min_year, max_year, min_citations)
@@ -917,6 +1048,7 @@ def forget() -> None:
     recent.clear()
     _semantic_scholar.reset()
     _openalex.reset()
+    _openalex_most_cited.reset()
     _openalex_today.reset()
     with _in_flight_lock:
         _in_flight.clear()
@@ -981,6 +1113,11 @@ def with_similarity(question: str, kept: Kept, papers: list[dict]) -> list[dict]
 # --- The search --------------------------------------------------------------------------------
 
 
+def searches_abstracts(section: str | None) -> bool:
+    """Whether a section filter leaves anything for a live search to find: none, or the abstract."""
+    return not section or not section.strip() or section.strip().lower() == "abstract"
+
+
 def live_search(
     question: str,
     k: int = 5,
@@ -996,7 +1133,7 @@ def live_search(
     as well. Fewer than k, or none, when the sources had nothing close. Raises LiveSearchError
     when no source could be searched.
     """
-    if section and section.strip().lower() != "abstract":
+    if not searches_abstracts(section):
         return []  # only abstracts are fetched, so no other section can match
     terms = search_terms(question)
     if not terms:
@@ -1007,6 +1144,20 @@ def live_search(
     return with_similarity(question, kept, top)
 
 
+def nothing_found(question: str, source: str | None = None, section: str | None = None) -> str:
+    """The sentence that goes with an empty live result: why it is empty.
+
+    "The sources had no paper close enough" is only true when a pool of papers was ranked and
+    none passed. A question of punctuation, a section other than the abstract and a source
+    filter each empty the list for a reason of their own.
+    """
+    if not searches_abstracts(section):
+        return ABSTRACTS_ONLY
+    if not search_terms(question):
+        return NO_WORDS
+    return NOT_FROM_THAT_SOURCE if (source or "").strip() else NO_CLOSE_MATCHES
+
+
 if __name__ == "__main__":
     asked = " ".join(sys.argv[1:]) or "do statins prevent a first heart attack?"
     try:
@@ -1014,7 +1165,7 @@ if __name__ == "__main__":
     except LiveSearchError as error:
         raise SystemExit(str(error)) from error
     if not found:
-        print(NO_CLOSE_MATCHES)
+        print(nothing_found(asked))
     for i, paper in enumerate(found, 1):
         where = ", ".join(part for part in (paper["venue"], paper["type"], paper["source"]) if part)
         print(f"{i}. {paper['title']} ({paper['year']}, {paper['citation_count']} citations) [{where}]\n   {paper['url']}")

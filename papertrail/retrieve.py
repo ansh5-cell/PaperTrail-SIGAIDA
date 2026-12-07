@@ -11,9 +11,9 @@ command line call it directly, so their results don't depend on the network.
 
 from papertrail import search as index
 from papertrail.config import ALL_RESEARCH_TOPIC
-from papertrail.live import NO_CLOSE_MATCHES, LiveSearchError, live_search
+from papertrail.live import NO_CLOSE_MATCHES, LiveSearchError, live_search, nothing_found
 
-__all__ = ["LIVE_TOPIC", "NO_CLOSE_MATCHES", "LiveSearchError", "is_live", "search"]
+__all__ = ["LIVE_TOPIC", "NO_CLOSE_MATCHES", "LiveSearchError", "is_live", "nothing_found", "search"]
 
 # How /topics describes the live scope. It has no collection and nothing to count.
 LIVE_TOPIC = {"topic": ALL_RESEARCH_TOPIC, "collection": None, "count": None, "live": True}
