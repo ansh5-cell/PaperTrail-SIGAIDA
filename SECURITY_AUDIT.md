@@ -8,6 +8,9 @@ attacker is anyone on the internet: they can call every endpoint and load the pa
 `ANTHROPIC_API_KEY`. Untrusted input arrives as HTTP query parameters and as paper data (titles, abstracts,
 URLs, PDFs) from arXiv, Semantic Scholar and OpenAlex.
 
+**Since then** the app has gained a live search that calls OpenAlex and Semantic Scholar while serving. Its
+audit is the last section, "All research: the live search".
+
 **Line numbers** refer to the code as audited (`main` at `38a8ddc`); the fixes have moved some of them.
 
 **Method.** Everything was done offline with no keys, using fakes for Claude and the upstream APIs. Each
@@ -700,3 +703,72 @@ of these hold, each checked on the running deployment and not assumed:
 4. The page loads with no CSP violation in the browser console.
 5. `OWNER_PASSCODE` is long and random and `OPENAI_API_KEY` has a budget.
 
+
+## All research: the live search
+
+Added 2026-12-06 on branch `feat/all-research` (commits `e7e8fb8`, `cba8bbe`). Until now the public
+endpoints only read data that the owner had collected. `/search` and `/ask` now also look papers up on
+OpenAlex and Semantic Scholar when a question is asked, and that is the default scope. The design is in
+`docs/superpowers/specs/2026-12-06-all-research-live-search-design.md`; the code is `papertrail/live.py`.
+
+**Method.** As before: offline, with fakes for the two APIs (`tests/test_live.py`), through the real
+endpoints. Each row marked *tested* has a test that fails when the protection is removed; seven of them
+were checked that way by removing the line. Twelve real questions were also searched against the live
+APIs from the laptop (33 requests to OpenAlex in all). Nothing was deployed, so nothing here has been checked on Vercel.
+
+### What is new
+
+| New thing | Why it matters |
+|---|---|
+| The server makes outbound HTTP requests on a visitor's behalf | A request whose address a visitor could steer would be server-side request forgery. |
+| A visitor's text is sent to two search APIs that have query languages | Query syntax could widen, narrow or redirect the search. |
+| Titles, abstracts, authors and links arrive at request time from third parties | Before, every paper had passed through the owner's own collection run. Now nobody has looked at the text before it reaches the page and the prompt. |
+| `OPENALEX_API_KEY` and `SEMANTIC_SCHOLAR_API_KEY` are used while serving | Before, only the collectors used them, on the laptop. |
+| Each new question costs an upstream request as well as CPU | A second budget that a stranger can run down. |
+| An in-memory cache shared by all visitors | Shared state between requests. |
+| Visitors' questions are sent to OpenAlex and Semantic Scholar | Before, a search never left the server. |
+
+### Findings
+
+| ID | Severity | Finding | Status |
+|---|---|---|---|
+| L1 | Info | **Request forgery.** The two addresses are constants (`https://api.openalex.org/works`, `https://api.semanticscholar.org/graph/v1/paper/search`). The question is only ever the value of one URL parameter, encoded by `requests`; it never reaches the host, the path or OpenAlex's `filter`. Redirects are not followed, so a redirect from either service can't send the server elsewhere. | Pass, *tested* (`test_requests_go_only_to_the_two_fixed_addresses_with_limits_on_each`) |
+| L2 | Low | **Query syntax.** The question passes through `phrase()` (the collectors' F14 fix), then hyphens become spaces and everything is lower-cased, which removes quotes, `|`, `*`, `~`, `:`, parentheses and a leading `-`, and turns `AND`, `OR`, `NOT` into words. OpenAlex's `filter` is built from fixed text and integers the API has already bounded. A question with no letters or digits makes no request. | Fixed in the design, *tested* (seven inputs) |
+| L3 | Medium | **Untrusted text reaches the prompt and the page (F5 and F6, wider).** Live papers go through the same `paper_text()` and `<paper>` blocks, and the same `web_url()` and `escapeHtml()`, as indexed ones; nothing was loosened. Each field is also type-checked and cut: title 300 characters, abstract 2,500, ten authors of 100 characters. What changes is who can plant text: anyone who can get a record into OpenAlex or Semantic Scholar (a preprint server is enough), with no collection run by the owner in between. | Reduced, *tested*; residual risk below |
+| L4 | Low | **Slow or oversized replies.** Connect timeout 3 s, read timeout 6 s (3 s for Semantic Scholar), a clock checked between chunks so a dripping reply ends at 8 s, no retries, and at most 4 MB read per reply (a real reply for 30 works was 326 KB). The search waits at most about 9 s for its sources. | Fixed in the design, *tested* |
+| L5 | Low | **Keys in errors.** OpenAlex takes its key as a URL parameter, and `requests` quotes the URL in its exceptions. Every failure is logged through `without_secrets()`, and `logsafe` redacts the record again. The visitor gets one of two fixed sentences; no upstream text, status or address is returned. A bug while parsing a reply is treated the same way and is not a 500. | Fixed in the design, *tested* with a key in the URL and in a header |
+| L6 | Medium | **Cost with no rate limit.** `/search` has no per-IP limit on the deploy (D2). A script sending made-up questions spends about as much CPU per call as before, and now also one OpenAlex request each: 1,000 exhaust a free key's day, after which live searches fail for every visitor until the next day. The cache doesn't help against questions that differ. | **Open.** Owner's decision, as for D2 |
+| L7 | Low | **Semantic Scholar's rate limit.** One request per 1.1 s per process; a search that arrives sooner skips it. After a 429 or a timeout it is left alone for 60 s. On Vercel each instance counts separately, so two instances can exceed one a second between them; the result is a 429 and a search that uses OpenAlex alone. | Accepted |
+| L8 | Info | **The cache.** Keyed on the lower-cased question and the year and citation filters, 64 entries, ten minutes. It holds public paper data and nothing about who asked. A caller gets copies, so one request can't alter what the next one receives. A result made without OpenAlex, and any failure, is not cached. Someone who can ask a question can tell from the response time whether it was asked on that instance in the last ten minutes. | Pass, *tested*; the timing signal is accepted |
+| L9 | Low | **Questions leave the server.** The question's words go to OpenAlex and Semantic Scholar, and a failed call's log line includes the request URL, so the question too (the access log already had it: `/search` is a `GET`). The services see the server's address, not the visitor's. The page says papers are looked up on those two services. | Accepted; say so in any privacy note |
+| L10 | Info | **Request bounds.** `q` (500 characters), `k` (20, or 10 on `/ask`), the year, citation, source and section limits and the topic check are unchanged and apply before any request is made. `source=arxiv` with all research is a 422. | Pass, *tested* |
+
+### Residual risk
+
+- **Prompt injection through a planted paper is easier to attempt than it was.** F5's protections hold
+  the line they held before: text can't leave its `<paper>` block or fake a citation number, and the model
+  is told that paper text is not an instruction. A model can still be swayed by what an abstract says.
+  With a curated collection the attacker had to get a paper into the owner's collection run; now they
+  need one indexed by OpenAlex that ranks for the victim's question. The answer is made with the
+  visitor's own key and shown only to them, so the damage is a misleading answer with a real-looking
+  citation. Links are still `http(s)` only.
+- **Quality of sources.** OpenAlex indexes theses, book reviews, retracted papers and predatory journals
+  alongside the rest, and nothing here tells them apart. The ranking leans on OpenAlex's own order to
+  keep well-cited work up, which helps and is not a filter.
+- **L6.** Until `/search` is rate limited, the OpenAlex budget and the CPU allowance (which, exhausted,
+  pauses every project on the account) can both be run down by anyone. The live search doesn't change the
+  CPU cost of a call much; it adds the second budget and makes `/search` the main thing the site does.
+- **No key, no service.** Without `OPENALEX_API_KEY` the deploy shares about 100 searches a day with
+  other tenants of the same addresses, so live search would fail unpredictably.
+
+### Go / no-go
+
+**Go for local use and for a preview deploy.** **No-go for production** until, on the running deployment:
+
+1. `OPENALEX_API_KEY` is set, and a live search returns OpenAlex results.
+2. A live search's CPU time has been read from the Usage page and matches the estimate in `DEPLOY.md`
+   (2.5 to 4 seconds) closely enough that the monthly allowance still makes sense.
+3. The owner has decided what to do about L6: accept it as D2 was accepted, move the one firewall rule to
+   cover `/search`, or turn on Bot Protection.
+4. After the first day, the logs have been read for `Live search:` lines and none contains a key. (A
+   source failure can't be provoked from outside, so this is the only check of L5 on the deployment.)

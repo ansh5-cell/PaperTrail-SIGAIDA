@@ -2,17 +2,58 @@
 
 APIs that let an LLM look up real research papers instead of relying only on what it already knows.
 
-Paper Trail collects papers (titles, abstracts, authors, and more) from free research APIs, combines them into
-one table, and makes them searchable by **meaning** rather than exact keywords. When someone asks a question,
-the most related papers are handed to Claude or OpenAI, which answers using those papers and cites them. This
-is retrieval-augmented generation (RAG).
+Paper Trail finds research papers for a question in any field and ranks them by how well they answer it,
+not by shared keywords. The best few are handed to Claude or OpenAI, which answers using those papers and
+cites them. This is retrieval-augmented generation (RAG).
 
-The starting topic is **LLMs and RAG**. You can change it in `papertrail/config.py`.
+There are two places it can look:
+
+- **All research** (the default). The question is sent to OpenAlex and Semantic Scholar when it is asked,
+  and the papers that come back are ranked here. Medicine, physics, history, economics: whatever those two
+  index. Abstracts only.
+- **A curated collection.** Papers collected ahead of time on one topic and indexed locally, optionally
+  with their full text. The repository ships with a few on AI (LLMs & RAG, AI Agents & Reasoning and
+  others), and you can build your own.
 
 **Live demo:** https://papertrail-ivory-beta.vercel.app. Anyone can search. Ask needs your own Claude or
-OpenAI key, which stays in your browser tab, or the owner's passcode.
+OpenAI key, which stays in your browser tab, or the owner's passcode. (The demo was deployed before the
+live search was built and searches the curated collections only until it is deployed again.)
 
 ## How it works
+
+### All research: looked up live
+
+```
+question ─► plain words ─┬─► OpenAlex (30 papers) ──────────────┐
+                         └─► Semantic Scholar (15, if in time) ─┴─► merge duplicates ─► rerank ─► top 5 papers
+                                                                                                    │
+                                                              /search and /ask, as below ◄──────────┘
+```
+
+1. **Ask the sources.** The question is reduced to plain lower-case words (their search syntax is stripped)
+   and sent to OpenAlex and Semantic Scholar at the same time. Both search by keyword, so what comes back
+   is a pool of candidates, not an answer. OpenAlex has to reply. Semantic Scholar is a bonus: it gets
+   three seconds and one request every 1.1 seconds, and if it is slow, busy or refuses, the search goes on
+   without it.
+2. **Merge.** A paper found by both becomes one result, matched by DOI and then by title, and says so in
+   its source label. Papers with no real abstract are dropped. Year and citation filters are sent to the
+   sources and checked again on what they return.
+3. **Rank.** The cross-encoder that reranks the collections reads the question next to each title and
+   abstract. Its order is blended with the order the source gave (the source counts half as much), which
+   keeps a well-cited review ahead of an uncited thesis that happens to repeat the question in its title.
+4. **Remember for ten minutes.** The ranked pool of a search is kept in memory, so searching and then
+   asking the same thing, or changing how many papers to show, fetches and ranks nothing again.
+
+A live search takes about a second on a laptop: 0.6 to 1.2 seconds waiting for OpenAlex and about half a
+second of ranking. On the Vercel deploy the ranking is expected to take 2.5 to 4 seconds (see
+[`DEPLOY.md`](DEPLOY.md)). A repeat within ten minutes takes a millisecond or two. If no source can be
+reached, `/search` and `/ask` answer 502 with a sentence that says so.
+
+Nothing fetched is saved, and there is no test set for it: quality was judged by hand on ten questions
+from ten fields (`docs/superpowers/specs/2026-12-06-all-research-live-search-design.md` has the table).
+The numbers under "Measure search quality" below are for the curated LLMs & RAG collection only.
+
+### A curated collection: collected ahead of time
 
 ```
 arXiv ────────────┐
@@ -50,6 +91,12 @@ question ─► embed question ─► top 30 by cosine similarity ─► rerank 
 | [Semantic Scholar API](https://api.semanticscholar.org/api-docs/graph) | title, abstract, year, authors, venue, citationCount | The free tier is often rate-limited, so a key is recommended. A key allows one request a second, and the collector keeps every request 1.1 s apart. Semantic Scholar still answers 429 now and then when it is busy; the collector retries with growing waits. |
 | [OpenAlex](https://docs.openalex.org/) | title, publication_year, authorships, cited_by_count, doi | Abstracts are rebuilt from OpenAlex's word-position index. |
 
+The live search uses OpenAlex and Semantic Scholar, not arXiv: arXiv's API asks for three seconds between
+requests, which a server shared by several visitors can't keep to. Both work without a key, with limits.
+On 2026-12-06 OpenAlex gave callers without a key about 100 searches a day, shared by everyone on the same
+IP address, and 1,000 a day to a free key. Semantic Scholar answered 429 to every request made without a
+key that day, so without `SEMANTIC_SCHOLAR_API_KEY` expect results from OpenAlex alone.
+
 ## Setup
 
 Use Python 3.12 or newer. The pinned versions in `requirements.txt` were installed and tested on
@@ -71,7 +118,8 @@ Then open `.env` and add your keys. `.env.example` lists every variable with a c
   one at [console.anthropic.com](https://console.anthropic.com).
 - `OPENAI_API_KEY`: for answers from OpenAI. Get one at
   [platform.openai.com/api-keys](https://platform.openai.com/api-keys).
-- `SEMANTIC_SCHOLAR_API_KEY` and `OPENALEX_API_KEY`: optional, for higher rate limits.
+- `SEMANTIC_SCHOLAR_API_KEY` and `OPENALEX_API_KEY`: optional, for higher rate limits, both when collecting
+  and for the live search. See "Data sources" for what you get without them.
 
 On your own machine you can skip the Claude key: install the CLI (`brew install anthropics/tap/ant`) and
 run `ant auth login`, and `/ask` uses that sign-in when `ANTHROPIC_API_KEY` is empty. A key, if set, wins.
@@ -82,6 +130,9 @@ pipeline command below, because the shared keyless tier is often rate-limited.
 `.env` is in `.gitignore`, so your keys never get committed.
 
 ## Usage
+
+Searching all research needs no setup: start the API (below) and ask. The steps here build and measure a
+curated collection.
 
 **Build the database** (collect, merge, and index in one go):
 
@@ -139,9 +190,11 @@ line and `eval/RESULTS.md` say how many questions were scored.
 **Try it from the command line:**
 
 ```bash
-python -m papertrail.search "how do you reduce hallucination in RAG?"
-python -m papertrail.answer "how do you reduce hallucination in RAG?"
-python -m papertrail.answer --provider openai "how do you reduce hallucination in RAG?"
+python -m papertrail.live "do statins prevent a first heart attack?"             # all research, live
+python -m papertrail.search "how do you reduce hallucination in RAG?"            # the LLMs & RAG collection
+python -m papertrail.answer "do statins prevent a first heart attack?"           # an answer from live papers
+python -m papertrail.answer --topic "LLMs & RAG" "how do you reduce hallucination in RAG?"
+python -m papertrail.answer --provider openai "does raising the minimum wage reduce employment?"
 ```
 
 `answer` uses the keys in your `.env` (Claude unless you pass `--provider openai`).
@@ -224,6 +277,10 @@ through both. One difference is real: Chroma's nearest-neighbour search is appro
 finds. The deploy's search is exact, so on those searches it can return a closer paper than the laptop
 does. The test tells the two cases apart and fails on anything else.
 
+The live search runs on the same two models either way: it fetches its candidates from OpenAlex and
+Semantic Scholar instead of an index, and ten test questions gave the same top five on torch and on
+onnxruntime.
+
 Only abstracts are exported, so a collection built with `--full-text` is searched by abstract on the
 deploy. Reranking runs one text at a time on one thread there, which keeps the function near 500 MB of
 its 2 GB.
@@ -241,9 +298,9 @@ PAPERTRAIL_BACKEND=onnx python -m papertrail.evaluate
 
 | Endpoint | What it returns |
 |---|---|
-| `GET /search?q=...&k=5` | The `k` most related papers (1–20). `q` can be up to 500 characters. Each has title, abstract, authors, year, source, citation count, URL, similarity score, and the section and text that matched. |
+| `GET /search?q=...&k=5` | The `k` most related papers (1–20). `q` can be up to 500 characters. Each has title, abstract, authors, year, source, citation count, URL, similarity score, and the section and text that matched. With no `topic` the papers are looked up live; the shape is the same. A live search answers 502 with a sentence in `detail` when neither OpenAlex nor Semantic Scholar could be reached or both are over their limits. |
 | `POST /ask` | A cited answer. The JSON body holds `q`, `k` (1–10, default 5) and the filters below. Credentials are request headers (next table). Returns `answer` with inline `[n]` citations, the `papers` it was given, `cited` (the numbers of the papers the answer actually cites), `model`, and `provider`. When no papers match, it says so without calling a model (`model` and `provider` are `null`). |
-| `GET /topics` | The topic collections and how many chunks each one holds (0 means not built yet). |
+| `GET /topics` | What can be searched. First `All research`, marked `"live": true` with no count; then the collections and how many chunks each one holds (0 means not built yet). |
 | `GET /health` | 200 with the number of indexed chunks, or 503 if the index is empty. In production the 200 is only `{"status": "ok"}`. It doesn't load a model or call a provider. |
 
 `/ask` is a `POST` so that the question, the key and the passcode never appear in a URL, the browser
@@ -262,24 +319,27 @@ history or an access log. Its headers:
 | 403 | Wrong passcode (or the passcode is off). |
 | 413 | The body is larger than 16 KB. |
 | 422 | A problem with the question or a filter, including a blank question or an unknown field. The response names the field; it never repeats what was sent. |
-| 502 | The provider couldn't answer: it rejected the key, hit a rate limit, was unreachable, or declined. The message is one of a few fixed sentences; the provider's own error text goes to the server log only, with keys removed. |
+| 502 | The provider couldn't answer: it rejected the key, hit a rate limit, was unreachable, or declined. Or, for all research, no paper source could be reached, and no model was called. The message is one of a few fixed sentences; the provider's or source's own error text goes to the server log only, with keys removed. |
 | 503 | The passcode was right but the server has no key for `OWNER_PROVIDER`. |
 
 `/search` and `/ask` both accept these optional filters:
 
 | Parameter | Effect |
 |---|---|
-| `topic` | Which collection to search: a name from `GET /topics`. Defaults to LLMs & RAG. A preset that hasn't been built returns no papers; any other name is a 422. |
-| `min_year`, `max_year` | Publication year range (1900–2100). |
+| `topic` | Where to search: a name from `GET /topics`. Left out, or `All research`, it is the live search. Any other listed name is a collection (`LLMs & RAG` is the one the eval measures). A preset that hasn't been built returns no papers; a name that isn't listed is a 422. |
+| `min_year`, `max_year` | Publication year range (1900–2100). A paper with no year never passes. |
 | `min_citations` | Minimum citation count. arXiv provides no counts, so any value above 0 hides papers that were only found on arXiv. |
-| `source` | `arxiv`, `semantic_scholar`, or `openalex`. A paper found by several sources matches each of them. |
-| `section` | The section that matched: `abstract`, `introduction`, `methodology`, `experiments`, `results`, `limitations`, `conclusion`, and others. Everything except `abstract` needs an index built with `--full-text`. |
+| `source` | `arxiv`, `semantic_scholar`, or `openalex`. A paper found by several sources matches each of them. All research has no arXiv source, so `arxiv` there is a 422 that says so. |
+| `section` | The section that matched: `abstract`, `introduction`, `methodology`, `experiments`, `results`, `limitations`, `conclusion`, and others. Everything except `abstract` needs a collection built with `--full-text`; a live search only has abstracts. |
 
 Example:
 
 ```bash
-curl "http://127.0.0.1:8000/search?q=graph%20retrieval&k=3"
-curl "http://127.0.0.1:8000/search?q=graph%20retrieval&source=openalex&min_year=2023&min_citations=10"
+# All research, looked up live
+curl "http://127.0.0.1:8000/search?q=does%20class%20size%20affect%20student%20achievement&k=3"
+curl "http://127.0.0.1:8000/search?q=sleep%20deprivation%20and%20memory&min_year=2015&min_citations=100"
+# A curated collection
+curl "http://127.0.0.1:8000/search?q=graph%20retrieval&topic=LLMs%20%26%20RAG&source=openalex&min_year=2023"
 
 # Ask with your own key (read from a variable, so it doesn't end up in your shell history)
 curl -X POST http://127.0.0.1:8000/ask \
@@ -302,7 +362,9 @@ papertrail/
   embeddings.py    all-MiniLM-L6-v2 wrapper
   pdf_parser.py    download arXiv PDFs and split them into section chunks (--full-text)
   index.py         build the Chroma vector database
-  search.py        cosine-similarity search, then reranking
+  search.py        search a curated collection: cosine similarity, then reranking
+  live.py          search all research: OpenAlex and Semantic Scholar, merged, reranked, cached
+  retrieve.py      sends a search to live.py or search.py, by topic
   rerank.py        cross-encoder reranker
   answer.py        RAG answers: the prompt, citations, and the shape of the result
   providers/       one module per answer provider: anthropic.py (Claude), openai.py, base.py (shared)
@@ -329,7 +391,8 @@ pytest
 ```
 
 The tests use fakes for the external APIs, Claude and OpenAI, so they run offline without any keys, and they
-ignore whatever is in your `.env`. The tests that run the page's script need Node; without it they are
+ignore whatever is in your `.env`. A test that reaches the real `requests.get` fails (`tests/conftest.py`),
+so the live search is only ever tested against canned replies (`tests/test_live.py`). The tests that run the page's script need Node; without it they are
 skipped.
 
 `tests/test_serving_parity.py` compares the deploy's search with the local one using the real models. It
@@ -359,7 +422,8 @@ five names as the existing two and list it in `papertrail/providers/__init__.py`
    uvicorn papertrail.api:app
    ```
 
-3. Search for a topic covered by the abstracts, then ask a specific question the returned papers can
+3. In the page, pick the collection you built (the picker starts on "All research", which needs no
+   collection). Search for a topic covered by the abstracts, then ask a specific question the returned papers can
    answer. Check that each citation opens the corresponding source card and that its abstract supports the
    claim. Ask a second question whose answer is absent from the retrieved abstracts, such as the name of
    a paper's internal code-review tool. Check that the answer says the sources lack that detail.
@@ -383,3 +447,6 @@ replies. The live steps check provider access and the quality of actual answers.
 - [x] Test `/ask` against the live OpenAI API (2026-12-06, including two hostile abstracts)
 - [ ] Test `/ask` against the live Claude API (the account had no credit on 2026-12-06)
 - [x] Improve search quality with a reranker (Hit@5 65% → 95%)
+- [x] Search all research live, on any subject (OpenAlex and Semantic Scholar)
+- [ ] Deploy the live search (it needs `OPENALEX_API_KEY` set on Vercel first; see [`DEPLOY.md`](DEPLOY.md))
+- [ ] A labelled test set for the live search (it has only been judged by hand)

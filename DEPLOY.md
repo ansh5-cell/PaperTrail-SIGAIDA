@@ -10,12 +10,14 @@ check them again before relying on a number.
 | | On your machine | On Vercel |
 |---|---|---|
 | App | `uvicorn papertrail.api:app` | The same FastAPI app as one Vercel Function (`pyproject.toml`: `[tool.vercel] entrypoint`) |
-| Search | torch, sentence-transformers, Chroma in `data/chroma` | onnxruntime, numpy, and the exported index in `serving/index/` |
+| Search of a collection | torch, sentence-transformers, Chroma in `data/chroma` | onnxruntime, numpy, and the exported index in `serving/index/` |
+| Search of all research | Calls OpenAlex and Semantic Scholar, reranks with torch | The same calls, reranked with onnxruntime. Nothing new is installed or bundled. |
 | Installed from | `requirements.txt` | `pyproject.toml` (eight pinned packages, no torch, no Chroma, no PDF parser) |
 | Models | Downloaded by sentence-transformers on first use | Two ONNX files fetched during the build, pinned to a commit and checked by SHA-256 (`papertrail/serving/fetch_models.py`) |
 | Collecting papers, building an index | Yes | No. The deploy only reads. |
 
-The deploy serves four collections, abstracts only: LLMs & RAG (190 papers), Graph Neural Networks (59),
+The default scope, "All research", is looked up live and needs no data on the deploy (see "Live search on
+the deploy"). Beside it the deploy serves four collections, abstracts only: LLMs & RAG (190 papers), Graph Neural Networks (59),
 Retrieval Dense Passage (29) and AI Agents & Reasoning (17). On the laptop the AI Agents index holds full
 text (512 chunks); the deploy searches the abstracts of the same 17 papers, so a question answered deep in
 a paper can rank differently there. The other topic buttons show as empty until their indexes are built.
@@ -63,10 +65,11 @@ Secrets live in Vercel only. Nothing here goes in the repository, `vercel.json` 
 | `OWNER_PROVIDER` | `openai` | Which provider the passcode unlocks. |
 | `PAPERTRAIL_ENV` | `production` | Turns the local-development fallback off. The app treats a missing value as production too, and anything running on Vercel, so this is a second lock, not the only one. |
 | `OPENAI_MODEL` | Unset | Only to override the default model in `papertrail/config.py`. |
+| `OPENALEX_API_KEY` | A free key from openalex.org/settings/api | **Set this before deploying the live search.** Without it OpenAlex counts requests per IP address, about 100 searches a day, and a Vercel function shares its addresses with other people's functions. A key has its own 1,000 a day. |
+| `SEMANTIC_SCHOLAR_API_KEY` | Optional | Without it Semantic Scholar mostly answers 429 and the live search uses OpenAlex alone, which works. With it, one request a second is allowed, and each function instance keeps to that on its own. |
 
 Not set, on purpose: `ANTHROPIC_API_KEY` (visitors can still use Claude with their own key),
-`SEMANTIC_SCHOLAR_API_KEY`, `OPENALEX_API_KEY` (the deploy collects nothing), `ANTHROPIC_LOG` and
-`OPENAI_LOG` (debug logging would put visitors' questions in the logs). Vercel sets `VERCEL=1` itself;
+`ANTHROPIC_LOG` and `OPENAI_LOG` (debug logging would put visitors' questions in the logs). Vercel sets `VERCEL=1` itself;
 that is what switches the app to the onnxruntime search.
 
 Add each one as a secret, so it can't be read back from the dashboard or the CLI. The command asks for the
@@ -77,6 +80,7 @@ vercel env add OPENAI_API_KEY --environment production --sensitive
 vercel env add OWNER_PASSCODE --environment production --sensitive
 vercel env add OWNER_PROVIDER --environment production --value openai
 vercel env add PAPERTRAIL_ENV --environment production,preview --value production
+vercel env add OPENALEX_API_KEY --environment production --sensitive
 ```
 
 Previews: with only `PAPERTRAIL_ENV` set for preview, a preview deployment searches and accepts visitors'
@@ -111,7 +115,8 @@ What it does and doesn't do:
   keys against the providers. Check it after every change: six quick `POST /ask` calls, the sixth a 429.
 - Counters are kept per Vercel region, so a caller spread across regions gets 5 a minute in each.
 - **`/search` has no per-IP limit.** Vercel's automatic DDoS mitigation is on and catches floods. A steady
-  stream of ordinary-looking requests passes it. See "Limits and costs".
+  stream of ordinary-looking requests passes it. With the live search each new question also spends one
+  OpenAlex request from the key's daily budget. See "Limits and costs".
 
 ## How to deploy
 
@@ -179,11 +184,43 @@ rate-limited, and a run takes several minutes of downloading models and papers; 
 search results, so someone should read the eval before merging. Until then the commands above, run by hand,
 are the whole process.
 
+## Live search on the deploy
+
+"All research" is the default scope, so most searches on the deploy will be live ones. What that means
+for the function:
+
+- **Outbound calls.** Each new question makes one HTTPS request to `api.openalex.org` and, when Semantic
+  Scholar is due a turn, one to `api.semanticscholar.org`. Nothing else is contacted, redirects are not
+  followed, and nothing is retried. OpenAlex is given 8 seconds and Semantic Scholar 3; a Vercel function
+  can make outbound requests with no configuration. The time spent waiting for them is not billed as CPU,
+  but it does count as memory time.
+- **CPU per search.** The reranker reads about 30 abstracts (up to 45 when Semantic Scholar adds its 15),
+  cut to 1,200 characters each, then five are embedded for the similarity score. On the laptop with
+  onnxruntime on one thread that is 0.43 to 0.66 seconds of CPU, mean 0.57, against 0.51 for a search of
+  a collection. A collection search takes 2.3 to 3.4 seconds on the deploy, so expect **about 2.5 to 4
+  seconds of CPU for a live search**, plus about a second of waiting for OpenAlex. This is an estimate
+  from the laptop ratio: it has not been measured on Vercel. Measure it on the first preview.
+- **The cache is per instance.** A repeat of a question within ten minutes costs no request and no
+  reranking, but only on the instance that answered it first. It holds 64 searches, about 10 MB at most.
+- **Keys.** `OPENALEX_API_KEY` goes in the URL of the request to OpenAlex (that is how OpenAlex takes
+  it) and `SEMANTIC_SCHOLAR_API_KEY` in a header. Neither is logged or returned: a failed call is
+  logged through `without_secrets()`, and the visitor gets a fixed sentence.
+- **When the sources are down or over budget.** `/search` and `/ask` answer 502 with a sentence that
+  suggests the collections, which keep working because they need no network.
+- **Semantic Scholar's limit is per key, not per instance.** Each instance keeps one request every 1.1
+  seconds. Two instances serving at once can send two in a second; Semantic Scholar answers the second
+  with a 429, that instance leaves it alone for a minute, and the search uses OpenAlex alone.
+- **Visitors' questions leave the server.** A live search sends the question's words to OpenAlex and
+  Semantic Scholar. They see Vercel's address, not the visitor's.
+
+To check it after a deploy: search for something outside AI with the picker on "All research" and look
+for results with an OpenAlex label; then pick "LLMs & RAG" and check that still answers.
+
 ## Function settings
 
 | Setting | Value | Where | Why |
 |---|---|---|---|
-| Maximum duration | 180 s | `vercel.json` | A provider call gives up at 120 s and is tried once (`papertrail/config.py`), search takes a second or two, so 180 s leaves room without letting a stuck request run to Hobby's 300 s ceiling. The page gives up at 170 s and says so. |
+| Maximum duration | 180 s | `vercel.json` | A provider call gives up at 120 s and is tried once (`papertrail/config.py`), a search takes a few seconds (a live one at most about 9 s of waiting for its sources before it ranks), so 180 s leaves room without letting a stuck request run to Hobby's 300 s ceiling. The page gives up at 170 s and says so. |
 | Memory and CPU | 2 GB, 1 vCPU | Fixed on Hobby | The app peaks near 520 MB on the laptop with both models loaded and 61 searches run. Reranking goes one text at a time on one thread to keep it there: batches of 8 reached 2.1 GB. |
 | Python | 3.12 or later | `pyproject.toml` (`requires-python = ">=3.12"`); Vercel's default is 3.12 | 3.12 is the oldest version the tests cover. The build log says which one was used. |
 | Bundle | 361 MB at the first build (2026-12-06), against a 500 MB limit | | 181 MB of that is the two models. See below. |
@@ -206,7 +243,8 @@ Hobby is free and has hard stops instead of bills.
 
 | Limit (Hobby, per month) | Roughly what it means here |
 |---|---|
-| 4 hours of active CPU | A search takes 2.3 to 3.4 seconds on the deploy, nearly all of it CPU, so about 4,000 to 6,000 searches. `/ask` adds a search plus a little CPU while it waits for the provider. |
+| 4 hours of active CPU | A search of a collection takes 2.3 to 3.4 seconds on the deploy, nearly all of it CPU, so about 4,000 to 6,000 searches. A live search is expected to cost about the same or a little more (2.5 to 4 seconds, not yet measured there), so roughly 3,500 to 5,500. A repeat within ten minutes on the same instance costs almost nothing. `/ask` adds a search (free if it was just made) plus a little CPU while it waits for the provider. |
+| OpenAlex: 1,000 searches a day with a free key (not a Vercel limit) | Every new live question is one. Past it OpenAlex answers 429 and live searches return "over their request limit" until the next day; the collections still work. Without a key the budget is about 100 a day shared with whoever else is on the same address. Figures read from OpenAlex's response headers on 2026-12-06. |
 | 360 GB-hours of provisioned memory | 180 hours of an instance being alive at 2 GB. A slow `/ask` holds an instance for up to 3 minutes. |
 | 1 million function invocations | Every request counts, the page and `/topics` included. |
 | 100 GB of data transfer | Not a concern at this size. |
@@ -214,7 +252,8 @@ Hobby is free and has hard stops instead of bills.
 **Going over any of them pauses every deployment on the account, not only this one.** Your two other
 projects go down with it, and stay down until you contact Vercel's support or move to Pro
 ([Fluid compute pricing](https://vercel.com/docs/functions/usage-and-pricing)).
-Nothing in the app or the firewall stops `/search` from being called in a loop, so:
+Nothing in the app or the firewall stops `/search` from being called in a loop, and since the live search
+a loop of made-up questions also runs down the day's OpenAlex budget, so:
 
 - Look at the Usage page in the first days and after sharing the link anywhere public. Set a usage
   notification in the team's settings if the dashboard offers one.
@@ -228,7 +267,8 @@ Other things that behave differently from the laptop:
 
 - **Cold starts.** A new instance installs its packages, imports the app and loads two 90 MB models
   before it answers. The first search on a fresh deployment took 4.9 seconds, against 2.3 to 3.4 once
-  warm (0.5 on the laptop).
+  warm (0.5 on the laptop). A live search adds its wait for OpenAlex on top. The page says it is still
+  working after 8 seconds and gives up after 60.
 - **Logs.** Request logs are in the Vercel dashboard and are kept for a short time on Hobby. The app logs
   no keys and no passcode.
 - **Hobby is for personal, non-commercial use.**
