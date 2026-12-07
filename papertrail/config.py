@@ -101,6 +101,18 @@ def whole_number_setting(name: str) -> int:
     return int(value) if value.isascii() and value.isdecimal() else 0
 
 
+def switched_on(name: str, environ=os.environ) -> bool:
+    """Whether a setting that is a switch is on: 1, true, yes or on, in any case. Unset is off."""
+    return environ.get(name, "").strip().lower() in ("1", "true", "yes", "on")
+
+
+# Whether the live search also asks Semantic Scholar. Off unless switched on. On the deploy
+# Semantic Scholar refused every request the logs show (HTTP 429, eight of eight, with a key), so
+# asking it bought a wait of up to three seconds and results that changed on the rare occasion
+# it answered. With it off a live search depends on OpenAlex alone and gives the same papers
+# each time. The collectors (python -m papertrail.pipeline) use Semantic Scholar regardless.
+LIVE_SEMANTIC_SCHOLAR = switched_on("LIVE_SEMANTIC_SCHOLAR")
+
 # The most OpenAlex requests one running instance makes in a day for the live search. 0 leaves it
 # to papertrail/live.py, which picks a number a little under what OpenAlex allows.
 OPENALEX_DAILY_CALLS = whole_number_setting("OPENALEX_DAILY_CALLS")

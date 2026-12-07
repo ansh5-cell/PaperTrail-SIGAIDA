@@ -158,12 +158,17 @@ def in_order(question, texts) -> list[float]:
 
 @pytest.fixture(autouse=True)
 def simple_models(monkeypatch):
-    """The reranker keeps the order it is given and every vector is the same, unless a test says otherwise."""
+    """The reranker keeps the order it is given and every vector is the same, unless a test says otherwise.
+
+    No title is closer in meaning to the question than another, and Semantic Scholar is switched
+    on: most of these tests are about a search that asks both sources.
+    """
     monkeypatch.setattr(live, "rerank_scores", in_order)
     monkeypatch.setattr(live, "embed", lambda texts: [[1.0, 0.0] for _ in texts])
     monkeypatch.setattr(live, "title_similarities", lambda question, titles: [live.MEANING_NEUTRAL] * len(titles))
     monkeypatch.setattr(config, "OPENALEX_API_KEY", "")
     monkeypatch.setattr(config, "SEMANTIC_SCHOLAR_API_KEY", "")
+    monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", True)
     monkeypatch.setattr(config, "OPENALEX_DAILY_CALLS", 1_000_000)  # the tests of the allowance set their own
 
 
@@ -281,8 +286,14 @@ def test_the_index_search_itself_never_goes_live(monkeypatch):
 def test_topics_lists_all_research_first_and_marks_it_live(monkeypatch):
     monkeypatch.setattr(api, "list_topics", lambda: [{"topic": "LLMs & RAG", "collection": "papers", "count": 190}])
     listed = client.get("/topics").json()["topics"]
-    assert listed[0] == {"topic": "All research", "collection": None, "count": None, "live": True}
+    assert listed[0] == {"topic": "All research", "collection": None, "count": None, "live": True, "sources": ["openalex", "semantic_scholar"]}
     assert listed[1:] == [{"topic": "LLMs & RAG", "collection": "papers", "count": 190}]
+
+
+def test_topics_says_all_research_asks_openalex_alone_while_semantic_scholar_is_switched_off(monkeypatch):
+    """The page offers a source filter from this list, so one that could only find nothing isn't offered."""
+    monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", False)
+    assert client.get("/topics").json()["topics"][0]["sources"] == ["openalex"]
 
 
 @pytest.mark.parametrize("name", ["All research", " all RESEARCH "])
@@ -1410,12 +1421,13 @@ def test_when_semantic_scholar_fails_the_search_carries_on_with_openalex(monkeyp
     assert response.status_code == 200
     assert titles(response.json()["papers"]) == ["From OpenAlex"]
     assert len(sources.asked(SEMANTIC_SCHOLAR_HOST)) == 1  # tried once, not retried
-    assert len(live.recent) == 1  # OpenAlex answered, so this is worth remembering
+    assert len(live.recent) == 0  # made while a source that was asked was failing: asking again may do better
 
 
 def test_when_the_most_cited_search_fails_the_best_match_search_is_enough(monkeypatch):
     Sources(monkeypatch, openalex=[work("Best match")], most_cited=500)
-    assert titles(live.live_search("q")) == ["Best match"] and len(live.recent) == 1
+    assert titles(live.live_search("q")) == ["Best match"]
+    assert len(live.recent) == 0  # shown, and not remembered: the next search may get both
 
 
 def wait_for(fetch_name: str, monkeypatch) -> threading.Event:
@@ -1488,7 +1500,8 @@ def test_when_openalex_fails_semantic_scholar_alone_still_answers_but_is_not_rem
     assert len(live.recent) == 0
 
     live._semantic_scholar.reset()
-    sources.openalex = {"results": [work("From OpenAlex")]}
+    live._openalex_most_cited.reset()
+    sources.openalex, sources.most_cited = {"results": [work("From OpenAlex")]}, {"results": []}
     assert titles(live.live_search("q")) == ["From OpenAlex", "From Semantic Scholar"]  # asked again, now complete
     assert len(live.recent) == 1
 
@@ -1902,6 +1915,7 @@ def test_k_source_and_section_are_served_from_the_same_cached_pool(monkeypatch):
 
 
 def test_different_year_or_citation_filters_are_different_searches(monkeypatch):
+    monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", False)  # or all but the first would go without it, and not be kept
     sources = Sources(monkeypatch, openalex=[work("Paper", year=2020, cites=100)])
     searches = [{}, {"min_year": 2019}, {"max_year": 2021}, {"min_year": 2019, "max_year": 2021}, {"min_year": 2019, "min_citations": 5}, {"min_citations": 5}]
     for filters in searches:
@@ -1928,6 +1942,7 @@ def test_a_cached_search_is_forgotten_after_ten_minutes(monkeypatch):
 
 
 def test_the_cache_holds_a_bounded_number_of_searches_and_drops_the_one_used_longest_ago(monkeypatch):
+    monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", False)
     sources = Sources(monkeypatch, openalex=[work("Paper")])
     for n in range(live.CACHE_ENTRIES):
         live.live_search(f"question number {n}")
@@ -2426,18 +2441,97 @@ def test_on_a_laptop_nothing_is_loaded_ahead_of_time(monkeypatch):
     live.load_models()
 
 
-@pytest.mark.parametrize("semantic_scholar", [[item("Another")], Refused(429)])
-def test_a_search_openalex_answered_may_be_kept_by_a_shared_cache_for_ten_minutes(monkeypatch, semantic_scholar):
+A_DAY = "public, max-age=0, s-maxage=86400, stale-while-revalidate=86400"
+
+
+def test_a_search_every_source_answered_may_be_kept_by_a_shared_cache_for_a_day(monkeypatch):
     """On the deploy an exact repeat five minutes later reached a new instance, took 13.8 seconds and could come back in another order."""
-    Sources(monkeypatch, openalex=[work("Paper")], semantic_scholar=semantic_scholar)
+    Sources(monkeypatch, openalex=[work("Paper")], semantic_scholar=[item("Another")])
 
     response = client.get("/search", params={"q": "q"})
 
-    assert response.headers["cache-control"] == "public, max-age=0, s-maxage=600"
-    assert "set-cookie" not in response.headers
-    # Nothing close is an answer too, and so is a question with no words in it
-    assert client.get("/search", params={"q": "q", "min_year": 2090}).headers["cache-control"].startswith("public")
-    assert client.get("/search", params={"q": "???"}).headers["cache-control"].startswith("public")
+    assert response.headers["cache-control"] == A_DAY
+    assert "set-cookie" not in response.headers and "vary" not in response.headers  # nothing but the URL decides the reply
+
+
+def test_nothing_close_and_nothing_to_search_for_are_answers_a_shared_cache_may_keep_too(monkeypatch):
+    monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", False)
+    Sources(monkeypatch, openalex=[work("Paper", year=2020)])
+
+    assert client.get("/search", params={"q": "q", "min_year": 2090}).headers["cache-control"] == A_DAY
+    assert client.get("/search", params={"q": "???"}).headers["cache-control"] == A_DAY
+    assert client.get("/search", params={"q": "q", "section": "results"}).headers["cache-control"] == A_DAY
+
+
+def test_with_semantic_scholar_switched_off_it_is_not_asked_and_openalex_alone_makes_a_search_whole(monkeypatch):
+    """The default. On the deploy Semantic Scholar refused eight requests of eight, so asking bought a wait and results that changed."""
+    monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", False)
+    sources = Sources(monkeypatch, openalex=[work("Paper")], semantic_scholar=[item("Never fetched")])
+
+    response = client.get("/search", params={"q": "q"})
+
+    assert titles(response.json()["papers"]) == ["Paper"]
+    assert sources.asked(SEMANTIC_SCHOLAR_HOST) == []
+    assert response.headers["cache-control"] == A_DAY and len(live.recent) == 1
+
+
+def test_the_switch_for_semantic_scholar_is_off_unless_it_is_set_to_a_word_for_on():
+    assert not config.switched_on("LIVE_SEMANTIC_SCHOLAR", {})
+    assert not any(config.switched_on("LIVE_SEMANTIC_SCHOLAR", {"LIVE_SEMANTIC_SCHOLAR": value}) for value in ("", "0", "false", "off", "no", "maybe"))
+    assert all(config.switched_on("LIVE_SEMANTIC_SCHOLAR", {"LIVE_SEMANTIC_SCHOLAR": value}) for value in ("1", "true", " ON ", "Yes"))
+
+
+def test_asking_all_research_for_semantic_scholars_papers_while_it_is_off_is_refused_with_a_sentence(monkeypatch):
+    monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", False)
+    sources = Sources(monkeypatch, openalex=[work("Paper")])
+
+    response = client.get("/search", params={"q": "q", "source": "semantic_scholar"})
+
+    assert response.status_code == 422 and "Semantic Scholar" in response.json()["detail"]
+    assert sources.calls == []
+    assert client.get("/search", params={"q": "q", "source": "openalex"}).status_code == 200
+    assert live.nothing_found("q", source="semantic_scholar") == live.SEMANTIC_SCHOLAR_OFF
+
+
+@pytest.mark.parametrize(
+    "failing",
+    [
+        {"semantic_scholar": Refused(429)},
+        {"semantic_scholar": requests.ConnectionError("no route")},
+        {"most_cited": 500},
+        {"most_cited": Refused(429)},
+        {"most_cited": requests.Timeout("read timed out")},
+    ],
+    ids=["semantic-scholar-refused", "semantic-scholar-unreachable", "most-cited-error", "most-cited-refused", "most-cited-slow"],
+)
+def test_a_reply_built_while_any_source_failed_is_kept_by_no_cache_so_trying_again_asks_again(monkeypatch, failing):
+    """On the deploy "Semantic Scholar didn't respond. Try again" was answered from a cache, and trying again didn't try."""
+    sources = Sources(monkeypatch, **{"openalex": [work("Paper")], "semantic_scholar": [item("Another")], **failing})
+
+    first = client.get("/search", params={"q": "q"})
+
+    assert first.status_code == 200 and "Paper" in titles(first.json()["papers"])
+    assert first.headers["cache-control"] == "no-store"
+    assert len(live.recent) == 0
+
+    live._semantic_scholar.reset()
+    live._openalex_most_cited.reset()
+    sources.semantic_scholar, sources.most_cited = {"data": [item("Another")]}, {"results": []}
+    again = client.get("/search", params={"q": "q"})
+
+    assert len(sources.asked(OPENALEX_HOST)) == 2  # asked again, not answered from memory
+    assert titles(again.json()["papers"]) == ["Paper", "Another"]
+    assert again.headers["cache-control"] == A_DAY and len(live.recent) == 1
+
+
+def test_a_search_made_one_source_short_because_it_was_being_left_alone_is_not_kept_either(monkeypatch):
+    """Semantic Scholar is asked once every 1.1 seconds: a search that arrives sooner goes without it."""
+    Sources(monkeypatch, openalex=[work("Paper")], semantic_scholar=[item("Another")])
+    assert client.get("/search", params={"q": "first"}).headers["cache-control"] == A_DAY
+
+    at_once = client.get("/search", params={"q": "second"})
+
+    assert titles(at_once.json()["papers"]) == ["Paper"] and at_once.headers["cache-control"] == "no-store"
 
 
 @pytest.mark.parametrize("semantic_scholar", [Refused(429), requests.ConnectionError("no route")])
@@ -2448,7 +2542,7 @@ def test_being_told_semantic_scholar_did_not_respond_is_not_kept_by_a_shared_cac
     silent = client.get("/search", params={"q": "q", "source": "semantic_scholar"})
 
     assert silent.json()["note"] == live.SEMANTIC_SCHOLAR_SILENT and silent.headers["cache-control"] == "no-store"
-    assert client.get("/search", params={"q": "q", "source": "openalex"}).headers["cache-control"].startswith("public")
+    assert len(live.recent) == 0
 
 
 def test_a_search_that_failed_or_was_made_without_openalex_is_not_kept_by_a_shared_cache(monkeypatch):
@@ -2459,7 +2553,7 @@ def test_a_search_that_failed_or_was_made_without_openalex_is_not_kept_by_a_shar
     live.forget()
     Sources(monkeypatch, openalex=503, semantic_scholar=503)
     failed = client.get("/search", params={"q": "another"})
-    assert failed.status_code == 502 and "public" not in failed.headers.get("cache-control", "")
+    assert failed.status_code == 502 and failed.headers["cache-control"] == "no-store"
 
 
 def test_a_search_of_a_collection_may_be_kept_by_a_shared_cache_and_an_answer_never(monkeypatch, local):
@@ -2467,5 +2561,5 @@ def test_a_search_of_a_collection_may_be_kept_by_a_shared_cache_and_an_answer_ne
     monkeypatch.setattr(api, "search", lambda q, k, **filters: [])
     monkeypatch.setattr(api, "answer", lambda q, k, **how: {"question": q, "answer": "yes [1]", "papers": []})
 
-    assert client.get("/search", params={"q": "q", "topic": "LLMs & RAG"}).headers["cache-control"] == "public, max-age=0, s-maxage=600"
+    assert client.get("/search", params={"q": "q", "topic": "LLMs & RAG"}).headers["cache-control"] == A_DAY
     assert local.post("/ask", json={"q": "q", "topic": "LLMs & RAG"}).headers["cache-control"] == "no-store"

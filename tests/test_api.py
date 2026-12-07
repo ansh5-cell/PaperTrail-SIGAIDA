@@ -195,6 +195,7 @@ def test_filters_outside_their_known_values_are_rejected(monkeypatch, local, par
 
 def test_known_filter_values_still_pass(monkeypatch):
     seen = {}
+    monkeypatch.setattr(config, "LIVE_SEMANTIC_SCHOLAR", True)
     monkeypatch.setattr(api, "search", lambda q, k, **filters: seen.update(filters) or [])
     params = {"q": "x" * 500, "source": "semantic_scholar", "section": "Related Work", "min_citations": 10_000_000}
     assert client.get("/search", params=params).status_code == 200

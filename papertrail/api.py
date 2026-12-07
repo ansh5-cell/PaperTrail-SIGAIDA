@@ -20,7 +20,7 @@ from papertrail import access, config, logsafe
 from papertrail.answer import AnswerError, answer
 from papertrail.collectors.common import without_secrets
 from papertrail.config import topic_to_collection
-from papertrail.retrieve import LIVE_TOPIC, LiveSearchError, is_live, nothing_found, search, worth_repeating
+from papertrail.retrieve import LiveSearchError, is_live, live_sources, live_topic, nothing_found, search, worth_repeating
 from papertrail.search import index_size, list_topics
 
 log = logging.getLogger(__name__)
@@ -44,9 +44,10 @@ MAX_ASK_BODY_BYTES = 16_384
 TOO_LARGE = "The request is too large. A question is at most 500 characters."
 UNKNOWN_FIELD = "Unknown field. /ask takes q, k, topic, min_year, max_year, min_citations, source and section."
 NO_LIVE_ARXIV = (
-    "All research looks papers up on OpenAlex and Semantic Scholar. "
+    "All research looks papers up on OpenAlex. "
     "arXiv is only a source in the collections: pick one of those, or another source."
 )
+NO_LIVE_SEMANTIC_SCHOLAR = "All research isn't searching Semantic Scholar at the moment. Leave the source out, or choose a topic."
 
 
 
@@ -195,7 +196,7 @@ def health() -> dict:
 @app.get("/topics")
 def get_topics() -> dict:
     """What can be searched: all research, looked up live, then the collections built ahead of time."""
-    return {"topics": [LIVE_TOPIC, *list_topics()]}
+    return {"topics": [live_topic(), *list_topics()]}
 
 
 def _check_topic(topic: str | None) -> None:
@@ -233,17 +234,26 @@ def _filter_kwargs(
     _check_topic(topic)
     if is_live(topic) and source == "arxiv":
         raise HTTPException(status_code=422, detail=NO_LIVE_ARXIV)
+    if is_live(topic) and source and source not in live_sources():
+        raise HTTPException(status_code=422, detail=NO_LIVE_SEMANTIC_SCHOLAR)
     return {k: v for k, v in raw.items() if v is not None and v != ""}
 
 
 # How long a shared cache (Vercel's CDN on the deploy) may answer a repeated search itself. The
-# live search keeps its own results for the same ten minutes, but per function instance, and the
+# live search keeps its own results for ten minutes, but per function instance, and the
 # deploy starts a new instance every minute or two: an exact repeat five minutes later took 13.8
 # seconds there and could come back in a different order. With this the repeat never reaches a
 # function. A search has no key and no visitor in it, so one cached reply fits everyone who asks
 # the same thing; /ask is never cached (NO_STORE below).
-SEARCH_CACHE_SECONDS = 600
-SHARED_CACHE = {"Cache-Control": f"public, max-age=0, s-maxage={SEARCH_CACHE_SECONDS}"}
+#
+# A day, and for a day after that the old reply may be handed over at once while a new one is
+# made behind it. Ten minutes was tried first and the same question still came back different
+# within the hour. What changes in a day is a citation count and, now and then, a new paper.
+# The cache's key is the whole URL, so every parameter that changes the result (q, k, topic and
+# the five filters) is in it, and nothing else decides the reply: no header is read. A new
+# deploy starts with an empty cache.
+SEARCH_CACHE_SECONDS = 86400
+SHARED_CACHE = {"Cache-Control": f"public, max-age=0, s-maxage={SEARCH_CACHE_SECONDS}, stale-while-revalidate={SEARCH_CACHE_SECONDS}"}
 
 
 @app.get("/search")
@@ -263,14 +273,14 @@ def search_papers(
     with a sentence to show, not a traceback: nothing the source said is passed on. It returns
     only papers that are close to the question, so fewer than k, or none (then with a "note").
 
-    A reply that would be the same if asked again may be kept by a shared cache for ten minutes.
-    One made while OpenAlex was not answering may not: asking again is how to get a better one.
+    A reply that would be the same if asked again may be kept by a shared cache for a day.
+    One made while a source was failing may not: asking again is how to get a better one.
     """
     filters = _filter_kwargs(topic, min_year, max_year, min_citations, source, section)
     try:
         papers = search(q, k, **filters)
     except LiveSearchError as error:
-        raise HTTPException(status_code=502, detail=str(error)) from None
+        return JSONResponse(status_code=502, content={"detail": str(error)}, headers=NO_STORE)
     payload: dict = {"query": q, "papers": papers}
     if filters:
         payload["filters"] = filters
@@ -278,7 +288,7 @@ def search_papers(
         # Why the list is empty, in words, so that it isn't mistaken for a failure or for "there
         # is no such research": usually the sources answered and nothing they had was close.
         payload["note"] = nothing_found(q, source, section, min_year, max_year, min_citations)
-    repeatable = worth_repeating(q, topic, source, min_year, max_year, min_citations)
+    repeatable = worth_repeating(q, topic, min_year, max_year, min_citations, section)
     return JSONResponse(payload, headers=SHARED_CACHE if repeatable else NO_STORE)
 
 

@@ -3,14 +3,16 @@
 Try it with:  python -m papertrail.live "do statins prevent a first heart attack?"
 
 The curated collections hold a few hundred AI papers collected ahead of time. This is the other
-scope, "All research": the question's words go to OpenAlex (and to Semantic Scholar when it
-answers in time), which between them cover every field. They search by keyword, so what comes
+scope, "All research": the question's words go to OpenAlex, which covers every field (and to
+Semantic Scholar too when LIVE_SEMANTIC_SCHOLAR is switched on; it is off unless asked for,
+see papertrail/config.py). They search by keyword, so what comes
 back shares words with the question and is a pool of candidates, not a ranking. The same
 cross-encoder that reranks the curated search reads each candidate next to the question, and
-the pool is put in order from that, how often each paper is cited and where the source placed it.
+the pool is put in order from that, how close each title is in meaning to the question, how
+often each paper is cited and where the source placed it.
 
     search_terms       the question's content words, with every trace of query syntax removed
-    fetch_candidates   two searches of OpenAlex and one of Semantic Scholar, side by side
+    fetch_candidates   two searches of OpenAlex, and one of Semantic Scholar if it is on, side by side
     merge_candidates   the same paper from both sources becomes one (DOI, then a careful title match)
     rank               filters, a relevance floor, and the order
     live_search        the above behind a short-lived cache, returning what search() returns
@@ -34,6 +36,7 @@ import threading
 import time
 import unicodedata
 from collections import OrderedDict
+from contextvars import ContextVar
 from concurrent.futures import Future, ThreadPoolExecutor
 from dataclasses import dataclass, field, replace
 
@@ -239,6 +242,7 @@ NOT_FROM_THAT_SOURCE = "No close matches from that source. Try it without the so
 # Semantic Scholar is the source that often doesn't answer (it refuses when busy, with a key too).
 # Then a search for its papers alone has nothing to show, and "no close matches" would be untrue.
 SEMANTIC_SCHOLAR_SILENT = "Semantic Scholar didn't respond. Try again or use All sources."
+SEMANTIC_SCHOLAR_OFF = "Semantic Scholar isn't searched in All research at the moment. Use All sources, or choose a topic."
 
 
 class LiveSearchError(Exception):
@@ -941,14 +945,19 @@ def over_limit(seconds: float | None = None) -> str:
 
 
 def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> tuple[list[Candidate], bool, bool]:
-    """Make the three searches at once. Returns the candidates, OpenAlex's first, whether OpenAlex answered, and whether Semantic Scholar did.
+    """Make the searches at once. Returns the candidates, OpenAlex's first, whether every search answered, and whether Semantic Scholar did.
 
     OpenAlex's best-match search is the one that has to answer. Its most-cited search adds
     candidates when it answers too (it isn't asked for a while after a 429 of its own), and so
-    does Semantic Scholar when it is allowed a turn and replies within its few seconds; otherwise
-    the search goes on without them. If the best-match
-    search fails, whatever the others found is used; if that is nothing, the search has failed.
-    While OpenAlex has said to stay away, or today's allowance is spent, nothing is asked at all.
+    does Semantic Scholar when it is switched on (config.LIVE_SEMANTIC_SCHOLAR), is allowed a
+    turn and replies within its few seconds; otherwise the search goes on without them. If the
+    best-match search fails, whatever the others found is used; if that is nothing, the search
+    has failed. While OpenAlex has said to stay away, or today's allowance is spent, nothing is
+    asked at all.
+
+    "Every search answered" is what makes a result worth keeping: one made while a search that
+    should have contributed was failing, slow or being left alone is the best that could be done
+    just then, and asking again may do better.
     """
     if _openalex.resting_for() > 0:
         raise LiveSearchError(over_limit(_openalex.resting_for()))
@@ -963,7 +972,7 @@ def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: in
         if _openalex_most_cited.resting_for() <= 0:
             cited = workers.submit(fetch_openalex, terms, min_year, max_year, min_citations, True)
         bonus = None
-        if _semantic_scholar.take_turn(SEMANTIC_SCHOLAR_GAP_SECONDS):
+        if config.LIVE_SEMANTIC_SCHOLAR and _semantic_scholar.take_turn(SEMANTIC_SCHOLAR_GAP_SECONDS):
             bonus = workers.submit(fetch_semantic_scholar, terms, min_year, max_year, min_citations)
         # Each wait is measured from the start: time spent waiting for one is time the other had too
         from_openalex, failure = _outcome("OpenAlex", primary, started + OPENALEX_SECONDS + 1.0 - now())
@@ -979,7 +988,9 @@ def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: in
         if getattr(failure, "status", None) != 429:
             raise LiveSearchError(UNAVAILABLE)
         raise LiveSearchError(over_limit() if _openalex_today.spent() else over_limit(_openalex.resting_for() or OPENALEX_CLOSED_SECONDS))
-    return (from_openalex or []) + (most_cited or []) + (from_semantic_scholar or []), from_openalex is not None, from_semantic_scholar is not None
+    semantic_scholar_answered = from_semantic_scholar is not None
+    whole = from_openalex is not None and most_cited is not None and (semantic_scholar_answered or not config.LIVE_SEMANTIC_SCHOLAR)
+    return (from_openalex or []) + (most_cited or []) + (from_semantic_scholar or []), whole, semantic_scholar_answered
 
 
 # --- Merging -----------------------------------------------------------------------------------
@@ -1278,7 +1289,8 @@ class Kept:
 
     ranked: list[dict]
     similarity: dict[str, float] = field(default_factory=dict)
-    semantic_scholar_answered: bool = True  # False: it refused, was slow, or was being left alone
+    semantic_scholar_answered: bool = True  # False: it refused, was slow, was being left alone, or is switched off
+    whole: bool = True  # False: a search that should have contributed didn't, so this isn't kept or repeated
 
 
 class RecentSearches:
@@ -1321,6 +1333,11 @@ class RecentSearches:
 
 
 recent = RecentSearches()
+# The pool the search in this request was answered from, with its key. A pool that isn't whole
+# is not in `recent`, and what is said about the reply (why it is empty, whether a shared cache
+# may keep it) has to be about the pool that made it. Per request: FastAPI runs each in a
+# context of its own.
+_answered_from: ContextVar[tuple[tuple, "Kept"] | None] = ContextVar("live_search_answered_from", default=None)
 # Searches being made right now, so that the same question arriving twice at once is fetched once
 _in_flight: dict[tuple, Future] = {}
 _in_flight_lock = threading.Lock()
@@ -1376,6 +1393,7 @@ def wait_for_models() -> None:
 def forget() -> None:
     """Empty the cache, the pacing and the day's count, for tests."""
     recent.clear()
+    _answered_from.set(None)
     _semantic_scholar.reset()
     _openalex.reset()
     _openalex_most_cited.reset()
@@ -1385,14 +1403,14 @@ def forget() -> None:
         _in_flight.clear()
 
 
-def find_and_rank(question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None) -> tuple[Kept, bool]:
-    """Fetch, merge and rank. Returns the pool and whether it is worth keeping (OpenAlex answered)."""
+def find_and_rank(question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None) -> Kept:
+    """Fetch, merge and rank. The pool says whether it is whole, which is whether it is worth keeping."""
     start_loading_models()
-    candidates, complete, semantic_scholar_answered = fetch_candidates(terms, min_year, max_year, min_citations)
+    candidates, whole, semantic_scholar_answered = fetch_candidates(terms, min_year, max_year, min_citations)
     wait_for_models()
     try:
         ranked = rank(question, merge_candidates(candidates), min_year, max_year, min_citations)
-        return Kept(ranked, semantic_scholar_answered=semantic_scholar_answered), complete
+        return Kept(ranked, semantic_scholar_answered=semantic_scholar_answered, whole=whole)
     except Exception:
         # A bug, or text from a source that nothing above foresaw. The caller gets a sentence and
         # nothing is cached, so one bad reply can't break this question for ten minutes.
@@ -1403,6 +1421,12 @@ def find_and_rank(question: str, terms: list[str], min_year: int | None, max_yea
 def ranked_pool(question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None) -> Kept:
     """The ranked pool for a search: from the cache, from an identical search under way, or made now."""
     key = cache_key(question, min_year, max_year, min_citations)
+    kept = _pool_for(key, question, terms, min_year, max_year, min_citations)
+    _answered_from.set((key, kept))
+    return kept
+
+
+def _pool_for(key: tuple, question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None) -> Kept:
     with _in_flight_lock:
         kept = recent.get(key)
         if kept is not None:
@@ -1416,8 +1440,8 @@ def ranked_pool(question: str, terms: list[str], min_year: int | None, max_year:
         except TimeoutError:
             raise LiveSearchError(UNAVAILABLE) from None
     try:
-        kept, complete = find_and_rank(question, terms, min_year, max_year, min_citations)
-        if complete:  # a result made without OpenAlex isn't worth repeating for ten minutes
+        kept = find_and_rank(question, terms, min_year, max_year, min_citations)
+        if kept.whole:  # one made while a source was failing isn't kept: asking again may do better
             recent.put(key, kept)
         mine.set_result(kept)
         return kept
@@ -1461,7 +1485,7 @@ def live_search(
     source: str | None = None,
     section: str | None = None,
 ) -> list[dict]:
-    """The papers that best answer the question, at most k, found on OpenAlex and Semantic Scholar just now.
+    """The papers that best answer the question, at most k, found on OpenAlex (and Semantic Scholar, if it is on) just now.
 
     Returns what papertrail.search.search() returns, each paper with its venue, type and language
     as well. Fewer than k, or none, when the sources had nothing close. Raises LiveSearchError
@@ -1490,8 +1514,9 @@ def nothing_found(
 
     "The sources had no paper close enough" is only true when a pool of papers was ranked and
     none passed. A question of punctuation, a section other than the abstract and a source
-    filter each empty the list for a reason of their own. So does Semantic Scholar not having
-    answered when its papers alone were asked for: the search just made is looked up to see.
+    filter each empty the list for a reason of their own. So does Semantic Scholar being
+    switched off, or not having answered, when its papers alone were asked for: the pool this
+    request was answered from is looked at to see.
     """
     if not searches_abstracts(section):
         return ABSTRACTS_ONLY
@@ -1500,27 +1525,34 @@ def nothing_found(
     wanted = (source or "").strip().lower()
     if not wanted:
         return NO_CLOSE_MATCHES
-    kept = recent.get(cache_key(question, min_year, max_year, min_citations))
+    if wanted == "semantic_scholar" and not config.LIVE_SEMANTIC_SCHOLAR:
+        return SEMANTIC_SCHOLAR_OFF
+    kept = answered_from(question, min_year, max_year, min_citations)
     if wanted == "semantic_scholar" and kept is not None and not kept.semantic_scholar_answered:
         return SEMANTIC_SCHOLAR_SILENT
     return NOT_FROM_THAT_SOURCE
 
 
-def settled(question: str, source: str | None = None, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> bool:
-    """Whether the search just made for this question is one this module would itself repeat from its cache.
+def answered_from(question: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> Kept | None:
+    """The pool the search just made for this question was answered from, or None if none was made."""
+    key = cache_key(question, min_year, max_year, min_citations)
+    latest = _answered_from.get()
+    return latest[1] if latest is not None and latest[0] == key else recent.get(key)
 
-    That is one OpenAlex answered: then asking again within ten minutes gives the same papers
-    here, so a shared cache may keep the reply too. Semantic Scholar not answering doesn't
-    unsettle it (it rarely answers, and the search is made to do without it), unless its papers
-    alone were asked for: then "try again" has to reach it. A question with nothing to search for
-    is settled: it never changes.
+
+def settled(question: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None, section: str | None = None) -> bool:
+    """Whether the search just made for this question would give the same papers if made again.
+
+    That is one whose every search answered (see fetch_candidates): only then may a cache, this
+    module's or a shared one in front of the server, hand the reply to the next person who asks.
+    A reply built while a source was failing never may, or "try again" would get the failure
+    back. A question with nothing to search for, and a section a live search never has, are
+    settled: they never change.
     """
-    if not search_terms(question):
+    if not search_terms(question) or not searches_abstracts(section):
         return True
-    kept = recent.get(cache_key(question, min_year, max_year, min_citations))
-    if kept is None:
-        return False
-    return kept.semantic_scholar_answered or (source or "").strip().lower() != "semantic_scholar"
+    kept = answered_from(question, min_year, max_year, min_citations)
+    return kept is not None and kept.whole
 
 
 if __name__ == "__main__":

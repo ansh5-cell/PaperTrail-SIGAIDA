@@ -29,8 +29,8 @@ So that a run costs no requests and gives the same answer twice, what OpenAlex r
 question is kept in eval/live_pools/ and the run reads that, ranking as of the year it was
 fetched. A question with no stored candidates is listed as not yet fetched and not scored.
 `--fetch-missing` asks OpenAlex for those (two requests a question, a few seconds apart);
-`--fetch` asks for every question again and replaces the files. Semantic Scholar is left out: it
-is a bonus the live search can't count on.
+`--fetch` asks for every question again and replaces the files. Semantic Scholar is left out: the
+live search doesn't ask it unless it is switched on.
 
 The landmarks are famous papers, so this rewards a ranking for liking citations. It can't tell
 when that has gone too far; reading the top five for each question in the report can.
