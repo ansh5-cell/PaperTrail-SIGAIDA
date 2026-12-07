@@ -468,6 +468,7 @@ TOPICS = [
     {"topic": "LLMs & RAG", "collection": "papers", "count": 190},
     {"topic": "Robotics & Embodied AI", "collection": "papers_robotics_embodied_ai", "count": 0},
 ]
+SETTINGS_CHANGED = '<div class="notice" role="status" data-stale>The settings changed. Press Search to see results for them.</div>'
 LIVE_PAPERS = [
     {"title": "Found by both", "authors": ["A"], "year": 2011, "abstract": "Text.", "url": "https://doi.org/10.1/x", "source": "openalex,semantic_scholar", "matched_section": "abstract"},
     {"title": "Found by one", "authors": ["B"], "year": 2020, "abstract": "Text.", "url": "javascript:alert(1)", "source": "semantic_scholar", "matched_section": "abstract"},
@@ -614,10 +615,10 @@ def options(html: str) -> list[str]:
 def test_arxiv_can_only_be_picked_as_a_source_while_a_collection_is_searched(play):
     """The server refuses source=arxiv for a live search. The page doesn't offer what would be refused."""
     source = re.search(r'<select id="source">(.*?)</select>', page(), re.DOTALL).group(1)
-    assert options(source) == ["", "openalex", "semantic_scholar"]  # the page starts on all research
+    assert options(source) == ["", "openalex"]  # the page starts on all research
 
     result = play(["topics", TOPICS], ["reload"])
-    assert options(result["shown"]["source"]["html"]) == ["", "openalex", "semantic_scholar"]
+    assert options(result["shown"]["source"]["html"]) == ["", "openalex"]
 
     result = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"])
     assert options(result["shown"]["source"]["html"]) == ["", "arxiv", "openalex", "semantic_scholar"]
@@ -718,8 +719,48 @@ def test_what_is_on_screen_goes_when_the_scope_or_a_filter_changes(play, change,
     (before,) = result["snapshots"]
     assert before["results"] != ""
     assert result["shown"]["results"]["html"] == ""
-    assert result["shown"]["status"]["html"] == '<div class="notice" role="status">The settings changed. Press Search to see results for them.</div>'
+    assert result["shown"]["status"]["html"] == SETTINGS_CHANGED
     assert len([request for request in result["requests"] if request["url"].startswith("/search")]) == 1  # nothing is searched until Search is pressed
+
+
+EVERY_SETTING = [
+    ["change", "minYear", "2015"], ["change", "maxYear", "1989"], ["change", "minCitations", "50"], ["change", "source", "openalex"],
+    ["change", "section", "abstract"], ["change", "topic", "LLMs & RAG"], ["click", "resetFilters"],
+]  # fmt: skip
+
+
+@pytest.mark.parametrize("first", EVERY_SETTING)
+@pytest.mark.parametrize("second", EVERY_SETTING)
+def test_a_second_change_does_not_take_the_notice_away(play, first, second):
+    """The notice went up for the first change and vanished at the next: the results were gone and nothing said why."""
+    result = play(["topics", TOPICS], ["reload"], ["type", "q", "x"], ["reply", 200, {"query": "x", "papers": LIVE_PAPERS}], ["submit", "search"], first, second)
+    assert result["shown"]["results"]["html"] == ""
+    assert result["shown"]["status"]["html"] == SETTINGS_CHANGED
+
+
+def test_semantic_scholar_is_a_source_under_all_research_only_when_the_server_lists_it(play):
+    """It is switched off on the server unless asked for: a source that is never asked can only find nothing."""
+    assert "semantic_scholar" not in options(play(["topics", TOPICS], ["reload"])["shown"]["source"]["html"])
+
+    both = [{**TOPICS[0], "sources": ["openalex", "semantic_scholar"]}, *TOPICS[1:]]
+    assert options(play(["topics", both], ["reload"])["shown"]["source"]["html"]) == ["", "openalex", "semantic_scholar"]
+
+    only = [{**TOPICS[0], "sources": ["openalex"]}, *TOPICS[1:]]
+    picked_in_a_collection = play(["topics", only], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "source", "semantic_scholar"], ["change", "topic", "All research"])
+    assert picked_in_a_collection["shown"]["source"]["value"] == "" and "Semantic" not in picked_in_a_collection["shown"]["activeChips"]["html"]
+    assert "Semantic Scholar" not in page().split("<script>")[0].split('id="source"')[1].split("</select>")[0]
+
+
+def test_a_chip_names_a_source_or_a_section_the_way_its_list_does(play):
+    """The chip said "Source semantic_scholar": the value that is sent, not the label that was picked."""
+    chips = play(
+        ["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "source", "semantic_scholar"], ["change", "section", "methodology"]
+    )["shown"]["activeChips"]["html"]  # fmt: skip
+    assert "Source: Semantic Scholar " in chips and "Section: Methodology " in chips
+    assert 'aria-label="Remove filter: Source: Semantic Scholar"' in chips
+    assert "semantic_scholar" not in chips and "methodology" not in chips
+
+    assert "Source: arXiv " in play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "source", "arxiv"])["shown"]["activeChips"]["html"]
 
 
 def test_changing_a_setting_with_nothing_on_screen_says_nothing(play):

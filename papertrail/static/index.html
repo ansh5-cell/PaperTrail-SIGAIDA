@@ -781,7 +781,7 @@
 <main>
   <div class="hero">
     <h1>Research backed by real papers.</h1>
-    <p>Ask about any field. Papers are looked up live on OpenAlex and Semantic Scholar and ranked by how well they answer, or choose a curated topic from Search in at the top. Claude or OpenAI can write a cited answer from them. Questions in English find the most.</p>
+    <p>Ask about any field. Papers are looked up live on OpenAlex and ranked by how well they answer, or choose a curated topic from Search in at the top. Claude or OpenAI can write a cited answer from them. Questions in English find the most.</p>
   </div>
 
   <form id="form">
@@ -835,7 +835,6 @@
         <select id="source">
           <option value="">All sources</option>
           <option value="openalex">OpenAlex</option>
-          <option value="semantic_scholar">Semantic Scholar</option>
         </select>
       </div>
       <div class="filter-field">
@@ -905,9 +904,15 @@
     { id: "minYear", label: "Year ≥" },
     { id: "maxYear", label: "Year ≤" },
     { id: "minCitations", label: "Citations ≥" },
-    { id: "source", label: "Source" },
-    { id: "section", label: "Section" },
+    { id: "source", label: "Source:", shown: value => formatSource(value) },
+    { id: "section", label: "Section:", shown: value => sectionName(value) },
   ];
+
+  // A section as a reader would write it: "related work" is "Related work"
+  function sectionName(name) {
+    const text = String(name ?? "").trim().replace(/_/g, " ");
+    return text.charAt(0).toUpperCase() + text.slice(1);
+  }
 
   function escapeHtml(text) {
     return String(text ?? "").replace(/[&<>"']/g, c => ({
@@ -932,12 +937,15 @@
     }).join(" + ");
   }
 
+  // A chip says what a filter is set to as its list shows it ("Semantic Scholar"), never as
+  // the value that is sent ("semantic_scholar").
   function renderFilterChips() {
     const chips = [];
     for (const f of FILTER_FIELDS) {
-      const val = document.getElementById(f.id).value.trim();
-      if (val) {
-        chips.push(`<span class="chip">${escapeHtml(f.label)} ${escapeHtml(val)} <button type="button" data-clear="${f.id}" aria-label="Remove filter: ${escapeHtml(f.label)} ${escapeHtml(val)}">&times;</button></span>`);
+      const value = document.getElementById(f.id).value.trim();
+      if (value) {
+        const text = `${f.label} ${f.shown ? f.shown(value) : value}`;
+        chips.push(`<span class="chip">${escapeHtml(text)} <button type="button" data-clear="${f.id}" aria-label="Remove filter: ${escapeHtml(text)}">&times;</button></span>`);
       }
     }
     activeChipsEl.innerHTML = chips.join("");
@@ -953,10 +961,12 @@
   let lastSearch = null;  // the query whose papers are on screen, and those papers
   function settingsChanged() {
     if (busy) return;
-    const stale = Boolean(results.innerHTML);
+    // Stale: papers or a message from a search are on screen, or this notice already is. A
+    // second change must not take the notice away: the first one's results are still gone.
+    const stale = Boolean(results.innerHTML) || statusEl.innerHTML.includes("data-stale");
     results.innerHTML = "";
     lastSearch = null;
-    statusEl.innerHTML = stale ? `<div class="notice" role="status">${SETTINGS_CHANGED}</div>` : "";
+    statusEl.innerHTML = stale ? `<div class="notice" role="status" data-stale>${SETTINGS_CHANGED}</div>` : "";
   }
 
   FILTER_FIELDS.forEach(f => {
@@ -1005,8 +1015,8 @@
     form.requestSubmit(form.querySelector('button[data-mode="search"]'));
   });
 
-  // Two kinds of scope. A live one ("All research") looks papers up on OpenAlex and Semantic
-  // Scholar when the question is asked; the others are collections indexed ahead of time. The
+  // Two kinds of scope. A live one ("All research") looks papers up on OpenAlex
+  // when the question is asked; the others are collections indexed ahead of time. The
   // server lists the live one first, so it is what the picker starts on.
   const liveTopics = new Set(["All research"]);
   function searchingLive() {
@@ -1014,7 +1024,8 @@
   }
 
   // Two filters have choices that only some scopes can match. arXiv is a source in the curated
-  // topics, and a live search asks OpenAlex and Semantic Scholar. A live search reads abstracts,
+  // topics; a live search asks the sources the server lists for it (OpenAlex, and Semantic
+  // Scholar only when the server has that switched on). A live search reads abstracts,
   // and a curated topic can match the sections its papers were indexed with, which the server
   // lists: on the deploy that is the abstract too. A choice that could only find nothing is not
   // in the list at all, so it can't be picked by hand or by a script, and one made earlier goes.
@@ -1022,6 +1033,8 @@
   const sectionSelect = document.getElementById("section");
   const scopeHintEl = document.getElementById("scopeHint");
   const SOURCES = [["openalex", "OpenAlex"], ["semantic_scholar", "Semantic Scholar"]];
+  // The sources a live search asks, until the server says otherwise
+  let liveSources = ["openalex"];
   // What a topic is taken to hold when the server doesn't say
   const USUAL_SECTIONS = ["abstract", "introduction", "methodology", "experiments", "results", "limitations", "conclusion"];
   const topicSections = new Map();
@@ -1040,8 +1053,8 @@
 
   function fitFiltersToScope() {
     const live = searchingLive();
-    offer(sourceSelect, "All sources", live ? SOURCES : [["arxiv", "arXiv"], ...SOURCES]);
-    offer(sectionSelect, "Any section", sectionsInScope().map(name => [name, name.charAt(0).toUpperCase() + name.slice(1)]));
+    offer(sourceSelect, "All sources", live ? SOURCES.filter(([value]) => liveSources.includes(value)) : [["arxiv", "arXiv"], ...SOURCES]);
+    offer(sectionSelect, "Any section", sectionsInScope().map(name => [name, sectionName(name)]));
     renderFilterChips();
     scopeHintEl.textContent = live ? "" : `Searching a fixed set of papers on ${topicSelect.value}. Switch to All research for any field.`;
     scopeHintEl.hidden = live;
@@ -1056,6 +1069,7 @@
       if (!data.topics?.length) return;
       topicSelect.innerHTML = data.topics.map(t => {
         if (t.live) liveTopics.add(String(t.topic));
+        if (t.live && Array.isArray(t.sources)) liveSources = t.sources.map(String);
         // Only plain section names are offered: they go into the page and into a request
         if (Array.isArray(t.sections)) topicSections.set(String(t.topic), t.sections.filter(name => typeof name === "string" && /^[a-z ]{1,40}$/.test(name)));
         const empty = !t.live && !(Number(t.count) > 0);
