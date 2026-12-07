@@ -20,7 +20,8 @@ from papertrail import access, config, logsafe
 from papertrail.answer import AnswerError, answer
 from papertrail.collectors.common import without_secrets
 from papertrail.config import topic_to_collection
-from papertrail.search import index_size, list_topics, search
+from papertrail.retrieve import LIVE_TOPIC, LiveSearchError, is_live, search
+from papertrail.search import index_size, list_topics
 
 log = logging.getLogger(__name__)
 # Before anything can log: keys are blanked in every log record, the SDKs' debug output included
@@ -39,6 +40,10 @@ MAX_TOPIC_CHARS = 100
 MAX_ASK_BODY_BYTES = 16_384
 TOO_LARGE = "The request is too large. A question is at most 500 characters."
 UNKNOWN_FIELD = "Unknown field. /ask takes q, k, topic, min_year, max_year, min_citations, source and section."
+NO_LIVE_ARXIV = (
+    "All research looks papers up on OpenAlex and Semantic Scholar. "
+    "arXiv is only a source in the collections: pick one of those, or another source."
+)
 
 
 
@@ -185,16 +190,17 @@ def health() -> dict:
 
 @app.get("/topics")
 def get_topics() -> dict:
-    return {"topics": list_topics()}
+    """What can be searched: all research, looked up live, then the collections built ahead of time."""
+    return {"topics": [LIVE_TOPIC, *list_topics()]}
 
 
 def _check_topic(topic: str | None) -> None:
-    """Reject a topic that is neither a preset nor a built collection.
+    """Reject a topic that is neither the live scope, a preset nor a built collection.
 
     Any other string used to be accepted and searched as if it were a real topic, and the response
     repeated it back as the topic that was searched.
     """
-    if not topic:
+    if is_live(topic):
         return
     try:
         collection = topic_to_collection(topic)
@@ -221,6 +227,8 @@ def _filter_kwargs(
         "section": section,
     }
     _check_topic(topic)
+    if is_live(topic) and source == "arxiv":
+        raise HTTPException(status_code=422, detail=NO_LIVE_ARXIV)
     return {k: v for k, v in raw.items() if v is not None and v != ""}
 
 
@@ -228,15 +236,24 @@ def _filter_kwargs(
 def search_papers(
     q: str = Query(..., min_length=1, max_length=MAX_QUESTION_CHARS, description="The question or topic to search for"),
     k: int = Query(5, ge=1, le=MAX_SEARCH_PAPERS, description="How many papers to return"),
-    topic: str | None = Query(None, max_length=MAX_TOPIC_CHARS, description="Research topic collection to search"),
+    topic: str | None = Query(None, max_length=MAX_TOPIC_CHARS, description="What to search: a collection from /topics, or leave it out to look papers up live in all research"),
     min_year: int | None = Query(None, ge=1900, le=2100, description="Minimum publication year"),
     max_year: int | None = Query(None, ge=1900, le=2100, description="Maximum publication year"),
     min_citations: int | None = Query(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count"),
     source: str | None = Query(None, pattern=SOURCE_PATTERN, description="Filter by source (arxiv, semantic_scholar, openalex)"),
     section: str | None = Query(None, pattern=SECTION_PATTERN, description="Filter by matched section (abstract, methodology, results, etc.)"),
 ) -> dict:
+    """Papers for a question, from all research (looked up now) or from one collection.
+
+    A live search depends on OpenAlex answering. When no source can be reached the reply is a 502
+    with a sentence to show, not a traceback: nothing the source said is passed on.
+    """
     filters = _filter_kwargs(topic, min_year, max_year, min_citations, source, section)
-    payload: dict = {"query": q, "papers": search(q, k, **filters)}
+    try:
+        papers = search(q, k, **filters)
+    except LiveSearchError as error:
+        raise HTTPException(status_code=502, detail=str(error)) from None
+    payload: dict = {"query": q, "papers": papers}
     if filters:
         payload["filters"] = filters
     return payload
@@ -251,7 +268,7 @@ class Question(BaseModel):
     # \S: at least one character that isn't whitespace. A blank question would still be answered, and paid for.
     q: str = Field(min_length=1, max_length=MAX_QUESTION_CHARS, pattern=r"\S", description="The question to answer")
     k: int = Field(5, ge=1, le=MAX_ASK_PAPERS, description="How many papers to give the model")
-    topic: str | None = Field(None, max_length=MAX_TOPIC_CHARS, description="Research topic collection to search")
+    topic: str | None = Field(None, max_length=MAX_TOPIC_CHARS, description="What to search: a collection from /topics, or leave it out for all research")
     min_year: int | None = Field(None, ge=1900, le=2100, description="Minimum publication year")
     max_year: int | None = Field(None, ge=1900, le=2100, description="Maximum publication year")
     min_citations: int | None = Field(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count")
@@ -282,7 +299,8 @@ def ask(question: Question, request: Request) -> JSONResponse:
             question.topic, question.min_year, question.max_year, question.min_citations, question.source, question.section
         )
         result = answer(question.q, question.k, **filters, provider=allowed.provider, api_key=allowed.api_key)
-    except AnswerError as error:
+    except (AnswerError, LiveSearchError) as error:
+        # Both carry a sentence written for the visitor: the provider failed, or no paper source answered
         return JSONResponse(status_code=502, content={"detail": str(error)}, headers=NO_STORE)
     except HTTPException:
         raise

@@ -174,7 +174,10 @@ def test_api_topics_search_and_ask_filters(monkeypatch, local):
     )
     topics_resp = client.get("/topics")
     assert topics_resp.status_code == 200
-    assert topics_resp.json() == {"topics": [{"topic": "LLMs & RAG", "collection": "papers", "count": 42}]}
+    assert topics_resp.json() == {"topics": [
+        {"topic": "All research", "collection": None, "count": None, "live": True},  # looked up live, so nothing to count
+        {"topic": "LLMs & RAG", "collection": "papers", "count": 42},
+    ]}
 
     # The topic parameter only accepts topics that /topics lists
     monkeypatch.setattr(

@@ -1,7 +1,10 @@
 """Answer a question from the most related papers (RAG), with Claude or OpenAI.
 
-Try it with:  python -m papertrail.answer "how do you reduce hallucination in RAG?"
+Try it with:  python -m papertrail.answer "do statins prevent a first heart attack?"
+              python -m papertrail.answer --topic "LLMs & RAG" "how do you reduce hallucination in RAG?"
               python -m papertrail.answer --provider openai "how do you reduce hallucination in RAG?"
+With no --topic the papers are looked up live in all research (papertrail/live.py); with one,
+they come from that collection.
 Needs the server's own credentials for the provider: ANTHROPIC_API_KEY in .env or a sign-in from
 `ant auth login` for Claude, OPENAI_API_KEY in .env for OpenAI.
 
@@ -15,7 +18,7 @@ import re
 import sys
 
 from papertrail.providers import PROVIDERS, AnswerError
-from papertrail.search import search
+from papertrail.retrieve import LiveSearchError, search
 
 # What /ask and the command line use when nothing names a provider: Claude, as before
 DEFAULT_PROVIDER = "anthropic"
@@ -141,14 +144,16 @@ def answer(
 
 
 def main(argv: list[str]) -> None:
-    parser = argparse.ArgumentParser(description="Answer a question from the indexed papers.")
+    parser = argparse.ArgumentParser(description="Answer a question from papers found for it.")
     parser.add_argument("--provider", choices=sorted(PROVIDERS), default=DEFAULT_PROVIDER, help="who writes the answer")
+    parser.add_argument("--topic", default=None, help="a collection to search; leave out to look papers up live")
     parser.add_argument("question", nargs="*", help="the question to answer")
     args = parser.parse_args(argv)
     question = " ".join(args.question) or "how do you reduce hallucination in RAG?"
     try:
-        result = answer(question, provider=args.provider)
-    except AnswerError as error:
+        scope = {"topic": args.topic} if args.topic else {}
+        result = answer(question, provider=args.provider, **scope)
+    except (AnswerError, LiveSearchError) as error:
         # A missing key is the most common first-run problem; show the message, not a traceback
         print(error, file=sys.stderr)
         raise SystemExit(1) from error

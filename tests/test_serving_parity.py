@@ -315,8 +315,10 @@ from papertrail import api, config
 assert config.SEARCH_BACKEND == "onnx" and config.PRODUCTION
 client = TestClient(api.app)
 assert client.get("/health").json() == {"status": "ok"}
-assert sum(topic["count"] for topic in client.get("/topics").json()["topics"]) > 0
-found = client.get("/search", params={"q": "how do you reduce hallucination in RAG?", "k": 5, "min_year": 2020}).json()["papers"]
+topics = client.get("/topics").json()["topics"]
+assert topics[0]["live"] and sum(topic["count"] for topic in topics[1:]) > 0
+# A collection is named: with no topic the search would look papers up live, and this test stays offline
+found = client.get("/search", params={"q": "how do you reduce hallucination in RAG?", "k": 5, "min_year": 2020, "topic": "LLMs & RAG"}).json()["papers"]
 assert len(found) == 5 and all(paper["title"] and paper["similarity"] for paper in found)
 assert client.post("/ask", json={"q": "anything"}).status_code == 401
 assert not [name for name in sys.modules if name.split(".")[0] in BLOCKED]

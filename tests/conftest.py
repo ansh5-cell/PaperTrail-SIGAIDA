@@ -1,7 +1,7 @@
 import pytest
 from fastapi.testclient import TestClient
 
-from papertrail import api, config
+from papertrail import api, config, live
 from papertrail.providers import anthropic as claude
 from papertrail.providers import openai as gpt
 
@@ -32,6 +32,23 @@ def settings_from_nowhere(monkeypatch):
     forget_server_clients()
     yield
     forget_server_clients()
+
+
+@pytest.fixture(autouse=True)
+def no_network_and_no_memory_of_other_tests(monkeypatch):
+    """The live search calls OpenAlex and Semantic Scholar. No test may: each one fakes the replies.
+
+    A test that reaches the real `requests.get` fails here, with the address it tried, and the
+    live search's cache and pacing start empty so one test's papers can't answer another's question.
+    """
+
+    def refuse(url, *args, **kwargs):
+        raise AssertionError(f"A test tried to make a real request to {url}")
+
+    monkeypatch.setattr(live.requests, "get", refuse)
+    live.forget()
+    yield
+    live.forget()
 
 
 @pytest.fixture
