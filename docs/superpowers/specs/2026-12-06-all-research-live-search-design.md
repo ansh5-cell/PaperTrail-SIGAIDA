@@ -5,9 +5,10 @@ The measurements at the end were added once it ran, and three decisions changed 
 ranking blends in the source's order, the reranker reads the first 1,200 characters, and Semantic
 Scholar gets 3 seconds, not 4.
 
-Four reviews of the first build followed, and "After the review" at the end records what they changed.
-Up to that section the document describes the first build; rows of the decisions table marked † were
-replaced.
+Four reviews of the first build followed, and "After the review" records what they changed. A second
+round of the same four reviews followed that, and "After the second review" at the end records what it
+changed. Up to "After the review" the document describes the first build; rows, bullets and choices
+marked † were replaced later.
 
 ## Intent
 
@@ -125,10 +126,10 @@ tests and the CLI keep searching the index.
   other caller on the same IP address, and Vercel's addresses are shared.
 - **A shared cache.** The cache is per function instance, so it helps one visitor's
   search-then-ask more than it helps the crowd.
-- **Evaluation.** There is no labelled set for live search; quality was judged by hand on ten
+- † **Evaluation.** There is no labelled set for live search; quality was judged by hand on ten
   questions (and two more through the running app), and the weight given to the source's order was
   chosen the same way. `eval/questions.json` only measures the curated index.
-- **Two identical searches at the same moment** both fetch. Whichever finishes last fills the cache.
+- † **Two identical searches at the same moment** both fetch. Whichever finishes last fills the cache.
 
 ## Measurements
 
@@ -155,7 +156,7 @@ thread, which is what the deploy runs).
 | 30 | 0.38 to 0.89 s | Same first result on 9 of 10; 3 to 5 of the five shared |
 | 50 | 0.66 to 1.42 s | |
 
-Thirty was chosen: it costs what a search of a collection costs, and the papers that 50 added were
+† Thirty was chosen: it costs what a search of a collection costs, and the papers that 50 added were
 mostly ones the source itself ranked low.
 
 Cutting the text the reranker reads, at 30 candidates with the final ranking:
@@ -166,7 +167,7 @@ Cutting the text the reranker reads, at 30 candidates with the final ranking:
 | 1,200 | 0.45 s | Same five papers on 7 of 10 questions, four of the five on the other 3 |
 | 800 | 0.33 s | Same five on 6 of 10 |
 
-1,200 was chosen.
+† 1,200 was chosen.
 
 ### Why the source's order is blended in
 
@@ -244,7 +245,7 @@ the first fetch and a run repeats exactly. Semantic Scholar is left out of it.
 | Landmarks in the top 5 | 4 of 23 | 9 of 23 |
 | Mean reciprocal rank of the first landmark | 0.17 | 0.35 |
 
-The numbers are the same on torch and on onnxruntime. "First build" is the 30 candidates a question
+The numbers are the same on torch and on onnxruntime. "First build" is the 30 candidates per question
 that the first build fetched and the top five it returned, scored the same way.
 
 The measure has a bias, and it matters for reading the tuning below: landmarks are famous, so any
@@ -306,7 +307,7 @@ The reranker scores each candidate, and to that is added
 
 and candidates the reranker scores under −3 are not shown at all. Reciprocal rank fusion with the
 source's order is gone: it only knows positions, and what the review found was the reranker giving
-fifteen on-subject papers the same score to within a point and a half, so that a paper cited five times
+fifteen on-subject papers the same score to within two points, so that a paper cited five times
 came first for the critical-period question and DeKeyser 2000 (1,842 citations) twenty-second.
 
 How the citation weight moved the labelled set, other terms as above, the 30 best-placed candidates
@@ -391,9 +392,170 @@ well under a millisecond.
 ### Still not covered
 
 - Five of twelve questions with no landmark among the candidates.
-- Whether 1.0 is the right citation weight. Twelve questions with famous landmarks can't say; a set
+- † Whether 1.0 is the right citation weight. Twelve questions with famous landmarks can't say; a set
   with relevance judgments for every paper in the top five could.
 - Semantic Scholar's contribution. Without a key it answered once in all the searches made here.
 - A question in a language other than English is ranked by a model that wasn't trained on it.
 - Vercel: nothing was deployed, so the CPU figure, and whether its addresses are already over
   OpenAlex's keyless budget, are still unknown.
+
+## After the second review
+
+The same four reviews read the reworked search. This section records what they found and what changed.
+No OpenAlex requests were available (no key, and the keyless allowance for the day was spent), so
+everything here was measured offline from `eval/live_pools/` and with mocks. One thing follows from
+that and should be read first: **the changes to the words searched for have not been tried against
+OpenAlex.** They are tested for what they send, not for what comes back.
+
+### Merging
+
+Two ways were found to get a planted record's text shown under a real paper's title after all.
+
+- A record merged by title had its ids recorded as the kept paper's. Both OpenAlex searches return the
+  same works, so the planted record's second appearance matched by id and was combined field by field:
+  the real title and link with the planted abstract and 150,000 citations.
+- A title merge filled whatever the kept record had empty, so a real paper with no abstract in OpenAlex
+  took the planted one.
+
+Merging is now two passes. The first combines records with the same DOI or OpenAlex id, as before. The
+second joins records that share a title (and an author, and the rest of the rule above), and the record
+that goes leaves a source label and a better place behind and nothing else. A paper with no abstract is
+shown without one.
+
+Which of the two stays: the published paper when the other is its preprint, whichever came first;
+otherwise the first. "Preprint" is decided by the DOI prefix, and the list now includes the repositories
+anyone can deposit in (Zenodo, figshare, OSF, ResearchGate). One guard: if the preprint is cited more
+than the "published" record, both are kept as separate results. Either a journal DOI was bought for a
+copy of a famous preprint, or the preprint's count is inflated, and the code can't tell which.
+
+A result's id is a hash of its DOI, or its OpenAlex id, or failing both its title, first author and
+year. It was a hash of the title, so two papers called "Introduction" shared an id and one was shown
+with the other's similarity score.
+
+### Failures and limits
+
+| Found | Now |
+|---|---|
+| The time limit began once the headers were in. A server dripping its status line held a call for 81.7 s on a 2 s limit. | A timer starts before the call connects and shuts the call's sockets when the time is up. The sockets are noted as urllib3 creates them. Tested against a server on localhost that drips its status line, and one that drips headers. |
+| A request that never got a reply was counted against the day's allowance, and the retry wasn't | Only requests that got a reply are counted, the retry included |
+| A 429 to the optional most-cited request closed OpenAlex to every visitor | It rests only that request, and it is never retried |
+| `/search` said "the sources had no paper close enough" for `???`, for `section=methodology` and for a source filter | Each has its own sentence |
+| "Try again in about 30 seconds" all day once OpenAlex's own daily budget was spent | "Later today or tomorrow" after three refusals in a row |
+| A `Retry-After` or `OPENALEX_DAILY_CALLS` of `²` raised (`"²".isdigit()` is true) | Read as not a number |
+
+### The words searched for
+
+The stopword list removed subjects: "What is the Hall effect?" was searched as `hall`, "impact factor"
+as `factor`, "role play in therapy" as `therapy`, "C++ vs C#" as `c vs`.
+
+- Function words always go. The words that are usually filler (effect, impact, role, play, cause,
+  evidence, will, who, us, it, one, being) go only when at least three other words remain.
+- A word typed in capitals, in a question that isn't all capitals, is an abbreviation and stays: WHO, US,
+  IT. `AND`, `OR` and `NOT` are excepted.
+- `C++`, `C#` and `F#` are spelled out (`c cpp`, `c csharp`, `f fsharp`) before the symbols are removed.
+
+| Question | Searched as |
+|---|---|
+| What is the Hall effect? | hall, effect |
+| impact factor | impact, factor |
+| the placebo effect | placebo, effect |
+| role play in therapy | role, play, therapy |
+| Does free will exist? | free, will, exist |
+| cause and effect | cause, effect |
+| well-being at work | well, being, work |
+| WHO guidelines on IT in the US | who, guidelines, it, us |
+| C++ vs C# | c, cpp, csharp |
+| What effect does class size have on achievement? | class, size, achievement |
+
+The most-cited search requires every word it is given. Given "growing", "later" and "reduce" as well as
+the subject, it returned three works for the neighbourhood-poverty question. It now gets the first six
+terms that aren't on a list of about a hundred verbs, adverbs and comparisons a question is phrased
+with. For that question: `poverty neighborhood children earnings`.
+
+### How many candidates are read
+
+Fifty and 25 were fetched and the 30 placed highest were read, so a paper that answered the AMOC
+question sat unread at place 35 and one for the neighbourhood question at 44. Two ways to close the
+gap were measured on the stored candidates (onnxruntime, one thread, twelve questions):
+
+| Fetched (best match + most cited) | Read | Abstract characters read | Mean rerank CPU | Max |
+|---|---|---|---|---|
+| 50 + 25 | 30 | 1,200 | 0.39 s | 0.59 s |
+| 50 + 25 | all (68 on average) | 1,200 | 0.88 s | 1.31 s |
+| 50 + 25 | all | 700 | 0.61 s | 0.90 s |
+| 40 + 20 | all (55 on average) | 1,200 | 0.70 s | 1.03 s |
+| 40 + 20 | all | 800 | 0.50 s | 0.69 s |
+
+The last row was chosen: nothing fetched goes unread, for about a quarter more CPU than before. With
+merging and the similarity score a search costs 0.56 s of CPU on average and 0.79 at most (it was 0.45
+and 0.66), which by the same ratio is about 3.5 to 5.5 s on Vercel, still an estimate. The price is
+that the paper at place 44 is no longer fetched at all, and that the reranker sees 800 characters of
+an abstract, 500 from the start and 300 from the end, not 1,200. Between the first row and the last the rank of the first
+landmark moved both ways (one question three places better, four one to four places worse) and the
+counts in the top five did not. Seven questions can't say more than that. Semantic Scholar's 15 are read too when it answers, so the
+most read is 75.
+
+### Citations
+
+The review read the top fives and found the citation bonus deciding them: the WOMAN trial (post-partum
+haemorrhage, 1,867 citations) first for a question about trauma, a tool paper fourth for a question
+about a mechanism, and papers the reranker scored −1.3 and −2.2 in the first five for the
+neighbourhood question. The bonus could reach 5.7, where two on-subject papers are about 2 apart.
+
+    bonus = min(ln(1 + citations per year), 3) × how relevant
+
+where "how relevant" is 0 at a reranker score of 0 or less, 1 at 2 or more, and in proportion between.
+A paper from this year or last gets 1.5 if it has earned less: a 2026 paper as relevant as the first
+result had come tenth, behind older papers with their citations added. These are the values the review
+suggested. They were not tuned on the twelve questions, and the twelve are the wrong instrument for it:
+
+| | After the first review | Now | Now, with the cap at 4 | Now, with no cap |
+|---|---|---|---|---|
+| Questions with a landmark in the top 5 | 7 | 5 | 5 | 5 |
+| Landmarks in the top 5 | 9 | 5 | 6 | 6 |
+| Mean reciprocal rank of the first landmark | 0.35 | 0.29 | 0.39 | 0.40 |
+
+The measure falls because it counts famous papers, and the change stops fame outranking relevance.
+For the tranexamic acid question the first five are now all about tranexamic acid in bleeding trauma
+patients; the WOMAN trial is seventh and the CRASH-2 report itself (no abstract in OpenAlex) eleventh,
+where it had been fifth. Whether that is better for a reader is a judgment the landmark count can't
+make. Graded relevance labels for the top five could.
+
+A venue named like a newsletter or magazine ("Weekly", "Newsletter", "Magazine", "News") whose item has
+under 60 words of abstract is ranked lower, like a report: an "Alcoholism & Drug Abuse Weekly" item
+typed `article` had come fourth. The rule is rough and says so in the code.
+
+### `/ask`
+
+A paper with no abstract went into the prompt as "Abstract:" followed by nothing, and could be cited.
+For a live search `/ask` now takes five more papers than asked for and answers from those with an
+abstract while there are enough, in ranked order; one with only a title is written as "No abstract
+available. Only the title is known." The request to the model is otherwise unchanged.
+
+### The evaluation
+
+- Twenty held-out questions were added and marked: recent papers (2022 to 2023), niche subjects, law,
+  the humanities, an Indian subject, one asked in Spanish, and three nobody has written about, which
+  pass when nothing is shown. **Their candidates are not fetched**, so they are not scored yet.
+  `python -m papertrail.evaluate_live --fetch-missing` needs 40 OpenAlex requests. Nothing may be tuned
+  on them.
+- The twelve are reported as the tuning set, apart from the held-out set.
+- A title is a landmark when it is the same title give or take a subtitle. Comparing the first fifty
+  characters matched "…Mobility II" to part I.
+- Candidates are ranked as of the year they were fetched, so a run next year gives the same answer.
+- The stored candidates for 7 of the 12 questions were fetched with queries the search no longer
+  sends. The report says so. They still measure the ranking.
+- The report is printed. `--write` puts it in `eval/LIVE_RESULTS.md`, which still holds the report
+  from after the first review.
+
+### Still not covered
+
+- The new words searched for, and the shorter most-cited query, against the real OpenAlex.
+- The held-out questions.
+- Five of twelve questions with no landmark among the candidates (as fetched with the earlier query).
+- Whether 3 is the right cap. See the table above.
+- Semantic Scholar's contribution, and Vercel, as before.
+
+During this round about 32 requests reached OpenAlex by mistake, when a review script that replaced
+`requests.get` was run after the call had moved to `live.http_get`. Six were answered and the rest
+refused. Nothing was measured from them.

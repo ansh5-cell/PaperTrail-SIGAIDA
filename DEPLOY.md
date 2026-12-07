@@ -65,8 +65,8 @@ Secrets live in Vercel only. Nothing here goes in the repository, `vercel.json` 
 | `OWNER_PROVIDER` | `openai` | Which provider the passcode unlocks. |
 | `PAPERTRAIL_ENV` | `production` | Turns the local-development fallback off. The app treats a missing value as production too, and anything running on Vercel, so this is a second lock, not the only one. |
 | `OPENAI_MODEL` | Unset | Only to override the default model in `papertrail/config.py`. |
-| `OPENALEX_API_KEY` | A free key from openalex.org/settings/api | **Set this before deploying the live search, for production and for preview.** Without it OpenAlex counts requests per IP address, about 100 searches a day, and a Vercel function shares its addresses with other people's functions. A key has its own 1,000 a day. A live search makes two requests, so that is about 500 new questions a day. |
-| `OPENALEX_DAILY_CALLS` | Optional, a whole number | The most OpenAlex requests one running instance makes in a UTC day before it stops asking and says so. Default 900 with a key and 90 without. Each instance counts for itself, so this stops a runaway instance, not the whole deploy; OpenAlex's own 429 is the limit for that. |
+| `OPENALEX_API_KEY` | A free key from openalex.org/settings/api | **Set this before deploying the live search, for production and for preview.** Without it OpenAlex counts requests per IP address, about 100 requests a day, and a Vercel function shares its addresses with other people's functions. A key has its own 1,000 a day. A live search makes two requests, so that is about 500 new questions a day. |
+| `OPENALEX_DAILY_CALLS` | Optional, a whole number | The most OpenAlex requests one running instance makes in a UTC day before it stops asking and says so. Default 900 with a key (about 450 questions) and 90 without (about 45). Only requests that got a reply are counted, a retry included. Each instance counts for itself, so this stops a runaway instance, not the whole deploy; OpenAlex's own 429 is the limit for that. |
 | `SEMANTIC_SCHOLAR_API_KEY` | Optional | Without it Semantic Scholar mostly answers 429 and the live search uses OpenAlex alone, which works. With it, one request a second is allowed, and each function instance keeps to that on its own. |
 
 Not set, on purpose: `ANTHROPIC_API_KEY` (visitors can still use Claude with their own key),
@@ -195,17 +195,20 @@ for the function:
 
 - **Outbound calls.** Each new question makes two HTTPS requests to `api.openalex.org` (best match, and
   most cited) and, when Semantic Scholar is due a turn, one to `api.semanticscholar.org`. Nothing else
-  is contacted and redirects are not followed. The only retry is one, when OpenAlex answers 429 and asks
-  for a wait of two seconds or less. OpenAlex is given 8 seconds for a whole reply and Semantic Scholar
-  3, however slowly the bytes arrive; a Vercel function can make outbound requests with no
+  is contacted and redirects are not followed. The only retry is one, when OpenAlex answers 429 to the
+  best-match request and asks for a wait of two seconds or less. OpenAlex is given 8 seconds for a
+  whole call and Semantic Scholar 3, however slowly the bytes arrive, status line and headers
+  included: when the time is up the connection is shut. A Vercel function can make outbound requests with no
   configuration. The time spent waiting for them is not billed as CPU, but it does count as memory time.
-- **CPU per search.** The replies are parsed (about 900 KB of JSON), the 30 candidates placed highest
-  are read by the reranker, each cut to its title and about 1,200 characters of abstract, and five are
-  embedded for the similarity score. On the laptop with onnxruntime on one thread three live searches
-  took 0.39, 0.59 and 0.98 seconds of CPU, against 0.51 for a search of a collection. A collection search
-  takes 2.3 to 3.4 seconds on the deploy, so expect **about 3 to 4.5 seconds of CPU for a live search**,
-  plus one to two seconds of waiting for OpenAlex. This is an estimate from the laptop ratio: it has not
-  been measured on Vercel. Measure it on the first preview.
+- **CPU per search.** The replies are parsed (about 700 KB of JSON), every candidate is read by the
+  reranker (up to 75, about 55 as a rule), each cut to its title and about 800 characters of abstract,
+  and five are embedded for the similarity score. On the laptop with onnxruntime on one thread,
+  merging, ranking and embedding took 0.56 seconds of CPU on average over the twelve stored questions
+  and 0.79 at most, against 0.51 for a search of a collection; parsing the replies adds to that. When
+  30 candidates were read at 1,200 characters it was 0.45 on average, and that was estimated at 3 to
+  4.5 seconds on the deploy. A collection search takes 2.3 to 3.4 seconds there, so expect **about 3.5
+  to 5.5 seconds of CPU for a live search**, plus about a second of waiting for OpenAlex. This is an
+  estimate from the laptop ratio: it has not been measured on Vercel. Measure it on the first preview.
 - **The cache is per instance.** A repeat of a question within ten minutes costs no request and no
   reranking, but only on the instance that answered it first. It holds 64 searches, about 10 MB at most.
 - **Keys.** `OPENALEX_API_KEY` goes in the URL of the request to OpenAlex (that is how OpenAlex takes
@@ -213,9 +216,14 @@ for the function:
   logged through `without_secrets()`, and the visitor gets a fixed sentence.
 - **When the sources are down or over budget.** `/search` and `/ask` answer 502 with a sentence that
   suggests the collections, which keep working because they need no network. After a 429 from OpenAlex
-  the instance asks nothing for as long as OpenAlex said (30 seconds if it didn't say, a minute at
-  most) and searches in that time fail at once with "try again in about N seconds". When an instance
-  has spent its own count for the day (`OPENALEX_DAILY_CALLS`) the sentence says "tomorrow".
+  to its best-match request the instance asks nothing for as long as OpenAlex said (30 seconds if it
+  didn't say, a minute at most) and searches in that time fail at once with "try again in about N
+  seconds". After three such refusals in a row with no answer between them, which is what OpenAlex's
+  own daily budget being spent looks like, the sentence says "later today or tomorrow". When an
+  instance has spent its own count for the day (`OPENALEX_DAILY_CALLS`) it says "tomorrow". A 429 to
+  the most-cited request alone closes nothing: that request is left out for the same length of time
+  and searches go on without it. A search in which OpenAlex failed and Semantic Scholar answered
+  returns Semantic Scholar's papers, with no error.
 - **Fewer than five results is normal.** A live search shows only papers close to the question, and
   says "No close matches" when there are none.
 - **Semantic Scholar's limit is per key, not per instance.** Each instance keeps one request every 1.1
@@ -254,8 +262,8 @@ Hobby is free and has hard stops instead of bills.
 
 | Limit (Hobby, per month) | Roughly what it means here |
 |---|---|
-| 4 hours of active CPU | A search of a collection takes 2.3 to 3.4 seconds on the deploy, nearly all of it CPU, so about 4,000 to 6,000 searches. A live search is expected to cost a little more (3 to 4.5 seconds, not yet measured there), so roughly 3,200 to 4,800. A repeat within ten minutes on the same instance costs almost nothing. `/ask` adds a search (free if it was just made) plus a little CPU while it waits for the provider. |
-| OpenAlex: 1,000 searches a day with a free key (not a Vercel limit) | Every new live question is two, so about 500 questions. Each instance stops itself at 900 requests; past the 1,000 OpenAlex answers 429 and live searches return "over their request limit" until the next day; the collections still work. A 429 can also be a short burst limit (too many requests in a second), which passes in seconds: the sentence the visitor gets says how long to wait. Without a key the budget is about 100 a day shared with whoever else is on the same address. Figures read from OpenAlex's response headers on 2026-12-06. |
+| 4 hours of active CPU | A search of a collection takes 2.3 to 3.4 seconds on the deploy, nearly all of it CPU, so about 4,000 to 6,000 searches. A live search is expected to cost more (3.5 to 5.5 seconds, not yet measured there), so roughly 2,600 to 4,100. A repeat within ten minutes on the same instance costs almost nothing. `/ask` adds a search (free if it was just made) plus a little CPU while it waits for the provider. |
+| OpenAlex: 1,000 requests a day with a free key (not a Vercel limit) | Every new live question is two, so about 500 questions. Each instance stops itself at 900 requests (about 450 questions); past the 1,000 OpenAlex answers 429 until the next day. A search that is refused returns Semantic Scholar's papers if it answered; otherwise, and for every search arriving while OpenAlex is being left alone, the reply is "over their request limit". The sentence says "try again in about 30 seconds" for the first two refusals and "later today or tomorrow" from the third in a row. The collections still work. A 429 can also be a short burst limit (too many requests in a second), which passes in seconds: the sentence the visitor gets says how long to wait. Without a key the budget is about 100 a day shared with whoever else is on the same address. Figures read from OpenAlex's response headers on 2026-12-06. |
 | 360 GB-hours of provisioned memory | 180 hours of an instance being alive at 2 GB. A slow `/ask` holds an instance for up to 3 minutes. |
 | 1 million function invocations | Every request counts, the page and `/topics` included. |
 | 100 GB of data transfer | Not a concern at this size. |
