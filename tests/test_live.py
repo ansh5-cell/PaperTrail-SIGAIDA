@@ -319,16 +319,16 @@ def test_ask_answers_from_papers_that_have_an_abstract_while_there_are_enough(mo
     monkeypatch.setattr(config, "ANTHROPIC_API_KEY", "offline-test-key")
     provider = install(monkeypatch, "anthropic", server_key="offline-test-key", reply="An answer [1].")
 
-    enough = local.post("/ask", json={"q": "q", "k": 2}).json()
+    enough = local.post("/ask", json={"q": "trial abstract", "k": 2}).json()
     assert titles(enough["papers"]) == ["Second", "Fourth"]  # two with something to read, in ranked order
     assert "Abstract: \n" not in provider.bodies[0]["messages"][0]["content"]
 
-    too_few = local.post("/ask", json={"q": "q", "k": 4}).json()
+    too_few = local.post("/ask", json={"q": "trial abstract", "k": 4}).json()
     assert titles(too_few["papers"]) == ["The trial everyone cites", "Second", "Fourth", "Fifth"]  # three have one; the best of the rest fills in
     prompt = provider.bodies[1]["messages"][0]["content"]
     assert f'<paper number="1">\n[1] The trial everyone cites (2020)\nAuthors: Ada Author, Ben Writer\nAbstract: {answer_module.NO_ABSTRACT}\n</paper>' in prompt
 
-    assert titles(local.get("/search", params={"q": "q", "k": 2}).json()["papers"]) == ["The trial everyone cites", "Another with no abstract"]  # /search shows them as ranked
+    assert titles(local.get("/search", params={"q": "trial abstract", "k": 2}).json()["papers"]) == ["The trial everyone cites", "Another with no abstract"]  # /search shows them as ranked
 
 
 def test_ask_calls_no_model_when_the_live_search_finds_nothing(monkeypatch, local):
@@ -770,7 +770,7 @@ def test_a_paper_with_no_abstract_is_kept_and_takes_one_from_the_other_source_if
         semantic_scholar=[item("Abstract only on Semantic Scholar", doi="10.1/x"), item("Blank on Semantic Scholar", abstract=None)],
     )
 
-    found = {paper["title"]: paper for paper in live.live_search("anything", k=10)}
+    found = {paper["title"]: paper for paper in live.live_search("abstract blank", k=10)}
 
     assert len(found) == 5
     assert found["Abstract only on Semantic Scholar"]["abstract"] == abstract("Abstract only on Semantic Scholar")
@@ -835,7 +835,7 @@ def test_between_papers_the_reranker_scores_alike_the_one_the_field_cites_comes_
 
 def test_citations_do_not_lift_a_paper_over_one_that_answers_the_question_much_better(monkeypatch):
     Sources(monkeypatch, openalex=[work("On the subject, cited ten times", year=2016, cites=10), work("Famous, about something nearby", year=2016, cites=30_000)])
-    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [9.5, 2.0])
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [9.5, 3.0])
     assert titles(live.live_search("q")) == ["On the subject, cited ten times", "Famous, about something nearby"]
 
 
@@ -848,16 +848,16 @@ def test_however_much_a_paper_is_cited_it_gains_no_more_than_the_cap(monkeypatch
 
 
 def test_citations_lift_only_a_paper_the_reranker_thinks_answers_the_question(monkeypatch):
-    """A paper scored -1.3 was shown among the first five for being cited. Now it is shown where its relevance puts it."""
-    Sources(monkeypatch, openalex=[work("Doubtful, cited ten times", cites=10), work("More doubtful, and famous", cites=30_000), work("Unlikely, and famous", cites=30_000)])
-    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [0.4, -0.1, -2.0])
-    assert titles(live.live_search("q")) == ["Doubtful, cited ten times", "More doubtful, and famous", "Unlikely, and famous"]
+    """A much-cited book on the Eastern Roman Empire (3.5) came third for the fall of the Western one. A paper that only just passes is shown where its relevance puts it."""
+    Sources(monkeypatch, openalex=[work("Doubtful, cited ten times", cites=10), work("More doubtful, and famous", cites=30_000), work("Only just shown, and famous", cites=30_000)])
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [3.0, 2.6, 2.5])
+    assert titles(live.live_search("q")) == ["Doubtful, cited ten times", "More doubtful, and famous", "Only just shown, and famous"]
 
     famous = Paper("t", "a", year=2016, citation_count=30_000)
-    full = live.citation_bonus(famous, 2026, relevance=2.0)
+    full = live.citation_bonus(famous, 2026, relevance=4.5)
     assert full == live.citation_bonus(famous, 2026, relevance=11.0) == 3.0
-    assert live.citation_bonus(famous, 2026, relevance=1.0) == pytest.approx(full / 2)  # in part between the two
-    assert live.citation_bonus(famous, 2026, relevance=0.0) == live.citation_bonus(famous, 2026, relevance=-2.5) == 0.0
+    assert live.citation_bonus(famous, 2026, relevance=3.5) == pytest.approx(full / 2)  # in part between the two
+    assert live.citation_bonus(famous, 2026, relevance=live.RELEVANCE_FLOOR) == live.citation_bonus(famous, 2026, relevance=-2.5) == 0.0
 
 
 @pytest.mark.parametrize(
@@ -1051,11 +1051,54 @@ def test_articles_books_and_chapters_are_ranked_as_equals(monkeypatch, kind):
 def test_a_paper_with_only_a_title_is_ranked_on_it_a_little_lower(monkeypatch):
     Sources(monkeypatch, openalex=[work("The trial everyone cites", abstract_inverted_index=None), work("A paper with an abstract")])
     monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [5.2, 5.0])
-    assert titles(live.live_search("q")) == ["A paper with an abstract", "The trial everyone cites"]
+    assert titles(live.live_search("trial")) == ["A paper with an abstract", "The trial everyone cites"]
 
     live.forget()
     monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [6.0, 5.0])
-    assert titles(live.live_search("q")) == ["The trial everyone cites", "A paper with an abstract"]
+    assert titles(live.live_search("trial")) == ["The trial everyone cites", "A paper with an abstract"]
+
+
+def test_a_title_with_no_abstract_must_name_half_of_what_the_question_is_about(monkeypatch):
+    """"Husbands, lovers and penguins: ... romantic comedy" scored 4.7 for a made-up question about penguins watching films."""
+    Sources(monkeypatch, openalex=[
+        work("Husbands, lovers and penguins: the romantic comedy since 1990", abstract_inverted_index=None),
+        work("Do penguins prefer romantic comedies? A field study", abstract_inverted_index=None),
+        work("Something else entirely, with an abstract"),
+    ])  # fmt: skip
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [4.7, 4.7, 4.7])
+
+    found = titles(live.live_search("Do penguins prefer watching romantic comedies?"))
+
+    assert found == ["Something else entirely, with an abstract", "Do penguins prefer romantic comedies? A field study"]
+
+
+@pytest.mark.parametrize(
+    ("question", "title", "share"),
+    [
+        ("Do penguins prefer watching romantic comedies?", "Husbands, lovers and penguins: the romantic comedy since 1990", 2 / 5),  # penguins and romantic; "comedy" is not "comedies"
+        ("Do penguins prefer watching romantic comedies?", "Husbands, lovers and penguins", 1 / 5),
+        ("Do hurricanes damage the economy of coastal cities?", "Hurricane impacts on coastal economies", 3 / 5),  # a plural, and the first six letters
+        ("statins", "The effect of a statin", 1.0),
+        ("statins", "Aspirin", 0.0),
+    ],
+)
+def test_how_much_of_a_question_a_title_names(question, title, share):
+    assert live.title_covers(live.search_terms(question), title) == pytest.approx(share)
+
+
+def test_the_same_candidates_come_out_in_the_same_order_whatever_order_they_arrived_in():
+    candidates = [live.Candidate(Paper(title, abstract(title), year=2020, citation_count=10), doi=f"10.1/{n}") for n, title in enumerate(["Beta", "Alpha", "Gamma", "Alpha"])]
+    scores = {"Alpha": 5.0, "Beta": 5.0, "Gamma": 6.0}
+    real = live.rerank_scores
+    live.rerank_scores = lambda q, texts: [scores[text.split(".")[0]] for text in texts]
+    try:
+        forwards = live.rank("q", candidates)
+        backwards = live.rank("q", candidates[::-1])
+    finally:
+        live.rerank_scores = real
+
+    assert titles(forwards) == ["Gamma", "Alpha", "Alpha", "Beta"]
+    assert [paper["paper_id"] for paper in forwards] == [paper["paper_id"] for paper in backwards]
 
 
 def test_similarity_is_the_cosine_between_the_question_and_each_returned_paper(monkeypatch):
@@ -2127,3 +2170,172 @@ def test_keys_are_not_in_a_successful_reply(monkeypatch):
 @pytest.mark.parametrize(("topic", "live_scope"), [(None, True), ("", True), ("  ", True), ("All research", True), ("ALL RESEARCH", True), ("LLMs & RAG", False), ("default", False), ("papers", False), ("All", False)])
 def test_which_topics_mean_look_it_up_now(topic, live_scope):
     assert retrieve.is_live(topic) is live_scope
+
+
+# --- What the browser test of the preview found ---------------------------------------------------
+
+
+@pytest.mark.parametrize("again", ["do statins prevent heart attacks", "Do Statins  Prevent Heart Attacks??", " Do statins prevent heart attacks. ", "Do statins, prevent heart-attacks?"])
+def test_case_spacing_and_punctuation_do_not_make_it_a_new_search(monkeypatch, again):
+    """The same question in lower case and without its question mark was fetched and ranked again."""
+    sources = Sources(monkeypatch, openalex=[work("Statins and heart attacks")])
+
+    first = live.live_search("Do statins prevent heart attacks?")
+
+    assert live.live_search(again) == first
+    assert len(sources.asked(OPENALEX_HOST)) == 1
+
+
+def test_capitals_that_change_what_is_searched_for_make_it_a_different_search(monkeypatch):
+    sources = Sources(monkeypatch, openalex=[work("Paper")])
+
+    live.live_search("Does IT governance improve hospital performance?")
+    live.live_search("does it governance improve hospital performance?")
+
+    asked = [call["params"]["search.title_and_abstract"] for call in sources.asked(OPENALEX_HOST)]
+    assert len(asked) == 2 and asked[0] != asked[1]  # "IT" is a search term and "it" is not
+
+
+def test_asking_for_semantic_scholars_papers_when_it_did_not_answer_says_so(monkeypatch):
+    """"No close matches from that source" was shown for a question whose results had included one of its papers."""
+    Sources(monkeypatch, openalex=[work("Found by OpenAlex")], semantic_scholar=Refused(429))
+
+    response = client.get("/search", params={"q": "q", "source": "semantic_scholar"})
+
+    assert response.json()["papers"] == []
+    assert response.json()["note"] == live.SEMANTIC_SCHOLAR_SILENT == "Semantic Scholar didn't respond. Try again or use All sources."
+    # The other source's filter, and no filter, are not Semantic Scholar's business
+    assert titles(client.get("/search", params={"q": "q", "source": "openalex"}).json()["papers"]) == ["Found by OpenAlex"]
+    assert "note" not in client.get("/search", params={"q": "q"}).json()
+
+
+def test_semantic_scholar_is_only_blamed_for_the_search_that_was_made(monkeypatch):
+    Sources(monkeypatch, openalex=[work("Found by OpenAlex", year=2020)], semantic_scholar=[item("Far from the question")])
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [5.0, -10.0])
+
+    answered = client.get("/search", params={"q": "q", "source": "semantic_scholar", "min_year": 2000}).json()
+
+    assert answered["papers"] == [] and answered["note"] == live.NOT_FROM_THAT_SOURCE
+
+
+def test_semantic_scholar_being_left_alone_after_a_refusal_counts_as_not_answering(monkeypatch):
+    sources = Sources(monkeypatch, openalex=[work("Found by OpenAlex")], semantic_scholar=Refused(429))
+    live.live_search("the first question")
+
+    response = client.get("/search", params={"q": "another question", "source": "semantic_scholar"})
+
+    assert len(sources.asked(SEMANTIC_SCHOLAR_HOST)) == 1  # it is resting, and wasn't asked again
+    assert response.json()["note"] == live.SEMANTIC_SCHOLAR_SILENT
+
+
+@pytest.mark.parametrize(
+    ("doi", "open_copy", "link"),
+    [
+        (None, {"landing_page_url": "https://repository.example/item/7", "pdf_url": "https://repository.example/item/7.pdf"}, "https://repository.example/item/7"),
+        (None, {"landing_page_url": None, "pdf_url": "https://repository.example/item/7.pdf"}, "https://repository.example/item/7.pdf"),
+        ("10.1/known", {"landing_page_url": "https://repository.example/item/7"}, "https://doi.org/10.1/known"),
+        (None, None, "https://search.ebscohost.example/login?id=7"),
+        (None, {"landing_page_url": "javascript:alert(1)", "pdf_url": 7}, "https://search.ebscohost.example/login?id=7"),
+        (None, "not a location", "https://search.ebscohost.example/login?id=7"),
+    ],
+)
+def test_a_work_with_no_doi_links_to_a_copy_anyone_can_open_when_openalex_knows_one(monkeypatch, doi, open_copy, link):
+    """Some results linked to a database that asks for a login."""
+    Sources(monkeypatch, openalex=[work("Paper", doi=doi, best_oa_location=open_copy, primary_location={"landing_page_url": "https://search.ebscohost.example/login?id=7", "source": None})])
+
+    (paper,) = live.live_search("q")
+
+    assert paper["url"] == link
+
+
+def test_openalex_is_asked_for_the_open_copy_of_each_work(monkeypatch):
+    sources = Sources(monkeypatch, openalex=[work("Paper")])
+    live.live_search("q")
+    assert "best_oa_location" in sources.params(OPENALEX_HOST)["select"].split(",")
+
+
+def test_the_deploys_models_start_loading_while_the_sources_are_asked_and_only_once(monkeypatch):
+    from papertrail.serving import models
+
+    loaded, order = [], []
+    monkeypatch.setattr(config, "SEARCH_BACKEND", "onnx")
+    monkeypatch.setattr(models, "warm", lambda: loaded.append(1))
+    monkeypatch.setattr(live, "_models_loading", None)
+    real_fetch = live.fetch_candidates
+    monkeypatch.setattr(live, "start_loading_models", lambda start=live.start_loading_models: order.append("models") or start())
+    monkeypatch.setattr(live, "fetch_candidates", lambda *a: order.append("sources") or real_fetch(*a))
+    Sources(monkeypatch, openalex=[work("Paper")])
+
+    live.live_search("one question")
+    live.live_search("another question")
+    live._models_loading.join(5)
+
+    assert loaded == [1] and order[:2] == ["models", "sources"]
+
+
+def test_models_that_cannot_be_loaded_ahead_of_time_do_not_stop_the_search(monkeypatch, caplog):
+    from papertrail.serving import models
+
+    def missing():
+        raise models.ModelsMissing("No model in /somewhere/private")
+
+    monkeypatch.setattr(config, "SEARCH_BACKEND", "onnx")
+    monkeypatch.setattr(models, "warm", missing)
+    monkeypatch.setattr(live, "_models_loading", None)
+    Sources(monkeypatch, openalex=[work("Paper")])
+
+    assert titles(live.live_search("q")) == ["Paper"]
+    assert "/somewhere/private" not in caplog.text
+
+
+def test_on_a_laptop_nothing_is_loaded_ahead_of_time(monkeypatch):
+    from papertrail.serving import models
+
+    monkeypatch.setattr(config, "SEARCH_BACKEND", "chroma")
+    monkeypatch.setattr(models, "warm", lambda: pytest.fail("torch's models load when they are first used"))
+    live.load_models()
+
+
+@pytest.mark.parametrize("semantic_scholar", [[item("Another")], Refused(429)])
+def test_a_search_openalex_answered_may_be_kept_by_a_shared_cache_for_ten_minutes(monkeypatch, semantic_scholar):
+    """On the deploy an exact repeat five minutes later reached a new instance, took 13.8 seconds and could come back in another order."""
+    Sources(monkeypatch, openalex=[work("Paper")], semantic_scholar=semantic_scholar)
+
+    response = client.get("/search", params={"q": "q"})
+
+    assert response.headers["cache-control"] == "public, max-age=0, s-maxage=600"
+    assert "set-cookie" not in response.headers
+    # Nothing close is an answer too, and so is a question with no words in it
+    assert client.get("/search", params={"q": "q", "min_year": 2090}).headers["cache-control"].startswith("public")
+    assert client.get("/search", params={"q": "???"}).headers["cache-control"].startswith("public")
+
+
+@pytest.mark.parametrize("semantic_scholar", [Refused(429), requests.ConnectionError("no route")])
+def test_being_told_semantic_scholar_did_not_respond_is_not_kept_by_a_shared_cache(monkeypatch, semantic_scholar):
+    """The reply says "try again", and a cache would answer the next try with the same sentence."""
+    Sources(monkeypatch, openalex=[work("Paper")], semantic_scholar=semantic_scholar)
+
+    silent = client.get("/search", params={"q": "q", "source": "semantic_scholar"})
+
+    assert silent.json()["note"] == live.SEMANTIC_SCHOLAR_SILENT and silent.headers["cache-control"] == "no-store"
+    assert client.get("/search", params={"q": "q", "source": "openalex"}).headers["cache-control"].startswith("public")
+
+
+def test_a_search_that_failed_or_was_made_without_openalex_is_not_kept_by_a_shared_cache(monkeypatch):
+    Sources(monkeypatch, openalex=503, semantic_scholar=[item("Only Semantic Scholar had this")])
+    without_openalex = client.get("/search", params={"q": "q"})
+    assert titles(without_openalex.json()["papers"]) == ["Only Semantic Scholar had this"] and without_openalex.headers["cache-control"] == "no-store"
+
+    live.forget()
+    Sources(monkeypatch, openalex=503, semantic_scholar=503)
+    failed = client.get("/search", params={"q": "another"})
+    assert failed.status_code == 502 and "public" not in failed.headers.get("cache-control", "")
+
+
+def test_a_search_of_a_collection_may_be_kept_by_a_shared_cache_and_an_answer_never(monkeypatch, local):
+    monkeypatch.setattr(api, "list_topics", lambda: [{"topic": "LLMs & RAG", "collection": "papers", "count": 190}])
+    monkeypatch.setattr(api, "search", lambda q, k, **filters: [])
+    monkeypatch.setattr(api, "answer", lambda q, k, **how: {"question": q, "answer": "yes [1]", "papers": []})
+
+    assert client.get("/search", params={"q": "q", "topic": "LLMs & RAG"}).headers["cache-control"] == "public, max-age=0, s-maxage=600"
+    assert local.post("/ask", json={"q": "q", "topic": "LLMs & RAG"}).headers["cache-control"] == "no-store"

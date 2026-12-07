@@ -11,9 +11,9 @@ command line call it directly, so their results don't depend on the network.
 
 from papertrail import search as index
 from papertrail.config import ALL_RESEARCH_TOPIC
-from papertrail.live import NO_CLOSE_MATCHES, LiveSearchError, live_search, nothing_found
+from papertrail.live import NO_CLOSE_MATCHES, LiveSearchError, live_search, nothing_found, settled
 
-__all__ = ["LIVE_TOPIC", "NO_CLOSE_MATCHES", "LiveSearchError", "is_live", "nothing_found", "search"]
+__all__ = ["LIVE_TOPIC", "NO_CLOSE_MATCHES", "LiveSearchError", "is_live", "nothing_found", "search", "worth_repeating"]
 
 # How /topics describes the live scope. It has no collection and nothing to count.
 LIVE_TOPIC = {"topic": ALL_RESEARCH_TOPIC, "collection": None, "count": None, "live": True}
@@ -29,3 +29,15 @@ def search(question: str, k: int = 5, topic: str | None = None, **filters) -> li
     if is_live(topic):
         return live_search(question, k, **filters)
     return index.search(question, k, topic=topic, **filters)
+
+
+def worth_repeating(
+    question: str, topic: str | None = None, source: str | None = None, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None
+) -> bool:
+    """Whether the search just made would give the same papers if made again in the next few minutes.
+
+    A collection always does: it is a file. A live search does when OpenAlex answered (see
+    live.settled). One made without it is the best that could be done just then, and nobody
+    should be handed it again from a cache when asking again would do better.
+    """
+    return not is_live(topic) or settled(question, source, min_year, max_year, min_citations)

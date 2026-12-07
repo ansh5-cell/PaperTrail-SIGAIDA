@@ -61,8 +61,9 @@ SEMANTIC_SCHOLAR_URL = semantic_scholar.API_URL
 # What OpenAlex is asked for. Type, language and the venue are shown on each result and used in
 # the ranking. Works with no abstract are asked for too: publishers keep many abstracts out of
 # OpenAlex (most of Elsevier's, so most of The Lancet), and a field's best-known paper is often
-# one of those. They are ranked on their title.
-OPENALEX_SELECT = openalex.SELECT + ",type,language"
+# one of those. They are ranked on their title. best_oa_location is where a copy can be read
+# without signing in: it is the link for a work that has no DOI (see openalex_link).
+OPENALEX_SELECT = openalex.SELECT + ",type,language,best_oa_location"
 # Never papers: left out at the source. Books and chapters stay, the humanities publish in them.
 # Retracted works are left out by OpenAlex itself; the filter says so in case that changes.
 OPENALEX_EXCLUDED_TYPES = (
@@ -138,10 +139,18 @@ OPENALEX_DAILY_CALLS_WITHOUT_KEY = 90
 RERANK_HEAD_CHARS = 500
 RERANK_TAIL_CHARS = 300
 # Below this no candidate is shown. A question nobody has written about still gets fifty papers
-# that share a word with it: for one such question the best of them scored -10, where a real
-# match scores +3 to +10. Papers worth showing were found down to about -2 (a book the question's
-# field starts from, whose abstract talks about something else), so the line is under those.
-RELEVANCE_FLOOR = -3.0
+# that share a word with it, and the reranker scores a paper that shares two of them ("Jazz cats"
+# for "do left-handed cats prefer jazz?") at 2 or so, where a paper on the question scores 3.5 to
+# 10. The line was at -3 until a made-up question came back with five such papers: on eight
+# made-up questions (eval/live_tuning_questions.json) it showed 42 papers and now shows 1.
+# The price: a paper on the subject that the reranker doubts (a book the field starts from,
+# whose abstract talks about something else, scored -2) is no longer shown either.
+RELEVANCE_FLOOR = 2.5
+# A candidate with only a title gives the reranker a dozen words to read, and it scored "Husbands,
+# lovers and penguins: ... romantic comedy" 4.7 for "do penguins prefer watching romantic
+# comedies?". So a title on its own must also name at least this share of the question's subject
+# words before it is shown.
+TITLE_ONLY_COVERS = 0.5
 # Citations per year, on a log scale: 1 a year adds 0.7, 10 a year 2.4, and from 19 a year
 # CITATION_MOST. On a pool where everything is on the subject the reranker gives fifteen papers
 # the same score to within two points, and without this their order is chance: a paper cited five
@@ -151,14 +160,16 @@ RELEVANCE_FLOOR = -3.0
 #   - it is capped. Uncapped it reached 5.7, where two papers on the subject are about 2 apart,
 #     and a much-cited paper next to the subject came above the papers on it.
 #   - it counts in full only from a relevance of CITATIONS_COUNT_IN_FULL, in part below that, and
-#     not at all at CITATIONS_COUNT_FROM or under. A paper the reranker doubts is shown, if it is
-#     shown, where its relevance puts it: citations never lift it.
+#     not at all at CITATIONS_COUNT_FROM (the floor) or under. A paper that only just passes is
+#     shown where its relevance puts it: citations never lift it. With the range at 0 to 2 a
+#     much-cited book on the Eastern Roman Empire (relevance 3.5) came third for the fall of the
+#     Western one, above papers on it.
 #   - a paper from this year or last has had no time to be cited, and is given NEW_PAPER_BONUS
 #     if it has earned less: a 2026 paper as relevant as the first result came tenth.
 CITATION_WEIGHT = 1.0
 CITATION_MOST = 3.0
-CITATIONS_COUNT_FROM = 0.0
-CITATIONS_COUNT_IN_FULL = 2.0
+CITATIONS_COUNT_FROM = 2.5
+CITATIONS_COUNT_IN_FULL = 4.5
 NEW_PAPER_BONUS = 1.5
 # The source's own order, on a log scale: first place costs nothing, thirtieth 0.85.
 PLACE_WEIGHT = 0.25
@@ -213,6 +224,9 @@ NO_CLOSE_MATCHES = (
 NO_WORDS = "Nothing to search for. The question has no words in it."
 ABSTRACTS_ONLY = "No matches. All research looks through abstracts only, so no other section of a paper can match. Choose a topic to search inside papers."
 NOT_FROM_THAT_SOURCE = "No close matches from that source. Try it without the source filter, or with other words."
+# Semantic Scholar is the source that often doesn't answer (it refuses when busy, with a key too).
+# Then a search for its papers alone has nothing to show, and "no close matches" would be untrue.
+SEMANTIC_SCHOLAR_SILENT = "Semantic Scholar didn't respond. Try again or use All sources."
 
 
 class LiveSearchError(Exception):
@@ -618,10 +632,26 @@ def bare_doi(doi) -> str:
     return doi
 
 
+def openalex_link(work: dict, link: str) -> str:
+    """The link for an OpenAlex work: its DOI, else a copy anyone can open, else what it had.
+
+    Without a DOI the collector's link is the page OpenAlex found the work on, and for some that
+    is a database that asks for a login (EBSCO). OpenAlex's open-access location, when it has
+    one, is a page a visitor can read.
+    """
+    if bare_doi(work.get("doi")):
+        return link
+    location = work.get("best_oa_location")
+    if not isinstance(location, dict):
+        return link
+    return web_url(text(location.get("landing_page_url"), 2000)) or web_url(text(location.get("pdf_url"), 2000)) or link
+
+
 def openalex_candidate(work: dict) -> Candidate | None:
     paper = tidy(openalex.parse_work(work))
     if paper is None:
         return None
+    paper = replace(paper, url=openalex_link(work, paper.url))
     location = work.get("primary_location")
     published_in = location.get("source") if isinstance(location, dict) else None
     venue = published_in.get("display_name") if isinstance(published_in, dict) else None
@@ -834,8 +864,8 @@ def over_limit(seconds: float | None = None) -> str:
     return OVER_LIMIT.format(when="in a minute" if seconds > 45 else f"in about {max(int(math.ceil(seconds / 5.0)) * 5, 5)} seconds")
 
 
-def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> tuple[list[Candidate], bool]:
-    """Make the three searches at once. Returns the candidates, OpenAlex's first, and whether OpenAlex answered.
+def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> tuple[list[Candidate], bool, bool]:
+    """Make the three searches at once. Returns the candidates, OpenAlex's first, whether OpenAlex answered, and whether Semantic Scholar did.
 
     OpenAlex's best-match search is the one that has to answer. Its most-cited search adds
     candidates when it answers too (it isn't asked for a while after a 429 of its own), and so
@@ -873,7 +903,7 @@ def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: in
         if getattr(failure, "status", None) != 429:
             raise LiveSearchError(UNAVAILABLE)
         raise LiveSearchError(over_limit() if _openalex_today.spent() else over_limit(_openalex.resting_for() or OPENALEX_CLOSED_SECONDS))
-    return (from_openalex or []) + (most_cited or []) + (from_semantic_scholar or []), from_openalex is not None
+    return (from_openalex or []) + (most_cited or []) + (from_semantic_scholar or []), from_openalex is not None, from_semantic_scholar is not None
 
 
 # --- Merging -----------------------------------------------------------------------------------
@@ -1089,6 +1119,31 @@ def ranked_lower(candidate: Candidate) -> bool:
     return bool(PERIODICAL.search(candidate.venue)) and len(candidate.paper.abstract.split()) < SHORT_ABSTRACT_WORDS
 
 
+def word_stem(word: str) -> str:
+    """A word without its plural s, which is as much as matching a question to a title needs."""
+    return word[:-1] if len(word) > 3 and word.endswith("s") else word
+
+
+def title_covers(terms: list[str], title: str) -> float:
+    """The share of the question's subject words that the title names, from 0 to 1.
+
+    A word counts when the title has it, give or take a plural, or has a word that starts with
+    its first six letters (economy, economies, economic).
+    """
+    subject = [word_stem(term) for term in terms if term not in PHRASING_WORDS] or [word_stem(term) for term in terms]
+    if not subject:
+        return 0.0
+    named = {word_stem(word) for word in title_key(title).split()}
+    return sum(term in named or (len(term) >= 6 and any(word.startswith(term[:6]) for word in named)) for term in subject) / len(subject)
+
+
+def worth_showing(candidate: Candidate, relevance: float, terms: list[str]) -> bool:
+    """Whether a candidate is close enough to the question to be a result: see RELEVANCE_FLOOR and TITLE_ONLY_COVERS."""
+    if relevance < RELEVANCE_FLOOR:
+        return False
+    return bool(candidate.paper.abstract) or title_covers(terms, candidate.paper.title) >= TITLE_ONLY_COVERS
+
+
 def adjustment(candidate: Candidate, this_year: int, relevance: float) -> float:
     """What is added to a candidate's relevance score for everything that isn't its text."""
     return (
@@ -1107,15 +1162,18 @@ def rank(
     A candidate the reranker scores below RELEVANCE_FLOOR is not returned, however few are left:
     an empty list means "no close matches", which is a truer answer than five papers that share
     a word with the question.
+
+    The same candidates always come out in the same order, whatever order they arrived in: papers
+    with the same score are put in order of title, then id.
     """
     usable = shortlist([c for c in candidates if passes(c.paper, min_year, max_year, min_citations)])
     if not usable:
         return []
     scores = rerank_scores(question, [rerank_text(c.paper) for c in usable])
     this_year = this_year or time.gmtime().tm_year  # given by the evaluation, whose stored candidates have a date
-    scored = [(score + adjustment(c, this_year, score), c) for score, c in zip(scores, usable) if score >= RELEVANCE_FLOOR]
-    # sorted() is stable, so equal scores stay in the order the sources gave
-    return [as_result(c) for _, c in sorted(scored, key=lambda pair: -pair[0])]
+    terms = search_terms(question)
+    scored = [(score + adjustment(c, this_year, score), c) for score, c in zip(scores, usable) if worth_showing(c, score, terms)]
+    return [as_result(c) for _, c in sorted(scored, key=lambda pair: (-round(pair[0], 6), title_key(pair[1].paper.title), paper_id(pair[1])))]
 
 
 # --- The cache ---------------------------------------------------------------------------------
@@ -1127,6 +1185,7 @@ class Kept:
 
     ranked: list[dict]
     similarity: dict[str, float] = field(default_factory=dict)
+    semantic_scholar_answered: bool = True  # False: it refused, was slow, or was being left alone
 
 
 class RecentSearches:
@@ -1177,10 +1236,48 @@ _in_flight_lock = threading.Lock()
 def cache_key(question: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> tuple:
     """What decides the ranked pool: the words of the question and the filters sent upstream.
 
-    Case and spacing don't count (the reranker ignores case too). k, source and section are
-    applied to the pool afterwards, so they aren't part of the key.
+    Case, spacing and punctuation don't count: "Do statins work?" and "do statins work" are one
+    search (the reranker ignores case too, and what is sent to the sources has no punctuation).
+    The search terms are part of the key because capitals can change them: "IT" is kept as an
+    abbreviation where "it" is dropped. k, source and section are applied to the pool afterwards,
+    so they aren't part of the key.
     """
-    return (" ".join(question.lower().split()), min_year, max_year, min_citations or None)
+    return (plain_query(question), tuple(search_terms(question)), min_year, max_year, min_citations or None)
+
+
+# The deploy loads its two models (90 MB each) the first time they are used, which on a new
+# instance took the first search about 2.5 seconds longer than the next. The sources take a
+# second or two to answer and need no CPU while they do, so the loading is started then.
+_models_loading: threading.Thread | None = None
+_models_lock = threading.Lock()
+
+
+def load_models() -> None:
+    """Load the reranker and the embedder now. Only the deploy's ONNX models: torch's load when first used."""
+    if config.SEARCH_BACKEND != "onnx":
+        return
+    try:
+        from papertrail.serving import models
+
+        models.warm()
+    except Exception as error:  # noqa: BLE001 - the search itself will say what is wrong, in its own words
+        log.warning("Live search: the models couldn't be loaded ahead of time: %s", type(error).__name__)
+
+
+def start_loading_models() -> None:
+    """Start load_models in the background, once per process, and return at once."""
+    global _models_loading
+    with _models_lock:
+        if _models_loading is None:
+            _models_loading = threading.Thread(target=load_models, name="live-search-models", daemon=True)
+            _models_loading.start()
+
+
+def wait_for_models() -> None:
+    """Let a load that was started finish, so that ranking doesn't start a second one beside it."""
+    loading = _models_loading
+    if loading is not None and loading.is_alive():
+        loading.join(timeout=IN_FLIGHT_SECONDS)
 
 
 def forget() -> None:
@@ -1197,9 +1294,12 @@ def forget() -> None:
 
 def find_and_rank(question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None) -> tuple[Kept, bool]:
     """Fetch, merge and rank. Returns the pool and whether it is worth keeping (OpenAlex answered)."""
-    candidates, complete = fetch_candidates(terms, min_year, max_year, min_citations)
+    start_loading_models()
+    candidates, complete, semantic_scholar_answered = fetch_candidates(terms, min_year, max_year, min_citations)
+    wait_for_models()
     try:
-        return Kept(rank(question, merge_candidates(candidates), min_year, max_year, min_citations)), complete
+        ranked = rank(question, merge_candidates(candidates), min_year, max_year, min_citations)
+        return Kept(ranked, semantic_scholar_answered=semantic_scholar_answered), complete
     except Exception:
         # A bug, or text from a source that nothing above foresaw. The caller gets a sentence and
         # nothing is cached, so one bad reply can't break this question for ten minutes.
@@ -1285,18 +1385,49 @@ def live_search(
     return with_similarity(question, kept, top)
 
 
-def nothing_found(question: str, source: str | None = None, section: str | None = None) -> str:
+def nothing_found(
+    question: str,
+    source: str | None = None,
+    section: str | None = None,
+    min_year: int | None = None,
+    max_year: int | None = None,
+    min_citations: int | None = None,
+) -> str:
     """The sentence that goes with an empty live result: why it is empty.
 
     "The sources had no paper close enough" is only true when a pool of papers was ranked and
     none passed. A question of punctuation, a section other than the abstract and a source
-    filter each empty the list for a reason of their own.
+    filter each empty the list for a reason of their own. So does Semantic Scholar not having
+    answered when its papers alone were asked for: the search just made is looked up to see.
     """
     if not searches_abstracts(section):
         return ABSTRACTS_ONLY
     if not search_terms(question):
         return NO_WORDS
-    return NOT_FROM_THAT_SOURCE if (source or "").strip() else NO_CLOSE_MATCHES
+    wanted = (source or "").strip().lower()
+    if not wanted:
+        return NO_CLOSE_MATCHES
+    kept = recent.get(cache_key(question, min_year, max_year, min_citations))
+    if wanted == "semantic_scholar" and kept is not None and not kept.semantic_scholar_answered:
+        return SEMANTIC_SCHOLAR_SILENT
+    return NOT_FROM_THAT_SOURCE
+
+
+def settled(question: str, source: str | None = None, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> bool:
+    """Whether the search just made for this question is one this module would itself repeat from its cache.
+
+    That is one OpenAlex answered: then asking again within ten minutes gives the same papers
+    here, so a shared cache may keep the reply too. Semantic Scholar not answering doesn't
+    unsettle it (it rarely answers, and the search is made to do without it), unless its papers
+    alone were asked for: then "try again" has to reach it. A question with nothing to search for
+    is settled: it never changes.
+    """
+    if not search_terms(question):
+        return True
+    kept = recent.get(cache_key(question, min_year, max_year, min_citations))
+    if kept is None:
+        return False
+    return kept.semantic_scholar_answered or (source or "").strip().lower() != "semantic_scholar"
 
 
 if __name__ == "__main__":

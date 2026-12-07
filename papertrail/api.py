@@ -20,7 +20,7 @@ from papertrail import access, config, logsafe
 from papertrail.answer import AnswerError, answer
 from papertrail.collectors.common import without_secrets
 from papertrail.config import topic_to_collection
-from papertrail.retrieve import LIVE_TOPIC, LiveSearchError, is_live, nothing_found, search
+from papertrail.retrieve import LIVE_TOPIC, LiveSearchError, is_live, nothing_found, search, worth_repeating
 from papertrail.search import index_size, list_topics
 
 log = logging.getLogger(__name__)
@@ -34,6 +34,9 @@ MAX_SEARCH_PAPERS = 20
 MAX_ASK_PAPERS = 10
 MAX_CITATIONS_FILTER = 10_000_000
 SOURCE_PATTERN = "^(arxiv|semantic_scholar|openalex)?$"
+# An answer is made with someone's key and is theirs: no cache, shared or private, should keep it.
+# The same goes for a search made while a source wasn't answering.
+NO_STORE = {"Cache-Control": "no-store"}
 SECTION_PATTERN = "^[A-Za-z ]{0,40}$"
 MAX_TOPIC_CHARS = 100
 # The largest valid /ask body (500 four-byte characters and every filter) is under 3 KB
@@ -233,6 +236,16 @@ def _filter_kwargs(
     return {k: v for k, v in raw.items() if v is not None and v != ""}
 
 
+# How long a shared cache (Vercel's CDN on the deploy) may answer a repeated search itself. The
+# live search keeps its own results for the same ten minutes, but per function instance, and the
+# deploy starts a new instance every minute or two: an exact repeat five minutes later took 13.8
+# seconds there and could come back in a different order. With this the repeat never reaches a
+# function. A search has no key and no visitor in it, so one cached reply fits everyone who asks
+# the same thing; /ask is never cached (NO_STORE below).
+SEARCH_CACHE_SECONDS = 600
+SHARED_CACHE = {"Cache-Control": f"public, max-age=0, s-maxage={SEARCH_CACHE_SECONDS}"}
+
+
 @app.get("/search")
 def search_papers(
     q: str = Query(..., min_length=1, max_length=MAX_QUESTION_CHARS, description="The question or topic to search for"),
@@ -243,12 +256,15 @@ def search_papers(
     min_citations: int | None = Query(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count"),
     source: str | None = Query(None, pattern=SOURCE_PATTERN, description="Filter by source (arxiv, semantic_scholar, openalex)"),
     section: str | None = Query(None, pattern=SECTION_PATTERN, description="Filter by matched section (abstract, methodology, results, etc.)"),
-) -> dict:
+) -> JSONResponse:
     """Papers for a question, from all research (looked up now) or from one collection.
 
     A live search depends on OpenAlex answering. When no source can be reached the reply is a 502
     with a sentence to show, not a traceback: nothing the source said is passed on. It returns
     only papers that are close to the question, so fewer than k, or none (then with a "note").
+
+    A reply that would be the same if asked again may be kept by a shared cache for ten minutes.
+    One made while OpenAlex was not answering may not: asking again is how to get a better one.
     """
     filters = _filter_kwargs(topic, min_year, max_year, min_citations, source, section)
     try:
@@ -261,8 +277,9 @@ def search_papers(
     if not papers and is_live(topic):
         # Why the list is empty, in words, so that it isn't mistaken for a failure or for "there
         # is no such research": usually the sources answered and nothing they had was close.
-        payload["note"] = nothing_found(q, source, section)
-    return payload
+        payload["note"] = nothing_found(q, source, section, min_year, max_year, min_citations)
+    repeatable = worth_repeating(q, topic, source, min_year, max_year, min_citations)
+    return JSONResponse(payload, headers=SHARED_CACHE if repeatable else NO_STORE)
 
 
 class Question(BaseModel):
@@ -280,10 +297,6 @@ class Question(BaseModel):
     min_citations: int | None = Field(None, ge=0, le=MAX_CITATIONS_FILTER, description="Minimum citation count")
     source: str | None = Field(None, pattern=SOURCE_PATTERN, description="Filter by source (arxiv, semantic_scholar, openalex)")
     section: str | None = Field(None, pattern=SECTION_PATTERN, description="Filter by matched section (abstract, methodology, results, etc.)")
-
-
-# The answer is made with someone's key and is theirs: no cache, shared or private, should keep it
-NO_STORE = {"Cache-Control": "no-store"}
 
 
 @app.post("/ask")
