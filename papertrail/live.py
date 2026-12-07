@@ -3,39 +3,48 @@
 Try it with:  python -m papertrail.live "do statins prevent a first heart attack?"
 
 The curated collections hold a few hundred AI papers collected ahead of time. This is the other
-scope, "All research": the question goes to OpenAlex (and to Semantic Scholar when it answers in
-time), which between them cover every field. They search by keyword, so what comes back shares
-words with the question and is a pool of candidates, not a ranking. The same cross-encoder that
-reranks the curated search reads each abstract next to the question and puts the pool in order.
+scope, "All research": the question's words go to OpenAlex (and to Semantic Scholar when it
+answers in time), which between them cover every field. They search by keyword, so what comes
+back shares words with the question and is a pool of candidates, not a ranking. The same
+cross-encoder that reranks the curated search reads each candidate next to the question, and
+the pool is put in order from that, how often each paper is cited and where the source placed it.
 
-    fetch_candidates   one call per source, side by side; only OpenAlex has to answer
-    merge_candidates   the same paper from both sources becomes one (DOI, then title)
-    rank               drop what the filters exclude, rerank, and weigh in the sources' own order
+    search_terms       the question's content words, with every trace of query syntax removed
+    fetch_candidates   two searches of OpenAlex and one of Semantic Scholar, side by side
+    merge_candidates   the same paper from both sources becomes one (DOI, then a careful title match)
+    rank               filters, a relevance floor, and the order
     live_search        the above behind a short-lived cache, returning what search() returns
 
 Nothing fetched is stored on disk. Everything that comes back from a source is third-party text:
-it is cut to a bounded size here, and papertrail/answer.py and the page treat it as untrusted the
-same way they treat an indexed paper.
+it is type-checked and cut to a bounded size here, and papertrail/answer.py and the page treat
+it as untrusted the same way they treat an indexed paper.
+
+python -m papertrail.evaluate_live measures this module on labelled questions; the numbers
+behind the constants below are in docs/superpowers/specs/2026-12-06-all-research-live-search-design.md.
 """
 
 import hashlib
 import json
 import logging
+import math
+import re
 import sys
 import threading
 import time
+import unicodedata
 from collections import OrderedDict
 from concurrent.futures import Future, ThreadPoolExecutor
-from dataclasses import dataclass
+from dataclasses import dataclass, field, replace
 
 import requests
+import urllib3
 
 from papertrail import config
-from papertrail.clean import clean_abstract
+from papertrail.clean import ABSTRACT_PREFIX, CITATION
 from papertrail.collectors import openalex, semantic_scholar
 from papertrail.collectors.common import phrase, without_secrets
 from papertrail.embeddings import embed
-from papertrail.merge import combine, normalize_title
+from papertrail.merge import combine
 from papertrail.rerank import rerank_scores
 from papertrail.schema import Paper
 from papertrail.search import web_url
@@ -46,60 +55,128 @@ log = logging.getLogger(__name__)
 OPENALEX_URL = openalex.API_URL
 SEMANTIC_SCHOLAR_URL = semantic_scholar.API_URL
 
-# How many candidates each source is asked for. The reranker reads every one of them, and that is
-# where the CPU goes: 30 abstracts take about half a second on a laptop with onnxruntime on one
-# thread, the same as a search of a collection, which takes 2.3 to 3.4 seconds on the deploy.
-# Fifty candidates changed one or two of the top five on some questions and cost two thirds
-# more. docs/superpowers/specs/2026-12-06-all-research-live-search-design.md has the measurements.
-OPENALEX_CANDIDATES = 30
-SEMANTIC_SCHOLAR_CANDIDATES = 15
+# What OpenAlex is asked for. Type, language and the venue are shown on each result and used in
+# the ranking. Works with no abstract are asked for too: publishers keep many abstracts out of
+# OpenAlex (most of Elsevier's, so most of The Lancet), and a field's best-known paper is often
+# one of those. They are ranked on their title.
+OPENALEX_SELECT = openalex.SELECT + ",type,language"
+# Never papers: left out at the source. Books and chapters stay, the humanities publish in them.
+# Retracted works are left out by OpenAlex itself; the filter says so in case that changes.
+OPENALEX_EXCLUDED_TYPES = (
+    "dissertation", "paratext", "editorial", "erratum", "retraction", "peer-review",
+    "dataset", "software", "supplementary-materials", "study-registration", "standard",
+)  # fmt: skip
+# Sometimes what a reader wants, more often not: kept, and ranked lower (DEMOTION below).
+DEMOTED_TYPES = frozenset({"preprint", "report", "other", "letter", "reference-entry", "book-review", "conference-abstract"})
 
-# A person is waiting, so nothing is retried and every wait has an end.
+# OpenAlex is searched twice, because one keyword search can't do both jobs:
+#   - any of the question's words, best match first. Finds the paper whose title is the question,
+#     and something for a question whose words never all appear in one abstract.
+#   - every one of the words, most cited first. Finds the papers a field builds on, which the
+#     first search ranks below newer papers that repeat the question's words more often.
+# On the twelve labelled questions the first search alone held 10 of the 23 landmark papers and
+# the two together 13; the second also costs a second request from the daily allowance.
+OPENALEX_CANDIDATES = 50
+OPENALEX_CITED_CANDIDATES = 25
+SEMANTIC_SCHOLAR_CANDIDATES = 15
+# How many candidates the reranker reads: the ones each search placed highest. The reranker is
+# where the CPU goes (about half a second for 30 on a laptop with onnxruntime on one thread, 2.5
+# to 4 seconds on a Vercel function). Reading 40 found no more of the landmark papers than 30.
+RERANK_POOL = 30
+
+# A person is waiting, so every wait has an end.
 CONNECT_TIMEOUT = 3.0
 READ_TIMEOUT = 6.0
 OPENALEX_SECONDS = 8.0  # the whole call, however slowly the bytes arrive
 SEMANTIC_SCHOLAR_SECONDS = 3.0  # a bonus source isn't worth waiting longer for
-# The most that is read from one response. Thirty works with every author and affiliation come to
-# a few hundred kilobytes; a reply much larger than that is not what was asked for.
+# The most that is read from one response, after decompression. Fifty works with every author
+# and affiliation come to about 600 KB; a reply much larger than that is not what was asked for.
 MAX_RESPONSE_BYTES = 4_000_000
+READ_CHUNK = 65536
 
 # A Semantic Scholar key allows one request a second (the collector keeps the same gap). A search
 # that arrives sooner goes without Semantic Scholar: making it wait would queue every visitor
-# behind the one before. After a "too many requests" or no answer in time it is left alone for a
-# minute, so a Semantic Scholar that is down slows one search and not every search.
+# behind the one before. After any failure it is left alone for a minute, so a Semantic Scholar
+# that is down or busy slows one search and not every search.
 SEMANTIC_SCHOLAR_GAP_SECONDS = 1.1
 SEMANTIC_SCHOLAR_REST_SECONDS = 60.0
 
-# Ranking. The reranker reads the title and the start of the abstract: on ten questions from ten
-# fields the first 1,200 characters gave the same top five as the whole abstract for a quarter
-# less CPU. Its order is then blended with the order the source gave (reciprocal rank fusion, the
-# source counting half as much). The reranker knows what the question asks; the source knows which
-# papers are central to a field, and without it a thesis nobody cites that repeats the question
-# in its title outranks the review everybody cites.
-RERANK_CHARS = 1200
-FUSION_CONSTANT = 60  # the usual one; it sets how fast a lower rank stops mattering
-SOURCE_WEIGHT = 0.5
+# OpenAlex answers 429 for two reasons: a burst (it says to retry in a second or two) and the
+# day's budget being spent (it doesn't). A short wait is taken once. Anything else closes OpenAlex
+# for as long as it asked, at most a minute, and searches in that time fail at once instead of
+# each spending a request to be told the same thing.
+OPENALEX_RETRY_WITHIN_SECONDS = 2.0
+OPENALEX_CLOSED_SECONDS = 30.0  # when a 429 doesn't say how long
+OPENALEX_CLOSED_AT_MOST = 60.0
+# A ceiling of our own on OpenAlex requests per UTC day, kept a little under what OpenAlex allows
+# (1,000 searches a day with a free key, about 100 without). A deploy has several instances and
+# each counts for itself, so this bounds a runaway instance, not the whole deploy.
+# OPENALEX_DAILY_CALLS in the environment overrides it.
+OPENALEX_DAILY_CALLS_WITH_KEY = 900
+OPENALEX_DAILY_CALLS_WITHOUT_KEY = 90
+
+# Ranking. Each candidate's score is the reranker's (a logit: how well the text answers the
+# question) plus a little for being cited and minus a little for being far down the source's own
+# results or of a kind that is rarely what a reader wants. Measured on eval/live_questions.json.
+#
+# The reranker reads the title with the start and the end of the abstract: structured abstracts
+# put their conclusion last, and the model reads about 2,000 characters at most.
+RERANK_HEAD_CHARS = 600
+RERANK_TAIL_CHARS = 600
+# Below this no candidate is shown. A question nobody has written about still gets fifty papers
+# that share a word with it: for one such question the best of them scored -10, where a real
+# match scores +3 to +10. Papers worth showing were found down to about -2 (a book the question's
+# field starts from, whose abstract talks about something else), so the line is under those.
+RELEVANCE_FLOOR = -3.0
+# Citations per year, on a log scale: 1 a year adds 0.7, 10 a year 2.4, 200 a year 5.3. On a pool
+# where everything is on the subject the reranker gives fifteen papers the same score to within a
+# point, and without this their order is chance: a paper cited five times came first and the one
+# the field cites 1,800 times came twenty-second. Raising it further kept finding more of the
+# landmark papers, which are landmarks because they are cited; it stops here so that a paper has
+# to be about the question before being cited can lift it.
+CITATION_WEIGHT = 1.0
+# The source's own order, on a log scale: first place costs nothing, thirtieth 0.85.
+PLACE_WEIGHT = 0.25
+# Preprints, reports and the like, and a candidate whose text isn't in English, which the
+# reranker (trained on English) scores more or less at random. Kept, but lower.
+DEMOTION = 1.5
+# A candidate with only a title to read. Often the best-known paper there is, so the cost is small.
+NO_ABSTRACT = 0.5
 
 # Bounds on third-party text. An abstract goes to the page and, on /ask, into a prompt somebody
 # pays for by the token.
-MAX_QUERY_CHARS = 300
+MAX_TERMS = 12
+MAX_TERM_CHARS = 40
 MAX_TITLE_CHARS = 300
 MAX_ABSTRACT_CHARS = 2500
 MAX_AUTHORS = 10
 MAX_AUTHOR_CHARS = 100
+MAX_VENUE_CHARS = 120
+MIN_ABSTRACT_WORDS = 8
 
 # Recent searches, so that Search followed by Ask, or the same question from the next visitor,
 # costs no request and no reranking. Small and short-lived: an entry is a few dozen abstracts.
 CACHE_SECONDS = 600.0
 CACHE_ENTRIES = 64
+# How long a search waits for an identical one that is already under way before giving up
+IN_FLIGHT_SECONDS = 20.0
 
 UNAVAILABLE = (
     "The paper sources (OpenAlex and Semantic Scholar) couldn't be reached just now. "
     "Try again in a minute, or pick one of the collections, which don't need them."
 )
 OVER_LIMIT = (
-    "The paper sources are over their request limit for now. "
-    "Try again later, or pick one of the collections, which don't need them."
+    "The paper sources are over their request limit. "
+    "Try again {when}, or pick one of the collections, which don't need them."
+)
+WENT_WRONG = (
+    "Something went wrong while ranking the papers that were found. "
+    "Try again, or pick one of the collections."
+)
+# What /search adds to an empty live result, and what the page shows for one
+NO_CLOSE_MATCHES = (
+    "No close matches. The sources had no paper that addresses this question closely enough to show. "
+    "Try other words, a broader question, or looser filters."
 )
 
 
@@ -108,20 +185,28 @@ class LiveSearchError(Exception):
 
 
 class SourceFailed(Exception):
-    """One source didn't give a usable answer. `status` is the HTTP status when there was one."""
+    """One source didn't give a usable answer.
 
-    def __init__(self, reason: str, status: int | None = None):
+    `status` is the HTTP status when there was one, and `retry_after` the seconds a 429 asked for.
+    """
+
+    def __init__(self, reason: str, status: int | None = None, retry_after: float | None = None):
         super().__init__(reason)
         self.status = status
+        self.retry_after = retry_after
 
 
 @dataclass
 class Candidate:
-    """A paper as a source returned it: the DOI that says which paper it is, and its place in that source's results."""
+    """A paper as a source returned it, with what the ranking and the merge need to know about it."""
 
     paper: Paper
     doi: str = ""
-    place: int = 1
+    place: int = 1  # its position in the results it came in, 1 first; the best of them once merged
+    kind: str = ""  # OpenAlex's type: article, review, book-chapter, preprint...
+    language: str = ""  # of the title and abstract, as OpenAlex reports it: "en", "de"...
+    venue: str = ""  # the journal, conference or repository
+    ids: frozenset = field(default_factory=frozenset)  # every DOI and OpenAlex id merged into this candidate
 
 
 def now() -> float:
@@ -129,38 +214,89 @@ def now() -> float:
     return time.monotonic()
 
 
+def wait(seconds: float) -> None:
+    """The one pause there is: before the single retry OpenAlex invited. Tests replace it."""
+    time.sleep(seconds)
+
+
+def today() -> str:
+    """The UTC date the daily OpenAlex count belongs to. Tests replace it."""
+    return time.strftime("%Y-%m-%d", time.gmtime())
+
+
 # --- What is sent ------------------------------------------------------------------------------
+
+# Words that say nothing about the subject. OpenAlex requires every word of a search unless told
+# otherwise, so "what role did the printing press play in..." only found papers whose text
+# contains "role" and "play". The search below asks for any of the words instead, and leaves these
+# out so that a paper isn't found for sharing only an "effect" or a "much" with the question.
+STOPWORDS = frozenset(
+    """
+    a about after all also am an and any are as at be because been before being between both but by can could
+    did do does doing during each for from had has have having how i if in into is it its may me might more most
+    much my no nor not of on once one only or other our out over own s same shall she should so some such t than
+    that the their them then there these they this those through to too under until up us very was we were what
+    when where which while who whom why will with within without would you your
+    affect affects affected cause causes caused effect effects impact impacts influence influences influenced
+    role roles play plays played evidence known happen happens happened really ever
+    """.split()
+)
 
 
 def plain_query(question: str) -> str:
-    """The question as plain lower-case words, safe to hand to either source's search.
+    """The question as plain lower-case words, with nothing left that a search could read as syntax.
 
     Both searches have a query language, and the question is typed by a visitor. phrase() removes
     the characters that mean something in it (quotes, "|", "*", ":", parentheses and the rest).
-    Lower case turns OpenAlex's AND, OR and NOT into ordinary words. Hyphens become spaces:
-    Semantic Scholar finds nothing for a hyphenated term, and a leading one means "without".
+    Lower case turns OpenAlex's AND, OR and NOT into ordinary words. Hyphens become spaces
+    (Semantic Scholar finds nothing for a hyphenated term, and a leading one can mean "without"),
+    and so do the dots, commas and apostrophes phrase() keeps: "..." is not a question.
     """
-    words = phrase(question).replace("-", " ").lower().split()
-    return " ".join(words)[:MAX_QUERY_CHARS].strip()
+    return " ".join(re.sub(r"[-.,']", " ", phrase(question)).lower().split())
 
 
-def openalex_params(query: str, min_year: int | None, max_year: int | None, min_citations: int | None) -> dict:
-    """The question goes in `search`. `filter` is built from whole numbers only, never from text."""
-    filters = ["has_abstract:true"]
+def search_terms(question: str) -> list[str]:
+    """The words of the question that say what it is about, each once, in order. [] if there are none.
+
+    If every word is a stopword ("who am I?") the words themselves are used: better a poor
+    search than none.
+    """
+    words = [word[:MAX_TERM_CHARS] for word in plain_query(question).split()]
+    terms = [word for word in words if word not in STOPWORDS] or words
+    return list(dict.fromkeys(terms))[:MAX_TERMS]
+
+
+def openalex_params(
+    terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None, every_word: bool = False
+) -> dict:
+    """A search of titles and abstracts: for any of the terms, best matches first, or for every one of them, most cited first.
+
+    The terms are plain words (search_terms). OpenAlex requires all the words it is given unless
+    they are joined with OR, which is added here. They are the value of one parameter. `filter`
+    and `sort` are built from fixed text and whole numbers only, never from what was typed.
+    """
+    filters = ["is_retracted:false"] + [f"type:!{kind}" for kind in OPENALEX_EXCLUDED_TYPES]
     if min_year is not None:
         filters.append(f"publication_year:>{int(min_year) - 1}")
     if max_year is not None:
         filters.append(f"publication_year:<{int(max_year) + 1}")
     if min_citations:
         filters.append(f"cited_by_count:>{int(min_citations) - 1}")
-    params = {"search": query, "filter": ",".join(filters), "select": openalex.SELECT, "per-page": OPENALEX_CANDIDATES}
+    params: dict = {
+        "search.title_and_abstract": " ".join(terms) if every_word else " OR ".join(terms),
+        "filter": ",".join(filters),
+        "select": OPENALEX_SELECT,
+        "per-page": OPENALEX_CITED_CANDIDATES if every_word else OPENALEX_CANDIDATES,
+    }
+    if every_word:
+        params["sort"] = "cited_by_count:desc"
     if config.OPENALEX_API_KEY:
         params["api_key"] = config.OPENALEX_API_KEY
     return params
 
 
-def semantic_scholar_params(query: str, min_year: int | None, max_year: int | None, min_citations: int | None) -> dict:
-    params: dict = {"query": query, "fields": semantic_scholar.FIELDS, "limit": SEMANTIC_SCHOLAR_CANDIDATES}
+def semantic_scholar_params(terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> dict:
+    params: dict = {"query": " ".join(terms), "fields": semantic_scholar.FIELDS, "limit": SEMANTIC_SCHOLAR_CANDIDATES}
     if min_year is not None or max_year is not None:
         first = "" if min_year is None else int(min_year)
         last = "" if max_year is None else int(max_year)
@@ -173,114 +309,172 @@ def semantic_scholar_params(query: str, min_year: int | None, max_year: int | No
 # --- Fetching ----------------------------------------------------------------------------------
 
 
+def seconds_asked_for(response) -> float | None:
+    """The whole seconds a Retry-After header asks for, or None if it is missing or a date."""
+    asked = str(response.headers.get("Retry-After", "")).strip()
+    return float(asked) if asked.isdigit() else None
+
+
 def get_json(url: str, params: dict, headers: dict | None, seconds: float) -> dict:
-    """One GET, no retries, no redirects, and no more than MAX_RESPONSE_BYTES read.
+    """One GET, no retries, no redirects, at most MAX_RESPONSE_BYTES read, and done within `seconds`.
 
     `requests` times each wait for bytes, not the whole download, so a server that sends a byte
-    every few seconds could hold the call open for as long as it liked. The clock is checked
-    between chunks to end that at `seconds`.
+    every few seconds could hold the call open for as long as it liked. The body is therefore read
+    as it arrives (read1 returns what one read of the socket gave, it doesn't wait to fill a
+    buffer) and the clock is checked after every read. The longest the call can outlive `seconds`
+    is one read timeout.
     """
     give_up_at = now() + seconds
     with requests.get(
         url, params=params, headers=headers, timeout=(CONNECT_TIMEOUT, min(READ_TIMEOUT, seconds)), allow_redirects=False, stream=True
     ) as response:
         if response.status_code != 200:
-            raise SourceFailed(f"HTTP {response.status_code}", response.status_code)
+            raise SourceFailed(f"HTTP {response.status_code}", response.status_code, seconds_asked_for(response))
         body = bytearray()
-        for chunk in response.iter_content(chunk_size=65536):
+        while True:
+            if now() > give_up_at:
+                raise SourceFailed("the response took too long to arrive")
+            try:
+                chunk = response.raw.read1(READ_CHUNK, decode_content=True)
+            except (urllib3.exceptions.HTTPError, OSError) as error:
+                # Reading past requests means its errors aren't translated; say no more than the kind
+                raise SourceFailed(f"the connection failed while the response was being read ({type(error).__name__})") from None
+            if not chunk:
+                break
             body += chunk
             if len(body) > MAX_RESPONSE_BYTES:
                 raise SourceFailed("the response was larger than any search result should be")
-            if now() > give_up_at:
-                raise SourceFailed("the response took too long to arrive")
     data = json.loads(bytes(body))
     if not isinstance(data, dict):
         raise SourceFailed("the response wasn't a JSON object")
     return data
 
 
-def cut(text: str, limit: int) -> str:
+def results_in(data: dict, name: str) -> list:
+    """The list of results in a reply. A reply without one is a failure, not "nothing found"."""
+    found = data.get(name)
+    if not isinstance(found, list):
+        raise SourceFailed(f"the response had no list of {name}")
+    return found
+
+
+def text(value, limit: int) -> str:
+    """A string from a source on one line, cut to `limit`, safe to encode. "" for anything else.
+
+    JSON can carry half of a surrogate pair ("\\ud83d" alone). Python accepts it in a str and
+    then fails when the response is encoded, so it is replaced here.
+    """
+    if not isinstance(value, str):
+        return ""
+    return cut(" ".join(value.encode("utf-8", "replace").decode("utf-8").split()), limit)
+
+
+def cut(value: str, limit: int) -> str:
     """The text, ended at a word and marked with "…" if it was longer than `limit` characters."""
-    if len(text) <= limit:
-        return text
-    return text[:limit].rsplit(" ", 1)[0].rstrip() + " …"
+    if len(value) <= limit:
+        return value
+    return value[:limit].rsplit(" ", 1)[0].rstrip() + " …"
+
+
+# Scripts written without spaces between words, where counting words says nothing about length
+UNSPACED = re.compile(r"[฀-๿぀-ヿ㐀-鿿가-힯]")
+# Text some repositories put where the abstract goes. Narrower than papertrail/clean.py: that
+# list was made for AI papers, and "embargo" is a subject in economics.
+NOT_AN_ABSTRACT = re.compile(r"was exported from|this report was prepared as an account of|^no abstract( is)? available", re.IGNORECASE)
+
+
+def live_abstract(value) -> str:
+    """A tidied abstract, or "" if the text isn't one. The candidate is kept either way.
+
+    Shorter texts pass than in the curated collections (8 words, not 15), and a text in a script
+    without spaces is measured in characters.
+    """
+    abstract = ABSTRACT_PREFIX.sub("", text(value, MAX_ABSTRACT_CHARS * 2))
+    long_enough = len(abstract.split()) >= MIN_ABSTRACT_WORDS or (UNSPACED.search(abstract) and len(abstract) >= 4 * MIN_ABSTRACT_WORDS)
+    if not long_enough or NOT_AN_ABSTRACT.search(abstract) or CITATION.search(abstract):
+        return ""
+    return cut(abstract, MAX_ABSTRACT_CHARS)
+
+
+def whole_number(value, lowest: int, highest: int) -> int | None:
+    """The value if it is an integer in a believable range, else None."""
+    if isinstance(value, int) and not isinstance(value, bool) and lowest <= value <= highest:
+        return value
+    return None
 
 
 def tidy(paper: Paper) -> Paper | None:
-    """A paper from a source with every field the right type and a bounded size; None if unusable.
+    """A paper from a source with every field the right type and a bounded size; None if it has no title.
 
-    The sources are trusted to be up, not to be right: a title that is a number or an author
-    list a megabyte long would otherwise reach the reranker, the page and the prompt.
+    The sources are trusted to be up, not to be right: a title that is a number, a year with four
+    thousand digits or an author list a megabyte long would otherwise reach the reranker, the
+    page and the prompt.
     """
-    if not isinstance(paper.title, str) or not isinstance(paper.abstract, str) or not paper.title.strip():
+    title = text(paper.title, MAX_TITLE_CHARS)
+    if not title:
         return None
-
-    def whole_number(value) -> int | None:
-        return value if isinstance(value, int) and not isinstance(value, bool) else None
-
+    authors = paper.authors if isinstance(paper.authors, list) else []
     return Paper(
-        title=cut(paper.title, MAX_TITLE_CHARS),
-        abstract=cut(clean_abstract(paper.abstract[: MAX_ABSTRACT_CHARS * 2]), MAX_ABSTRACT_CHARS),
-        authors=[a[:MAX_AUTHOR_CHARS] for a in paper.authors if isinstance(a, str)][:MAX_AUTHORS],
-        year=whole_number(paper.year),
+        title=title,
+        abstract=live_abstract(paper.abstract),
+        authors=[name for name in (text(a, MAX_AUTHOR_CHARS) for a in authors[: MAX_AUTHORS * 3]) if name][:MAX_AUTHORS],
+        year=whole_number(paper.year, 1000, 2200),
         source=paper.source,
-        citation_count=whole_number(paper.citation_count),
-        url=web_url(paper.url if isinstance(paper.url, str) else ""),
+        citation_count=whole_number(paper.citation_count, 0, 10**8),
+        url=web_url(text(paper.url, 2000)),
     )
 
 
 def bare_doi(doi) -> str:
     """A DOI without its resolver address and in lower case, so both sources' forms compare equal."""
-    if not isinstance(doi, str):
-        return ""
-    doi = doi.strip().lower()
+    doi = text(doi, 300).lower()
     for prefix in ("https://doi.org/", "http://doi.org/", "https://dx.doi.org/", "http://dx.doi.org/", "doi:"):
         doi = doi.removeprefix(prefix)
     return doi
 
 
-def candidates_from(items, parse, doi_of) -> list[Candidate]:
+def openalex_candidate(work: dict) -> Candidate | None:
+    paper = tidy(openalex.parse_work(work))
+    if paper is None:
+        return None
+    location = work.get("primary_location")
+    published_in = location.get("source") if isinstance(location, dict) else None
+    venue = published_in.get("display_name") if isinstance(published_in, dict) else None
+    doi = bare_doi(work.get("doi"))
+    ids = frozenset({doi, text(work.get("id"), 100)} - {""})
+    return Candidate(paper, doi, kind=text(work.get("type"), 40), language=text(work.get("language"), 12), venue=text(venue, MAX_VENUE_CHARS), ids=ids)
+
+
+def semantic_scholar_candidate(item: dict) -> Candidate | None:
+    paper = tidy(semantic_scholar.parse_item(item))
+    if paper is None:
+        return None
+    doi = bare_doi((item.get("externalIds") or {}).get("DOI"))
+    return Candidate(paper, doi, venue=text(item.get("venue"), MAX_VENUE_CHARS), ids=frozenset({doi} - {""}))
+
+
+def candidates_from(items: list, parse) -> list[Candidate]:
     """Parse each item a source returned, leaving out any that isn't shaped like a paper."""
-    found = []
-    for item in items if isinstance(items, list) else []:
+    found: list[Candidate] = []
+    for item in items:
         try:
-            paper = tidy(parse(item))
-            doi = bare_doi(doi_of(item))
+            candidate = parse(item)
         except (AttributeError, KeyError, TypeError, ValueError):
             continue
-        if paper is not None:
-            found.append(Candidate(paper, doi, place=len(found) + 1))
+        if candidate is not None:
+            found.append(replace(candidate, place=len(found) + 1))
     return found
 
 
-def fetch_openalex(query: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> list[Candidate]:
-    data = get_json(OPENALEX_URL, openalex_params(query, min_year, max_year, min_citations), None, OPENALEX_SECONDS)
-    return candidates_from(data.get("results"), openalex.parse_work, lambda work: work.get("doi"))
-
-
-def fetch_semantic_scholar(query: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> list[Candidate]:
-    headers = {"x-api-key": config.SEMANTIC_SCHOLAR_API_KEY} if config.SEMANTIC_SCHOLAR_API_KEY else None
-    params = semantic_scholar_params(query, min_year, max_year, min_citations)
-    try:
-        data = get_json(SEMANTIC_SCHOLAR_URL, params, headers, SEMANTIC_SCHOLAR_SECONDS)
-    except SourceFailed as failure:
-        if failure.status == 429:
-            _semantic_scholar.rest(SEMANTIC_SCHOLAR_REST_SECONDS)
-        raise
-    finally:
-        _semantic_scholar.rest(SEMANTIC_SCHOLAR_GAP_SECONDS)
-    return candidates_from(data.get("data"), semantic_scholar.parse_item, lambda item: (item.get("externalIds") or {}).get("DOI"))
-
-
 class Pacing:
-    """Lets one caller through at a time, with a gap before the next. Shared by every request thread."""
+    """Says when a source may be asked again. Shared by every request thread; never waits."""
 
     def __init__(self):
         self._lock = threading.Lock()
         self._free_at = 0.0
 
     def take_turn(self, gap: float) -> bool:
-        """True if a request may go now; the next one may go `gap` seconds later. Never waits."""
+        """True if a request may go now; the next one may go `gap` seconds later."""
         with self._lock:
             if now() < self._free_at:
                 return False
@@ -292,16 +486,93 @@ class Pacing:
         with self._lock:
             self._free_at = max(self._free_at, now() + seconds)
 
+    def resting_for(self) -> float:
+        """Seconds until a request may go; 0 if one may go now."""
+        with self._lock:
+            return max(self._free_at - now(), 0.0)
+
     def reset(self) -> None:
         with self._lock:
             self._free_at = 0.0
 
 
+class DailyCount:
+    """Counts requests in the current UTC day and refuses once the day's allowance is spent."""
+
+    def __init__(self):
+        self._lock = threading.Lock()
+        self._day = ""
+        self._made = 0
+
+    def allowance(self) -> int:
+        if config.OPENALEX_DAILY_CALLS > 0:
+            return config.OPENALEX_DAILY_CALLS
+        return OPENALEX_DAILY_CALLS_WITH_KEY if config.OPENALEX_API_KEY else OPENALEX_DAILY_CALLS_WITHOUT_KEY
+
+    def spent(self) -> bool:
+        with self._lock:
+            return self._day == today() and self._made >= self.allowance()
+
+    def count_one(self) -> bool:
+        """Count a request about to be made. False, and nothing counted, if the day is spent."""
+        with self._lock:
+            if self._day != today():
+                self._day, self._made = today(), 0
+            if self._made >= self.allowance():
+                return False
+            self._made += 1
+            return True
+
+    def reset(self) -> None:
+        with self._lock:
+            self._day, self._made = "", 0
+
+
 _semantic_scholar = Pacing()
+_openalex = Pacing()  # only ever rests: after a 429, for as long as OpenAlex asked
+_openalex_today = DailyCount()
 
 
-def _outcome(name: str, call: Future | None, wait: float) -> tuple[list[Candidate] | None, int | None]:
-    """What a source returned, or None with the HTTP status (if any) when it didn't.
+def fetch_openalex(
+    terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None, every_word: bool = False
+) -> list[Candidate]:
+    params = openalex_params(terms, min_year, max_year, min_citations, every_word)
+    for attempt in (1, 2):
+        if not _openalex_today.count_one():
+            raise SourceFailed("this instance's OpenAlex allowance for today is spent", 429)
+        try:
+            data = get_json(OPENALEX_URL, params, None, OPENALEX_SECONDS)
+            break
+        except SourceFailed as failure:
+            if failure.status != 429:
+                raise
+            asked = failure.retry_after
+            if attempt == 1 and asked is not None and asked <= OPENALEX_RETRY_WITHIN_SECONDS:
+                wait(asked)
+                continue
+            _openalex.rest(min(OPENALEX_CLOSED_SECONDS if asked is None else asked, OPENALEX_CLOSED_AT_MOST))
+            raise
+    return candidates_from(results_in(data, "results"), openalex_candidate)
+
+
+def fetch_semantic_scholar(terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> list[Candidate]:
+    headers = {"x-api-key": config.SEMANTIC_SCHOLAR_API_KEY} if config.SEMANTIC_SCHOLAR_API_KEY else None
+    params = semantic_scholar_params(terms, min_year, max_year, min_citations)
+    try:
+        data = get_json(SEMANTIC_SCHOLAR_URL, params, headers, SEMANTIC_SCHOLAR_SECONDS)
+        found = results_in(data, "data")
+    except Exception:
+        # Refused, unreachable, slow or not making sense: whichever it is, give it a minute
+        _semantic_scholar.rest(SEMANTIC_SCHOLAR_REST_SECONDS)
+        raise
+    finally:
+        # The gap is measured from the end of a request too, as the collector measures it
+        _semantic_scholar.rest(SEMANTIC_SCHOLAR_GAP_SECONDS)
+    return candidates_from(found, semantic_scholar_candidate)
+
+
+def _outcome(name: str, call: Future | None, wait: float) -> tuple[list[Candidate] | None, Exception | None]:
+    """What a source returned, or None and the reason when it didn't.
 
     Nothing a source does is allowed to stop the search: a refusal, a timeout, an answer that
     isn't JSON and a bug in the parsing all end here, as a line in the log with any key blanked.
@@ -310,71 +581,158 @@ def _outcome(name: str, call: Future | None, wait: float) -> tuple[list[Candidat
         return None, None
     try:
         return call.result(timeout=max(wait, 0.0)), None
-    except TimeoutError:
+    except TimeoutError as error:
         log.warning("Live search: %s didn't answer in time.", name)
+        return None, error
     except Exception as error:  # noqa: BLE001 - see the docstring
         log.warning("Live search: %s failed: %s: %s", name, type(error).__name__, without_secrets(error))
-        return None, getattr(error, "status", None)
-    return None, None
+        return None, error
 
 
-def fetch_candidates(query: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> tuple[list[Candidate], bool]:
-    """Ask both sources at once. Returns the candidates, OpenAlex's first, and whether OpenAlex answered.
+def over_limit(seconds: float | None = None) -> str:
+    """The sentence for a visitor when OpenAlex won't take more requests, with when to come back."""
+    if seconds is None:
+        return OVER_LIMIT.format(when="tomorrow")
+    return OVER_LIMIT.format(when="in a minute" if seconds > 45 else f"in about {max(int(math.ceil(seconds / 5.0)) * 5, 5)} seconds")
 
-    OpenAlex is the one that has to answer. Semantic Scholar adds candidates when it is allowed a
-    turn and replies within its few seconds; otherwise the search goes on without it.
+
+def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> tuple[list[Candidate], bool]:
+    """Make the three searches at once. Returns the candidates, OpenAlex's first, and whether OpenAlex answered.
+
+    OpenAlex's best-match search is the one that has to answer. Its most-cited search adds
+    candidates when it answers too, and so does Semantic Scholar when it is allowed a turn and
+    replies within its few seconds; otherwise the search goes on without them. If the best-match
+    search fails, whatever the others found is used; if that is nothing, the search has failed.
+    While OpenAlex has said to stay away, or today's allowance is spent, nothing is asked at all.
     """
+    if _openalex.resting_for() > 0:
+        raise LiveSearchError(over_limit(_openalex.resting_for()))
+    if _openalex_today.spent():
+        raise LiveSearchError(over_limit())
+
     started = now()
-    workers = ThreadPoolExecutor(max_workers=2, thread_name_prefix="live-search")
+    workers = ThreadPoolExecutor(max_workers=3, thread_name_prefix="live-search")
     try:
-        primary = workers.submit(fetch_openalex, query, min_year, max_year, min_citations)
+        primary = workers.submit(fetch_openalex, terms, min_year, max_year, min_citations)
+        cited = workers.submit(fetch_openalex, terms, min_year, max_year, min_citations, True)
         bonus = None
         if _semantic_scholar.take_turn(SEMANTIC_SCHOLAR_GAP_SECONDS):
-            bonus = workers.submit(fetch_semantic_scholar, query, min_year, max_year, min_citations)
-        from_openalex, status = _outcome("OpenAlex", primary, OPENALEX_SECONDS + 1.0)
+            bonus = workers.submit(fetch_semantic_scholar, terms, min_year, max_year, min_citations)
+        # Each wait is measured from the start: time spent waiting for one is time the other had too
+        from_openalex, failure = _outcome("OpenAlex", primary, started + OPENALEX_SECONDS + 1.0 - now())
+        most_cited, _ = _outcome("OpenAlex (most cited)", cited, started + OPENALEX_SECONDS + 1.0 - now())
         from_semantic_scholar, _ = _outcome("Semantic Scholar", bonus, started + SEMANTIC_SCHOLAR_SECONDS - now())
         if bonus is not None and not bonus.done():
             _semantic_scholar.rest(SEMANTIC_SCHOLAR_REST_SECONDS)
     finally:
-        # A call still running is left to reach its own timeout; nobody is waiting for it
+        # A call still running is left to reach its own time limit; nobody is waiting for it
         workers.shutdown(wait=False, cancel_futures=True)
 
-    if from_openalex is None and from_semantic_scholar is None:
-        raise LiveSearchError(OVER_LIMIT if status == 429 else UNAVAILABLE)
-    return (from_openalex or []) + (from_semantic_scholar or []), from_openalex is not None
+    if from_openalex is None and not most_cited and not from_semantic_scholar:
+        if getattr(failure, "status", None) != 429:
+            raise LiveSearchError(UNAVAILABLE)
+        raise LiveSearchError(over_limit() if _openalex_today.spent() else over_limit(_openalex.resting_for() or OPENALEX_CLOSED_SECONDS))
+    return (from_openalex or []) + (most_cited or []) + (from_semantic_scholar or []), from_openalex is not None
 
 
-# --- Merging and ranking -----------------------------------------------------------------------
+# --- Merging -----------------------------------------------------------------------------------
+
+# DOI prefixes of preprint servers: arXiv, bioRxiv and medRxiv, SSRN, PsyArXiv, ChemRxiv, Research Square
+PREPRINT_DOIS = ("10.48550/", "10.1101/", "10.2139/ssrn", "10.31234/", "10.26434/", "10.21203/")
+
+
+def title_key(title: str) -> str:
+    """A title reduced to its letters and digits in any script, for telling two copies of a paper apart.
+
+    papertrail/merge.py keeps only a-z and 0-9, which is right for the curated AI collections and
+    makes every Russian or Chinese title the same empty string. This one never comes out empty
+    for a title that has any text.
+    """
+    folded = unicodedata.normalize("NFKC", title).casefold()
+    return " ".join(re.sub(r"[\W_]+", " ", folded).split()) or " ".join(folded.split())
+
+
+def surnames(paper: Paper) -> set[str]:
+    return {key.split()[-1] for key in (title_key(name) for name in paper.authors) if key}
+
+
+def dois(candidate: Candidate) -> set[str]:
+    return {known for known in candidate.ids if known.startswith("10.")}
+
+
+def same_paper_by_title(kept: Candidate, other: Candidate) -> bool:
+    """Whether two records with the same title but no DOI in common are one paper.
+
+    A title is not an identity: "Introduction" names thousands of papers, and anyone can post a
+    preprint under the title of a famous one. So the two must also share an author, and when both
+    have a DOI of their own, one must be a preprint server's or the years must match (a preprint
+    and its published version; the same paper in two sources).
+    """
+    if not surnames(kept.paper) & surnames(other.paper):
+        return False
+    if not dois(kept) or not dois(other):
+        return True
+    if any(doi.startswith(PREPRINT_DOIS) for doi in dois(kept) | dois(other)):
+        return True
+    return kept.paper.year is not None and kept.paper.year == other.paper.year
+
+
+def filled_from(kept: Paper, other: Paper) -> Paper:
+    """The first copy with its empty fields filled from the second. Nothing it has is replaced.
+
+    Unlike merge.combine: a longer abstract or a higher citation count on the second copy doesn't
+    win, because a title match is not proof that it is the same paper.
+    """
+    sources = kept.source.split(",")
+    return replace(
+        kept,
+        abstract=kept.abstract or other.abstract,
+        authors=kept.authors or other.authors,
+        year=kept.year if kept.year is not None else other.year,
+        citation_count=kept.citation_count if kept.citation_count is not None else other.citation_count,
+        url=kept.url or other.url,
+        source=",".join(sources + [s for s in other.source.split(",") if s not in sources]),
+    )
 
 
 def merge_candidates(candidates: list[Candidate]) -> list[Candidate]:
-    """One candidate per DOI, then per title, combined field by field the way papertrail/merge.py does.
+    """One candidate per paper. The first copy keeps its position, so OpenAlex's should come first.
 
-    The DOI goes first because it is exact: two sources can punctuate a title differently. The
-    title still catches a preprint and its published version, which have different DOIs. The
-    first copy keeps its position and its link, so OpenAlex's candidates should come first. A
-    paper both sources found keeps the better of its two places.
+    Two records with the same DOI (or the same OpenAlex id: both OpenAlex searches often return
+    the same work) are the same paper and are combined field by field the way papertrail/merge.py
+    does it (the longer abstract, the higher citation count). Two records
+    that only share a title are combined when same_paper_by_title says so, and then the second
+    only fills what the first lacks. A paper both sources found keeps the better of its places.
     """
     merged: list[Candidate] = []
-    by_doi: dict[str, int] = {}
-    by_title: dict[str, int] = {}
+    by_id: dict[str, int] = {}
+    by_title: dict[str, list[int]] = {}
     for candidate in candidates:
-        title = normalize_title(candidate.paper.title)
-        if not title:
-            continue
-        at = by_doi.get(candidate.doi) if candidate.doi else None
-        if at is None:
-            at = by_title.get(title)
+        key = title_key(candidate.paper.title)
+        at = next((by_id[known] for known in sorted(candidate.ids) if known in by_id), None)
+        if at is not None:
+            paper = combine(merged[at].paper, candidate.paper)
+        else:
+            at = next((i for i in by_title.get(key, []) if same_paper_by_title(merged[i], candidate)), None)
+            if at is not None:
+                paper = filled_from(merged[at].paper, candidate.paper)
         if at is None:
             at = len(merged)
             merged.append(candidate)
         else:
             kept = merged[at]
-            merged[at] = Candidate(combine(kept.paper, candidate.paper), kept.doi or candidate.doi, min(kept.place, candidate.place))
-        if candidate.doi:
-            by_doi.setdefault(candidate.doi, at)
-        by_title.setdefault(title, at)
+            merged[at] = Candidate(
+                paper, kept.doi or candidate.doi, min(kept.place, candidate.place),
+                kept.kind or candidate.kind, kept.language or candidate.language, kept.venue or candidate.venue, kept.ids | candidate.ids,
+            )  # fmt: skip
+        for known in candidate.ids:
+            by_id.setdefault(known, at)
+        if at not in by_title.setdefault(key, []):
+            by_title[key].append(at)
     return merged
+
+
+# --- Ranking -----------------------------------------------------------------------------------
 
 
 def passes(paper: Paper, min_year: int | None, max_year: int | None, min_citations: int | None) -> bool:
@@ -393,10 +751,11 @@ def passes(paper: Paper, min_year: int | None, max_year: int | None, min_citatio
     return True
 
 
-def as_result(paper: Paper) -> dict:
-    """A paper in the shape papertrail.search.search() returns, so nothing downstream can tell."""
+def as_result(candidate: Candidate) -> dict:
+    """A candidate in the shape papertrail.search.search() returns, plus its venue, type and language."""
+    paper = candidate.paper
     return {
-        "paper_id": hashlib.sha1(normalize_title(paper.title).encode()).hexdigest(),
+        "paper_id": hashlib.sha1(title_key(paper.title).encode()).hexdigest(),
         "title": paper.title,
         "abstract": paper.abstract,
         "matched_chunk": paper.abstract,
@@ -406,55 +765,88 @@ def as_result(paper: Paper) -> dict:
         "source": paper.source,
         "citation_count": paper.citation_count,
         "url": paper.url,
+        "venue": candidate.venue,
+        "type": candidate.kind,
+        "language": candidate.language,
     }
 
 
-def rank(question: str, candidates: list[Candidate], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> list[dict]:
-    """Every usable candidate as a search result, the one that best answers the question first."""
-    usable = [c for c in candidates if c.paper.abstract and passes(c.paper, min_year, max_year, min_citations)]
-    results = [as_result(c.paper) for c in usable]
-    if len(results) < 2:
-        return results
-    scores = rerank_scores(question, [f"{p['title']}. {p['abstract'][:RERANK_CHARS]}" for p in results])
-    by_score = sorted(range(len(results)), key=lambda i: -scores[i])
-    fused = [0.0] * len(results)
-    for place, i in enumerate(by_score, 1):
-        fused[i] = 1 / (FUSION_CONSTANT + place) + SOURCE_WEIGHT / (FUSION_CONSTANT + usable[i].place)
-    # by_score order breaks ties, so the reranker's choice comes first among equals
-    return [results[i] for i in sorted(by_score, key=lambda i: -fused[i])]
+def shortlist(candidates: list[Candidate]) -> list[Candidate]:
+    """At most RERANK_POOL candidates for the reranker: the ones their search placed highest.
 
-
-def add_similarity(question: str, papers: list[dict]) -> None:
-    """Fill in the cosine similarity the curated search reports, for the papers that lack it.
-
-    Only the few papers being returned are embedded. Embedding the whole pool to choose
-    candidates would cost nearly as much as reranking it, and the reranker does that job better.
+    Each search contributes from the top of its own results, so a pool of three searches is cut
+    to roughly the first ten of each. The order that comes out is the order that went in.
     """
-    missing = [p for p in papers if "similarity" not in p]
-    if not missing:
-        return
-    asked, *vectors = embed([question] + [f"{p['title']}. {p['abstract']}" for p in missing])
-    for paper, vector in zip(missing, vectors):
-        paper["similarity"] = round(sum(a * b for a, b in zip(asked, vector)), 4)
+    if len(candidates) <= RERANK_POOL:
+        return candidates
+    best = sorted(range(len(candidates)), key=lambda i: (candidates[i].place, i))[:RERANK_POOL]
+    return [candidates[i] for i in sorted(best)]
+
+
+def rerank_text(paper: Paper) -> str:
+    """What the reranker reads: the title, then the start and the end of the abstract."""
+    abstract = paper.abstract
+    if len(abstract) > RERANK_HEAD_CHARS + RERANK_TAIL_CHARS:
+        abstract = f"{abstract[:RERANK_HEAD_CHARS]} … {abstract[-RERANK_TAIL_CHARS:]}"
+    return f"{paper.title}. {abstract}" if abstract else paper.title
+
+
+def adjustment(candidate: Candidate, this_year: int) -> float:
+    """What is added to a candidate's relevance score for everything that isn't its text."""
+    paper = candidate.paper
+    age = max(this_year - paper.year, 0) + 1 if paper.year is not None else 10
+    cited = math.log1p((paper.citation_count or 0) / age)
+    demoted = candidate.kind in DEMOTED_TYPES or candidate.language not in ("", "en")
+    return (
+        CITATION_WEIGHT * cited
+        - PLACE_WEIGHT * math.log(candidate.place)
+        - (DEMOTION if demoted else 0.0)
+        - (0.0 if paper.abstract else NO_ABSTRACT)
+    )
+
+
+def rank(question: str, candidates: list[Candidate], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> list[dict]:
+    """The candidates worth showing as search results, the one that best answers the question first.
+
+    A candidate the reranker scores below RELEVANCE_FLOOR is not returned, however few are left:
+    an empty list means "no close matches", which is a truer answer than five papers that share
+    a word with the question.
+    """
+    usable = shortlist([c for c in candidates if passes(c.paper, min_year, max_year, min_citations)])
+    if not usable:
+        return []
+    scores = rerank_scores(question, [rerank_text(c.paper) for c in usable])
+    this_year = time.gmtime().tm_year
+    scored = [(score + adjustment(c, this_year), c) for score, c in zip(scores, usable) if score >= RELEVANCE_FLOOR]
+    # sorted() is stable, so equal scores stay in the order the sources gave
+    return [as_result(c) for _, c in sorted(scored, key=lambda pair: -pair[0])]
 
 
 # --- The cache ---------------------------------------------------------------------------------
+
+
+@dataclass
+class Kept:
+    """One search's ranked pool, and the similarity of the papers of it that have been returned."""
+
+    ranked: list[dict]
+    similarity: dict[str, float] = field(default_factory=dict)
 
 
 class RecentSearches:
     """The ranked pools of the last few searches, each kept for a few minutes.
 
     In memory and per process: on a deploy each function instance has its own, and it is gone
-    when the instance is. Oldest out first once it is full.
+    when the instance is. When it is full, the search that was used longest ago goes first.
     """
 
     def __init__(self, entries: int = CACHE_ENTRIES, seconds: float = CACHE_SECONDS):
         self.entries = entries
         self.seconds = seconds
         self._lock = threading.Lock()
-        self._kept: OrderedDict[tuple, tuple[float, list[dict]]] = OrderedDict()
+        self._kept: OrderedDict[tuple, tuple[float, Kept]] = OrderedDict()
 
-    def get(self, key: tuple) -> list[dict] | None:
+    def get(self, key: tuple) -> Kept | None:
         with self._lock:
             kept = self._kept.get(key)
             if kept is None:
@@ -465,9 +857,9 @@ class RecentSearches:
             self._kept.move_to_end(key)
             return kept[1]
 
-    def put(self, key: tuple, ranked: list[dict]) -> None:
+    def put(self, key: tuple, kept: Kept) -> None:
         with self._lock:
-            self._kept[key] = (now(), ranked)
+            self._kept[key] = (now(), kept)
             self._kept.move_to_end(key)
             while len(self._kept) > self.entries:
                 self._kept.popitem(last=False)
@@ -481,9 +873,12 @@ class RecentSearches:
 
 
 recent = RecentSearches()
+# Searches being made right now, so that the same question arriving twice at once is fetched once
+_in_flight: dict[tuple, Future] = {}
+_in_flight_lock = threading.Lock()
 
 
-def cache_key(question: str, min_year: int | None, max_year: int | None, min_citations: int | None) -> tuple:
+def cache_key(question: str, min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> tuple:
     """What decides the ranked pool: the words of the question and the filters sent upstream.
 
     Case and spacing don't count (the reranker ignores case too). k, source and section are
@@ -493,9 +888,69 @@ def cache_key(question: str, min_year: int | None, max_year: int | None, min_cit
 
 
 def forget() -> None:
-    """Empty the cache and the pacing, for tests."""
+    """Empty the cache, the pacing and the day's count, for tests."""
     recent.clear()
     _semantic_scholar.reset()
+    _openalex.reset()
+    _openalex_today.reset()
+    with _in_flight_lock:
+        _in_flight.clear()
+
+
+def find_and_rank(question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None) -> tuple[Kept, bool]:
+    """Fetch, merge and rank. Returns the pool and whether it is worth keeping (OpenAlex answered)."""
+    candidates, complete = fetch_candidates(terms, min_year, max_year, min_citations)
+    try:
+        return Kept(rank(question, merge_candidates(candidates), min_year, max_year, min_citations)), complete
+    except Exception:
+        # A bug, or text from a source that nothing above foresaw. The caller gets a sentence and
+        # nothing is cached, so one bad reply can't break this question for ten minutes.
+        log.exception("Live search: ranking failed")
+        raise LiveSearchError(WENT_WRONG) from None
+
+
+def ranked_pool(question: str, terms: list[str], min_year: int | None, max_year: int | None, min_citations: int | None) -> Kept:
+    """The ranked pool for a search: from the cache, from an identical search under way, or made now."""
+    key = cache_key(question, min_year, max_year, min_citations)
+    with _in_flight_lock:
+        kept = recent.get(key)
+        if kept is not None:
+            return kept
+        under_way = _in_flight.get(key)
+        if under_way is None:
+            mine = _in_flight[key] = Future()
+    if under_way is not None:
+        try:
+            return under_way.result(timeout=IN_FLIGHT_SECONDS)
+        except TimeoutError:
+            raise LiveSearchError(UNAVAILABLE) from None
+    try:
+        kept, complete = find_and_rank(question, terms, min_year, max_year, min_citations)
+        if complete:  # a result made without OpenAlex isn't worth repeating for ten minutes
+            recent.put(key, kept)
+        mine.set_result(kept)
+        return kept
+    except BaseException as error:
+        mine.set_exception(error)
+        raise
+    finally:
+        with _in_flight_lock:
+            _in_flight.pop(key, None)
+
+
+def with_similarity(question: str, kept: Kept, papers: list[dict]) -> list[dict]:
+    """Copies of the papers with the cosine similarity the curated search reports.
+
+    Only the few papers being returned are embedded, once: embedding the whole pool would cost
+    nearly as much as reranking it. The cached papers themselves are never changed; what was
+    worked out is kept beside them.
+    """
+    missing = [p for p in papers if p["paper_id"] not in kept.similarity]
+    if missing:
+        asked, *vectors = embed([question] + [rerank_text(Paper(p["title"], p["abstract"])) for p in missing])
+        for paper, vector in zip(missing, vectors):
+            kept.similarity[paper["paper_id"]] = round(sum(a * b for a, b in zip(asked, vector)), 4)
+    return [{**p, "authors": list(p["authors"]), "similarity": kept.similarity[p["paper_id"]]} for p in papers]
 
 
 # --- The search --------------------------------------------------------------------------------
@@ -510,30 +965,21 @@ def live_search(
     source: str | None = None,
     section: str | None = None,
 ) -> list[dict]:
-    """The k papers that best answer the question, found on OpenAlex and Semantic Scholar just now.
+    """The papers that best answer the question, at most k, found on OpenAlex and Semantic Scholar just now.
 
-    Returns what papertrail.search.search() returns. Raises LiveSearchError when no source
-    could be searched; finding nothing is an empty list.
+    Returns what papertrail.search.search() returns, each paper with its venue, type and language
+    as well. Fewer than k, or none, when the sources had nothing close. Raises LiveSearchError
+    when no source could be searched.
     """
     if section and section.strip().lower() != "abstract":
         return []  # only abstracts are fetched, so no other section can match
-    query = plain_query(question)
-    if not query:
+    terms = search_terms(question)
+    if not terms:
         return []
-
-    key = cache_key(question, min_year, max_year, min_citations)
-    ranked = recent.get(key)
-    if ranked is None:
-        candidates, complete = fetch_candidates(query, min_year, max_year, min_citations)
-        ranked = rank(question, merge_candidates(candidates), min_year, max_year, min_citations)
-        if complete:  # a result made without OpenAlex isn't worth repeating for ten minutes
-            recent.put(key, ranked)
-
+    kept = ranked_pool(question, terms, min_year, max_year, min_citations)
     wanted = (source or "").strip().lower()
-    top = [paper for paper in ranked if not wanted or wanted in paper["source"].split(",")][:k]
-    add_similarity(question, top)
-    # Copies: the cache keeps the originals, and a caller that changed one would change the cache
-    return [{**paper, "authors": list(paper["authors"])} for paper in top]
+    top = [paper for paper in kept.ranked if not wanted or wanted in paper["source"].split(",")][:k]
+    return with_similarity(question, kept, top)
 
 
 if __name__ == "__main__":
@@ -542,5 +988,8 @@ if __name__ == "__main__":
         found = live_search(asked)
     except LiveSearchError as error:
         raise SystemExit(str(error)) from error
+    if not found:
+        print(NO_CLOSE_MATCHES)
     for i, paper in enumerate(found, 1):
-        print(f"{i}. [{paper['similarity']:.3f}] {paper['title']} ({paper['year']}) [{paper['source']}]\n   {paper['url']}")
+        where = ", ".join(part for part in (paper["venue"], paper["type"], paper["source"]) if part)
+        print(f"{i}. {paper['title']} ({paper['year']}, {paper['citation_count']} citations) [{where}]\n   {paper['url']}")

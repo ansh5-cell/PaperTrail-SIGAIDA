@@ -20,7 +20,7 @@ from papertrail import access, config, logsafe
 from papertrail.answer import AnswerError, answer
 from papertrail.collectors.common import without_secrets
 from papertrail.config import topic_to_collection
-from papertrail.retrieve import LIVE_TOPIC, LiveSearchError, is_live, search
+from papertrail.retrieve import LIVE_TOPIC, NO_CLOSE_MATCHES, LiveSearchError, is_live, search
 from papertrail.search import index_size, list_topics
 
 log = logging.getLogger(__name__)
@@ -246,7 +246,8 @@ def search_papers(
     """Papers for a question, from all research (looked up now) or from one collection.
 
     A live search depends on OpenAlex answering. When no source can be reached the reply is a 502
-    with a sentence to show, not a traceback: nothing the source said is passed on.
+    with a sentence to show, not a traceback: nothing the source said is passed on. It returns
+    only papers that are close to the question, so fewer than k, or none (then with a "note").
     """
     filters = _filter_kwargs(topic, min_year, max_year, min_citations, source, section)
     try:
@@ -256,6 +257,10 @@ def search_papers(
     payload: dict = {"query": q, "papers": papers}
     if filters:
         payload["filters"] = filters
+    if not papers and is_live(topic):
+        # The sources answered and nothing they had was close to the question. Said in words, so
+        # that an empty list isn't mistaken for a failure, or for "there is no such research".
+        payload["note"] = NO_CLOSE_MATCHES
     return payload
 
 
