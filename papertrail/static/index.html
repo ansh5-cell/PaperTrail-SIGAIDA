@@ -351,6 +351,41 @@
     color: var(--text-secondary);
   }
 
+  .also-search {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin: 10px 4px 0;
+    padding: 0;
+    border: 0;
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+
+  .also-search[hidden], .also-search label[hidden] { display: none; }
+
+  .also-search legend {
+    float: left;  /* on the same line as its boxes */
+    padding: 0;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .also-search label {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    color: var(--text);
+    cursor: pointer;
+  }
+
+  .also-search input { margin: 0; accent-color: var(--accent); }
+
+  .also-hint { color: var(--text-secondary); }
+
+  .source-note { margin: 0 0 16px; font-weight: 400; }
+
   .filter-field {
     display: flex;
     flex-direction: column;
@@ -781,7 +816,7 @@
 <main>
   <div class="hero">
     <h1>Research backed by real papers.</h1>
-    <p>Ask about any field. Papers are looked up live on OpenAlex, which includes arXiv preprints, and ranked by how well they answer, or choose a curated topic from Search in at the top, built from arXiv and OpenAlex. Claude or OpenAI can write a cited answer from them. Questions in English find the most.</p>
+    <p>Ask about any field. Papers are looked up live on arXiv, OpenAlex, and Semantic Scholar and ranked by how well they answer, or choose a curated topic from Search in at the top. Claude or OpenAI can write a cited answer from them. Questions in English find the most.</p>
   </div>
 
   <form id="form">
@@ -814,6 +849,13 @@
       </button>
       <div class="active-chips" id="activeChips"></div>
     </div>
+
+    <!-- All research asks OpenAlex. These two are asked as well only when ticked: each is another wait -->
+    <fieldset class="also-search" id="alsoSearch">
+      <legend>Also search</legend>
+      <label id="alsoArxivBox"><input type="checkbox" id="alsoArxiv"> arXiv <span class="also-hint">(may add a few seconds)</span></label>
+      <label id="alsoSemanticScholarBox"><input type="checkbox" id="alsoSemanticScholar"> Semantic Scholar <span class="also-hint">(may add a few seconds)</span></label>
+    </fieldset>
 
     <p class="scope-hint" id="scopeHint" hidden></p>
 
@@ -1023,18 +1065,32 @@
     return !topicSelect.value || liveTopics.has(topicSelect.value);
   }
 
-  // Two filters have choices that only some scopes can match. arXiv is a source in the curated
-  // topics; a live search asks the sources the server lists for it (OpenAlex, and Semantic
-  // Scholar only when the server has that switched on). A live search reads abstracts,
+  // Two filters have choices that only some scopes can match. A curated topic was built from
+  // all three sources; a live search asks the ones the server lists for it (OpenAlex) and the
+  // ones ticked under "Also search" (arXiv, Semantic Scholar). A live search reads abstracts,
   // and a curated topic can match the sections its papers were indexed with, which the server
   // lists: on the deploy that is the abstract too. A choice that could only find nothing is not
   // in the list at all, so it can't be picked by hand or by a script, and one made earlier goes.
   const sourceSelect = document.getElementById("source");
   const sectionSelect = document.getElementById("section");
   const scopeHintEl = document.getElementById("scopeHint");
-  const SOURCES = [["openalex", "OpenAlex"], ["semantic_scholar", "Semantic Scholar"]];
-  // The sources a live search asks, until the server says otherwise
+  const SOURCES = [["arxiv", "arXiv"], ["openalex", "OpenAlex"], ["semantic_scholar", "Semantic Scholar"]];
+  // The sources every live search asks, until the server says otherwise
   let liveSources = ["openalex"];
+
+  // "Also search": the sources a live search asks only when their box is ticked, both unticked
+  // to start with. The server says which it allows, and a box it would refuse isn't shown. What
+  // is ticked is remembered for this tab, like the provider.
+  const ALSO = [
+    { name: "arxiv", box: document.getElementById("alsoArxiv"), label: document.getElementById("alsoArxivBox") },
+    { name: "semantic_scholar", box: document.getElementById("alsoSemanticScholar"), label: document.getElementById("alsoSemanticScholarBox") },
+  ];
+  const ALSO_STORE = "papertrail.also";
+  const alsoSearchEl = document.getElementById("alsoSearch");
+  let optionalSources = ALSO.map(also => also.name);
+  function alsoSearched() {
+    return ALSO.filter(also => optionalSources.includes(also.name) && also.box.checked).map(also => also.name);
+  }
   // What a topic is taken to hold when the server doesn't say
   const USUAL_SECTIONS = ["abstract", "introduction", "methodology", "experiments", "results", "limitations", "conclusion"];
   const topicSections = new Map();
@@ -1053,7 +1109,10 @@
 
   function fitFiltersToScope() {
     const live = searchingLive();
-    offer(sourceSelect, "All sources", live ? SOURCES.filter(([value]) => liveSources.includes(value)) : [["arxiv", "arXiv"], ...SOURCES]);
+    const asked = [...liveSources, ...alsoSearched()];
+    offer(sourceSelect, "All sources", live ? SOURCES.filter(([value]) => asked.includes(value)) : SOURCES);
+    for (const also of ALSO) also.label.hidden = !optionalSources.includes(also.name);
+    alsoSearchEl.hidden = !live || !optionalSources.length;
     offer(sectionSelect, "Any section", sectionsInScope().map(name => [name, sectionName(name)]));
     renderFilterChips();
     scopeHintEl.textContent = live ? "" : `Searching a fixed set of papers on ${topicSelect.value}. Switch to All research for any field.`;
@@ -1070,6 +1129,7 @@
       topicSelect.innerHTML = data.topics.map(t => {
         if (t.live) liveTopics.add(String(t.topic));
         if (t.live && Array.isArray(t.sources)) liveSources = t.sources.map(String);
+        if (t.live && Array.isArray(t.optional_sources)) optionalSources = t.optional_sources.map(String);
         // Only plain section names are offered: they go into the page and into a request
         if (Array.isArray(t.sections)) topicSections.set(String(t.topic), t.sections.filter(name => typeof name === "string" && /^[a-z ]{1,40}$/.test(name)));
         const empty = !t.live && !(Number(t.count) > 0);
@@ -1173,7 +1233,10 @@
       </li>`;
     }).join("");
 
+    // Papers, but not from every source that was ticked: the server says whose they are
+    const partly = typeof note === "string" && note.trim() ? `<div class="notice source-note" role="status">${escapeHtml(note.trim())}</div>` : "";
     return `
+      ${partly}
       <div class="section-header">
         <h2 class="section-title">${paperCount(papers.length)}</h2>
       </div>
@@ -1376,6 +1439,8 @@
     if (minCitations) params.min_citations = minCitations;
     if (source) params.source = source;
     if (section) params.section = section;
+    // Only a live search has other sources to ask, and only a ticked one is named: left out is "no"
+    if (searchingLive()) for (const name of alsoSearched()) params[name] = 1;
     return params;
   }
 
@@ -1498,6 +1563,16 @@
     }
   });
 
+  // The boxes ticked earlier in this tab, before the first list of sources is drawn from them
+  const tickedBefore = tab.get(ALSO_STORE).split(",");
+  for (const also of ALSO) {
+    also.box.checked = tickedBefore.includes(also.name);
+    also.box.addEventListener("change", () => {
+      tab.set(ALSO_STORE, ALSO.filter(each => each.box.checked).map(each => each.name).join(","));
+      fitFiltersToScope();
+      settingsChanged();
+    });
+  }
   loadTopics();
 </script>
 </body>

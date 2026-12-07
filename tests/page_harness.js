@@ -3,7 +3,7 @@
 //
 //   node tests/page_harness.js <file with the page script> <file with scenario steps as JSON>
 //
-// Steps: ["type", id, text] ["click", id] ["change", id, value] ["key", id, key]
+// Steps: ["type", id, text] ["click", id] ["change", id, value] ["key", id, key] ["tick", id, true or false]
 //        ["submit", mode] ["reply", status, body] ["storage", "throws"] ["reload"]
 //        ["reply", "network"] the request fails; ["reply", "hang"] it never comes back
 //        ["start", mode] submit without waiting for it; ["advance", ms] let that much time pass
@@ -56,7 +56,7 @@ function makeElement(id) {
   const handlers = {};
   const attributes = {};
   return {
-    id, value: "", textContent: "", innerHTML: "", hidden: id === "forgetKey", disabled: false,
+    id, value: "", textContent: "", innerHTML: "", hidden: id === "forgetKey", disabled: false, checked: false,
     tagName: "DIV", dataset: {}, style: {}, handlers, attributes,
     setAttribute(name, value) { attributes[name] = String(value); },
     getAttribute(name) { return name in attributes ? attributes[name] : null; },
@@ -108,6 +108,7 @@ function load() {
     if (action === "type") el.value = b;
     else if (action === "click") await el.fire("click");
     else if (action === "change") { el.value = b; await el.fire("change"); }
+    else if (action === "tick") { el.checked = Boolean(b); await el.fire("change"); }
     else if (action === "key") await el.fire("keydown", { key: b });
     else if (action === "reply") nextReply = { status: a, body: b };
     else if (action === "submit") await elements.form.fire("submit", { submitter: { dataset: { mode: a } } });
@@ -123,7 +124,7 @@ function load() {
   if (pending.length) await advance(1e9);  // a request left hanging is given up on, so the scenario can end
   await Promise.all(pending);
   const shown = Object.fromEntries(Object.entries(elements).map(([id, el]) => [id, {
-    value: el.value, text: el.textContent, html: el.innerHTML, hidden: el.hidden, disabled: el.disabled, attributes: el.attributes, drawerClosed: el.classList.contains("hidden"),
+    value: el.value, text: el.textContent, html: el.innerHTML, hidden: el.hidden, disabled: el.disabled, checked: el.checked, attributes: el.attributes, drawerClosed: el.classList.contains("hidden"),
   }]));
   let session = {};
   try { session = sessionStorage.dump(); } catch (_) {}

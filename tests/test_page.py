@@ -869,3 +869,127 @@ def test_the_live_search_cannot_outlast_the_pages_patience():
 
     search_timeout = int(re.search(r"const SEARCH_TIMEOUT_MS = (\d+);", page_script()).group(1)) / 1000
     assert live.OPENALEX_SECONDS + 1 + live.SEMANTIC_SCHOLAR_SECONDS < search_timeout / 2
+
+
+# --- "Also search": arXiv and Semantic Scholar, when ticked -----------------------------------------
+
+ALLOWS_BOTH = [{**TOPICS[0], "sources": ["openalex"], "optional_sources": ["arxiv", "semantic_scholar"]}, *TOPICS[1:]]
+
+
+def test_the_page_says_where_papers_are_looked_up_in_the_owners_words():
+    said = re.search(r'<div class="hero">.*?<p>(.*?)</p>', page(), re.DOTALL).group(1)
+    assert said == (
+        "Ask about any field. Papers are looked up live on arXiv, OpenAlex, and Semantic Scholar and ranked by how well they answer, "
+        "or choose a curated topic from Search in at the top. Claude or OpenAI can write a cited answer from them. Questions in English find the most."
+    )
+
+
+def test_also_search_has_a_box_for_arxiv_and_one_for_semantic_scholar_both_unticked_with_a_hint_each():
+    control = re.search(r'<fieldset class="also-search" id="alsoSearch">(.*?)</fieldset>', page(), re.DOTALL).group(1)
+    assert "<legend>Also search</legend>" in control
+    boxes = re.findall(r'<label id="(\w+)"><input type="checkbox" id="(\w+)"> ([\w ]+) <span class="also-hint">\(may add a few seconds\)</span></label>', control)
+    assert boxes == [("alsoArxivBox", "alsoArxiv", "arXiv"), ("alsoSemanticScholarBox", "alsoSemanticScholar", "Semantic Scholar")]
+    assert "checked" not in control
+
+
+def test_a_search_names_only_the_sources_that_are_ticked(play):
+    result = play(
+        ["topics", ALLOWS_BOTH], ["reload"], ["type", "q", "x"], ["submit", "search"],
+        ["tick", "alsoArxiv", True], ["submit", "search"],
+        ["tick", "alsoSemanticScholar", True], ["submit", "ask"], ["submit", "search"],
+        ["tick", "alsoArxiv", False], ["submit", "search"],
+    )  # fmt: skip
+    asked = [r for r in result["requests"] if not r["url"].startswith("/topics")]
+    assert [r["url"] for r in asked if r["method"] == "GET"] == [
+        "/search?q=x&k=5",
+        "/search?q=x&k=5&arxiv=1",
+        "/search?q=x&k=5&arxiv=1&semantic_scholar=1",
+        "/search?q=x&k=5&semantic_scholar=1",
+    ]
+
+
+def test_asking_sends_the_ticked_sources_in_the_body(play):
+    result = play(["topics", ALLOWS_BOTH], ["reload"], ["type", "passcode", "p"], ["click", "savePasscode"], ["type", "q", "x"], ["tick", "alsoArxiv", True], ["submit", "ask"])
+    (ask,) = [r for r in result["requests"] if r["method"] == "POST"]
+    assert json.loads(ask["body"]) == {"q": "x", "k": 5, "arxiv": 1}
+
+
+def test_the_boxes_are_only_shown_for_all_research_and_a_collection_is_not_sent_them(play):
+    result = play(["topics", ALLOWS_BOTH], ["reload"])
+    assert result["shown"]["alsoSearch"]["hidden"] is False
+
+    result = play(["topics", ALLOWS_BOTH], ["reload"], ["tick", "alsoArxiv", True], ["change", "topic", "LLMs & RAG"], ["type", "q", "x"], ["submit", "search"])
+    assert result["shown"]["alsoSearch"]["hidden"] is True
+    assert result["requests"][-1]["url"] == "/search?q=x&k=5&topic=LLMs+%26+RAG"
+
+    back = play(["topics", ALLOWS_BOTH], ["reload"], ["tick", "alsoArxiv", True], ["change", "topic", "LLMs & RAG"], ["change", "topic", "All research"])
+    assert back["shown"]["alsoSearch"]["hidden"] is False and back["shown"]["alsoArxiv"]["checked"] is True
+
+
+def test_what_is_ticked_is_remembered_for_the_tab_and_nowhere_else(play):
+    result = play(["topics", ALLOWS_BOTH], ["reload"], ["tick", "alsoArxiv", True], ["reload"], ["type", "q", "x"], ["submit", "search"])
+    assert result["shown"]["alsoArxiv"]["checked"] is True and result["shown"]["alsoSemanticScholar"]["checked"] is False
+    assert result["requests"][-1]["url"].endswith("&arxiv=1")
+    assert result["session"]["papertrail.also"] == "arxiv" and result["local"] == {}
+
+    unticked = play(["topics", ALLOWS_BOTH], ["reload"], ["tick", "alsoArxiv", True], ["tick", "alsoArxiv", False], ["reload"])
+    assert unticked["shown"]["alsoArxiv"]["checked"] is False
+
+
+def test_the_boxes_still_work_where_the_tab_cannot_store_anything(play):
+    result = play(["storage", "throws"], ["topics", ALLOWS_BOTH], ["reload"], ["tick", "alsoArxiv", True], ["type", "q", "x"], ["submit", "search"])
+    assert result["requests"][-1]["url"].endswith("&arxiv=1")
+
+
+def test_a_source_the_server_does_not_allow_has_no_box_and_is_never_sent(play):
+    """LIVE_ARXIV=0 or LIVE_SEMANTIC_SCHOLAR=0 on the server. A box that could only be refused isn't shown, even if it was ticked before."""
+    only_arxiv = [{**ALLOWS_BOTH[0], "optional_sources": ["arxiv"]}, *TOPICS[1:]]
+    result = play(
+        ["topics", ALLOWS_BOTH], ["reload"], ["tick", "alsoSemanticScholar", True], ["tick", "alsoArxiv", True],
+        ["topics", only_arxiv], ["reload"], ["type", "q", "x"], ["submit", "search"],
+    )  # fmt: skip
+    assert result["shown"]["alsoSemanticScholarBox"]["hidden"] is True and result["shown"]["alsoArxivBox"]["hidden"] is False
+    assert result["shown"]["alsoSearch"]["hidden"] is False
+    assert result["requests"][-1]["url"] == "/search?q=x&k=5&arxiv=1"
+    assert options(result["shown"]["source"]["html"]) == ["", "arxiv", "openalex"]
+
+    neither = [{**ALLOWS_BOTH[0], "optional_sources": []}, *TOPICS[1:]]
+    assert play(["topics", neither], ["reload"])["shown"]["alsoSearch"]["hidden"] is True
+
+
+def test_the_source_filter_offers_arxiv_and_semantic_scholar_under_all_research_only_while_they_are_ticked(play):
+    start = play(["topics", ALLOWS_BOTH], ["reload"])
+    assert options(start["shown"]["source"]["html"]) == ["", "openalex"]
+
+    ticked = play(["topics", ALLOWS_BOTH], ["reload"], ["tick", "alsoArxiv", True])
+    assert options(ticked["shown"]["source"]["html"]) == ["", "arxiv", "openalex"]
+
+    both = play(["topics", ALLOWS_BOTH], ["reload"], ["tick", "alsoArxiv", True], ["tick", "alsoSemanticScholar", True], ["change", "source", "arxiv"])
+    assert options(both["shown"]["source"]["html"]) == ["", "arxiv", "openalex", "semantic_scholar"]
+    assert "Source: arXiv " in both["shown"]["activeChips"]["html"]
+
+    # Unticking a source takes a filter for it away: the server would refuse the pair
+    unticked = play(["topics", ALLOWS_BOTH], ["reload"], ["tick", "alsoArxiv", True], ["change", "source", "arxiv"], ["tick", "alsoArxiv", False])
+    assert unticked["shown"]["source"]["value"] == "" and unticked["shown"]["activeChips"]["html"] == ""
+
+
+def test_ticking_a_box_clears_results_that_were_found_without_it(play):
+    result = play(
+        ["topics", ALLOWS_BOTH], ["reload"], ["type", "q", "x"], ["reply", 200, {"query": "x", "papers": LIVE_PAPERS}], ["submit", "search"],
+        ["tick", "alsoArxiv", True],
+    )  # fmt: skip
+    assert result["shown"]["results"]["html"] == "" and result["shown"]["status"]["html"] == SETTINGS_CHANGED
+
+
+def test_results_that_lack_a_ticked_source_say_so_above_the_papers(play):
+    note = "arXiv was busy, so these results are from OpenAlex. Try again in a few seconds."
+    result = play(
+        ["topics", ALLOWS_BOTH], ["reload"], ["type", "q", "x"], ["tick", "alsoArxiv", True],
+        ["reply", 200, {"query": "x", "papers": LIVE_PAPERS, "note": note + "<img src=x>"}], ["submit", "search"],
+    )  # fmt: skip
+    shown = result["shown"]["results"]["html"]
+    assert f'<div class="notice source-note" role="status">{note}&lt;img src=x&gt;</div>' in shown
+    assert shown.index("source-note") < shown.index("Found by both")
+
+    without = play(["topics", ALLOWS_BOTH], ["reload"], ["type", "q", "x"], ["reply", 200, {"query": "x", "papers": LIVE_PAPERS}], ["submit", "search"])
+    assert "source-note" not in without["shown"]["results"]["html"]
