@@ -177,6 +177,17 @@ PLACE_WEIGHT = 0.25
 # Preprints, reports and the like, and a candidate whose text isn't in English, which the
 # reranker (trained on English) scores more or less at random. Kept, but lower.
 DEMOTION = 1.5
+# What the reranker's score is moved by for how close the title is in meaning to the question:
+# this many points for each 1.0 of cosine similarity (of the embedder's vectors) above or below
+# MEANING_NEUTRAL. The reranker reads words: for "how do vaccines train the immune system?" it
+# put a cancer-cell-membrane nanoparticle paper first (5.6, and 3 more for citations), whose
+# title is 0.28 from the question where the titles of papers about vaccines are 0.55 to 0.75.
+# The title alone is embedded, a dozen words: embedding the abstracts too gave a little more on
+# the labelled questions (first landmark a place higher on average) for nearly twice the CPU of
+# the whole ranking. It moves the order only. The floor stays on the reranker's own score:
+# blended in, it hid papers on the subject whose titles are oblique.
+MEANING_WEIGHT = 10.0
+MEANING_NEUTRAL = 0.5
 # A candidate with only a title to read. Often the best-known paper there is, so the cost is small.
 NO_ABSTRACT = 0.5
 # Trade newsletters and magazines reach OpenAlex typed "article". A venue named like one whose
@@ -1167,6 +1178,14 @@ def rerank_text(paper: Paper) -> str:
     return f"{paper.title}. {abstract}" if abstract else paper.title
 
 
+def title_similarities(question: str, titles: list[str]) -> list[float]:
+    """How close each title is in meaning to the question: the cosine of their embeddings, -1 to 1."""
+    if not titles:
+        return []
+    asked, *vectors = embed([question, *titles])
+    return [sum(a * b for a, b in zip(asked, vector)) for vector in vectors]
+
+
 def citation_bonus(paper: Paper, this_year: int, relevance: float) -> float:
     """What being cited adds to a paper's score: more for more citations a year, and nothing unless it is relevant."""
     age = max(this_year - paper.year, 0) + 1 if paper.year is not None else 10
@@ -1228,6 +1247,10 @@ def rank(
     an empty list means "no close matches", which is a truer answer than five papers that share
     a word with the question.
 
+    The ones that pass are put in order by the reranker's score moved up or down by how close
+    the title is in meaning to the question (see MEANING_WEIGHT), plus the adjustment for
+    citations, place and kind.
+
     The same candidates always come out in the same order, whatever order they arrived in: papers
     with the same score are put in order of title, then id.
     """
@@ -1237,7 +1260,12 @@ def rank(
     scores = rerank_scores(question, [rerank_text(c.paper) for c in usable])
     this_year = this_year or time.gmtime().tm_year  # given by the evaluation, whose stored candidates have a date
     terms = search_terms(question)
-    scored = [(score + adjustment(c, this_year, score), c) for score, c in zip(scores, usable) if worth_showing(c, score, terms)]
+    shown = [(score, c) for score, c in zip(scores, usable) if worth_showing(c, score, terms)]
+    close = title_similarities(question, [c.paper.title for _, c in shown])
+    scored = []
+    for (score, c), similarity in zip(shown, close):
+        relevance = score + MEANING_WEIGHT * (similarity - MEANING_NEUTRAL)
+        scored.append((relevance + adjustment(c, this_year, relevance), c))
     return [as_result(c) for _, c in sorted(scored, key=lambda pair: (-round(pair[0], 6), title_key(pair[1].paper.title), paper_id(pair[1])))]
 
 

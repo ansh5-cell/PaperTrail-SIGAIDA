@@ -54,6 +54,7 @@ def stored(tmp_path, monkeypatch):
         return [9.0 if "cascades" in text else 4.0 if "judicial" in text else 5.0 - 0.1 * i for i, text in enumerate(texts)]
 
     monkeypatch.setattr(live, "rerank_scores", scores)
+    monkeypatch.setattr(live, "title_similarities", lambda question, titles: [live.MEANING_NEUTRAL] * len(titles))
     return tmp_path
 
 

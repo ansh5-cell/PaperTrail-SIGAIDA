@@ -161,6 +161,7 @@ def simple_models(monkeypatch):
     """The reranker keeps the order it is given and every vector is the same, unless a test says otherwise."""
     monkeypatch.setattr(live, "rerank_scores", in_order)
     monkeypatch.setattr(live, "embed", lambda texts: [[1.0, 0.0] for _ in texts])
+    monkeypatch.setattr(live, "title_similarities", lambda question, titles: [live.MEANING_NEUTRAL] * len(titles))
     monkeypatch.setattr(config, "OPENALEX_API_KEY", "")
     monkeypatch.setattr(config, "SEMANTIC_SCHOLAR_API_KEY", "")
     monkeypatch.setattr(config, "OPENALEX_DAILY_CALLS", 1_000_000)  # the tests of the allowance set their own
@@ -903,6 +904,63 @@ def test_between_papers_the_reranker_scores_alike_the_one_the_field_cites_comes_
     found = titles(live.live_search("q", k=5))
 
     assert found == ["Cited as often but in half the years", "The one everybody cites", "Cited five times", "Cited nowhere", "Not counted"]
+
+
+REAL_TITLE_SIMILARITIES = live.title_similarities
+
+
+def meaning(monkeypatch, by_title: dict[str, float]) -> list[list[str]]:
+    """Say how close in meaning each title is to the question. Returns the lists of titles that were asked about."""
+    asked: list[list[str]] = []
+    monkeypatch.setattr(live, "title_similarities", lambda question, found: asked.append(list(found)) or [by_title[title] for title in found])
+    return asked
+
+
+def test_a_title_about_something_else_is_ranked_under_one_about_the_question_though_the_reranker_liked_it_more(monkeypatch):
+    """For "how do vaccines train the immune system?" a cancer-cell nanoparticle paper came first: 5.6 from the reranker, a title 0.28 from the question."""
+    Sources(monkeypatch, openalex=[work("Nanoparticulate delivery of cancer cell membrane", cites=0), work("How vaccines induce immunity", cites=0)])
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [5.6, 4.6])
+    meaning(monkeypatch, {"Nanoparticulate delivery of cancer cell membrane": 0.28, "How vaccines induce immunity": 0.70})
+
+    assert titles(live.live_search("how do vaccines train the immune system?")) == ["How vaccines induce immunity", "Nanoparticulate delivery of cancer cell membrane"]
+
+
+def test_how_close_a_title_is_moves_the_order_and_never_decides_what_is_shown(monkeypatch):
+    """Blended into the floor it hid papers on the subject with oblique titles, and showed word-sharers with apt ones."""
+    Sources(monkeypatch, openalex=[work("Oblique title, on the subject"), work("Apt title, off the subject")])
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [live.RELEVANCE_FLOOR, live.RELEVANCE_FLOOR - 0.01])
+    asked = meaning(monkeypatch, {"Oblique title, on the subject": 0.0, "Apt title, off the subject": 1.0})
+
+    assert titles(live.live_search("q")) == ["Oblique title, on the subject"]
+    assert asked == [["Oblique title, on the subject"]]  # only what passed the floor is embedded
+
+
+def test_citations_count_for_a_paper_by_where_the_reranker_and_its_title_together_put_it(monkeypatch):
+    """The much-cited paper with the far-off title gets none of its citation bonus; with a neutral title it would come first."""
+    Sources(monkeypatch, openalex=[work("Famous, title far from the question", cites=30_000), work("Little cited, title on the question", cites=0)])
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [4.6, 4.5])
+    meaning(monkeypatch, {"Famous, title far from the question": 0.25, "Little cited, title on the question": 0.5})
+
+    assert titles(live.live_search("q")) == ["Little cited, title on the question", "Famous, title far from the question"]
+
+
+def test_title_similarity_is_the_cosine_of_the_question_and_each_title_from_one_call_to_the_embedder(monkeypatch):
+    calls = []
+    vectors = {"q": [1.0, 0.0], "same": [1.0, 0.0], "unrelated": [0.0, 1.0], "opposite": [-1.0, 0.0]}
+    monkeypatch.setattr(live, "embed", lambda texts: calls.append(list(texts)) or [vectors[text] for text in texts])
+
+    assert REAL_TITLE_SIMILARITIES("q", ["same", "unrelated", "opposite"]) == [1.0, 0.0, -1.0]
+    assert calls == [["q", "same", "unrelated", "opposite"]]
+    assert REAL_TITLE_SIMILARITIES("q", []) == [] and len(calls) == 1  # nothing to compare, nothing embedded
+
+
+def test_a_question_nothing_is_close_to_embeds_no_titles(monkeypatch):
+    Sources(monkeypatch, openalex=[work("Jazz cats")])
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [2.0])
+    monkeypatch.setattr(live, "title_similarities", REAL_TITLE_SIMILARITIES)
+    monkeypatch.setattr(live, "embed", lambda texts: pytest.fail("no title passed the floor"))
+
+    assert live.live_search("do left-handed cats prefer jazz?") == []
 
 
 def test_citations_do_not_lift_a_paper_over_one_that_answers_the_question_much_better(monkeypatch):
