@@ -337,7 +337,7 @@ def test_requests_go_only_to_the_two_fixed_addresses_with_limits_on_each(monkeyp
         assert prepared.startswith(call["url"] + "?") and "evil.example" not in prepared.split("?")[0]
     words = "https evil example works search x fragment host etc passwd"
     assert sources.params(OPENALEX_HOST)["search.title_and_abstract"] == words.replace(" ", " OR ")
-    assert sources.params(MOST_CITED)["search.title_and_abstract"] == words
+    assert sources.params(MOST_CITED)["search.title_and_abstract"] == "https evil example search x fragment"  # the first few that aren't phrasing
     assert sources.params(SEMANTIC_SCHOLAR_HOST)["query"] == words
 
 
@@ -346,11 +346,11 @@ def test_requests_go_only_to_the_two_fixed_addresses_with_limits_on_each(monkeyp
     [
         ('"dense retrieval" OR cats', "dense retrieval cats"),
         ("rag|cats:x AND NOT (dogs)", "rag cats x dogs"),
-        ("a!b<c>d*e\\f~2 ?wild", "b c d e f 2 wild"),
+        ("b<c>d*e\\f~2 ?wild", "b c d e f 2 wild"),
         ("title.search:secret,has_abstract:false", "title search secret abstract false"),
         ("type:!article,is_retracted:true&sort=cited_by_count", "type article retracted true sort cited count"),
         ("-statins +aspirin sim-to-real", "statins aspirin sim real"),
-        ("  What   causes\tinflation?\n", "inflation"),
+        ("  What   causes\tinflation?\n", "causes inflation"),
         ("réseaux de neurones", "réseaux de neurones"),
         ("机器学习 是什么?", "机器学习 是什么"),
     ],
@@ -360,7 +360,7 @@ def test_query_syntax_is_stripped_before_the_question_reaches_a_source(monkeypat
     live.live_search(typed)
     # The only OR is the one put between the words here; one typed in arrives in lower case, as a word, or not at all
     assert sources.params(OPENALEX_HOST)["search.title_and_abstract"] == " OR ".join(words.split())
-    assert sources.params(MOST_CITED)["search.title_and_abstract"] == words
+    assert sources.params(MOST_CITED)["search.title_and_abstract"] == " ".join(live.required_terms(words.split()))
     assert sources.params(SEMANTIC_SCHOLAR_HOST)["query"] == words
     # The filter and the sort are fixed text plus numbers. Nothing typed can reach them.
     assert sources.params(OPENALEX_HOST)["filter"] == sources.params(MOST_CITED)["filter"] == FIXED_FILTER
@@ -395,14 +395,73 @@ def test_words_that_say_nothing_about_the_subject_are_not_searched_for(monkeypat
     question = "What role did the printing press play in the spread of the Protestant Reformation?"
     assert live.search_terms(question) == ["printing", "press", "spread", "protestant", "reformation"]
     assert live.search_terms("Statins, statins and STATINS") == ["statins"]  # each word once
-    assert live.search_terms("Who am I?") == ["who", "am", "i"]  # nothing but such words: better a poor search than none
+    assert live.search_terms("What is this about?") == ["what", "is", "this", "about"]  # nothing but such words: better a poor search than none
+
+
+@pytest.mark.parametrize(
+    ("question", "terms"),
+    [
+        ("What is the Hall effect?", ["hall", "effect"]),
+        ("impact factor", ["impact", "factor"]),
+        ("the placebo effect", ["placebo", "effect"]),
+        ("role play in therapy", ["role", "play", "therapy"]),
+        ("Does free will exist?", ["free", "will", "exist"]),
+        ("cause and effect", ["cause", "effect"]),
+        ("well-being at work", ["well", "being", "work"]),
+        ("Is one health an effect of evidence?", ["one", "health", "effect", "evidence"]),
+        ("Who am I?", ["who"]),
+        # With three other words to search for, the same words are filler again
+        ("What effect does class size have on achievement?", ["class", "size", "achievement"]),
+        ("Will interest rates rise next year?", ["interest", "rates", "rise", "next", "year"]),
+        ("Who discovered the structure of DNA?", ["discovered", "structure", "dna"]),
+    ],
+)
+def test_a_word_that_is_usually_filler_is_kept_when_it_is_most_of_the_question(question, terms):
+    """ "What is the Hall effect?" was searched as "hall", and "impact factor" as "factor"."""
+    assert live.search_terms(question) == terms
+
+
+@pytest.mark.parametrize(
+    ("question", "terms"),
+    [
+        ("WHO guidelines on IT in the US", ["who", "guidelines", "it", "us"]),
+        ("How does the WHO define a pandemic and its phases?", ["who", "define", "pandemic", "phases"]),
+        ("WHAT DOES THE WHO SAY ABOUT HAND HYGIENE?", ["say", "hand", "hygiene"]),  # all capitals says nothing about any one word
+        ("Is A better than B?", ["better", "b"]),  # one letter is not an abbreviation
+        ("cats AND dogs OR NOT birds", ["cats", "dogs", "birds"]),  # OpenAlex's operators stay plain function words
+    ],
+)
+def test_a_word_typed_in_capitals_is_an_abbreviation_and_is_searched_for(question, terms):
+    assert live.search_terms(question) == terms
+
+
+@pytest.mark.parametrize(
+    ("question", "terms"),
+    [("C++ vs C#", ["c", "cpp", "csharp"]), ("Is F# faster than C++?", ["f", "fsharp", "faster", "cpp", "c"]), ("(c++)", ["c", "cpp"])],
+)
+def test_a_name_that_is_nothing_without_its_symbols_is_spelled_out(question, terms):
+    """The symbols are query syntax and are removed, which left "C++ vs C#" as "c vs"."""
+    assert sorted(live.search_terms(question)) == sorted(terms)
+
+
+def test_the_most_cited_search_requires_only_the_first_few_words_that_are_not_phrasing(monkeypatch):
+    """It requires every word it is given, and given "growing", "later" and "reduce" too it returned three works."""
+    sources = Sources(monkeypatch)
+    live.live_search("Does growing up in a high-poverty neighborhood reduce children's later earnings?")
+    assert sources.params(MOST_CITED)["search.title_and_abstract"] == "poverty neighborhood children earnings"
+    assert sources.params(OPENALEX_HOST)["search.title_and_abstract"] == "growing OR high OR poverty OR neighborhood OR reduce OR children OR later OR earnings"
+
+    assert live.required_terms(["hukou", "system", "rural", "urban", "migration", "inequality", "china"]) == ["hukou", "system", "rural", "urban", "migration", "inequality"]
+    assert live.required_terms(["hall", "effect"]) == ["hall", "effect"]  # what search_terms kept is the subject
+    assert live.required_terms(["growing", "later"]) == ["growing", "later"]  # nothing but phrasing: better those than nothing
 
 
 def test_a_long_question_is_cut_before_it_is_sent(monkeypatch):
     sources = Sources(monkeypatch)
     live.live_search(" ".join(f"word{n}" for n in range(100)) + " " + "x" * 400)
     sent = sources.params(MOST_CITED)["search.title_and_abstract"].split()
-    assert len(sent) == live.MAX_TERMS and all(len(word) <= live.MAX_TERM_CHARS for word in sent)
+    assert len(sent) == live.EVERY_WORD_TERMS and all(len(word) <= live.MAX_TERM_CHARS for word in sent)
+    assert len(sources.params(OPENALEX_HOST)["search.title_and_abstract"].split(" OR ")) == live.MAX_TERMS
     assert len(live.search_terms("y" * 400)[0]) == live.MAX_TERM_CHARS
 
 
@@ -708,8 +767,8 @@ def test_between_papers_the_reranker_scores_alike_the_one_the_field_cites_comes_
         work("Cited five times", year=2012, cites=5),
         work("Cited nowhere", year=2019, cites=0),
         work("Not counted", year=2019, cites=None),
-        work("The one everybody cites", year=2000, cites=1842),
-        work("Cited as often but in half the years", year=2013, cites=1842),
+        work("The one everybody cites", year=2000, cites=300),
+        work("Cited as often but in half the years", year=2013, cites=300),
     ])
     monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [10.6, 10.5, 10.5, 9.9, 9.8])  # all on the subject, within a point
 
@@ -722,6 +781,81 @@ def test_citations_do_not_lift_a_paper_over_one_that_answers_the_question_much_b
     Sources(monkeypatch, openalex=[work("On the subject, cited ten times", year=2016, cites=10), work("Famous, about something nearby", year=2016, cites=30_000)])
     monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [9.5, 2.0])
     assert titles(live.live_search("q")) == ["On the subject, cited ten times", "Famous, about something nearby"]
+
+
+def test_however_much_a_paper_is_cited_it_gains_no_more_than_the_cap(monkeypatch):
+    """Uncapped the bonus reached 5.7, and a much-cited trial of something else came first for a question it didn't answer."""
+    Sources(monkeypatch, openalex=[work("On the subject, cited ten times", year=2016, cites=10), work("Famous, and less on the subject", year=2016, cites=3_000_000)])
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [8.5, 4.5])
+    assert titles(live.live_search("q")) == ["On the subject, cited ten times", "Famous, and less on the subject"]
+    assert live.citation_bonus(Paper("t", "a", year=2016, citation_count=3_000_000), 2026, relevance=9.0) == live.CITATION_MOST == 3.0
+
+
+def test_citations_lift_only_a_paper_the_reranker_thinks_answers_the_question(monkeypatch):
+    """A paper scored -1.3 was shown among the first five for being cited. Now it is shown where its relevance puts it."""
+    Sources(monkeypatch, openalex=[work("Doubtful, cited ten times", cites=10), work("More doubtful, and famous", cites=30_000), work("Unlikely, and famous", cites=30_000)])
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [0.4, -0.1, -2.0])
+    assert titles(live.live_search("q")) == ["Doubtful, cited ten times", "More doubtful, and famous", "Unlikely, and famous"]
+
+    famous = Paper("t", "a", year=2016, citation_count=30_000)
+    full = live.citation_bonus(famous, 2026, relevance=2.0)
+    assert full == live.citation_bonus(famous, 2026, relevance=11.0) == 3.0
+    assert live.citation_bonus(famous, 2026, relevance=1.0) == pytest.approx(full / 2)  # in part between the two
+    assert live.citation_bonus(famous, 2026, relevance=0.0) == live.citation_bonus(famous, 2026, relevance=-2.5) == 0.0
+
+
+@pytest.mark.parametrize(
+    ("year", "cites", "a_year"),
+    [
+        (2016, 11, 1.0),  # eleven years counting both ends: 2016 to 2026
+        (2026, 9, 9.0),  # this year is one year, not none
+        (2025, 18, 9.0),
+        (2031, 9, 9.0),  # a year in the future is this year
+        (None, 90, 9.0),  # no year: taken to be ten years old
+        (2016, 0, 0.0),
+        (2016, None, 0.0),
+    ],
+)
+def test_the_citation_bonus_is_the_log_of_one_more_than_citations_a_year(year, cites, a_year):
+    import math
+
+    assert live.citation_bonus(Paper("t", "a", year=year, citation_count=cites), 2026, relevance=5.0) == pytest.approx(math.log(1 + a_year))
+
+
+def test_a_paper_too_new_to_have_been_cited_is_not_ranked_as_if_nobody_wanted_it(monkeypatch):
+    """A 2026 paper as relevant as the first result came tenth: every older paper had its citations added."""
+    this_year = time.gmtime().tm_year
+    Sources(monkeypatch, openalex=[work("Ten years old, cited now and then", year=this_year - 10, cites=10), work("New this year", year=this_year, cites=0)])
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: [6.9, 6.9])
+    assert titles(live.live_search("q")) == ["New this year", "Ten years old, cited now and then"]
+
+    def bonus(year, cites):
+        return live.citation_bonus(Paper("t", "a", year=year, citation_count=cites), 2026, relevance=5.0)
+
+    assert bonus(2026, 0) == bonus(2025, 1) == bonus(2026, None) == live.NEW_PAPER_BONUS
+    assert bonus(2024, 0) == 0.0  # two years is time enough
+    assert bonus(2026, 500) == 3.0  # one that is already cited keeps what it earned
+    assert live.citation_bonus(Paper("t", "a", year=2026, citation_count=0), 2026, relevance=0.0) == 0.0  # and it still has to be relevant
+
+
+@pytest.mark.parametrize(
+    ("venue", "words", "lower"),
+    [
+        ("Alcoholism & Drug Abuse Weekly", 25, True),
+        ("The Brown University Child and Adolescent Behavior Letter Newsletter", 0, True),
+        ("Science News", 40, True),
+        ("IEEE Spectrum Magazine", 59, True),
+        ("Morbidity and Mortality Weekly Report", 150, False),  # a report with a real abstract
+        ("Journal of Examples", 25, False),
+        ("Newsweekly Studies", 25, False),  # whole words only
+        ("", 0, False),
+    ],
+)
+def test_a_trade_newsletter_typed_as_an_article_is_ranked_lower(monkeypatch, venue, words, lower):
+    item_in_it = candidate("An item", kind="article", language="en", venue=venue)
+    item_in_it = replace(item_in_it, paper=replace(item_in_it.paper, abstract=" ".join(["word"] * words)))
+    assert live.ranked_lower(item_in_it) is lower
+    assert live.adjustment(item_in_it, 2026, 5.0) == pytest.approx(live.adjustment(replace(item_in_it, venue="Journal of Examples"), 2026, 5.0) - (live.DEMOTION if lower else 0.0))
 
 
 def test_the_sources_own_order_counts_a_little_and_the_reranker_much_more(monkeypatch):
@@ -785,7 +919,26 @@ def test_the_reranker_reads_the_start_and_the_end_of_a_long_abstract_once_for_th
     assert texts[2] == "Title only"
 
 
-def test_at_most_thirty_candidates_reach_the_reranker_the_ones_each_search_placed_highest(monkeypatch):
+def test_the_reranker_reads_every_candidate_the_searches_were_asked_for(monkeypatch):
+    """Fetching more than is read left a paper that answered the question unread at place 35."""
+    sources = Sources(
+        monkeypatch,
+        openalex=[work(f"Best match {n}") for n in range(1, live.OPENALEX_CANDIDATES + 1)],
+        most_cited=[work(f"Most cited {n}") for n in range(1, live.OPENALEX_CITED_CANDIDATES + 1)],
+        semantic_scholar=[item(f"Semantic Scholar {n}") for n in range(1, live.SEMANTIC_SCHOLAR_CANDIDATES + 1)],
+    )
+    read = []
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: read.extend(text.split(".")[0] for text in texts) or [5.0] * len(texts))
+
+    live.live_search("q")
+
+    asked_for = [sources.params(OPENALEX_HOST)["per-page"], sources.params(MOST_CITED)["per-page"], sources.params(SEMANTIC_SCHOLAR_HOST)["limit"]]
+    assert asked_for == [live.OPENALEX_CANDIDATES, live.OPENALEX_CITED_CANDIDATES, live.SEMANTIC_SCHOLAR_CANDIDATES]
+    assert len(read) == sum(asked_for) <= live.RERANK_POOL
+
+
+def test_a_source_that_sends_more_than_it_was_asked_for_is_cut_to_the_ones_each_search_placed_highest(monkeypatch):
+    monkeypatch.setattr(live, "RERANK_POOL", 30)
     Sources(
         monkeypatch,
         openalex=[work(f"Best match {n}") for n in range(1, 51)],
@@ -797,8 +950,19 @@ def test_at_most_thirty_candidates_reach_the_reranker_the_ones_each_search_place
 
     live.live_search("q")
 
-    assert len(read) == live.RERANK_POOL == 30
     assert read == [f"Best match {n}" for n in range(1, 11)] + [f"Most cited {n}" for n in range(1, 11)] + [f"Semantic Scholar {n}" for n in range(1, 11)]
+
+
+def test_the_year_and_citation_filters_are_applied_before_the_cut_so_the_reranker_only_reads_papers_that_pass(monkeypatch):
+    """Cut first, the thirty read would be thirty that fail the filter, and the search would find nothing."""
+    monkeypatch.setattr(live, "RERANK_POOL", 3)
+    Sources(monkeypatch, openalex=[work(f"Old {n}", year=1990) for n in range(1, 6)] + [work(f"New {n}", year=2021, cites=50) for n in range(1, 6)] + [work("Uncited", year=2021, cites=0)])
+    read = []
+    monkeypatch.setattr(live, "rerank_scores", lambda q, texts: read.extend(text.split(".")[0] for text in texts) or [5.0] * len(texts))
+
+    found = live.live_search("q", min_year=2000, min_citations=10)
+
+    assert read == ["New 1", "New 2", "New 3"] and sorted(titles(found)) == read
 
 
 @pytest.mark.parametrize(
@@ -1347,7 +1511,8 @@ def test_a_real_server_that_stops_sending_is_cut_off_by_the_read_timeout(monkeyp
     monkeypatch.setattr(live, "http_get", REAL_GET)
     with LocalServer(stalls) as local_server:
         started = time.monotonic()
-        with pytest.raises(live.SourceFailed, match="connection failed") as failure:
+        # The read timeout and the deadline are both half a second here; whichever ends it, it is ended
+        with pytest.raises(live.SourceFailed, match="connection failed|too long") as failure:
             live.get_json(local_server.url, {"api_key": "SECRET"}, None, seconds=0.5)
         assert time.monotonic() - started < 2.0
         assert "SECRET" not in str(failure.value) and "127.0.0.1" not in str(failure.value)

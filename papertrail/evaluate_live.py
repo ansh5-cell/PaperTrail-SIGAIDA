@@ -93,8 +93,9 @@ def candidates_for(number: int) -> list[live.Candidate]:
     with pool_file(number).open() as f:
         stored = json.load(f)
     found: list[live.Candidate] = []
-    for name in ("best_match", "most_cited"):
-        found += live.candidates_from([as_sent(work) for work in stored[name]], live.openalex_candidate)
+    # No more of each list than the live search asks for now, if more was stored
+    for name, asked_for in (("best_match", live.OPENALEX_CANDIDATES), ("most_cited", live.OPENALEX_CITED_CANDIDATES)):
+        found += live.candidates_from([as_sent(work) for work in stored[name][:asked_for]], live.openalex_candidate)
     return found
 
 

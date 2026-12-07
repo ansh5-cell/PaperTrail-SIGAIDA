@@ -78,14 +78,20 @@ DEMOTED_TYPES = frozenset({"preprint", "report", "other", "letter", "reference-e
 #   - every one of the words, most cited first. Finds the papers a field builds on, which the
 #     first search ranks below newer papers that repeat the question's words more often.
 # On the twelve labelled questions the first search alone held 10 of the 23 landmark papers and
-# the two together 13; the second also costs a second request from the daily allowance.
-OPENALEX_CANDIDATES = 50
-OPENALEX_CITED_CANDIDATES = 25
+# the two together 13 (asking for 50 and 25); the second also costs a second request from the
+# daily allowance.
+#
+# No more is fetched than the reranker goes on to read. Fetching 50 and 25 and reading the 30
+# placed highest left a paper that answered the question unread at place 35.
+OPENALEX_CANDIDATES = 40
+OPENALEX_CITED_CANDIDATES = 20
 SEMANTIC_SCHOLAR_CANDIDATES = 15
-# How many candidates the reranker reads: the ones each search placed highest. The reranker is
-# where the CPU goes (about half a second for 30 on a laptop with onnxruntime on one thread, 2.5
-# to 4 seconds on a Vercel function). Reading 40 found no more of the landmark papers than 30.
-RERANK_POOL = 30
+# The most candidates the reranker reads: all three searches' worth, so in practice every one
+# (about 55 once merged). The reranker is where the CPU goes: with onnxruntime on one thread of
+# a laptop, about 0.5 seconds for those 55 at the text length below, where the first 30 at 1,200
+# characters took 0.4. A Vercel function is several times slower (estimated, not measured:
+# about 3 to 4.5 seconds for the whole search).
+RERANK_POOL = 75
 
 # A person is waiting, so every wait has an end.
 CONNECT_TIMEOUT = 3.0
@@ -123,21 +129,33 @@ OPENALEX_DAILY_CALLS_WITHOUT_KEY = 90
 # results or of a kind that is rarely what a reader wants. Measured on eval/live_questions.json.
 #
 # The reranker reads the title with the start and the end of the abstract: structured abstracts
-# put their conclusion last, and the model reads about 2,000 characters at most.
-RERANK_HEAD_CHARS = 600
-RERANK_TAIL_CHARS = 600
+# put their conclusion last. 800 characters and not 1,200, which is what pays for reading every
+# candidate; on the labelled questions the order of the first results was no worse for it.
+RERANK_HEAD_CHARS = 500
+RERANK_TAIL_CHARS = 300
 # Below this no candidate is shown. A question nobody has written about still gets fifty papers
 # that share a word with it: for one such question the best of them scored -10, where a real
 # match scores +3 to +10. Papers worth showing were found down to about -2 (a book the question's
 # field starts from, whose abstract talks about something else), so the line is under those.
 RELEVANCE_FLOOR = -3.0
-# Citations per year, on a log scale: 1 a year adds 0.7, 10 a year 2.4, 200 a year 5.3. On a pool
-# where everything is on the subject the reranker gives fifteen papers the same score to within a
-# point, and without this their order is chance: a paper cited five times came first and the one
-# the field cites 1,800 times came twenty-second. Raising it further kept finding more of the
-# landmark papers, which are landmarks because they are cited; it stops here so that a paper has
-# to be about the question before being cited can lift it.
+# Citations per year, on a log scale: 1 a year adds 0.7, 10 a year 2.4, and from 19 a year
+# CITATION_MOST. On a pool where everything is on the subject the reranker gives fifteen papers
+# the same score to within a point, and without this their order is chance: a paper cited five
+# times came first and the one the field cites 1,800 times came twenty-second.
+#
+# It is a tie-break among papers that answer the question, and is kept from being more:
+#   - it is capped. Uncapped it reached 5.7, where two papers on the subject are about 2 apart,
+#     and a much-cited paper next to the subject came above the papers on it.
+#   - it counts in full only from a relevance of CITATIONS_COUNT_IN_FULL, in part below that, and
+#     not at all at CITATIONS_COUNT_FROM or under. A paper the reranker doubts is shown, if it is
+#     shown, where its relevance puts it: citations never lift it.
+#   - a paper from this year or last has had no time to be cited, and is given NEW_PAPER_BONUS
+#     if it has earned less: a 2026 paper as relevant as the first result came tenth.
 CITATION_WEIGHT = 1.0
+CITATION_MOST = 3.0
+CITATIONS_COUNT_FROM = 0.0
+CITATIONS_COUNT_IN_FULL = 2.0
+NEW_PAPER_BONUS = 1.5
 # The source's own order, on a log scale: first place costs nothing, thirtieth 0.85.
 PLACE_WEIGHT = 0.25
 # Preprints, reports and the like, and a candidate whose text isn't in English, which the
@@ -145,6 +163,12 @@ PLACE_WEIGHT = 0.25
 DEMOTION = 1.5
 # A candidate with only a title to read. Often the best-known paper there is, so the cost is small.
 NO_ABSTRACT = 0.5
+# Trade newsletters and magazines reach OpenAlex typed "article". A venue named like one whose
+# item has no abstract to speak of is ranked lower, like a report. A rough rule: it also catches
+# the odd short piece in a journal with "Weekly" in its name, and misses a newsletter called
+# anything else.
+PERIODICAL = re.compile(r"\b(weekly|newsletter|magazine|news)\b", re.IGNORECASE)
+SHORT_ABSTRACT_WORDS = 60
 
 # Bounds on third-party text. An abstract goes to the page and, on /ask, into a prompt somebody
 # pays for by the token.
@@ -235,48 +259,99 @@ def today() -> str:
 
 # Words that say nothing about the subject. OpenAlex requires every word of a search unless told
 # otherwise, so "what role did the printing press play in..." only found papers whose text
-# contains "role" and "play". The search below asks for any of the words instead, and leaves these
-# out so that a paper isn't found for sharing only an "effect" or a "much" with the question.
-STOPWORDS = frozenset(
+# contains "role" and "play". The best-match search asks for any of the words instead, and leaves
+# these out so that a paper isn't found for sharing only a "the" or a "much" with the question.
+FUNCTION_WORDS = frozenset(
     """
-    a about after all also am an and any are as at be because been before being between both but by can could
-    did do does doing during each for from had has have having how i if in into is it its may me might more most
-    much my no nor not of on once one only or other our out over own s same shall she should so some such t than
-    that the their them then there these they this those through to too under until up us very was we were what
-    when where which while who whom why will with within without would you your
-    affect affects affected cause causes caused effect effects impact impacts influence influences influenced
-    role roles play plays played evidence known happen happens happened really ever
+    a about after all also am an and any are as at be because been before between both but by can could
+    did do does doing during each for from had has have having how i if in into is its may me might more most
+    much my no nor not of on once only or other our out over own s same shall she should so some such t than
+    that the their them then there these they this those through to too under until up very vs versus was we
+    were what when where which while whom why with within without would you your
     """.split()
 )
+# Filler in most questions and the subject of some: the Hall effect, impact factor, role play,
+# free will, well-being, One Health, cause and effect. They are left out only when the question
+# has enough other words to search for.
+SOMETIMES_THE_SUBJECT = frozenset(
+    """
+    affect affects affected cause causes caused effect effects impact impacts influence influences influenced
+    role roles play plays played evidence known happen happens happened really ever
+    being it one us who will
+    """.split()
+)
+ENOUGH_TERMS = 3
+# Names a search can't be given as written: the symbols are query syntax, and are removed.
+SPELLED_OUT = {"c++": "c cpp", "c#": "c csharp", "f#": "f fsharp"}
+
+# The most-cited search requires every word it is given, so it isn't given the verbs, adverbs and
+# comparisons a question is phrased with ("growing up", "later", "reduce"), nor more than the
+# first EVERY_WORD_TERMS of the rest. Asked for every word of "does growing up in a high-poverty
+# neighborhood reduce children's later earnings?" it returned three works.
+PHRASING_WORDS = frozenset(
+    """
+    actually bad become becomes best better change changed changes compared current currently decline declines
+    decrease decreased decreases differ different early earlier exist exists expected explain explains fall falls
+    few get gets good grew grow growing grows help helped helps high higher improve improved improves increase
+    increased increases large larger late later lead leads led less likely long low lower made make makes many
+    mean means new often old predict predicted predicts prevent prevented prevents projected raise raised raises
+    raising recent recently reduce reduced reduces reducing rise rises short small smaller still today use used
+    uses using weaken weakens work worked works worse worst year years decade decades century
+    """.split()
+)
+EVERY_WORD_TERMS = 6
 
 
-def plain_query(question: str) -> str:
-    """The question as plain lower-case words, with nothing left that a search could read as syntax.
+def plain_words(question: str) -> list[str]:
+    """The question as plain words, as typed, with nothing left that a search could read as syntax.
 
     Both searches have a query language, and the question is typed by a visitor. phrase() removes
     the characters that mean something in it (quotes, "|", "*", ":", parentheses and the rest).
-    Lower case turns OpenAlex's AND, OR and NOT into ordinary words. Hyphens become spaces
-    (Semantic Scholar finds nothing for a hyphenated term, and a leading one can mean "without"),
-    and so do the dots, commas and apostrophes phrase() keeps: "..." is not a question.
+    Hyphens become spaces (Semantic Scholar finds nothing for a hyphenated term, and a leading
+    one can mean "without"), and so do the dots, commas and apostrophes phrase() keeps: "..." is
+    not a question. A few names that are nothing without their symbols are spelled out first.
     """
-    return " ".join(re.sub(r"[-.,']", " ", phrase(question)).lower().split())
+    spelled = " ".join(SPELLED_OUT.get(word.strip("?!.,;:()").lower(), word) for word in question.split())
+    return re.sub(r"[-.,']", " ", phrase(spelled)).split()
+
+
+def plain_query(question: str) -> str:
+    """plain_words in lower case, which turns OpenAlex's AND, OR and NOT into ordinary words."""
+    return " ".join(plain_words(question)).lower()
 
 
 def search_terms(question: str) -> list[str]:
-    """The words of the question that say what it is about, each once, in order. [] if there are none.
+    """The words of the question that say what it is about, each once, in lower case and in order. [] if there are none.
 
-    If every word is a stopword ("who am I?") the words themselves are used: better a poor
-    search than none.
+    Function words go. So do the words that are usually filler, unless fewer than ENOUGH_TERMS
+    words would be left: then they are probably the subject ("what is the Hall effect?"). A word
+    typed in capitals in a question that isn't all capitals is an abbreviation and always stays
+    (WHO, US, IT). If nothing at all is left ("what is it?") the words themselves are used:
+    better a poor search than none.
     """
-    words = [word[:MAX_TERM_CHARS] for word in plain_query(question).split()]
-    terms = [word for word in words if word not in STOPWORDS] or words
-    return list(dict.fromkeys(terms))[:MAX_TERMS]
+    shouted = not any(letter.islower() for letter in question)
+    words, subjects, possible = [], [], []
+    for typed in plain_words(question):
+        word = typed.lower()[:MAX_TERM_CHARS]
+        abbreviation = not shouted and len(typed) > 1 and typed.isupper() and typed not in ("AND", "OR", "NOT")  # OpenAlex's operators
+        words.append(word)
+        if abbreviation or word not in FUNCTION_WORDS:
+            possible.append(word)
+            if abbreviation or word not in SOMETIMES_THE_SUBJECT:
+                subjects.append(word)
+    enough = len(set(subjects)) >= ENOUGH_TERMS
+    return list(dict.fromkeys(subjects if enough else possible or words))[:MAX_TERMS]
+
+
+def required_terms(terms: list[str]) -> list[str]:
+    """The terms the most-cited search requires: the first few that aren't just how the question was phrased."""
+    return ([term for term in terms if term not in PHRASING_WORDS] or terms)[:EVERY_WORD_TERMS]
 
 
 def openalex_params(
     terms: list[str], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None, every_word: bool = False
 ) -> dict:
-    """A search of titles and abstracts: for any of the terms, best matches first, or for every one of them, most cited first.
+    """A search of titles and abstracts: for any of the terms, best matches first, or for every one of required_terms, most cited first.
 
     The terms are plain words (search_terms). OpenAlex requires all the words it is given unless
     they are joined with OR, which is added here. They are the value of one parameter. `filter`
@@ -290,7 +365,7 @@ def openalex_params(
     if min_citations:
         filters.append(f"cited_by_count:>{int(min_citations) - 1}")
     params: dict = {
-        "search.title_and_abstract": " ".join(terms) if every_word else " OR ".join(terms),
+        "search.title_and_abstract": " ".join(required_terms(terms)) if every_word else " OR ".join(terms),
         "filter": ",".join(filters),
         "select": OPENALEX_SELECT,
         "per-page": OPENALEX_CITED_CANDIDATES if every_word else OPENALEX_CANDIDATES,
@@ -930,8 +1005,9 @@ def as_result(candidate: Candidate) -> dict:
 def shortlist(candidates: list[Candidate]) -> list[Candidate]:
     """At most RERANK_POOL candidates for the reranker: the ones their search placed highest.
 
-    Each search contributes from the top of its own results, so a pool of three searches is cut
-    to roughly the first ten of each. The order that comes out is the order that went in.
+    The searches fetch no more than that between them, so this only cuts when a source sends
+    more than it was asked for. Then each contributes from the top of its own results. The order
+    that comes out is the order that went in.
     """
     if len(candidates) <= RERANK_POOL:
         return candidates
@@ -947,21 +1023,36 @@ def rerank_text(paper: Paper) -> str:
     return f"{paper.title}. {abstract}" if abstract else paper.title
 
 
-def adjustment(candidate: Candidate, this_year: int) -> float:
-    """What is added to a candidate's relevance score for everything that isn't its text."""
-    paper = candidate.paper
+def citation_bonus(paper: Paper, this_year: int, relevance: float) -> float:
+    """What being cited adds to a paper's score: more for more citations a year, and nothing unless it is relevant."""
     age = max(this_year - paper.year, 0) + 1 if paper.year is not None else 10
-    cited = math.log1p((paper.citation_count or 0) / age)
-    demoted = candidate.kind in DEMOTED_TYPES or candidate.language not in ("", "en")
+    earned = min(CITATION_WEIGHT * math.log1p((paper.citation_count or 0) / age), CITATION_MOST)
+    if paper.year is not None and paper.year >= this_year - 1:
+        earned = max(earned, NEW_PAPER_BONUS)
+    counted = (relevance - CITATIONS_COUNT_FROM) / (CITATIONS_COUNT_IN_FULL - CITATIONS_COUNT_FROM)
+    return earned * min(max(counted, 0.0), 1.0)
+
+
+def ranked_lower(candidate: Candidate) -> bool:
+    """Whether this is a kind of thing that is rarely what a reader wants: see DEMOTED_TYPES and PERIODICAL."""
+    if candidate.kind in DEMOTED_TYPES or candidate.language not in ("", "en"):
+        return True
+    return bool(PERIODICAL.search(candidate.venue)) and len(candidate.paper.abstract.split()) < SHORT_ABSTRACT_WORDS
+
+
+def adjustment(candidate: Candidate, this_year: int, relevance: float) -> float:
+    """What is added to a candidate's relevance score for everything that isn't its text."""
     return (
-        CITATION_WEIGHT * cited
+        citation_bonus(candidate.paper, this_year, relevance)
         - PLACE_WEIGHT * math.log(candidate.place)
-        - (DEMOTION if demoted else 0.0)
-        - (0.0 if paper.abstract else NO_ABSTRACT)
+        - (DEMOTION if ranked_lower(candidate) else 0.0)
+        - (0.0 if candidate.paper.abstract else NO_ABSTRACT)
     )
 
 
-def rank(question: str, candidates: list[Candidate], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None) -> list[dict]:
+def rank(
+    question: str, candidates: list[Candidate], min_year: int | None = None, max_year: int | None = None, min_citations: int | None = None, this_year: int | None = None
+) -> list[dict]:
     """The candidates worth showing as search results, the one that best answers the question first.
 
     A candidate the reranker scores below RELEVANCE_FLOOR is not returned, however few are left:
@@ -972,8 +1063,8 @@ def rank(question: str, candidates: list[Candidate], min_year: int | None = None
     if not usable:
         return []
     scores = rerank_scores(question, [rerank_text(c.paper) for c in usable])
-    this_year = time.gmtime().tm_year
-    scored = [(score + adjustment(c, this_year), c) for score, c in zip(scores, usable) if score >= RELEVANCE_FLOOR]
+    this_year = this_year or time.gmtime().tm_year  # given by the evaluation, whose stored candidates have a date
+    scored = [(score + adjustment(c, this_year, score), c) for score, c in zip(scores, usable) if score >= RELEVANCE_FLOOR]
     # sorted() is stable, so equal scores stay in the order the sources gave
     return [as_result(c) for _, c in sorted(scored, key=lambda pair: -pair[0])]
 
