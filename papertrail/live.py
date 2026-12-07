@@ -46,9 +46,11 @@ log = logging.getLogger(__name__)
 OPENALEX_URL = openalex.API_URL
 SEMANTIC_SCHOLAR_URL = semantic_scholar.API_URL
 
-# How many candidates each source is asked for. The reranker reads every one of them, and on the
-# deploy that is where the CPU goes: about 0.1 s per abstract on a Vercel function. The design
-# doc (docs/superpowers/specs/2026-12-06-all-research-live-search-design.md) has the measurements.
+# How many candidates each source is asked for. The reranker reads every one of them, and that is
+# where the CPU goes: 30 abstracts take about half a second on a laptop with onnxruntime on one
+# thread, the same as a search of a collection, which takes 2.3 to 3.4 seconds on the deploy.
+# Fifty candidates changed one or two of the top five on some questions and cost two thirds
+# more. docs/superpowers/specs/2026-12-06-all-research-live-search-design.md has the measurements.
 OPENALEX_CANDIDATES = 30
 SEMANTIC_SCHOLAR_CANDIDATES = 15
 
