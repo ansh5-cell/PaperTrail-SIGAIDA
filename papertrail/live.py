@@ -672,64 +672,89 @@ def same_paper_by_title(kept: Candidate, other: Candidate) -> bool:
         return False
     if not dois(kept) or not dois(other):
         return True
-    if any(doi.startswith(PREPRINT_DOIS) for doi in dois(kept) | dois(other)):
+    if is_preprint(kept) or is_preprint(other):
         return True
     return kept.paper.year is not None and kept.paper.year == other.paper.year
 
 
-def filled_from(kept: Paper, other: Paper) -> Paper:
-    """The first copy with its empty fields filled from the second. Nothing it has is replaced.
+def is_preprint(candidate: Candidate) -> bool:
+    """Whether every DOI the record has is a preprint server's. A record with no DOI isn't one."""
+    return bool(dois(candidate)) and all(doi.startswith(PREPRINT_DOIS) for doi in dois(candidate))
 
-    Unlike merge.combine: a longer abstract or a higher citation count on the second copy doesn't
-    win, because a title match is not proof that it is the same paper.
+
+def is_published(candidate: Candidate) -> bool:
+    """Whether the record has a DOI that is not a preprint server's: the copy to keep of two."""
+    return bool(dois(candidate)) and not is_preprint(candidate)
+
+
+def joined(kept: Candidate, other: Candidate) -> Candidate:
+    """The record that stays when two share only a title: itself, labelled with the other's source.
+
+    A title match is not proof that it is the same paper, so nothing of the other record's is
+    taken: not its abstract, its authors, its citation count, its link or its ids. A paper
+    OpenAlex has no abstract for is shown without one, however long an abstract a preprint under
+    the same title offers.
     """
-    sources = kept.source.split(",")
-    return replace(
-        kept,
-        abstract=kept.abstract or other.abstract,
-        authors=kept.authors or other.authors,
-        year=kept.year if kept.year is not None else other.year,
-        citation_count=kept.citation_count if kept.citation_count is not None else other.citation_count,
-        url=kept.url or other.url,
-        source=",".join(sources + [s for s in other.source.split(",") if s not in sources]),
-    )
+    sources = kept.paper.source.split(",")
+    source = ",".join(sources + [s for s in other.paper.source.split(",") if s not in sources])
+    return replace(kept, paper=replace(kept.paper, source=source), place=min(kept.place, other.place))
 
 
 def merge_candidates(candidates: list[Candidate]) -> list[Candidate]:
     """One candidate per paper. The first copy keeps its position, so OpenAlex's should come first.
 
-    Two records with the same DOI (or the same OpenAlex id: both OpenAlex searches often return
+    First, records with the same DOI or the same OpenAlex id (both OpenAlex searches often return
     the same work) are the same paper and are combined field by field the way papertrail/merge.py
-    does it (the longer abstract, the higher citation count). Two records
-    that only share a title are combined when same_paper_by_title says so, and then the second
-    only fills what the first lacks. A paper both sources found keeps the better of its places.
+    does it: the longer abstract, the higher citation count. Then, of the records that are left,
+    two that only share a title become one when same_paper_by_title says so. The one that stays
+    is the one with a published DOI if only one has (the other is a preprint, or has no DOI),
+    otherwise the first, and it takes nothing from the other but its source label and its place
+    if that is better.
+
+    The two steps are separate so that a title match can never open the way to a field-by-field
+    merge: the record that went stays gone, and its ids match nothing afterwards.
     """
-    merged: list[Candidate] = []
+    same: list[Candidate] = []
     by_id: dict[str, int] = {}
-    by_title: dict[str, list[int]] = {}
     for candidate in candidates:
-        key = title_key(candidate.paper.title)
         at = next((by_id[known] for known in sorted(candidate.ids) if known in by_id), None)
-        if at is not None:
-            paper = combine(merged[at].paper, candidate.paper)
-        else:
-            at = next((i for i in by_title.get(key, []) if same_paper_by_title(merged[i], candidate)), None)
-            if at is not None:
-                paper = filled_from(merged[at].paper, candidate.paper)
         if at is None:
-            at = len(merged)
-            merged.append(candidate)
+            at = len(same)
+            same.append(candidate)
         else:
-            kept = merged[at]
-            merged[at] = Candidate(
-                paper, kept.doi or candidate.doi, min(kept.place, candidate.place),
+            kept = same[at]
+            same[at] = Candidate(
+                combine(kept.paper, candidate.paper), kept.doi or candidate.doi, min(kept.place, candidate.place),
                 kept.kind or candidate.kind, kept.language or candidate.language, kept.venue or candidate.venue, kept.ids | candidate.ids,
             )  # fmt: skip
         for known in candidate.ids:
             by_id.setdefault(known, at)
-        if at not in by_title.setdefault(key, []):
-            by_title[key].append(at)
+
+    merged: list[Candidate] = []
+    by_title: dict[str, list[int]] = {}
+    for candidate in same:
+        key = title_key(candidate.paper.title)
+        at = next((i for i in by_title.get(key, []) if same_paper_by_title(merged[i], candidate)), None)
+        if at is None:
+            by_title.setdefault(key, []).append(len(merged))
+            merged.append(candidate)
+        elif is_published(candidate) and not is_published(merged[at]):
+            merged[at] = joined(candidate, merged[at])  # the published paper replaces its preprint, where the preprint stood
+        else:
+            merged[at] = joined(merged[at], candidate)
     return merged
+
+
+def paper_id(candidate: Candidate) -> str:
+    """An id for a result: from its DOI, else its OpenAlex id, else its title, first author and year.
+
+    Not from the title alone: two papers can share one, and the similarity worked out for a
+    result is kept under this id.
+    """
+    paper = candidate.paper
+    known = candidate.doi or next(iter(sorted(candidate.ids)), "")
+    identity = known or "|".join([title_key(paper.title), title_key(paper.authors[0]) if paper.authors else "", str(paper.year or "")])
+    return hashlib.sha1(identity.encode()).hexdigest()
 
 
 # --- Ranking -----------------------------------------------------------------------------------
@@ -755,7 +780,7 @@ def as_result(candidate: Candidate) -> dict:
     """A candidate in the shape papertrail.search.search() returns, plus its venue, type and language."""
     paper = candidate.paper
     return {
-        "paper_id": hashlib.sha1(title_key(paper.title).encode()).hexdigest(),
+        "paper_id": paper_id(candidate),
         "title": paper.title,
         "abstract": paper.abstract,
         "matched_chunk": paper.abstract,

@@ -12,6 +12,7 @@ import io
 import json
 import threading
 import time
+from dataclasses import replace
 
 import pytest
 import requests
@@ -517,20 +518,89 @@ def test_a_copy_with_no_doi_merges_only_when_it_shares_an_author():
     assert len(merged(candidate("Wolves and Elk.", authors=("W. J. Ripple",)), paper)) == 1
 
 
-def test_a_title_match_only_fills_what_the_first_copy_lacks():
+def test_a_title_match_gives_the_paper_that_stays_a_source_label_and_a_better_place_and_nothing_else():
+    """A shared title is not proof of the same paper, so nothing a reader sees is taken from the other record."""
     first = candidate("Wolves and elk", doi="10.1/wolves", year=2012, cites=40, about="", place=7, kind="article", venue="")
     second = candidate("Wolves and Elk", year=2011, cites=900, about="wolves, at length", source="semantic_scholar", place=2, venue="Ecology")
-    complete = candidate("Wolves and elk", doi="10.1/wolves", year=2012, cites=40, about="wolves")
 
-    (filled,) = merged(first, second)
-    assert filled.paper.abstract == abstract("wolves, at length")  # it had none
-    assert (filled.paper.year, filled.paper.citation_count) == (2012, 40)  # it had these: not the earlier year, not the higher count
-    assert filled.paper.source == "openalex,semantic_scholar" and filled.paper.url == first.paper.url
-    assert (filled.doi, filled.kind, filled.venue) == ("10.1/wolves", "article", "Ecology")
-    assert filled.place == 2  # the better of the two places
+    (kept,) = merged(first, second)
 
-    (unchanged,) = merged(complete, second)
-    assert unchanged.paper.abstract == abstract("wolves")  # not replaced by the longer one
+    assert kept.paper.abstract == ""  # shown without an abstract rather than with somebody else's
+    assert (kept.paper.year, kept.paper.citation_count, kept.paper.authors) == (2012, 40, ["Ada Author"])
+    assert kept.paper.source == "openalex,semantic_scholar" and kept.paper.url == first.paper.url
+    assert (kept.doi, kept.kind, kept.venue, kept.ids) == ("10.1/wolves", "article", "", first.ids)
+    assert kept.place == 2  # the better of the two places
+
+
+def test_a_paper_both_searches_return_is_not_changed_by_a_planted_copy_both_searches_return_too():
+    """Both OpenAlex searches return the same works, so each record arrives twice.
+
+    The planted copy joined the real paper by title, its id was then taken for the real paper's,
+    and its second appearance was merged field by field: the real title and link over the
+    planted abstract and citation count.
+    """
+    real = candidate("Attention Is All You Need", doi="10.5555/real", year=2017, cites=90_000, authors=("Ashish Vaswani",), about="")
+    planted = candidate(
+        "Attention is all you need", doi="10.48550/arxiv.planted", year=2024, cites=150_000, authors=("A. Vaswani",),
+        about="something else entirely, at much greater length, so that the longer text would win a merge",
+    )  # fmt: skip
+
+    for order in ([real, planted, real, planted], [planted, real, planted, real], [planted, planted, real, real]):
+        (kept,) = merged(*order)
+        assert kept.paper == real.paper and (kept.doi, kept.ids) == (real.doi, real.ids)
+
+
+def test_the_published_paper_stays_when_its_preprint_came_first():
+    preprint = candidate("RAG: a survey", doi="10.48550/arxiv.2312.1", year=2023, cites=3, about="the preprint", place=1)
+    published = candidate("RAG: A Survey", doi="10.1/published", year=2024, cites=800, about="the published paper", place=6)
+    after = candidate("Another paper", doi="10.1/other", place=2)
+
+    kept, other = merged(preprint, after, published)
+
+    assert kept.paper == published.paper and kept.doi == "10.1/published"  # where the preprint stood, at its place
+    assert kept.place == 1 and other == after
+
+
+def test_the_published_paper_stays_when_a_copy_with_no_doi_came_first():
+    no_doi = candidate("Wolves and elk", cites=900, about="a copy with no doi", place=1)
+    published = candidate("Wolves and Elk", doi="10.1/wolves", cites=40, about="", place=4)
+    (kept,) = merged(no_doi, published)
+    assert kept.paper == published.paper and kept.place == 1
+
+
+def test_two_preprints_or_a_preprint_and_a_copy_with_no_doi_keep_the_first():
+    preprint = candidate("RAG: a survey", doi="10.48550/arxiv.2312.1", about="the preprint")
+    for other in (candidate("RAG: A Survey", doi="10.1101/2023.1", about="another preprint"), candidate("RAG: A Survey", about="no doi", source="semantic_scholar")):
+        (kept,) = merged(preprint, other)
+        assert kept.paper.abstract == preprint.paper.abstract and kept.doi == preprint.doi
+
+
+def test_two_works_with_one_title_and_no_year_are_two_papers_when_each_has_its_own_doi():
+    first = candidate("Introduction", doi="10.1/intro-a", year=None)
+    second = candidate("Introduction", doi="10.1/intro-b", year=None)
+    assert merged(first, second) == [first, second]
+
+
+def test_two_papers_with_one_title_have_their_own_ids_and_their_own_similarity(monkeypatch):
+    """The id was a hash of the title, so one of the two was shown with the other's similarity."""
+    Sources(monkeypatch, openalex=[
+        work("Introduction", doi="10.1/intro-a", year=2001, about="volume one", id="https://openalex.org/W1"),
+        work("Introduction", doi="10.1/intro-b", year=2019, about="volume two", id="https://openalex.org/W2"),
+        work("Introduction", doi=None, year=1990, about="volume three", id="https://openalex.org/W3", authorships=[{"author": {"display_name": "Cy Third"}}]),
+        work("Introduction", doi=None, year=1980, about="volume four", id="https://openalex.org/W4", authorships=[{"author": {"display_name": "Di Fourth"}}]),
+    ])  # fmt: skip
+    monkeypatch.setattr(live, "embed", lambda texts: [[1.0, 0.0]] + [[0.1 * (i + 1), 0.0] for i in range(len(texts) - 1)])
+
+    found = live.live_search("introduction", k=10)
+
+    assert len({paper["paper_id"] for paper in found}) == 4
+    assert len({paper["similarity"] for paper in found}) == 4
+
+
+def test_a_paper_with_no_doi_or_openalex_id_is_told_apart_by_its_first_author_and_year():
+    same = candidate("Introduction", authors=("Ann Smith",), year=2001, source="semantic_scholar")
+    ids = {live.paper_id(c) for c in (same, replace(same, paper=replace(same.paper, authors=["Bo Jones"])), replace(same, paper=replace(same.paper, year=2002)), replace(same, paper=replace(same.paper, authors=[])))}
+    assert len(ids) == 4 and live.paper_id(same) == live.paper_id(candidate("INTRODUCTION", authors=("ann smith",), year=2001))
 
 
 def test_the_better_place_is_kept_when_the_first_copy_already_had_it():
