@@ -439,7 +439,7 @@ def test_each_result_says_which_source_found_it_and_links_only_to_web_addresses(
 
 @pytest.mark.parametrize(
     ("topic", "says", "does_not_say"),
-    [("All research", "looked up live", None), ("", "looked up live", None), ("LLMs & RAG", "The first search after a quiet spell", "looked up live")],
+    [("All research", "looked up live, and a source may be slow to answer", None), ("", "looked up live", None), ("LLMs & RAG", "The first search after a quiet spell", "looked up live")],
 )
 def test_the_slow_search_note_fits_the_scope_being_searched(play, topic, says, does_not_say):
     result = play(["type", "q", "x"], ["change", "topic", topic], ["reply", "hang"], ["start", "search"], ["advance", 7000], ["snapshot"], ["advance", 2000], ["snapshot"])
@@ -456,10 +456,111 @@ def test_a_live_search_that_cannot_reach_its_sources_shows_the_servers_sentence(
     assert result["shown"]["results"]["html"] == ""
 
 
-@pytest.mark.parametrize(("topic", "advice"), [("All research", "Try other words for the question"), ("LLMs & RAG", "or search all research above")])
-def test_finding_nothing_suggests_what_fits_the_scope(play, topic, advice):
-    result = play(["type", "q", "x"], ["change", "topic", topic], ["reply", 200, {"query": "x", "papers": []}], ["submit", "search"])
-    assert advice in result["shown"]["results"]["html"]
+@pytest.mark.parametrize(
+    ("topic", "heading", "advice"),
+    [
+        ("All research", "No close matches", "no paper that addresses this question closely enough to show. Try other words"),
+        ("", "No close matches", "Try other words"),
+        ("LLMs & RAG", "No matching papers found", "or search all research above"),
+    ],
+)
+@pytest.mark.parametrize("mode", ["search", "ask"])
+def test_finding_nothing_says_what_fits_the_scope(play, mode, topic, heading, advice):
+    reply = {"query": "x", "papers": [], "note": "No close matches. From the server."} if mode == "search" else {"answer": "Nothing to answer from.", "papers": [], "cited": []}
+    result = play(["type", "q", "x"], ["change", "topic", topic], ["reply", 200, reply], ["submit", mode])
+    shown = result["shown"]["results"]["html"]
+    assert f"<strong>{heading}</strong>" in shown and advice in shown
+
+
+def test_the_empty_state_is_for_the_scope_that_was_searched_not_the_one_picked_since(play):
+    result = play(
+        ["type", "q", "x"], ["change", "topic", "All research"], ["reply", 200, {"query": "x", "papers": []}],
+        ["start", "search"],
+        ["change", "topic", "LLMs & RAG"],  # while the reply is on its way
+    )  # fmt: skip
+    assert "<strong>No close matches</strong>" in result["shown"]["results"]["html"]
+
+
+def test_arxiv_can_only_be_picked_as_a_source_while_a_collection_is_searched(play):
+    """The server refuses source=arxiv for a live search. The page doesn't offer what would be refused."""
+    option = re.search(r'<option id="arxivOption"[^>]*>', page()).group(0)
+    assert " disabled" in option and " hidden" in option  # the page starts on all research
+
+    result = play(["topics", TOPICS], ["reload"])
+    assert result["shown"]["arxivOption"]["disabled"] is True and result["shown"]["arxivOption"]["hidden"] is True
+
+    result = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"])
+    assert result["shown"]["arxivOption"]["disabled"] is False and result["shown"]["arxivOption"]["hidden"] is False
+
+    result = play(
+        ["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "source", "arxiv"], ["change", "minYear", "2020"],
+        ["change", "topic", "All research"],
+        ["type", "q", "x"], ["submit", "search"],
+    )  # fmt: skip
+    assert result["shown"]["arxivOption"]["disabled"] is True and result["shown"]["source"]["value"] == ""
+    assert "Source" not in result["shown"]["activeChips"]["html"] and "2020" in result["shown"]["activeChips"]["html"]
+    assert result["requests"][-1]["url"] == "/search?q=x&k=5&topic=All+research&min_year=2020"
+
+
+def test_a_topic_count_that_is_not_a_number_is_not_written_into_the_page(play):
+    hostile = [{"topic": "All research", "collection": None, "count": None, "live": True}, {"topic": "X", "collection": "papers_x", "count": "5<img src=x onerror=alert(1)>"}, {"topic": "Y", "collection": "papers_y", "count": "12"}]
+    result = play(["topics", hostile], ["reload"])
+    picker = result["shown"]["topic"]["html"]
+    assert "<img" not in picker and "onerror" not in picker
+    assert ">X · empty<" in picker and ">Y · 12 chunks<" in picker
+
+
+def test_the_year_filters_accept_any_year_the_server_does():
+    html = page()
+    for field in ("minYear", "maxYear"):
+        tag = re.search(rf'<input id="{field}"[^>]*>', html).group(0)
+        assert 'min="1900"' in tag and 'max="2100"' in tag  # the server's own bounds: all research goes back further than AI papers
+        assert not re.search(r'placeholder="\d', tag)  # no year that reads as a default
+
+
+def test_each_live_result_says_where_it_was_published_and_what_kind_of_work_it_is(play):
+    papers = [
+        {**LIVE_PAPERS[0], "venue": "The Lancet <b>", "type": "article", "language": "en"},
+        {**LIVE_PAPERS[1], "venue": "", "type": "book-chapter", "language": "de"},
+        {**LIVE_PAPERS[1], "title": "A preprint", "venue": "bioRxiv", "type": "<i>preprint", "language": ""},
+        PAPERS[0],  # a collection's result has none of the three
+    ]
+    result = play(["type", "q", "x"], ["reply", 200, {"query": "x", "papers": papers}], ["submit", "search"])
+    first, second, third, fourth = result["shown"]["results"]["html"].split('<li class="paper"')[1:]
+    assert "<span>The Lancet &lt;b&gt;</span>" in first and '<span class="pill">article</span>' not in first
+    assert '<span class="pill">book chapter</span>' in second and '<span class="pill" title="Language of the paper">de</span>' in second
+    assert "<span>bioRxiv</span>" in third and '<span class="pill">&lt;i&gt;preprint</span>' in third and "Language of the paper" not in third
+    assert "Language of the paper" not in first + fourth and "undefined" not in fourth and "null" not in fourth
+
+
+def test_a_result_with_no_abstract_says_so_and_offers_nothing_to_expand(play):
+    papers = [{**LIVE_PAPERS[0], "abstract": ""}, LIVE_PAPERS[1]]
+    result = play(["type", "q", "x"], ["reply", 200, {"query": "x", "papers": papers}], ["submit", "search"])
+    without, with_one = result["shown"]["results"]["html"].split('<li class="paper"')[1:]
+    assert "The sources have no abstract for this paper." in without and "data-toggle-abstract" not in without and "data-abstract" not in without
+    assert '<p class="abstract" id="abstract-2" data-abstract>Text.</p>' in with_one
+    assert '<button type="button" class="expand-hint" data-toggle-abstract aria-expanded="false" aria-controls="abstract-2">Show full abstract</button>' in with_one
+
+
+def test_the_page_names_its_controls_for_a_screen_reader(play):
+    html = page()
+    assert re.search(r'<input id="q"[^>]*aria-label="[^"]+"', html)
+    assert '<div id="status" aria-live="polite"></div>' in html
+    assert re.search(r'<button type="button" id="toggleFilters"[^>]*aria-expanded="true" aria-controls="filterDrawer"', html)
+    assert re.search(r'<button type="button" id="toggleKey"[^>]*aria-expanded="false" aria-controls="keyDrawer"', html)
+    assert 'id="filterDrawer"' in html and 'id="keyDrawer"' in html
+
+    closed = play(["click", "toggleFilters"], ["click", "toggleKey"])
+    assert closed["shown"]["toggleFilters"]["attributes"] == {"aria-expanded": "false"} and closed["shown"]["filterDrawer"]["drawerClosed"]
+    assert closed["shown"]["toggleKey"]["attributes"] == {"aria-expanded": "true"} and not closed["shown"]["keyDrawer"]["drawerClosed"]
+    reopened = play(["click", "toggleFilters"], ["click", "toggleFilters"], ["click", "toggleKey"], ["type", "apiKey", KEY], ["click", "saveKey"])
+    assert reopened["shown"]["toggleFilters"]["attributes"] == {"aria-expanded": "true"}
+    assert reopened["shown"]["toggleKey"]["attributes"] == {"aria-expanded": "false"}  # saving a key closes its drawer
+    refused = play(["type", "q", "x"], ["reply", 401, {"detail": "That key was refused."}], ["submit", "ask"])
+    assert refused["shown"]["toggleKey"]["attributes"] == {"aria-expanded": "true"} and not refused["shown"]["keyDrawer"]["drawerClosed"]
+
+    chips = play(["change", "minYear", "2015"], ["change", "minCitations", "50"])["shown"]["activeChips"]["html"]
+    assert 'aria-label="Remove filter: Year ≥ 2015"' in chips and 'aria-label="Remove filter: Citations ≥ 50"' in chips
 
 
 def test_the_live_search_cannot_outlast_the_pages_patience():

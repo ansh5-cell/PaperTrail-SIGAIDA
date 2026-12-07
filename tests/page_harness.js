@@ -54,9 +54,12 @@ async function advance(ms) {
 function makeElement(id) {
   const classes = new Set(id === "keyDrawer" ? ["hidden"] : []);
   const handlers = {};
+  const attributes = {};
   return {
     id, value: "", textContent: "", innerHTML: "", hidden: id === "forgetKey", disabled: false,
-    tagName: "DIV", dataset: {}, style: {}, handlers,
+    tagName: "DIV", dataset: {}, style: {}, handlers, attributes,
+    setAttribute(name, value) { attributes[name] = String(value); },
+    getAttribute(name) { return name in attributes ? attributes[name] : null; },
     classList: {
       add: c => classes.add(c), remove: c => classes.delete(c), contains: c => classes.has(c),
       toggle(c, force) {
@@ -120,7 +123,7 @@ function load() {
   if (pending.length) await advance(1e9);  // a request left hanging is given up on, so the scenario can end
   await Promise.all(pending);
   const shown = Object.fromEntries(Object.entries(elements).map(([id, el]) => [id, {
-    value: el.value, text: el.textContent, html: el.innerHTML, hidden: el.hidden, drawerClosed: el.classList.contains("hidden"),
+    value: el.value, text: el.textContent, html: el.innerHTML, hidden: el.hidden, disabled: el.disabled, attributes: el.attributes, drawerClosed: el.classList.contains("hidden"),
   }]));
   let session = {};
   try { session = sessionStorage.dump(); } catch (_) {}

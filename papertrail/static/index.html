@@ -670,11 +670,22 @@
   .expand-hint {
     display: inline-block;
     margin-top: 4px;
+    padding: 0;
+    background: none;
+    border: none;
+    font: inherit;
     font-size: 12px;
     font-weight: 600;
     color: var(--accent);
     cursor: pointer;
     user-select: none;
+  }
+
+  .no-abstract {
+    font-size: 13px;
+    font-style: italic;
+    color: var(--text-secondary);
+    margin: 10px 0 0;
   }
 
   .empty-state {
@@ -723,7 +734,7 @@
         <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
         </svg>
-        <input id="q" type="text" placeholder="Ask a research question or search keywords..." autocomplete="off" required>
+        <input id="q" type="text" aria-label="Research question or keywords" placeholder="Ask a research question or search keywords..." autocomplete="off" required>
         <span class="kbd-hint" title="Press / to focus">/</span>
         <div class="btn-group">
           <button type="submit" class="primary" data-mode="ask">
@@ -738,7 +749,7 @@
     </div>
 
     <div class="filter-toolbar">
-      <button type="button" id="toggleFilters" class="ghost">
+      <button type="button" id="toggleFilters" class="ghost" aria-expanded="true" aria-controls="filterDrawer">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
         </svg>
@@ -750,11 +761,11 @@
     <div class="filter-drawer" id="filterDrawer" aria-label="Search filters">
       <div class="filter-field">
         <label for="minYear">Min Year</label>
-        <input id="minYear" type="number" min="1990" max="2030" placeholder="2023">
+        <input id="minYear" type="number" min="1900" max="2100" placeholder="Any">
       </div>
       <div class="filter-field">
         <label for="maxYear">Max Year</label>
-        <input id="maxYear" type="number" min="1990" max="2030" placeholder="2026">
+        <input id="maxYear" type="number" min="1900" max="2100" placeholder="Any">
       </div>
       <div class="filter-field">
         <label for="minCitations">Min Citations</label>
@@ -764,7 +775,7 @@
         <label for="source">Source</label>
         <select id="source">
           <option value="">All sources</option>
-          <option value="arxiv">arXiv</option>
+          <option id="arxivOption" value="arxiv" disabled hidden>arXiv</option>
           <option value="openalex">OpenAlex</option>
           <option value="semantic_scholar">Semantic Scholar</option>
         </select>
@@ -795,7 +806,7 @@
       <option value="openai">OpenAI</option>
     </select>
     <span class="key-state" id="keyState" role="status"></span>
-    <button type="button" id="toggleKey" class="ghost">Add a key</button>
+    <button type="button" id="toggleKey" class="ghost" aria-expanded="false" aria-controls="keyDrawer">Add a key</button>
     <button type="button" id="forgetKey" class="ghost" hidden>Forget my key</button>
   </div>
 
@@ -824,7 +835,7 @@
     <button type="button" class="starter-btn" data-q="How do you reduce hallucination in retrieval-augmented generation?">Reduce hallucination in RAG</button>
   </div>
 
-  <div id="status"></div>
+  <div id="status" aria-live="polite"></div>
   <div id="results"></div>
 </main>
 
@@ -874,7 +885,7 @@
     for (const f of FILTER_FIELDS) {
       const val = document.getElementById(f.id).value.trim();
       if (val) {
-        chips.push(`<span class="chip">${escapeHtml(f.label)} ${escapeHtml(val)} <button type="button" data-clear="${f.id}" aria-label="Remove filter">&times;</button></span>`);
+        chips.push(`<span class="chip">${escapeHtml(f.label)} ${escapeHtml(val)} <button type="button" data-clear="${f.id}" aria-label="Remove filter: ${escapeHtml(f.label)} ${escapeHtml(val)}">&times;</button></span>`);
       }
     }
     activeChipsEl.innerHTML = chips.join("");
@@ -893,8 +904,14 @@
     }
   });
 
-  document.getElementById("toggleFilters").addEventListener("click", () => {
+  const toggleFiltersBtn = document.getElementById("toggleFilters");
+  // Each drawer's button says whether its drawer is open, for a reader who can't see that it is
+  function markExpanded(button, drawer) {
+    button.setAttribute("aria-expanded", String(!drawer.classList.contains("hidden")));
+  }
+  toggleFiltersBtn.addEventListener("click", () => {
     filterDrawer.classList.toggle("hidden");
+    markExpanded(toggleFiltersBtn, filterDrawer);
   });
 
   document.getElementById("resetFilters").addEventListener("click", () => {
@@ -925,6 +942,21 @@
     return !topicSelect.value || liveTopics.has(topicSelect.value);
   }
 
+  // arXiv is only a source in the collections: a live search asks OpenAlex and Semantic Scholar.
+  // The option is there while a collection is picked and gone, with any choice of it, otherwise.
+  const sourceSelect = document.getElementById("source");
+  const arxivOption = document.getElementById("arxivOption");
+  function fitSourcesToScope() {
+    const live = searchingLive();
+    arxivOption.disabled = live;
+    arxivOption.hidden = live;
+    if (live && sourceSelect.value === "arxiv") {
+      sourceSelect.value = "";
+      renderFilterChips();
+    }
+  }
+  topicSelect.addEventListener("change", fitSourcesToScope);
+
   async function loadTopics() {
     try {
       const res = await fetch("/topics");
@@ -933,10 +965,11 @@
       if (!data.topics?.length) return;
       topicSelect.innerHTML = data.topics.map(t => {
         if (t.live) liveTopics.add(String(t.topic));
-        const suffix = t.live ? " · live" : t.count > 0 ? ` · ${t.count} chunks` : " · empty";
+        const suffix = t.live ? " · live" : Number(t.count) > 0 ? ` · ${escapeHtml(Number(t.count))} chunks` : " · empty";
         return `<option value="${escapeHtml(t.topic)}">${escapeHtml(t.topic)}${suffix}</option>`;
       }).join("");
     } catch (_) {}
+    fitSourcesToScope();
   }
 
   function renderSkeleton(mode) {
@@ -944,13 +977,21 @@
     return `<div class="skeleton-group">${answerSkel}<div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div>`;
   }
 
-  function renderPapers(papers, cited = []) {
+  // What OpenAlex calls a kind of work, as a reader would say it. An article is the usual kind and gets no label.
+  function formatType(type) {
+    const kind = String(type ?? "").trim().toLowerCase();
+    return !kind || kind === "article" ? "" : kind.replace(/-/g, " ");
+  }
+
+  // `live` is the scope the search was made in, not the one the picker shows by the time it answers
+  function renderPapers(papers, cited = [], live = searchingLive()) {
     if (!papers.length) {
+      // A live search shows only papers close to the question, so nothing is a finding, not a fault
       return `
         <div class="empty-state">
-          <strong>No matching papers found</strong>
-          <p style="margin:6px 0 0; font-size:14px;">${searchingLive()
-            ? "Try other words for the question, or loosen the year, citation, source or section filters."
+          <strong>${live ? "No close matches" : "No matching papers found"}</strong>
+          <p style="margin:6px 0 0; font-size:14px;">${live
+            ? "The sources had no paper that addresses this question closely enough to show. Try other words, a broader question, or looser filters."
             : "Try loosening your year, citation, or section filters, or search all research above."}</p>
         </div>`;
     }
@@ -960,8 +1001,11 @@
       const metaBits = [
         p.year ? `<span>${escapeHtml(p.year)}</span>` : "",
         authors ? `<span>${escapeHtml(authors)}</span>` : "",
+        p.venue ? `<span>${escapeHtml(p.venue)}</span>` : "",
         p.citation_count != null ? `<span>${escapeHtml(p.citation_count)} citations</span>` : "",
       ].filter(Boolean).join(`<span class="meta-sep">•</span>`);
+      const typeLabel = formatType(p.type);
+      const language = String(p.language ?? "").trim().toLowerCase();
 
       const section = p.matched_section || "abstract";
       const isFullText = section !== "abstract";
@@ -984,14 +1028,18 @@
           </div>
           <div class="badges">
             ${cited.includes(i + 1) ? `<span class="pill cited">Cited in answer</span>` : ""}
+            ${typeLabel ? `<span class="pill">${escapeHtml(typeLabel)}</span>` : ""}
+            ${language && language !== "en" ? `<span class="pill" title="Language of the paper">${escapeHtml(language)}</span>` : ""}
             ${sourceLabel ? `<span class="pill">${escapeHtml(sourceLabel)}</span>` : ""}
             <span class="pill ${isFullText ? "fulltext" : ""}">${escapeHtml(section)}</span>
           </div>
         </div>
         <div class="meta">${metaBits}</div>
         ${excerptHtml}
-        <p class="abstract" data-abstract>${escapeHtml(p.abstract)}</p>
-        <span class="expand-hint" data-toggle-abstract>Show full abstract</span>
+        ${p.abstract
+          ? `<p class="abstract" id="abstract-${i + 1}" data-abstract>${escapeHtml(p.abstract)}</p>
+        <button type="button" class="expand-hint" data-toggle-abstract aria-expanded="false" aria-controls="abstract-${i + 1}">Show full abstract</button>`
+          : `<p class="no-abstract">The sources have no abstract for this paper.</p>`}
       </li>`;
     }).join("");
 
@@ -1072,6 +1120,7 @@
     keyInput.value = "";
     passcodeInput.value = "";
     keyDrawer.classList.add("hidden");
+    markExpanded(toggleKeyBtn, keyDrawer);
     renderKeyState();
   }
 
@@ -1084,6 +1133,7 @@
     keyInput.value = "";
     passcodeInput.value = "";
     keyDrawer.classList.add("hidden");
+    markExpanded(toggleKeyBtn, keyDrawer);
     renderKeyState();
   }
 
@@ -1110,6 +1160,7 @@
 
   toggleKeyBtn.addEventListener("click", () => {
     keyDrawer.classList.toggle("hidden");
+    markExpanded(toggleKeyBtn, keyDrawer);
     if (!keyDrawer.classList.contains("hidden")) keyInput.focus();
   });
   forgetBtn.addEventListener("click", () => { forgetSecrets(); renderKeyState(); });
@@ -1153,7 +1204,7 @@
   const SLOW_NOTE_MS = 8000;
   const SLOW_ASK = "Still working. A long answer can take a minute or two.";
   const SLOW_SEARCH = "Still working. The first search after a quiet spell takes a little longer.";
-  const SLOW_LIVE_SEARCH = "Still working. Papers are being looked up live, and one of the sources is slow to answer. The first search after a quiet spell takes a little longer too.";
+  const SLOW_LIVE_SEARCH = "Still working. Papers are being looked up live, and a source may be slow to answer. The first search after a quiet spell takes a little longer too.";
   const TOO_SLOW_ASK = "The answer took too long, so the page stopped waiting. Try again, or ask a narrower question.";
   const TOO_SLOW_SEARCH = "The search took too long, so the page stopped waiting. Try again.";
   // Replies that come from the hosting platform and not from the app have no sentence of their own
@@ -1207,7 +1258,9 @@
     // leaves the page on its loading cards with every button disabled.
     const patience = new AbortController();
     const giveUp = setTimeout(() => patience.abort(), mode === "ask" ? ASK_TIMEOUT_MS : SEARCH_TIMEOUT_MS);
-    const slowSearch = searchingLive() ? SLOW_LIVE_SEARCH : SLOW_SEARCH;
+    // The scope this search is made in. The picker can change while the reply is on its way.
+    const live = searchingLive();
+    const slowSearch = live ? SLOW_LIVE_SEARCH : SLOW_SEARCH;
     const stillWorking = setTimeout(() => {
       statusEl.innerHTML = `<div class="slow-note" role="status">${mode === "ask" ? SLOW_ASK : slowSearch}</div>`;
     }, SLOW_NOTE_MS);
@@ -1227,7 +1280,7 @@
       }
       if (!Array.isArray(data.papers)) throw new Error("The server sent a reply this page couldn't read. Try again.");
       statusEl.innerHTML = "";
-      results.innerHTML = (data.answer ? renderAnswer(data.answer, data.papers.length, data.provider) : "") + renderPapers(data.papers, data.cited);
+      results.innerHTML = (data.answer ? renderAnswer(data.answer, data.papers.length, data.provider) : "") + renderPapers(data.papers, data.cited, live);
     } catch (error) {
       let message = error.message;
       if (patience.signal.aborted) message = mode === "ask" ? TOO_SLOW_ASK : TOO_SLOW_SEARCH;
@@ -1235,7 +1288,10 @@
       results.innerHTML = "";
       statusEl.innerHTML = `<div class="error-banner" role="alert">${escapeHtml(message)}</div>`;
       // A missing, malformed or refused credential: open the drawer where it can be fixed
-      if (needsKey) keyDrawer.classList.remove("hidden");
+      if (needsKey) {
+        keyDrawer.classList.remove("hidden");
+        markExpanded(toggleKeyBtn, keyDrawer);
+      }
     } finally {
       clearTimeout(giveUp);
       clearTimeout(stillWorking);
@@ -1271,8 +1327,12 @@
       const card = toggle.closest(".paper");
       const abs = card.querySelector("[data-abstract]");
       const hint = card.querySelector("[data-toggle-abstract]");
+      if (!abs) return;
       const isOpen = abs.classList.toggle("open");
-      if (hint) hint.textContent = isOpen ? "Show less" : "Show full abstract";
+      if (hint) {
+        hint.textContent = isOpen ? "Show less" : "Show full abstract";
+        hint.setAttribute("aria-expanded", String(isOpen));
+      }
     }
   });
 
