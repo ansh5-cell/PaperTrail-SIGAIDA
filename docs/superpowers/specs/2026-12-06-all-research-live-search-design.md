@@ -809,3 +809,108 @@ for later: let the reranker read such text while the page and the answering mode
 - The first starter question on the page (statins and a first heart attack) shows news items with no
   abstract first. It did before this round too; its pool for that wording is thin.
 - A reviewed list of false positives for the abstract patterns beyond the stored pools.
+
+## arXiv and Semantic Scholar as a choice
+
+2026-12-07, the same day. The owner wanted the page to say truthfully that papers are looked up on
+arXiv, OpenAlex and Semantic Scholar. The round before had taken Semantic Scholar out of every search
+because it made results change, and arXiv had been left out from the start because of its three
+seconds between requests. Both are now offered and neither is a default.
+
+### What a visitor sees
+
+Under All research, "Also search" with two boxes, arXiv and Semantic Scholar, both unticked, each
+saying it may add a few seconds. What is ticked is kept in `sessionStorage` (`papertrail.also`) and
+sent as `arxiv=1` and `semantic_scholar=1`. The boxes are hidden for a collection, and a box the
+server doesn't allow isn't shown (`/topics` lists the allowed ones as `optional_sources`). The source
+filter offers arXiv or Semantic Scholar only while its box is ticked, and unticking takes a filter for
+it away. Ticking or unticking clears results found the other way, like any other setting.
+
+### The switches
+
+`LIVE_ARXIV` and `LIVE_SEMANTIC_SCHOLAR` are permissions, allowed unless set to `0`.
+`LIVE_SEMANTIC_SCHOLAR` meant "ask it in every search" for half a day; nothing but this branch ever
+read it, so its meaning was changed instead of adding a third name. A request that asks for a
+forbidden source gets a 422 with a sentence. So does `source=arxiv` without `arxiv=1`: it could only
+find nothing, and the sentence says what to add. A collection ignores both parameters.
+
+### The arXiv request
+
+`https://export.arxiv.org/api/query` with `search_query` = `ti:"word" OR abs:"word"` for each of the
+question's content words joined by `OR`, `max_results=20`, `sortBy=relevance`. Any subject, where the
+collector asks for four computer-science categories. Asking for all of the words (`AND`) found nothing
+for an ordinary question; with `OR`, arXiv's relevance order puts the papers with most of the words
+first, and the reranker does the rest. A year filter becomes a `submittedDate` range. With a minimum
+number of citations set arXiv isn't asked at all: it counts none, so none of its papers could pass.
+
+Each entry becomes a candidate with source `arxiv`, type `preprint`, venue "arXiv preprint", a link to
+`https://arxiv.org/abs/<id>` and the DOI `10.48550/arxiv.<id>` with the version left off. That DOI is
+the one OpenAlex lists its copy under, so the existing merge makes the two one result with OpenAlex's
+citation count; a published version (another DOI) merges by title and author, and the published record
+is kept because arXiv's DOI is a preprint server's. No merge rule changed.
+
+The reply is Atom. It is parsed with ElementTree after the 4 MB cap, and refused unread if it declares
+a document type (see A3 in `SECURITY_AUDIT.md`).
+
+### Pacing, and saying what is missing
+
+One arXiv request every three seconds per instance, counted from the start and the end of the last;
+60 seconds' rest after a refusal, an error or a timeout; six seconds for a call. It runs beside the
+OpenAlex searches. A search never waits for arXiv's turn. It goes without and the reply carries a note:
+
+- not its turn (another search went less than three seconds ago): "arXiv was busy, so these results
+  are from OpenAlex. Try again in a few seconds."
+- asked and failed, or resting after a failure: "arXiv didn't respond, so these results are from
+  OpenAlex. Try again in a minute."
+
+The same two sentences name Semantic Scholar, or both. The page shows the note above the papers.
+`fetch_candidates` now returns which asked-for sources are missing and why, in place of the one
+"Semantic Scholar answered" flag.
+
+### Caching
+
+The cache key has the asked-for sources in it, and so does the URL the CDN keys on. The rule from the
+round before holds: a pool is kept only when every search made for it answered, so a reply with a
+"busy" or "didn't respond" note is `no-store` and kept nowhere, and trying again asks again.
+
+### Ranking arXiv's papers
+
+Nothing in the ranking is new except one exemption. Preprints are ranked 1.5 lower (`DEMOTION`), and
+arXiv gives no citation count, so an arXiv-only paper had both against it. Measured on five live
+questions with arXiv ticked, before the exemption: for "How does the AdS/CFT correspondence relate
+gravity to conformal field theory?" no arXiv-only paper stood higher than 12th; with it, one is 5th. For "How do
+diffusion models generate images?" the exemption brought "Cascaded Diffusion Models for High Fidelity
+Image Generation" (1,644 citations; OpenAlex's record of it is typed `preprint`) from below the top
+five to 3rd. So a record of type `preprint` that arXiv returned for this search is not ranked lower.
+OpenAlex alone never labels a record as arXiv's, so a search without arXiv ranks exactly as before,
+and the curated and live evaluations are unchanged.
+
+| Question (arXiv ticked) | Fetch | arXiv's papers in the top 5 | What they were |
+|---|---|---|---|
+| How does the AdS/CFT correspondence relate gravity to conformal field theory? | 1.05 s | 1st, 2nd, 5th | two joined with OpenAlex's record, one arXiv-only (a 2026 preprint) |
+| What bounds are known on gaps between consecutive primes? | 0.49 s | 3rd, 4th | both joined with OpenAlex's record |
+| How do diffusion models generate images? | 1.50 s | 2nd to 5th | all joined with OpenAlex's record |
+| Does cognitive behavioural therapy help with insomnia in older adults? | 1.09 s | none | all 20 arXiv candidates fell below the floor; the top 5 is the same as without arXiv |
+| What caused the collapse of the Bronze Age civilisations? | 0.81 s | none | the same |
+
+Fetch times are for the three requests side by side, from a laptop with no OpenAlex key; ranking the
+pool took 0.2 to 0.3 seconds more with the models loaded. Each pool was 80 candidates before merging
+(40 + 20 from OpenAlex, 20 from arXiv) and 68 to 80 after. The reranker still reads at most 75
+(`RERANK_POOL`): past that the candidates each search placed lowest are left out, a few from the end
+of each list. With both boxes ticked up to 95 can arrive, and the same rule applies. A search with
+arXiv ticked therefore gives the reranker up to a quarter more to read than one without (about 55),
+which on Vercel is CPU: not measured there.
+
+Semantic Scholar, ticked once from the local page: HTTP 429, and the note "Semantic Scholar didn't
+respond, so these results are from OpenAlex. Try again in a minute."
+
+### Still not covered
+
+- arXiv from Vercel: its response time from there, and how often several instances together draw a
+  429. The busy note will be common if many visitors tick arXiv at once.
+- `/ask` doesn't pass the note on: an answer written while arXiv was busy doesn't say so.
+- The live evaluation (`evaluate_live`) measures the default, OpenAlex alone. Nothing measures
+  recall with arXiv ticked beyond the five questions above.
+- An arXiv-only paper a year or two old has no citation count and gets the new-paper bonus; an older
+  one gets nothing for citations. That is right for "unknown", and it means an old, important paper
+  that only arXiv returned ranks on its text alone.
