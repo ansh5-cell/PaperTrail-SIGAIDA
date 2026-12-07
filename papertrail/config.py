@@ -85,11 +85,17 @@ def is_production(environ=os.environ) -> bool:
 PRODUCTION = is_production()
 SEARCH_BACKEND = search_backend()
 
-# Optional keys. Everything works without them, just with stricter rate limits.
+# Optional keys, used by the collectors and by the live search. Everything works without them,
+# just with stricter rate limits: without a key OpenAlex shares a small daily budget between every
+# caller on the same IP address.
 SEMANTIC_SCHOLAR_API_KEY = os.getenv("SEMANTIC_SCHOLAR_API_KEY", "")
 OPENALEX_API_KEY = os.getenv("OPENALEX_API_KEY", "")
 
-# Starting topic: LLMs & RAG. Each collector turns these into its own query syntax.
+# The scope a search has when it names no topic: papers on any subject, looked up when the question
+# is asked (papertrail/live.py). Every other topic is a collection built ahead of time.
+ALL_RESEARCH_TOPIC = "All research"
+
+# The first curated collection: LLMs & RAG. Each collector turns these into its own query syntax.
 DEFAULT_TOPIC = "LLMs & RAG"
 TOPIC_TERMS = [
     "retrieval augmented generation",
