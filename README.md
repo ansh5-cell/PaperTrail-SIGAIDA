@@ -98,9 +98,11 @@ Three more things to know when reading it. These twelve are the questions the ra
 so they flatter it. Their stored candidates were fetched before the words searched for were last
 changed, so "among the candidates" describes the earlier query. And twenty held-out questions (recent
 papers, niche subjects, law, the humanities, one asked in Spanish, three nobody has written about) are
-in `eval/live_questions.json` with no candidates stored yet: no OpenAlex requests were left to fetch
-them. `python -m papertrail.evaluate_live --fetch-missing` fetches them (40 requests) and the report
-then scores them apart. Five of the twelve questions show no landmark at all, because OpenAlex's
+in `eval/live_questions.json`, fetched on 2026-12-07 with the current query and scored apart. On the
+seventeen with landmarks, 8 show one in the top five (12 of 25 landmarks are among the candidates, mean
+reciprocal rank 0.38). Medicine, the sciences, AI and recent work do well; law, the humanities and the
+question asked in Spanish mostly don't. One of the three questions nobody has written about came back
+empty as it should; the other two showed 2 and 12 papers. Five of the twelve questions show no landmark at all, because OpenAlex's
 keyword search doesn't return it for those words. `eval/LIVE_RESULTS.md` holds the current report
 (`--write` regenerates it).
 `docs/superpowers/specs/2026-12-06-all-research-live-search-design.md` has the reasoning. The
@@ -512,5 +514,5 @@ replies. The live steps check provider access and the quality of actual answers.
 - [x] Search all research live, on any subject (OpenAlex and Semantic Scholar)
 - [ ] Deploy the live search (it needs `OPENALEX_API_KEY` set on Vercel first; see [`DEPLOY.md`](DEPLOY.md))
 - [x] A labelled test set for the live search (`python -m papertrail.evaluate_live`, twelve questions)
-- [ ] Fetch and score the twenty held-out questions (`--fetch-missing`, 40 OpenAlex requests)
+- [x] Fetch and score the twenty held-out questions (2026-12-07: 8 of 17 with a landmark in the top five)
 - [ ] Find the landmark papers OpenAlex's keyword search misses (5 of the 12 questions)

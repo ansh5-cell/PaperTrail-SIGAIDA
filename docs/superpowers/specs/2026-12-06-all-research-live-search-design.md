@@ -536,9 +536,11 @@ available. Only the title is known." The request to the model is otherwise uncha
 
 - Twenty held-out questions were added and marked: recent papers (2022 to 2023), niche subjects, law,
   the humanities, an Indian subject, one asked in Spanish, and three nobody has written about, which
-  pass when nothing is shown. **Their candidates are not fetched**, so they are not scored yet.
-  `python -m papertrail.evaluate_live --fetch-missing` needs 40 OpenAlex requests. Nothing may be tuned
-  on them.
+  pass when nothing is shown. They were fetched on 2026-12-07 with the current query (`--fetch-missing`,
+  with a key) and scored: 8 of 17 show a landmark in the top five, 12 of 25 landmarks are among the
+  candidates, MRR 0.38, and 1 of the 3 no-literature questions came back empty. Strong on medicine,
+  the sciences, AI and recent work; weak on law, the humanities and the Spanish question. Nothing may
+  be tuned on them.
 - The twelve are reported as the tuning set, apart from the held-out set.
 - A title is a landmark when it is the same title give or take a subtitle. Comparing the first fifty
   characters matched "…Mobility II" to part I.
@@ -551,7 +553,6 @@ available. Only the title is known." The request to the model is otherwise uncha
 ### Still not covered
 
 - The new words searched for, and the shorter most-cited query, against the real OpenAlex.
-- The held-out questions.
 - Five of twelve questions with no landmark among the candidates (as fetched with the earlier query).
 - Whether 3 is the right cap. See the table above.
 - Semantic Scholar's contribution, and Vercel, as before.
