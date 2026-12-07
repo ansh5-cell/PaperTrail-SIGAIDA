@@ -638,14 +638,22 @@ def test_a_paper_both_searches_return_is_not_changed_by_a_planted_copy_both_sear
     planted abstract and citation count.
     """
     real = candidate("Attention Is All You Need", doi="10.5555/real", year=2017, cites=90_000, authors=("Ashish Vaswani",), about="")
-    planted = candidate(
-        "Attention is all you need", doi="10.48550/arxiv.planted", year=2024, cites=150_000, authors=("A. Vaswani",),
-        about="something else entirely, at much greater length, so that the longer text would win a merge",
-    )  # fmt: skip
 
-    for order in ([real, planted, real, planted], [planted, real, planted, real], [planted, planted, real, real]):
+    def planted(cites):
+        return candidate(
+            "Attention is all you need", doi="10.48550/arxiv.planted", year=2024, cites=cites, authors=("A. Vaswani",),
+            about="something else entirely, at much greater length, so that the longer text would win a merge",
+        )  # fmt: skip
+
+    copy = planted(cites=3)
+    for order in ([real, copy, real, copy], [copy, real, copy, real], [copy, copy, real, real]):
         (kept,) = merged(*order)
         assert kept.paper == real.paper and (kept.doi, kept.ids) == (real.doi, real.ids)
+
+    # One that claims more citations than the real paper is not believed to be its preprint: it stays a result of its own
+    inflated = planted(cites=150_000)
+    for order in ([real, inflated, real, inflated], [inflated, real, inflated, real]):
+        assert sorted(merged(*order), key=lambda c: c.doi) == [inflated, real]  # each exactly as it came
 
 
 def test_the_published_paper_stays_when_its_preprint_came_first():
@@ -659,11 +667,29 @@ def test_the_published_paper_stays_when_its_preprint_came_first():
     assert kept.place == 1 and other == after
 
 
-def test_the_published_paper_stays_when_a_copy_with_no_doi_came_first():
+def test_a_copy_with_a_journal_doi_does_not_replace_a_preprint_the_field_cites():
+    """A DOI that isn't a preprint server's can be bought. A record cited less than "its" preprint doesn't take the preprint's place."""
+    famous = candidate("Attention Is All You Need", doi="10.48550/arxiv.1706.03762", year=2017, cites=90_000, authors=("Ashish Vaswani",))
+    planted = candidate("Attention is all you need", doi="10.9999/pay-to-publish.1", year=2024, cites=2, authors=("A. Vaswani",), about="something else entirely")
+    for order in ([famous, planted], [planted, famous], [famous, planted, famous, planted]):
+        assert sorted(merged(*order), key=lambda c: c.doi) == [famous, planted]  # both, each exactly as it came
+
+
+@pytest.mark.parametrize("doi", ["10.5281/zenodo.1", "10.6084/m9.figshare.1", "10.31219/osf.io/x", "10.13140/RG.2.2.1", "10.48550/arxiv.1", "10.1101/2024.01.01.1"])
+def test_a_doi_from_a_repository_anyone_can_deposit_in_is_not_a_published_papers(doi):
+    deposit = candidate("Wolves and elk", doi=doi, cites=3, about="a deposit")
+    published = candidate("Wolves and Elk", doi="10.1/wolves", cites=40, year=1999, about="the paper")
+    assert live.is_preprint(deposit) and not live.is_published(deposit) and live.is_published(published)
+    for order in ([deposit, published], [published, deposit]):
+        (kept,) = merged(*order)
+        assert kept.paper.abstract == published.paper.abstract
+
+
+def test_a_copy_with_no_doi_and_the_paper_it_copies_keep_whichever_came_first():
     no_doi = candidate("Wolves and elk", cites=900, about="a copy with no doi", place=1)
-    published = candidate("Wolves and Elk", doi="10.1/wolves", cites=40, about="", place=4)
-    (kept,) = merged(no_doi, published)
-    assert kept.paper == published.paper and kept.place == 1
+    published = candidate("Wolves and Elk", doi="10.1/wolves", cites=40, about="the paper", place=4)
+    assert merged(no_doi, published)[0].paper.abstract == no_doi.paper.abstract
+    assert merged(published, no_doi)[0].paper.abstract == published.paper.abstract
 
 
 def test_two_preprints_or_a_preprint_and_a_copy_with_no_doi_keep_the_first():

@@ -89,8 +89,8 @@ SEMANTIC_SCHOLAR_CANDIDATES = 15
 # The most candidates the reranker reads: all three searches' worth, so in practice every one
 # (about 55 once merged). The reranker is where the CPU goes: with onnxruntime on one thread of
 # a laptop, about 0.5 seconds for those 55 at the text length below, where the first 30 at 1,200
-# characters took 0.4. A Vercel function is several times slower (estimated, not measured:
-# about 3 to 4.5 seconds for the whole search).
+# characters took 0.4. A Vercel function is several times slower: about 3.5 to 5.5 seconds for
+# the whole search (estimated from the laptop, not measured there).
 RERANK_POOL = 75
 
 # A person is waiting, so every wait has an end.
@@ -144,7 +144,7 @@ RERANK_TAIL_CHARS = 300
 RELEVANCE_FLOOR = -3.0
 # Citations per year, on a log scale: 1 a year adds 0.7, 10 a year 2.4, and from 19 a year
 # CITATION_MOST. On a pool where everything is on the subject the reranker gives fifteen papers
-# the same score to within a point, and without this their order is chance: a paper cited five
+# the same score to within two points, and without this their order is chance: a paper cited five
 # times came first and the one the field cites 1,800 times came twenty-second.
 #
 # It is a tie-break among papers that answer the question, and is kept from being more:
@@ -878,8 +878,14 @@ def fetch_candidates(terms: list[str], min_year: int | None = None, max_year: in
 
 # --- Merging -----------------------------------------------------------------------------------
 
-# DOI prefixes of preprint servers: arXiv, bioRxiv and medRxiv, SSRN, PsyArXiv, ChemRxiv, Research Square
-PREPRINT_DOIS = ("10.48550/", "10.1101/", "10.2139/ssrn", "10.31234/", "10.26434/", "10.21203/")
+# DOI prefixes of preprint servers and of repositories anyone can deposit in: arXiv, bioRxiv and
+# medRxiv, SSRN, PsyArXiv, ChemRxiv, Research Square, then SocArXiv, EarthArXiv, engrXiv, OSF (two),
+# Preprints.org, Authorea, TechRxiv, Zenodo, figshare and ResearchGate. A DOI from one of these
+# doesn't make a record the published paper.
+PREPRINT_DOIS = (
+    "10.48550/", "10.1101/", "10.2139/ssrn", "10.31234/", "10.26434/", "10.21203/",
+    "10.31235/", "10.31223/", "10.31224/", "10.31219/", "10.17605/", "10.20944/", "10.22541/", "10.36227/", "10.5281/", "10.6084/", "10.13140/",
+)  # fmt: skip
 
 
 def title_key(title: str) -> str:
@@ -924,7 +930,7 @@ def is_preprint(candidate: Candidate) -> bool:
 
 
 def is_published(candidate: Candidate) -> bool:
-    """Whether the record has a DOI that is not a preprint server's: the copy to keep of two."""
+    """Whether the record has a DOI that is not a preprint server's."""
     return bool(dois(candidate)) and not is_preprint(candidate)
 
 
@@ -948,9 +954,9 @@ def merge_candidates(candidates: list[Candidate]) -> list[Candidate]:
     the same work) are the same paper and are combined field by field the way papertrail/merge.py
     does it: the longer abstract, the higher citation count. Then, of the records that are left,
     two that only share a title become one when same_paper_by_title says so. The one that stays
-    is the one with a published DOI if only one has (the other is a preprint, or has no DOI),
-    otherwise the first, and it takes nothing from the other but its source label and its place
-    if that is better.
+    is the published paper if the other is its preprint, otherwise the first, and it takes nothing
+    from the other but its source label and its place if that is better. A preprint cited more
+    than its published paper is left beside it: see the comment below.
 
     The two steps are separate so that a title match can never open the way to a field-by-field
     merge: the record that went stays gone, and its ids match nothing afterwards.
@@ -979,10 +985,18 @@ def merge_candidates(candidates: list[Candidate]) -> list[Candidate]:
         if at is None:
             by_title.setdefault(key, []).append(len(merged))
             merged.append(candidate)
-        elif is_published(candidate) and not is_published(merged[at]):
-            merged[at] = joined(candidate, merged[at])  # the published paper replaces its preprint, where the preprint stood
+        elif is_preprint(merged[at]) == is_preprint(candidate) or not (is_published(merged[at]) or is_published(candidate)):
+            merged[at] = joined(merged[at], candidate)  # not a preprint and its published paper: the first stays
         else:
-            merged[at] = joined(merged[at], candidate)
+            preprint, published = (merged[at], candidate) if is_preprint(merged[at]) else (candidate, merged[at])
+            if (preprint.paper.citation_count or 0) > (published.paper.citation_count or 0):
+                # A preprint cited more than the "published" record under its title. One of the
+                # two may not be what it seems (a journal DOI can be bought, a count inflated),
+                # and which can't be told from here, so neither is dropped.
+                by_title[key].append(len(merged))
+                merged.append(candidate)
+            else:
+                merged[at] = joined(published, preprint)  # the published paper, where the first of them stood
     return merged
 
 
