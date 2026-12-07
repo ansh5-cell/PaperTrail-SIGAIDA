@@ -661,8 +661,151 @@ menu's value could get past. The filters are closed to begin with and say how ma
 ### Still not covered
 
 - The CDN header, the model warm-up and everything else in this section on Vercel: nothing was
-  deployed.
+  deployed here. (The owner deployed it; the next section is what the retest of that found.)
 - `eval/LIVE_RESULTS.md` has not been regenerated with the third set. `python -m
   papertrail.evaluate_live --write` does it.
 - The questions rerun from the browser test were reworded from its description, not copied.
 - Whether a review is a review: the label is OpenAlex's.
+
+## After the second browser test
+
+The retest of the deployed preview passed Enter, the no-key message, the empty states, the topic hint
+and the phone layout, and found five things.
+
+### Semantic Scholar is off unless switched on
+
+It refused eight requests of eight on the deploy with the key set. Each search waited up to three
+seconds for it, and on the rare occasion it answered it added candidates and changed results. A
+source that answers one time in many makes the same question give different answers, which is worse
+than not having it. `LIVE_SEMANTIC_SCHOLAR` (1, true, yes, on) turns it back on; unset, the live
+search asks OpenAlex alone, `/topics` lists `["openalex"]` as the live sources, the page offers no
+Semantic Scholar filter under All research, and `source=semantic_scholar` there is a 422. The
+collectors are not affected. All the pacing and failure handling is still there for when it is on.
+
+### No reply shaped by a failure is kept
+
+"Semantic Scholar didn't respond. Try again" was sent with `no-store`, but the pool behind it was in
+the instance's memory for ten minutes, so trying again on that instance got the sentence again. The
+rule was "keep a pool OpenAlex's main search contributed to". It is now "keep a pool every search
+that was made contributed to": the best-match search, the most-cited search (a failure, or its being
+left alone after a 429, makes the pool not whole) and Semantic Scholar when it is on (a failure, a
+timeout, or its turn not having come round). A pool that isn't whole is returned and forgotten. The
+same flag decides the `Cache-Control` header, read from the pool the request was answered from and
+not from the cache, since such a pool is no longer in it. A 502 says `no-store` itself.
+
+The cost, with Semantic Scholar on: almost nothing is cached, because it almost never answers. That
+is the honest consequence of asking a source that fails, and one more reason it is off.
+
+### A day in the CDN
+
+Ten minutes was too short to notice. `s-maxage=86400, stale-while-revalidate=86400`: a day fresh, and
+a second day in which the old reply is handed over at once while the function makes a new one. What
+changes in a day is a citation count. The key is the URL, which holds `q`, `k`, `topic` and the five
+filters; nothing outside the URL decides a reply.
+
+Whether OpenAlex itself is stable was checked: three questions, both searches, four times over three
+minutes, and two questions again seventy minutes after their stored fetch. Every time the same works
+in the same order with the same citation counts. The instability on the preview was Semantic Scholar
+and instances, not OpenAlex.
+
+### Meaning, not shared words
+
+The three questions: intermittent fasting, "how do vaccines train the immune system?", lock-free
+queues and the ABA problem. The last two were added to the word-trap set and fetched.
+
+What was found, reading the scores:
+
+- **The cross-encoder rewards shared words.** It gave "Nanoparticulate Delivery of Cancer Cell
+  Membrane Elicits Multiantigenic Antitumor Immunity" 5.6 for the vaccines question, and the citation
+  bonus (521 citations) added 3, which put it first.
+- **The pool is the larger problem for that question.** "vaccines train immune system" as keywords
+  returns the "trained immunity" literature: 28 of the 56 candidates have "trained" in the title. The general papers on how
+  vaccination produces immunity aren't among them. Nothing done to the ranking can show them.
+- **Truncation is not the cause.** Scoring the whole abstract instead of 500 + 300 characters moved
+  scores by less than a point and made the labelled questions slightly worse (4 questions and 5
+  landmarks in the top five, against 5 and 6).
+- **Title-only papers are under-scored.** "Queues, memory management, and the ABA problem" scores
+  −1.1 with no abstract and is not shown.
+
+What was tried, on the tuned twelve and the word-trap set (stored pools, scores computed once):
+
+| | Tuned: landmarks in top 5, MRR | Made-up empty (of 8) | Nanoparticle paper | "Preventing the ABA Problem…" |
+|---|---|---|---|---|
+| As it was | 5, 0.29 | 7 | 1st | 3rd |
+| + title similarity ×10, floor on the reranker alone (**kept**) | 6, 0.33 | 7 | 14th | 3rd |
+| + title-and-abstract similarity ×10, same floor | 6, 0.39 | 7 | 9th | 6th |
+| Similarity blended into the floor too (0.65 neutral) | 6, 0.39 | 8 | 10th | not shown |
+| Whole abstract to the reranker | 5, 0.30 | 7 | 13th | 3rd |
+| Citation cap 2 instead of 3 | 6, 0.32 | 7 | 14th | 2nd |
+| Citations counting from 3.5, in full from 6.5 | 6, 0.33 | 7 | 14th | 5th |
+| Title-only papers shown at title similarity 0.7 or more | 6, 0.33 | 7 | 14th | 3rd (and the other ABA paper 7th) |
+
+(The rows after the second each add one thing to the second.)
+
+Kept: `relevance = reranker score + 10 × (title similarity − 0.5)`, where the similarity is the cosine
+of the question's and the title's embeddings from the MiniLM model already in the bundle. The citation
+bonus is gated on that relevance; the floor is still on the reranker's score. Titles only, and only
+of the candidates that passed the floor: on a laptop 0.1 s for 60 titles where the reranking takes
+0.5, and embedding abstracts too takes 0.45. The abstract version scored better on the tuned twelve
+(which are tuned on), worse on the ABA paper, and would nearly double the ranking's CPU on a
+function where that is the scarce thing.
+
+Not kept: blending into the floor (it removed the paper that answers the lock-free question), the
+citation changes (no gain), the whole abstract (worse), the title-only rescue (one more relevant paper
+at 7th for 16 more title-only papers shown across the set; not worth a second rule).
+
+Top five before and after, stored pools:
+
+| Question | Before | After |
+|---|---|---|
+| Intermittent fasting | Health, Aging and Disease; Health-Promoting Effects and the Mechanism; cognitive health and Alzheimer's; body composition and clinical health markers; Cardiovascular Disorders | the same first two; Metabolic Effects of IF; body composition…; Health Benefits of IF |
+| Vaccines | **Nanoparticulate Delivery of Cancer Cell Membrane…**; Trained innate immunity as underlying mechanism…; Trained immunity induction by vaccines adjuvants; Induction of Trained Immunity by Recombinant Vaccines; Trained immunity-based vaccines for infections and allergic diseases | Trained immunity induction by vaccines adjuvants; Trained immunity-based vaccines for infections…; Induction of Trained Immunity by Recombinant Vaccines; Cancer Vaccines: Finding the Best Way to Train the Immune System; Trained innate immunity as underlying mechanism… |
+| Lock-free, ABA | Trace-based Derivation of a Lock-Free Queue Algorithm; No Cords Attached…; Understanding and Effectively Preventing the ABA Problem…; A Memory Efficient Lock-Free Circular Queue; Lock-free Fill-in Queue | unchanged |
+
+So: the paper about something else no longer leads the vaccines question, and its results are still
+"trained immunity" because the candidates are. The fasting results were on the subject before and
+after with this wording (the tester's wording isn't known). The lock-free order is unchanged: the
+two papers above the ABA paper are about lock-free queues and the reranker prefers them by two
+points. This is a partial fix. What would fix the vaccines question is a different way of getting
+candidates (a semantic search at the source, or rewriting the question with a model), which is a
+bigger change than this round.
+
+Held-out, run after the constants were fixed: with the ranking change alone, unchanged (8 of 17
+questions, 8 of 25 landmarks, 0.38; it was seen at that point because the report prints all three
+sets). With the abstract check below as well: 7, 7 and 0.35.
+
+### Text that isn't an abstract
+
+A conflict-of-interest statement was shown as an abstract. Reading the 1,887 abstracts in the stored
+pools found the kinds: declarations of interest, thanks and funding, "No abstract available" in
+several wordings, tables of contents ("This chapter contains sections titled: …"), citations of the
+paper itself, and whole publisher pages starting with their menus ("Previous articleNext article",
+"Open AccessCCS Chemistry", "You have access"). Three patterns in `live.py`: what settles it at the
+start of a text of any length, what gives away a short text (under 60 words) wherever it stands, and
+page furniture at any length. A full abstract that ends with a declaration or a copyright line is
+kept. 24 of the 1,887 are dropped, all of them one of the kinds above. The paper is kept and treated
+as having a title only, as asked.
+
+That has a price, and the held-out set showed it: "Property Rules, Liability Rules, and
+Inalienability: One View of the Cathedral" has its table of contents as its abstract in OpenAlex.
+With that text the reranker placed it second for its question. On its title alone it scores under
+the floor and isn't shown. Nothing was adjusted for it, since it is a held-out question. An option
+for later: let the reranker read such text while the page and the answering model don't see it.
+
+### The page
+
+- The "settings changed" notice was replaced by nothing at the second change: it was shown only when
+  results were on screen, and after the first change they weren't. It now stays while it is up.
+  Every filter, the reset button, a chip's ×, and the topic were checked, alone and in pairs.
+- A chip said "Source semantic_scholar" and "Section abstract". It now says what the list says:
+  "Source: Semantic Scholar", "Section: Abstract".
+
+### Still not covered
+
+- All of this on Vercel: the day-long CDN cache (look for `x-vercel-cache: HIT`), the time saved by
+  not waiting for Semantic Scholar, the CPU of embedding titles.
+- The vaccines question, as above.
+- The tester's exact wording of the fasting question.
+- The first starter question on the page (statins and a first heart attack) shows news items with no
+  abstract first. It did before this round too; its pool for that wording is thin.
+- A reviewed list of false positives for the abstract patterns beyond the stored pools.

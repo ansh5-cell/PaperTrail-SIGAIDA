@@ -11,7 +11,7 @@ check them again before relying on a number.
 |---|---|---|
 | App | `uvicorn papertrail.api:app` | The same FastAPI app as one Vercel Function (`pyproject.toml`: `[tool.vercel] entrypoint`) |
 | Search of a collection | torch, sentence-transformers, Chroma in `data/chroma` | onnxruntime, numpy, and the exported index in `serving/index/` |
-| Search of all research | Calls OpenAlex and Semantic Scholar, reranks with torch | The same calls, reranked with onnxruntime. Nothing new is installed or bundled. |
+| Search of all research | Calls OpenAlex (and Semantic Scholar if `LIVE_SEMANTIC_SCHOLAR` is on), reranks with torch | The same calls, reranked with onnxruntime. Nothing new is installed or bundled. |
 | Installed from | `requirements.txt` | `pyproject.toml` (nine pinned packages, no torch, no Chroma, no PDF parser) |
 | Models | Downloaded by sentence-transformers on first use | Two ONNX files fetched during the build, pinned to a commit and checked by SHA-256 (`papertrail/serving/fetch_models.py`) |
 | Collecting papers, building an index | Yes | No. The deploy only reads. |
@@ -67,7 +67,8 @@ Secrets live in Vercel only. Nothing here goes in the repository, `vercel.json` 
 | `OPENAI_MODEL` | Unset | Only to override the default model in `papertrail/config.py`. |
 | `OPENALEX_API_KEY` | A free key from openalex.org/settings/api | **Set this before deploying the live search, for production and for preview.** Without it OpenAlex counts requests per IP address, about 100 requests a day, and a Vercel function shares its addresses with other people's functions. A key has its own 1,000 a day. A live search makes two requests, so that is about 500 new questions a day. |
 | `OPENALEX_DAILY_CALLS` | Optional, a whole number | The most OpenAlex requests one running instance makes in a UTC day before it stops asking and says so. Default 900 with a key (about 450 questions) and 90 without (about 45). Only requests that got a reply are counted, a retry included. Each instance counts for itself, so this stops a runaway instance, not the whole deploy; OpenAlex's own 429 is the limit for that. |
-| `SEMANTIC_SCHOLAR_API_KEY` | Optional | Without it Semantic Scholar mostly answers 429 and the live search uses OpenAlex alone, which works. With it, one request a second is allowed, and each function instance keeps to that on its own. |
+| `SEMANTIC_SCHOLAR_API_KEY` | Optional | Only used by the live search when `LIVE_SEMANTIC_SCHOLAR` is on. With it, one request a second is allowed, and each function instance keeps to that on its own. |
+| `LIVE_SEMANTIC_SCHOLAR` | **Leave unset** | `1` makes the live search ask Semantic Scholar as well. Off by default, because on the preview Semantic Scholar answered 429 to eight requests of eight with the key set: asking cost each search up to 3 seconds, and on the rare occasion it answered the same question came back with different papers. With it on, a reply is cached only when Semantic Scholar answered, which there is almost never. |
 
 Not set, on purpose: `ANTHROPIC_API_KEY` (visitors can still use Claude with their own key),
 `ANTHROPIC_LOG` and `OPENAI_LOG` (debug logging would put visitors' questions in the logs). Vercel sets `VERCEL=1` itself;
@@ -194,7 +195,8 @@ are the whole process.
 for the function:
 
 - **Outbound calls.** Each new question makes two HTTPS requests to `api.openalex.org` (best match, and
-  most cited) and, when Semantic Scholar is due a turn, one to `api.semanticscholar.org`. Nothing else
+  most cited) and, only if `LIVE_SEMANTIC_SCHOLAR` is on and Semantic Scholar is due a turn, one to
+  `api.semanticscholar.org`. Nothing else
   is contacted and redirects are not followed. The only retry is one, when OpenAlex answers 429 to the
   best-match request and asks for a wait of two seconds or less. OpenAlex is given 8 seconds for a
   whole call and Semantic Scholar 3, however slowly the bytes arrive, status line and headers
@@ -215,15 +217,25 @@ for the function:
   there costs no request and no reranking and took 5 to 17 ms on the preview. But instances come and go.
   Seven different ones served the preview within eleven minutes of one person testing, each with its
   own memory, which is why a repeated search was sometimes slow and sometimes came back in another
-  order. So `/search` now also answers with `Cache-Control: public, max-age=0, s-maxage=600`, which
-  lets Vercel's CDN keep the reply for ten minutes and answer a repeat of the same URL without starting
-  the function. It is sent only for a reply that would be the same if made again: a collection search,
-  or a live one whose pool was kept because OpenAlex answered. A 502, an empty result because Semantic
-  Scholar didn't answer, and everything from `/ask` are `no-store`. **This has not been seen working on
-  Vercel**, since nothing was deployed after the change: on the next preview, search twice and look for
-  `x-vercel-cache: HIT` on the second reply. The CDN's key is the URL, so "Statins?" and "statins" are
-  two entries there and one in the instance's memory. A reply the CDN serves doesn't appear in the
-  function's logs.
+  order. So `/search` also answers with `Cache-Control: public, max-age=0, s-maxage=86400,
+  stale-while-revalidate=86400`, which lets Vercel's CDN keep the reply for a day and answer a repeat
+  of the same URL without starting the function, and for a day after that hand over the old reply at
+  once while a new one is made behind it. (It was ten minutes at first; the second browser test
+  still saw the same question come back different within the hour.) It is sent only for a reply that
+  would be the same if made again: a collection search, or a live one in which every search that was
+  made answered. **A reply built while a source was failing is cached nowhere**, not by the CDN and
+  not in the instance's memory: a 502, a result made while OpenAlex's most-cited search was failing
+  or being left alone after a 429, and, with Semantic Scholar switched on, one made without it. So
+  "try again" asks again. Everything from `/ask` is `no-store`. The CDN's key is the whole URL: `q`,
+  `k`, `topic` and the five filters are all in it and nothing else decides a reply, so no parameter
+  that changes the result is left out. It also means "Statins?" and "statins" are two entries there
+  and one in the instance's memory. A new deployment starts with an empty cache, and a reply the CDN
+  serves doesn't appear in the function's logs. **On the next preview, search twice and look for
+  `x-vercel-cache: HIT` on the second reply**; nothing was deployed from here to see it.
+- **The same question gives the same papers.** OpenAlex was asked the same thing four times over three
+  minutes for three questions, and again seventy minutes after an earlier fetch: the same works in the
+  same order with the same citation counts every time. What varied on the preview was Semantic
+  Scholar, now off, and which instance's memory a repeat happened to reach.
 - **Vercel's Runtime Cache was looked at and not used.** It would be a cache all instances share,
   under the app's own key. It is available on Hobby (1 million reads and 200,000 writes a month, 2 MB an
   item, one cache for all the team's projects), and there is a Python client (`vercel-cache`). Not
@@ -250,15 +262,16 @@ for the function:
 - **Semantic Scholar's limit is per key, not per instance.** Each instance keeps one request every 1.1
   seconds. Two instances serving at once can send two in a second; Semantic Scholar answers the second
   with a 429, that instance leaves it alone for a minute, and the search uses OpenAlex alone.
-- **Expect Semantic Scholar to be missing most of the time.** On the preview, with the key set, all
-  eight requests the logs show were answered 429, on seven instances in eleven minutes. From the laptop
-  it answered about 8 of 23. A search still works, on OpenAlex's candidates. Choosing "Semantic
-  Scholar" as the source then finds nothing, and the reply now says why: "Semantic Scholar didn't
-  respond. Try again or use All sources." (That reply is not cached by the CDN.) When it does answer,
-  it adds candidates and can move results, so the same question is not guaranteed the same list after
-  the ten minutes are up.
-- **Visitors' questions leave the server.** A live search sends the question's words to OpenAlex and
-  Semantic Scholar. They see Vercel's address, not the visitor's.
+- **Semantic Scholar is off, and why.** On the preview, with the key set, all eight requests the logs
+  show were answered 429, on seven instances in eleven minutes. From the laptop it answered about 8 of
+  23. So the live search doesn't ask it unless `LIVE_SEMANTIC_SCHOLAR=1`. While it is off the page
+  doesn't offer it as a source under All research, and `source=semantic_scholar` there is a 422 that
+  says so. Switched on, a search still works when it doesn't answer; choosing it as the source then
+  finds nothing and says "Semantic Scholar didn't respond. Try again or use All sources.", and that
+  reply is cached nowhere. Before this, the pool behind that sentence was kept in the instance's
+  memory for ten minutes, so trying again got the same sentence.
+- **Visitors' questions leave the server.** A live search sends the question's words to OpenAlex (and
+  to Semantic Scholar if it is switched on). They see Vercel's address, not the visitor's.
 
 To check it after a deploy: search for something outside AI with the picker on "All research" and look
 for results with an OpenAlex label; then pick "LLMs & RAG" and check that still answers.

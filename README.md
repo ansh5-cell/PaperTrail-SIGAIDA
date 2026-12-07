@@ -8,9 +8,9 @@ cites them. This is retrieval-augmented generation (RAG).
 
 There are two places it can look:
 
-- **All research** (the default). The question is sent to OpenAlex and Semantic Scholar when it is asked,
-  and the papers that come back are ranked here. Medicine, physics, history, economics: whatever those two
-  index. Abstracts only.
+- **All research** (the default). The question is sent to OpenAlex when it is asked, and the papers that
+  come back are ranked here. Medicine, physics, history, economics: whatever OpenAlex indexes. Abstracts
+  only. (Semantic Scholar can be asked too; it is switched off unless `LIVE_SEMANTIC_SCHOLAR` is set.)
 - **A curated collection.** Papers collected ahead of time on one topic and indexed locally, optionally
   with their full text. The repository ships with a few on AI (LLMs & RAG, AI Agents & Reasoning and
   others), and you can build your own.
@@ -24,9 +24,9 @@ live search was built and searches the curated collections only until it is depl
 ### All research: looked up live
 
 ```
-                           ┌─► OpenAlex: any of the words, best match first (50) ───┐
-question ─► content words ─┼─► OpenAlex: all of the words, most cited first (25) ───┼─► merge ─► rerank 30 ─► top 5
-                           └─► Semantic Scholar (15, if in time) ───────────────────┘                          │
+                           ┌─► OpenAlex: any of the words, best match first (40) ───┐
+question ─► content words ─┼─► OpenAlex: all of the words, most cited first (20) ───┼─► merge ─► rerank all ─► top 5
+                           └─► Semantic Scholar (15, only if switched on) ──────────┘                          │
                                                                     /search and /ask, as below ◄───────────────┘
 ```
 
@@ -38,8 +38,9 @@ question ─► content words ─┼─► OpenAlex: all of the words, most cite
    match first, and for all of the first six that aren't just phrasing ("growing", "later", "reduce"),
    most cited first. The first finds the paper whose title is the question; the second
    finds the papers a field builds on, which a best-match search ranks below newer ones. Semantic Scholar
-   is a bonus: it gets three seconds and one request every 1.1 seconds, and if it is slow, busy or
-   refuses, the search goes on without it. Theses, editorials, errata, datasets and retracted works are
+   is not asked unless `LIVE_SEMANTIC_SCHOLAR=1` is set: on the deploy it refused every request, key or
+   no key. Switched on, it gets three seconds and one request every 1.1 seconds, and if it is slow, busy
+   or refuses, the search goes on without it. Theses, editorials, errata, datasets and retracted works are
    left out at the source. Books, chapters, preprints and reports are kept.
 2. **Merge.** A paper found more than once becomes one result. Two records with the same DOI are the same
    paper. Two that only share a title are merged when they also share an author and either one of them
@@ -47,9 +48,13 @@ question ─► content words ─┼─► OpenAlex: all of the words, most cite
    nothing from the other but a source label: not its abstract, authors or citation count. So a paper
    posted under a famous title can't change the famous paper's result. Year and citation filters are
    sent to the sources and checked again on what they return.
-3. **Rank.** Every candidate (up to 40, 20 and 15 from the three searches, about 55 once merged) is read
+3. **Rank.** Every candidate (up to 40 and 20 from the two searches, about 50 once merged) is read
    by the cross-encoder that reranks the collections: the question next to each title and the start and
-   end of its abstract. To that score is added a little for citations per year and taken away a little
+   end of its abstract. That model reads words, and put a cancer-nanoparticle paper first for "how do
+   vaccines train the immune system?". So its score is moved by how close the title is in meaning to
+   the question, measured with the embedding model the collections use: ten points for each 1.0 of
+   cosine similarity above or below 0.5, which is two or three points between a title on the subject
+   and one that only shares words. To that score is added a little for citations per year and taken away a little
    for being far down the source's own results, for being a preprint, a report or a newsletter item, for
    not being in English (the model was trained on English) and for having no abstract. Without the
    citations, fifteen papers that are all on the subject come out in an order that is chance. The
@@ -62,21 +67,29 @@ question ─► content words ─┼─► OpenAlex: all of the words, most cite
    live search can return fewer papers than asked for, or none. An empty result says "No close matches"
    (a `note` in the `/search` reply), which is truer than five papers that share a word with the
    question. The note says so when the list is empty for another reason: a question with no words in it,
-   a section other than the abstract, a source filter, or Semantic Scholar not having answered when
-   only its papers were asked for ("Semantic Scholar didn't respond. Try again or use All sources.").
-5. **Remember for ten minutes.** The ranked pool of a search is kept in memory, so searching and then
+   a section other than the abstract, a source filter, or (with Semantic Scholar switched on) its not
+   having answered when only its papers were asked for ("Semantic Scholar didn't respond. Try again
+   or use All sources.").
+5. **Remember.** The ranked pool of a search is kept in memory for ten minutes, so searching and then
    asking the same thing, or changing how many papers to show, fetches and ranks nothing again.
    Capitals, spacing and the punctuation at the end don't make it a different search. On Vercel each
-   instance has its own memory, so `/search` also lets Vercel's CDN keep a reply for ten minutes
-   (`Cache-Control: s-maxage=600`) when it is one that would come out the same again: a collection
-   search, or a live one OpenAlex answered. A reply that depended on a source being down is not kept.
+   instance has its own memory, so `/search` also lets Vercel's CDN keep a reply for a day
+   (`Cache-Control: s-maxage=86400, stale-while-revalidate=86400`) when it is one that would come out
+   the same again: a collection search, or a live one in which every search that was made answered.
+   A reply made while a source was failing, slow or being left alone is kept by neither, so asking
+   again asks again.
 
-Semantic Scholar answers only some of the time (it refuses most requests from a shared address, with
-or without a key), and when it does it adds up to 15 candidates and can change the abstract or the
-citation count of a paper OpenAlex also found. So the same question can come back in a slightly
-different order once the ten minutes have passed. The questions are best asked in English: the
+The same question gives the same papers. OpenAlex returned the same works in the same order for the
+same request each time it was tried (four times over three minutes, and again seventy minutes later),
+and the ranking has no chance in it. That was not so while Semantic Scholar was asked: it answered
+only some of the time, and when it did it added up to 15 candidates and could change the abstract or
+the citation count of a paper OpenAlex also found. The questions are best asked in English: the
 ranking model was trained on English, and the one held-out question asked in Spanish found nothing
 useful.
+
+Some of what OpenAlex holds as an abstract isn't one: a conflict-of-interest statement, a copyright
+line, thanks to a funder, a table of contents, the menus of the publisher's page. Those are recognised
+and the paper is treated as having a title only (24 of the 1,887 abstracts stored for the evaluation).
 
 Each result says where it was published and what kind of work it is. A paper OpenAlex has no abstract for
 (many of Elsevier's, so most of The Lancet) is still shown, ranked on its title, and says so. `/ask`
@@ -128,7 +141,21 @@ and all nine real ones are still answered. The twelve tuned questions score as i
 The held-out set was then run once: the same 8 of 17
 questions with a landmark in the top five, mean reciprocal rank 0.38, and all three of its made-up
 questions now empty. What it cost: fewer papers are shown for most questions (5 where there were 18,
-for one), and a paper on the subject that the reranker doubts is no longer shown. Five of the twelve questions show no landmark at all, because OpenAlex's
+for one), and a paper on the subject that the reranker doubts is no longer shown.
+
+A second browser test found three questions still ranked by shared words (intermittent fasting, "how
+do vaccines train the immune system?", lock-free queues and the ABA problem). The last two were added
+to the word-trap set, and the title's closeness in meaning was added to the ranking while looking at
+that set. On the twelve tuned questions landmarks in the top five went from 5 to 6 and mean reciprocal
+rank from 0.29 to 0.33; the made-up questions stayed at 7 of 8 empty and the word traps at 11 of 11
+answered. It is a partial fix. The nanoparticle paper that led the vaccines question is now 14th, but
+the five shown are all about "trained immunity", because that is what a keyword search for "train"
+and "immune" returns: the papers on how vaccination works in general are not among the candidates,
+and no ranking can show what wasn't fetched. The held-out set, run at the end, lost one: 7 of 17
+questions and 7 of 25 landmarks in the top five, mean reciprocal rank 0.35. The ranking change left
+it at 8, 8 and 0.38. The new check for text that isn't an abstract cost the one: OpenAlex's "abstract"
+for "Property Rules, Liability Rules, and Inalienability" is its table of contents, the paper is now
+ranked on its title alone, and that scores under the floor. Five of the twelve questions show no landmark at all, because OpenAlex's
 keyword search doesn't return it for those words. `eval/LIVE_RESULTS.md` holds the current report
 (`--write` regenerates it).
 `docs/superpowers/specs/2026-12-06-all-research-live-search-design.md` has the reasoning. The
@@ -172,15 +199,16 @@ question ─► embed question ─► top 30 by cosine similarity ─► rerank 
 | [Semantic Scholar API](https://api.semanticscholar.org/api-docs/graph) | title, abstract, year, authors, venue, citationCount | The free tier is often rate-limited, so a key is recommended. A key allows one request a second, and the collector keeps every request 1.1 s apart. Semantic Scholar still answers 429 now and then when it is busy; the collector retries with growing waits. |
 | [OpenAlex](https://docs.openalex.org/) | title, publication_year, authorships, cited_by_count, doi | Abstracts are rebuilt from OpenAlex's word-position index. |
 
-The live search uses OpenAlex and Semantic Scholar, not arXiv: arXiv's API asks for three seconds between
+The live search uses OpenAlex (and Semantic Scholar if switched on), not arXiv: arXiv's API asks for three seconds between
 requests, which a server shared by several visitors can't keep to. Both work without a key, with limits.
 On 2026-12-06 OpenAlex gave callers without a key about 100 requests a day, shared by everyone on the same
 IP address, and 1,000 a day to a free key. A live search makes two, so that is about 50 questions a day
 without a key and 500 with one; repeats within ten minutes cost nothing. The app also counts its own
 OpenAlex requests and stops a little under the allowance, at 90 or 900, so about 45 or 450 questions
 (`OPENALEX_DAILY_CALLS` overrides the number).
-Semantic Scholar answered 429 to nearly every request made without a key that day, so without
-`SEMANTIC_SCHOLAR_API_KEY` expect results from OpenAlex alone.
+Semantic Scholar answered 429 to nearly every request made without a key that day, and on the Vercel
+preview to every request made with one. So the live search leaves it out unless `LIVE_SEMANTIC_SCHOLAR=1`
+is set. The collectors still use it.
 
 ## Setup
 
@@ -331,7 +359,8 @@ Set these on the deploy:
 | `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` | Only the key for `OWNER_PROVIDER`, and only if you set a passcode. Without a passcode the server needs no key at all. |
 | `OPENAI_MODEL` | Optional. The OpenAI model that answers (default `gpt-6.2-sol`). |
 | `OPENALEX_API_KEY` | Set this before deploying the live search. Without it every visitor shares about 50 questions a day, and on Vercel shares them with whoever else calls OpenAlex from the same addresses. A key is free. |
-| `SEMANTIC_SCHOLAR_API_KEY` | Optional. Without it Semantic Scholar refuses nearly every request and results come from OpenAlex alone. |
+| `SEMANTIC_SCHOLAR_API_KEY` | Optional. Used by the collectors, and by the live search if `LIVE_SEMANTIC_SCHOLAR` is on. Without it Semantic Scholar refuses nearly every request. |
+| `LIVE_SEMANTIC_SCHOLAR` | Optional. `1` (or `true`, `yes`, `on`) makes the live search ask Semantic Scholar as well as OpenAlex. Off by default: on Vercel it answered 429 to 8 requests of 8, and when it does answer the same question can return different papers. While it is off, a reply is cached only if OpenAlex answered both its searches; with it on, only if Semantic Scholar answered too. |
 | `OPENALEX_DAILY_CALLS` | Optional. The most OpenAlex requests one running instance makes in a day (default 900 with a key, 90 without). |
 
 At startup in production the server logs a warning if the passcode is shorter than 16 characters, if
@@ -365,8 +394,8 @@ through both. One difference is real: Chroma's nearest-neighbour search is appro
 finds. The deploy's search is exact, so on those searches it can return a closer paper than the laptop
 does. The test tells the two cases apart and fails on anything else.
 
-The live search runs on the same two models either way: it fetches its candidates from OpenAlex and
-Semantic Scholar instead of an index. The twelve labelled questions score the same on torch and on
+The live search runs on the same two models either way: it fetches its candidates from OpenAlex
+instead of an index. The twelve labelled questions score the same on torch and on
 onnxruntime, and one test runs both on canned replies.
 
 Only abstracts are exported, so a collection built with `--full-text` is searched by abstract on the
@@ -388,7 +417,7 @@ PAPERTRAIL_BACKEND=onnx python -m papertrail.evaluate
 |---|---|
 | `GET /search?q=...&k=5` | The `k` most related papers (1–20). `q` can be up to 500 characters. Each has title, abstract, authors, year, source, citation count, URL, similarity score, and the section and text that matched. With no `topic` the papers are looked up live; the shape is the same, plus `venue`, `type` and `language`. A live search returns only papers close to the question, so there can be fewer than `k`, or none, and then the reply has a `note` saying why ("No close matches", usually). It answers 502 with a sentence in `detail` when neither OpenAlex nor Semantic Scholar could be reached or both are over their limits. |
 | `POST /ask` | A cited answer. The JSON body holds `q`, `k` (1–10, default 5) and the filters below. Credentials are request headers (next table). Returns `answer` with inline `[n]` citations, the `papers` it was given, `cited` (the numbers of the papers the answer actually cites), `model`, and `provider`. When no papers match, it says so without calling a model (`model` and `provider` are `null`). |
-| `GET /topics` | What can be searched. First `All research`, marked `"live": true` with no count; then the collections, how many chunks each one holds (0 means not built yet) and the `sections` those chunks come from, which is what the page offers under "Matched section". |
+| `GET /topics` | What can be searched. First `All research`, marked `"live": true` with no count and the `sources` it asks (`openalex`, and `semantic_scholar` when that is switched on); then the collections, how many chunks each one holds (0 means not built yet) and the `sections` those chunks come from, which is what the page offers under "Matched section". |
 | `GET /health` | 200 with the number of indexed chunks in the default collection (LLMs & RAG), or 503 if that index is empty. In production the 200 is only `{"status": "ok"}`. It doesn't load a model or call a provider or a paper source, so it says nothing about the live search, which works with no index at all. |
 
 `/ask` is a `POST` so that the question, the key and the passcode never appear in a URL, the browser
@@ -417,7 +446,7 @@ history or an access log. Its headers:
 | `topic` | Where to search: a name from `GET /topics`. Left out, or `All research`, it is the live search. Any other listed name is a collection (`LLMs & RAG` is the one the eval measures). A preset that hasn't been built returns no papers; a name that isn't listed is a 422. |
 | `min_year`, `max_year` | Publication year range (1900–2100). A paper with no year never passes. |
 | `min_citations` | Minimum citation count. arXiv provides no counts, so any value above 0 hides papers that were only found on arXiv. |
-| `source` | `arxiv`, `semantic_scholar`, or `openalex`. A paper found by several sources matches each of them. All research has no arXiv source, so `arxiv` there is a 422 that says so. |
+| `source` | `arxiv`, `semantic_scholar`, or `openalex`. A paper found by several sources matches each of them. All research has no arXiv source, so `arxiv` there is a 422 that says so; so is `semantic_scholar` unless `LIVE_SEMANTIC_SCHOLAR` is on. |
 | `section` | The section that matched: `abstract`, `introduction`, `methodology`, `experiments`, `results`, `limitations`, `conclusion`, and others. Everything except `abstract` needs a collection built with `--full-text`; a live search only has abstracts. |
 
 Example:
@@ -451,7 +480,7 @@ papertrail/
   pdf_parser.py    download arXiv PDFs and split them into section chunks (--full-text)
   index.py         build the Chroma vector database
   search.py        search a curated collection: cosine similarity, then reranking
-  live.py          search all research: OpenAlex and Semantic Scholar, merged, reranked, cached
+  live.py          search all research: OpenAlex (Semantic Scholar if switched on), merged, reranked, cached
   retrieve.py      sends a search to live.py or search.py, by topic
   rerank.py        cross-encoder reranker
   answer.py        RAG answers: the prompt, citations, and the shape of the result
@@ -537,10 +566,12 @@ replies. The live steps check provider access and the quality of actual answers.
 - [x] Test `/ask` against the live OpenAI API (2026-12-06, including two hostile abstracts)
 - [ ] Test `/ask` against the live Claude API (the account had no credit on 2026-12-06)
 - [x] Improve search quality with a reranker (Hit@5 65% → 95%)
-- [x] Search all research live, on any subject (OpenAlex and Semantic Scholar)
+- [x] Search all research live, on any subject (OpenAlex; Semantic Scholar behind a switch)
 - [ ] Deploy the live search (it needs `OPENALEX_API_KEY` set on Vercel first; see [`DEPLOY.md`](DEPLOY.md))
 - [x] A labelled test set for the live search (`python -m papertrail.evaluate_live`, twelve questions)
 - [x] Fetch and score the twenty held-out questions (2026-12-07: 8 of 17 with a landmark in the top five)
 - [x] Show nothing for a made-up question (floor set on seventeen new questions; 7 of 8 made-up ones come back empty)
 - [ ] Check on Vercel that a repeated `/search` is served by the CDN (`x-vercel-cache: HIT`)
+- [x] Rank by the meaning of the title as well as the words (the nanoparticle paper no longer leads the vaccines question)
+- [ ] Find papers that answer a question put in other words than theirs (the vaccines question still gets "trained immunity": the keyword search returns nothing else)
 - [ ] Find the landmark papers OpenAlex's keyword search misses (5 of the 12 questions)
