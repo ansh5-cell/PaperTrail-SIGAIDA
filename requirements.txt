@@ -1,6 +1,8 @@
 # Exact versions from a working install (Python 3.12 and 3.14), so a fresh setup or a deploy gets
 # the same code that the tests and the search-quality numbers were run with.
 requests==2.34.2
+# Under requests; the live search (papertrail/live.py) calls its read1() directly
+urllib3==2.8.0
 python-dotenv==1.2.4
 sentence-transformers==6.3.0
 # Pulled in by sentence-transformers; pinned because they decide the embeddings and are the slow install

@@ -88,8 +88,21 @@ SEARCH_BACKEND = search_backend()
 # Optional keys, used by the collectors and by the live search. Everything works without them,
 # just with stricter rate limits: without a key OpenAlex shares a small daily budget between every
 # caller on the same IP address.
-SEMANTIC_SCHOLAR_API_KEY = os.getenv("SEMANTIC_SCHOLAR_API_KEY", "")
-OPENALEX_API_KEY = os.getenv("OPENALEX_API_KEY", "")
+# Stripped, like the provider keys: a key pasted with a newline after it is otherwise sent as it is
+# and refused, which looks like the key being wrong.
+SEMANTIC_SCHOLAR_API_KEY = os.getenv("SEMANTIC_SCHOLAR_API_KEY", "").strip()
+OPENALEX_API_KEY = os.getenv("OPENALEX_API_KEY", "").strip()
+
+
+def whole_number_setting(name: str) -> int:
+    """A setting that is a count. 0 when it is unset or isn't a positive whole number."""
+    value = os.getenv(name, "").strip()
+    return int(value) if value.isdigit() else 0
+
+
+# The most OpenAlex requests one running instance makes in a day for the live search. 0 leaves it
+# to papertrail/live.py, which picks a number a little under what OpenAlex allows.
+OPENALEX_DAILY_CALLS = whole_number_setting("OPENALEX_DAILY_CALLS")
 
 # The scope a search has when it names no topic: papers on any subject, looked up when the question
 # is asked (papertrail/live.py). Every other topic is a collection built ahead of time.
@@ -133,10 +146,15 @@ def topic_to_collection(topic: str | None) -> str:
 
     A name with no letters or digits ("???") has no collection of its own. It used to come out as
     "papers", the default collection, so a search for it returned the default topic's papers and a
-    pipeline run for it would have overwritten the default index. Now it is an error.
+    pipeline run for it would have overwritten the default index. Now it is an error. So is
+    "All research", the name of the live scope.
     """
     if not topic or topic.strip().lower() in {"default", DEFAULT_TOPIC.lower(), COLLECTION_NAME}:
         return COLLECTION_NAME
+    if topic.strip().lower() == ALL_RESEARCH_TOPIC.lower():
+        # Otherwise a pipeline run for it would build "papers_all_research", and /topics would
+        # list a second "All research" beside the live one
+        raise ValueError(f"{ALL_RESEARCH_TOPIC!r} is looked up live and has no collection. Pick another name.")
     slug = re.sub(r"[^a-z0-9]+", "_", topic.strip().lower()).strip("_")
     if not slug:
         raise ValueError(f"Topic {topic!r} needs at least one letter or digit.")
