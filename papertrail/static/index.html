@@ -702,10 +702,10 @@
     </a>
 
     <div class="topic-control">
-      <span class="status-dot" title="Vector index connected"></span>
-      <label for="topic">Collection:</label>
+      <span class="status-dot" title="Search is ready"></span>
+      <label for="topic">Search in:</label>
       <select id="topic">
-        <option value="LLMs & RAG">LLMs &amp; RAG</option>
+        <option value="All research">All research · live</option>
       </select>
     </div>
   </div>
@@ -714,7 +714,7 @@
 <main>
   <div class="hero">
     <h1>Research backed by real papers.</h1>
-    <p>Search full-text sections across arXiv, OpenAlex, and Semantic Scholar, or synthesize cited answers with Claude or OpenAI.</p>
+    <p>Ask about any field. Papers are looked up live on OpenAlex and Semantic Scholar and ranked by how well they answer, or pick a curated collection above. Claude or OpenAI can write a cited answer from them.</p>
   </div>
 
   <form id="form">
@@ -818,9 +818,10 @@
   </div>
 
   <div class="starters" id="starters">
+    <button type="button" class="starter-btn" data-q="Do statins prevent a first heart attack in people without heart disease?">Statins and first heart attacks</button>
+    <button type="button" class="starter-btn" data-q="Does raising the minimum wage reduce employment?">Minimum wage and jobs</button>
+    <button type="button" class="starter-btn" data-q="What is the evidence for dark matter from galaxy rotation curves?">Evidence for dark matter</button>
     <button type="button" class="starter-btn" data-q="How do you reduce hallucination in retrieval-augmented generation?">Reduce hallucination in RAG</button>
-    <button type="button" class="starter-btn" data-q="What reranking methods improve dense retrieval accuracy?">Dense retrieval reranking</button>
-    <button type="button" class="starter-btn" data-q="How are multi-hop reasoning benchmarks evaluated for LLMs?">Multi-hop LLM evaluation</button>
   </div>
 
   <div id="status"></div>
@@ -916,6 +917,14 @@
     form.requestSubmit(form.querySelector('button[data-mode="search"]'));
   });
 
+  // Two kinds of scope. A live one ("All research") looks papers up on OpenAlex and Semantic
+  // Scholar when the question is asked; the others are collections indexed ahead of time. The
+  // server lists the live one first, so it is what the picker starts on.
+  const liveTopics = new Set(["All research"]);
+  function searchingLive() {
+    return !topicSelect.value || liveTopics.has(topicSelect.value);
+  }
+
   async function loadTopics() {
     try {
       const res = await fetch("/topics");
@@ -923,7 +932,8 @@
       const data = await res.json();
       if (!data.topics?.length) return;
       topicSelect.innerHTML = data.topics.map(t => {
-        const suffix = t.count > 0 ? ` · ${t.count} chunks` : " · empty";
+        if (t.live) liveTopics.add(String(t.topic));
+        const suffix = t.live ? " · live" : t.count > 0 ? ` · ${t.count} chunks` : " · empty";
         return `<option value="${escapeHtml(t.topic)}">${escapeHtml(t.topic)}${suffix}</option>`;
       }).join("");
     } catch (_) {}
@@ -939,7 +949,9 @@
       return `
         <div class="empty-state">
           <strong>No matching papers found</strong>
-          <p style="margin:6px 0 0; font-size:14px;">Try loosening your year, citation, or section filters, or switch collections above.</p>
+          <p style="margin:6px 0 0; font-size:14px;">${searchingLive()
+            ? "Try other words for the question, or loosen the year, citation, source or section filters."
+            : "Try loosening your year, citation, or section filters, or search all research above."}</p>
         </div>`;
     }
 
@@ -1132,13 +1144,16 @@
   }
 
   // How long the page waits. The server gives a provider 120 seconds and is itself stopped at
-  // 180, so nothing useful arrives after that. A search takes a second or two, a little more
-  // on the first request after a quiet spell.
+  // 180, so nothing useful arrives after that. A search of a collection takes a second or two.
+  // A live search takes a few seconds (it waits for the paper sources, up to 9 seconds if one is
+  // slow, then ranks what came back), and either takes a little more on the first request after
+  // a quiet spell. The note below appears once a search is slower than it should be.
   const ASK_TIMEOUT_MS = 170000;
   const SEARCH_TIMEOUT_MS = 60000;
   const SLOW_NOTE_MS = 8000;
   const SLOW_ASK = "Still working. A long answer can take a minute or two.";
   const SLOW_SEARCH = "Still working. The first search after a quiet spell takes a little longer.";
+  const SLOW_LIVE_SEARCH = "Still working. Papers are being looked up live, and one of the sources is slow to answer. The first search after a quiet spell takes a little longer too.";
   const TOO_SLOW_ASK = "The answer took too long, so the page stopped waiting. Try again, or ask a narrower question.";
   const TOO_SLOW_SEARCH = "The search took too long, so the page stopped waiting. Try again.";
   // Replies that come from the hosting platform and not from the app have no sentence of their own
@@ -1192,8 +1207,9 @@
     // leaves the page on its loading cards with every button disabled.
     const patience = new AbortController();
     const giveUp = setTimeout(() => patience.abort(), mode === "ask" ? ASK_TIMEOUT_MS : SEARCH_TIMEOUT_MS);
+    const slowSearch = searchingLive() ? SLOW_LIVE_SEARCH : SLOW_SEARCH;
     const stillWorking = setTimeout(() => {
-      statusEl.innerHTML = `<div class="slow-note" role="status">${mode === "ask" ? SLOW_ASK : SLOW_SEARCH}</div>`;
+      statusEl.innerHTML = `<div class="slow-note" role="status">${mode === "ask" ? SLOW_ASK : slowSearch}</div>`;
     }, SLOW_NOTE_MS);
     try {
       const query = buildQuery(q);

@@ -7,6 +7,7 @@
 //        ["submit", mode] ["reply", status, body] ["storage", "throws"] ["reload"]
 //        ["reply", "network"] the request fails; ["reply", "hang"] it never comes back
 //        ["start", mode] submit without waiting for it; ["advance", ms] let that much time pass
+//        ["topics", list] what GET /topics answers from then on (a ["reload"] fetches it again)
 //
 // Time is a stand-in too: setTimeout only fires when a scenario advances the clock.
 const fs = require("fs");
@@ -35,6 +36,7 @@ const localStorage = makeStorage(storageWrites, "local");
 const requests = [];
 const snapshots = [];
 let nextReply = { status: 200, body: { answer: "", papers: [], cited: [] } };
+let topicsReply = [];
 let elements;
 let now = 0;
 let timers = [];
@@ -83,7 +85,7 @@ function load() {
   document.getElementById("provider").value = "anthropic";
   const fetch = async (url, options = {}) => {
     requests.push({ url: String(url), method: options.method || "GET", headers: options.headers || {}, body: options.body ?? null, credentials: options.credentials ?? null });
-    if (String(url).startsWith("/topics")) return { ok: true, status: 200, json: async () => ({ topics: [] }) };
+    if (String(url).startsWith("/topics")) return { ok: true, status: 200, json: async () => ({ topics: topicsReply }) };
     const reply = nextReply;
     if (reply.status === "network") throw new TypeError("Failed to fetch");
     if (reply.status === "hang") {
@@ -110,7 +112,8 @@ function load() {
     else if (action === "advance") await advance(a);
     else if (action === "snapshot") snapshots.push({ status: elements.status.innerHTML, results: elements.results.innerHTML });
     else if (action === "storage") { sessionStorage.breakIt(); localStorage.breakIt(); }
-    else if (action === "reload") load();
+    else if (action === "topics") topicsReply = a;
+    else if (action === "reload") { load(); await advance(0); }
     else throw new Error("unknown step " + action);
   }
   const timersLeft = timers.length;

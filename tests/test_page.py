@@ -387,3 +387,84 @@ def test_the_page_waits_less_long_than_the_server_is_allowed_to_run():
     ask_timeout = int(re.search(r"const ASK_TIMEOUT_MS = (\d+);", script).group(1)) / 1000
     max_duration = json_module.loads((config.ROOT / "vercel.json").read_text())["functions"]["papertrail/api.py"]["maxDuration"]
     assert config.PROVIDER_TIMEOUT_SECONDS < ask_timeout < max_duration <= 300
+
+
+# --- All research, looked up live ------------------------------------------------------------------
+
+TOPICS = [
+    {"topic": "All research", "collection": None, "count": None, "live": True},
+    {"topic": "LLMs & RAG", "collection": "papers", "count": 190},
+    {"topic": "Robotics & Embodied AI", "collection": "papers_robotics_embodied_ai", "count": 0},
+]
+LIVE_PAPERS = [
+    {"title": "Found by both", "authors": ["A"], "year": 2011, "abstract": "Text.", "url": "https://doi.org/10.1/x", "source": "openalex,semantic_scholar", "matched_section": "abstract"},
+    {"title": "Found by one", "authors": ["B"], "year": 2020, "abstract": "Text.", "url": "javascript:alert(1)", "source": "semantic_scholar", "matched_section": "abstract"},
+]
+
+
+def test_the_picker_starts_on_all_research_before_the_topics_have_loaded():
+    picker = re.search(r'<select id="topic">(.*?)</select>', page(), re.DOTALL).group(1)
+    assert re.findall(r'<option value="([^"]*)">', picker) == ["All research"]
+
+
+def test_the_picker_lists_all_research_first_as_live_and_the_collections_with_their_sizes(play):
+    result = play(["topics", TOPICS], ["reload"])
+    options = re.findall(r'<option value="([^"]*)">([^<]*)</option>', result["shown"]["topic"]["html"])
+    assert options == [
+        ("All research", "All research · live"),
+        ("LLMs &amp; RAG", "LLMs &amp; RAG · 190 chunks"),
+        ("Robotics &amp; Embodied AI", "Robotics &amp; Embodied AI · empty"),
+    ]
+
+
+def test_a_search_sends_the_scope_the_picker_shows(play):
+    result = play(
+        ["type", "q", "do statins work?"],
+        ["change", "topic", "All research"],
+        ["submit", "search"],
+        ["change", "topic", "LLMs & RAG"],
+        ["submit", "search"],
+    )
+    searches = [request["url"] for request in result["requests"] if request["url"].startswith("/search")]
+    assert searches == ["/search?q=do+statins+work%3F&k=5&topic=All+research", "/search?q=do+statins+work%3F&k=5&topic=LLMs+%26+RAG"]
+
+
+def test_each_result_says_which_source_found_it_and_links_only_to_web_addresses(play):
+    result = play(["type", "q", "x"], ["reply", 200, {"query": "x", "papers": LIVE_PAPERS}], ["submit", "search"])
+    cards = result["shown"]["results"]["html"]
+    assert '<span class="pill">OpenAlex + Semantic Scholar</span>' in cards
+    assert '<span class="pill">Semantic Scholar</span>' in cards
+    assert 'href="https://doi.org/10.1/x"' in cards and cards.count("href=") == 1 and "javascript:" not in cards
+
+
+@pytest.mark.parametrize(
+    ("topic", "says", "does_not_say"),
+    [("All research", "looked up live", None), ("", "looked up live", None), ("LLMs & RAG", "The first search after a quiet spell", "looked up live")],
+)
+def test_the_slow_search_note_fits_the_scope_being_searched(play, topic, says, does_not_say):
+    result = play(["type", "q", "x"], ["change", "topic", topic], ["reply", "hang"], ["start", "search"], ["advance", 7000], ["snapshot"], ["advance", 2000], ["snapshot"])
+    early, later = result["snapshots"]
+    assert early["status"] == ""  # a live search that takes a few seconds is normal, and gets no note
+    assert says in later["status"] and "slow-note" in later["status"]
+    assert does_not_say is None or does_not_say not in later["status"]
+
+
+def test_a_live_search_that_cannot_reach_its_sources_shows_the_servers_sentence(play):
+    sentence = "The paper sources (OpenAlex and Semantic Scholar) couldn't be reached just now. Try again in a minute, or pick one of the collections, which don't need them."
+    result = play(["type", "q", "x"], ["reply", 502, {"detail": sentence}], ["submit", "search"])
+    assert "couldn&#39;t be reached just now" in result["shown"]["status"]["html"]
+    assert result["shown"]["results"]["html"] == ""
+
+
+@pytest.mark.parametrize(("topic", "advice"), [("All research", "Try other words for the question"), ("LLMs & RAG", "or search all research above")])
+def test_finding_nothing_suggests_what_fits_the_scope(play, topic, advice):
+    result = play(["type", "q", "x"], ["change", "topic", topic], ["reply", 200, {"query": "x", "papers": []}], ["submit", "search"])
+    assert advice in result["shown"]["results"]["html"]
+
+
+def test_the_live_search_cannot_outlast_the_pages_patience():
+    """Both sources timing out is the slowest a live search gets before ranking; the page must still be waiting."""
+    from papertrail import live
+
+    search_timeout = int(re.search(r"const SEARCH_TIMEOUT_MS = (\d+);", page_script()).group(1)) / 1000
+    assert live.OPENALEX_SECONDS + 1 + live.SEMANTIC_SCHOLAR_SECONDS < search_timeout / 2
