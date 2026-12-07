@@ -1,0 +1,2240 @@
+{
+"question": "How do cells sense oxygen levels?",
+"terms": [
+"cells",
+"sense",
+"oxygen",
+"levels"
+],
+"required": [
+"cells",
+"sense",
+"oxygen",
+"levels"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2030634993",
+"title": "Hydroxylation of HIF-1: Oxygen Sensing at the Molecular Level",
+"publication_year": 2004,
+"cited_by_count": 1040,
+"doi": "https://doi.org/10.1152/physiol.00001.2004",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gregg L. Semenza"
+}
+}
+],
+"abstract": "The ability to sense and respond to changes in oxygenation represents a fundamental property of all metazoan cells. The discovery of the transcription factor HIF-1 has led to the identification of protein hydroxylation as a mechanism by which changes in PO2 are transduced to effect changes in gene expression.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1152/physiol.00001.2004",
+"source": {
+"display_name": "Physiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3027795726",
+"title": "Oxygen‐sensing mechanisms in cells",
+"publication_year": 2020,
+"cited_by_count": 95,
+"doi": "https://doi.org/10.1111/febs.15374",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "James W Wilson"
+}
+},
+{
+"author": {
+"display_name": "Dilem Shakir"
+}
+},
+{
+"author": {
+"display_name": "Michael Batie"
+}
+},
+{
+"author": {
+"display_name": "Mark G. Frost"
+}
+},
+{
+"author": {
+"display_name": "Sónia Rocha"
+}
+}
+],
+"abstract": "The importance of oxygen for the survival of multicellular and aerobic organisms is well established and documented. Over the years, increased knowledge of its use for bioenergetics has placed oxygen at the centre of research on mitochondria and ATP-generating processes. Understanding the molecular mechanisms governing cellular oxygen sensing and response has allowed for the discovery of novel pathways oxygen is involved in, culminating with the award of the Nobel Prize for Medicine and Physiology in 2019 to the pioneers of this field, Greg Semenza, Peter Ratcliffe and William Kaelin. However, it is now beginning to be appreciated that oxygen can be a signalling molecule involved in a vast array of molecular processes, most of which impinge on gene expression control. This review will focus on the knowns and unknowns of oxygen as a signalling molecule, highlighting the role of 2-oxoglutarate-dependent dioxygenases as central players in the cellular response to deviations in oxygen tension.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/febs.15374",
+"source": {
+"display_name": "FEBS Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W1665769011",
+"title": "How Do Cells Sense Oxygen?",
+"publication_year": 2001,
+"cited_by_count": 135,
+"doi": "https://doi.org/10.1126/science.1060849",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hao Zhu"
+}
+},
+{
+"author": {
+"display_name": "H. Franklin Bunn"
+}
+}
+],
+"abstract": "In the early 20th century, the fledgling disciplines of physiology and biochemistry became interested in how animals and cells respond to changes in the amount of oxygen in their environment (oxygen homeostasis). Since then, much has been learned about how the cardiovascular and respiratory systems adjust to low oxygen tensions in tissues (hypoxia), how changes in tissue oxygen tension affect cellular metabolism and, within the last decade, how hypoxia affects programs of gene expression. But there is still much to learn about the ways in which cells sense reduced oxygen tensions and activate signal transduction pathways that lead to physiologically appropriate changes in gene expression. Papers by Ivan et al. on page 464 (1) and Jaakkola et al. on page 468 (2) in this week's issue add considerably to our understanding of this process by unraveling how a transcription complex, hypoxia inducible factor (HIF), controls gene expression in response to changes in oxygen tension.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1060849",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2026552771",
+"title": "Fluorescent microparticles for sensing cell microenvironment oxygen levels within 3D scaffolds",
+"publication_year": 2009,
+"cited_by_count": 84,
+"doi": "https://doi.org/10.1016/j.biomaterials.2009.02.021",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Miguel A. Acosta"
+}
+},
+{
+"author": {
+"display_name": "Patrick Ymele‐Leki"
+}
+},
+{
+"author": {
+"display_name": "Yordan V. Kostov"
+}
+},
+{
+"author": {
+"display_name": "Jennie Baier Leach"
+}
+}
+],
+"abstract": "We present the development and characterization of fluorescent oxygen-sensing microparticles designed for measuring oxygen concentration in microenvironments existing within standard cell culture and transparent three-dimensional (3D) cell scaffolds. The microparticle synthesis employs poly(dimethylsiloxane) to encapsulate silica gel particles bound with an oxygen-sensitive luminophore as well as a reference or normalization fluorophore that is insensitive to oxygen. We developed a rapid, automated and non-invasive sensor analysis method based on fluorescence microscopy to measure oxygen concentration in a hydrogel scaffold. We demonstrate that the microparticles are non-cytotoxic and that their response is comparable to that of a traditional dissolved oxygen meter. Microparticle size (5-40 microm) was selected for microscale-mapping of oxygen concentration to allow measurements local to individual cells. Two methods of calibration were evaluated and revealed that the sensor system enables characterization of a range of hypoxic to hyperoxic conditions relevant to cell and tissue biology (i.e., pO(2) 10-160 mmHg). The calibration analysis also revealed that the microparticles have a high fraction of quenched luminophore (0.90+/-0.02), indicating that the reported approach provides significant advantages for sensor performance. This study thus reports a versatile oxygen-sensing technology that enables future correlations of local oxygen concentration with individual cell response in cultured engineered tissues.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.biomaterials.2009.02.021",
+"source": {
+"display_name": "Biomaterials"
+}
+}
+},
+{
+"id": "https://openalex.org/W2156679838",
+"title": "A Role for Sterol Levels in Oxygen Sensing in Saccharomyces cerevisiae",
+"publication_year": 2006,
+"cited_by_count": 144,
+"doi": "https://doi.org/10.1534/genetics.106.059964",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brandon S.J. Davies"
+}
+},
+{
+"author": {
+"display_name": "Jasper Rine"
+}
+}
+],
+"abstract": "Upc2p and Ecm22p are a pair of transcription factors responsible for the basal and induced expression of genes encoding enzymes of ergosterol biosynthesis in yeast (ERG genes). Upc2p plays a second role as a regulator of hypoxically expressed genes. Both sterols and heme depend upon molecular oxygen for their synthesis, and thus the levels of both have the potential to act as indicators of the oxygen environment of cells. Hap1p is a heme-dependent transcription factor that both Upc2 and Ecm22p depend upon for basal level expression of ERG genes. However, induction of both ERG genes and the hypoxically expressed DAN/TIR genes by Upc2p and Ecm22p occurred in response to sterol depletion rather than to heme depletion. Indeed, upon sterol depletion, Upc2p no longer required Hap1p to activate ERG genes. Mot3p, a broadly acting repressor/activator protein, was previously shown to repress ERG gene expression, but the mechanism was unclear. We established that Mot3p bound directly to Ecm22p and repressed Ecm22p- but not Upc2p-mediated gene induction.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1534/genetics.106.059964",
+"source": {
+"display_name": "Genetics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2068847894",
+"title": "Making sense of low oxygen sensing",
+"publication_year": 2012,
+"cited_by_count": 687,
+"doi": "https://doi.org/10.1016/j.tplants.2011.12.004",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Julia N. Bailey-Serres"
+}
+},
+{
+"author": {
+"display_name": "Takeshi Fukao"
+}
+},
+{
+"author": {
+"display_name": "Daniel J. Gibbs"
+}
+},
+{
+"author": {
+"display_name": "Michael John Holdsworth"
+}
+},
+{
+"author": {
+"display_name": "Seung Cho Lee"
+}
+},
+{
+"author": {
+"display_name": "Francesco Licausi"
+}
+},
+{
+"author": {
+"display_name": "Pierdomenico Perata"
+}
+},
+{
+"author": {
+"display_name": "Laurentius A. C. J. Voesenek"
+}
+},
+{
+"author": {
+"display_name": "Joost Thomas van Dongen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.tplants.2011.12.004",
+"source": {
+"display_name": "Trends in Plant Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W1987048520",
+"title": "Oxygen sensing in the body",
+"publication_year": 2005,
+"cited_by_count": 361,
+"doi": "https://doi.org/10.1016/j.pbiomolbio.2005.07.001",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "S. Lahiri"
+}
+},
+{
+"author": {
+"display_name": "Arijit Roy"
+}
+},
+{
+"author": {
+"display_name": "Santhosh Mukadiyil Baby"
+}
+},
+{
+"author": {
+"display_name": "Toshinori Hoshi"
+}
+},
+{
+"author": {
+"display_name": "Gregg L. Semenza"
+}
+},
+{
+"author": {
+"display_name": "Nanduri R. Prabhakar"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.pbiomolbio.2005.07.001",
+"source": {
+"display_name": "Progress in Biophysics and Molecular Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1991346678",
+"title": "Oxygen sensing by HIF hydroxylases",
+"publication_year": 2004,
+"cited_by_count": 2385,
+"doi": "https://doi.org/10.1038/nrm1366",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christopher John Schofield"
+}
+},
+{
+"author": {
+"display_name": "Peter John Ratcliffe"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nrm1366",
+"source": {
+"display_name": "Nature Reviews Molecular Cell Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2096809197",
+"title": "Oxygen Sensing and Signaling",
+"publication_year": 2015,
+"cited_by_count": 311,
+"doi": "https://doi.org/10.1146/annurev-arplant-043014-114813",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joost Thomas van Dongen"
+}
+},
+{
+"author": {
+"display_name": "Francesco Licausi"
+}
+}
+],
+"abstract": "Oxygen is an indispensable substrate for many biochemical reactions in plants, including energy metabolism (respiration). Despite its importance, plants lack an active transport mechanism to distribute oxygen to all cells. Therefore, steep oxygen gradients occur within most plant tissues, which can be exacerbated by environmental perturbations that further reduce oxygen availability. Plants possess various responses to cope with spatial and temporal variations in oxygen availability, many of which involve metabolic adaptations to deal with energy crises induced by low oxygen. Responses are induced gradually when oxygen concentrations decrease and are rapidly reversed upon reoxygenation. A direct effect of the oxygen level can be observed in the stability, and thus activity, of various transcription factors that control the expression of hypoxia-induced genes. Additional signaling pathways are activated by the impact of oxygen deficiency on mitochondrial and chloroplast functioning. Here, we describe the molecular components of the oxygen-sensing pathway.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1146/annurev-arplant-043014-114813",
+"source": {
+"display_name": "Annual Review of Plant Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2023172513",
+"title": "Perspectives on Oxygen Sensing",
+"publication_year": 1999,
+"cited_by_count": 430,
+"doi": "https://doi.org/10.1016/s0092-8674(00)81957-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gregg L. Semenza"
+}
+}
+],
+"abstract": "Regardless of whether bacteria, yeast, invertebrates, or vertebrates are analyzed, every organism has the ability to sense and respond to reduced O2 availability (hypoxia). As with other physiologic stimuli, a hypoxic stimulus/response can be categorized as either acute or chronic (Table 1). Acute responses occur over a time scale of seconds to minutes and involve the posttranslational modification of proteins or other macromolecules through reduction–oxidation reactions, phosphorylation–dephosphorylation, etc. Chronic responses occur over a time scale of minutes to hours and involve changes in gene expression.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0092-8674(00)81957-1",
+"source": {
+"display_name": "Cell"
+}
+}
+},
+{
+"id": "https://openalex.org/W2154357647",
+"title": "Cell cycle progression in response to oxygen levels",
+"publication_year": 2014,
+"cited_by_count": 150,
+"doi": "https://doi.org/10.1007/s00018-014-1645-9",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brian M. Ortmann"
+}
+},
+{
+"author": {
+"display_name": "Jimena Druker"
+}
+},
+{
+"author": {
+"display_name": "Sónia Rocha"
+}
+}
+],
+"abstract": "Hypoxia' or decreases in oxygen availability' results in the activation of a number of different responses at both the whole organism and the cellular level. These responses include drastic changes in gene expression, which allow the organism (or cell) to cope efficiently with the stresses associated with the hypoxic insult. A major breakthrough in the understanding of the cellular response to hypoxia was the discovery of a hypoxia sensitive family of transcription factors known as the hypoxia inducible factors (HIFs). The hypoxia response mounted by the HIFs promotes cell survival and energy conservation. As such, this response has to deal with important cellular process such as cell division. In this review, the integration of oxygen sensing with the cell cycle will be discussed. HIFs, as well as other components of the hypoxia pathway, can influence cell cycle progression. The role of HIF and the cell molecular oxygen sensors in the control of the cell cycle will be reviewed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00018-014-1645-9",
+"source": {
+"display_name": "Cellular and Molecular Life Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2151398015",
+"title": "Cellular Mechanism of Oxygen Sensing",
+"publication_year": 2001,
+"cited_by_count": 609,
+"doi": "https://doi.org/10.1146/annurev.physiol.63.1.259",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "José López‐Barneo"
+}
+},
+{
+"author": {
+"display_name": "Ricardo Pardal"
+}
+},
+{
+"author": {
+"display_name": "Patricia Ortega‐Sáenz"
+}
+}
+],
+"abstract": "O2 sensing is a fundamental biological process necessary for adaptation of living organisms to variable habitats and physiological situations. Cellular responses to hypoxia can be acute or chronic. Acute responses rely mainly on O2-regulated ion channels, which mediate adaptive changes in cell excitability, contractility, and secretory activity. Chronic responses depend on the modulation of hypoxia-inducible transcription factors, which determine the expression of numerous genes encoding enzymes, transporters and growth factors. O2-regulated ion channels and transcription factors are part of a widely operating signaling system that helps provide sufficient O2 to the tissues and protect the cells against damage due to O2 deficiency. Despite recent advances in the molecular characterization of O2-regulated ion channels and hypoxia-inducible factors, several unanswered questions remain regarding the nature of the O2 sensor molecules and the mechanisms of interaction between the sensors and the effectors. Current models of O2 sensing are based on either a heme protein capable of reversibly binding O2 or the production of oxygen reactive species by NAD(P)H oxidases and mitochondria. Complete molecular characterization of the hypoxia signaling pathways will help elucidate the differential sensitivity to hypoxia of the various cell types and the gradation of the cellular responses to variable levels of PO2. A deeper understanding of the cellular mechanisms of O2 sensing will facilitate the development of new pharmacological tools effective in the treatment of diseases such as stroke or myocardial ischemia caused by localized deficits of O2.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1146/annurev.physiol.63.1.259",
+"source": {
+"display_name": "Annual Review of Physiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2009789887",
+"title": "A direct mechanism for sensing low oxygen levels by central neurons.",
+"publication_year": 1994,
+"cited_by_count": 125,
+"doi": "https://doi.org/10.1073/pnas.91.15.7198",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chun Ling Jiang"
+}
+},
+{
+"author": {
+"display_name": "Gabriel George Haddad"
+}
+}
+],
+"abstract": "The cascade of cellular events that is triggered by low O2 levels in the central nervous system depends on initial sensing mechanisms that can be crucial in determining the overall cell response, adaptation, or injury. In this report, we demonstrate that the activity of an identified K+ channel is regulated directly by environmental O2. Membrane ionic currents were recorded from neurons of the neocortex and the substantia nigra and studied by using whole-cell or excised membrane patches. O2 deprivation reversibly induced an initial transient increase in whole-cell outward currents, and this was followed by a pronounced decrease in these currents. In cell-free excised membrane patches, lack of O2 reversibly inhibited a class of K+ channels that are inhibited by ATP and activated by Ca2+. K+ channel inhibition depended on pO2 level, with a 50% inhibition at approximately 11 torr (1 torr = 6.9 kPa). By the use of specific agents that chelate metal in metal-containing O2-sensing centers, including heme, nonheme iron, copper, and flavin, we also demonstrated that iron-center but not copper-center blockers inhibited the channel in excised patches in a similar fashion as low pO2. These results strongly suggest that K+ channel activity is modulated during O2 deprivation by nonheme iron-containing proteins that are associated with channel molecules, thus providing evidence for a direct O2-sensing mechanism in neuronal membranes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1073/pnas.91.15.7198",
+"source": {
+"display_name": "Proceedings of the National Academy of Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2335793642",
+"title": "Oxygen Sensing and Homeostasis",
+"publication_year": 2015,
+"cited_by_count": 259,
+"doi": "https://doi.org/10.1152/physiol.00022.2015",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nanduri R. Prabhakar"
+}
+},
+{
+"author": {
+"display_name": "Gregg L. Semenza"
+}
+}
+],
+"abstract": "The discovery of carotid bodies as sensory receptors for detecting arterial blood oxygen levels, and the identification and elucidation of the roles of hypoxia-inducible factors (HIFs) in oxygen homeostasis have propelled the field of oxygen biology. This review highlights the gas-messenger signaling mechanisms associated with oxygen sensing, as well as transcriptional and non-transcriptional mechanisms underlying the maintenance of oxygen homeostasis by HIFs and their relevance to physiology and pathology.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1152/physiol.00022.2015",
+"source": {
+"display_name": "Physiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2019408299",
+"title": "Oxygen sensing in airway chemoreceptors",
+"publication_year": 1993,
+"cited_by_count": 458,
+"doi": "https://doi.org/10.1038/365153a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Charlotte Youngson"
+}
+},
+{
+"author": {
+"display_name": "Colin A. Nurse"
+}
+},
+{
+"author": {
+"display_name": "Herman Yeger"
+}
+},
+{
+"author": {
+"display_name": "Ernest Cutz"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/365153a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2018008610",
+"title": "Oxygen Sensing, Homeostasis, and Disease",
+"publication_year": 2011,
+"cited_by_count": 1149,
+"doi": "https://doi.org/10.1056/nejmra1011165",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gregg L. Semenza"
+}
+}
+],
+"abstract": "Pathways that sense a reduction in available oxygen are critical in the adaptation to lower oxygen tensions at high altitude. Alterations in this system can contribute to the pathogenesis of heart disease, cancer, stroke, chronic lung disease, and many other disorders.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1056/nejmra1011165",
+"source": {
+"display_name": "New England Journal of Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W2016934775",
+"title": "HIF1 and oxygen sensing in the brain",
+"publication_year": 2004,
+"cited_by_count": 631,
+"doi": "https://doi.org/10.1038/nrn1408",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Frank R. Sharp"
+}
+},
+{
+"author": {
+"display_name": "Myriam Bernaudin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nrn1408",
+"source": {
+"display_name": "Nature reviews. Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2007506265",
+"title": "Neuroepithelial cells of the gill and their role in oxygen sensing",
+"publication_year": 2012,
+"cited_by_count": 81,
+"doi": "https://doi.org/10.1016/j.resp.2012.06.024",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter C. Zachar"
+}
+},
+{
+"author": {
+"display_name": "Michael G. Jonz"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.resp.2012.06.024",
+"source": {
+"display_name": "Respiratory Physiology & Neurobiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2038686306",
+"title": "Oxygen and glucose sensing by carotid body glomus cells",
+"publication_year": 2003,
+"cited_by_count": 127,
+"doi": "https://doi.org/10.1016/s0959-4388(03)00093-x",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "José López‐Barneo"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0959-4388(03)00093-x",
+"source": {
+"display_name": "Current Opinion in Neurobiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2002660236",
+"title": "Reactive oxygen species and cellular oxygen sensing",
+"publication_year": 2007,
+"cited_by_count": 226,
+"doi": "https://doi.org/10.1016/j.freeradbiomed.2007.07.001",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Timothy P. Cash"
+}
+},
+{
+"author": {
+"display_name": "Yi Pan"
+}
+},
+{
+"author": {
+"display_name": "Marie Celeste Simon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.freeradbiomed.2007.07.001",
+"source": {
+"display_name": "Free Radical Biology and Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W2073466215",
+"title": "CtBPs Sense Microenvironmental Oxygen Levels to Regulate Neural Stem Cell State",
+"publication_year": 2014,
+"cited_by_count": 30,
+"doi": "https://doi.org/10.1016/j.celrep.2014.06.057",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "José Maria Moreira Dias"
+}
+},
+{
+"author": {
+"display_name": "Shirin Ilkhanizadeh"
+}
+},
+{
+"author": {
+"display_name": "Esra Karaca"
+}
+},
+{
+"author": {
+"display_name": "Joshua K. Duckworth"
+}
+},
+{
+"author": {
+"display_name": "Vanessa Lundin"
+}
+},
+{
+"author": {
+"display_name": "Michael Geoffrey Rosenfeld"
+}
+},
+{
+"author": {
+"display_name": "Johan Ericson"
+}
+},
+{
+"author": {
+"display_name": "Ola Hermanson"
+}
+},
+{
+"author": {
+"display_name": "Ana I. Teixeira"
+}
+}
+],
+"abstract": "Bone morphogenetic proteins (BMPs) secreted by the dorsal neural tube and overlying ectoderm are key signals for the specification of the roof plate and dorsal interneuron populations. However, the signals that confer nonneurogenic character to the roof plate region are largely unknown. We report that the roof plate region shows elevated oxygen levels compared to neurogenic regions of the neural tube. These high oxygen levels are required for the expression of the antineuronal transcription factor Hes1 in the roof plate region. The transcriptional corepressor CtBP is a critical mediator of the oxygen-sensing response. High oxygen promotes a decrease in the CtBP occupancy of the promoter of Hes1. Furthermore, under conditions of high oxygen and BMP, CtBP associates with HES1 and represses neurogenesis. We propose that CtBP integrates signals originating from microenvironmental levels of oxygen and BMP to confer nonneurogenic character to the roof plate region.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.celrep.2014.06.057",
+"source": {
+"display_name": "Cell Reports"
+}
+}
+},
+{
+"id": "https://openalex.org/W2162428762",
+"title": "Spatially monitoring oxygen level in 3D microfabricated cell culture systems using optical oxygen sensing beads",
+"publication_year": 2013,
+"cited_by_count": 46,
+"doi": "https://doi.org/10.1039/c3lc41366g",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lin Wang"
+}
+},
+{
+"author": {
+"display_name": "Miguel A. Acosta"
+}
+},
+{
+"author": {
+"display_name": "Jennie Baier Leach"
+}
+},
+{
+"author": {
+"display_name": "Rebecca Lyn Carrier"
+}
+}
+],
+"abstract": "Capability of measuring and monitoring local oxygen concentration at the single cell level (tens of microns scale) is often desirable but difficult to achieve in cell culture. In this study, biocompatible oxygen sensing beads were prepared and tested for their potential for real-time monitoring and mapping of local oxygen concentration in 3D micro-patterned cell culture systems. Each oxygen sensing bead is composed of a silica core loaded with both an oxygen sensitive Ru(Ph2phen3)Cl2 dye and oxygen insensitive Nile blue reference dye, and a poly-dimethylsiloxane (PDMS) shell rendering biocompatibility. Human intestinal epithelial Caco-2 cells were cultivated on a series of PDMS and type I collagen based substrates patterned with micro-well arrays for 3 or 7 days, and then brought into contact with oxygen sensing beads. Using an image analysis algorithm to convert florescence intensity of beads to partial oxygen pressure in the culture system, tens of microns-size oxygen sensing beads enabled the spatial measurement of local oxygen concentration in the microfabricated system. Results generally indicated lower oxygen level inside wells than on top of wells, and local oxygen level dependence on structural features of cell culture surfaces. Interestingly, chemical composition of cell culture substrates also appeared to affect oxygen level, with type-I collagen based cell culture systems having lower oxygen concentration compared to PDMS based cell culture systems. In general, results suggest that oxygen sensing beads can be utilized to achieve real-time and local monitoring of micro-environment oxygen level in 3D microfabricated cell culture systems.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/c3lc41366g",
+"source": {
+"display_name": "Lab on a Chip"
+}
+}
+},
+{
+"id": "https://openalex.org/W2278059930",
+"title": "Nanoscale Metal–Organic Frameworks for Ratiometric Oxygen Sensing in Live Cells",
+"publication_year": 2016,
+"cited_by_count": 326,
+"doi": "https://doi.org/10.1021/jacs.5b13458",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ruoyu Xu"
+}
+},
+{
+"author": {
+"display_name": "Youfu Wang"
+}
+},
+{
+"author": {
+"display_name": "Xiaopin Duan"
+}
+},
+{
+"author": {
+"display_name": "Kuangda Lu"
+}
+},
+{
+"author": {
+"display_name": "Daniel Micheroni"
+}
+},
+{
+"author": {
+"display_name": "Aiguo Hu"
+}
+},
+{
+"author": {
+"display_name": "Wenbin Lin"
+}
+}
+],
+"abstract": "We report the design of a phosphorescence/fluorescence dual-emissive nanoscale metal-organic framework (NMOF), R-UiO, as an intracellular oxygen (O2) sensor. R-UiO contains a Pt(II)-porphyrin ligand as an O2-sensitive probe and a Rhodamine-B isothiocyanate ligand as an O2-insensitive reference probe. It exhibits good crystallinity, high stability, and excellent ratiometric luminescence response to O2 partial pressure. In vitro experiments confirmed the applicability of R-UiO as an intracellular O2 biosensor. This work is the first report of a NMOF-based intracellular oxygen sensor and should inspire the design of ratiometric NMOF sensors for other important analytes in biological systems.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jacs.5b13458",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2118758371",
+"title": "Association of reactive oxygen species levels and radioresistance in cancer stem cells",
+"publication_year": 2009,
+"cited_by_count": 2785,
+"doi": "https://doi.org/10.1038/nature07733",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maximilian Diehn"
+}
+},
+{
+"author": {
+"display_name": "Robert W. Cho"
+}
+},
+{
+"author": {
+"display_name": "Neethan A. Lobo"
+}
+},
+{
+"author": {
+"display_name": "Tomer Kalisky"
+}
+},
+{
+"author": {
+"display_name": "Mary Jo Dorie"
+}
+},
+{
+"author": {
+"display_name": "Angela N. Kulp"
+}
+},
+{
+"author": {
+"display_name": "Dalong Qian"
+}
+},
+{
+"author": {
+"display_name": "Jessica S. Lam"
+}
+},
+{
+"author": {
+"display_name": "Laurie Ailles"
+}
+},
+{
+"author": {
+"display_name": "Manzhi Wong"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nature07733",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2045914330",
+"title": "Mechanisms of Oxygen Sensing in Human Trophoblast Cells",
+"publication_year": 2002,
+"cited_by_count": 63,
+"doi": "https://doi.org/10.1053/plac.2002.0809",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "C.S. De Marco"
+}
+},
+{
+"author": {
+"display_name": "Isabella Caniggia"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1053/plac.2002.0809",
+"source": {
+"display_name": "Placenta"
+}
+}
+},
+{
+"id": "https://openalex.org/W2032833833",
+"title": "Acute Oxygen-Sensing Mechanisms",
+"publication_year": 2005,
+"cited_by_count": 543,
+"doi": "https://doi.org/10.1056/nejmra050002",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ε. Kenneth Weir"
+}
+},
+{
+"author": {
+"display_name": "José López‐Barneo"
+}
+},
+{
+"author": {
+"display_name": "Keith J. Buckler"
+}
+},
+{
+"author": {
+"display_name": "Stephen L. Archer"
+}
+}
+],
+"abstract": "This review discusses recent advances in the understanding of the ways in which different organs detect and respond to acute changes in oxygen tension. A group of specialized tissues constitutes an oxygen-sensing system that responds rapidly to even minor changes in oxygen tension.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1056/nejmra050002",
+"source": {
+"display_name": "New England Journal of Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W2120154519",
+"title": "Oxygen sensing by ion channels and chemotransduction in single glomus cells.",
+"publication_year": 1996,
+"cited_by_count": 156,
+"doi": "https://doi.org/10.1085/jgp.107.1.133",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rafael J. Montoro"
+}
+},
+{
+"author": {
+"display_name": "Juán Ureña"
+}
+},
+{
+"author": {
+"display_name": "Rafael Fernández‐Chacón"
+}
+},
+{
+"author": {
+"display_name": "Guillermo Álvarez de Toledo"
+}
+},
+{
+"author": {
+"display_name": "José López‐Barneo"
+}
+}
+],
+"abstract": "We have monitored cytosolic [Ca2+] and dopamine release in intact fura-2-loaded glomus cells with microfluoroimetry and a polarized carbon fiber electrode. Exposure to low PO2 produced a rise of cytosolic [Ca2+] with two distinguishable phases: an initial period (with PO2 values between 150 and approximately 70 mm Hg) during which the increase of [Ca2+] is very small and never exceeds 150-200 nM, and a second phase (with PO2 below approximately 70 mm Hg) characterized by a sharp rise of cytosolic [Ca2+]. Secretion occurs once cytosolic [Ca2+] reaches a threshold value of 180 +/- 43 nM. The results demonstrate a characteristic relationship between PO2 and transmitter secretion at the cellular level that is comparable with the relation described for the input (O2 tension)output (afferent neural discharges) variables in the carotid body. Thus, the properties of single glomus cells can explain the sensory functions of the entire organ. In whole-cell, patch-clamped cells, we have found that in addition to O2-sensitive K+ channels, there are Ca2+ channels whose activity is also regulated by PO2. Ca2+ channel activity is inhibited by hpoxia, although in a strongly voltage-dependent manner. The average hypoxic inhibition of the calcium current in 30% +/- 10% at -20 mV but only 2% +/- 2% at +30 mV. The differential inhibition of K+ and Ca2+ channels by hypoxia helps to explain why the secretory response of the cells is displaced toward PO2 values (below approximately 70 mm Hg) within the range of those normally existing in arterial blood. These data provide a conceptual framework for understanding the cellular mechanisms of O2 chemotransduction in the carotid body.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1085/jgp.107.1.133",
+"source": {
+"display_name": "The Journal of General Physiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2072526492",
+"title": "Increased Prolyl 4-Hydroxylase Domain Proteins Compensate for Decreased Oxygen Levels. Evidence for an autoregulatory oxygen-sensing system",
+"publication_year": 2006,
+"cited_by_count": 330,
+"doi": "https://doi.org/10.1074/jbc.m601719200",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel P. Stiehl"
+}
+},
+{
+"author": {
+"display_name": "Renato Wirthner"
+}
+},
+{
+"author": {
+"display_name": "Jens Köditz"
+}
+},
+{
+"author": {
+"display_name": "Patrick Spielmann"
+}
+},
+{
+"author": {
+"display_name": "Gieri Camenisch"
+}
+},
+{
+"author": {
+"display_name": "Roland H. Wenger"
+}
+}
+],
+"abstract": "Prolyl 4-hydroxylase domain (PHD) proteins are oxygen-dependent enzymes that hydroxylate hypoxia-inducible transcription factor (HIF) alpha-subunits, leading to their subsequent ubiquitination and degradation. Paradoxically, the expression of two family members (PHD2 and PHD3) is induced in hypoxic cell culture despite the reduced availability of the oxygen co-substrate, and it has been suggested that they become functionally relevant following re-oxygenation to rapidly terminate the HIF response. Here we show that PHDs are also induced in hypoxic mice in vivo, albeit in a tissue-specific manner. As demonstrated under chronically hypoxic conditions in vitro, PHD2 and PHD3 show a transient maximum but remain up-regulated over more than 10 days, suggesting a feedback down-regulation of HIF-1alpha which then levels off at a novel set point. Indeed, hypoxic induction of PHD2 and PHD3 is paralleled by the attenuation of endogenous HIF-1alpha. Using an engineered oxygen-sensitive reporter gene in a cellular background lacking endogenous HIF-1alpha and hence inducible PHD expression, we could show that increased exogenous PHD levels can compensate for a wide range of hypoxic conditions. Similar data were obtained in a reconstituted cell-free system in vitro. In summary, these results suggest that due to their high O2 Km values, PHDs have optimal oxygen-sensing properties under all physiologically relevant oxygen concentrations; increased PHDs play a functional role even under oxygen-deprived conditions, allowing the HIF system to adapt to a novel oxygen threshold and to respond to another hypoxic insult. Furthermore, such an autoregulatory oxygen-sensing system would explain how a single mechanism works in a wide variety of differently oxygenated tissues.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1074/jbc.m601719200",
+"source": {
+"display_name": "Journal of Biological Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2266068484",
+"title": "Oxygen Sensing and the Electrophysiology of Arterial Chemoreceptor Cells",
+"publication_year": 1993,
+"cited_by_count": 59,
+"doi": "https://doi.org/10.1152/physiologyonline.1993.8.5.191",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "José López‐Barneo"
+}
+},
+{
+"author": {
+"display_name": "AR Benot"
+}
+},
+{
+"author": {
+"display_name": "Juán Ureña"
+}
+}
+],
+"abstract": "The carotid bodies sense reductions in arterial oxygen tension (PO2) and stimulate the respiratory center to induce hyperventilation. Lowering PO2, detected by O2-sensitive K+ channels, evokes a selective inhibition of the K+ current of glomus cells, with an increase of cellular excitability and cytosolic Ca2+.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1152/physiologyonline.1993.8.5.191",
+"source": {
+"display_name": "Physiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2130933110",
+"title": "Oxygen sensing and molecular adaptation to hypoxia",
+"publication_year": 1996,
+"cited_by_count": 1279,
+"doi": "https://doi.org/10.1152/physrev.1996.76.3.839",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "H. Franklin Bunn"
+}
+},
+{
+"author": {
+"display_name": "Robert Ο. Poyton"
+}
+}
+],
+"abstract": "This review focuses on the molecular stratagems utilized by bacteria, yeast, and mammals in their adaptation to hypoxia. Among this broad range of organisms, changes in oxygen tension appear to be sensed by heme proteins, with subsequent transfer of electrons along a signal transduction pathway which may depend on reactive oxygen species. These heme-based sensors are generally two-domain proteins. Some are hemokinases, while others are flavohemoproteins [flavohemoglobins and NAD(P)H oxidases]. Hypoxia-dependent kinase activation of transcription factors in nitrogen-fixing bacteria bears a striking analogy to the phosphorylation of hypoxia inducible factor-1 (HIF-1) in mammalian cells. Moreover, redox chemistry appears to play a critical role both in the trans-activation of oxygen-responsive genes in unicellular organisms as well as in the activation of HIF-1. In yeast and bacteria, regulatory operons coordinate expression of genes responsible for adaptive responses to hypoxia and hyperoxia. Similarly, in mammals, combinatorial interactions of HIF-1 with other identified transcription factors are required for the hypoxic induction of physiologically important genes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1152/physrev.1996.76.3.839",
+"source": {
+"display_name": "Physiological Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2171317809",
+"title": "Sensing soil oxygen",
+"publication_year": 1990,
+"cited_by_count": 179,
+"doi": "https://doi.org/10.1111/j.1365-3040.1990.tb01083.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Malcolm C. Drew"
+}
+}
+],
+"abstract": "Under natural conditions where gaseous exchange between soil and atmosphere is restricted by excess water, the concentration of O2 in the rooting zone can become very low while reduced ions and organic compounds that are potentially phytoxic may accumulate. Mechanisms by which shoots and roots detect, and adjust to, this O2‐deficient environment are reviewed. Injury to roots and their inability to function because of insufficient O2 is communicated to the shoot in a variety of ways, so that it adjusts physiologically. Roots may acclimate metabolically to a gradual fall in O2 supply, so that they either improve their tolerance of anoxia, or partially avoid O2‐deficiency by structural changes that aid internal transfer of O2 to the roots from the shoot. Molecular mechanisms regulating such metabolic changes, including environmental cues, are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1365-3040.1990.tb01083.x",
+"source": {
+"display_name": "Plant Cell & Environment"
+}
+}
+},
+{
+"id": "https://openalex.org/W2510836433",
+"title": "Oxygen Sensing by T Cells Establishes an Immunologically Tolerant Metastatic Niche",
+"publication_year": 2016,
+"cited_by_count": 266,
+"doi": "https://doi.org/10.1016/j.cell.2016.07.032",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David C. Clever"
+}
+},
+{
+"author": {
+"display_name": "Rahul Roychoudhuri"
+}
+},
+{
+"author": {
+"display_name": "Michael G. Constantinides"
+}
+},
+{
+"author": {
+"display_name": "Michael H. Askenase"
+}
+},
+{
+"author": {
+"display_name": "Madhusudhanan Sukumar"
+}
+},
+{
+"author": {
+"display_name": "Christopher Austin Klebanoff"
+}
+},
+{
+"author": {
+"display_name": "Robert L Eil"
+}
+},
+{
+"author": {
+"display_name": "Heather D. Hickman"
+}
+},
+{
+"author": {
+"display_name": "Zhiya Yu"
+}
+},
+{
+"author": {
+"display_name": "Jenny H. Pan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cell.2016.07.032",
+"source": {
+"display_name": "Cell"
+}
+}
+},
+{
+"id": "https://openalex.org/W2054147234",
+"title": "Oxygen Sensing and Osteogenesis",
+"publication_year": 2007,
+"cited_by_count": 102,
+"doi": "https://doi.org/10.1196/annals.1402.049",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ying Wang"
+}
+},
+{
+"author": {
+"display_name": "Chao Wan"
+}
+},
+{
+"author": {
+"display_name": "Shawn R. Gilbert"
+}
+},
+{
+"author": {
+"display_name": "Thomas L. Clemens"
+}
+}
+],
+"abstract": "Osteogenesis and angiogenesis are tightly coupled during bone formation and repair. Blood vessels not only carry oxygen and nutrients to the developing bone, but also play an active role in bone formation and remodeling by mediating the interaction between osteoblasts, osteocytes, osteoclasts, and vascular cells at a variety of levels. Tissue hypoxia is believed to be a major stimulus for angiogenesis by activating hypoxia-inducible factor alpha (HIFalpha) pathway, which is a central regulator of hypoxia adaptation in vertebrates. HIFalpha remains inactive under normoxic conditions through pVHL-mediated polyubiquitination and proteasomal degradation. Activation of the HIFalpha pathway by hypoxia triggers hypoxia-responsive gene expression, such as vascular endothelial growth factor (Vegf), which plays a critical role in angiogenesis, endochondral bone formation, and bone repair following fracture. Recent work from our laboratory has shown that osteoblasts use the HIFalpha pathway to sense reduced oxygen tension and transmit signals that impinge on angiogenic and osteogenic gene programs during bone formation. Using a genetic approach, we have demonstrated that overexpression of HIFalpha in mouse osteoblasts through disruption of Vhl results in profound increases in angiogenesis and osteogenesis, which appear to be mediated by cell nonautonomous mechanisms involving VEGF. These studies suggest that VEGF exerts many of its actions on bone indirectly by stimulation of angiogenesis. Whether or to what extent this angiogenic factor functions independent of endothelial cells remains to be determined.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1196/annals.1402.049",
+"source": {
+"display_name": "Annals of the New York Academy of Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2042628846",
+"title": "Low levels of reactive oxygen species as modulators of cell function",
+"publication_year": 1995,
+"cited_by_count": 281,
+"doi": "https://doi.org/10.1016/0921-8734(95)90004-7",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "José Remacle"
+}
+},
+{
+"author": {
+"display_name": "Martine J. Raes"
+}
+},
+{
+"author": {
+"display_name": "Olivier Toussaint"
+}
+},
+{
+"author": {
+"display_name": "Patricia Renard"
+}
+},
+{
+"author": {
+"display_name": "Govind Rao"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0921-8734(95)90004-7",
+"source": {
+"display_name": "Mutation Research/DNAging"
+}
+}
+},
+{
+"id": "https://openalex.org/W2161039998",
+"title": "Biological detection by optical oxygen sensing",
+"publication_year": 2013,
+"cited_by_count": 480,
+"doi": "https://doi.org/10.1039/c3cs60131e",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dmitri B. Papkovsky"
+}
+},
+{
+"author": {
+"display_name": "Ruslan I. Dmitriev"
+}
+}
+],
+"abstract": "Recent developments in the area of biological detection by optical sensing of molecular oxygen (O2) are reviewed, with particular emphasis on the quenched-phosphorescence O2 sensing technique. Following a brief introduction to the main principles, materials and formats of sensor technology, the main groups of applications targeted to biological detection using an O2 transducer are described. These groups include: enzymatic assays; analysis of respiration of mammalian and microbial cells, small organisms and plants; food and microbial safety; monitoring of oxygenation in cell cultures, 3D models of live tissue, bioreactors and fluidic chips; ex vivo and in vivo O2 measurements; trace O2 analysis. For these systems, which enable a range of new bioanalytical tasks with different samples and models in a minimally invasive, contact-less manner, with high sensitivity, flexibility and imaging capabilities in 2D and 3D, relevant practical examples are presented and their merits and limitations discussed. An outlook of future scientific and technological developments in the field is also provided.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/c3cs60131e",
+"source": {
+"display_name": "Chemical Society Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W3022059932",
+"title": "Mitochondrial regulation of oxygen sensing",
+"publication_year": 2005,
+"cited_by_count": 157,
+"doi": "https://doi.org/10.1016/j.mito.2005.06.005",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eric L. Bell"
+}
+},
+{
+"author": {
+"display_name": "Brooke M. Emerling"
+}
+},
+{
+"author": {
+"display_name": "Navdeep S. Chandel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.mito.2005.06.005",
+"source": {
+"display_name": "Mitochondrion"
+}
+}
+},
+{
+"id": "https://openalex.org/W2129070049",
+"title": "Ratiometric Molecular Sensor for Monitoring Oxygen Levels in Living Cells",
+"publication_year": 2012,
+"cited_by_count": 238,
+"doi": "https://doi.org/10.1002/anie.201107557",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Toshitada Yoshihara"
+}
+},
+{
+"author": {
+"display_name": "Yuji Yamaguchi"
+}
+},
+{
+"author": {
+"display_name": "Masahiro Hosaka"
+}
+},
+{
+"author": {
+"display_name": "Toshiyuki Takeuchi"
+}
+},
+{
+"author": {
+"display_name": "Seiji Tobita"
+}
+}
+],
+"abstract": "A ratiometric oxygen sensor (C343-Pro4-BTP) that uses coumarin 343 (blue in picture) as an oxygen-insensitive fluorophore and an iridium complex (BTP, red in picture) as an oxygen-sensitive phosphor can be used to determine the oxygen concentration in solution and in living cells, which was demonstrated by ratiometric measurements of the blue coumarin 343 fluorescence and the red BTP phosphorescence in C343-Pro4-BTP (see picture).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/anie.201107557",
+"source": {
+"display_name": "Angewandte Chemie International Edition"
+}
+}
+},
+{
+"id": "https://openalex.org/W2162539322",
+"title": "Carotid body oxygen sensing",
+"publication_year": 2008,
+"cited_by_count": 166,
+"doi": "https://doi.org/10.1183/09031936.00056408",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "José López‐Barneo"
+}
+},
+{
+"author": {
+"display_name": "Patricia Ortega‐Sáenz"
+}
+},
+{
+"author": {
+"display_name": "Ricardo Pardal"
+}
+},
+{
+"author": {
+"display_name": "Alberto Pascual"
+}
+},
+{
+"author": {
+"display_name": "Jose Ignacio Piruat"
+}
+}
+],
+"abstract": "The carotid body (CB) is a neural crest-derived organ whose major function is to sense changes in arterial oxygen tension to elicit hyperventilation in hypoxia. The CB is composed of clusters of neuron-like glomus, or type-I, cells enveloped by glia-like sustentacular, or type-II, cells. Responsiveness of CB to acute hypoxia relies on the inhibition of O(2)-sensitive K(+) channels in glomus cells, which leads to cell depolarisation, Ca(2+) entry and release of transmitters that activate afferent nerve fibres. Although this model of O(2) sensing is generally accepted, the molecular mechanisms underlying K(+) channel modulation by O(2) tension are unknown. Among the putative hypoxia-sensing mechanisms there are: the production of oxygen radicals, either in mitochondria or reduced nicotinamide adenine dinucleotide phosphate oxidases; metabolic mitochondrial inhibition and decrease of intracellular ATP; disruption of the prolylhydroxylase/hypoxia inducible factor pathway; or decrease of carbon monoxide production by haemoxygenase-2. In chronic hypoxia, the CB grows with increasing glomus cell number. The current authors have identified, in the CB, neural stem cells, which can differentiate into glomus cells. Cell fate experiments suggest that the CB progenitors are the glia-like sustentacular cells. The CB appears to be involved in the pathophysiology of several prevalent human diseases.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1183/09031936.00056408",
+"source": {
+"display_name": "European Respiratory Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2469474026",
+"title": "Oxygen sensing and response to hypoxia by mammalian cells",
+"publication_year": 1996,
+"cited_by_count": 36,
+"doi": "https://doi.org/10.1080/13510002.1996.11747034",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "G.-L. Wang"
+}
+},
+{
+"author": {
+"display_name": "Gregg L. Semenza"
+}
+}
+],
+"abstract": "Cells are able to sense reduced oxygen tension and modulate the expression of specific genes in order to adapt to hypoxic conditions. In the carotid body and pulmonary neuroepithelial bodies a heme-containing nicotinamide-adenine dinucleotide phosphate oxidase-coupled potassium channel serves as an oxygen sensor. Membrane depolarization triggers an increase in intracellular calcium levels and cellular responses. Hemoproteins may also sense oxygen In non-depolarizable cells. Hypoxia signal transduction involves protein phosphorylation and is affected by cellular redox state. Src, Ras, Raf and MAP kinases have been implicated in some systems involving hypoxia signal transduction. Gene products that are induced by hypoxia include cytokines, metabolic enzymes, transcription factors, cellular redox regulators and protective proteins. Study of hypoxic activation of erythropoietin gene transcription identified a hypoxia-inducible enhancer and transcription factor HIF-1 (hypoxia-inducible factor 1). Recent evidence suggests that HIF-1 may regulate transcription of hypoxia-inducible genes in a variety of cell types in cooperation with other transcription factors and may play an important role in coupling signal transduction pathways to the transcriptional activation of hypoxia inducible genes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/13510002.1996.11747034",
+"source": {
+"display_name": "Redox Report"
+}
+}
+},
+{
+"id": "https://openalex.org/W2604435526",
+"title": "Künstliche Sauerstoffträger als Alternative zur Bluttransfusion",
+"publication_year": 2005,
+"cited_by_count": 37,
+"doi": "https://doi.org/10.1007/s00101-005-0893-3",
+"type": "review",
+"language": "de",
+"authorships": [
+{
+"author": {
+"display_name": "Oliver P Habler"
+}
+},
+{
+"author": {
+"display_name": "Andreas Pape"
+}
+},
+{
+"author": {
+"display_name": "Jens M. Meier"
+}
+},
+{
+"author": {
+"display_name": "Bernhard Zwißler"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00101-005-0893-3",
+"source": {
+"display_name": "Der Anaesthesist"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2139328007",
+"title": "REACTIVE OXYGEN SPECIES: Metabolism, Oxidative Stress, and Signal Transduction",
+"publication_year": 2004,
+"cited_by_count": 13613,
+"doi": "https://doi.org/10.1146/annurev.arplant.55.031903.141701",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Klaus Apel"
+}
+},
+{
+"author": {
+"display_name": "Heribert Hirt"
+}
+}
+],
+"abstract": "Several reactive oxygen species (ROS) are continuously produced in plants as byproducts of aerobic metabolism. Depending on the nature of the ROS species, some are highly toxic and rapidly detoxified by various cellular enzymatic and nonenzymatic mechanisms. Whereas plants are surfeited with mechanisms to combat increased ROS levels during abiotic stress conditions, in other circumstances plants appear to purposefully generate ROS as signaling molecules to control various processes including pathogen defense, programmed cell death, and stomatal behavior. This review describes the mechanisms of ROS generation and removal in plants during development and under biotic and abiotic stress conditions. New insights into the complexity and roles that ROS play in plants have come from genetic analyses of ROS detoxifying and signaling mutants. Considering recent ROS-induced genome-wide expression analyses, the possible functions and mechanisms for ROS sensing and signaling in plants are compared with those in animals and yeast.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1146/annurev.arplant.55.031903.141701",
+"source": {
+"display_name": "Annual Review of Plant Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2127535305",
+"title": "Antibiotic resistance of bacterial biofilms",
+"publication_year": 2010,
+"cited_by_count": 3904,
+"doi": "https://doi.org/10.1016/j.ijantimicag.2009.12.011",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Niels Høiby"
+}
+},
+{
+"author": {
+"display_name": "Thomas Bjarnsholt"
+}
+},
+{
+"author": {
+"display_name": "Michael Givskov"
+}
+},
+{
+"author": {
+"display_name": "Søren Molin"
+}
+},
+{
+"author": {
+"display_name": "Oana Ciofu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ijantimicag.2009.12.011",
+"source": {
+"display_name": "International Journal of Antimicrobial Agents"
+}
+}
+},
+{
+"id": "https://openalex.org/W2335012284",
+"title": "Comprehensive molecular characterization of clear cell renal cell carcinoma",
+"publication_year": 2013,
+"cited_by_count": 3839,
+"doi": "https://doi.org/10.1038/nature12222",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chad J. Creighton"
+}
+},
+{
+"author": {
+"display_name": "Margaret Morgan"
+}
+},
+{
+"author": {
+"display_name": "Preethi H. Gunaratne"
+}
+},
+{
+"author": {
+"display_name": "David A. Wheeler"
+}
+},
+{
+"author": {
+"display_name": "Richard A. Gibbs"
+}
+},
+{
+"author": {
+"display_name": "Donna Marie Muzny"
+}
+},
+{
+"author": {
+"display_name": "Caleb Davis"
+}
+},
+{
+"author": {
+"display_name": "X Liu"
+}
+},
+{
+"author": {
+"display_name": "Kyle Chang"
+}
+},
+{
+"author": {
+"display_name": "Nipun Kakkar"
+}
+}
+],
+"abstract": "Genetic changes underlying clear cell renal cell carcinoma (ccRCC) include alterations in genes controlling cellular oxygen sensing (for example, VHL) and the maintenance of chromatin states (for example, PBRM1). We surveyed more than 400 tumours using different genomic platforms and identified 19 significantly mutated genes. The PI(3)K/AKT pathway was recurrently mutated, suggesting this pathway as a potential therapeutic target. Widespread DNA hypomethylation was associated with mutation of the H3K36 methyltransferase SETD2, and integrative analysis suggested that mutations involving the SWI/SNF chromatin remodelling complex (PBRM1, ARID1A, SMARCA4) could have far-reaching effects on other pathways. Aggressive cancers demonstrated evidence of a metabolic shift, involving downregulation of genes involved in the TCA cycle, decreased AMPK and PTEN protein levels, upregulation of the pentose phosphate pathway and the glutamine transporter genes, increased acetyl-CoA carboxylase protein, and altered promoter methylation of miR-21 (also known as MIR21) and GRB10. Remodelling cellular metabolism thus constitutes a recurrent pattern in ccRCC that correlates with tumour stage and severity and offers new views on the opportunities for disease treatment.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nature12222",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2066411725",
+"title": "Reactive oxygen species in cancer",
+"publication_year": 2010,
+"cited_by_count": 3772,
+"doi": "https://doi.org/10.3109/10715761003667554",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Geou‐Yarh Liou"
+}
+},
+{
+"author": {
+"display_name": "Peter Störz"
+}
+}
+],
+"abstract": "Elevated rates of reactive oxygen species (ROS) have been detected in almost all cancers, where they promote many aspects of tumour development and progression. However, tumour cells also express increased levels of antioxidant proteins to detoxify from ROS, suggesting that a delicate balance of intracellular ROS levels is required for cancer cell function. Further, the radical generated, the location of its generation, as well as the local concentration is important for the cellular functions of ROS in cancer. A challenge for novel therapeutic strategies will be the fine tuning of intracellular ROS signalling to effectively deprive cells from ROS-induced tumour promoting events, towards tipping the balance to ROS-induced apoptotic signalling. Alternatively, therapeutic antioxidants may prevent early events in tumour development, where ROS are important. However, to effectively target cancer cells specific ROS-sensing signalling pathways that mediate the diverse stress-regulated cellular functions need to be identified. This review discusses the generation of ROS within tumour cells, their detoxification, their cellular effects, as well as the major signalling cascades they utilize, but also provides an outlook on their modulation in therapeutics.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3109/10715761003667554",
+"source": {
+"display_name": "Free Radical Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2151831386",
+"title": "Ascorbate and Glutathione: The Heart of the Redox Hub",
+"publication_year": 2011,
+"cited_by_count": 2834,
+"doi": "https://doi.org/10.1104/pp.110.167569",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christine Helen Foyer"
+}
+},
+{
+"author": {
+"display_name": "Graham Noctor"
+}
+}
+],
+"abstract": "The discovery that there is a close relationship between ascorbate and glutathione dates from soon after the characterization of the chemical formulae of the two molecules (Szent-Györgyi, 1931; Hopkins and Morgan, 1936). Similarly, it has long been known that thylakoids can generate hydrogen peroxide (H2O2; Mehler, 1951). Following the discovery of superoxide and superoxide dismutase in mammalian cells (McCord and Fridovich, 1969) and their subsequent discovery and study in chloroplasts (Allen and Hall, 1973; Asada et al., 1974), it became obvious that systems must exist to metabolize H2O2 produced in this organelle. Once it was accepted that the peroxisomal enzyme, catalase, was not found in the chloroplast, a predominant idea was that chloroplast H2O2 must escape to be metabolized by this enzyme or by “guaiacol-type” peroxidases for which no specific substrate had been identified. However, the discovery of thiol-disulfide exchange as a significant mechanism of enzyme regulation led to the finding that H2O2 could inactivate photosynthetic metabolism and activate respiratory pathways (Kaiser, 1979; Charles and Halliwell, 1980). Within the context of these exciting developments in oxygen biochemistry, Barry Halliwell, a newly appointed young lecturer at Kings College, London, sought to resolve the issue of how H2O2 was metabolized in chloroplasts by assigning his first Ph.D. student, Christine Foyer, to this task. Based on an initial hypothesis that ascorbate and glutathione had the potential to act in detoxification, it was shown that both metabolites and enzymes linking NADPH, glutathione, and ascorbate were found in isolated chloroplast preparations (Foyer and Halliwell, 1976, 1977), and a simple metabolic scheme was proposed (Fig. 1). Even at that time, it was considered that ascorbate oxidase could act as a terminal oxidase and, thus, as a sink for reducing power. However, no specific ascorbate- or glutathione-dependent peroxidase had been identified in plants. The proposed role of ascorbate and glutathione in H2O2 metabolism in chloroplasts led to the successful identification of thylakoid-bound and soluble stromal ascorbate peroxidase (APX; Groden and Beck, 1979; Kelly and Latzko, 1979). It was subsequently shown that ascorbate could also be regenerated in the chloroplast by other mechanisms depending on ferredoxin or NADPH (Asada, 1999). Now known as the ascorbate-glutathione or “Foyer-Halliwell-Asada” pathway, the resulting scheme is recognized to be a key player in H2O2 metabolism in both animals and plants. Components of this pathway have been shown to be present in animals and in the plant cell, cytosol, mitochondria, and peroxisomes as well as the chloroplast (Edwards et al., 1991; Mittler and Zilinskas, 1991; Jiménez et al., 1997). Here, we explore current concepts on the functions of ascorbate and glutathione in H2O2 metabolism and signaling, but also in the wider contexts of plant development and environmental responses. We pay particular attention to studies in which the status of ascorbate and glutathione themselves has been manipulated. Such changes may be linked to or independent of modified activity of dependent enzymes, just as the activity of ascorbate- or glutathione-dependent components may be modified without sustained, marked changes in ascorbate or glutathione status. Among key current questions is the nature of the mechanisms that link changes in ascorbate and glutathione status to downstream signaling, and we discuss these in the light of recent advances, notably information generated from genetically based studies of Arabidopsis (Arabidopsis thaliana). The chloroplast ascorbate-glutathione cycle as proposed in 1976. Scheme adapted from Foyer and Halliwell (1976). The discovery of superoxide took place within a widespread appreciation of oxygen toxicity. Thus, initial concepts regarding reactive oxygen species (ROS) simply extended this idea to one of heightened reactivity. According to this concept, the formation of ROS merely increased the capacity of oxygen to cause damage to cells. However, the term “oxidative stress” did not become widely used until the 1980s, and the major focus on ROS and photosynthesis during the 1970s was as inevitable, indeed necessary, by-products of the photosynthetic electron transport chain that played an important role in regulation (Foyer et al., 1990). The term oxidative stress still lacks a precise definition, but the key hallmarks increased oxidative ROS the potential for to of of oxidative damage to which that the of or the of components that to of and the nature of of these have become in the of in this and have been important both in and and in It was within this that a we the of ascorbate and glutathione and considered that their functions oxygen and Foyer, the an of on the functions of ROS in ascorbate and glutathione (Fig. has this at the it to one of (Foyer and this we the of ascorbate and glutathione as key in a that metabolic information and environmental to within the We discuss recent and concepts on the of ascorbate and glutathione in important as light signaling, and a focus on the is a Within a how or independent ascorbate and important in their status in ROS and how the resulting changes in as is their as in the of changes in could of this from a of scheme the of important ascorbate and glutathione during the development of concepts on the of ROS in of the in ROS metabolism that may not ascorbate or glutathione not in the et al., et al., et al., et al., et al., et al., et al., et al., et al., et al., et al., The the as the of a or a Within this concept, a can be as an of and components to between and a on is by in which is from electron between of for cells to have had to mechanisms to potential in the soluble of the cell, in which and (Foyer and plant within a context of environmental that can cause in is an mechanism that or by in this can information on the between and ascorbate and glutathione be of to ascorbate and glutathione at ROS as superoxide or of is by the to their ascorbate and act as or and metabolites can and glutathione from of these by specific enzymes that to peroxide the of and of these to the by systems that on the key electron of Arabidopsis has that ascorbate and glutathione for plant development et al., et al., et al., glutathione also systems et al., et al., studies of Arabidopsis have that both ascorbate and glutathione metabolites that important in and as well as in development and as that during plant to et al., et al., and et al., et al., et al., ascorbate and glutathione and that components and pathways and that in a the at or close to and an potential of or glutathione is to be in the (Fig. present the enzymes and the reducing of both and that ascorbate is present at (Fig. Within this reducing the has a ROS by the can cause or in or of the components of this key of this is that have as can be and to notably without changes in the components as glutathione and ascorbate can current status information as and enzymes of is an in glutathione as a or in metabolism and is also for the formation of in and of glutathione, and ascorbate from The in the of glutathione, the two the relationship between and potential at glutathione of and and glutathione of a and plant et al., in the ascorbate-glutathione pathway has long been considered to in an a key the to which the functions and status of the two et al., et al., ascorbate and glutathione may be to to in a it is from studies of Arabidopsis that the two have specific functions and not merely be considered as on Arabidopsis has shown that glutathione has functions in and development et al., et al., et al., et al., et al., in ascorbate at the et al., specific or specific the two to in other in which ROS and glutathione by environmental is which glutathione glutathione can be increased by not as as ascorbate and et al., 1997). in the ascorbate have been of ascorbate in et al., et al., that has been linked to of the enzymes and in the et al., the of ascorbate to photosynthetic electron transport activity et al., ascorbate and ascorbate by light as well as et al., and to the light that in the between the ascorbate and the photosynthetic and respiratory electron transport et al., the ascorbate-glutathione pathway, ascorbate by reducing or enzymes that a of glutathione et al., of has the of ascorbate in as regulation et al., However, ascorbate may be independent of is one of for (Fig. plant et al., but glutathione peroxidase activity H2O2 and et al., and by oxidative stress et al., et al., that is independent of or of chemical ROS could also or et al., et al., the of these peroxidases to be identified. and ascorbate can as an electron in the of the of peroxidases as ascorbate has been shown to the of et al., enzyme is in the and of and is by a in Arabidopsis recent study in has shown that the of the enzyme can be regenerated by ascorbate or by et al., and of glutathione and ascorbate in peroxide The scheme is not to an of glutathione and and peroxide the idea that ascorbate there significant of other in Arabidopsis glutathione ascorbate et al., could of the in potential (Fig. or of is one of for (Fig. Arabidopsis specific and in that the ascorbate-glutathione pathway is in the to increased H2O2 et al., However, other potential peroxidases also Thus, glutathione could be linked to ascorbate as well as a mechanism by which in glutathione could act to peroxide key issue could be changes in status and the capacity of glutathione systems as glutathione mechanisms in et al., glutathione as a of ROS glutathione is a glutathione status well in to increased ROS and mechanisms exist that to link to and of is a between the H2O2 and the status of the glutathione of glutathione has been well in or genetically et al., and et al., et al., et al., that ROS has on the on the status of the glutathione of the in is in the the cytosol, we can that plant cells to of pathways of ascorbate the in potential between the and (Fig. for a role for glutathione in H2O2 is recent study in in which were by increased H2O2 or by glutathione in which one of the two Arabidopsis a is and no of oxidative an in et al., et al., this that can of the glutathione without on and However, in that by H2O2 in et al., of the the marked of to a significant role for glutathione status in a of the from However, of changes in glutathione status themselves or on ROS is to resolve this issue et al., studies in Arabidopsis have glutathione potential in the et al., et al., may be considered that in the the other that the glutathione and close to and it is not this not be the in in which mechanisms in is However, the of between glutathione and systems et al., et al., et al., and the potential of the mechanisms of the of et al., that it to be the in is on the glutathione in the of to to which that glutathione and from (Fig. between of which to in the and of which in as the cytosol, could be a significant of is present in as the or glutathione capacity is can be by of the et al., et al., of in is by at the of of these of et al., and has been that a significant of the is indeed found in the et al., of could in It from this to be as significant changes in potential by important is glutathione which in glutathione Even the not the potential to become the potential by was in both and in in which the but not the glutathione is et al., et al., The of by a glutathione potential could in that both and in glutathione et al., et al., of changes in glutathione potential by stress or has produced and it is still a major of the mechanism of the glutathione to glutathione, there is no that the of ascorbate to is in the of ROS glutathione, ascorbate ROS both and and the of the ROS the discovery and characterization of of peroxidases et al., et al., et al., current information that is the major peroxidase in and glutathione, the ascorbate is and it can a as the oxidative on the marked for changes in the considered to be a status there no mechanisms at present that link in the to and the activity of in changes in the in of on is the that of the is from the ascorbate It is widely accepted that in the which is considered to be the of ascorbate and It is that the ascorbate is in a of oxidative the of the is these of increased ascorbate from the to increased in the ascorbate in the as by the is important in a of stress as the of and et al., ascorbate is a of that the for and the of a ascorbate and the the of ascorbate may be important in of regulation the is ascorbate is a for enzymes as which is in and for enzymes in the of plant as and and and is also for the pathway as well as a of enzymes in and et al., It is not that ascorbate in the Arabidopsis increased to stress linked to an to or et al., et al., to the of ascorbate on metabolic the of ascorbate a on et al., et al., The mechanisms by which ascorbate to be but mechanisms as the of ascorbate may the and of and there is a for a in ascorbate by an in the of glutathione, glutathione-dependent pathways in cells. of and have been in the Arabidopsis and Foyer, the of the on ROS in has to been between two The first has been photosynthesis and, be The has on linked to in which ROS considered to be produced at the two their and the of ROS has been accepted within the on metabolic ROS to of as the which these their et al., The of ROS produced and may well be However, the that the formation of by oxygen produced in the chloroplast et al., key that the of a the of by by metabolic H2O2 produced in the peroxisomes during (Foyer et al., can also be genetically et al., plant may be as the of the the pathways that to and in to studies have shown the of in et al., et al., by ROS et al., However, studies on and have the of the capacity of to generate ROS in (Foyer and Mittler et al., the of the initial is a key Similarly, the of ROS it has been shown that ROS can activate pathways et al., Thus, it is that by can be genetically and that this is the the initial ROS is oxygen generated in the chloroplast or H2O2 in the peroxisomes et al., et al., that in glutathione ascorbate status the that genetically within the has been as a key of et al., The glutathione potential has been to act as a key of and et al., Thus, an in glutathione potential a cause glutathione resulting from of glutathione enzymes in the chloroplast formation and et al., 1999). were in in glutathione and Foyer, and it has been shown that glutathione can be in without major on plant development et al., Thus, the that of glutathione can be by and not in themselves to and oxidative of glutathione of to or the of et al., et al., 1997). in Arabidopsis et al., However, in and on the of the pathway et al., can also be by and of in this is by by or by is not of glutathione to be in which is that is not merely by of the glutathione finding is that in which can to not the pathways in in et al., The also and in the it is to the potential of or in these that glutathione is not to in cells. the that at pathways may as well as oxidative The relationship between ROS at the and that the during of downstream of et al., in the that ROS the (Foyer and but plant metabolism can ROS at (Foyer and The capacity of ROS in the chloroplasts and may these to important in et al., et al., and this could changes in of in in which is a of et al., the important role of the peroxisomes in et al., in of a role for in formation has been by et the the role of as a and for genetically recent has that metabolic is a of the cycle and in animals et al., et al., mechanisms in of of the have been in plant and cells et al., et al., both is the at the of the cycle and the of the to a of metabolism and oxidative et al., the is by a significant of the et al., that to stromal the of glutathione We that of the first enzyme of the of glutathione the glutathione et al., to the and the that is for between the cells et al., It be that oxidative to a as in that in in but not in a to H2O2 The that is in these is linked to a of H2O2 et al., the development of the or et al., et al., the of to at in may be by an to glutathione status at to the cells to of However, is not to as is from the nature of et al., et al., The of in cells a role in and by mechanisms as the regulation of transport and et al., of the is by changes in the of that in oxidative et al., the is not in the of et al., However, it is that plant pathways in these of the to a to activate et al., between glutathione status and or et al., et al., et al., et al., as well as the of in glutathione or et al., et al., et al., The oxidative regulation of cells is considered to be important in to in to in oxidative that for in as et al., the and ascorbate during the that the cells to et al., information is on in it has been shown that a which the of a of the ROS between the and the from to within the et al., It is also that has a major on the of ROS pathways and to stress et al., et al., et al., in to the of as which ROS as ROS is for et al., It has long been recognized that the cells of the in a as a of the of and et al., the the cells the oxidative of genetically the studies that of the of glutathione, can act as a in the regulation of the cycle et al., of could be by the regulation of capacity or of ROS the is the of in the is to and Similarly, of the ascorbate as in the Arabidopsis and to the glutathione glutathione-dependent and the of the cells to is dependent on Thus, ROS that cause in cells that from to in the and the development of the ROS could act as for as in cells. studies have identified glutathione as in and also to functions in light The Arabidopsis was identified of the and shown to of glutathione by a in the et al., has also been in pathways to to light et al., on the and have also between glutathione and et al., The is in a of the is a et al., for increased to as well as to et al., and had increased and and of glutathione to et al., important in the of photosynthesis from the of the has to be a in the of et al., et al., et al., The of ascorbate in is both in to the of light during the and the of the light et al., the ascorbate is during the it to of light and within a et al., ascorbate in the and the of a of chloroplast that the of ascorbate et al., The that ascorbate also in the of that from the chloroplasts to the in to and chloroplast signaling, which is considered to be important for the of is considered to and pathways et al., the has been shown to have functions in and and it has been that is a for the regulation of in to environmental and et al., et al., the of and of Foyer, that ascorbate or to of well as potential in the regulation of the and light signaling, glutathione status has been in both and it these changes in glutathione, changes have been in to stress or in and Arabidopsis et al., et al., et al., et al., of but not is to in et al., an and to the et al., the of the which the in the of The and as of the regulation of in which as the et al., between and glutathione status have also been et al., glutathione has been in of an mechanism in the et al., et al., However, a glutathione status to be for both and et al., have to both and et al., et al., et al., It is that the of glutathione status in stress that It may also et al., and on by et al., on the which functions in may also discovery and is not one as glutathione enzymes as well as and functions linked to or of the resulting in or notably and (Fig. Foyer and et al., and potential of of regulation is by between glutathione and systems of or enzymes et al., et al., studies and have identified potential of modified glutathione status on photosynthetic and respiratory enzymes et al., et al., et al., et al., et al., et al., the in mechanisms to be may thiol-disulfide exchange between and the of to or or be by et al., et al., et al., et al., as for the for changes in glutathione of to their The of the in to be but of and of et al., et al., et al., et al., a their to the status of to or may be key (Fig. may also and and in or mechanisms et al., et al., et al., of glutathione a mechanism is also in the cycle of Arabidopsis is regenerated a mechanism et al., and of may be by et al., et al., of a by has been proposed to be an important mechanism in et al., of by has been in the regulation of ROS et al., may be an important in the regulation of activity et al., It is not changes in glutathione status can or the of and key enzyme to be which is in stress et al., et al., issue in glutathione-dependent the of the which to be specific to plants. functions for two of these have been identified and in and development et al., studies have also a in et al., is known their biochemistry, and that their functions may be by et al., et al., et al., this and the potential of this of in the of genetically in of glutathione status in and the of but not other The as of a on but not or et al., ascorbate and glutathione may in regulation during and it is how their functions in the of the during the cycle has on and to a of the oxidative during et al., the key that and ascorbate functions in the of and is also in the produced in that in ascorbate or ascorbate and glutathione in Arabidopsis that in ascorbate the pathway et al., ascorbate the of the and the to a et al., for et al., The Arabidopsis which has glutathione, a marked of in which the cells of the at in development is et al., The of for can be by but not ascorbate et al., is for the of in the of glutathione not in a in the of but also in the of et al., It is to the of changes in glutathione-dependent independent of changes in ROS or as a to could be in or oxidative or in was that NADPH the glutathione for the of et al., it is how were by this of glutathione, and a key how important changes in in to the or during the of were in in these marked changes in and Such to the glutathione by could be to significant changes in glutathione potential et al., It and the obvious for in Arabidopsis an enzyme, have and to the et al., in not by increased H2O2 in or However, in in et al., the potential of glutathione status as a also the close link between glutathione status and peroxide these changes in glutathione could act of by the glutathione potential or the of glutathione as a substrate or has been in to et al., the of this to be of glutathione or could be one of the linking to the of to and et al., et al., of glutathione has been shown to be for of the and also to et al., The and have of and not of oxidative stress et al., and It is to the of how ascorbate and in the of changes in It has long been recognized that ascorbate and ascorbate oxidase a on plant and a that has been to of ascorbate on et al., and et al., ascorbate in of to link between ascorbate and has also been et al., to of ascorbate on photosynthesis and the of ascorbate in the of major as and may also be to Arabidopsis and have et al., and Foyer, to the that and in of from studies on Arabidopsis that both ascorbate and The have ascorbate the but have the the Foyer, Such of a between ascorbate and pathways in the of plant and The could both and as in of between and scheme the of the and on the ascorbate of ascorbate of both ROS and However, a ascorbate in both ROS and to an in and The components have been in this scheme in to the of a major downstream on the to the of The and in the of ROS in this scheme and have been of and but other also mechanism that is to the ascorbate that is in the and and also on the ascorbate is in the cytosol, it can be present at in the and the of known to It that become can it is that that may the has been for in and at one of the Arabidopsis et al., et al., this the can act both as an and as a one of the Arabidopsis is at the et al., a of studies have the of ROS on and their on to mechanisms that in the cytosol, in to plant stress and also to stress and The of in the regulation of a mechanism that transport to the of the ascorbate the a that may be important in stress that of the without a not but it is not the that the of Similarly, in the is not of a in that a is for a and in to Such studies have shown that ascorbate and glutathione for plant and It how changes in the or of these in plant or to the in this a of that changes in ascorbate and glutathione status can a on plant the of in ascorbate or glutathione on the of both to changes in the in glutathione, in to increased and the of mechanisms that to changes in glutathione ascorbate or a of ascorbate may be for an of from the of that a to of the ascorbate can a plant and to environmental Such that this is metabolism and to changes in the ascorbate the to in the is a of cycle that may the of to glutathione may be to or glutathione activity and to cells to from the glutathione has the of a that is by the The changes in and this components as a potential of changes to modified status and key issue to of the mechanisms in this by changes in glutathione status or merely a or of the the light on these it is that the of environmental on ascorbate and glutathione, ROS or other as that pathways by other as recognized",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1104/pp.110.167569",
+"source": {
+"display_name": "PLANT PHYSIOLOGY"
+}
+}
+},
+{
+"id": "https://openalex.org/W2143112776",
+"title": "mTOR signaling at a glance",
+"publication_year": 2009,
+"cited_by_count": 2741,
+"doi": "https://doi.org/10.1242/jcs.051011",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mathieu Laplante"
+}
+},
+{
+"author": {
+"display_name": "David M. Sabatini"
+}
+}
+],
+"abstract": "The mammalian target of rapamycin (mTOR) signaling pathway integrates both intracellular and extracellular signals and serves as a central regulator of cell metabolism, growth, proliferation and survival. Discoveries that have been made over the last decade show that the mTOR pathway is activated during various cellular processes (e.g. tumor formation and angiogenesis, insulin resistance, adipogenesis and T-lymphocyte activation) and is deregulated in human diseases such as cancer and type 2 diabetes. These observations have attracted broad scientific and clinical interest in mTOR. This is highlighted by the growing use of mTOR inhibitors [rapamycin and its analogues (rapalogues)] in pathological settings, including the treatment of solid tumors, organ transplantation, coronary restenosis and rheumatoid arthritis. Here, we highlight and summarize the current understanding of how mTOR nucleates distinct multi-protein complexes, how intra- and extracellular signals are processed by the mTOR complexes, and how such signals affect cell metabolism, growth, proliferation and survival. The mTOR protein is a 289-kDa serine-threonine kinase that belongs to the phospho-inositide 3-kinase (PI3K)-related kinase family and is conserved throughout evolution. The poster depicts an overview of mTOR structural domains. mTOR nucleates at least two distinct multi-protein complexes, mTOR complex 1 (mTORC1) and mTOR complex 2 (mTORC2) (reviewed by Guertin and Sabatini, 2007).mTORC1 has five components: mTOR, which is the catalytic subunit of the complex; regulatory-associated protein of mTOR (Raptor); mammalian lethal with Sec13 protein 8 (mLST8, also known as GβL); proline-rich AKT substrate 40 kDa (PRAS40); and DEP-domain-containing mTOR-interacting protein (Deptor) (Peterson et al., 2009). The exact function of most of the mTOR-interacting proteins in mTORC1 still remains elusive. It has been proposed that Raptor might affect mTORC1 activity by regulating assembly of the complex and by recruiting substrates for mTOR (Hara et al., 2002; Kim et al., 2002). The role of mLST8 in mTORC1 function is also unclear, as deletion of this protein does not affect mTORC1 activity in vivo (Guertin et al., 2006). PRAS40 and Deptor have been characterized as distinct negative regulators of mTORC1 (Peterson et al., 2009; Sancak et al., 2007; Vander Haar et al., 2007). When the activity of mTORC1 is reduced, PRAS40 and Deptor are recruited to the complex, where they promote the inhibition of mTORC1. It was proposed that PRAS40 regulates mTORC1 kinase activity by functioning as a direct inhibitor of substrate binding (Wang et al., 2007). Upon activation, mTORC1 directly phosphorylates PRAS40 and Deptor, which reduces their physical interaction with mTORC1 and further activates mTORC1 signaling (Peterson et al., 2009; Wang et al., 2007).mTORC2 comprises six different proteins, several of which are common to mTORC1 and mTORC2: mTOR; rapamycin-insensitive companion of mTOR (Rictor); mammalian stress-activated protein kinase interacting protein (mSIN1); protein observed with Rictor-1 (Protor-1); mLST8; and Deptor. There is some evidence that Rictor and mSIN1 stabilize each other, establishing the structural foundation of mTORC2 (Frias et al., 2006; Jacinto et al., 2006). Rictor also interacts with Protor-1, but the physiological function of this interaction is not clear (Thedieck et al., 2007; Woo et al., 2007). Similar to its role in mTORC1, Deptor negatively regulates mTORC2 activity (Peterson et al., 2009); so far, Deptor is the only characterized endogenous inhibitor of mTORC2. Finally, mLST8 is essential for mTORC2 function, as knockout of this protein severely reduces the stability and the activity of this complex (Guertin et al., 2006). Now that many mTOR-interacting proteins have been identified, additional biochemical studies will be needed to clarify the functions of these proteins in mTOR signaling and their potential implications in health and disease. Below, we discuss current understanding of the functions of mTORC1 and mTORC2.mTORC1 positively regulates cell growth and proliferation by promoting many anabolic processes, including biosynthesis of proteins, lipids and organelles, and by limiting catabolic processes such as autophagy. Much of the knowledge about mTORC1 function comes from the use of the bacterial macrolide rapamycin. Upon entering the cell, rapamycin binds to FK506-binding protein of 12 kDa (FKBP12) and interacts with the FKBP12-rapamycin binding domain (FRB) of mTOR, thus inhibiting mTORC1 functions (reviewed by Guertin and Sabatini, 2007). In contrast to its effect on mTORC1, FKBP12-rapamycin cannot physically interact with or acutely inhibit mTORC2 (Jacinto et al., 2004; Sarbassov et al., 2004). On the basis of these observations, mTORC1 and mTORC2 have been respectively characterized as the rapamycin-sensitive and rapamycin-insensitive complexes. However, this paradigm might not be entirely accurate, as chronic rapamycin treatment can, in some cases, inhibit mTORC2 activity by blocking its assembly (Sarbassov et al., 2006). In addition, recent reports suggest that important mTORC1 functions are resistant to inhibition by rapamycin (Choo et al., 2008; Feldman et al., 2009; Garcia-Martinez et al., 2009; Thoreen et al., 2009).mTORC1 positively controls protein synthesis, which is required for cell growth, through various downstream effectors. mTORC1 promotes protein synthesis by phosphorylating the eukaryotic initiation factor 4E (eIF4E)-binding protein 1 (4E-BP1) and the p70 ribosomal S6 kinase 1 (S6K1). The phosphorylation of 4E-BP1 prevents its binding to eIF4E, enabling eIF4E to promote cap-dependent translation (reviewed by Richter and Sonenberg, 2005). The stimulation of S6K1 activity by mTORC1 leads to increases in mRNA biogenesis, cap-dependent translation and elongation, and the translation of ribosomal proteins through regulation of the activity of many proteins, such as S6K1 aly/REF-like target (SKAR), programmed cell death 4 (PDCD4), eukaryotic elongation factor 2 kinase (eEF2K) and ribosomal protein S6 (reviewed by Ma and Blenis, 2009). The activation of mTORC1 has also been shown to promote ribosome biogenesis by stimulating the transcription of ribosomal RNA through a process involving the protein phosphatase 2A (PP2A) and the transcription initiation factor IA (TIF-IA) (Mayer et al., 2004). Autophagy – that is, the sequestration of intra - cellular components within autophagosomes and their degradation by lysosomes – is a catabolic process that is important in organelle degradation and protein turnover. When nutrient availability is limited, the degradation of organelles and protein complexes through autophagy provides biological material to sustain anabolic processes such as protein synthesis and energy production. Studies have shown that mTORC1 inhibition increases autophagy, whereas stimulation of mTORC1 reduces this process (reviewed by Codogno and Meier, 2005). We have observed that mTORC1 controls autophagy through an unknown mechanism that is essentially insensitive to inhibition by rapamycin (Thoreen et al., 2009). It was recently shown by three independent groups that mTORC1 controls autophagy through the regulation of a protein complex composed of unc-51-like kinase 1 (ULK1), autophagy-related gene 13 (ATG13) and focal adhesion kinase family-interacting protein of 200 kDa (FIP200) (Ganley et al., 2009; Hosokawa et al., 2009; Jung et al., 2009). These studies have revealed that mTORC1 represses autophagy by phosphorylating and thereby repressing ULK1 and ATG13. The role of mTORC1 in regulating lipid synthesis, which is required for cell growth and proliferation, is beginning to be appreciated. It has been demonstrated that mTORC1 positively regulates the activity of sterol regulatory element binding protein 1 (SREBP1) (Porstmann et al., 2008) and of peroxisome proliferator-activated receptor-γ (PPARγ) (Kim and Chen, 2004), two transcription factors that control the expression of genes encoding proteins involved in lipid and cholesterol homeostasis. Blocking mTOR with rapamycin reduces the expression and the transactivation activity of PPARγ (Kim and Chen, 2004). The molecular mechanism of SREBP1 activation by mTORC1 is unknown. Additionally, rapamycin reduces the phosphorylation of lipin-1 (Huffman et al., 2002), a phosphatidic acid (PA) phosphatase that is involved in glycerolipid synthesis and in the coactivation of many transcription factors linked to lipid metabolism, including PPARγ, PPARα and PGC1-α. The precise impact of lipin-1 phosphorylation on lipid synthesis remains to be established. Mitochondrial metabolism and biogenesis are both regulated by mTORC1. Inhibition of mTORC1 by rapamycin lowers mitochondrial membrane potential, oxygen consumption and cellular ATP levels, and profoundly alters the mitochondrial phosphoproteome (Schieke et al., 2006). Recently, it has been observed that mitochondrial DNA copy number, as well as the expression of many genes encoding proteins involved in oxidative metabolism, are reduced by rapamycin and increased by mutations that activate mTORC1 signaling (Chen et al., 2008; Cunningham et al., 2007). Additionally, conditional deletion of Raptor in mouse skeletal muscle reduces the expression of genes involved in mitochondrial biogenesis (Bentzinger et al., 2008). Cunningham and colleagues have discovered that mTORC1 controls the transcriptional activity of PPARγ coactivator 1 (PGC1-α), a nuclear cofactor that plays a key role in mitochondrial biogenesis and oxidative metabolism, by directly altering its physical interaction with another transcription factor, namely yin-yang 1 (YY1) (Cunningham et al., 2007).mTORC1 integrates four major signals – growth factors, energy status, oxygen and amino acids – to regulate many processes that are involved in the promotion of cell growth. One of the most important sensors involved in the regulation of mTORC1 activity is the tuberous sclerosis complex (TSC), which is a heterodimer that comprises TSC1 (also known as hamartin) and TSC2 (also known as tuberin). TSC1/2 functions as a GTPase-activating protein (GAP) for the small Ras-related GTPase Rheb (Ras homolog enriched in brain). The active, GTP-bound form of Rheb directly interacts with mTORC1 to stimulate its activity (Long et al., 2005; Sancak et al., 2007). The exact mechanism by which Rheb activates mTORC1 remains to be determined. As a Rheb-specific GAP, TSC1/2 negatively regulates mTORC1 signaling by converting Rheb into its inactive GDP-bound state (Inoki et al., 2003; Tee et al., 2003). Consistent with a role of TSC1/2 in the negative regulation of mTORC1, inactivating mutations or loss of heterozygosity of TSC1/2 give rise to tuberous sclerosis, a disease associated with the presence of numerous benign tumors that are composed of enlarged and disorganized cells (reviewed by Crino et al., 2006). Growth factors stimulate mTORC1 through the activation of the canonical insulin and Ras signaling pathways. The stimulation of these pathways increases the phosphorylation of TSC2 by protein kinase B (PKB, also known as AKT) (Inoki et al., 2002; Potter et al., 2002), by extracellular-signal-regulated kinase 1/2 (ERK1/2) (Ma et al., 2005), and by p90 ribosomal S6 kinase 1 (RSK1) (Roux et al., 2004), and leads to the inactivation of TSC1/2 and thus to the activation of mTORC1. Additionally, AKT activation by growth factors can activate mTORC1 in a TSC1/2-independent manner by promoting the phosphorylation and dissociation of PRAS40 from mTORC1 (Sancak et al., 2007; Vander Haar et al., 2007; Wang et al., 2007). The binding of insulin to its cell-surface receptor promotes the tyrosine kinase activity of the insulin receptor, the recruitment of insulin receptor substrate 1 (IRS1), the production of phosphatidylinositol (3,4,5)-triphosphate [PtdIns(3,4,5)P3] through the activation of PI3K, and the recruitment and activation of AKT at the plasma membrane. In many cell types, activation of mTORC1 strongly represses the PI3K-AKT axis upstream of PI3K. Activation of S6K1 by mTORC1 promotes the phosphorylation of IRS1 and reduces its stability (reviewed by Harrington et al., 2005). This auto-regulatory pathway, characterized as the S6K1-dependent negative feedback loop, has been shown to have profound implications for both metabolic diseases and tumorigenesis (reviewed by Manning, 2004). Other pathways that are independent of IRS1 are also likely to contribute to the retro-inhibition of mTORC1. For example, loss of TSC1/2 suppresses platelet-derived growth factor receptor (PDGFR) expression in a rapamycin-sensitive manner (Zhang et al., 2007). How mTOR signaling controls PDGFR expression remains to be determined. The energy status of the cell is signaled to mTORC1 through AMP-activated protein kinase (AMPK), a master sensor of intracellular energy status (reviewed by Hardie, 2007). In response to energy depletion (low ATP:ADP ratio), AMPK is activated and phosphorylates TSC2, which increases the GAP activity of TSC2 towards Rheb and reduces mTORC1 activation (Inoki et al., 2003). Additionally, AMPK can reduce mTORC1 activity in response to energy depletion by directly phosphorylating Raptor (Gwinn et al., 2008). Oxygen levels affect mTORC1 activity through multiple pathways (reviewed by Wouters and Koritzinsky, 2008). Under conditions of mild hypoxia, the reduction in ATP levels activates AMPK, which promotes TSC1/2 activation and inhibits mTORC1 signaling as described in the previous section (Arsham et al., 2003; Liu et al., 2006). Hypoxia can also activate TSC1/2 through transcriptional regulation of DNA damage response 1 (REDD1) (Brugarolas et al., 2004; Reiling and Hafen, 2004). REDD1 blocks mTORC1 signaling by releasing TSC2 from its growth-factor-induced association with 14-3-3 proteins (DeYoung et al., 2008). This ability of REDD1 to reduce mTORC1 signaling by disrupting the interaction of TSC2 and 14-3-3 has probably evolved to limit energy-consuming processes when oxygen, but not growth factors, is scarce. Additionally, promyelocytic leukemia (PML) tumor suppressor and BCL2/adenovirus E1B 19 kDa protein-interacting protein 3 (BNIP3) reduce mTORC1 signaling during hypoxia by disrupting the interaction between mTOR and its positive regulator Rheb (Bernardi et al., 2006; Li et al., 2007). Amino acids represent a strong signal that positively regulates mTORC1 (reviewed by Guertin and Sabatini, 2007). It was recently shown that leucine, an essential amino acid required for mTORC1 activation, is transported into cells in a glutamine-dependent fashion (Nicklin et al., 2009). Glutamine, which is imported into cells through SLC1A5 [solute carrier family 1 (neutral amino acid transporter) member 5], is exchanged to import leucine via a heterodimeric system composed of SLC7A5 [antiport solute carrier family 7 (cationic amino acid transporter, y+ system, member 5] and SLC3A2 [solute carrier family 3 (activators of dibasic and neutral amino acid transport) member 2]. The mechanism by which intracellular amino acids then signal to mTORC1 remained obscure for many years. The activation of mTORC1 by amino acids is known to be independent of TSC1/2, because the mTORC1 pathway remains sensitive to amino acid deprivation in cells that lack TSC1 or TSC2 (Nobukuni et al., 2005). Some studies have implicated human vacuolar protein-sorting-associated protein 34 (VPS34) in nutrient sensing (Nobukuni et al., 2005); however, the precise role of human VPS34 in this process still remains to be established (Juhasz et al., 2008). Recently, two independent teams, including ours, have shown that the Rag proteins, a family of four related small GTPases, interact with mTORC1 in an amino acid-sensitive manner and are necessary for the activation of the mTORC1 pathway by amino acids (Kim et al., 2008; Sancak et al., 2008). In the presence of amino acids, Rag proteins bind to Raptor and promote the relocalization of mTORC1 from discrete locations throughout the cytoplasm to a perinuclear region that contains its activator Rheb (Sancak et al., 2008). The physical dissociation of mTORC1 and Rheb with amino acid deprivation might explain why activators of Rheb, such as growth factors, cannot stimulate mTORC1 signaling in the absence of amino acids. In addition to the key signals described above, other cellular conditions and signals, such as genotoxic stress, inflammation, Wnt ligand and PA, have all been shown to regulate mTORC1 signaling. Genotoxic stress reduces mTORC1 activity through many mechanisms. For instance, the activation of p53 in response to DNA damage rapidly activates AMPK through an unknown process, which in turn phosphorylates and thereby activates TSC2 (Feng et al., 2005). Additionally, p53 negatively controls mTORC1 signaling by increasing the transcription of phosphatase and tensin homolog deleted on chromosome 10 (PTEN) and TSC2, two negative regulators of the pathway (Feng et al., 2005; Stambolic et al., 2001). Inflammatory mediators also signal to mTORC1 via the TSC1/2 complex. Pro-inflammatory cytokines, such as TNFα, activate IκB kinase-β (IKKβ), which physically interacts with and inactivates TSC1, leading to mTORC1 activation (Lee et al., 2007). This positive relationship between inflammation and mTORC1 activation is thought to be important in tumor angiogenesis (Lee et al., 2007) and in the development of insulin resistance (Lee et al., 2008). Wnt signaling also increases mTORC1 activity through the inactivation of TSC1/2. Stimulation of the Wnt pathway inhibits glycogen synthase kinase 3 (GSK3), a kinase that promotes TSC1/2 activity by directly phosphorylating TSC2 (Inoki et al., 2006). Finally, PA has been identified as another activator of mTORC1. Many groups have shown that exogenous PA or overexpression of PA-producing enzymes such as phospholipase D1 (PLD1) and PLD2 significantly increases mTORC1 signaling (reviewed by Foster, 2007). A recent study suggests that PA affects mTOR signaling by facilitating the assembly of mTOR complexes, or stabilizing the complexes (Toschi et al., 2009). In contrast to mTORC1, for which many upstream signals and cellular functions have been defined (see above), relatively little is known about mTORC2 biology. The early lethality caused by the deletion of mTORC2 components in mice, as well as the absence of mTORC2 inhibitors, have complicated the study of this protein complex. Nonetheless, many important discoveries have been made over the last few years. Using various genetic approaches, it has been demonstrated that mTORC2 plays key roles in various biological processes, including cell survival, metabolism, proliferation and cytoskeleton organization. The role of mTORC2 in these processes is discussed in more detail below. Cell survival, metabolism and proliferation are all highly dependent on the activation status of AKT, which positively regulates these processes through the phosphorylation of various effectors (reviewed by Manning and Cantley, 2007). Full activation of AKT requires its phosphorylation at two sites: Ser308, by phosphoinositide-dependent kinase 1 (PDK1), and Ser473, by a kinase that remained unidentified for many years, but was demonstrated to be mTORC2 by our group in 2005 (Sarbassov et al., 2005). Other studies have subsequently observed that ablation of various mTORC2 components specifically blocks AKT phosphorylation at Ser473 and the downstream phosphorylation of some, but not all, AKT substrates (Guertin et al., 2006; Jacinto et al., 2006). Inhibition of AKT following mTORC2 depletion reduces the phosphorylation of, and therefore activates, the forkhead box protein O1 (FoxO1) and FoxO3a transcription factors, which control the expression of genes involved in stress resistance, metabolism, cell-cycle arrest and apoptosis (reviewed by Calnan and Brunet, 2008). By contrast, the phosphorylation state of TSC2 and GSK3 is not affected by mTORC2 inactivation. Recently, serum- and glucocorticoid-induced protein kinase 1 (SGK1), which shares homology with AKT, was also shown to be regulated by mTORC2 (Garcia-Martinez and Alessi, 2008). In contrast to AKT, which retains a activity when mTORC2 is activity is these and AKT and FoxO3a on common it is that the lack of activity in cells is for the inhibition of phosphorylation of and regulates organization. Many independent groups have observed that mTORC2 components affects and cell (Jacinto et al., 2004; Sarbassov et al., 2004). These studies have that mTORC2 controls the cytoskeleton by promoting protein kinase phosphorylation of and its relocalization to focal and the of and The molecular mechanism by which mTORC2 regulates these processes has not been determined. The signaling pathways that to mTORC2 activation are not well growth factors mTORC2 kinase activity and AKT phosphorylation at Ser473, they are to be a signal for regulating this pathway (reviewed by Guertin and Sabatini, 2007). AKT is at the cell membrane through the binding of to its homology Under these is also recruited to the membrane through its domain and phosphorylates AKT at (reviewed by and Alessi, 2001). the mTORC2 mSIN1 a domain at its that mSIN1 can promote the of mTORC2 to the membrane and the phosphorylation of AKT at is needed to this and to other cellular signals that a role in the regulation of mTORC2. the last knowledge of the mTOR signaling pathway has enabling to the mechanism of diseases such as cancer and type 2 diabetes. these our understanding of this signaling is from and many important to be For example, how is mTORC2 regulated and which biological processes does it How are the mTORC1 and mTORC2 signaling pathways with each are the functions of these complexes in and and are the implications of their or in health and additional mTOR complexes that regulate other biological to these important will our understanding of cellular and will also the development of to many human",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1242/jcs.051011",
+"source": {
+"display_name": "Journal of Cell Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2056620406",
+"title": "The aging process.",
+"publication_year": 1981,
+"cited_by_count": 2245,
+"doi": "https://doi.org/10.1073/pnas.78.11.7124",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Denham Harman"
+}
+}
+],
+"abstract": "Aging is the progressive accumulation of changes with time that are associated with or responsible for the ever-increasing susceptibility to disease and death which accompanies advancing age. These time-related changes are attributed to the aging process. The nature of the aging process has been the subject of considerable speculation. Accumulating evidence now indicates that the sum of the deleterious free radical reactions going on continuously throughout the cells and tissues constitutes the aging process or is a major contributor to it. In mammalian systems the free radical reactions are largely those involving oxygen. Dietary manipulations expected to lower the rate of production of free radical reaction damage have been shown (i) to increase the life span of mice, rats, fruit flies, nematodes, and rotifers, as well as the \"life span\" of neurospora; (ii) to inhibit development of some forms of cancer; (iii) to enhance humoral and cell-mediated immune responses; and (iv) to slow development of amyloidosis and the autoimmune disorders of NZB and NZB/NZW mice. In addition, studies strongly suggest that free radical reactions play a significant role in the deterioration of the cardiovascular and central nervous systems with age. The free radical theory of aging provides reasonable explanations for age-associated phenomena, including (i) the relationship of the average life spans of mammalian species to their basal metabolic rates, (ii) the clustering of degenerative diseases in the terminal part of the life span, (iii) the beneficial effect of food restriction on life span, (iv) the greater longevity of females, and (v) the increase in autoimmune manifestations with age. It is not unreasonable to expect on the basis of present data that the healthy life span can be increased by 5-10 or more years by keeping body weight down, at a level compatible with a sense of well-being, while ingesting diets adequate in essential nutrients but designed to minimize random free radical reactions in the body.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1073/pnas.78.11.7124",
+"source": {
+"display_name": "Proceedings of the National Academy of Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W1503667331",
+"title": "Transcriptional regulation of genes encoding glycolytic enzymes by hypoxia-inducible factor 1.",
+"publication_year": 1994,
+"cited_by_count": 2143,
+"doi": "https://doi.org/10.1016/s0021-9258(17)31580-6",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gregg L. Semenza"
+}
+},
+{
+"author": {
+"display_name": "P.H. Roth"
+}
+},
+{
+"author": {
+"display_name": "H.M. Fang"
+}
+},
+{
+"author": {
+"display_name": "G.L. Wang"
+}
+}
+],
+"abstract": "Hypoxia-inducible factor 1 (HIF-1) activates erythropoietin gene transcription in Hep3B cells subjected to hypoxia.HIF-1 activity is also induced by hypoxia in non-erythropoietin-producing cells, suggesting a more general regulatory role.W e now report that RNAs encoding the glycolytic enzymes aldolase A (ALDA), phosphoglycerate kinase 1 (PGKl), and pyruvate kinase M were induced by exposure of Hep3B or HeLa cells to inducers of HIF-1 (1% 0,, cobalt chloride, or desferrioxamine), whereas cycloheximide blocked induction of glycolytic RNAs and HIF-1 activity. Oligonucleotides from the ALDA, PGK1, enolase 1, lactate dehydrogenase A, and phosphofructokinase L (PFKL) genes, containing sequences similar to the HIF-1 binding site in the erythropoietin enhancer, specifically bound HIF-1 present in crude nuclear extracts or affinity-purified preparations. Sequences from the ALDA, PFKL, and PGKl genes containing HIF-1 binding sites mediated hypoxia-inducible transcription in transient expression assays. These results support the role of HIF-1 as a mediator of adaptive responses to hypoxia that underlie cellular and systemic oxygen homeostasis. Homeostasis of cellular and systemic function is a consequence of genetic programs that endow individual cells with the ability to sense and respond to environmental changes. Eukaryotes require 0, for a variety of cellular processes, most notably oxidative phosphorylation, the primary metabolic pathway for ATP generation. When 0, is limiting, expression of genes encoding components of the electron transport chain is repressed, whereas transcription of genes encoding enzymes of the glycolytic pathway is activated (1, 2). Vertebrates have evolved a specialized cell type, the erythrocyte, for efficient delivery of 0, to peripheral tissues. Erythrocyte mass is determined by plasma levels of erythropoietin (EPO),' a glycoprotein hormone encoded by a gene whose transcription is regulated by 0, tension in a restricted set of cells primarily located in liver Tobacco Research U. S. A,, the Lucille P. Markey",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0021-9258(17)31580-6",
+"source": {
+"display_name": "Journal of Biological Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2122023734",
+"title": "PAS Domains: Internal Sensors of Oxygen, Redox Potential, and Light",
+"publication_year": 1999,
+"cited_by_count": 1927,
+"doi": "https://doi.org/10.1128/mmbr.63.2.479-506.1999",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barry L. Taylor"
+}
+},
+{
+"author": {
+"display_name": "Igor B. Zhulin"
+}
+}
+],
+"abstract": "PAS domains are newly recognized signaling domains that are widely distributed in proteins from members of the Archaea and Bacteria and from fungi, plants, insects, and vertebrates. They function as input modules in proteins that sense oxygen, redox potential, light, and some other stimuli. Specificity in sensing arises, in part, from different cofactors that may be associated with the PAS fold. Transduction of redox signals may be a common mechanistic theme in many different PAS domains. PAS proteins are always located intracellularly but may monitor the external as well as the internal environment. One way in which prokaryotic PAS proteins sense the environment is by detecting changes in the electron transport system. This serves as an early warning system for any reduction in cellular energy levels. Human PAS proteins include hypoxia-inducible factors and voltage-sensitive ion channels; other PAS proteins are integral components of circadian clocks. Although PAS domains were only recently identified, the signaling functions with which they are associated have long been recognized as fundamental properties of living cells.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1128/mmbr.63.2.479-506.1999",
+"source": {
+"display_name": "Microbiology and Molecular Biology Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2104300873",
+"title": "Normalization of the Vasculature for Treatment of Cancer and Other Diseases",
+"publication_year": 2011,
+"cited_by_count": 1782,
+"doi": "https://doi.org/10.1152/physrev.00038.2010",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shom Goel"
+}
+},
+{
+"author": {
+"display_name": "Dan Gabriel Duda"
+}
+},
+{
+"author": {
+"display_name": "Lei Xu"
+}
+},
+{
+"author": {
+"display_name": "Lance L. Munn"
+}
+},
+{
+"author": {
+"display_name": "Yves Boucher"
+}
+},
+{
+"author": {
+"display_name": "Dai Fukumura"
+}
+},
+{
+"author": {
+"display_name": "Rakesh K. Jain"
+}
+}
+],
+"abstract": "New vessel formation (angiogenesis) is an essential physiological process for embryologic development, normal growth, and tissue repair. Angiogenesis is tightly regulated at the molecular level. Dysregulation of angiogenesis occurs in various pathologies and is one of the hallmarks of cancer. The imbalance of pro- and anti-angiogenic signaling within tumors creates an abnormal vascular network that is characterized by dilated, tortuous, and hyperpermeable vessels. The physiological consequences of these vascular abnormalities include temporal and spatial heterogeneity in tumor blood flow and oxygenation and increased tumor interstitial fluid pressure. These abnormalities and the resultant microenvironment fuel tumor progression, and also lead to a reduction in the efficacy of chemotherapy, radiotherapy, and immunotherapy. With the discovery of vascular endothelial growth factor (VEGF) as a major driver of tumor angiogenesis, efforts have focused on novel therapeutics aimed at inhibiting VEGF activity, with the goal of regressing tumors by starvation. Unfortunately, clinical trials of anti-VEGF monotherapy in patients with solid tumors have been largely negative. Intriguingly, the combination of anti-VEGF therapy with conventional chemotherapy has improved survival in cancer patients compared with chemotherapy alone. These seemingly paradoxical results could be explained by a \"normalization\" of the tumor vasculature by anti-VEGF therapy. Preclinical studies have shown that anti-VEGF therapy changes tumor vasculature towards a more \"mature\" or \"normal\" phenotype. This \"vascular normalization\" is characterized by attenuation of hyperpermeability, increased vascular pericyte coverage, a more normal basement membrane, and a resultant reduction in tumor hypoxia and interstitial fluid pressure. These in turn can lead to an improvement in the metabolic profile of the tumor microenvironment, the delivery and efficacy of exogenously administered therapeutics, the efficacy of radiotherapy and of effector immune cells, and a reduction in number of metastatic cells shed by tumors into circulation in mice. These findings are consistent with data from clinical trials of anti-VEGF agents in patients with various solid tumors. More recently, genetic and pharmacological approaches have begun to unravel some other key regulators of vascular normalization such as proteins that regulate tissue oxygen sensing (PHD2) and vessel maturation (PDGFRβ, RGS5, Ang1/2, TGF-β). Here, we review the pathophysiology of tumor angiogenesis, the molecular underpinnings and functional consequences of vascular normalization, and the implications for treatment of cancer and nonmalignant diseases.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1152/physrev.00038.2010",
+"source": {
+"display_name": "Physiological Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W3009721059",
+"title": "Cellular adaptation to hypoxia through hypoxia inducible factors and beyond",
+"publication_year": 2020,
+"cited_by_count": 1439,
+"doi": "https://doi.org/10.1038/s41580-020-0227-y",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Pearl Lee"
+}
+},
+{
+"author": {
+"display_name": "Navdeep S. Chandel"
+}
+},
+{
+"author": {
+"display_name": "Marie Celeste Simon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41580-020-0227-y",
+"source": {
+"display_name": "Nature Reviews Molecular Cell Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2114595347",
+"title": "Calcium at the Crossroads of Signaling",
+"publication_year": 2002,
+"cited_by_count": 1420,
+"doi": "https://doi.org/10.1105/tpc.002899",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dale Sanders"
+}
+},
+{
+"author": {
+"display_name": "Jérôme Pelloux"
+}
+},
+{
+"author": {
+"display_name": "Colin Brownlee"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey F. Harper"
+}
+}
+],
+"abstract": "Cells must respond to an array of environmental and developmental cues. The signaling networks that have evolved to generate appropriate cellular responses are varied and are normally composed of elements that include a sequence of receptors, nonprotein messengers, enzymes and transcription factors. Receptors are normally highly specific for the physiological stimulus, and therefore are disparate in their identities. Likewise enzymes and transcription factors tend toward specificity, and this fact is reflected in abundance at the genome level. The Arabidopsis genome, for example, potentially encodes in the region of 1000 protein kinases, 300 protein phosphatases, and 1500 transcription factors. By contrast, nonprotein messengers are relatively few. They include cyclic nucleotides (Newton et al., 1999), hydrogen ions (Guern et al., 1991), active oxygen species (Van Breusegem et al., 2001), lipids (Ng and Hetherington, 2001; Nurnberger and Scheel, 2001; Munne-Bosch and Alegre, 2002), and, above all, calcium. Changes in cytosolic free calcium ([Ca2+]c) are apparent during the transduction of a very wide variety of abiotic and biotic signals. The spectrum of stimuli that evokes rapid changes in [Ca2+]c has been cataloged in a number of recent reviews (Sanders et al., 1999; Knight, 2000; Anil and Rao, 2001; Knight and Knight, 2001; Rudd and Franklin-Tong, 2001). Abiotic stimuli include light—with red, blue, and UV/B irradiation each acting via different receptors and leading to distinct developmental responses (Shacklock et al., 1992; Baum et al., 1999; Frohnmeyer et al., 1999), low and high temperature, touch, hyperosmotic stress, and oxidative stress. Biotic stimuli include the hormones abscissic acid (ABA) and gibberellin, fungal elicitors, and nodulation (Nod) factors. An all-pervading question during the last decade of calcium signaling research has revolved around the issue of specificity (McAinsh and Hetherington, 1998). How can a simple nonprotein messenger be involved in so many signal transduction pathways and yet still convey stimulus specificity within a variety of pathways? Ostensibly there are a number reasonable nonexclusive answers to this question. First, the Ca2+ signal itself might be a necessary but insufficient trigger for the response, with effective signal transduction occurring only should another signal change in parallel. Second, specificity might be encoded by the spatial properties of the Ca2+ signal, either because the signal is compartmentally localized (for example, to the nucleus, rather than the cytosol) or because the source of the Ca2+ signal (from outside the cell or from intracellular stores) can selectively trigger response elements. Third, the dynamic properties of the Ca2+ signal might determine the efficacy with which the response is elicited. Fourth, of course, the appropriate response elements must be present in the particular cell type in which the Ca2+ signal arises. Since Ca2+ signaling was last reviewed in this journal (Sanders et al., 1999), remarkable advances have been made in addressing this central problem of specificity, in many cases thanks to the insights provided by genetic approaches. Thus, while alluding briefly to the earlier literature, the present review will focus on developments in our understanding that have occurred over the past four years. Decoding Calcium Signals Leads to a Specific Response at the Cellular Level. Various feedback mechanisms from the calcium sensor (or “decoder”) are possible. These could include the regulation of calcium spikes via the control of calcium permeable channel gating (e.g., through EF binding hands, or via Ca2+/CaM binding) or via control of pump activity. Schematic Representation of Major Identified Ca2+ Transport Pathways in Arabidopsis Cell Membranes. Blue circles represent energized transport systems. ACA1, ACA4, ACA8 are autoinhibited calcium ATPases identified at a molecular level. The direction of Ca2+ pumping for ACA1 is hypothetical. ECA is an ER-type calcium ATPase. ACAx in the central vacuole and in the Golgi has not been identified at a molecular level. CAX1 is a Ca2+/H+ antiporter expected to be localized at the vacuolar membrane. Red squares represent Ca2+-permeable channels. At the plasma membrane, nonselective cation (NSC) channels, depolarization activated channels (DACs) and hyperpolarization activated channels (HACs) have been characterized at an electrophysiological but not at a molecular level. A two-pore channel (TPC1) has been shown to complement a yeast mutant deficient in Ca2+ uptake, but channel location is hypothetical. Using electrophysiolocal techniques, cyclic nucleotide gated channels (CNGC1 and CNGC2) were shown to be permeable to calcium. Plasma membrane location is again hypothetical. Glutamate receptors (GLRs) might be involved in the increase of cytosolic calcium concentrations and have been identified at a molecular level. The channels identified at endomembranes have been characterized at electrophysiological and biochemical but not molecular levels. InsP3R, putative Ins3P receptor; RyR, putative ryanodine receptor activated by cADPR; NAADP-activated channels also reside in the ER as shown. SV channel, slowly activating vacuolar channel; VVCa channel, vacuolar voltage-gated Ca2+ channel. The importance of the cellular location of ion channels in determining stimulus specificity is emphasized by a study of Ca2+-mediated stomatal closure in tobacco (Wood et al., 2000). Removal of extracellular Ca2+ with the chelator EGTA or blockage of entry with a number of ion channel blockers suggested that low temperature–induced closure involves primarily entry of Ca2+ across the plasma membrane, while intracellular mobilization appears to dominate if stomatal closure is initiated with ABA or mechanical stimulation. Calcium-permeable channels have been investigated with electrophysiological, biochemical, and molecular approaches, and these are now beginning to yield complementary insights into the nature and control of channels that underlie the generation of Ca2+ signals. Electrophysiological studies during the past decade have revealed the presence in plant plasma membranes of calcium-permeable channels that are activated by membrane depolarization (reviewed by White, 2000). It has been speculated that this form of voltage gating might endow such channels with a pivotal role at an early stage in signal transduction (Ward et al., 1995). Thus, perception of a range of stimuli results in membrane depolarization, possibly as a result of the activation of anion channels, and the resultant opening of depolarization-activated Ca2+-permeable channels could lead to of of Ca2+-permeable channels is a in a number of recent and studies have by et and cell the presence in plant plasma membranes of Ca2+-permeable channels that are activated by membrane channels have a high for Ca2+ over and and et al., 2000; and 2000). It has been for that in membrane hyperpolarization is with the of [Ca2+]c that ABA and 1998). The that Ca2+-permeable channels in the plasma membrane of are by ABA in membrane a very the channels and the of ABA perception et al., 2000). opening might also be to feedback control to Ca2+ around over the range of [Ca2+]c from to channel is present at the of but not in or at the of and an with the that these channels a pivotal role in the generation of the Ca2+ that is for in and the channels in to their in activated by of that might a role in the Ca2+ Ca2+-permeable channels have also been in the of Arabidopsis but not in et al., possibly a role for these channels in cell and stomatal closure involves the of oxygen hydrogen et al., 2000; et al., 2001), and Ca2+-permeable channels a role in this Arabidopsis hydrogen Ca2+-permeable channels, and an increase in [Ca2+]c et al., 2000). cytosolic that could be of the ABA signaling et al., 2001). It is that voltage-gated pathways the for Ca2+ entry across the plasma membrane. that and and that at only very are in plant et al., These nonselective cation channels a variety of in to that of Ca2+ uptake, the of for and the presence of of channel is suggested by of of cyclic nucleotides and and extracellular and It will therefore be to these channels at a molecular their specific in signal of Plasma in Calcium in the in The two-pore channel (TPC1) is composed of EF calcium binding hands, which could be involved in the feedback control of the channel via cytosolic calcium The is localized the and of each The in each is in which might that the channel is voltage also a and, in of the and cyclic nucleotide binding at the of the is to that of receptors and is composed of four which is not to the membrane. binding are localized on the outside of the membrane. The Arabidopsis genome also appears to than of a cyclic channel et al., 2001; The is shown in A is at the with and cyclic nucleotide binding et al., 2000; and 2000). form channels that are and has been and shown to a number of in response to et al., A tobacco is localized at the plasma membrane and et al., of a as of the et al., 2000). Since has physiological role in but is to Ca2+-permeable channels, these are with and a for Ca2+ entry across the plasma membrane in of Arabidopsis are in the response that these et al., that is not an in of the that this channel might a role in or cell et al., 2001). there are of cyclic channel in the presence of nonselective cation channels that are by cyclic nucleotides and has been in Arabidopsis and 2001). It is that this to than that have been in systems. A number of have cyclic nucleotides with Ca2+ signaling et al., et al., and 1999; et al., 2001), and is that an the Glutamate receptors (GLRs) a of ion channel that might a calcium-permeable across the plasma membrane. A is shown in are gated and form nonselective cation channels in the membrane. the et al., 2001; Glutamate in Arabidopsis a in [Ca2+]c and a membrane depolarization, of which are to the Ca2+ and 2000). The response is relatively specific to of the to Ca2+ and that can be by Ca2+ et al., 2001). that might be involved in calcium from the et al., 2001). It is that physiological activation of involves opening of nonselective anion channels at the plasma membrane, a plasma membrane location for plant has yet to be The vacuole of plant is the intracellular Ca2+ and a number of Ca2+ channels have been to reside in the vacuolar membrane (Sanders et al., of these channels are gated by and by cyclic channel are gated by by membrane hyperpolarization and a by membrane of channel is as the slowly activating vacuolar channel in to and and is activated by in [Ca2+]c over the physiological response potentially the channel with the to Ca2+ (Ward and et al., the response to Ca2+ not in et al., the presence of ions at physiological concentrations the Ca2+ response, a role in et al., 1999; et al., 2001). to regulation by [Ca2+]c and by and SV channels are also by et al., 2001), a central role for SV channels in of signaling The presence of a intracellular Ca2+ of course, that is in signaling and recent has the importance of intracellular Ca2+ the channels have been identified in the ER et al., and 1999), and the of binding on the ER is also of the presence of Ca2+ channels et al., 2000). Calcium have also revealed the presence of Ca2+ in ER et al., 2001), and have identified as a and Ca2+ activated by the acid et al., 2000). not Ca2+ mobilization from vacuolar membrane for of these are these include transduction of and hyperosmotic and 2000; et al., as as in et al., 1999), while for in activation of plant et al., as as in ABA signal transduction et al., and Hetherington, 1998). The of this of Ca2+ pathways has yet to be to Ca2+ channels have been and the encoded channels are characterized and is to on the of the intracellular The transport that from the First, a calcium [Ca2+]c to a Ca2+ Second, Ca2+ into such as the ER and vacuole to be as for a Ca2+ Third, Ca2+ to to specific biochemical example, high of Ca2+ in the ER are for protein through the (e.g., et al., 1998). A question is in to their of these pathways the dynamic form of a calcium and the encoded in the is to the that control these will be in the that calcium channels. in and has that the abundance or of a Ca2+ pump can signal transduction and et al., et al., 2000). Thus, the signaling importance of in must be of Ca2+ from the Ca2+/H+ The of CAX1 is on from The number of from to CAX1 has been shown to have an The the of a sequence in transport specificity for The of calcium is by on a of a Ca2+ calcium are to have but the of an and binding there are to to CAX1 et al., 2001; of these can transport calcium has not been appears to transport in to et al., 2000). CAX1 is expected to be localized to the plant there is for in such as the plasma membrane and The of Arabidopsis still to be the of CAX1 was shown to be by an and 2001). The of a CAX1 in tobacco in with of 1999), with the of an antiporter that to calcium into an the that calcium the to and and to Thus, of plant and are on regulation of CAX1 activity. An is to the of CAX1 and is Calcium to the of ATPases that to ion distinct Ca2+ pump have been on the of protein sequence et al., and 2001; of the type and include the ER-type calcium ATPases and the autoinhibited calcium ATPases The are from by biochemical The presence of an activation through binding and to by acid and et al., 2000). a pump of ECA and was identified in and 2000). a has not been in the Arabidopsis genome, that this pump is not to there are four and calcium and 2001). appears to be in the as by membrane and et al., et al., the for to must be there is from membrane and that ER-type calcium are present in the vacuolar and plasma membranes and The of plant is to the plasma in form a distinct by a with the at the of the and that to membranes than the plasma membrane ACA8 has been at the plasma membrane et al., as expected on the of the have been identified for et al., et al., and et al., that ACA1 is in the membrane et al., The have not been for and the of at calcium and in is that in the membrane will be example, in there is for an antiporter as and an autoinhibited calcium such as the there is for different of calcium and An is to the specific and for each of the different pathways 2001). It is now that transport are for CAX1 and of the calcium as by and in there is for the regulation of ECA activity. the plant ECA a that at a calcium there are for of First, the ER-type calcium in are highly the of the Ca2+ pump is by the of an 2000). there is that the ER-type can be by a feedback that an appropriate Ca2+ within the ER and et al., 1998). Second, the in of the regulation of CAX1 and pathways a that pathways in plant are that are an is to determine for each specific the regulation is as a to control the or of a calcium a signaling or as feedback control to the and of calcium at the cell or in different a The perception of a calcium signal through the binding of calcium to many different calcium can be into sensor and sensor such as a change that is to an The with change in or (for example, of an calcium pump type of sensor and that are reviewed in this issue by et contrast, sensor a change that the or (e.g., activation of a protein By sensor through sensor through These different of calcium are in to many pathways by which calcium can trigger a number of represent an by which calcium are and into changes in and et al., 2000). the shown to be involved in calcium to the the of this are to be by on to characterized and of these are that calcium through their The the of which to with a of sensor and to a role in a number of signaling to et al., 2000; et al., are to the presence of a that to the calcium sensor to of was in et al., and have been in (e.g., et al., and 2001), have not been in of and have four calcium binding EF hands, but there are of or EF At the of the there are that to be by calcium et al., to the high of in their there are and that have either or with to EF appears to be from Arabidopsis are of a protein and protein which represent the of that in and 1998). an Arabidopsis has not been for a protein a identified in et al., and tobacco et al., that can be by to a and a to a is for and (e.g., et al., 1992; and and 2000; and 2000; et al., 2000; and 2002), the that could in of cell of the to be membrane of the Arabidopsis have at the beginning of their highly and at the have been in et al., 1999; and 2000; and The for different to and respond to different calcium spikes is provided by the in the EF of different that such can calcium activation was provided by biochemical of different et al., 1998). of the a different calcium for with the than the as protein the protein itself (e.g., was also to change the calcium by than there is that the calcium of is by putative messengers et al., et al., and 1999), with et al., and by et al., 2001). The is that different can be to different calcium and the specific of a will on by signaling pathways and with different into the physiological of have from of in of and in of activity. is a of identified through in (e.g., and and and (e.g., et al., 2001). include involved in and such as and et al., et al., response et al., and et al., ion and such as and 1992; et al., et al., 2001), calcium pump et al., plasma membrane pump et al., channel et al., and the channel et al., et al., such as et al., and and and such as a and 2000). for a of a from the of a active in this a active of but not or a signaling in of for and the control of the there have been on the of a active in a plant that from of a has been this and through the of et al., 2000). is also in for the role of in a response in tobacco et al., 2001). this of and by and the response and an expected these in studies the to with to a response to biotic and abiotic stress. Specific responses to or different stimuli can be by a range of to cell that are to respond by different or response elements. cell responses to and have been shown in Arabidopsis by the of cell of et al., At the cell the of Ca2+ in the problem of a messenger can convey for specific responses to a wide range of different stimuli (McAinsh and Hetherington, 1998). example, and ABA can lead to of Ca2+ in stomatal et al., 2001). to stomatal opening and ABA to The question of specificity factors such as to stimuli are example, of or can the Ca2+ response of Arabidopsis which changes in the of different cellular Ca2+ to the Ca2+ signal et al., 1998). also signaling a wide range of can be into a number of to specificity, involves activation of elements in response to different A is stomatal closure in response to and in which Ca2+ to a role et al., 2001). the number of changes in cellular Ca2+ in has et al., 2001; Rudd and recent relatively of these have been with specific changes in cellular Ca2+ of Ca2+ that not have specific 2001). has been shown that Ca2+ is for a specific a signaling role not be for example, that the Ca2+ also lead to et al., of Ca2+ at of the to of et al., the role of Ca2+ as a specific signal in has been by the that in Ca2+ et al., 2000). there is for the and pathways in plant signaling (e.g., et al., 1999; Knight and Knight, 2001), is also that specific of Ca2+ can to specific to a particular Ca2+ signal the response to a stimulus during of the Ca2+ signal and the Ca2+ signal in the of a plant this is and specific of Ca2+ to a response has been in only a number of cell Arabidopsis to a Ca2+ was shown to with of the et al., in of the but not the of the Ca2+ and also the of different cell with different response to be in this response, the results to a different of each of the Ca2+ Since the that stomatal could or in cytosolic Ca2+ (McAinsh et al., has been made in their A to the generation of specific cytosolic Ca2+ in the of Ca2+ entry and which be by cytosolic Ca2+ 2001). stomatal of these have been with on the form of changes in stomatal of Ca2+ by of stomatal closure et al., 2001). Ca2+ can be in activation of plasma membrane Ca2+ channels by hyperpolarization and or et al., 2000). The on stomatal of Ca2+ by or of Ca2+ by or et al., et al., a of these messengers but also a of in the signaling in cell Ca2+ signaling is also from with in the that encodes an have of yet stomatal on of et al., 2001). The in regulation of stomatal of such as et al., and et al., to be involved in to be for the of specific of Ca2+ has from the recent that Ca2+ in (Ng et al., 2001). The and of these were on the of with on the of stomatal The of Arabidopsis and Leads to a of Calcium in a of cytosolic Ca2+ changes at and high at Ca2+ that to trigger stomatal closure et al., 2001). type a variety of or trigger a of Ca2+ that are by a closure of the contrast, a in calcium was in in response to such as high Ca2+ or oxidative not ABA and that to also to trigger a stomatal The stomatal closure response was also in the mutant this calcium occurred as an of calcium These results genetic to the that a specific of Ca2+ is for a stomatal closure et that specific of Ca2+ be involved in the stomatal closure response and the stomatal Thus, in of cytosolic Ca2+ to but within a specific range were to the of also made of by that an of Ca2+ in response to extracellular Ca2+ or ABA with The of these were to in response to Ca2+ or ABA Ca2+ on to occurring in only stomatal of the elements involved in the and closure is there is that stomatal cell Ca2+ can across the cell as of Ca2+ and et al., 2001), there is so to that spatial in specific of the a role in their cell Ca2+ to specific or localized cytosolic have specific signaling By et to and cytosolic Ca2+ in tobacco in response to mechanical and of Ca2+ signal in of of these different Ca2+ signaling a study with tobacco et that different cytosolic and be involved in and of the different of different spatial of Ca2+ in the cell et al., 2000). a of the Ca2+ in the a of cytosolic for only a by a of Ca2+ that as a Ca2+ from the By localized of in or Ca2+ in the cell were shown to be involved in Ca2+ to cell also provided the of of Ca2+ and Ca2+ as Ca2+ of in a variety of (e.g., et al., 2001; et al., 2001). such of Ca2+ have been for plant in the of studies of Ca2+ in The rapid of Ca2+ in response to and in plant for of Ca2+ that underlie the of plant Ca2+ signals. Ca2+ also to underlie the response of to factors. with of et al., and et al., is beginning to that of Ca2+ convey that is for of early nodulation that were in Ca2+ were to responses such as or of early nodulation These and of and the and of and of and of that were also in early nodulation responses Ca2+ Thus, of that to generate Ca2+ and that of Ca2+ to be for the nodulation is still not to a role of Ca2+ in this response or a of the nodulation on Ca2+ these for that should this to be nodulation and were also to form while the and were in Ca2+ this could that specific Ca2+ are to either nodulation or with involved in is from studies that Ca2+ changes in cellular Ca2+ levels. It is that Ca2+ with of intracellular can of cytosolic Ca2+ Ca2+ entry is to be an in the generation of Ca2+ 1995). It has also been shown et al., that of Ca2+ through voltage-gated Ca2+ channels that binding can lead to response binding protein via a protein The binding was shown to be for the Ca2+ signal to the that a binding region the channel not only to regulation of channel but also to by Ca2+ from that channel to elements. It is therefore to a signaling role for the binding of et al., 2000). the variety of plant and 2001), the for signaling pathways highly entry through plasma membrane Ca2+-permeable channels is to lead to highly localized Ca2+ et al., et al., 1999), a wide range of signaling by for cellular plant the of different or of Ca2+ in the generation of specific Ca2+ is still not in the of and with in of Ca2+ will be with at the molecular in of the Ca2+-permeable channels and the of their The range of for in is to a range of dynamic and for Ca2+ in different example, of into protein such as the can of highly Ca2+ et al., 2001). on the of in the of Ca2+ have from the of in a variety of (e.g., et al., 2000). have also been shown to in the and of Ca2+ (e.g., et al., by to the ER and in et that the a role in Ca2+ to the ER during Ca2+ approaches, with of high spatial and and of should a toward the mechanisms that underlie the generation of specific Ca2+ signals. These approaches, with the of now will of the in which Ca2+ are and this review to the of our and",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1105/tpc.002899",
+"source": {
+"display_name": "The Plant Cell"
+}
+}
+},
+{
+"id": "https://openalex.org/W1988848089",
+"title": "AMP-Activated Protein Kinase in Metabolic Control and Insulin Signaling",
+"publication_year": 2007,
+"cited_by_count": 1405,
+"doi": "https://doi.org/10.1161/01.res.0000256090.42690.05",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mhairi C. Towler"
+}
+},
+{
+"author": {
+"display_name": "David Grahame Hardie"
+}
+}
+],
+"abstract": "The AMP-activated protein kinase (AMPK) system acts as a sensor of cellular energy status that is conserved in all eukaryotic cells. It is activated by increases in the cellular AMP:ATP ratio caused by metabolic stresses that either interfere with ATP production (eg, deprivation for glucose or oxygen) or that accelerate ATP consumption (eg, muscle contraction). Activation in response to increases in AMP involves phosphorylation by an upstream kinase, the tumor suppressor LKB1. In certain cells (eg, neurones, endothelial cells, and lymphocytes), AMPK can also be activated by a Ca(2+)-dependent and AMP-independent process involving phosphorylation by an alternate upstream kinase, CaMKKbeta. Once activated, AMPK switches on catabolic pathways that generate ATP, while switching off ATP-consuming processes such as biosynthesis and cell growth and proliferation. The AMPK complex contains 3 subunits, with the alpha subunit being catalytic, the beta subunit containing a glycogen-sensing domain, and the gamma subunits containing 2 regulatory sites that bind the activating and inhibitory nucleotides AMP and ATP. Although it may have evolved to respond to metabolic stress at the cellular level, hormones and cytokines such as insulin, leptin, and adiponectin can interact with the system, and it now appears to play a key role in maintaining energy balance at the whole body level. The AMPK system may be partly responsible for the health benefits of exercise and is the target for the antidiabetic drug metformin. It is a key player in the development of new treatments for obesity, type 2 diabetes, and the metabolic syndrome.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1161/01.res.0000256090.42690.05",
+"source": {
+"display_name": "Circulation Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2110393579",
+"title": "Reactive oxygen species and temperature stresses: A delicate balance between signaling and destruction",
+"publication_year": 2005,
+"cited_by_count": 1290,
+"doi": "https://doi.org/10.1111/j.0031-9317.2005.00582.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nobuhiro Suzuki"
+}
+},
+{
+"author": {
+"display_name": "Ron Mittler"
+}
+}
+],
+"abstract": "Temperature stress can have a devastating effect on plant metabolism, disrupting cellular homeostasis, and uncoupling major physiological processes. A direct result of stress‐induced cellular changes is the enhanced accumulation of toxic compounds in cells that include reactive oxygen species (ROS). Although a considerable amount of work has shown a direct link between ROS scavenging and plant tolerance to temperature stress, recent studies have shown that ROS could also play a key role in mediating important signal transduction events. Thus, ROS, such as superoxide (O2–), are produced by NADPH oxidases during abiotic stress to activate stress‐response pathways and induce defense mechanisms. The rates and cellular sites of ROS production during temperature stress could play a central role in stress perception and protection. ROS levels, as well as ROS signals, are thought to be controlled by the ROS gene network of plants. It is likely that in plants this network is interlinked with the different networks that control temperature stress acclimation and tolerance. In this review paper, we attempt to summarize some of the recent studies linking ROS and temperature stress in plants and propose a model for the involvement of ROS in temperature stress sensing and defense.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.0031-9317.2005.00582.x",
+"source": {
+"display_name": "Physiologia Plantarum"
+}
+}
+},
+{
+"id": "https://openalex.org/W2154308883",
+"title": "The basics of bio-flocs technology: The added value for aquaculture",
+"publication_year": 2008,
+"cited_by_count": 1214,
+"doi": "https://doi.org/10.1016/j.aquaculture.2008.02.019",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter De Schryver"
+}
+},
+{
+"author": {
+"display_name": "Roselien Crab"
+}
+},
+{
+"author": {
+"display_name": "Tom Defoirdt"
+}
+},
+{
+"author": {
+"display_name": "Nico Boon"
+}
+},
+{
+"author": {
+"display_name": "Willy Verstraete"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.aquaculture.2008.02.019",
+"source": {
+"display_name": "Aquaculture"
+}
+}
+},
+{
+"id": "https://openalex.org/W1997031088",
+"title": "Regulation of the Erythropoietin Gene: Evidence That the Oxygen Sensor Is a Heme Protein",
+"publication_year": 1988,
+"cited_by_count": 1147,
+"doi": "https://doi.org/10.1126/science.2849206",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark A. Goldberg"
+}
+},
+{
+"author": {
+"display_name": "S P Dunning"
+}
+},
+{
+"author": {
+"display_name": "H. Franklin Bunn"
+}
+}
+],
+"abstract": "Erythropoietin (Epo), the hormone that stimulates red blood cell production, is synthesized in the kidney and liver in response to hypoxia. The human hepatoma cell line Hep3B regulates its production of Epo in a physiologic manner. Either hypoxia or cobalt chloride markedly increases expression of Epo mRNA as well as production of biologically active and immunologically distinct Epo protein. New protein synthesis is required before the induction of increased levels of hypoxia- or cobalt-induced Epo mRNA. Hypoxia, cobalt chloride, and nickel chloride appear to stimulate Epo production through a common pathway. The inhibition of Epo production at low partial pressures of oxygen by carbon monoxide provides evidence that a heme protein is integrally involved in the oxygen-sensing mechanism. This hypothesis is further supported by the finding that when heme synthesis is blocked, hypoxia-, cobalt-, and nickel-induced Epo production are all markedly inhibited. A model is proposed in which a ligand-dependent conformational change in a heme protein accounts for the mechanism by which hypoxia as well as cobalt and nickel stimulate the production of Epo.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.2849206",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2152540599",
+"title": "Reactive Oxygen Species in Plant Cell Death",
+"publication_year": 2006,
+"cited_by_count": 1142,
+"doi": "https://doi.org/10.1104/pp.106.078295",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Frank Van Breusegem"
+}
+},
+{
+"author": {
+"display_name": "James F. Dat"
+}
+}
+],
+"abstract": "Paradoxically, death is an integral part of life. Cell death is essential for growth and development of eukaryotes, by maintaining tissue and organ homeostasis in concert with cell proliferation, growth, and differentiation. Until recently, the wide variety of cell death types reported in the literature was mostly caged in two semantic categories: apoptosis and necrosis. Discrimination between these two forms was based on the presence or absence of specific biochemical and molecular hallmarks, such as DNA laddering, cytochrome c release, caspase involvement, ATP depletion, cytoplasmic swelling, and loss of membrane integrity (Pennell and Lamb, 1997). However, over the last decade this arbitrary division had clearly become too simplistic and a more accurate description of plant cell death needed to be established (van Doorn and Woltering, 2005). To avoid a Babel confusion of languages, we propose necrosis to depict accidental cell death caused by extrinsic factors, such as phytotoxic accumulation of specific molecules after a traumatic stress event. Thus, plant cell death through necrosis is passive, indiscriminate, and often follows irreversible injury. It is characterized by a progressive loss of membrane integrity that results in swelling of the cytoplasm and release of cellular constituents. Accordingly, the terms active or programmed cell death (PCD) define any form of cell death involving a single or a series of molecular and cellular orderly processes mediated by intracellular death programs, regardless of the (external) trigger or the hallmarks it exhibits (Jacobson et al., 1997; Dangl et al., 2000). Although both cell death events are quite well defined in animals, in plants there seems to be much more overlap between the phenotypic and molecular hallmarks of necrosis and PCD, thus making it harder to discriminate between the two events. In plants, PCD can occur during many developmental processes and abiotic stress conditions. For instance, PCD has been described during hypoxia stress (Drew et al., 2000), extremes in temperature (Vacca et al., 2004), and ozone (Langebartels et al., 2002). Developmental PCD has been reported during tracheary element formation (Kuriyama and Fukuda, 2002), seed development, germination (Souter and Lindsey, 2000; Young and Gallie, 2000), and senescence processes (Gunawardena et al., 2004). However, cell death events remain best described during incompatible plant-pathogen interactions that form the basis for the hypersensitive response (HR; Pennell and Lamb, 1997). This multitude of plant PCD events clearly illustrates a functional analogy between cell death across kingdoms: sculpting and deleting structures, eliminating cells to control cell quality and quantity after trauma, and producing differentiated cells without organelles (Jacobson et al., 1997). But, is there more than just a functional similarity between PCD in plants and animals? In animals, reactive oxygen species (ROS), such as hydrogen peroxide (H2O2), superoxide ion, and nitric oxide (NO) are well-recognized triggers of cell death (Jabs, 1999). In contrast, involvement of these molecules during plant PCD was, for a long time, rather hypothetical. In addition to the lack of accurate and quantifiable detection methods, the inherent toxic nature of ROS masked their underlying function in various signaling networks. Only recently, the prominent role of ROS has been revealed in the induction, signaling, and execution of plant cell death. The initial phenotypic and pharmacological evidence for ROS signaling during plant PCD has been confirmed genetically with the identification of Arabidopsis (Arabidopsis thaliana) mutants incapable either of arresting ROS-driven PCD or of undergoing a PCD despite high ROS levels. Recently, the first genes involved in ROS perception and signal transduction have been identified and now we are faced with the challenge of uncovering the other players in the gene regulatory network of ROS-dependent cell death. In this update, we will describe the current knowledge on ROS homeostasis and cell death events in plants. Life under aerobic conditions is intimately linked with ROS production. Indeed, ROS are generated as by-products of the most essential energy-generating processes, photosynthesis and respiration. Together with an extensive battery of oxidases, chloroplasts, peroxisomes, and mitochondria are the main organellar ROS producers (Vranová et al., 2002; Apel and Hirt, 2004). Despite an efficient antioxidant machinery in these organelles, subtle changes in ROS homeostasis are inevitable (Foyer and Noctor, 2005). When the increase in ROS is relatively small, the housekeeping antioxidant capacity is sufficient to reset the original balance between ROS production and scavenging, thus reestablishing redox homeostasis. Under growth-limiting environmental conditions, this delicate redox balance is easily disturbed, potentially leading to a significant ROS accumulation. In fact, a 3- to 10-fold increase in ROS levels has been calculated under stress conditions (Polle, 2001). Thus, it is not surprising that a transient oxidative burst and a subsequent temporary shift in the intracellular redox state are common features of both biotic and abiotic stress responses (Dat et al., 2000; Mittler et al., 2004). Under unfavorable environmental conditions, such as temperature extremes, drought, or salt stress, the rate of carbon fixation is limited, causing an increase in photoinhibition potentially steering the photosystem toward overproduction of superoxide radicals and H2O2 (Foyer and Noctor, 2005). Similarly during ozone exposure, ROS are generated following the entry of ozone through the stomata and its conversion in the leaf apoplast, eventually leading to the formation of HR-like lesions (Pellinen et al., 1999; Rao and Davis, 2001). Furthermore, most incompatible plant-pathogen interactions are typified by a biphasic oxidative burst during which both infected and adjacent cells are sacrificed to limit pathogen spreading (Doke, 1997; Draper, 1997). The accumulation of ROS toward the apoplast is considered to originate mainly from an increased activity of apoplastic peroxidases, amine oxidases, and an NADPH-oxidase complex coupled to a decrease in cellular ROS-scavenging capacity (Bolwell, 1999; Mittler et al., 1999; Torres and Dangl, 2005). At high concentrations (oxidative stress), the various ROS can certainly behave as extremely reactive molecules. Their ability to react indiscriminately with almost all cellular components provokes, among others, destructive protein modifications as well as mutagenic DNA strand breaks, purine oxidations, and protein-DNA cross links (Beckman and Ames, 1997; Berlett and Stadtman, 1997). Lipid peroxidation, in both cellular and organellar membranes, takes place when above-threshold ROS levels are reached, thereby not only directly affecting normal cellular functioning, but also aggravating the oxidative stress through production of lipid-derived radicals (Montillet et al., 2005). Consequently, the cellular damage resulting from high ROS levels shows some of the typical hallmarks of necrosis, because phytotoxic levels of oxidants indiscriminately attack cellular constituents, leading to membrane leakage and cell lysis. To avoid such collateral damage, a tight regulation of ROS homeostasis is necessary, which is provided by a complex gene network that operates in all subcellular compartments and through complex feed-forward/feed-back loops between oxidants and scavengers. As an illustration of this complexity, at least 158 genes in the Arabidopsis genome specifically master the spatio-temporal network of ROS production and scavenging (Mittler et al., 2004). Simultaneously, the tight ROS homeostasis regulation also creates a baseline on which spikes of ROS can signal in different cellular processes. In addition, depending on their type and their subcellular production sites, ROS may determine the specificity of ensuing cellular responses. Although the underlying signaling function of ROS has long been masked by the inherent toxic nature of oxidants, their triggering ability during various developmental processes and environmental stress responses is now widely recognized (Foyer and Noctor, 2005). The first indications for an involvement of ROS in PCD were based mainly on spatio-temporal correlations between increased ROS levels and cell death. The initial experimental evidence that ROS also acted as a signal in plant PCD was obtained in cell suspensions by demonstrating that H2O2-induced cell death could be blocked by cycloheximide and protease inhibitors (Levine et al., 1994). Since then, there has been ever growing support for a key role for ROS as triggers of PCD. Whereas initial results were generally obtained by exogenous application of oxidants, more recently, transgenic plants with perturbed levels of cellular antioxidants and mutants unable to stop the initiation or propagation of ROS-driven cell death have elegantly demonstrated the important role of ROS in the initiation phase of different plant PCD events (Mittler and Rizhsky, 2000; Lorrain et al., 2003). The best studied examples of ROS-derived PCD are those following the typical biphasic oxidative burst during both the HR and ozone stress. The ensuing cell death is characterized by discrete cellular lesions that are generally preceded by the appearance of several hallmarks of PCD, such as chromatin condensation, DNA laddering, and cytochrome c release (Lam, 2004). Moreover, these features can be halted by administrating either high concentrations of antioxidants or inhibitors of both translation and transcription and of known signal transducing components, such as kinases or phytohormones. Accordingly, transgenic plants with low or high levels of several antioxidants (superoxide dismutase, catalase, and ascorbate peroxidase) also exhibit an altered response to both pathogen- and ozone-driven PCD, again demonstrating the crucial importance of a tightly orchestrated redox balance (Van Camp et al., 1994; Örvar et al., 1997; Mittler et al., 1999). Further evidence for a ROS-dependent PCD pathway in plants has been provided by transgenic plants deficient in catalase (Cat1AS), the major H2O2-scavenging enzyme. In Cat1AS leaves of tobacco (Nicotiana tabacum), accumulation of photorespiratory H2O2 induced an active cell death of leaf palisade parenchyma cells. In addition to the presence of several PCD hallmarks, this high light-driven cell death could be blocked by infiltration of various antagonists of HR-like PCD (Dat et al., 2003). Interestingly, we have also been able to uncouple a necrosis-like response, provoked by continuous high light-dependent H2O2 accumulation, from PCD triggered by a transient, nonlethal, in planta ROS accumulation. The short H2O2 pulse sufficient to induce PCD in leaves had a lipoxygenase-dependent oxylipin signature similar to that induced by a pathogenic elicitor (cryptogein). In contrast, the continuous H2O2 accumulation generated by long-term high light exposure or H2O2 feeding led to necrosis and ROS-mediated lipid peroxidation (Montillet et al., 2005). The existence of a dose-dependent ROS threshold below which PCD will be triggered and above which necrotic cell death will prevail might be the reason for the overwhelming effect that phytotoxic ROS levels have on PCD hallmarks. Alternatively, similarly to what is reported in animals, high doses of oxidants might inhibit components of the PCD pathway (Kazzaz et al., 1996). Complementary to the data provided by transgenic plants, a number of Arabidopsis mutants have demonstrated the specificity in the signaling capacity of different ROS in initiating PCD. In two mutants of Arabidopsis, lesion-stimulating disease1 (lsd1) and radical-induced cell death1 (rcd1), elevated ROS levels are necessary and sufficient to induce spreading of cell death (Jabs et al., 1996; Overmyer et al., 2000; Mateo et al., 2004). The conditional fluorescent (flu) mutant of Arabidopsis that generates singlet oxygen upon a dark-to-light shift initiates a cell death response immediately after the release of singlet oxygen (op den Camp et al., 2003). Singlet oxygen is interpreted differently at the molecular level than H2O2 and superoxide, thus providing further evidence for a selective signaling effect of various ROS in plants (Danon et al., 2005). The ozone-sensitive mutant vitamin c-1 (vtc-1), deficient in l-ascorbic acid, shows small patches of spontaneous lesions on its leaves (Pavet et al., 2005). These lesions were attributed to changes in redox homeostasis rather than to H2O2, as evidenced by lower ascorbate levels in vtc mutants than in the wild-type plants (Pavet et al., 2005). Finally, the localized expression pattern of the copper amine oxidase-encoding gene ATAO1, which produces H2O2 associated with PCD in lateral root cap cells and developing tracheary elements, also hints to H2O2 as a trigger for certain developmental cell death processes (Møller and McPherson, 1998). In summary, various ROS species and cellular redox changes can trigger different signaling cascades leading to PCD. However, the understanding of how ROS signals are perceived and transduced is still in its infancy. In animal cells, mitochondria have long been recognized as central players in ROS-dependent apoptotic cell death. One key event is the release of cytochrome c necessary for caspase activation that precedes mitochondrial membrane depolarization and nuclear condensation as well as other hallmarks of apoptosis (Fleury et al., 2002). In plants, mitochondria may also serve as first relay stations where the initial alteration in ROS homeostasis is amplified, triggering cytochrome c release through mitochondrial transition pore opening and morphological changes (Tiwari et al., 2002; Dat et al., 2003; Casolo et al., 2005; Yoshinaga et al., 2005). The role of mitochondria is further corroborated by the up-regulation of both manganese superoxide dismutase and the alternative oxidase mitochondrial antioxidant genes early during ROS-driven PCD (Robson and Vanlerberghe, 2002; Dat et al., 2003). In plants, besides mitochondria, chloroplasts are also important ROS suppliers, and they may generate intermediate signals involved in PCD. For example, during cryptogein-induced PCD, an H2O2-dependent activation of lipoxygenases targets chloroplastic polyunsaturated fatty acids, releasing oxylipins that are sufficient for inducing PCD (Rustérucci et al., 1999; Maccarrone et al., 2000; Montillet et al., 2005). A plastid involvement in PCD is further substantiated by the ectopic expression in the chloroplasts of mammalian antiapoptotic B-cell leukemia/lymphoma (BCL2) members, which protect transgenic tobacco plants from herbicide-induced PCD (Chen and Dickman, 2004). Finally, recent data on the role of phytochrome signaling during the establishment of the HR clearly implicate the necessity for a chloroplastic factor in the pathway leading to the HR (Genoud et al., 2002; Karpinski et al., 2003). Thus, in addition to the recognized participation of mitochondria in PCD, an active involvement of chloroplast-derived signals is also primordial during plant PCD. Schematic representation of ROS-dependent cell death pathways. Environmental and developmental changes stimulate the production of ROS through various organelles and enzymes. This initial increase in ROS levels may be further enhanced by various relay and production centers. Sustained ROS production provokes the accumulation of phytotoxic levels of ROS leading to necrotic cell death. Transient increases may initiate signal transduction cascades involving cross talk with other phytohormones, SA, jasmonate, ethylene, and NO. This cross talk can amplify or diminish the ensuing response or channel the cascade through more specific transducer sensors and targets toward ROS-dependent and cell death-related gene expression. Besides MAPK-driven phosphorylation cascades, other regulatory posttranslational modifications, such as protein oxidation and nitrosylation might be involved in ROS-dependent cell death pathways. ETH, Ethylene; exe1, executer1; JA, jasmonic acid. One of the first genes identified in ROS-dependent cell death was isolated through a genetic screen. The Arabidopsis lsd1 mutant is unable to cope with increased superoxide levels and develops spontaneous superoxide- and SA-dependent runaway lesions (Jabs et al., 1996). LSD1 encodes a zinc-finger protein that, together with two other zinc-finger proteins (LOL1 and LOL2), could act as a molecular rheostat, sensing changes in ROS homeostasis, thereby repressing a default death pathway or controlling an antideath mechanism through the regulation of cell death genes (Dietrich et al., 1997; Epple et al., 2003). The ozone-sensitive lesion mimic mutant, rcd1, also displays PCD lesions. RCD1 has been proposed to modulate the activity of target proteins through ADP ribosylation (Ahlfors et al., 2004; Overmyer et al., 2005). In a landmark paper, ROS-induced PCD has recently been shown not to be mediated by photooxidative damage but through a genetically determined PCD pathway (Wagner et al., 2004). In fact, inactivation of the Arabidopsis Executer1 gene completely abolished singlet oxygen-induced cell death (Wagner et al., 2004). This hitherto unknown nucleus-encoded chloroplastic protein might perceive nonscavenged singlet oxygen species within the chloroplast. Whether Executer1 is specifically involved in singlet oxygen perception or also in sensing other ROS species remains to be tested. Other important stress signal transducers include mitogen-activated protein kinases (MAPKs) that act upstream of the oxidative burst during ozone treatment and the HR (Ren et al., 2002; Samuel and Ellis, 2002). However, MAPKs might also work downstream in ROS-dependent cell death events. The primary ROS-activated tobacco MAPK is the SA-induced protein kinase, which is required during harpin-dependent PCD (Samuel et al., 2005). A MAPKKK of alfalfa (Medicago sativa) activates cell death induced by H2O2 through a specific MAPK-scaffolding action (Nakagami et al., 2004). Overlapping features of animal and plant PCD have also inspired different functional approaches by introducing animal genes into plants to gather mechanistic insight into oxidative stress-dependent cell death events. No obvious homologs of the BCL-like animal cell death suppressors have been identified in plant genomes to date; nevertheless, protection against mitochondrial and chloroplast-derived ROS-dependent cell death is conferred by their overproduction in tobacco. Although functional plant homologs have been successful in protecting against ROS-mediated PCD in the transgenic lines, their existence remains unclear (Mitsuhara et al., 1999; Chen and Dickman, 2004). However, recently an evolutionarily conserved Arabidopsis BCL2-associated athanogene protein has been shown to be induced by H2O2 and capable of provoking PCD in both yeast (Saccharomyces cerevisiae) and plants (Kang et al., 2006). Research on redox-dependent PCD has demonstrated that when ROS production exceeds the cellular scavenging ROS levels may above two different threshold levels both leading to cell death. ROS accumulation will to phytotoxic levels indiscriminately and and This type of ROS-dependent cell death to a necrotic and is under conditions leakage from together with antioxidant Under many abiotic stress conditions, cell death execution is through this ROS When the accumulation of ROS is to the cell changes in cellular redox homeostasis to on a signaling leading to PCD, as during the The recent identification of plant genes involved in ROS-dependent PCD is the of a during which the of the gene regulatory network that this mechanism will be that functional of animal cell death genes could be identified in plants on the basis of has Until homologs of recognized apoptotic such as or BCL2-associated have been in plants. Thus, current are on the of mutant and functional for ROS-induced cell death and of the reported to or induce PCD in Arabidopsis mutants will increase the number of genes in the plant PCD pathway have identified of genes that are induced by ROS signals et al., den Camp et al., 2003; et al., 2003; et al., 2005; et al., 2006). these a of genes involved in early ROS perception and transduction will be in which these genes are either or and for their to modulate ROS-dependent cell will in their This together with the of target proteins that regulatory posttranslational modifications, such as protein oxidation and nitrosylation during cell will to a understanding of cell death in plants. The and for and of the and for in",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1104/pp.106.078295",
+"source": {
+"display_name": "PLANT PHYSIOLOGY"
+}
+}
+},
+{
+"id": "https://openalex.org/W2084295877",
+"title": "Mechanisms of oxidative stress in plants: From classical chemistry to cell biology",
+"publication_year": 2014,
+"cited_by_count": 1120,
+"doi": "https://doi.org/10.1016/j.envexpbot.2014.06.021",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Vadim V. Demidchik"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.envexpbot.2014.06.021",
+"source": {
+"display_name": "Environmental and Experimental Botany"
+}
+}
+},
+{
+"id": "https://openalex.org/W2166359904",
+"title": "The clinical impact of bacterial biofilms",
+"publication_year": 2011,
+"cited_by_count": 1119,
+"doi": "https://doi.org/10.4248/ijos11026",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Niels Høiby"
+}
+},
+{
+"author": {
+"display_name": "Oana Ciofu"
+}
+},
+{
+"author": {
+"display_name": "Helle Krogh Johansen"
+}
+},
+{
+"author": {
+"display_name": "Zhijun Song"
+}
+},
+{
+"author": {
+"display_name": "Claus Ernst Moser"
+}
+},
+{
+"author": {
+"display_name": "Peter Østrup Jensen"
+}
+},
+{
+"author": {
+"display_name": "Søren Molin"
+}
+},
+{
+"author": {
+"display_name": "Michael Givskov"
+}
+},
+{
+"author": {
+"display_name": "Tim Tolker‐Nielsen"
+}
+},
+{
+"author": {
+"display_name": "Thomas Bjarnsholt"
+}
+}
+],
+"abstract": "Bacteria survive in nature by forming biofilms on surfaces and probably most, if not all, bacteria (and fungi) are capable of forming biofilms. A biofilm is a structured consortium of bacteria embedded in a self-produced polymer matrix consisting of polysaccharide, protein and extracellular DNA. Bacterial biofilms are resistant to antibiotics, disinfectant chemicals and to phagocytosis and other components of the innate and adaptive inflammatory defense system of the body. It is known, for example, that persistence of staphylococcal infections related to foreign bodies is due to biofilm formation. Likewise, chronic Pseudomonas aeruginosa lung infections in cystic fibrosis patients are caused by biofilm growing mucoid strains. Gradients of nutrients and oxygen exist from the top to the bottom of biofilms and the bacterial cells located in nutrient poor areas have decreased metabolic activity and increased doubling times. These more or less dormant cells are therefore responsible for some of the tolerance to antibiotics. Biofilm growth is associated with an increased level of mutations. Bacteria in biofilms communicate by means of molecules, which activates certain genes responsible for production of virulence factors and, to some extent, biofilm structure. This phenomenon is called quorum sensing and depends upon the concentration of the quorum sensing molecules in a certain niche, which depends on the number of the bacteria. Biofilms can be prevented by antibiotic prophylaxis or early aggressive antibiotic therapy and they can be treated by chronic suppressive antibiotic therapy. Promising strategies may include the use of compounds which can dissolve the biofilm matrix and quorum sensing inhibitors, which increases biofilm susceptibility to antibiotics and phagocytosis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4248/ijos11026",
+"source": {
+"display_name": "International Journal of Oral Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2111293030",
+"title": "Cytosolic Ascorbate Peroxidase 1 Is a Central Component of the Reactive Oxygen Gene Network of Arabidopsis",
+"publication_year": 2005,
+"cited_by_count": 1109,
+"doi": "https://doi.org/10.1105/tpc.104.026971",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sholpan Davletova"
+}
+},
+{
+"author": {
+"display_name": "Ludmila Rizhsky"
+}
+},
+{
+"author": {
+"display_name": "Hongjian Liang"
+}
+},
+{
+"author": {
+"display_name": "Zhong Shengqiang"
+}
+},
+{
+"author": {
+"display_name": "David J. Oliver"
+}
+},
+{
+"author": {
+"display_name": "Jesse Coutu"
+}
+},
+{
+"author": {
+"display_name": "Vladimir Shulaev"
+}
+},
+{
+"author": {
+"display_name": "Karen A. Schlauch"
+}
+},
+{
+"author": {
+"display_name": "Ron Mittler"
+}
+}
+],
+"abstract": "Reactive oxygen species (ROS), such as O2- and H2O2, play a key role in plant metabolism, cellular signaling, and defense. In leaf cells, the chloroplast is considered to be a focal point of ROS metabolism. It is a major producer of O2- and H2O2 during photosynthesis, and it contains a large array of ROS-scavenging mechanisms that have been extensively studied. By contrast, the function of the cytosolic ROS-scavenging mechanisms of leaf cells is largely unknown. In this study, we demonstrate that in the absence of the cytosolic H2O2-scavenging enzyme ascorbate peroxidase 1 (APX1), the entire chloroplastic H2O2-scavenging system of Arabidopsis thaliana collapses, H2O2 levels increase, and protein oxidation occurs. We further identify specific proteins oxidized in APX1-deficient plants and characterize the signaling events that ensue in knockout-Apx1 plants in response to a moderate level of light stress. Using a dominant-negative approach, we demonstrate that heat shock transcription factors play a central role in the early sensing of H2O2 stress in plants. Using knockout plants for the NADPH oxidase D protein (knockout-RbohD), we demonstrate that RbohD might be required for ROS signal amplification during light stress. Our study points to a key role for the cytosol in protecting the chloroplast during light stress and provides evidence for cross-compartment protection of thylakoid and stromal/mitochondrial APXs by cytosolic APX1.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1105/tpc.104.026971",
+"source": {
+"display_name": "The Plant Cell"
+}
+}
+}
+]
+}

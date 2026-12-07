@@ -1,0 +1,1691 @@
+{
+"question": "Does mercury in fish harm fetal brain development?",
+"terms": [
+"mercury",
+"fish",
+"harm",
+"fetal",
+"brain",
+"development"
+],
+"required": [
+"mercury",
+"fish",
+"harm",
+"fetal",
+"brain",
+"development"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W78345635",
+"title": "Mercury and Abnormal Development of the Fetal Brain",
+"publication_year": 1983,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1007/978-1-59259-458-0_7",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "B. H. Choi"
+}
+}
+],
+"abstract": "There has been mounting concern about environmental pollutants as possible health hazards in recent years. Particularly alarming is the fact that some of the contaminants are found in the food we eat and in the air we breathe. Almost daily we are besieged with reports of environmental contamination of one kind or another, possibly affecting the lives of thousands of individuals. Although intoxications related to industrial exposures have been known for a long time, the tragic outbreaks of mercury (Hg) poisoning in Japan in the 1950s heightened our awareness of potential human intoxication by contaminants in foodstuffs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-1-59259-458-0_7",
+"source": {
+"display_name": "Humana Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2101458682",
+"title": "Deposition of Mercury in Fetal and Maternal Brain",
+"publication_year": 1972,
+"cited_by_count": 50,
+"doi": "https://doi.org/10.3181/00379727-141-36920",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M. G. Yang"
+}
+},
+{
+"author": {
+"display_name": "K. S. Krawford"
+}
+},
+{
+"author": {
+"display_name": "Joanna Garcia"
+}
+},
+{
+"author": {
+"display_name": "J. H. C. Wang"
+}
+},
+{
+"author": {
+"display_name": "K. Y. Lei"
+}
+}
+],
+"abstract": "Ten 16-day pregnant rats were force-fed a tracer-dose of 203Hg as methyl mercury chloride. The rat was then killed at 1, 2, 4 or 5 days after force-feeding and the 10 maternal brains as well as the 114 fetal brains were each separated into several brain parts. The uptake of mercury in the maternal brain was greatest in the cerebrum followed in decreasing order by cerebellum, pons plus midbrain, medulla, and hypothalamus. The uptake expressed as a percentage of the dose remained essentially the same throughout the 5-day period after force-feeding. In the fetal brain the uptake however increased more than 3-fold from day 17 to day 21 of fetal life. Expressed on the basis of % of dose per g tissue, the fetal cerebellum contained the highest concentration of mercury when compared to either fetal cerebrum or pons, midbrain plus medulla, or to any maternal brain parts. The total fetal brain mass from an average litter accumulated, during the first 2 days after force-feeding, approximately the same percentage of the dose as in the mother's brain. However, during the following 3 days, the total brain mass of each litter had 2.5 to 3.5 times the uptake level in the mother's brain.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3181/00379727-141-36920",
+"source": {
+"display_name": "Experimental Biology and Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W2041162236",
+"title": "MRI of normal fetal brain development",
+"publication_year": 2006,
+"cited_by_count": 262,
+"doi": "https://doi.org/10.1016/j.ejrad.2005.11.020",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniela Prayer"
+}
+},
+{
+"author": {
+"display_name": "Gregor J. Kasprian"
+}
+},
+{
+"author": {
+"display_name": "Elisabeth Krampl"
+}
+},
+{
+"author": {
+"display_name": "Barbara Ulm"
+}
+},
+{
+"author": {
+"display_name": "Linde Witzani"
+}
+},
+{
+"author": {
+"display_name": "L. Prayer"
+}
+},
+{
+"author": {
+"display_name": "Peter Christian Brugger"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ejrad.2005.11.020",
+"source": {
+"display_name": "European Journal of Radiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W82472414",
+"title": "Fetale Hirnentwicklung und Programmierung von zerebralen Funktionsstörungen: Einfluss von pränataler Mangelernährung, Stress und Glukokortikoiden",
+"publication_year": 2007,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.1007/s00129-007-1969-8",
+"type": "article",
+"language": "de",
+"authorships": [
+{
+"author": {
+"display_name": "Matthias Georg Schwab"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00129-007-1969-8",
+"source": {
+"display_name": "Der Gynäkologe"
+}
+}
+},
+{
+"id": "https://openalex.org/W1981148217",
+"title": "Fetal Brain Behavior and Cognitive Development",
+"publication_year": 2000,
+"cited_by_count": 184,
+"doi": "https://doi.org/10.1006/drev.1999.0486",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rhawn Joseph"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1006/drev.1999.0486",
+"source": {
+"display_name": "Developmental Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W1996341174",
+"title": "Fetal and neonatal origins of altered brain development",
+"publication_year": 2005,
+"cited_by_count": 380,
+"doi": "https://doi.org/10.1016/j.earlhumdev.2005.07.004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sandra M. Rees"
+}
+},
+{
+"author": {
+"display_name": "Terrie Eleanor Inder"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.earlhumdev.2005.07.004",
+"source": {
+"display_name": "Early Human Development"
+}
+}
+},
+{
+"id": "https://openalex.org/W2033616801",
+"title": "Vitamin D in fetal brain development",
+"publication_year": 2011,
+"cited_by_count": 162,
+"doi": "https://doi.org/10.1016/j.semcdb.2011.05.004",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Darryl Walter Eyles"
+}
+},
+{
+"author": {
+"display_name": "Thomas H.J. Burne"
+}
+},
+{
+"author": {
+"display_name": "John Joseph McGrath"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.semcdb.2011.05.004",
+"source": {
+"display_name": "Seminars in Cell and Developmental Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2163385548",
+"title": "Fetal Infections and Brain Development",
+"publication_year": 2009,
+"cited_by_count": 95,
+"doi": "https://doi.org/10.1016/j.clp.2009.06.005",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "James F. Bale"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.clp.2009.06.005",
+"source": {
+"display_name": "Clinics in Perinatology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1998426079",
+"title": "Does moderate drinking harm the fetal brain? Insights from animal models",
+"publication_year": 2012,
+"cited_by_count": 212,
+"doi": "https://doi.org/10.1016/j.tins.2012.01.006",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Carlos Fernando Valenzuela"
+}
+},
+{
+"author": {
+"display_name": "Russell A. Morton"
+}
+},
+{
+"author": {
+"display_name": "Marvin Rafael Diaz"
+}
+},
+{
+"author": {
+"display_name": "Lauren A. Topper"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.tins.2012.01.006",
+"source": {
+"display_name": "Trends in Neurosciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2033079710",
+"title": "The Chemical Form of Mercury in Fish",
+"publication_year": 2003,
+"cited_by_count": 1453,
+"doi": "https://doi.org/10.1126/science.1085941",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hugh H. Harris"
+}
+},
+{
+"author": {
+"display_name": "Ingrid J. Pickering"
+}
+},
+{
+"author": {
+"display_name": "Graham Neil George"
+}
+}
+],
+"abstract": "The primary dietary source of neurotoxic mercury compounds is via the ingestion of methylmercury species accumulated in fish. Methylmercury from fish has been linked to neurological damage (Minamata disease) (1) and increased risk of myocardial infarction (2). Despite its importance, the complete chemical identity of the mercury coordination in animal tissue remains unknown. The toxic properties of any element are critically dependant on molecular form; for example, dialkylmercury derivatives are toxic at such low levels that they are considered supertoxic, whereas mercuric selenide has a relatively low toxicity and accumulates as an apparently benign detoxification product in marine mammals (3). Knowing the chemical nature of a potential toxicant is, thus, essential to understanding its toxic properties. Mercury is very flexible in its coordination of nonmetallic elements, with structurally characterized species exhibiting coordination numbers between two and eight (4). X-ray absorption spectroscopy (XAS) is ideally suited to identification of chemical forms in situ, but it previously has not been much applied to molecular toxicology.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1085941",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2018440098",
+"title": "Oligodendrocyte development and the onset of myelination in the human fetal brain",
+"publication_year": 2009,
+"cited_by_count": 403,
+"doi": "https://doi.org/10.3389/neuro.05.005.2009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Igor Jakovčevski"
+}
+},
+{
+"author": {
+"display_name": "Radmila Filipovic"
+}
+},
+{
+"author": {
+"display_name": "Zhicheng Mo"
+}
+},
+{
+"author": {
+"display_name": "Sonja Rakić"
+}
+},
+{
+"author": {
+"display_name": "Nada Zečević"
+}
+}
+],
+"abstract": "Oligodendrocytes are cells that myelinate axons, providing saltatory conduction of action potentials and proper function of the central nervous system. Myelination begins prenatally in the human, and the sequence of oligodendrocyte development and the onset of myelination are not thoroughly investigated. This knowledge is important to better understand human diseases, such as periventricular leukomalacia, one of the leading causes of motor deficit in premature babies, and demyelinating disorders such as multiple sclerosis (MS). In this review we discuss the spatial and temporal progression of oligodendrocyte lineage characterized by the expression of specific markers and transcription factors in the human fetal brain from the early embryonic period (5 gestational weeks, gw) until midgestation (24 gw). Our in vitro evidence indicated that a subpopulation of human oligodendrocytes may have dorsal origin, from cortical radial glia cells, in addition to their ventral telencephalic origin. Furthermore, we demonstrated that the regulation of myelination in the human fetal brain includes positive and negative regulators. Chemokines, such as CXCL1, abundant in proliferative zones during brain development and in regions of remyelination in adult, are discussed in the view of their potential roles in stimulating oligodendrocyte development. Other signals are inhibitory and may include, but are not limited to, polysialic acid modification of the neural cell adhesion molecule on axons. Overall, important differences in temporal and spatial distribution and regulatory signals for oligodendrocyte differentiation exist between human and rodent brains. Those differences may underlie the unique susceptibility of humans to demyelinating diseases, such as MS.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/neuro.05.005.2009",
+"source": {
+"display_name": "Frontiers in Neuroanatomy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2995987390",
+"title": "Prenatal stress: Effects on fetal and child brain development",
+"publication_year": 2019,
+"cited_by_count": 426,
+"doi": "https://doi.org/10.1016/bs.irn.2019.11.002",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexandra Lautarescu"
+}
+},
+{
+"author": {
+"display_name": "Michael Craig"
+}
+},
+{
+"author": {
+"display_name": "Vivette A. S. Glover"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/bs.irn.2019.11.002",
+"source": {
+"display_name": "International review of neurobiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2471694588",
+"title": "Development of the Fetal Brain",
+"publication_year": 1982,
+"cited_by_count": 25,
+"doi": "https://doi.org/10.1056/nejm198208263070927",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John M. Goldenring"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1056/nejm198208263070927",
+"source": {
+"display_name": "New England Journal of Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W2112162189",
+"title": "Roles of the placenta in fetal brain development",
+"publication_year": 2011,
+"cited_by_count": 91,
+"doi": "https://doi.org/10.1073/pnas.1112239108",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lori M. Zeltser"
+}
+},
+{
+"author": {
+"display_name": "Rudolph L. Leibel"
+}
+}
+],
+"abstract": "Redirection and acceleration of technological change through policy intervention is essential for addressing climate change and other sustainability challenges. We offer frameworks to conceptualize and model ex ante how local interventions can ...To address global sustainability challenges, (public) policy interventions are needed to induce or accelerate technological change. While most policy interventions occur on the local level, their innovation effects can spill over to other jurisdictions, ...",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1073/pnas.1112239108",
+"source": {
+"display_name": "Proceedings of the National Academy of Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2106976893",
+"title": "Methylomic trajectories across human fetal brain development",
+"publication_year": 2015,
+"cited_by_count": 313,
+"doi": "https://doi.org/10.1101/gr.180273.114",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Helen Spiers"
+}
+},
+{
+"author": {
+"display_name": "Eilis J. Hannon"
+}
+},
+{
+"author": {
+"display_name": "Leonard C. Schalkwyk"
+}
+},
+{
+"author": {
+"display_name": "Rebecca G. Smith"
+}
+},
+{
+"author": {
+"display_name": "Chloe C. Y. Wong"
+}
+},
+{
+"author": {
+"display_name": "Michael C. O’Donovan"
+}
+},
+{
+"author": {
+"display_name": "Nicholas J. Bray"
+}
+},
+{
+"author": {
+"display_name": "Jonathan S. Mill"
+}
+}
+],
+"abstract": "Epigenetic processes play a key role in orchestrating transcriptional regulation during development. The importance of DNA methylation in fetal brain development is highlighted by the dynamic expression of de novo DNA methyltransferases during the perinatal period and neurodevelopmental deficits associated with mutations in the methyl-CpG binding protein 2 (MECP2) gene. However, our knowledge about the temporal changes to the epigenome during fetal brain development has, to date, been limited. We quantified genome-wide patterns of DNA methylation at ∼ 400,000 sites in 179 human fetal brain samples (100 male, 79 female) spanning 23 to 184 d post-conception. We identified highly significant changes in DNA methylation across fetal brain development at >7% of sites, with an enrichment of loci becoming hypomethylated with fetal age. Sites associated with developmental changes in DNA methylation during fetal brain development were significantly underrepresented in promoter regulatory regions but significantly overrepresented in regions flanking CpG islands (shores and shelves) and gene bodies. Highly significant differences in DNA methylation were observed between males and females at a number of autosomal sites, with a small number of regions showing sex-specific DNA methylation trajectories across brain development. Weighted gene comethylation network analysis (WGCNA) revealed discrete modules of comethylated loci associated with fetal age that are significantly enriched for genes involved in neurodevelopmental processes. This is, to our knowledge, the most extensive study of DNA methylation across human fetal brain development to date, confirming the prenatal period as a time of considerable epigenomic plasticity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1101/gr.180273.114",
+"source": {
+"display_name": "Genome Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2152791016",
+"title": "Transplacental thyroxine and fetal brain development",
+"publication_year": 2003,
+"cited_by_count": 94,
+"doi": "https://doi.org/10.1172/jci18236",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "R. Thomas Zoeller"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1172/jci18236",
+"source": {
+"display_name": "Journal of Clinical Investigation"
+}
+}
+},
+{
+"id": "https://openalex.org/W1977677577",
+"title": "Maternal thyroid hormones early in pregnancy and fetal brain development",
+"publication_year": 2004,
+"cited_by_count": 691,
+"doi": "https://doi.org/10.1016/j.beem.2004.03.012",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gabriella Morreale de Escobar"
+}
+},
+{
+"author": {
+"display_name": "María-Jesús Obregón"
+}
+},
+{
+"author": {
+"display_name": "Francisco Escobar del Rey"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.beem.2004.03.012",
+"source": {
+"display_name": "Best Practice & Research Clinical Endocrinology & Metabolism"
+}
+}
+},
+{
+"id": "https://openalex.org/W2080542894",
+"title": "Modeling the Elimination of Mercury by Fish",
+"publication_year": 1997,
+"cited_by_count": 347,
+"doi": "https://doi.org/10.1021/es960609t",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marc J. Trudel"
+}
+},
+{
+"author": {
+"display_name": "Joseph B. Rasmussen"
+}
+}
+],
+"abstract": "Mass balance models can be used to predict mercury accumulation in fish. However, factors influencing mercury elimination, an essential parameter of the mass balance model, are poorly understood. We developed a general model of mercury elimination from fish using literature data. Our analysis showed that short-term experiments (<90 days) overestimated the elimination rate of mercury and that inorganic mercury was excreted 3-fold faster than methylmercury. Both inorganic mercury and methylmercury excretion were negatively correlated to body size, but only methylmercury elimination was significantly correlated to water temperature.A general model of methylmercury excretion was developed using temperature, body size, and a dummy variable representing exposure time (acute vs chronic) as independent variables ( r 2 = 0.77). Methylmercury depuration rate was independent of mercury burden and concentration, indicating that it is a first-order process. Methylmercury elimination tended to be overestimated by a factor of 2−6 by empirical models that were published prior to this study. A field test showed that our model adequately estimated the elimination rate of methylmercury under natural conditions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/es960609t",
+"source": {
+"display_name": "Environmental Science & Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2082955509",
+"title": "Placental regulation of maternal‐fetal interactions and brain development",
+"publication_year": 2012,
+"cited_by_count": 234,
+"doi": "https://doi.org/10.1002/dneu.22045",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Elaine Y. Hsiao"
+}
+},
+{
+"author": {
+"display_name": "Paul H. Patterson"
+}
+}
+],
+"abstract": "A variety prenatal insults are associated with the incidence of neurodevelopmental disorders such as schizophrenia, autism and cerebral palsy. While the precise mechanisms underlying how transient gestational challenges can lead to later life dysfunctions are largely unknown, the placenta is likely to play a key role. The literal interface between maternal and fetal cells resides in the placenta, and disruptions to the maternal or intrauterine environment are necessarily conveyed to the developing embryo via the placenta. Placental cells bear the responsibility of promoting maternal tolerance of the semiallogeneic fetus and regulating selective permeability of nutrients, gases, and antibodies, while still providing physiological protection of the embryo from adversity. The placenta's critical role in modulating immune protection and the availability of nutrients and endocrine factors to the offspring implicates its involvement in autoimmunity, growth restriction and hypoxia, all factors associated with the development of neurological complications. In this review, we summarize primary maternal-fetal interactions that occur in the placenta and describe pathways by which maternal insults can impair these processes and disrupt fetal brain development. We also review emerging evidence for placental dysfunction in the prenatal programming of neurodevelopmental disorders.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/dneu.22045",
+"source": {
+"display_name": "Developmental Neurobiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2789662155",
+"title": "Maternal hormonal milieu influence on fetal brain development",
+"publication_year": 2018,
+"cited_by_count": 220,
+"doi": "https://doi.org/10.1002/brb3.920",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexandra Miranda"
+}
+},
+{
+"author": {
+"display_name": "Nuno Sousa"
+}
+}
+],
+"abstract": "An adverse maternal hormonal environment during pregnancy can be associated with abnormal brain growth. Subtle changes in fetal brain development have been observed even for maternal hormone levels within the currently accepted physiologic ranges. In this review, we provide an update of the research data on maternal hormonal impact on fetal neurodevelopment, giving particular emphasis to thyroid hormones and glucocorticoids. Thyroid hormones are required for normal brain development. Despite serum TSH appearing to be the most accurate indicator of thyroid function in pregnancy, maternal serum free T4 levels in the first trimester of pregnancy are the major determinant of postnatal psychomotor development. Even a transient period of maternal hypothyroxinemia at the beginning of neurogenesis can confer a higher risk of expressive language and nonverbal cognitive delays in offspring. Nevertheless, most recent clinical guidelines advocate for targeted high-risk case finding during first trimester of pregnancy despite universal thyroid function screening. Corticosteroids are determinant in suppressing cell proliferation and stimulating terminal differentiation, a fundamental switch for the maturation of fetal organs. Not surprisingly, intrauterine exposure to stress or high levels of glucocorticoids, endogenous or synthetic, has a molecular and structural impact on brain development and appears to impair cognition and increase anxiety and reactivity to stress. Limbic regions, such as hippocampus and amygdala, are particularly sensitive. Repeated doses of prenatal corticosteroids seem to have short-term benefits of less respiratory distress and fewer serious health problems in offspring. Nevertheless, neurodevelopmental growth in later childhood and adulthood needs further clarification. Future studies should address the relevance of monitoring the level of thyroid hormones and corticosteroids during pregnancy in the risk stratification for impaired postnatal neurodevelopment.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/brb3.920",
+"source": {
+"display_name": "Brain and Behavior"
+}
+}
+},
+{
+"id": "https://openalex.org/W2164948506",
+"title": "Normal Development of the Fetal Brain by MRI",
+"publication_year": 2009,
+"cited_by_count": 75,
+"doi": "https://doi.org/10.1053/j.semperi.2009.04.009",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Orit Ariel Glenn"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1053/j.semperi.2009.04.009",
+"source": {
+"display_name": "Seminars in Perinatology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2133699607",
+"title": "Fetal Glucocorticoid Exposure Is Associated with Preadolescent Brain Development",
+"publication_year": 2013,
+"cited_by_count": 232,
+"doi": "https://doi.org/10.1016/j.biopsych.2013.03.009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Elysia Poggi Davis"
+}
+},
+{
+"author": {
+"display_name": "Curt A. Sandman"
+}
+},
+{
+"author": {
+"display_name": "Claudia Buß"
+}
+},
+{
+"author": {
+"display_name": "Deborah A. Wing"
+}
+},
+{
+"author": {
+"display_name": "Kevin Head"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.biopsych.2013.03.009",
+"source": {
+"display_name": "Biological Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2071850345",
+"title": "Mercury in fish: Concentrationvs. fish size and estimates of mercury intake",
+"publication_year": 2007,
+"cited_by_count": 96,
+"doi": "https://doi.org/10.1080/02652030701387197",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maria Maddalena Storelli"
+}
+},
+{
+"author": {
+"display_name": "Grazia Barone"
+}
+},
+{
+"author": {
+"display_name": "G. Piscitelli"
+}
+},
+{
+"author": {
+"display_name": "G. Marcotrigiano"
+}
+}
+],
+"abstract": "Total mercury concentrations were determined in different fish size classes of commercial importance such as, conger eel (Conger conger), starry ray (Raja asterias), forkbeard (Phycis blennoides), frostfish (Lepidopus caudatus), striped mullet (Mullus barbatus), red gurnard (Aspitrigla cuculus) and yellow gurnard (Trigla lucerna) in order to evaluate variations in consumer exposure to mercury as a function of fish consumption of a spectrum of different sizes. The highest mean levels of total mercury were detected in conger eel (0.80 microg g(-1)) and starry ray (0.75 microg g(-1)). Forkbeard (0.67 microg g(-1)), frostfish (0.59 microg g(-1)) and striped mullet (0.55 microg g(-1)) showed slightly lower levels, while red gurnard (0.33 microg g(-1)) and yellow gurnard (0.22 microg g(-1)) exhibited the lowest concentrations. The results of linear regression analysis showed a significant relationship between mercury concentrations and fish size for all species. Consequently, dietary consumption of larger size specimens leads to an increase in the exposure level for consumers. Understanding by consumers of all factors leading to an increase of exposure to mercury is the first step to enable them to make decisions about eating fish.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/02652030701387197",
+"source": {
+"display_name": "Food Additives & Contaminants"
+}
+}
+},
+{
+"id": "https://openalex.org/W7215100217",
+"title": "Balık ve Deniz Ürünlerinde Kurşun ve Cıva",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.58830/ozgur.pub1437.c5768",
+"type": "book-chapter",
+"language": "tr",
+"authorships": [
+{
+"author": {
+"display_name": "Soner Tutun"
+}
+}
+],
+"abstract": "Günümüz beslenmesinde balık ve diğer deniz ürünleri çok önemli hale gelmiştir. Özellikle yüksek protein ve çoklu doymamış yağ asitleri içeriği nedeniyle geniş kitleler tarafından tüketilme sebepleri arasındadır. Artan sanayileşmeyle birlikte genellikle yakındaki su kütlelerine boşaltılan ve önemli deniz ürünlerinin zarar görmesine yol açan büyük miktarlarda katı ve sıvı atıklarda artış gözlenmektedir. Bu durumda canlıların doku ve organlarında kurşun ve cıva gibi ağır metallerin birikimi sonucu insan sağlığı da tehlikeye girmektedir. Bu yüzden balık ve deniz ürünlerinden kaynaklanan ağır metallerin ekolojik riskinin değerlendirilmesi halk sağlığı açısından önemli bir role sahiptir. Komisyon Yönetmeliği, kurşun ve cıva metalleri dahil olmak üzere gıda maddelerindeki belirli kirleticiler için maksimum seviyeleri belirlemekte ve bu duruma karşı önlemler almaktadır. Bu kitap bölümünde balık ve diğer deniz ürünlerinde kurşun ve cıva ağır metallerinin birikmesiyle insan tüketimi sonucu sağlık riski üzerine etkileri hakkında bilgi verilecektir.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.58830/ozgur.pub1437.c5768",
+"source": {
+"display_name": "Özgür Yayınları eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2027410558",
+"title": "PRENATAL STRESSORS OF HUMAN LIFE AFFECT FETAL BRAIN DEVELOPMENT",
+"publication_year": 1994,
+"cited_by_count": 375,
+"doi": "https://doi.org/10.1111/j.1469-8749.1994.tb08192.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hans Christensen Lou"
+}
+},
+{
+"author": {
+"display_name": "Dorthe Hansen"
+}
+},
+{
+"author": {
+"display_name": "Merete Nordentoft"
+}
+},
+{
+"author": {
+"display_name": "Ole Axel Pryds"
+}
+},
+{
+"author": {
+"display_name": "Flemming Jensen"
+}
+},
+{
+"author": {
+"display_name": "Jette Nim"
+}
+},
+{
+"author": {
+"display_name": "Ralf Hetnmingsen"
+}
+}
+],
+"abstract": "SUMMARY In a population‐based study, 3021 women in a central Copenhagen district received a questionnaire on environmental and psychological factors during mid‐gestation. Of these, 70 women were selected consecutively on the basis of moderate to severe stressful life‐events (DSM‐111‐R categories 3 to 5), in combination with an inadequate social network. They were compared with 50 non‐stressed women with an intact social network. Stress and smoking significantly affected birthweight and head circumference. When birthweight was corrected, stress remained a significant determinant of small head circumference, indicating a specific effect on brain development. Stress also led to a sub‐optimal Prechtl neonatal neurological score. These findings suggest the existence of a fetal stress syndrome with adverse effects on fetal development, including deficient brain development. RÉSUMÉ Les stress prénataux de la vie journalière affectent le développemeni cérébral foetal Au cours d'une étude de population, 3021 femmes d' un district central de Copenhague reçurent un questionnaire concemam les facteurs environnementaux et psychologiques a miterme. Dans ce groupe, 70 femmes furent choisies sequentiellement sur la base d'evenements provoquant un stress modere à severe (categories 3 a 5 du DSM‐111‐R) associe a un environnement social inadapte. Elles furent comparees a 50 femmes non stressees et avec environnement social intact. Le stress et le tabac affectaient significativement le poids de naissance et le tour de tete. Aprés correction sur le poids de naissance, le stress demeurait un facteur significatif de faible tour de tête, indiquant un effet specifiqiie sur le developpemeni cérébral. Le stress produit egalement un score neurologique neonatal dc Prechtl sous‐optimal. Ces donnees suggerent I'existence d'un syndrome foetal de stress avec des effets nocifs sur le developpemeni foetal, incluant un developpemeni cérébral deficient. ZUSAMMENFASSUNG. Pránatale Stressfaktoren des täglichen Lebens beeinflussen die fetale Hirnentwicklung In eincr die gesamte Bevölkerung eines Kopenhagener Wohnbezirkes umfassenden Studie erhielten 3021 Frauen cinen Fragebogen über Umwelteinflüsse und psychologische Faktoren wahrend des zweiten Sehwangerschaftstrimesters. Von diesen wurden 70 Frauen mit maßigen bis schweren Stressercignissen (DSM‐III‐R Kategorie 3–5) in Kombinaiion mit unzureichender sozialer Absicherung ausgcwahlt. Diese wurden mit einer Gruppe von 50 nicht gestressten und sozial abgesicherten Frauen verglichen. Stress und Rauchen beeinflußten signifikant Geburtsgewicht und Kopfumfang. Nach Korrektur für das Geburtsgewicht blieb Stress ein signifikanter Faktor für den Kopfumfang, d.h. Stress hat eine spezifische Wirkung auf die Hirnentwicklung. Stress war auch die Ursache für ein nicht optimales Ergebnis beim neurologischen Neugeborenentest nach Prechtl. Diese Befunde weisen auf die Fxistcnz eines fetalen Stress‐Syndroms hin, das die fetale Entwicklung und insbesondcre die Hirnentwicklung ungünstig beeinflußt. RESUMEN Los faaores estresantes de la vida humana afectan el desarrollo del cerebro humano En un estudio de población de base, 3021 mujeres de un distrito central de Copenhague contestaron un cucstionario sobre faclores ambientales y psicológicos durante la gestación, en la mitad de la misma. De ellas, 70 mujeres fueron seleccionadas consccutivamente sobre la base de haber sufrido acontecimicntos estressantcs (DSM‐III‐R categorias 3 a 5) en combinacion con un ambiente social inadecuado. Se compararon con 50 mujeres no estressadas con un ambiente social intacto. El estress y el fumar afectaban significativamente el peso del recicn nacido y su perimetria craneal. Cuando el peso de nacimiento era corregido, el estress era el linico factor determinante de una craneoperimetria pequefla, indicando un cfecto especifico sobre el desarrollo del cerebro. El estress tambien daba lugar a un puntaje neurológico neonatál de Prechtl subóptimo. Estos hallazgos sugieren la existencia de un sindrome de estress fetal. Con efectos adversos sobre el desarrollo fetal incluyendo un desarrollo cérébral deficiente.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1469-8749.1994.tb08192.x",
+"source": {
+"display_name": "Developmental Medicine & Child Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2014897975",
+"title": "MRS of normal and impaired fetal brain development",
+"publication_year": 2006,
+"cited_by_count": 109,
+"doi": "https://doi.org/10.1016/j.ejrad.2005.11.021",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nadine J Girard"
+}
+},
+{
+"author": {
+"display_name": "Céline Fogliarini"
+}
+},
+{
+"author": {
+"display_name": "Angèle Viola"
+}
+},
+{
+"author": {
+"display_name": "Sylviane Confort-Gouny"
+}
+},
+{
+"author": {
+"display_name": "Yann Le Fur"
+}
+},
+{
+"author": {
+"display_name": "Patrick Viout"
+}
+},
+{
+"author": {
+"display_name": "Fréderique Chapon"
+}
+},
+{
+"author": {
+"display_name": "Olivier Levrier"
+}
+},
+{
+"author": {
+"display_name": "Patrick J. Cozzone"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ejrad.2005.11.021",
+"source": {
+"display_name": "European Journal of Radiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2016722237",
+"title": "Mercury in fish in Swedish lakes",
+"publication_year": 1988,
+"cited_by_count": 218,
+"doi": "https://doi.org/10.1016/0269-7491(88)90246-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lars Håkanson"
+}
+},
+{
+"author": {
+"display_name": "Åke Nilsson"
+}
+},
+{
+"author": {
+"display_name": "Tord Andersson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0269-7491(88)90246-1",
+"source": {
+"display_name": "Environmental Pollution"
+}
+}
+},
+{
+"id": "https://openalex.org/W2100737504",
+"title": "Fetal brain development in chimpanzees versus humans",
+"publication_year": 2012,
+"cited_by_count": 92,
+"doi": "https://doi.org/10.1016/j.cub.2012.06.062",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tomoko Sakai"
+}
+},
+{
+"author": {
+"display_name": "Satoshi Hirata"
+}
+},
+{
+"author": {
+"display_name": "Kohki Fuwa"
+}
+},
+{
+"author": {
+"display_name": "Keiko Sugama"
+}
+},
+{
+"author": {
+"display_name": "Kiyo Kusunoki"
+}
+},
+{
+"author": {
+"display_name": "Haruyuki Makishima"
+}
+},
+{
+"author": {
+"display_name": "Tatsuya Eguchi"
+}
+},
+{
+"author": {
+"display_name": "Shigehito Yamada"
+}
+},
+{
+"author": {
+"display_name": "Naomichi Ogihara"
+}
+},
+{
+"author": {
+"display_name": "Hideko Takeshita"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cub.2012.06.062",
+"source": {
+"display_name": "Current Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2053185143",
+"title": "Mercury-induced reproductive impairment in fish",
+"publication_year": 2009,
+"cited_by_count": 291,
+"doi": "https://doi.org/10.1897/08-151.1",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kate L. Crump"
+}
+},
+{
+"author": {
+"display_name": "Vance Lionel Trudeau"
+}
+}
+],
+"abstract": "Mercury is a potent neurotoxin, and increasing levels have led to concern for human and wildlife health in many regions of the world. During the past three decades, studies in fish have examined the effects of sublethal mercury exposure on a range of endpoints within the reproductive axis. Mercury studies have varied from highly concentrated aqueous exposures to ecologically relevant dietary exposures using levels comparable to those currently found in the environment. This review summarizes data from both laboratory and field studies supporting the hypothesis that mercury in the aquatic environment impacts the reproductive health of fish. The evidence presented suggests that the inhibitory effects of mercury on reproduction occur at multiple sites within the reproductive axis, including the hypothalamus, pituitary, and gonads. Accumulation of mercury in the fish brain has resulted in reduced neurosecretory material, hypothalamic neuron degeneration, and alterations in parameters of monoaminergic neurotransmission. At the level of the pituitary, mercury exposure has reduced and/or inactivated gonadotropin-secreting cells. Finally, studies have examined the effects of mercury on the reproductive organs and demonstrated a range of effects, including reductions in gonad size, circulating reproductive steroids, gamete production, and spawning success. Despite some variation between studies, there appears to be sufficient evidence from laboratory studies to link exposure to mercury with reproductive impairment in many fish species. Currently, the mechanisms underlying these effects are unknown; however, several physiological and cellular mechanisms are proposed within this review.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1897/08-151.1",
+"source": {
+"display_name": "Environmental Toxicology and Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W4212780264",
+"title": "COVID-19 in pregnancy: implications for fetal brain development",
+"publication_year": 2022,
+"cited_by_count": 157,
+"doi": "https://doi.org/10.1016/j.molmed.2022.02.004",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lydia L. Shook"
+}
+},
+{
+"author": {
+"display_name": "Elinor L. Sullivan"
+}
+},
+{
+"author": {
+"display_name": "Jamie Oi-Ting Lo"
+}
+},
+{
+"author": {
+"display_name": "Roy H. Perlis"
+}
+},
+{
+"author": {
+"display_name": "Andrea G. Edlow"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.molmed.2022.02.004",
+"source": {
+"display_name": "Trends in Molecular Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W4297106203",
+"title": "Fetal Brain Development in Congenital Heart Disease",
+"publication_year": 2022,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.1016/j.cjca.2022.09.020",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shabnam Peyvandi"
+}
+},
+{
+"author": {
+"display_name": "Caitlin K. Rollins"
+}
+}
+],
+"abstract": "Neurodevelopmental impairments are the most common extracardiac morbidities among patients with complex congenital heart disease (CHD) across the lifespan. Robust clinical research in this area has revealed several cardiac, medical, and social factors that can contribute to neurodevelopmental outcome in the context of CHD. Studies using brain magnetic resonance imaging (MRI) have been instrumental in identifying quantitative and qualitative difference in brain structure and maturation in this patient population. Full-term newborns with complex CHD are known to have abnormal microstructural and metabolic brain development with patterns similar to those seen in premature infants at approximately 34 to 36 weeks' gestation. With the advent of fetal brain MRI, these brain abnormalities are now documented as they begin in utero, as early as the third trimester. Importantly, disturbed brain development in utero is now known to be independently associated with neurodevelopmental outcome in early childhood, making the prenatal period an important timeframe for potential interventions. Advances in fetal brain MRI provide a robust imaging tool to use in future neuroprotective clinical trials. The causes of abnormal fetal brain development are multifactorial and include cardiovascular physiology, genetic abnormalities, placental impairment, and other environmental and social factors. This review provides an overview of current knowledge of brain development in the context of CHD, common prenatal imaging tools to evaluate the developing fetal brain in CHD, and known risk factors contributing to brain immaturity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cjca.2022.09.020",
+"source": {
+"display_name": "Canadian Journal of Cardiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2203391939",
+"title": "Influence of maternal thyroid hormones during gestation on fetal brain development",
+"publication_year": 2015,
+"cited_by_count": 578,
+"doi": "https://doi.org/10.1016/j.neuroscience.2015.09.070",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nora K. Moog"
+}
+},
+{
+"author": {
+"display_name": "Sonja Entringer"
+}
+},
+{
+"author": {
+"display_name": "Christine C. Heim"
+}
+},
+{
+"author": {
+"display_name": "Pathik D. Wadhwa"
+}
+},
+{
+"author": {
+"display_name": "Norbert Kathmann"
+}
+},
+{
+"author": {
+"display_name": "Claudia Buß"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.neuroscience.2015.09.070",
+"source": {
+"display_name": "Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W1983079724",
+"title": "Accumulation of Waterborne Mercury(II) in Specific Areas of Fish Brain",
+"publication_year": 1999,
+"cited_by_count": 50,
+"doi": "https://doi.org/10.1021/es990001v",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Claude Rouleau"
+}
+},
+{
+"author": {
+"display_name": "Kathleen Borg"
+}
+},
+{
+"author": {
+"display_name": "James Gottofrey"
+}
+},
+{
+"author": {
+"display_name": "Hans Tjälve"
+}
+}
+],
+"abstract": "We used whole-body autoradiography to study the distribution of 203 Hg(II) in the central nervous system of brown ( Salmo trutta) and rainbow ( Oncorhynchus mykiss ) trout. Fish were either exposed to waterborne Hg(II) for 7 and 21 d or they received an intravenous injection of the metal and were sacrificed 1 and 21 d later. Mercury did not accumulate in the brain after intravenous injection, indicating that the blood−brain barrier is impervious to Hg in plasma. In contrast, Hg was accumulated in specific areas of the brain (olfactory system, eminentia granulares and medulla of cerebellum, optic nerve and tectum, and rhombencephalon) and spinal cord (ventral horn ganglia) following water exposure. The specificity of the accumulation sites strongly suggests that waterborne Hg was taken up by water-exposed receptor cells of sensory nerves and subsequently transferred toward the brain by axonal transport, a normal physiological process for the transport of organelles and dissolved neuronal constituents along nerve axons. Accumulation of Hg in ventral horn ganglia is probably the result of leaching of metal from blood into muscle followed by uptake in motor plates. Axonal transport allows waterborne inorganic Hg, and possibly other xenobiotics, to circumvent the blood−brain barrier. Considering the importance of complex behavior in the life of fish, and the well-known deleterious effects of mercury on the nervous system, the toxicological significance of this uptake route needs to be assessed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/es990001v",
+"source": {
+"display_name": "Environmental Science & Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4281722162",
+"title": "Fetal Brain Development: Regulating Processes and Related Malformations",
+"publication_year": 2022,
+"cited_by_count": 136,
+"doi": "https://doi.org/10.3390/life12060809",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zvi Leibovitz"
+}
+},
+{
+"author": {
+"display_name": "Tally Lerman‐Sagie"
+}
+},
+{
+"author": {
+"display_name": "Leila Haddad"
+}
+}
+],
+"abstract": "This paper describes the contemporary state of knowledge regarding processes that regulate normal development of the embryonic-fetal central nervous system (CNS). The processes are described according to the developmental timetable: dorsal induction, ventral induction, neurogenesis, neuronal migration, post-migration neuronal development, and cortical organization. We review the current literature on CNS malformations associated with these regulating processes. We specifically address neural tube defects, holoprosencephaly, malformations of cortical development (including microcephaly, megalencephaly, lissencephaly, cobblestone malformations, gray matter heterotopia, and polymicrogyria), disorders of the corpus callosum, and posterior fossa malformations. Fetal ventriculomegaly, which frequently accompanies these disorders, is also reviewed. Each malformation is described with reference to the etiology, genetic causes, prenatal sonographic imaging, associated anomalies, differential diagnosis, complimentary diagnostic studies, clinical interventions, neurodevelopmental outcome, and life quality.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/life12060809",
+"source": {
+"display_name": "Life"
+}
+}
+},
+{
+"id": "https://openalex.org/W2255153713",
+"title": "Toxicological significance of mercury in freshwater fish",
+"publication_year": 1996,
+"cited_by_count": 327,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "J. G. Wiener"
+}
+},
+{
+"author": {
+"display_name": "Douglas J. Spry"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pubs.er.usgs.gov/publication/85651",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2154965665",
+"title": "Maternal Immune Activation Alters Fetal Brain Development through Interleukin-6",
+"publication_year": 2007,
+"cited_by_count": 1800,
+"doi": "https://doi.org/10.1523/jneurosci.2178-07.2007",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stephen E.P. Smith"
+}
+},
+{
+"author": {
+"display_name": "Jennifer S.Y. Li"
+}
+},
+{
+"author": {
+"display_name": "Krassimira A. Garbett"
+}
+},
+{
+"author": {
+"display_name": "Károly Mirnics"
+}
+},
+{
+"author": {
+"display_name": "Paul H. Patterson"
+}
+}
+],
+"abstract": "Schizophrenia and autism are thought to result from the interaction between a susceptibility genotype and environmental risk factors. The offspring of women who experience infection while pregnant have an increased risk for these disorders. Maternal immune activation (MIA) in pregnant rodents produces offspring with abnormalities in behavior, histology, and gene expression that are reminiscent of schizophrenia and autism, making MIA a useful model of the disorders. However, the mechanism by which MIA causes long-term behavioral deficits in the offspring is unknown. Here we show that the cytokine interleukin-6 (IL-6) is critical for mediating the behavioral and transcriptional changes in the offspring. A single maternal injection of IL-6 on day 12.5 of mouse pregnancy causes prepulse inhibition (PPI) and latent inhibition (LI) deficits in the adult offspring. Moreover, coadministration of an anti-IL-6 antibody in the poly(I:C) model of MIA prevents the PPI, LI, and exploratory and social deficits caused by poly(I:C) and normalizes the associated changes in gene expression in the brains of adult offspring. Finally, MIA in IL-6 knock-out mice does not result in several of the behavioral changes seen in the offspring of wild-type mice after MIA. The identification of IL-6 as a key intermediary should aid in the molecular dissection of the pathways whereby MIA alters fetal brain development, which can shed new light on the pathophysiological mechanisms that predispose to schizophrenia and autism.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1523/jneurosci.2178-07.2007",
+"source": {
+"display_name": "Journal of Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2062820559",
+"title": "Viviparity: The Maternal-Fetal Relationship in Fishes",
+"publication_year": 1981,
+"cited_by_count": 672,
+"doi": "https://doi.org/10.1093/icb/21.2.473",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John P. Wourms"
+}
+}
+],
+"abstract": "SYNOPSIS. Viviparity in the vertebrate line first makes its evolutionary appearance among fishes. It has independently evolved in a number of divergent piscine lineages. The 54 families of extant fishes that bear living young include 40 families of chondrichthyans (sharks and rays), one montypic family of coelacanths (Latimeria), and 13 families of teleosts. There is fossil evidence for viviparity in holocephalans and chondrosteans. Viviparity predominates among sharks and rays (40 families, 99 genera, 420 species) but is less widespread among teleosts (13 families, 122 genera, 510 species). Following an historical introduction, the organization of the female reproductive system, sites of gestation, developmental sequences and superfetation are considered. The evolution of viviparity establishes specialized maternal-fetal relationships, viz., 1) developmental, 2) morphological, 3) trophic, 4) osmoregulatory, 5) respiratory, 6) endocrinological, and 7) immunological. While the latter four categories are briefly noted the major emphasis is on the trophic relationship and its morphological and developmental basis. First, a general overview is presented and then the maternal-fetal trophic relationships in each of the major groups of fishes are systematically reviewed. Pertinent anatomical, histological, ultrastructural, developmental, physiological, and biochemical studies are considered. Viviparous fishes are either lecithotrophic, i.e., exclusively yolk dependent, or matrotrophic, i.e., in receipt of a continuous supply of maternal nutrients during gestation. Nutrient transfer is accomplished by 1) oophagy and adelphophagy, 2) placental analogues, and 3) the yolk sac placenta. Placental analogues include: external epithelial absorptive surfaces, e.g., skin, fins, gills; trophonemata, modifications of the uterine epithelia for the secretion of histotrophe or “uterine milk”; branchial placentae, close apposition between gill epithelia and either uterine or ovarian epithelial villi; the yolk sac; pericardial amnion and chorion; follicular pseudoplacenta, close apposition between follicle cells and embryonic absorptive epithelia; hypertrophied gut; and trophotaeniae, external rosette or ribbon-like projections of the embryonic gut. Among chondrichthyans, the yolk sac placenta (840–1,050%), trophonematal secretion and embryonic absorbtion of histotrophe (1,680–4,900%) and oophagy and adelphophagy (1.2 × 106%) are the most efficient methods of nutrient transfer. Among teleosts, the follicular pseudoplacenta (1,800–3,900%), trophotaeniae (8,400%) and absorption of ovarian histotrophe through surface epithelia and a hypertrophied gut (1,100–34,000%) are the most efficient. These values stand in contrast to the 30%40% loss of dry weight characteristic of oviparous fishes and viviparous lecithotrophes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/icb/21.2.473",
+"source": {
+"display_name": "American Zoologist"
+}
+}
+},
+{
+"id": "https://openalex.org/W2015250915",
+"title": "The effect on pregnancy outcome and fetal brain development of prenatal exrosure to mercury vapour",
+"publication_year": 1994,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1016/0378-4274(94)90466-9",
+"type": "conference-abstract",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Karin Warfvinge"
+}
+},
+{
+"author": {
+"display_name": "Maths Berlin"
+}
+},
+{
+"author": {
+"display_name": "Bengt Lögdberg"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0378-4274(94)90466-9",
+"source": {
+"display_name": "Toxicology Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W1994646433",
+"title": "Determination of mercury in fish",
+"publication_year": 1976,
+"cited_by_count": 81,
+"doi": "https://doi.org/10.1021/ac60370a016",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M. Hendzel"
+}
+},
+{
+"author": {
+"display_name": "Duncan M. Jamieson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/ac60370a016",
+"source": {
+"display_name": "Analytical Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2625681015",
+"title": "Pollutants 'may harm fetal development'",
+"publication_year": 1996,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1038/381457a0",
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Meredith Wadman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/381457a0",
+"source": {
+"display_name": "Nature"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2129735882",
+"title": "Maternal Fish Consumption, Hair Mercury, and Infant Cognition in a U.S. Cohort",
+"publication_year": 2005,
+"cited_by_count": 563,
+"doi": "https://doi.org/10.1289/ehp.8041",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Emily Oken"
+}
+},
+{
+"author": {
+"display_name": "Robert O. Wright"
+}
+},
+{
+"author": {
+"display_name": "Ken Kleinman"
+}
+},
+{
+"author": {
+"display_name": "David C. Bellinger"
+}
+},
+{
+"author": {
+"display_name": "Chitra J. Amarasiriwardena"
+}
+},
+{
+"author": {
+"display_name": "Howard Hu"
+}
+},
+{
+"author": {
+"display_name": "Janet Wilson Rich-Edwards"
+}
+},
+{
+"author": {
+"display_name": "Matthew W. Gillman"
+}
+}
+],
+"abstract": "Fish and other seafood may contain organic mercury but also beneficial nutrients such as n-3 polyunsaturated fatty acids. We endeavored to study whether maternal fish consumption during pregnancy harms or benefits fetal brain development. We examined associations of maternal fish intake during pregnancy and maternal hair mercury at delivery with infant cognition among 135 mother-infant pairs in Project Viva, a prospective U.S. pregnancy and child cohort study. We assessed infant cognition by the percent novelty preference on visual recognition memory (VRM) testing at 6 months of age. Mothers consumed an average of 1.2 fish servings per week during the second trimester. Mean maternal hair mercury was 0.55 ppm, with 10% of samples > 1.2 ppm. Mean VRM score was 59.8 (range, 10.9-92.5). After adjusting for participant characteristics using linear regression, higher fish intake was associated with higher infant cognition. This association strengthened after adjustment for hair mercury level: For each additional weekly fish serving, offspring VRM score was 4.0 points higher [95% confidence interval (CI), 1.3 to 6.7]. However, an increase of 1 ppm in mercury was associated with a decrement in VRM score of 7.5 (95% CI, -13.7 to -1.2) points. VRM scores were highest among infants of women who consumed > 2 weekly fish servings but had mercury levels </= 1.2 ppm. Higher fish consumption in pregnancy was associated with better infant cognition, but higher mercury levels were associated with lower cognition. Women should continue to eat fish during pregnancy but choose varieties with lower mercury contamination.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1289/ehp.8041",
+"source": {
+"display_name": "Environmental Health Perspectives"
+}
+}
+},
+{
+"id": "https://openalex.org/W2319274397",
+"title": "History and Biology in the Anthropocene: Problems of Scale, Problems of Value",
+"publication_year": 2014,
+"cited_by_count": 142,
+"doi": "https://doi.org/10.1093/ahr/119.5.1587",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Julia Adeney Thomas"
+}
+}
+],
+"abstract": "In the age of the Anthropocene, history and biology seem to converge. Ethicist Clive Hamilton maintains that “humans have become a ‘natural’ planetary force.”1 Historian Dipesh Chakrabarty argues that anthropogenic climate change “spells the collapse of the age-old humanist distinction between natural history and human history.”2 As the divide between the humanities and the sciences melts in the heat of global warming, historians and biologists might reasonably be expected to envision the endangered human figure in similar terms. Accordingly, when asked who is threatened, these disciplines might now answer in chorus, producing a naturalized history, a cultured nature, and an embodied mind. Such a human figure would be recognizable in all corners of the university. Indeed, attempts at unification have been made by both historians and biologists. For instance, Ian Morris and E. O. Wilson have tried to reconcile disciplinary differences and create consilience on the ground, ultimately, of science. As Morris recently put it, “history is a subset of biology is a subset of chemistry is a subset of physics.”3 But I would argue that dynamic engagement between historians and biologists reveals multiple, often incommensurable truths rather than a single answer. History speaks to the issue of the Anthropocene not as a subset of biology but through critical engagement with it. A brief look at paleobiology, microbiology, and biochemistry shows that historians coming to grips with the Anthropocene cannot rely on our scientific colleagues to define “the endangered human” for us. Instead, biology's diverse branches produce radically different figures of “the human,” not all of them endangered by anthropogenic environmental change according to the criteria of societal well-being widely recognized by historians. Rather than simplifying the picture, engaging with biologists complicates the view of who is threatened by the transformation of key earth systems. Although I celebrate the increasingly sophisticated conceptualization of human reality and endorse efforts by historians and biologists to pool their resources in the face of climate crisis, the conclusion I reach is that it is impossible to treat “endangerment” as a simple scientific fact. Instead, endangerment is a question of both scale and value. Only the humanities and social sciences, transformed though they will be through their engagement with science, can fully articulate what we may lose. “Anthropocene” is admittedly a contested term, but I use it instead of “climate change” or “global warming” because they misleadingly imply that the threat is limited to atmospheric increases in methane and, especially, carbon. A more compelling and inclusive conceptualization of the problem is Johan Rockström and his co-authors' idea of nine “planetary boundaries.” As they argue, “Since the industrial revolution (the advent of the Anthropocene), humans are effectively pushing the planet outside the Holocene range of variability for many key Earth Systems processes.”4 These nine important earth systems range from stratospheric ozone to ocean acidification, from changes in land use and freshwater depletion to loss of biodiversity. Human-driven processes of many kinds and their synergistic interactions are transforming the planet and its inhabitants on all levels, from the macroscale of planetary warming to the microscale of industrial neurotoxins' effects on fetal development. In focusing on the Anthropocene in its full complexity, I am interested in sciences concerned with both macro and micro phenomena. Scale matters, of course, in history as well as biology. It generates controversy in both disciplines because defining the duration and size of a phenomenon determines much about our understanding of it. As all historians know, temporal words such as “big,” “deep,” and “micro” and spatial concepts like “the Orient” are golden apples of discord.5 Biologists, too, take sides on the basis of scale. Some take the long view, shrugging off the sixth mass extinction in 540 million years, while others fight for the survival of a single species.6 The contributions to this roundtable show that history and biology can come together productively on macroscales, as John Brooke and Clark Larsen demonstrate in orchestrating genetics, epigenetics, and cultural change over eons, or on microscales, as with the hormones triggered in Randolph Roth's violent offenders by sociopolitical conditions. In considering the Anthropocene, all scales matter, but it is not clear that they all matter equally to our discipline. We cannot rely on biology to give us the correct answer. Just as Lynn Hunt notes in her essay, “neuroscience does not provide a handy model that historians can simply apply to their research,” and the same is true for paleobiology, microbiology, and biochemistry. These three biologies produce visions of “the human” that are incommensurable with one another, as well as with the historian's usual conception of personhood and society. At some registers, “the human” appears not to be threatened at all. The first question, then, is which scales—and surely there are several—are best suited to historians' efforts to understand our global crisis.7 The second question has to do with value. Since there is more than one accurate way of describing the human figure, depending in part on scale, we must necessarily make choices about where to focus our attention, and these choices reveal our values. We will have to debate and define the figure of the human that we find most worthy of protecting. Some may resist this responsibility, seeking an objective answer revealed through science, but this is not something that science can provide. The diversity of human figures produced by different ways of knowing should not evoke dismay. Instead, it is a cause for rejoicing, since myriad perspectives in the humanities and sciences give us more conceptual tools. Biologists can help historians broaden our understanding of the human and demonstrate the possibilities and limitations within which humans operate; historians can help biologists understand the varied political and cultural values, economic systems, and multiplicity of ends that leave their imprint on land, air, water, and bodies. We can also help biologists present their findings in the ways most likely to have a desirable impact in an increasingly fragile and precarious world. My aim here is not to elevate scientific understandings above history's normative understandings of the human, nor to suggest that suturing biology and history is desirable or possible. On the contrary. My purpose is to point with wonder at the incommensurable yet accurate ways in which “the human” emerges in various disciplines, especially in the Anthropocene. As we work at the outer edges of our disciplinary zones, the dialogue should not only illuminate the contributions of various biologies but provide impetus for articulating more clearly history's distinctive modes of understanding. While some sciences such as evolutionary biology also reconstruct the past, “the discipline of history, by contrast,” as Reinhart Koselleck argues, “always performs a political function, albeit a changing one.”8 With the Anthropocene, our political function requires reexamination and rearticulation in conversation with scientists. For the question of how historians might understand the enormity of our species in the Anthropocene, we can look first to paleobiology. our as transforming the planet not for the but the We have the for from to the of our argues, “the our from and much our have such global is especially that the Holocene of human only about As Dipesh Chakrabarty in his one for the is to understand this figure of the this now the systems through a of from to from to Chakrabarty on the work of climate and who in a to point to our in the climate of the planet as a a in the only for of the species for on a global scale as Chakrabarty us to what and are in to and understandings of the human to this the and the the planetary in and the human species as the of climate But there the For in of the species is and his is that most will especially we for on the million which produced than maintains that the not a we also that many and our made it through of course, on how define the of climate a a in atmospheric to million with increases of to to and an with and of to to argues, the human species is here to that a of may us with our from the age for from the of the of most historians and that warming the planet might be a his not only will we be but we will be on the the of the of “the for historians and it is not because it for the climate to human Instead, argues, “the is not something humanist historians can understand through in where is of or in where not on the but on our the of the While may work for the of from with is a of as to one of or The temporal and spatial scales of the of and by who in part to produced by in the of For most it is only on these scales that political and can be For one survival is not most their or political For another, “the the important distinction between who cause and from climate change and who The of species for humanist historians such as Chakrabarty a important in the but to provide both the sciences and to on our is one we can in engaging this the of scale and in between history as a of we with many and history as the of While and put on the historian's in ways because of the of such as and our by at the human on a of human and the idea of “the human” as a single species and us instead as a of while the industrial our our about the of “the human” in the ways we and to the world. For historians to understand what it to be human in the Anthropocene, the scale of because the is changing In to the and his these of to to to where they as long as they their with science most on our in to an in this view, historians the and instead on as in and of to historians they to be that human But has the between our and our is not best as one between and or to we are one of With the of the in the of the of put at for human by the science “the by many at the in what of as are not human a different way by the of human of human by to though this it the of the are to human that they make only to of the of a to the the reveals that are nor our and the Instead, they are more than are for by most on this micro In of more for human survival than humans the human some that the human some million or more than human We would not not only in our processes but also in our this distinction producing of the same of that the function of the For all then, the distinction between and human and has on this scale. like a of to like a and to systems and his and like a of our made by the within in the of A is not an but a would that and his are not as and the in the and the our like our can change their Just as the may the by of the have been to the of in But instead of or these their with a that them is a matter of than of For view of the human different from by paleobiology. With paleobiology, the species is an in the of and On this there are humans and with the human species in the Anthropocene as a global the of the planet over of But through the of microbiology, “the human is A view of “the human” historians to with the idea that is as a of and as an of multiple, and as and political of and a to “the human” not on this an that would us to the of is It by historians of since leave in and because of the they can the the of produced or with these of as a or a how might this our understanding of human what does it on who is endangered by climate The question of human because in this from more than we While about of our human is our may have as as of their in the of human this is of are and of have a different than on a it is not as clear that we are “the same as branches of biology and most define us. on this microscale can in ways that to historians as social and political and For instance, when to the that have to and from the their findings and as while them from and The as the political and in the this one historians can help biologists. in and to be of the dynamic between and historians can such as rather than might be a way of the of rather than that the rather than the political for may between and it not be both for science and for its political and a of these and the findings in a way likely to be in a precarious I am not of course, that these findings are or should be but that dialogue between the disciplines will of to that of and of by The second problem to historians in the Anthropocene human because in some on this scale are not The is that can to environmental in his that his such as not make an for the on his by the by is The of our where more than the of our is of the true of might have a a more to than would the of of our the and produce an The part of us with such that the of in the can These are by a different evolutionary or can with an in many at with the of by which in are like with the to on a to with that the of species is The of this with differences in evolutionary is that the part of us more than the part of us and can more to environmental a part of us might be of with more water, and than of us a different of what might be in this “the is not an to be but a an of and As this may not be threatened in the Anthropocene in the same way that historians have “the human” to be threatened by and for natural On the with here and also with as we is not the species it is to nor is it the of these in the same the point of the widely visions of “the human” by and is not to historians from engaging with but to argue for a of our to scales and values. the question is how to use biology to our and our possibilities in the Anthropocene, the will rearticulation of our The in in an more of than human of a by from the in is because it the from the the from the the effects of a and there an of this is it, a the is made In how this the and of a who her to its only years, in to her of of the of and the of fetal a in which in her that the on her is her to what is her to it from the of it from her to the it, it her with her also they in its The of the to an of that the can and economic and in the and of it, human and and the of a clearly show is a that should not With the of the divide between the and its is not as clear as the or the of historians of and others have come to that we must what and “the idea that and are In many there is not a between and of a by The in the of our through and As “Since the of has more than The now a global of is to the of and of and more than different industrial make their way our and are with industrial In the same speaks of our and that the humans are transformed the more than in use in the notes an in “the has been to and for only of us who have the in when by of and As scale is more have been the planet more than point about scale is important because long the some in where such as and human in the the industrial our more more more and the in of and in of the in in who has in the since has been to the and and of the have some the the from and the for a as the such as and the as that are in and it is not the of that is of shows that such as the in (the to to and some are more in than in because more the natural While of hormones cause the to can especially in The of in which we now human at and in Just to take a of the most by to in that to the to function in in and and the all not have to while on the of of many that than of the are now all on the planet has been transformed by the of the Anthropocene. our is that there is not one of human but and of human with is not in such as but and with The idea that there a between “the and “the that be by in or by choices as we have come to understand the of and As argues, humans do to the natural its way our with and in what our its way the often with Since the is now radically the is radically of the the processes for our and our has been by it would be simply to suggest that our discipline has not to the of this human at the we have yet to the to our discipline by transformation and by its effects on and History as Chakrabarty and many others argue, on the of a of that us to understand not what but also how and it to is in part The figure of “the human” in it has been as it it this of and that and have a that simply cannot be social are point is to do different in different But the of our our as by this are now with the problem of how the of might the of our and it not that the now us from human and from our more While both and human as to biochemistry a The of the is the processes by historians through the work of The only the of the between and and the some to yet and rather than At the at which is with it is to that there are not not in our processes and history yet the has been how do we would we be to these the range of human and different to In these we what we may be in of and human and also what we nor yet On the we are our who is the endangered by the industrial processes producing climate this there may be the view that the human is part and of its would suggest that to is yet nor In in some the of human is as a to climate In the of the that should of global transformation be can to a range of and The scales of both macro and and the of to that we change our While historians may have with the figure of the human as on we not transformation as or of human possibilities on the of the of social and political values, and an understanding of the of For historians concerned with as with and microbiology, of scale and of us to articulate the for our more what can historians interested in the Anthropocene from The answer is much of it to our of the human and, as argues, to our of and for a with the sciences, which are now as “the of the rather than the of this the for and in by historians and and the in the History and of on Earth with which John As in all true is science the humanities and as a of it will not be for of us. as of the of the disciplines and and made an for history a not from science Instead, we can use the engagement with to articulate the scales and as a yet are important I to make about this the first to do with reality and the second with values. reality may be and in many on scale. of the of the sciences in limited has in a different and a different to historians. As it, is one biology in this For concerned with the Anthropocene, various understandings and broaden our conception of what is at our in the global on different in paleobiology, are an increasingly species over of in microbiology, are a of many species in of and in are a of the brief science “the human” as by most historians. In biology to history's political of the as well as to history's of about and with biologists us of the of all that we are and With we the of the economic to a and With we the of our age of and the scale of our use of and its for With we to through the like through his or with of Biologists work on many and in engaging with historians to the human on different scales as as species over as with and as by industrial may be in many true yet incommensurable But these also us of the of it to the Anthropocene, according to much of the work in paleobiology, microbiology, and humans will our species the heat of the we are to the heat to for that some of us will resist and to environmental the extinction that of environmental will produce and but likely for yet this is what most historians and most when they about environmental It is not survival that history us to nor that history us to about are of in cultural and and true to the that they are rather than are not to the of that are to the As argues, “the of the it may cannot us how we should or what our should these of and to such different of human as and can help us to a we have made our on to biology for to of and they often For instance, recently on a natural in human In evolutionary the evolutionary of that has it to have many and would to be on the has for human or historians. a for and is to does it changing its about the with biologists demonstrate for first and is that biology is not to our to understand the human figure on the scales at which we can the political and social global Instead, historians and others in the humanities and social sciences the of describing the values, political and economic that have in that we can present and our about Biologists can help us understand our political but they cannot provide the political to it. In the climate change is not or a scientific and but a political and social of this can be by the when the to a As orchestrating a of scientific and by political that an of the global But in where political by a of the by and the shows that understanding the requires science and history, the and the but also shows that when we scale our to societal and political registers, we can some their while others the of only of the and only of at all in anthropogenic climate political are as as the As argues, “the political and social as much as the and who on the various scales that us of global warming can of and what we are in the world. with biologists is to the discipline of history to biology is and We are not nor should we to In what as the in both the human and the sciences, is increasingly biology our but history to articulate the of what is endangered and produce the and the and social resources in our to help the In the what is most endangered is not our fragile but the of and In the of that is the Anthropocene, as the figures of the the and the the most important scales for the human figure the that come most to for most the scales in and where and have some political in that have long our But now there is a In “the of this environmental and are of with its Indeed, the are with one We must be not only of in where and can be but also historians of and much that In we are the of our and of the for For in the not only the of human since the but also the by not the of or in the that have transformed key earth In ways of we can a that of economic human but history a for how we might this with biology reveals a multiplicity of human figures and the to of but it cannot History can help this is where we With to Dipesh John Ian John and colleagues in this roundtable and on the of the I am also to biologists and I to not only for to use his but for his engagement with environmental",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/ahr/119.5.1587",
+"source": {
+"display_name": "The American Historical Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2798061697",
+"title": "Total mercury exposure in early pregnancy has no adverse association with scholastic ability of the offspring particularly if the mother eats fish",
+"publication_year": 2018,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1016/j.envint.2018.03.024",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joseph R. Hibbeln"
+}
+},
+{
+"author": {
+"display_name": "Steven Gregory"
+}
+},
+{
+"author": {
+"display_name": "Yasmin Iles‐Caven"
+}
+},
+{
+"author": {
+"display_name": "Caroline M. Taylor"
+}
+},
+{
+"author": {
+"display_name": "Alan Martin Emond"
+}
+},
+{
+"author": {
+"display_name": "Jean Golding"
+}
+}
+],
+"abstract": "There is a public perception that relatively low doses of mercury found in seafood are harmful to the fetal brain but little consistent evidence to support this. In earlier publications we have shown no adverse associations between maternal total blood mercury levels and child behaviour, early development or cognitive function as measured by IQ. However, for IQ the lack of adverse association was conditional upon the mother being a fish eater. In this paper we analyse further data from the Avon Longitudinal Study of Parents and Children (ALSPAC), this time examining whether prenatal exposure to total mercury is associated with the child's scholastic abilities in reading, spelling, phoneme awareness, mathematics and science; the number of participants with prenatal mercury and relevant test results varied from 1500 to 2200. Multiple regression was used to assess relationships between prenatal total blood mercury concentrations and 16 different test results, after taking account of a variety of potential confounders; in parallel, logistic regression was used to determine associations with the risk of the child being in the lowest 15% of each score. Analyses were repeated stratifying for fish consumption and sex of the child. There was no evidence of harm associated with the level of total mercury, provided the mother ate fish during pregnancy. This was particularly true for tests of mathematics and science. We conclude that women should be confident that eating fish in pregnancy is beneficial for their unborn child.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.envint.2018.03.024",
+"source": {
+"display_name": "Environment International"
+}
+}
+},
+{
+"id": "https://openalex.org/W2147108321",
+"title": "Should pregnant women avoid eating fish? Lessons from the Seychelles",
+"publication_year": 2003,
+"cited_by_count": 18,
+"doi": "https://doi.org/10.1016/s0140-6736(03)13379-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Constantine George Lyketsos"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0140-6736(03)13379-x",
+"source": {
+"display_name": "The Lancet"
+}
+}
+},
+{
+"id": "https://openalex.org/W2092339034",
+"title": "Prenatal methylmercury exposure in the Seychelles",
+"publication_year": 2003,
+"cited_by_count": 10,
+"doi": "https://doi.org/10.1016/s0140-6736(03)14170-0",
+"type": "letter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Philip J. Landrigan"
+}
+},
+{
+"author": {
+"display_name": "Lynn R. Goldman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0140-6736(03)14170-0",
+"source": {
+"display_name": "The Lancet"
+}
+}
+},
+{
+"id": "https://openalex.org/W647006561",
+"title": "Protecting Children From Toxicants",
+"publication_year": 2011,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.1044/leader.ftr1.16142011.12",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nancy Morris Hepp"
+}
+}
+],
+"abstract": "You have accessThe ASHA LeaderFeature1 Nov 2011Protecting Children From Toxicants Nancy HeppMS Nancy Hepp Google Scholar More articles by this author , MS https://doi.org/10.1044/leader.FTR1.16142011.12 SectionsAbout ToolsAdd to favorites ShareFacebookTwitterLinked In http://www.asha.org/Publications/leader/2011/111122/Protecting-Children-From-Toxicants.htm During brain development, which begins in the fetus and continues into adolescence, a precisely timed sequence of cell division, migration, differentiation, myelination, synapse formation, programmed cell death, and synapse pruning unfolds. Disruption or alteration of this process by chemical exposure or other environmental factors can lead to various outcomes (developmental delays, learning disabilities, attention deficits, etc.), depending on when in development the exposure takes place and its duration (Koger, Schettler, & Weiss, 2005). Methylmercury, for example, a developmental neurotoxicant, shows various effects—including mixtures of developmental delays, learning disabilities, attention deficits, seizures, and mental retardation—depending on the amount of exposure, when in pregnancy the fetus is exposed, and for how long the exposure lasts. (Go online for an interactive graph showing the effects of exposure to several chemicals at different times in prenatal development.) Each toxicant, therefore, has its own “window of vulnerability.” Animal studies show that changing the timing of exposure by even a few days can dramatically change effects on the developing brain (e.g., Miller & Ferriero, 2009). This concept may be familiar to communication sciences and disorders (CSD) professionals, given the more than 50-year acknowledgement that, depending on timing, a rubella infection in a pregnant woman can lead to auditory and visual disability and birth defects in the fetus (e.g., Kohlmoos, 1953). The prevalence of developmental disabilities in U.S. children rose 17% between 1997 and 2008, increasing from 12.84% to 15.04%, according to analysis of National Health Interview Surveys data (Boyle et al., 2011). Rates of autism spectrum disorders and attention deficit hyperactivity disorder grew the most. Concurrent with the increased prevalence of developmental disabilities is growing evidence for connections between neurotoxicants and disabilities, with a list of chemicals now known to be—or strongly suspected of being—neurotoxic (see chart [PDF]). Many more chemicals have not yet been tested for neurotoxicity, so this list could continue to grow. It’s not practical to expect CSD professionals to memorize all the various neurotoxicants and their effects. It is, however, worthwhile to note the number of neurotoxicants and the strength of the evidence showing connections to disabilities, the range of these disabilities, and the wide array of neurotoxicants that can contribute to them. Also noteworthy is the fact that children are more vulnerable than adults to toxic substances, in part because they’re smaller and they put more objects in their mouths [Antoniadis, Gilbert, & (Gagnon) Wagner, 2006]. Children’s ability to metabolize substances is more limited, and an infant’s immature blood-brain barrier is not as effective at keeping toxic chemicals from the brain, at least for several months after birth. Nor does the placenta block many chemicals from crossing from the mother into a fetus, as described by Koger et al. (2005). Limiting Exposure In addition to individual behavior change, one vehicle for minimizing children’s exposure to these substances is continued chemical policy reform that limits the production and use of toxicants in products. In the United States, the elimination of lead from paint in 1978 and from gasoline in 1975, for example, will eventually have a huge protective effect on health, although the effects of existing lead residues from prior use will last for decades or even centuries to come. For CSD professionals, a more direct, immediate means of limiting children’s exposure may be educating families of children with developmental disabilities. Professionals can help families prevent further exposure in affected children and also protect subsequent pregnancies and younger siblings. In addition, by familiarizing themselves with common neurotoxicants and their effects, CSD professionals can play a key role in improving quality of life and outcomes for affected individuals and their families. CSD professionals should be aware of the risks of exposure to several substances, including alcohol, nicotine and tobacco smoke, lead, pesticides, mercury, and solvents. A summary of the effects and routes of exposure for these toxicants is presented here. Additional substances, including cocaine and methamphetamine, also are recognized contributors to developmental disabilities and delays (Frasier, 2011; Salisbury, Ponder, Padbury, & Lester, 2009; Wells, 2007), but are beyond the scope of this article. Alcohol (ethyl alcohol or ethanol) consumption, even in moderation, has been recognized since the 1970s as a contributor to disability and birth defects (Hanson, Pytkowicz Streissgutha, & Smith, 1978). The effects of alcohol clearly demonstrate windows of vulnerability, as doses too small to seriously affect the mother’s brain can have devastating effects on the fetal brain and nervous system (Gilbert, 2004). In addition, alcohol consumption during pregnancy has been associated with preterm delivery (Albertsen, Nybo Andersen, Olsen, & Grønbæk, 2004), a risk factor for developmental disabilities. Even modest consumption during pregnancy—an average of one drink per week—has been associated with neurological effects in children (Sood et al., 2001). The effects of prenatal exposures cannot be reversed—but CSD professionals working with at-risk individuals and families can help prevent exposures in the next generation. Alcohol consumption is largely an individual choice, but because of its addictive nature, awareness of the problem does not necessarily lead to changes in behavior. Societal and cultural decisions to limit access to alcohol, as well as to address alcohol use during pregnancy and alcoholism, are needed to protect children from preventable disability. Professional medical and education groups can play a part in these decisions. Nicotine and tobacco smoke exposures involve not only individual tobacco use, but second-hand and third-hand exposures. Third-hand smoke is defined as “residual tobacco smoke contamination that remains after the cigarette is extinguished” (Winickoff et al., 2009). Exposure is associated with cognitive impairment, congenital malformations, and low birth weight, itself a risk factor for developmental disabilities (March of Dimes, 2008). Reducing tobacco product use, as with reducing alcohol consumption, is made more complex and difficult by its addictive properties. Society can take steps to restrict use in areas that subject pregnant women and children to second-hand and third-hand exposures. However, unless at-home use is addressed through education, incentives, and cultural shifts, pregnant women and children will still likely be subjected to exposures several hours a day. A culture shift seems to be in process: More than 20 states have legislated bans on smoking in workplaces, restaurants, and bars (Centers for Disease Control and Prevention, 2010), and several jurisdictions (Arkansas, California, Louisiana, Maine, and Puerto Rico) ban smoking in private vehicles when a child is present. Similar bans have been proposed in at least 20 other states (Public Health Law Center, 2010). Lead has been a known contributor to developmental disabilities for decades, but even though much has been done to raise awareness and address sources of exposure, lead remains a serious contributor to disability in children. Common sources of exposure include lead paint chips that children ingest and/or inhale and that contaminate house dust, soil contaminated by exhaust from vehicles burning leaded fuel or from industrial activity, household water contaminated by lead solder in pipes, and many toys and other products made of vinyl and plastic. Even very small exposures to lead can cause permanent harm to a developing brain and nervous system; many professionals consider that there is no detectable level of lead in blood that is safe (e.g., Centers for Disease Control and Prevention, 2011; Gilbert & Weiss, 2006). Children should have blood lead levels tested at a young age, ideally in the first year of life, with remediation if the blood lead level is above 2 µg/dL. Because lead persists in the environment long after the source of contamination is removed, ongoing clean-up efforts are also needed. Pesticides, even at moderate direct exposure, have been linked to learning, behavioral, and developmental disabilities (Schettler, Stein, Reich, Valenti, & Wallinga, 2000). Direct contact can occur through spray drift; residue in homes, at schools, and on lawns, gardens, athletic fields, and agricultural fields; and residue on clothing, shoes, hair, and other articles from household members who work with pesticides. New evidence shows that prenatal exposure is associated with nervous system and cognitive disturbances (Bouchard et al., 2011; Engel et al., 2011; Rauh et al., 2011). Families can take several measures to reduce exposure (for more information about exposure prevention and integrated pest management, see “Resources” below): Greatly reduce use of pesticides in favor of less toxic methods of controlling pests. Securely lock away any pesticides for home use. Remove shoes at the door to prevent pesticides from being tracked indoors. Reduce dietary exposure to pesticides by eating organically grown food (Lu et al., 2006). Pesticides (or classes of pesticides) listed in the accompanying chart include atrazine, chlorpyrifos, cyanazine, DDT, diazinon, herbicides, lindane, methyl bromide, metolachlor, organochlorine pesticides, organophosphates, and pentachlorophenol. Mercury is associated with cognitive impairment, congenital malformations, and low birth weight. A pregnant woman or child eating contaminated fish is the most common route of exposure leading to developmental effects. Of fish that children tend to eat, white albacore tuna is the most contaminated; children in some cultural and ethnic groups with diets different from the “typical American” diet may have higher exposure (see “Resources” below for information on sport-fish and commercially produced fish consumption). Other sources include dental amalgam; some drugs and related products, including mercury-based skin creams and teething powders; and broken mercury-containing household items, such as thermometers and fluorescent light bulbs, including the energy-saving compact bulbs. Some cultural and religious rituals also use mercury. The most effective way to reduce mercury exposure is eliminating contamination of fish and seafood. Only policy and legislative action by state and federal governments will reduce the mercury released by coal-burning power plants, cement factories, and incinerators. Supporting these policy and legislative actions is an important step toward protecting children’s health. Educating parents about the safe clean-up and disposal of fluorescent light bulbs, and replacing mercury-containing switches and thermometers with safer alternatives are also important actions. Solvents are used in industrial applications, including as fuels and in building finishes, adhesives, and cleaning solutions. Solvents also are found in many cosmetics and personal care products, aerosols, and anesthetics. Whether used as intended or intentionally inhaled (“sniffed”) for intoxication, solvents are hazardous to health. Exposures to solvents—anesthetic gases, carbon disulfide, chloroform, ethylene glycol ethers, hexafluoroacetone, methyl chloride, tetrachloroethylene, toluene, trichloroethylene, trihalomethanes, and xylene—are associated with most of the developmental disabilities listed in the chart. Regulation and oversight of solvents in workplaces, as well as proper use, ventilation, and disposal of solvents are needed to protect the health of workers, families, and consumers. Replacing harmful solvents with more healthful alternatives is also a valuable preventive step. Green chemistry principles are driving the creation and use of many replacement substances for solvents and other chemicals (U.S. Environmental Protection Agency, 2011). Mitigation Studies, especially with animals, provide evidence that an enriched, nurturing social environment can help mitigate the effects of exposure to some toxicants, such as lead (Schneider, Lee, Anderson, Zuck, & Lidsky, 2001). New discoveries also are beginning to show that toxic exposures, as well as nutritional and social environments, can cause changes in gene expression, even without changes to the DNA sequence of genes. There’s some evidence that these “epigenetic” changes may be passed on to future generations (University of Utah, n.d.). Thus, professionals may have an opportunity not only to identify exposures, but to reduce their impact in current and future generations by taking action with families and on policy. Exposure, especially during windows of vulnerability, can create or exacerbate developmental disabilities. Although many of these disabilities are not reversible, CSD professionals have an opportunity to advise parents and caregivers to prevent continued and additional exposure. In addition, professionals can participate in research efforts and influence social and legislative policies and actions to reduce exposures for future generations. CSD professionals can, for example: Take an exposure history with patients and their families to assess past and current risks. A fact sheet for health care providers [PDF] from Physicians for Social Responsibility provides more information. Provide materials to families that may be at risk to educate and guide them in removing exposure risks from their environments. The Learning and Developmental Disabilities Initiative (LDDI) website has a number of resources, including Practice Prevention Columns and fact sheets designed for parents and caregivers. Advocate for protective action locally and nationally. Join LDDI, which works on issues of learning disabilities, autism, developmental disabilities, and mental health. Membership is free and includes timely information about science-based teleconferences, publications, events, and more. Resources Multiple Toxicants Collaborative on Health and the Environment’s Practice Prevention columns Toxipedia A Small Dose Of... Environmental Health Risks and Your Pregnancy [PDF] Mercury State and territorial advisories on sport fish consumption from the U.S. Environmental Protection Agency Information on contamination of commercially produced marine fish (most often king mackerel, shark, swordfish, and tilefish) Alcohol Fetal alcohol spectrum disorders Pesticides Beyond Pesticides IPMopedia References Albertsen K., Nybo Andersen A.-M., Olsen J., & Grønbæk M. (2004, January). Alcohol consumption during pregnancy and the risk of preterm delivery. American Journal of Epidemiology, 159, 155–161. Google Scholar Antoniadis A., Gilbert S. G., & (Gagnon) Wagner M. (2006, September 26). Neurotoxicants: Environmental contributors to disability in children. The ASHA Leader, 11, 6–7, 38–39. Google Scholar Boyle C. A, Boulet S., Schieve L. A.Cohen R. A.Blumberg S. J, Yeargin-Allsopp M., … Kogan M. D. (2011, June). Trends in the prevalence of developmental disabilities in US children, 1997-2008. Pediatrics, 127, 1034–1042. Google Scholar Bouchard M. F., Chevrier J., Harley K. G., Kogut K., Vedar M., Calderon N., … Eskenazi B. (2011, August). Prenatal exposure to organophosphate pesticides and IQ in 7-year old children. Environmental Health Pespectives, 119, 1189–1195. Google Scholar Centers for Disease Control and Prevention (CDC). Updated June 7, 2011. International Adoption and Prevention of Lead Poisoning. Retrieved Aug. 19, 2011, from www.cdc.gov/nceh/lead/tips/adoption.htm. Google Scholar Centers for Disease Control and Prevention (CDC). (2010). Tobacco Control State Highlights, 2010. Atlanta: U.S. Department of Health and Human Services, Centers for Disease Control and Prevention, National Center for Chronic Disease Prevention and Health Promotion, Office on Smoking and Health. Retrieved Aug. 22, 2011, from www.cdc.gov/tobacco/data_statistics/state_data/state_highlights/2010/pdfs/highlights2010.pdf [PDF]. Google Scholar Engel S. M., Wetmur J., Chen J., Zhu C., Barr D. B., Canfield R. L., & Wolff M. S. (2011, August). Prenatal exposure to organophosphates, paraoxonase 1, and cognitive development in childhood. Environmental Health Perspectives, 119, 1182–1188. Google Scholar Frasier D. (2011). Cocaine exposure and the neonate. In Craft-Rosenberg M. & Pehler S.-R. (eds.), Encyclopedia of Family Health, Volume 1. Thousand Oaks, CA: Sage Publications. Google Scholar Gilbert S. G. (2004). A Small Dose of Toxicology: The Health Effects of Common Chemicals. Boca Raton, Florida: CRC Press. Google Scholar Gilbert S. G., & Weiss B. (2006, September). A rationale for lowering the blood lead action level from 10 to 2 mg/dL.NeuroToxicology, 27, 693–701. Google Scholar Hanson J. W., Pytkowicz Streissgutha A., & Smith D. W. (1978, March). The effects of moderate alcohol consumption during pregnancy on fetal growth and morphogenesis. The Journal of Pediatrics, 92, 457–460. Google Scholar Janssen S., Solomon G., & Schettler T. (2011). Collaborative on Health and the Environment Toxicant and Disease Database. Retrieved Aug. 16, 2011, from www.healthandenvironment.org/tddb. Google Scholar Koger S. M., Schettler S., & Weiss B. (2005, April). Environmental toxicants and developmental disabilities. American Psychologist, 60, 243–255. Google Scholar Kohlmoos H. W. (1953, January). Hearing impairment in children. California Medicine, 78, 33–36. Google Scholar Lu C., Toepel K., Irish R., Fenske R. A., Barr D. B., & Bravo R. (2006, February). Organic diets significantly lower children’s dietary exposure to organophosphorus pesticides. Environmental Health Perspectives, 114, 260–263. Google Scholar March of Dimes. (2008, May). Low birthweight. Retrieved Aug. 31, 2011, from www.marchofdimes.com/medicalresources_lowbirthweight.html. Google Scholar Miller S. & D. M. September). From to from brain Trends in Google Scholar Health Law and for Retrieved Aug. 22, 2011, from [PDF]. Google Scholar Rauh S., M., F., L., Barr D. B., & R. (2011, August). and prenatal exposure to chlorpyrifos, a common agricultural Environmental Health Perspectives, 119, Google Scholar L., K. L., J. & B. M. Fetal effects of in Google Scholar Schettler J., F., M., & D. In to Physicians for Social Google Scholar J. S., M. D. W., L., & T. March environment during development is protective Google Scholar B., C., B., J., … R. J. August). Prenatal alcohol exposure and behavior at to Pediatrics, Google Scholar of and Learning Retrieved Aug. 2011, from Google Scholar U.S. Environmental Protection Agency 2011). Green Retrieved Aug. 22, 2011, from Google Scholar K. M. The and medical effects of on children and In H. C. The to and CA: Google Scholar J. J., S. G. M. F., & R. C. January). about the health effects of smoke and home smoking Pediatrics, Google Scholar is the research and with the Collaborative on Health and the Environment in online and materials that the state of the on environmental health for at Additional Resources Volume to in Nov 1, & American",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1044/leader.ftr1.16142011.12",
+"source": {
+"display_name": "ASHA Leader"
+}
+}
+},
+{
+"id": "https://openalex.org/W4409168862",
+"title": "Selenium, Mercury, and Health Benefit Values of Pelagic Ocean Fish of the Central North Pacific",
+"publication_year": 2025,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.3390/fishes10040158",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nicholas V.C. Ralston"
+}
+},
+{
+"author": {
+"display_name": "J. John Kaneko"
+}
+},
+{
+"author": {
+"display_name": "Laura J. Raymond"
+}
+}
+],
+"abstract": "The mercury (Hg) present in ocean fish has caused concern regarding the effects of maternal consumption on child outcomes but it is now recognized that mothers that eat more ocean fish during pregnancy have children with higher social, scholastic, and IQ scores. These findings coincide with the current understanding of the mechanism of Hg toxicity which indicates ocean fish consumption will prevent rather than cause harm. High-Hg exposures sequester selenium (Se) and inhibit Se-dependent enzymes that prevent and reverse oxidative damage in the brain and support fetal brain development. However, aside from certain types of shark and other apex marine predators, seafood contains more Se than Hg and thus counteracts instead of contributing to Hg toxicity. This study evaluates the Hg and Se present in bigeye tuna, yellowfin tuna, albacore tuna, skipjack, swordfish, striped marlin, blue marlin, spearfish, mahimahi, wahoo, monchong, escolar, mako shark, and thresher shark to establish their health benefit values (HBVs). Positive HBVs (0.3–19.6), indicating a molar excess of Se over Hg, were found in 14 of the 15 species studied. Only mako shark uniformly contained Hg in excess of Se to produce a negative HBV (−16.4), indicating its consumption should be minimized during pregnancy.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/fishes10040158",
+"source": {
+"display_name": "Fishes"
+}
+}
+},
+{
+"id": "https://openalex.org/W3083574785",
+"title": "Fresh fish findings?",
+"publication_year": 2020,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1093/ajcn/nqaa249",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Emily Oken"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/ajcn/nqaa249",
+"source": {
+"display_name": "American Journal of Clinical Nutrition"
+}
+}
+},
+{
+"id": "https://openalex.org/W4249534356",
+"title": "What’s new in the other journals?",
+"publication_year": 2007,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1111/j.1471-0528.2007.01395.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Athol Kent"
+}
+}
+],
+"abstract": "There have been numerous observational studies linking coffee consumption with adverse outcomes of pregnancy such as low birthweight or preterm delivery. The problem is that women who drink lots of coffee tend to be a different group from those who drink one to three cups per day, in ways other than just their coffee intake. Caffeine has been fingered as the culprit but it is also found in tea, cola drinks and even chocolate, so deciding on the evils or otherwise of coffee required a randomised controlled trial (Hey, BMJ 2007;334:377–9). Now a Danish group has conducted such a trial (Bech et al., BMJ 2007;334:409–12), and their results are reassuring. Whether the women in the study drank coffee with or without caffeine made no difference to gestational age or birthweight. It seems three cups of caffeinated coffee per day in pregnancy is perfectly safe, while the cigarette smoking and alcohol consumption so often associated with excessive coffee drinking are not. Some long-chain omega-3 fatty acids are essential for optimal neurodevelopment in the fetus. Fish is a rich source of these nutrients, but there have been suggestions that fish could also contain toxins such as mercury that could be detrimental to brain function. Indeed, the current US governmental recommendations advise not more than three servings of seafood per week for pregnant women. However, there is a danger that such restrictions might be counter-productive and can result in fetal brain malnutrition. This is quite a conundrum, so the study by Hibbeln et al. (Lancet 2007;369:578–85) is a welcome source of information. They investigated 12 000 children whose mothers had recorded how much seafood they ingested during the index pregnancy and measured it against the child’s intellectual, social, communication and fine-motor developments up to 8 years of age. They found that lower the seafood intake the greater the risk of dysfunction. Fish was protective of normal development and function—exactly the opposite of the US advice. On balance, women are not putting their unborn child at risk by eating more than three portions of fish per week. As Myers and Davidson say in an editorial (Lancet 2007;369:537–8), the dangers of fish-eating in pregnancy have been misrepresented and are not based on any good evidence of harm. The US Centers for Disease Control and Prevention has recommended that all adults should be tested for HIV if they attend health facilities. This radical departure from previous guidelines, which required pre-test counselling, has been welcomed in that it should destigmatise testing only high-risk groups, and encourage wider discourse about HIV hopefully raising awareness in people ignorant of their status. Free access to self-testing kits would take this progressive thinking several steps further. Lifson and Rybicki (Lancet 2007;369:539–40), however, sound some reasonable warnings about opt-out testing. Literacy must not be taken for granted, and verbal information must be given in a way that is linguistically and culturally sensitive. Backup in terms of counselling and medication must be available. It is precisely where these facilities are lacking so that opt-out policies are most urgently required. The HIV dilema remains alive and well! The polycystic ovary syndrome (PCOS) is characterised by irregular menses, androgen excess and polycystic-appearing ovaries. It is also associated with insulin resistance, obesity and hirsutism. It is the most common cause of anovulation in infertile women and has prevalence rates of between 5 and 10% in most populations. The treatment of anovulatory infertility in these women either deals with the metabolic disturbances using metformin or the anovulation per se using clomiphene. The former approach is attractive in that it addresses the metabolic syndrome aspects of the disorder, it may have long-term benefits and is not linked to multiple pregnancies. Clomiphene citrate is taken orally and has anti-oestrogenic properties that promote the release of follicle-stimulating hormone from the pituitary, thereby stimulating ovarian follicles and ovulation. It is inexpensive and has few adverse effects other than the rather important one of producing multiple pregnancies in 5 to 10% of conceptions. There is controversy as to whether metformin, clomiphene or a combination of the two is the most efficacious treatment of PCOS as far as infertility is concerned, so Legro et al. conducted a head-to-head trial (N Engl J Med 2007;356:551–66). They showed that clomiphene alone was the drug of choice and superior to metformin in terms of live births following treatment and suggest it should be the first-line management of these women. The addition of metformin did not make a significant difference, and only one in five women had a live child at the end of the study, reflecting the difficulties faced by this group of women. Human papillomavirus (HPV) is the most common sexually transmitted infection in the developed world. There are many types of HPV, but those causing genital warts (types 6 and 11) or cervical cancer (types 16 and 18) are clearly of most interest as the new vaccines offer protection against them. A study by Dunne et al. (JAMA 2007;297:813–19) shows that about one-quarter of American women in their reproductive years have HPV of one type or another, but only 2–5% have the types that are oncogenic. As inoculation is taken up, it will be interesting to see the prevalence in communities that are or are not vaccinated. At present, the vaccines are licensed for girls aged 11–12 years old, and since they have close to 100% efficacy, population surveys of these women in 10 years time will prove most enlightening. The peak incidence of HPV is around 24 years. In Texas, the governor has signed legislation requiring all girls in this age group to be vaccinated—or they will not be allowed to enter grade 6 at school. Parents can object on the grounds of religion or conscience, and those unable to afford the $360 for the three-injection course will be state subsidised. Tanne (BMJ 2007;334:332–3) notes that the move has caused controversy with accusations that vaccination ‘is tacit approval to pre-marital sex, when Texas endorses a programme of abstinence until marriage in school education courses’. The USA remains a reproductive enigma, with a massive health budget but only 50% of conceptions being intended, and teenage pregnancy rates are vastly higher than any other developed country. The cost of these unintended pregnancies is $5 billion per year for live births, terminations and fetal losses (BMJ 2007;334:224). Perhaps, the enlightened HPV policy heralds equally far-sighted contraception legislation. In the year following the UK Abortion Act in 1968, about 50 000 terminations were carried out. In 2005, nearly 200 000 were performed in that country. The figures show no sign of decreasing, and according to Gornall, termination has become ‘increasingly entrenched in the nation’s social and medical culture’, so that banning terminations is not really an option. The argument goes in the other direction in that, since they are part of the fabric of society, should they not be less cumbersome to administer by removing the requirement of two doctors’ signatures and allowing early termination of pregnancies to be performed by nurses (BMJ 2007;334:285–9)? In Portugal, 60% of the populace has voted in favour of relaxing the very restrictive legislation around termination, bringing it more into line with other European nations, despite its Catholic majority (Villanueva, BMJ 2007;334:332). Oxidative stress occurs as part of most diseases. It would therefore be logical to take antioxidants to decrease oxidative damage or even prevent diseases in the first instance. Natural antioxidants are found in fruit and vegetables, a key component of a healthy diet so, again, logic would suggest that refined or artificially produced antioxidants would also be good for you. So does supplementing your diet with the likes of beta carotene, vitamin A, vitamin E, vitamin C or selenium make you healthier. Are there properly conducted trials evaluating their worth? Certainly there are, and a meta-analysis of their results makes disturbing reading (Bjelakovic et al., JAMA 2007;297:842–57). Taking supplements of beta carotene and vitamins A and E, on balance, actually increases mortality, while the jury is still out on vitamin C and selenium. The authors say their findings do not negate the value of natural antioxidants in balanced diets, but the 20% of developed country citizens who take extra antioxidants derive more harm than benefit from these additives. The journals are increasingly publishing articles on female sexual dysfunction. In fact, Lancet has begun a series (may be a sextet) on sexual dysfunction in relation to chronic illness, with an editorial welcoming this emancipation of the topic (Basson, Lancet 2007;369:350–1). A BJOG editorial also congratulates the authors of a paper they publish on female sexuality in a ‘less open culture’ from Egypt which describes high rates of dysfunction and abuse, together with a reluctance to seek assistance (Elnashar et al., BJOG 2007;114:201–6). The concurrent issue of Obstetrics and Gynaecology also carries a helpful report on hypoactive sexual dysfunction in women during their reproductive years (Laine and Jones 2007;109:415–18). They describe the current concept of normal sexual function as being circular rather than linear, with emotional intimacy, responding to stimuli and relationship satisfaction all being necessary for optimal sexual function. They downplay the medicalisation or measurement of spontaneous sexual desire or libido, saying that sexual activity in women does ‘not always or even usually arise from innate sexual drive’. They support the idea of enquiry about sexual function at routine consultations and describe the following associations with hypoactive sexual desire disorder: low self-esteem, a poor-quality relationship, stress, fear of pregnancy or of infections, boring sexual routines, situational disturbances and concerns about abuse. Chronic illnesses or treatments—for example, with selective serotonin receptor inhibitors—should be asked about, but there is no compelling evidence to show that testosterone therapy has any positive effects on the hypoactive sexual disorder. Sexual desire and responsiveness problems are best approached in the first instance by those capable of addressing personal and relationship issues after excluding disease and lifestyle problems. Drug therapy is unhelpful. ‘Pregnancy after hysterectomy is rare.’ This must be one of the most self-evident statements ever printed at the start of a gynaecological publication, but these are indeed the words that begin a case report by Fader et al. (Obstet Gynecol 2007;109:519–23). Having got that off their chests, they describe the 36th case in the literature of a pregnancy following an abdominal hysterectomy. They suggest most reports are of extrauterine pregnancies present at the time of surgery and are discovered as postoperative ‘complications’, most frequently intra-abdominal haemorrhage. The concept of a pregnancy without a uterus may be humorous at first thought, but the operative management is anything but. Their case was complicated by immediate and late intraperitoneal bleeding, repeat laparotomy and a need for major resuscitation. Prehysterectomy contraception is a good idea.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1471-0528.2007.01395.x",
+"source": {
+"display_name": "BJOG An International Journal of Obstetrics & Gynaecology"
+}
+}
+}
+]
+}

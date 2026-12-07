@@ -5,6 +5,7 @@ Nothing here asks OpenAlex: the candidates are written to a temporary folder in 
 """
 
 import json
+import re
 
 import pytest
 
@@ -164,8 +165,44 @@ def test_the_committed_questions_are_well_formed_and_the_held_out_ones_are_marke
     questions = json.loads((evaluate_live.ROOT / "eval" / "live_questions.json").read_text())
     assert all(isinstance(q["question"], str) and isinstance(q["field"], str) and isinstance(q["landmarks"], list) for q in questions)
     assert not any(q.get("held_out") for q in questions[:12])  # the twelve the search was tuned on come first: the stored candidates are numbered by position
-    held_out = questions[12:]
-    assert 15 <= len(held_out) <= 25 and all(q.get("held_out") for q in held_out)
-    assert all(bool(q.get("expect_empty")) == (not q["landmarks"]) for q in questions)
+    held_out = questions[12:32]
+    assert all(q.get("held_out") for q in held_out)
+    assert all(bool(q.get("expect_empty")) == (not q["landmarks"]) for q in questions[:32])
     assert 2 <= sum(bool(q.get("expect_empty")) for q in held_out) <= 3
     assert len({q["question"] for q in questions}) == len(questions)
+    # After them, the questions the relevance floor was set on: made up, or with a word that belongs to two subjects
+    floor = questions[32:]
+    assert floor and all(q.get("floor_tuning") and not q.get("held_out") and not q["landmarks"] for q in floor)
+    assert not any(q.get("floor_tuning") for q in questions[:32])
+    traps = [q for q in floor if not q.get("expect_empty")]
+    assert traps and all(re.compile(q["on_subject"]) and re.compile(q["trap"]) for q in traps)
+
+
+def test_the_questions_the_floor_was_set_on_are_counted_on_their_own(stored, monkeypatch):
+    questions = [
+        *QUESTIONS[:3],
+        {"field": "no literature", "floor_tuning": True, "expect_empty": True, "question": "Do beekeepers yodel at lunch?", "landmarks": []},
+        {"field": "word trap", "floor_tuning": True, "question": "Is intermittent fasting healthy?", "landmarks": [], "on_subject": "fasting", "trap": "exercise"},
+    ]
+    evaluate_live.QUESTIONS_FILE.write_text(json.dumps(questions))
+    pools = {
+        3: [stored_work("Honey bees")],
+        4: [stored_work("Intermittent fasting and health"), {**stored_work("Intermittent exercise in older adults"), "abstract": "We compared interval exercise with fasting in a large sample of older adults and report what we found."}, stored_work("Intermittent hypoxia")],
+    }
+    for number, works in pools.items():
+        terms = live.search_terms(questions[number]["question"])
+        pool = {"question": questions[number]["question"], "terms": terms, "required": live.required_terms(terms), "fetched": "2024-03-09", "best_match": works, "most_cited": []}
+        evaluate_live.pool_file(number).write_text(json.dumps(pool))
+
+    summary, rows = evaluate_live.evaluate()
+
+    assert summary["floor"] == {
+        "made_up": 1, "made_up_empty": 1, "made_up_papers_shown": 0,
+        "word_traps": 1, "word_traps_answered": 1, "top_results": 3, "top_results_off_subject": 2,  # the trap in a title without the subject, and a paper with neither
+    }  # fmt: skip
+    assert summary["tuned"]["questions"] == 1 and summary["held_out"]["should_be_empty"] == 1  # the other two sets are as they were
+    text = evaluate_live.report(summary, rows)
+    assert "Made-up questions that came back empty, as they should: 1 of 1 (0 papers shown between them)" in text
+    assert "Of their top 5 results, off the subject by the questions' own patterns: 2 of 3" in text
+    assert "word trap; the floor was set on this; 3 papers above the relevance floor; 2 of the top 3 off the subject." in text
+    assert "no literature; the floor was set on this; nobody has written about this; nothing shown, as it should be." in text

@@ -1,0 +1,2346 @@
+{
+"question": "Do apple cultivars differ in polyphenol content?",
+"terms": [
+"apple",
+"cultivars",
+"differ",
+"polyphenol",
+"content"
+],
+"required": [
+"apple",
+"cultivars",
+"polyphenol",
+"content"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W1555257233",
+"title": "Polyphenol content and antioxidant capacity of apple fruit: effect of cultivar and storage conditions",
+"publication_year": 2012,
+"cited_by_count": 107,
+"doi": "https://doi.org/10.5073/jabfq.2008.082.025",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anne Matthes"
+}
+},
+{
+"author": {
+"display_name": "Michaela A. Schmitz-Eiberger"
+}
+}
+],
+"abstract": "The benefits of fruits and vegetables are often attributed to their high antioxidant content. Research supports a role of secondary plant metabolites particulary polyphenols in the prevention of degenerative diseases e.g. cardiovascular diseases and cancer. Apple fruit are an important source of secondary plant metabolites and one of the major phenol sources being consumed during the whole year. The present investigation was undertaken to determine antioxidant capacity in selected apple cultivars depending on cultivar and different modes of postharvest storage. Additional storage at 20 °C was tested to simulate the conditions at the consumers’ home (shelf life). Antioxidant capacity differed between the cultivars. Cold storage (1 °C) for 4.5 months increased the antioxidative capacity and polyphenol content in most of the cultivars. Shelf life led to a decrease in polyphenol content and in antioxidant capacity. Storage under controlled atmosphere led to low increases of both antioxidant capacity and polyphenol content. In some cultivars polyphenol content remained stable. After the shelf life period lower values for antioxidant capacity were determined, in combination with no changes in phenol content. Correlation analysis showed a positive correlation between total phenols and antioxidant capacity (TEACValue). Lipophilic antioxidants decreased during storage. Storage experiments indicated that a high content of polyphenols and antioxidants can be sustained by optimal storage conditions, these fruit may contribute to an antioxidant rich diet and may impart health benefits.",
+"primary_location": {
+"landing_page_url": "https://ojs.openagrar.de/index.php/JABFQ/article/view/2095",
+"source": {
+"display_name": "Angewandte Botanik"
+}
+}
+},
+{
+"id": "https://openalex.org/W2065834719",
+"title": "Relationship between Apple Ripening and Browning: Changes in Polyphenol Content and Polyphenol Oxidase",
+"publication_year": 1995,
+"cited_by_count": 190,
+"doi": "https://doi.org/10.1021/jf00053a001",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Masatsune Murata"
+}
+},
+{
+"author": {
+"display_name": "Mie Tsurutani"
+}
+},
+{
+"author": {
+"display_name": "Masami Tomita"
+}
+},
+{
+"author": {
+"display_name": "Seiichi Homma"
+}
+},
+{
+"author": {
+"display_name": "Katsuyoshi Kaneko"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf00053a001",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2213451422",
+"title": "Enzymatic Browning, Polyphenol Oxidase Activity, and Polyphenols in Four Apple Cultivars: Dynamics during Fruit Development",
+"publication_year": 2010,
+"cited_by_count": 238,
+"doi": "https://doi.org/10.21273/hortsci.45.8.1150",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel Ferreira Holderbaum"
+}
+},
+{
+"author": {
+"display_name": "Tomoyuki Kon"
+}
+},
+{
+"author": {
+"display_name": "Tsuyoshi Kudo"
+}
+},
+{
+"author": {
+"display_name": "Miguel Pedro Guerra"
+}
+}
+],
+"abstract": "Enzymatic browning is one of the most important reactions that occur in fruits and vegetables, usually resulting in negative effects on color, taste, flavor, and nutritional value. The reaction is a consequence of phenolic compounds' oxidation by polyphenol oxidase (PPO), which triggers the generation of dark pigments. This is particularly relevant for apples, which are rich in polyphenols and highly susceptible to enzymatic browning. The objective of the present work was to quantify enzymatic browning and PPO activity and identify and quantify target polyphenols in apple [Malus × sylvestris (L.) Mill. var. domestica (Borkh.) Mansf.] pulp in the cultivars (cvs.) Aori27, Elstar, Fuji, and Mellow at three fruit developmental stages (FDS). The enzymatic browning was quantified by tristimulus colorimetry; PPO activity was quantified by an enzyme–substrate spectrophotometric assay; phenolic compounds were determined and quantified by reverse-phase high-performance liquid chromatography–ultraviolet/visible–mass spectrometry. Enzymatic browning showed significant difference among cvs. and FDSs and interaction between both factors. PPO activity showed significant difference among cultivars and FDSs. A significant difference was evidenced for polyphenol content among cultivars and FDSs with interaction between both factors. Chlorogenic acid was the major phenolic compound in ‘Aori27’ and ‘Mellow’. In ‘Fuji’, chlorogenic acid and (–)-epicatechin were the major phenolics and in ‘Elstar’ (–)-epicatechin and procyanidin B2 were the major phenolics at different FDSs. The enzymatic browning showed high correlation to polyphenol content in all cultivars and high correlation was observed between browning and PPO activity in ‘Aori27’ and ‘Elstar’. The magnitude of the correlation between browning and polyphenols and PPO activity is genotype-specific. At the commercial harvest, ‘Fuji’ showed the highest polyphenol content and ‘Aori27’ showed the lowest level for enzymatic browning. Chemical names used: 3-(3,4-dihydroxycinnamoyl) quinic acid (chlorogenic acid), (–)- cis -3,3′,4′,5,7-pentahydroxyflavane (epicatechin), and cis,cis″ -4,8″-Bi(3,3′,4′,5,7-pentahydroxyflavane) (procyanidin B2).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.21273/hortsci.45.8.1150",
+"source": {
+"display_name": "HortScience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2042870274",
+"title": "Lycopene content differs among red‐fleshed watermelon cultivars",
+"publication_year": 2001,
+"cited_by_count": 329,
+"doi": "https://doi.org/10.1002/jsfa.880",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Penelope M. Perkins-Veazie"
+}
+},
+{
+"author": {
+"display_name": "Julie K. Collins"
+}
+},
+{
+"author": {
+"display_name": "Sam D. Pair"
+}
+},
+{
+"author": {
+"display_name": "Warren Roberts"
+}
+}
+],
+"abstract": "Lycopene, a carotenoid, has antioxidant properties that may reduce the incidence of certain cancers. Watermelon (Citrullus lanatus (Thunb) Matsum & Nakai) is a natural source of lycopene, with a reported average content of 48.7 µg g−1 fresh weight based on samples taken from retail produce. This study demonstrated the variability of lycopene content in 11 red‐fleshed watermelon cultivars grown at one location, representing seedless, open‐pollinated and hybrid types, and in commercially shipped hybrid and seedless melons, representing seasonal production periods. Tristimulus colorimeter a* and chroma values were positively correlated with lycopene values, but linear or quadratic regressions of colorimeter data against lycopene values were not significant. Tristimulus colorimeter readings from cut melons were compared to amounts of lycopene extracted from the same melons. Lycopene content varied widely among cultivars, with four cultivars having mean values greater than 65.0 µg g−1 fresh weight. Seedless types sampled tended to have higher amounts of lycopene (>50.0 µg g−1 fresh weight) than seeded types. Watermelon lycopene content changed for some cultivars with production season. Published in 2001 for SCI by John Wiley & Sons, Ltd",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/jsfa.880",
+"source": {
+"display_name": "Journal of the Science of Food and Agriculture"
+}
+}
+},
+{
+"id": "https://openalex.org/W2154689274",
+"title": "Comparison of the polyphenol profiles of apple fruit cultivars by correspondence analysis",
+"publication_year": 1990,
+"cited_by_count": 78,
+"doi": "https://doi.org/10.1002/jsfa.2740500306",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kenneth B. McRae"
+}
+},
+{
+"author": {
+"display_name": "P. D. Lidster"
+}
+},
+{
+"author": {
+"display_name": "Alphonse C. DeMarco"
+}
+},
+{
+"author": {
+"display_name": "Arthur J. Dick"
+}
+}
+],
+"abstract": "Concentrations of the major flavonoids and phenolic acids in the peel and cortex of fruit of eight commercial apple cultivars were determined by HPLC. The multivariate statistical technique of correspondence analysis was applied to the polyphenol profiles to describe distinctive groups of cultivars and of polyphenols, and their joint correspondences. Cultural and growing conditions had a limited effect on the polyphenol profiles of the cortex and peel. Chlorogenic acid was the principal polyphenol in the cortex with the lowest levels being in Red Delicious and the highest in Jerseymac, which were compensated by changes in phlorizin. Cortland had low levels of chlorogenic acid and Gravenstein had high levels, but these were offset by the levels of catechins. The quercetin, rhamnoside, was the principal phenolic compound for the peel data with low levels in Red Delicious, Cortland, Spartan and Jerseymac and high levels in Golden Delicious, Gravenstein and Northern Spy. Levels of chlorogenic acid, offset by levels of phlorizin and catechins, distinguished between Red Delicious and Cortland. Rutin was important in distinguishing between Jerseymac and Spartan.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/jsfa.2740500306",
+"source": {
+"display_name": "Journal of the Science of Food and Agriculture"
+}
+}
+},
+{
+"id": "https://openalex.org/W2033367825",
+"title": "Polyphenol profiles of apple juices",
+"publication_year": 2005,
+"cited_by_count": 283,
+"doi": "https://doi.org/10.1002/mnfr.200500064",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kathrin Kahle"
+}
+},
+{
+"author": {
+"display_name": "Michael Kraus"
+}
+},
+{
+"author": {
+"display_name": "Elke Richling"
+}
+}
+],
+"abstract": "Focusing on 17 constituents, the polyphenol profiles of juices freshly made from various dessert (n = 4) and cider apple cultivars (n = 7) as well as commercially available apple juices (n = 24) were investigated using high-performance liquid chromatography-photodiode array detection (HPLC-DAD) and (HPLC)-electrospray ionization-tandem mass spectrometry (ESI(neg)-MS/MS) analyses. Significant differences in the total polyphenol content as well as the profiles of the apple cultivars under study were observed. For dessert apples the total polyphenol content ranged from 154 to 178 mg/L, whereas for 'old' German cider apple cultivars 261-970 mg/L were determined. Boskoop showed the highest (970 mg/L) and Granny Smith the lowest (154 mg/L) polyphenol content of the freshly prepared samples under study. Hydroxycinnamic acids, with chlorogenic acid as dominating constituent, ranged from 57 to 68 mg/L as well as from 134-593 mg/L in juices made from dessert apples and that from cider apples, respectively. Dessert apple juices showed lower contents of dihydrochalcones (10-35 mg/L) and flavan-3-ols (50-95 mg/L) compared to that of cider apples (34-171 mg/L and 70-393 mg/L, respectively). Quercetin and its derivatives were found from 0.4-4 mg/L and 0.4-27 mg/L in juices made from dessert apples and that of cider apples, respectively. Compared with freshly made juices, lower contents of polyphenols were determined in the commercial samples under study. Amounts ranging from 110-459 mg/L, dominated by chlorogenic acid with concentrations from 53-217 mg/L, were determined. Information about cultivar-typical apple polyphenol content and profile is important for bioactivity studies and, consequently, essential for the development of consumer-relevant products with particular nutritional functionalities.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/mnfr.200500064",
+"source": {
+"display_name": "Molecular Nutrition & Food Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2957021044",
+"title": "POMOLOGICAL PROPERTIES AND POLYPHENOL CONTENT OF CONVENTIONAL AND TRADITIONAL APPLE CULTIVARS FROM CROATIA",
+"publication_year": 2019,
+"cited_by_count": 13,
+"doi": null,
+"type": "article",
+"language": "hr",
+"authorships": [
+{
+"author": {
+"display_name": "Ante Lončarić"
+}
+},
+{
+"author": {
+"display_name": "Martina Skendrović Babojelić"
+}
+},
+{
+"author": {
+"display_name": "Tihomir Kovač"
+}
+},
+{
+"author": {
+"display_name": "Bojan Šarkanj"
+}
+}
+],
+"abstract": "Pomological propertiesand polyphenol content of six traditionaland sixconventionalapple varieties from Croatia were studied. The highest fruit weight, height and width were measured in conventional apple cultivar, ‘Red Delicious’, and the lowest in traditional apple cultivar, ‘Adamčica’. The highest content of soluble dry matter was measured in ‘Zlatna Zimska Parmenka’ (16.70%)and the lowest in ‘Mutsu’ (11.30%). The pH (3.90) value was highestin ‘Red Delicious’ and the lowest (3.12) in‘Zlatna Zimska Parmenka’. Total polyphenol content and antioxidant activity were on the highestlevel intraditionalapple cultivar, ‘Adamčica’ 499.58 mg/100 g FWand 418.83 mmoltrolox/L, respectively. Traditionalapple varietiesgrown in local areas have so far been largely unexploredconsidering pomological and physicochemical properties. However, theymight represent an important source of bioactive compoundsand constitute the basis for further breeding. This research showed that traditionalapple varieties are rich in polyphenols and have high antioxidant activity even higher than those found in conventional varieties. Due to the diversity of pomological propertiesand polyphenol content, it is important to preserve traditionalapple varieties as a source of genetic variability as well as a factor of biodiversity of the area where they grow.",
+"primary_location": {
+"landing_page_url": "https://hrcak.srce.hr/file/323962",
+"source": {
+"display_name": "Hrana u zdravlju i bolesti : znanstveno-stručni časopis za nutricionizam i dijetetiku"
+}
+}
+},
+{
+"id": "https://openalex.org/W2001189360",
+"title": "Polyphenol oxidase activity in selected apple cultivars.",
+"publication_year": 2010,
+"cited_by_count": 16,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Krzysztof Kołodziejczyk"
+}
+},
+{
+"author": {
+"display_name": "Joanna Milala"
+}
+},
+{
+"author": {
+"display_name": "Michał Sójka"
+}
+},
+{
+"author": {
+"display_name": "Monika Kosmala"
+}
+},
+{
+"author": {
+"display_name": "J. Markowski"
+}
+}
+],
+"abstract": "Twenty two scab-resistant apple cultivars, harvested in the 2007 and 2008 seasons, were analysed for phenolic compounds content and polyphenol oxidase (PPO) activity. Tyrosine content was determined in the raw juices of five selected cultivars. The results showed substantial differences in the composition between the investigated apple cultivars, particularly in the phenolic compounds contents. Their total polyphenol content ranged from 161.9 to 882.4 mg/kg f.w., with hydroxycinnamic acids as the main phenolic compounds. The level of PPO activity ranged from 5 to 240 U/g f.w. Almost half of the 22 cultivars show PPO activity below 50 U/g f.w. 'Angold', 'Selena' and 'Gold Milenium' showed the highest PPO activity; between 125-133 U/g f.w. 'Rebella', 'Sampion', 'Topaz', 'Rewena', 'Enterprise' and 'Gerlinde' showed the lowest PPO activity. Statistical analysis showed no correlation between PPO activity and total polyphenol content or hydroxycinnamic acids. No correlation can be confirmed between PPO activity and tyrosine content.",
+"primary_location": {
+"landing_page_url": "https://www.cabidigitallibrary.org/doi/10.5555/20113131550",
+"source": {
+"display_name": "Journal of Fruit and Ornamental Plant Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2055024089",
+"title": "Polyphenol metabolism of developing apple skin of a scab resistant and a susceptible apple cultivar",
+"publication_year": 2011,
+"cited_by_count": 50,
+"doi": "https://doi.org/10.1007/s00468-011-0577-3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ana Slatnar"
+}
+},
+{
+"author": {
+"display_name": "Maja Mikulič-Petkovšek"
+}
+},
+{
+"author": {
+"display_name": "Heidi Halbwirth"
+}
+},
+{
+"author": {
+"display_name": "Franci Štampar"
+}
+},
+{
+"author": {
+"display_name": "Karl Stich"
+}
+},
+{
+"author": {
+"display_name": "Robert Veberič"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00468-011-0577-3",
+"source": {
+"display_name": "Trees"
+}
+}
+},
+{
+"id": "https://openalex.org/W2032620954",
+"title": "Effect of Soaking and Germination on Polyphenol Content and Polyphenol Oxidase Activity of Mung Bean (Phaseolus Aureus L.) Cultivars Differing in Seed Color",
+"publication_year": 2013,
+"cited_by_count": 44,
+"doi": "https://doi.org/10.1080/10942912.2012.654702",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Muhammed Tajoddin"
+}
+},
+{
+"author": {
+"display_name": "Manohar Shinde"
+}
+},
+{
+"author": {
+"display_name": "Junna Lalitha"
+}
+}
+],
+"abstract": "Five mung bean cultivars varying in seed coat color were analyzed for polyphenol content. The effect of soaking and germination on the polyphenol content and polyphenol oxidase activity was investigated. The level of total polyphenols was found to be in the range of 310–340 mg/100 g in whole seeds. Soaking reduced the total polyphenols, whereas germination for 48 h increased total polyphenol content by 41–76%. The hydrolysable tannins, condensed tannins, and hydrolysable tannins/condensed tannins index increased with an increase in period of germination. The total and percent condensed tannins content slightly decreased while hydrolysable tannins increased during germination. Maximum polyphenol oxidase activity of 102–108 units was observed in 24 h germinated seeds. There was no significant correlation found between the polyphenolic content and polyphenol oxidase activity in germinating mung bean seeds. These findings demonstrated that the mung beans are fair sources of polyphenols, thus having great potential as a source of natural antioxidants.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/10942912.2012.654702",
+"source": {
+"display_name": "International Journal of Food Properties"
+}
+}
+},
+{
+"id": "https://openalex.org/W640749281",
+"title": "Enzymatic Browning of Apples on the Market: Relationship between Browning, Polyphenol Content, and Polyphenol Oxidase.",
+"publication_year": 1995,
+"cited_by_count": 60,
+"doi": "https://doi.org/10.3136/nskkk.42.820",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Masatsune Murata"
+}
+},
+{
+"author": {
+"display_name": "Ikuko NODA"
+}
+},
+{
+"author": {
+"display_name": "Seiichi Homma"
+}
+}
+],
+"abstract": "Relationship between content of such polyphenols as chlorogenic acid, (-)-epicatechin, and (+)-catechin, polyphenol oxidase (PPO) activity, and browning in five cultivars of apples 'Fuji', 'Kogyoku (Jonathan)', 'Jona Gold', 'Mutsu', and 'Tsugaru' on the market was examined. Polyphenol was determined by high-performance liquid chromatography. Chlorogenic acid was found to be the major polyphenol (3-25mg/100g fruit). Chlorogenic acid and catechins rapidly decreased by browning. Catechins contributed to browning more than chlorogenic acid. PPO activity was measured using chlorogenic acid or (+)-catechin as the substrate. Cultivar Tsugaru contained polyphenols the least and turned brown the least among five cultivars, while it kept high PPO activity. Cultivar Mutsu showed the highest polyphenol content, the highest PPO activity and the most intense browning. The polyphenol content showed correlation with the browning.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3136/nskkk.42.820",
+"source": {
+"display_name": "NIPPON SHOKUHIN KOGYO GAKKAISHI"
+}
+}
+},
+{
+"id": "https://openalex.org/W1977161075",
+"title": "Quantitation of Polyphenols in Different Apple Varieties",
+"publication_year": 2004,
+"cited_by_count": 559,
+"doi": "https://doi.org/10.1021/jf049317z",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Urška Vrhovšek"
+}
+},
+{
+"author": {
+"display_name": "Adelio Rigo"
+}
+},
+{
+"author": {
+"display_name": "Diego Tonon"
+}
+},
+{
+"author": {
+"display_name": "Fulvio Mattivi"
+}
+}
+],
+"abstract": "Forty-one apple samples, representing eight of the most widely cultivated varieties in western Europe, were collected in Trentino, Italy. Samples were extracted from fresh fruit with a mixture of acetone/water to achieve a good extraction of polyphenols, including proanthocyanidin oligomers which were analyzed by normal-phase HPLC. Up to 20 compounds including catechin, epicatechin, B2 procyanidin, hydroxycinnamates, flavonols, anthocyanins, and dihydrochalcones were analyzed by reversed-phase HPLC and LC-MS. Total polyphenol content was independently measured with an optimized Folin-Ciocalteu assay. The mean content of total polyphenols lay between 66.2 and 211.9 mg/100 g of FW depending on the variety. With chromatographic analysis, it was possible to explain the whole amount of total polyphenols measured by the FC assay. Flavanols (catechin and proanthocyanidins) are the major class of apple polyphenols (71-90%), followed by hydroxycinnamates (4-18%), flavonols (1-11%), dihydrochalcones (2-6%), and in red apples anthocyanins (1-3%).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf049317z",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1977611682",
+"title": "Determination of Major-to-Trace Minerals and Polyphenols in Different Apple Cultivars",
+"publication_year": 2014,
+"cited_by_count": 36,
+"doi": "https://doi.org/10.15835/nbha4229715",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Doina Adina Todea"
+}
+},
+{
+"author": {
+"display_name": "Oana Cadar"
+}
+},
+{
+"author": {
+"display_name": "Dorina Simedru"
+}
+},
+{
+"author": {
+"display_name": "Cecilia Roman"
+}
+},
+{
+"author": {
+"display_name": "Claudiu Tănăselia"
+}
+},
+{
+"author": {
+"display_name": "Iuliu Suatean"
+}
+},
+{
+"author": {
+"display_name": "Anca Naghiu"
+}
+}
+],
+"abstract": "The aim of this study was to investigate the concentration level of some major-to-trace elements and toxic minerals and polyphenols (catechin, epicatechin and quercetin) in fruits belonging to different apple cultivars (‘Auriu de Cluj’, ‘Florina’, ‘Generos’, ‘Golden Delicious’, ‘Prima’, ‘Productiv de Cluj’ and ‘Starkrimson’), under specific climate conditions to northwestern Romania. The apple minerals were determined by the inductively coupled plasma mass spectrometry (ICP-MS) and inductively coupled plasma optical emission spectrometry (ICP-OES) after a preliminary, microwave-assisted, acid digestion. The polyphenols were determined by high performance liquid chromatography (HPLC) with MS/MS detection. According to the obtained results, the edible part of the apple contains many minerals with high relative nutritional value (RNV). The major minerals (Na, K, Ca, Mg and P), minor elements (Cu, Fe, Mn, Sr and Zn) and toxic trace elements (Cd, Cr and Pb) were comparatively identified and quantified. It was found that K (31976 mg/kg) was predominant among the major elements, while Fe (3.68 mg/kg) and Cu (3.57 mg/kg) were comparable. The toxic trace metals (Cd, Cr and Pb) were below the limits of detection (0.01, 0.10 and 0.01 mg/kg, respectively) and did not determine any health risk to consumers. The main polyphenols composition (catechin, epicathechin, quercetin) differs slightly among different cultivars. In ‘Idared’ and ‘Jonathan’ cultivars, the investigated polyphenols are in higher quantities comparing to the others. In all investigated apple cultivars, quercetin was proved to be the major polyphenol, followed by epicathechin and catechin. These results suggest that, regarding only the investigated polyphenols, ‘Idared’ and ‘Jonathan’ cultivars have the highest antioxidant character in all investigated genotypes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.15835/nbha4229715",
+"source": {
+"display_name": "Notulae Botanicae Horti Agrobotanici Cluj-Napoca"
+}
+}
+},
+{
+"id": "https://openalex.org/W1988869306",
+"title": "The content of polyphenols and carotenoids in three apricot cultivars depending on stage of maturity and geographical region",
+"publication_year": 2006,
+"cited_by_count": 402,
+"doi": "https://doi.org/10.1016/j.foodchem.2006.04.001",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Verica Dragović‐Uzelac"
+}
+},
+{
+"author": {
+"display_name": "Branka Levaj"
+}
+},
+{
+"author": {
+"display_name": "Vlatka Mrkić"
+}
+},
+{
+"author": {
+"display_name": "Danijela Bursać Kovačević"
+}
+},
+{
+"author": {
+"display_name": "Marijana Boras"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.foodchem.2006.04.001",
+"source": {
+"display_name": "Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2070477724",
+"title": "The profile of polyphenols and antioxidant properties of selected apple cultivars grown in Poland.",
+"publication_year": 2010,
+"cited_by_count": 51,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aleksandra Duda‐Chodak"
+}
+},
+{
+"author": {
+"display_name": "Tomasz Tarko"
+}
+},
+{
+"author": {
+"display_name": "Paweł Satora"
+}
+},
+{
+"author": {
+"display_name": "Paweł Sroka"
+}
+},
+{
+"author": {
+"display_name": "Tadeusz Tuszyński"
+}
+}
+],
+"abstract": "The aim of the study was to determine the polyphenol profile and antioxidant activity of eleven apple cultivars harvested from an orchard in Garlica Murowana (Poland). 'Antonowka', 'Red Boskoop', and 'Winter Goldparmine' had the highest antioxidant properties of all the cultivars studied. The profile of polyphenols was different in individual cultivars. In all the studied fruits, though, it was shown that (-)epicatechin, procyanidin B2, and chlorogenic acid essentially outnumbered other compounds quantitatively. The apple cultivars recommended for manufacturing apple preserves are presented.",
+"primary_location": {
+"landing_page_url": "https://www.cabidigitallibrary.org/doi/10.5555/20113131549",
+"source": {
+"display_name": "Journal of Fruit and Ornamental Plant Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2043971835",
+"title": "Novel Data on the Polyphenol Composition of Italian Ancient Apple Cultivars",
+"publication_year": 2013,
+"cited_by_count": 34,
+"doi": "https://doi.org/10.1080/10942912.2011.599089",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Simona Belviso"
+}
+},
+{
+"author": {
+"display_name": "Bernardo Scursatone"
+}
+},
+{
+"author": {
+"display_name": "Giulio Re"
+}
+},
+{
+"author": {
+"display_name": "Giuseppe Zeppa"
+}
+}
+],
+"abstract": "The pulp polyphenol composition of some Italian ancient apple cultivars, Dominici, Giachetta, Grigia di Torriana, Pom d'Aram, Ronzè, and Ros Borsetta, was studied in comparison with a Golden Delicious commercial variety, over a three-year period. Polyphenols were analyzed by liquid chromatography coupled with diode array and mass spectrometer detectors. The results showed that ancient varieties, such as Grigia di Torriana, Ros Borsetta, and Giachetta, constitute good sources of polyphenols, even without the peel. It was demonstrated that some representative apple phenolics, such as chlorogenic acid and phloridzin, were clearly affected by the harvesting year, whereas others, such as catechins and procyanidins, did not.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/10942912.2011.599089",
+"source": {
+"display_name": "International Journal of Food Properties"
+}
+}
+},
+{
+"id": "https://openalex.org/W2149567012",
+"title": "Dietary fibre content of thirteen apple cultivars",
+"publication_year": 1997,
+"cited_by_count": 38,
+"doi": "https://doi.org/10.1002/(sici)1097-0010(199711)75:3<333::aid-jsfa883>3.0.co;2-r",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ferdous Gheyas"
+}
+},
+{
+"author": {
+"display_name": "Sylvia M. Blankenship"
+}
+},
+{
+"author": {
+"display_name": "Eric Young"
+}
+},
+{
+"author": {
+"display_name": "Roger F. McFeeters"
+}
+}
+],
+"abstract": "Fibre composition of the following 13 apple cultivars was studied: ‘Cortland’, ‘Empire’, ‘Fuji’, ‘Golden Delicious’, ‘Gala’, ‘Granny Smith’, ‘Jonagold’, ‘Mutsu’, ‘McIntosh’, ‘Delicious’, ‘Rome’, ‘Stayman’ and ‘York’. Fruit samples from each of these cultivars were analysed for non-starch cell wall materials (NSCWM) and non-starch polysaccharides (NSP). NSCWM was further fractionated into soluble and insoluble fibre fractions. Both NSCWM and NSP content were found to be significantly influenced by cultivar. NSCWM content ranged from 19·1 g kg−1 apple flesh in ‘Fuji’ to 36·2 g kg−1 in ‘York’. Mean(±SD) NSCWM content of all the cultivars was 23·1±4·5 g kg−1. NSP content of apple flesh ranged from 13·8 g kg−1 in ‘McIntosh’ to 28·7 g kg−1 in ‘York’ with the overall mean for all cultivars being 17·9±4·2 g kg−1. Relative amount of monosaccharides found in the hydrolysates of apple fibre also varied among cultivars. The greatest difference was observed in galactose content. ©1997 SCI",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/(sici)1097-0010(199711)75:3<333::aid-jsfa883>3.0.co;2-r",
+"source": {
+"display_name": "Journal of the Science of Food and Agriculture"
+}
+}
+},
+{
+"id": "https://openalex.org/W2030100350",
+"title": "Effect of Cultivar Type and Ripening on the Polyphenol Content of Date Palm Fruit",
+"publication_year": 2013,
+"cited_by_count": 104,
+"doi": "https://doi.org/10.1021/jf303951e",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Noura M. S. Eid"
+}
+},
+{
+"author": {
+"display_name": "Balqees Al-Awadi"
+}
+},
+{
+"author": {
+"display_name": "David Vauzour"
+}
+},
+{
+"author": {
+"display_name": "María José Oruña-Concha"
+}
+},
+{
+"author": {
+"display_name": "Jeremy P. E. Spencer"
+}
+}
+],
+"abstract": "Date palm (Pheonix dactylifera) fruit contains an array of polyphenols, although how these levels alter with cultivar type and fruit ripening is unclear. Utilizing HPLC and LC-ESI-MS/MS, this study define and quantify an array of hydroxybenzoic acids, hydroxycinnamic acids, and flavonoids in three common cultivars of dates (Ajwa, Barni, and Khalas) at the main ripening stages (kimri, khalal, rutab, and tamr). Polyphenols were at highest concentration at earlier stages of ripening, with concentrations reducing with ripening. The khalal stage of the Ajwa cultivar contained significantly higher (P < 0.001) levels of polyphenols than measured in the Barni and Khalas dates at the same degree of ripening. Furthermore, the Ajwa cultivar was the only one to contain significant quantities of anthocyanidins, in particular at the khalal stage. These data suggest dates are a significant source of polyphenols, especially if the earlier edible ripening stages are consumed or utilized as food ingredients.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf303951e",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2060262909",
+"title": "Peel and flesh antioxidant content and harvest quality characteristics of seven apple cultivars",
+"publication_year": 2007,
+"cited_by_count": 250,
+"doi": "https://doi.org/10.1016/j.scienta.2007.08.010",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Pavlina D. Drogoudi"
+}
+},
+{
+"author": {
+"display_name": "Zisis Michailidis"
+}
+},
+{
+"author": {
+"display_name": "Georgios Pantelidis"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.scienta.2007.08.010",
+"source": {
+"display_name": "Scientia Horticulturae"
+}
+}
+},
+{
+"id": "https://openalex.org/W1969064519",
+"title": "Polyphenol content and antioxidant activity of California almonds depend on cultivar and harvest year",
+"publication_year": 2010,
+"cited_by_count": 170,
+"doi": "https://doi.org/10.1016/j.foodchem.2010.03.068",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bradley W. Bolling"
+}
+},
+{
+"author": {
+"display_name": "Gregory G. Dolnikowski"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey B. Blumberg"
+}
+},
+{
+"author": {
+"display_name": "C.‐Y. Oliver Chen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.foodchem.2010.03.068",
+"source": {
+"display_name": "Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2081929941",
+"title": "Effect of Temperature and Cultivar on Polyphenol Retention and Mass Transfer during Osmotic Dehydration of Apples",
+"publication_year": 2009,
+"cited_by_count": 96,
+"doi": "https://doi.org/10.1021/jf903006g",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Émilie Devic"
+}
+},
+{
+"author": {
+"display_name": "Sylvain Guyot"
+}
+},
+{
+"author": {
+"display_name": "Jean-Dominique Daudin"
+}
+},
+{
+"author": {
+"display_name": "Catherine Bonazzi"
+}
+}
+],
+"abstract": "Several cultivars of apples (Malus domestica) were chosen for their variable concentrations and compositions in phenolic compounds. Cubed samples (1 cm3) were subjected to osmotic dehydration, and the effect of temperature was studied at 45 and 60 degrees C. Water loss, sucrose impregnation, and the evolution of some natural components of the product were followed to quantify mass transfer. Ascorbic acid and polyphenols were quantified by HPLC for several osmotic dehydration times and regardless of the quantity of impregnated sugar. Changes in antioxidant components differed as a function of the nature of molecules. Their concentrations decreased in line with temperature, and few differences were observed between cultivars. Processing at a lower temperature (45 degrees C) caused a total loss in ascorbic acid but allowed the retention of between 74 and 85% of initial polyphenols, depending on the cultivar. Cultivars containing highly polymerized procyanidins (such as Guillevic) experienced less loss. Hydroxycinnamic acids and monomeric catechins displayed the most marked changes. Leaching with water into the soaking solution was the principal mechanism retained to explain these losses.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf903006g",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2153702214",
+"title": "Polyphenol content and antiradical activity in different apple varieties",
+"publication_year": 2006,
+"cited_by_count": 34,
+"doi": "https://doi.org/10.17221/3745-hortsci",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "J. Lachman"
+}
+},
+{
+"author": {
+"display_name": "Miloslav Šulc"
+}
+},
+{
+"author": {
+"display_name": "Josef Sus"
+}
+},
+{
+"author": {
+"display_name": "O. Pavlíková"
+}
+}
+],
+"abstract": "Polyphenols are important antioxidant constituents of apples and they contribute positively to human health because they possess an antiradical activity. Fifteen apple varieties were analysed for their total polyphenol content (TP) by two methods - by Folin-Ciocalteau reagent (FC) and by EBC method with carboxylmethylcellulose/sodium ethylendiamintetraacetate (CMC/EDTA) and their antiradical activity (ARA) by DPPH method using stable free radical 1,1-diphenyl-2-picrylhydrazyl (DPPH.). TP and ARA were determined in freshly expressed apple juice and apples and obtained results were statistically evaluated. The differences between varieties were significant. The correlation between TP content determined by FC method determining all free aromatic hydroxyls and EBC method determining mainly ortho-aromatic hydroxyls was found with r = 0.73. The highest differences among analysed varieties were found for ARA values in both, juice and apples and for TP content determined by FC in apples. High polyphenol content was found in Jonagold, Jonalord, Melodie and Melrose varieties both, in apples and juices; on the contrary low TP contents were estimated in Gloster and Rosana varieties. The highest ARA levels were found inRajka,Bohemia andMelrose varieties, compared to low ARA levels found in apple fruits of Šampion and Topaz varieties.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.17221/3745-hortsci",
+"source": {
+"display_name": "Horticultural Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2941734453",
+"title": "TAZE VE DONDURULMUŞ ELMALARDA VE ELMA POSASINDA POLİFENOL BİYOERİŞİLEBİLİRLİĞİNİN DEĞERLENDİRİLMESİ",
+"publication_year": 2019,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.15237/gida.gd19026",
+"type": "article",
+"language": "tr",
+"authorships": [
+{
+"author": {
+"display_name": "Senem Kamiloğlu"
+}
+}
+],
+"abstract": "Elma taze tüketilebildiği gibi dondurulmuş elma gibi çeşitli formlara işlenerek de tüketilebilmektedir. Elma işleme sonucu posa olarak adlandırılan biyoaktif bileşenler açısından zengin bir atık ürün oluşmaktadır. Bu çalışmada taze ve dondurulmuş elmalarda ve elma posasında bulunan polifenollerin biyoerişilebilirliklerinin in vitro gastrointestinal sindirim modeli kullanılarak değerlendirilmesi amaçlanmıştır. Toplam fenolik madde, toplam flavonoid madde ve toplam antioksidan kapasiteki değişimler spektrofotometrik yöntemlerle tespit edilmiş olup, polifenolik bileşiklerin miktarının tespiti yüksek performanslı sıvı kromatografisi–fotodiyot dizi dedektörü (HPLC–PDA) kullanılarak kromatografik yöntemle yapılmıştır. İn vitro gastrointestinal sindirim simülasyonu sonrasında HPLC–PDA ile belirlenen toplam biyoerişilebilir polifenol miktarları göz önüne alındığında, dondurulmuş elma ve elma posasının taze elmalara kıyasla %11–16 kadar daha fazla biyoerişilebilir polifenole sahip olduğu görülmüştür. Sonuç olarak, bu çalışmada elde edilen bulgular gıda işlemenin sindirim sırasında polifenollerin matriksten salınımını etkilediğini göstermiş olup, sindirilmemiş örnekler için tespit edilen değerlerin biyoerişilebilirlik değerlerinden farklı olabileceğine dikkat çekmiştir.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.15237/gida.gd19026",
+"source": {
+"display_name": "GIDA / THE JOURNAL OF FOOD"
+}
+}
+},
+{
+"id": "https://openalex.org/W2938030051",
+"title": "Bireysel Hızlı Dondurma İşlemi Basamaklarının Granny Smith Elmaların Polifenol İçeriği ve Antioksidan Kapasitesine Etkileri",
+"publication_year": 2019,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.24323/akademik-gida.544066",
+"type": "article",
+"language": "tr",
+"authorships": [
+{
+"author": {
+"display_name": "Senem Kamiloğlu"
+}
+}
+],
+"abstract": "Granny Smith elmalar taze olarak tüketilebildiği gibi donmuş gıda sanayinde de yaygın olarak kullanılmaktadırlar. Gıdaların üretim basamakları sırasında polifenol içeriğinde meydana gelen değişimlerin incelenmesi son ürünün besin değerini artırmak açısından önemlidir. Bu konu dikkate alınarak, bu çalışmada Granny Smith elmaların bireysel hızlı dondurma (IQF) işlemi sırasında çeşitli üretim basamaklardan alınan numunelerin polifenol içeriğinde meydana gelen değişimlerin değerlendirilmesi amaçlanmıştır. Toplam fenolik ve flavonoid madde ile toplam antioksidan kapasitedeki değişimler spektrofotometrik yöntemlerle tespit edilmiş olup, polifenolik bileşiklerin tayini yüksek performanslı sıvı kromatografisi–fotodiyot dizi dedektörü (HPLC–PDA) kullanılarak kromatografik yöntemle yapılmıştır. HPLC–PDA ile yapılan analizler sonucunda hammaddede flavanoller, dihidrokalkonlar, fenolik asitler ve flavonoller dahil 4 gruba ait toplam 10 adet polifenolik bileşen tespit edilmiştir. Atık olarak ayrılan ürünlerin dihidrokalkonlar ve flavonoller açısından hammaddeden daha zengin olduğu görülmüştür (%140–378) (p<0.05). Asitlendirme toplam fenolik madde, toplam flavonoid madde, toplam antioksidan kapasite, flavanoller ve fenolik asitlerin içeriğinde önemli artışlara neden olmuştur (%9–121) (p<0.05). Kesim ve dondurma işlemlerinden sonra asitlendirmeye kıyasla düşüşler görülmüş olsa da, hammadde ve son ürün arasında toplam fenolik madde, toplam flavonoid madde, flavanol, dihidrokalkon ve fenolik asit içeriği bakımından istatistiksel olarak önemli bir farklılık görülmemiştir (p>0.05). Bu sonuçlar IQF Granny Smith elmaların da taze elmalar gibi iyi bir polifenol kaynağı olduğuna işaret etmiştir.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.24323/akademik-gida.544066",
+"source": {
+"display_name": "Akademik Gıda"
+}
+}
+},
+{
+"id": "https://openalex.org/W1988264071",
+"title": "Latency properties of polyphenol oxidase in two avocado cultivars differing in their rate of browning",
+"publication_year": 1977,
+"cited_by_count": 55,
+"doi": "https://doi.org/10.1002/jsfa.2740280302",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Varda Kahn"
+}
+}
+],
+"abstract": "Differences in the degree of browning of two cultivars of avocado, Lerman and Fuerte, were investigated by studying the relative activities of buffer‐soluble (“soluble”) and detergent‐soluble (“bound”) forms of the enzyme polyphenoloxidase (PPO). The soluble form was found to exist in a latent as well as an active state. Different isoenzyme patterns were shown to exist for soluble and bound‐PPO as determined by gel electrophoresis and electrofocusing. Sodium dodecylsulphate increased the PPO activity and the protein extracted from the acetone powder without releasing any additional isoenzymes. It did, however, activate latent PPO in the crude and partially purified PPO fractions. The ratios between soluble/bound and between active/latent forms of the PPO enzyme were similar in both avocado cultivars studied. It was therefore concluded that differences in the rate of browning between the two cultivars were accountable more in terms of total and specific activity of PPO rather than in the proportion of the enzyme in bound or latent forms.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/jsfa.2740280302",
+"source": {
+"display_name": "Journal of the Science of Food and Agriculture"
+}
+}
+},
+{
+"id": "https://openalex.org/W2368194226",
+"title": "Determination and Comparison of Polyphenol Content in Apple",
+"publication_year": 2006,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "zh",
+"authorships": [
+{
+"author": {
+"display_name": "Li Li"
+}
+}
+],
+"abstract": "Taking the red Fuji apple as the raw material,we determined and analyzed the content of total phenol,chlorogenic acid,flavanol and original flowered pigment during the apple fruit growth process,and the results indicated the total quantity of polyphenol matter had a increasing procedure at the early time of fruit growth,and then,was gradually decreases,and in later period its change was slow. Meanwhile,the proportion of chlorogenic acid in the fruit pulp was gradually dropped,but the flavanol and the original flowered pigment accounted for a little higher proportion. In the different spot of mature apple fruit,the distribution of polyphenol was obviously different.",
+"primary_location": {
+"landing_page_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=AHNY200620035",
+"source": {
+"display_name": "Anhui nongye kexue"
+}
+}
+},
+{
+"id": "https://openalex.org/W2011509567",
+"title": "Effect of Storage on the Content of Polyphenols of Minimally Processed Skin-On Apple Wedges from Ten Cultivars and Two Growing Seasons",
+"publication_year": 2009,
+"cited_by_count": 49,
+"doi": "https://doi.org/10.1021/jf903621y",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christian Rößle"
+}
+},
+{
+"author": {
+"display_name": "Hilde Henny Wijngaard"
+}
+},
+{
+"author": {
+"display_name": "Ronan T. Gormley"
+}
+},
+{
+"author": {
+"display_name": "Francis Butler"
+}
+},
+{
+"author": {
+"display_name": "Nigel Patrick Brunton"
+}
+}
+],
+"abstract": "In this study, the polyphenolic composition of skin-on apple wedges from ten cultivars was examined during chill storage and over two growing seasons. Individual polyphenol compounds were measured using HPLC resulting in the total polyphenolic index (TPI). Total phenolic content (TPC) was quantified using the Folin-Ciocalteu assay. Chilled storage had a significant effect (P < 0.001) on the polyphenol composition of all ten cultivars grown in 2007 and 2008. Total phenolic indices (sum of individual polyphenols) and TPCs of nine of the ten cultivars significantly decreased (P < 0.001) after 5 days of storage at 2-4 degrees C. These indices increased in case of Shampion apples over the same storage period. Changes in the most abundant compounds (-)-epicatechin, procyanidins and chlorogenic acid were largely responsible for changes in overall TPI. Percentage loss was higher for compounds such as phloridzin with a degradation of up to 100%. Irrespective of the different starting level of specific polyphenols in each year; storage resulted in a similar percentage loss/gain for each cultivar.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf903621y",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2336589097",
+"title": "Comparison of different extraction solvents for assay of the polyphenol content in the peel and pulp of 21 apple cultivars from Macedonia",
+"publication_year": 2016,
+"cited_by_count": 28,
+"doi": "https://doi.org/10.20450/mjcce.2016.871",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ana Petkovska"
+}
+},
+{
+"author": {
+"display_name": "Viktor Gjamovski"
+}
+},
+{
+"author": {
+"display_name": "Марина Стефова"
+}
+}
+],
+"abstract": "Apples (Malus domestica Borkh.) contain a large array of phenolic compounds belonging to flavonoids and non-flavonoids. This study systematically evaluates the polyphenolic content of 21 apple cultivars from the Republic of Macedonia, both commercial and autochthonous, applying spectrophotometric methods for the determination of total polyphenolic compounds, total flavonoids, total anthocyanins and total flavan-3-ols. The reliability of these methods was checked by confirming the method linearity and accuracy with standards and spiked samples. The efficiency of acetone, water, methanol and a mixture of methanol/water (90 : 10, V/V) as extraction solvents was compared. Evident differences between extracts obtained from freeze-dried apple peel and pulp, extracted with different solvents, and analyzed with the four spectrophotometric tests, were observed and discussed. The most satisfactory extraction efficiency was achieved using methanol/water (90 : 10, V/V) mixture. The results obtained from the methanol/water extracts illustrate evident differences between polyphenol contents and reveal the diversity in polyphenols, total flavonoid and flavanol composition between the assayed commercial and autochthonous cultivars. The maximum abundance of polyphenols was noticed in the peel of Tetovka and Livadarka cultivars (15.63 mg/g GAE and 14.85 mg/g GAE, respectively) and in the pulp of Pasalma, Tetovka and Livadarka cultivars (12.55 mg/g GAE, 11.45 mg/g GAE and 11.22 mg/g GAE, respectively).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.20450/mjcce.2016.871",
+"source": {
+"display_name": "Macedonian Journal of Chemistry and Chemical Engineering"
+}
+}
+},
+{
+"id": "https://openalex.org/W2965078295",
+"title": "Sugars, acids and polyphenols profile of commercial and traditional apple cultivars for processing",
+"publication_year": 2019,
+"cited_by_count": 30,
+"doi": "https://doi.org/10.14720/aas.2019.113.2.5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Asima Akagić"
+}
+},
+{
+"author": {
+"display_name": "Senad Murtić"
+}
+},
+{
+"author": {
+"display_name": "Osman Musić"
+}
+},
+{
+"author": {
+"display_name": "Mirsad Kurtović"
+}
+},
+{
+"author": {
+"display_name": "Sanja Oručević Žuljević"
+}
+},
+{
+"author": {
+"display_name": "Nermina Spaho"
+}
+},
+{
+"author": {
+"display_name": "P. Drkenda"
+}
+},
+{
+"author": {
+"display_name": "Fuad Gaši"
+}
+},
+{
+"author": {
+"display_name": "Amila VRANAC"
+}
+},
+{
+"author": {
+"display_name": "M. Hudina"
+}
+}
+],
+"abstract": "Three commercial apple cultivars ('Jonagold', 'Granny Smith' and 'Idared') and the local apple cultivar ('Prijedorska Zelenika') from Bosnia and Herzegovina were analysed by HPLC-MS for the content of phenolic compounds in peel and pulp as well content of individual sugars and organic acids. Catechin, (-)-epicatechin, chlorogenic acid, caffeic acid, quercetin 3-O-xyloside, quercetin 3-O-arabinoside, quercetin 3-O-rhamnoside, quercetin 3-O-rutinoside, quercetin 3-O-galactoside and quercetin 3-O-glucoside were identified in apple peel and (-)-epicatechin, chlorogenic acid and caffeic acid in apple pulp at all observed cultivars. The total sugars content of analysed apple cultivars ranged between 91.61 and 105.45 g kg-1 FM, while the total organic acids content was from 5.70 to 15.05 g kg-1 FM. The levels of total organic acids and sugars, glucoce/fructose ratio and sugar/acid ratio were affected by cultivars. The mean content of total phenolic compounds was between 427.92 and 1457.95 mg kg-1 FM in peel and from 113.58 to 439.83 mg kg-1 FM in pulp and depending upon the cultivars. The presented data clearly demonstrated that traditional apple cultivar ('Prijedorska Zelenika') had significantly higher individual phenolic compounds in pulp in comparison to the commercial cultivars, i.e., 'Idared', 'Jonagold' and 'Granny Smith' and with respect of that 'Prijedorska Zelenika' is recommended as raw material for cloudy juice processing.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.14720/aas.2019.113.2.5",
+"source": {
+"display_name": "Acta agriculturae Slovenica"
+}
+}
+},
+{
+"id": "https://openalex.org/W2027853862",
+"title": "Inhibition studies on apple polyphenol oxidase",
+"publication_year": 1990,
+"cited_by_count": 218,
+"doi": "https://doi.org/10.1021/jf00094a002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Arturo H. Janovitz-Klapp"
+}
+},
+{
+"author": {
+"display_name": "Florence C. Richard"
+}
+},
+{
+"author": {
+"display_name": "Pascale M. Goupy"
+}
+},
+{
+"author": {
+"display_name": "Jacques J. Nicolas"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf00094a002",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2165155399",
+"title": "The effect of genotype and rootstock on polyphenol composition of selected apple cultivars in Estonia.",
+"publication_year": 2011,
+"cited_by_count": 26,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Leila Mainla"
+}
+},
+{
+"author": {
+"display_name": "Ulvi Moor"
+}
+},
+{
+"author": {
+"display_name": "Kadri Karp"
+}
+},
+{
+"author": {
+"display_name": "Tõnu Püssa"
+}
+}
+],
+"abstract": "The aim of the two year study, 2006 and 2007, was to find out the concentration of the main polyphenols and the estimated content of total polyphenols in the peel of six apple (Malus x domestica Borkh.) cultivars: ‘Talvenauding’, ‘Krista’, ‘Liivi Kuldrenett’, ‘Lobo’, ‘Cortland’ and ‘Antei’, grown in Estonia. Additionally, the effect of rootstocks B.396, M.26 and ‘Antonovka’ seedling on the content of polyphenols of ‘Talvenauding’ apples was studied. High-performance liquid chromatography (HPLC) was used to quantify the polyphenols: catechin, chlorogenic acid, phloridzin, quercetin, quercetin galactoside and quercitrin, all identified by tandem mass spectrometry (MS/MS). The content of polyphenols was affected by the genotype, rootstock and also by the weather conditions of the particular year. The largest variation of concentrations between the cultivars occurred in quercetin and quercetin galactoside. ‘Krista’ and ‘Lobo’ had a 23-fold difference in quercetin concentration being 117.6 mg 100 g-1 FW and 5.8 mg 100 g-1 FW, respectively. Polyphenols in the apple peel occurred in the following decreasing order: phloridzin > quercitrin > catechin > chlorogenic acid > quercetin galactoside > quercetin and this order was not affected by the genotype. The cultivars with higher concentration of catechin and flavonols had also higher estimated content of total polyphenols. Among the studied rootstocks, the concentration of polyphenols in ‘Talvenauding’ apples was higher when vegetative rootstocks were used compared to the seedling rootstock.",
+"primary_location": {
+"landing_page_url": "https://www.cabidigitallibrary.org/doi/10.5555/20113181073",
+"source": {
+"display_name": "Zemdirbyste-Agriculture"
+}
+}
+},
+{
+"id": "https://openalex.org/W2158339900",
+"title": "The toxicology and safety of apple polyphenol extract",
+"publication_year": 2004,
+"cited_by_count": 184,
+"doi": "https://doi.org/10.1016/j.fct.2004.02.008",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Toshihiko Shoji"
+}
+},
+{
+"author": {
+"display_name": "Yoko Akazome"
+}
+},
+{
+"author": {
+"display_name": "T Kanda"
+}
+},
+{
+"author": {
+"display_name": "Mitsuo Ikeda"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.fct.2004.02.008",
+"source": {
+"display_name": "Food and Chemical Toxicology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2137785598",
+"title": "Polyphenol Profiling of a Red-Fleshed Apple Cultivar and Evaluation of the Color Extractability and Stability in the Juice",
+"publication_year": 2014,
+"cited_by_count": 74,
+"doi": "https://doi.org/10.1021/jf500336v",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marta Malec"
+}
+},
+{
+"author": {
+"display_name": "Jean-Michel Le Quéré"
+}
+},
+{
+"author": {
+"display_name": "Hélène Sotin"
+}
+},
+{
+"author": {
+"display_name": "Krzysztof Kołodziejczyk"
+}
+},
+{
+"author": {
+"display_name": "Rémi Bauduin"
+}
+},
+{
+"author": {
+"display_name": "Sylvain Guyot"
+}
+}
+],
+"abstract": "Red-fleshed apples can be used for the production of innovative products such as rosé juices and ciders. Phenolic compounds including procyanidins (i.e., condensed tannins) and anthocyanins were quantified in the fruits and juices of a red-fleshed apple cultivar by chromatography coupled to UV-visible and mass spectrometry. Juice color was characterized by colorimetry. The influence of oxygen, pH, sulfites, ascorbic acid, and copper on the color stability of the juice was studied in an experimental design. Fruits were rich in polyphenols (0.5 g/100 g FW), with anthocyanins and procyanidins accounting for 9 and 73% of total polyphenols, respectively. Extractability of anthocyanins in the juice was 26%. Juice storage under air atmosphere at 35 °C resulted in significant browning with the anthocyanin level decreasing up to 86% after 14 days. In contrast, color was stable for storage under argon atmosphere. Sulfites, ascorbic acid, and copper have only a slightly influence on color stability in those conditions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf500336v",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W4210577039",
+"title": "Comparison and Intercorrelation of Extraction Methods for Polyphenol Content and Antioxidant Capacity of Scab-Resistant Apple Cultivars",
+"publication_year": 2022,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.3390/agronomy12020289",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mihály Orosz-Tóth"
+}
+},
+{
+"author": {
+"display_name": "Andrea Nemes"
+}
+},
+{
+"author": {
+"display_name": "Daniel A. Löwy"
+}
+},
+{
+"author": {
+"display_name": "Ádám Csihon"
+}
+},
+{
+"author": {
+"display_name": "Zsolt Sándor"
+}
+},
+{
+"author": {
+"display_name": "Ida Kincses"
+}
+},
+{
+"author": {
+"display_name": "I. J. Holb"
+}
+}
+],
+"abstract": "Polyphenols with antioxidant compounds represent an important group of bioactive substances in apple production. The objectives of this study were firstly to measure four parameters of antioxidant capacity (AC) and polyphenol content (AC-FRAP (Ferric Reducing Ability of Plasma), AC-DPPH (2,2-diphenyl-1-picrylhydrol), AC-TEAC (Trolox Equivalent Antioxidant Capacity) and total polyphenol content (TPC)) of four scab-resistant apple cultivars (‘Fujion’, ‘Gaia’, ‘Isaaq’ and ‘Smeralda’) using six extraction methods (water control, pectinase, two approaches using ethanol (EtOH-1 and EtOH-2), methanol (MetOH) and methanol + acetone (MetOH + Acetone), and secondly to provide intercorrelations between antioxidant and polyphenol contents of the four resistant apple cultivars under the six extraction methods. Analysis of variance on the four parameters showed a significant (p = 0.05) effect for extraction methods and cultivars. TPC showed the highest values among the four parameters in all extraction methods and cultivars compared to the other three measurements. The pectinase extraction method showed the highest TPC values for the four cultivars. The EtOH-2 extraction method showed the lowest AC-FRAP value for all cultivars. The EtOH-2 extraction method showed the highest AC-DPPH values, whereas the control method showed the lowest values for the four cultivars. The AC-TEAC values were generally the lowest, ranging between 10.8 and 40.5 mg TE 100 g−1 dry matter, and they showed various effects on extraction methods and cultivars. Correlation and regression analyses of 36 pair-variables showed that two pair-variables (TPC vs. AC-FRAP and AC-TEAC vs. AC-DPPH) were significant for all of the six extraction methods and for all cultivars. In conclusion, the extraction method using pectinase enzyme provided the most stable yield of polyphenol content from apple flesh, as confirmed by the examination of four scab-resistant apple cultivars.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/agronomy12020289",
+"source": {
+"display_name": "Agronomy"
+}
+}
+},
+{
+"id": "https://openalex.org/W3092413063",
+"title": "Study of polyphenols, antioxidant capacity and minerals for the valorisation of ancient apple cultivars from Northeast Italy",
+"publication_year": 2020,
+"cited_by_count": 76,
+"doi": "https://doi.org/10.1007/s00217-020-03624-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Raffaella Preti"
+}
+},
+{
+"author": {
+"display_name": "Anna Maria Tarola"
+}
+}
+],
+"abstract": "Nutritional properties and quality of apple fruits can be related to presence of secondary metabolite contents such as phytochemicals and mineral elements. In this paper, eight polyphenols, four major minerals (Na, K, Mg, Ca), total phenolic content and antioxidant capacity were determined in fourteen ancient apple cultivars grown in Friuli Venezia Giulia (Northeast Italy) to highlight their nutraceutical properties. Both apple peel and pulp were examined separately and results were compared to those of six widespread commercial cultivars using principal component analysis. Ancient apples had much higher content in healthful compounds with respect to commercial varieties, particularly in the peel. Ancient cultivars showed a superior antioxidant capacity in peel (3- to 9- fold) and in pulp (2- to 5-fold) compared to commercial cultivars, with a good correlation with total phenolic content (R = 0.83 in peel and 0.69 in pulp). The polyphenols that mostly characterized the ancient apples pulp were catechins and flavonols. Regarding macro elements, K and Mg content were higher in ancient cultivars, while Na and Ca showed no significant differences. In the perspective of a sustainable economic and social development of local agricultural realities, these results contribute to the valorisation of ancient local apple cultivars as invaluable reservoir of genetic biodiversity to be promoted as functional food or exploited in breeding novel apple hybrids with high nutraceutical properties and better resistance to parasites.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00217-020-03624-7",
+"source": {
+"display_name": "European Food Research and Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2010897203",
+"title": "QTL Analysis and Candidate Gene Mapping for the Polyphenol Content in Cider Apple",
+"publication_year": 2014,
+"cited_by_count": 57,
+"doi": "https://doi.org/10.1371/journal.pone.0107103",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cindy Verdu"
+}
+},
+{
+"author": {
+"display_name": "Sylvain Guyot"
+}
+},
+{
+"author": {
+"display_name": "Nicolas Childebrand"
+}
+},
+{
+"author": {
+"display_name": "Muriel Bahut"
+}
+},
+{
+"author": {
+"display_name": "Jean‐Marc Celton"
+}
+},
+{
+"author": {
+"display_name": "Sylvain Gaillard"
+}
+},
+{
+"author": {
+"display_name": "Pauline Lasserre‐Zuber"
+}
+},
+{
+"author": {
+"display_name": "Michela Troggio"
+}
+},
+{
+"author": {
+"display_name": "David Guilet"
+}
+},
+{
+"author": {
+"display_name": "François N. D. Laurens"
+}
+}
+],
+"abstract": "Polyphenols have favorable antioxidant potential on human health suggesting that their high content is responsible for the beneficial effects of apple consumption. They control the quality of ciders as they predominantly account for astringency, bitterness, color and aroma. In this study, we identified QTLs controlling phenolic compound concentrations and the average polymerization degree of flavanols in a cider apple progeny. Thirty-two compounds belonging to five groups of phenolic compounds were identified and quantified by reversed phase liquid chromatography on both fruit extract and juice, over three years. The average polymerization degree of flavanols was estimated in fruit by phloroglucinolysis coupled to HPLC. Parental maps were built using SSR and SNP markers and used for the QTL analysis. Sixty-nine and 72 QTLs were detected on 14 and 11 linkage groups of the female and male maps, respectively. A majority of the QTLs identified in this study are specific to this population, while others are consistent with previous studies. This study presents for the first time in apple, QTLs for the mean polymerization degree of procyanidins, for which the mechanisms involved remains unknown to this day. Identification of candidate genes underlying major QTLs was then performed in silico and permitted the identification of 18 enzymes of the polyphenol pathway and six transcription factors involved in the apple anthocyanin regulation. New markers were designed from sequences of the most interesting candidate genes in order to confirm their co-localization with underlying QTLs by genetic mapping. Finally, the potential use of these QTLs in breeding programs is discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0107103",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+},
+{
+"id": "https://openalex.org/W2052976532",
+"title": "Identification and quantification of major polyphenols in apple pomace",
+"publication_year": 1997,
+"cited_by_count": 362,
+"doi": "https://doi.org/10.1016/s0308-8146(96)00287-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yinrong Lu"
+}
+},
+{
+"author": {
+"display_name": "Lai Yeap Foo"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0308-8146(96)00287-7",
+"source": {
+"display_name": "Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2989953266",
+"title": "Polyphenol oxidase and peroxidase activity in apple: dependency on cultivar and fruit processing",
+"publication_year": 2019,
+"cited_by_count": 17,
+"doi": "https://doi.org/10.1088/1755-1315/355/1/012106",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Olly Sanny Hutabarat"
+}
+},
+{
+"author": {
+"display_name": "Heidi Halbwirth"
+}
+}
+],
+"abstract": "Apples are an important source of polyphenolic and most popular fruits worldwide. Due to their phenolic content, consuming apple in a diet tend to low risk and prevention some chronic diseases. The main enzyme is responsible for quality loss, which are affecting by phenolic degradation, are polyphenol oxidase (PPO) and peroxidase (POX). PPO and POX are correlated to the rate of browning with substrate content and enzyme activity. The objective of this research was to investigate the polyphenol oxidase (PPO) and peroxidase (POX) activity in different apple cultivars. Apples Gravin Goldach, Bay 4152, Sonnen Glanz, Gala Mitslugla apples were obtained from an orchad of Hohere Bundeslehranstalt und das Bundesamt fur Wein und Obstbau in Klosterneuburg, Vienna, Austria, then Apple from each cultivar was cut and separated in two parts, peel with seed (red flesh) and peel without seed (white flesh), then PPO and POX were determined. The results showed that tThe highest PPO activity is presented by red flesh of Bay 4152 cultivar, whereas the lowest detected in red flesh Gala Mitslugla. PPO activity on apple flesh of red Bay 4152, white Sonnen Glanz, red gravin Goldach and red Gala Mitslugla were 5.01E+04, 4.79+04, 3.17+04 and 1.91E+04 ΔE/S/Kg protein, respectively. PPO activity on apple flesh was not affected by white or red colour. The highest POX activity was found in red flesh of Sonnen Glanz cultivar, whereas the lowest value was presented in white flesh of Gravin Goldach cultivar varied from 1.07E+05 to 7.68E+04 ΔE/S/Kg protein. In all different flesh of apple cultivars showed that the high or low POX activity was not resulted by the red or white flesh coloured. POX is much higher than PPO activity of all cultivars. Result will provide to maintain the phenolic related quality loss and to improve new processing method.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1088/1755-1315/355/1/012106",
+"source": {
+"display_name": "IOP Conference Series Earth and Environmental Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2040554767",
+"title": "Quality of Commercial Apple Juices Evaluated on the Basis of the Polyphenol Content and the TEAC Antioxidant Activity",
+"publication_year": 2003,
+"cited_by_count": 121,
+"doi": "https://doi.org/10.1111/j.1365-2621.2003.tb12340.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anna Gliszczyńska‐Świgło"
+}
+},
+{
+"author": {
+"display_name": "Bożena Tyrakowska"
+}
+}
+],
+"abstract": "The quality of 7 commercial apple juices, after 11 ‐mo storage, was assessed on the basis of polyphenol and vitamin C contents, and also on the Trolox® equivalent antioxidant capacity (TEAC) value. Phenolic acids, flavonoids, and vitamin C were quantified using high‐performance liquid chromatography. It was shown that the content of phenolic acids in juices varied up to 2‐fold and flavonoids up to 4.5‐fold. Moreover, storage of juices resulted in a decrease of phenolic acids (5% to 21%), flavonoids (8% to 19%), and also of TEAC values (6% to 14%). Significant correlations between polyphenol content and TEAC values for fresh, stored, and all juices (fresh plus stored) and no correlation for vitamin C indicate that the TEAC value of apple juices depends mainly on their polyphenol content. Based on these results, it is concluded that the TEAC value, directly reflecting polyphenol content, may serve as a useful parameter to assess the quality of apple juice at any stage of its shelf life.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1365-2621.2003.tb12340.x",
+"source": {
+"display_name": "Journal of Food Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2131570862",
+"title": "Inhibition of Apple Polyphenol Oxidase Activity by Procyanidins and Polyphenol Oxidation Products",
+"publication_year": 2003,
+"cited_by_count": 127,
+"doi": "https://doi.org/10.1021/jf034461q",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Carine Le Bourvellec"
+}
+},
+{
+"author": {
+"display_name": "Jean-Michel Le Quéré"
+}
+},
+{
+"author": {
+"display_name": "Philippe Sanoner"
+}
+},
+{
+"author": {
+"display_name": "Jean‐François Drilleau"
+}
+},
+{
+"author": {
+"display_name": "Sylvain Guyot"
+}
+}
+],
+"abstract": "The rate of consumption of dissolved oxygen by apple polyphenol oxidase in cider apple juices did not correlate with polyphenol oxidase activity in the fruits and decreased faster than could be explained by the decrease of its polyphenolic substrates. The kinetics parameters of a crude polyphenol oxidase extract, prepared from apple (Braeburn cultivar), were determined using caffeoylquinic acid as a substrate. Three apple procyanidin fractions of n 80, 10.5, and 4 were purified from the parenchyma of cider apples of various cultivars. Procyanidins, caffeoylquinic acid, (-)-epicatechin, and a mixture of caffeoylquinic acid and (-)-epicatechin were oxidized by reaction with caffeoylquinic acid o-quinone in order to form oxidation products. All the fractions were evaluated for their inhibitory effect on PPO activity. Native procyanidins inhibited polyphenol oxidase activity, the inhibition intensity increasing with n. The polyphenol oxidase activity decreased by 50% for 0.026 g/L of the fraction of n 80, 0.17 g/L of the fraction of n 10.5, and 1 g/L of the fraction of n 4. The inhibitory effect of oxidized procyanidins was twice that of native procyanidins. Oxidation products of caffeoylquinic acid and (-)-epicatechin also inhibited polyphenol oxidase.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf034461q",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2793056357",
+"title": "Apple fruit quality: Overview on pre-harvest factors",
+"publication_year": 2018,
+"cited_by_count": 649,
+"doi": "https://doi.org/10.1016/j.scienta.2017.12.057",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stefano Musacchi"
+}
+},
+{
+"author": {
+"display_name": "Sara Serra"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.scienta.2017.12.057",
+"source": {
+"display_name": "Scientia Horticulturae"
+}
+}
+},
+{
+"id": "https://openalex.org/W1976681298",
+"title": "Polyphenolic Compounds and Antioxidant Activity of New and Old Apple Varieties",
+"publication_year": 2008,
+"cited_by_count": 457,
+"doi": "https://doi.org/10.1021/jf800510j",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aneta Wojdyło"
+}
+},
+{
+"author": {
+"display_name": "Jan Oszmiański"
+}
+},
+{
+"author": {
+"display_name": "Piotr Laskowski"
+}
+}
+],
+"abstract": "There is considerable evidence to show that a greater intake of apple contributes to improved health by reducing the risk of diseases, such as cardiovascular disease and some forms of cancer. Apple fruit is a major source of phenol compounds, because its consumption is widespread in many countries and it is available on the market for the whole year. The phenolic composition of 67 varieties of apple cultivars (new and old varieties) was examined for the concentration of some important phytochemicals and antioxidant activity. For the first time, we have looked at the correlation and compared polyphenolic coumpounds in Golden Delicious variety and new varieties grown from it. Up to 18 compounds, including catechin, procyanidin, hydroxycinnamates, flavonols, anthocyanins, and dihydrochalcones, were analyzed by high-performance liquid chromatography with diode array detection analysis of crude extracts and after thiolysis and LC-MS. The mean content of total polyphenols lay between 523.02 and 2723.96 mg/100 g dw and depending upon the apples variety. Flavanols (catechin and oligomeric procyanidins) are the major class of apple polyphenols, representing more than 80%, followed by hydroxycinnamic acids (1-31%), flavonols (2-10%), dihydrochalcones (0.5-5%), and in red apples, anthocyanins (1%). In this study, the best correlation was found for the total polyphenols and ABTS method, with a lower correlation for FRAP and DPPH methods ( r = 0.871, 0.839, and 0.804, respectively). The presented data clearly demonstrated that new varieties, i.e., Ozark Gold, Julyred, and Jester, of apple had the same or higher value of bioactive compounds in comparison to the old varieties, i.e., Golden Delicious, Idared, and Jonagold.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf800510j",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2012768987",
+"title": "Polyphenol composition and total antioxidant capacity of selected apple genotypes for processing",
+"publication_year": 2008,
+"cited_by_count": 331,
+"doi": "https://doi.org/10.1016/j.jfca.2008.03.004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shahrokh Khanizadeh"
+}
+},
+{
+"author": {
+"display_name": "Rong Tsao"
+}
+},
+{
+"author": {
+"display_name": "Djamila Rekika"
+}
+},
+{
+"author": {
+"display_name": "Raymond Yang"
+}
+},
+{
+"author": {
+"display_name": "Marie Thérèse Charles"
+}
+},
+{
+"author": {
+"display_name": "H.P. Vasantha Rupasinghe"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jfca.2008.03.004",
+"source": {
+"display_name": "Journal of Food Composition and Analysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2057975540",
+"title": "Comparison of phenolic compounds and antioxidant potential between selected edible fruits and their leaves",
+"publication_year": 2015,
+"cited_by_count": 283,
+"doi": "https://doi.org/10.1016/j.jff.2015.02.041",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mirosława Teleszko"
+}
+},
+{
+"author": {
+"display_name": "Aneta Wojdyło"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jff.2015.02.041",
+"source": {
+"display_name": "Journal of Functional Foods"
+}
+}
+},
+{
+"id": "https://openalex.org/W2033367825",
+"title": "Polyphenol profiles of apple juices",
+"publication_year": 2005,
+"cited_by_count": 283,
+"doi": "https://doi.org/10.1002/mnfr.200500064",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kathrin Kahle"
+}
+},
+{
+"author": {
+"display_name": "Michael Kraus"
+}
+},
+{
+"author": {
+"display_name": "Elke Richling"
+}
+}
+],
+"abstract": "Focusing on 17 constituents, the polyphenol profiles of juices freshly made from various dessert (n = 4) and cider apple cultivars (n = 7) as well as commercially available apple juices (n = 24) were investigated using high-performance liquid chromatography-photodiode array detection (HPLC-DAD) and (HPLC)-electrospray ionization-tandem mass spectrometry (ESI(neg)-MS/MS) analyses. Significant differences in the total polyphenol content as well as the profiles of the apple cultivars under study were observed. For dessert apples the total polyphenol content ranged from 154 to 178 mg/L, whereas for 'old' German cider apple cultivars 261-970 mg/L were determined. Boskoop showed the highest (970 mg/L) and Granny Smith the lowest (154 mg/L) polyphenol content of the freshly prepared samples under study. Hydroxycinnamic acids, with chlorogenic acid as dominating constituent, ranged from 57 to 68 mg/L as well as from 134-593 mg/L in juices made from dessert apples and that from cider apples, respectively. Dessert apple juices showed lower contents of dihydrochalcones (10-35 mg/L) and flavan-3-ols (50-95 mg/L) compared to that of cider apples (34-171 mg/L and 70-393 mg/L, respectively). Quercetin and its derivatives were found from 0.4-4 mg/L and 0.4-27 mg/L in juices made from dessert apples and that of cider apples, respectively. Compared with freshly made juices, lower contents of polyphenols were determined in the commercial samples under study. Amounts ranging from 110-459 mg/L, dominated by chlorogenic acid with concentrations from 53-217 mg/L, were determined. Information about cultivar-typical apple polyphenol content and profile is important for bioactivity studies and, consequently, essential for the development of consumer-relevant products with particular nutritional functionalities.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/mnfr.200500064",
+"source": {
+"display_name": "Molecular Nutrition & Food Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2789085375",
+"title": "Polyphenolic Compounds Analysis of Old and New Apple Cultivars and Contribution of Polyphenolic Profile to the In Vitro Antioxidant Capacity",
+"publication_year": 2018,
+"cited_by_count": 268,
+"doi": "https://doi.org/10.3390/antiox7010020",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Josephine Kschonsek"
+}
+},
+{
+"author": {
+"display_name": "Theresa Wolfram"
+}
+},
+{
+"author": {
+"display_name": "Annette Stöckl"
+}
+},
+{
+"author": {
+"display_name": "Volker Böhm"
+}
+}
+],
+"abstract": "Polyphenols are antioxidant ingredients in apples and are related to human health because of their free radical scavenging activities. The polyphenolic profiles of old and new apple cultivars (n = 15) were analysed using high-performance liquid chromatography (HPLC) with diode array detection (DAD). The in vitro antioxidant capacity was determined by total phenolic content (TPC) assay, hydrophilic trolox equivalent antioxidant capacity (H-TEAC) assay and hydrophilic oxygen radical absorbance (H-ORAC) assay. Twenty polyphenolic compounds were identified in all investigated apples by HPLC analysis. Quercetin glycosides (203 ± 108 mg/100 g) were the main polyphenols in the peel and phenolic acids (10 ± 5 mg/100 g) in the flesh. The calculated relative contribution of single compounds indicated flavonols (peel) and vitamin C (flesh) as the major contributors to the antioxidant capacity, in all cultivars investigated. The polyphenolic content (HPLC data) of the flesh differed significantly between old (29 ± 7 mg/100 g) and new (13 ± 4 mg/100 g) cultivars, and the antioxidant capacity of old apple cultivars was up to 30% stronger compared to new ones.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/antiox7010020",
+"source": {
+"display_name": "Antioxidants"
+}
+}
+},
+{
+"id": "https://openalex.org/W2213451422",
+"title": "Enzymatic Browning, Polyphenol Oxidase Activity, and Polyphenols in Four Apple Cultivars: Dynamics during Fruit Development",
+"publication_year": 2010,
+"cited_by_count": 238,
+"doi": "https://doi.org/10.21273/hortsci.45.8.1150",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel Ferreira Holderbaum"
+}
+},
+{
+"author": {
+"display_name": "Tomoyuki Kon"
+}
+},
+{
+"author": {
+"display_name": "Tsuyoshi Kudo"
+}
+},
+{
+"author": {
+"display_name": "Miguel Pedro Guerra"
+}
+}
+],
+"abstract": "Enzymatic browning is one of the most important reactions that occur in fruits and vegetables, usually resulting in negative effects on color, taste, flavor, and nutritional value. The reaction is a consequence of phenolic compounds' oxidation by polyphenol oxidase (PPO), which triggers the generation of dark pigments. This is particularly relevant for apples, which are rich in polyphenols and highly susceptible to enzymatic browning. The objective of the present work was to quantify enzymatic browning and PPO activity and identify and quantify target polyphenols in apple [Malus × sylvestris (L.) Mill. var. domestica (Borkh.) Mansf.] pulp in the cultivars (cvs.) Aori27, Elstar, Fuji, and Mellow at three fruit developmental stages (FDS). The enzymatic browning was quantified by tristimulus colorimetry; PPO activity was quantified by an enzyme–substrate spectrophotometric assay; phenolic compounds were determined and quantified by reverse-phase high-performance liquid chromatography–ultraviolet/visible–mass spectrometry. Enzymatic browning showed significant difference among cvs. and FDSs and interaction between both factors. PPO activity showed significant difference among cultivars and FDSs. A significant difference was evidenced for polyphenol content among cultivars and FDSs with interaction between both factors. Chlorogenic acid was the major phenolic compound in ‘Aori27’ and ‘Mellow’. In ‘Fuji’, chlorogenic acid and (–)-epicatechin were the major phenolics and in ‘Elstar’ (–)-epicatechin and procyanidin B2 were the major phenolics at different FDSs. The enzymatic browning showed high correlation to polyphenol content in all cultivars and high correlation was observed between browning and PPO activity in ‘Aori27’ and ‘Elstar’. The magnitude of the correlation between browning and polyphenols and PPO activity is genotype-specific. At the commercial harvest, ‘Fuji’ showed the highest polyphenol content and ‘Aori27’ showed the lowest level for enzymatic browning. Chemical names used: 3-(3,4-dihydroxycinnamoyl) quinic acid (chlorogenic acid), (–)- cis -3,3′,4′,5,7-pentahydroxyflavane (epicatechin), and cis,cis″ -4,8″-Bi(3,3′,4′,5,7-pentahydroxyflavane) (procyanidin B2).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.21273/hortsci.45.8.1150",
+"source": {
+"display_name": "HortScience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2604875107",
+"title": "Chemical composition of apple fruit, juice and pomace and the correlation between phenolic content, enzymatic activity and browning",
+"publication_year": 2017,
+"cited_by_count": 182,
+"doi": "https://doi.org/10.1016/j.lwt.2017.04.017",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Martina Peršić"
+}
+},
+{
+"author": {
+"display_name": "Maja Mikulič-Petkovšek"
+}
+},
+{
+"author": {
+"display_name": "Ana Slatnar"
+}
+},
+{
+"author": {
+"display_name": "Robert Veberič"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.lwt.2017.04.017",
+"source": {
+"display_name": "LWT"
+}
+}
+},
+{
+"id": "https://openalex.org/W2050320286",
+"title": "Factors affecting the absorption of iron from cereals",
+"publication_year": 1984,
+"cited_by_count": 178,
+"doi": "https://doi.org/10.1079/bjn19840007",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M. Gillooly"
+}
+},
+{
+"author": {
+"display_name": "Thomas H. Bothwell"
+}
+},
+{
+"author": {
+"display_name": "Robert W. Charlton"
+}
+},
+{
+"author": {
+"display_name": "John D. Torrance"
+}
+},
+{
+"author": {
+"display_name": "Werner Robert Bezwoda"
+}
+},
+{
+"author": {
+"display_name": "A. Patrick MacPhail"
+}
+},
+{
+"author": {
+"display_name": "Dennis P. Derman"
+}
+},
+{
+"author": {
+"display_name": "L. Novelli"
+}
+},
+{
+"author": {
+"display_name": "P. Morrall"
+}
+},
+{
+"author": {
+"display_name": "F. Mayet"
+}
+}
+],
+"abstract": "1. Non-haem-iron absorption from a variety of cereal and fibre meals was measured in parous Indian women, using the erythrocyte utilization of radioactive Fe method. 2. The present study was undertaken to establish whether alteration of the phytate and polyphenol contents of sorghum (Sorghum vulgare) affected Fe absorption from sorghum meals, and to assess the influence of fibre on Fe absorption. 3. Removing the outer layers of sorghum grain by pearling reduced the polyphenol and phytate contents by 96 and 92% respectively. This treatment significantly increased the geometric mean Fe absorption from 0.017 to 0.035 (t 3.9, p < 0.005). 4. The geometric mean Fe absorption from a sorghum cultivar that lacked polyphenols (albino sorghum) was 0.043, which was significantly greater than the 0.019 absorbed from bird-proof sorghum, a cultivar with a high polyphenol content (t 2.83, p < 0.05). 5. Fe was less well absorbed from the phytate-rich pearlings of the albino sorghum than from the pearled albino sorghum (0.015 v. 0.035 (t 8.4, P < 0.0005)). Addition of sodium phytate to a highly Fe-bioavailable broccoli (Brassica oleracea) meal reduced Fe absorption from 0.185 to 0.037. 6. The geometric mean Fe absorption from malted sorghum porridge was 0.024 when 9.5 mg ascorbic acid were added and 0.094 when the ascorbic acid was increased to 50 mg (t 3.33, P < 0.005). This enhancing effect of 50 mg ascorbic acid was significantly depressed to 0.04 by tea (t 38.1, P < 0.0005). 7. Wheat bran significantly decreased the geometric mean Fe absorption from white flour from 0.116 to 0.043 (t 7.2, P < 0.0005). 8. Some of the constituents of the dietary fibre complex, such as apple pectin, guar gum, gum tragacanth and microcrystalline cellulose did not inhibit Fe absorption. On the other hand, hemicellulose and lignin decreased absorption. The geometric mean absorption of Fe given with hemicellulose was 0.079 v. 0.269 with microcrystalline cellulose (t 2.95, P < 0.05). Addition of cocoa, which contains approximately 280 g lignin/kg, reduced the geometric mean Fe absorption from milk from 0.075 to 0.035 (t 2.7, P < 0.05).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1079/bjn19840007",
+"source": {
+"display_name": "British Journal Of Nutrition"
+}
+}
+},
+{
+"id": "https://openalex.org/W2035728987",
+"title": "Identification of apples rich in health-promoting flavan-3-ols and phenolic acids by measuring the polyphenol profile",
+"publication_year": 2012,
+"cited_by_count": 154,
+"doi": "https://doi.org/10.1016/j.jfca.2011.12.002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maria Ceymann"
+}
+},
+{
+"author": {
+"display_name": "Eva Arrigoni"
+}
+},
+{
+"author": {
+"display_name": "H.‐J. Schärer"
+}
+},
+{
+"author": {
+"display_name": "Anna Bozzi Nising"
+}
+},
+{
+"author": {
+"display_name": "Richard F. Hurrell"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jfca.2011.12.002",
+"source": {
+"display_name": "Journal of Food Composition and Analysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2024541336",
+"title": "Variation in phenolic compounds and antioxidant activity in apple seeds of seven cultivars",
+"publication_year": 2015,
+"cited_by_count": 138,
+"doi": "https://doi.org/10.1016/j.sjbs.2015.04.002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ying Xu"
+}
+},
+{
+"author": {
+"display_name": "Mingtao Fan"
+}
+},
+{
+"author": {
+"display_name": "Junjian Ran"
+}
+},
+{
+"author": {
+"display_name": "Tingjing Zhang"
+}
+},
+{
+"author": {
+"display_name": "Huiye Sun"
+}
+},
+{
+"author": {
+"display_name": "Mei Dong"
+}
+},
+{
+"author": {
+"display_name": "Zhe Zhang"
+}
+},
+{
+"author": {
+"display_name": "Haiyan Zheng"
+}
+}
+],
+"abstract": "Polyphenols are the predominant ingredients in apple seeds. However, few data are available on the phenolic profile or antioxidant activity in apple seeds in previous researches. In this study, low-molecular-weight phenolic compounds and antioxidant activity in seeds, peels, and flesh of seven apple cultivars grown in northwest China were measured and analyzed using HPLC and FRAP, DPPH, ABTS assays, respectively. HPLC analysis revealed phloridzin as the dominant phenolic compound in the seeds with its contents being 240.45-864.42 mg/100 gDW. Total phenolic content (TPC) measured by the Folin-Ciocalteu assay in apple seed extracts of seven cultivars ranged from 5.74 (Golden Delicious) to 17.44 (Honeycrisp) mgGAE/gDW. Apple seeds showed higher antioxidant activity than peels or flesh; antioxidant activity in seeds varied from 57.59 to 397.70 μM Trolox equivalents (TE)/g FW for FRAP, from 37.56 to 64.31 μM TE/g FW for DPPH, and from 220.52 to 708.02 μM TE/g FW for ABTS. TPC in apple seeds was significantly correlated with all three assays. Principal component analysis (PCA) indicated that Honeycrisp was characterized with high contents of total polyphenols and phloridzin. Our findings suggest that phenolic extracts from apple seeds have good commercial potential as a promising antioxidant for use in food or cosmetics.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.sjbs.2015.04.002",
+"source": {
+"display_name": "Saudi Journal of Biological Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2011861118",
+"title": "Three-Year Comparison of the Polyphenol Contents and Antioxidant Capacities in Organically and Conventionally Produced Apples (Malus domestica Bork. Cultivar `Golden Delicious')",
+"publication_year": 2009,
+"cited_by_count": 137,
+"doi": "https://doi.org/10.1021/jf803961f",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Berenike A. Stracke"
+}
+},
+{
+"author": {
+"display_name": "Corinna E. Rüfer"
+}
+},
+{
+"author": {
+"display_name": "Franco Weibel"
+}
+},
+{
+"author": {
+"display_name": "Achim Bub"
+}
+},
+{
+"author": {
+"display_name": "Bernhard Watzl"
+}
+}
+],
+"abstract": "The present study was performed to evaluate the polyphenol content and antioxidant capacity of apples (cv. ;Golden Delicious') grown under defined organic and conventional conditions. Apples were harvested at five comparable commercial farms over the course of three years (2004-2006). In 2005 and 2006 the antioxidant capacity was 15% higher (p < 0.05) in organically produced apples than in conventionally produced fruits. In 2005 significantly higher polyphenol concentrations were found in the organically grown apples. In 2004 and 2006 no significant differences were observed (2004, 304 +/- 68 microg/g organic vs 284 +/- 69 microg/g conventional, p = 0.18; 2005, 302 +/- 58 micro/g organic vs 253 +/- 41 microg/g conventional, p = 0.002; 2006, 402 +/- 100 microg/g organic vs 365 +/- 58 microg/g conventional, p = 0.17). Year-to-year variations in the antioxidant capacity and the polyphenol content of up to 20% were more significant than the production method found within one year. Finally, flavanols and flavonols were major determinants of the antioxidant capacities in these apples. Overall, the production method had a smaller impact on the variation in the polyphenol content and antioxidant capacity of apples than the yearly climate.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf803961f",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1981561990",
+"title": "Polyphenolic profile and antioxidant activity of five apple cultivars grown under organic and conventional agricultural practices",
+"publication_year": 2009,
+"cited_by_count": 125,
+"doi": "https://doi.org/10.1111/j.1365-2621.2009.01937.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Athanasios Valavanidis"
+}
+},
+{
+"author": {
+"display_name": "Thomais Vlachogianni"
+}
+},
+{
+"author": {
+"display_name": "Antonios N. Psomas"
+}
+},
+{
+"author": {
+"display_name": "Alexandra Zovoili"
+}
+},
+{
+"author": {
+"display_name": "Vasilios Siatis"
+}
+}
+],
+"abstract": "Summary The polyphenols and total antioxidant activities of five apple cultivars, grown by organic and conventional agricultural methods in neighbouring farms, were determined and compared. Total polyphenols in the whole fruit and in the peel were determined by the Folin‐Ciocalteu method, and the total antioxidant activity was determined by three established methods, diphenyl picrylhydrazyl (DPPH), azinobis (3‐ethylbenzthiazoline‐6‐sulfonic acid) (ABTS) and ferric reducing/antioxidant power (FRAP). Polyphenolic content for the whole fruit was in the range of 80–196 and for the peel 165–400 (mg Gallic Acid Equivalent (GAE)/100 g fresh weight) for both types of agricultural practices. Antioxidant activities of fruit extracts were also relatively similar and well correlated to their polyphenolic content. High‐performance liquid chromatography (HPLC) analysis of the most important polyphenolics (chlorogenic acid, catechin, epicatechin, procyanidin B1 and B2, cyaniding 3‐galactoside, phloridzin, quercetin 3‐galactoside and quercetin 3‐arabinoside) also showed that concentrations do not differentiate significantly between the organic and conventional apples. Statistical significance of differences in antioxidant activities among the same cultivars was relatively small (flesh + peel or peel only) for both types of apples. These results indicate that organic apples do not present higher antioxidant or nutritional value compared with conventionally grown ones, as far as polyphenolic content and total antioxidant activities are concerned.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1365-2621.2009.01937.x",
+"source": {
+"display_name": "International Journal of Food Science & Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2091749730",
+"title": "Polyphenolic Profiles of Basque Cider Apple Cultivars and Their Technological Properties",
+"publication_year": 2004,
+"cited_by_count": 121,
+"doi": "https://doi.org/10.1021/jf035416l",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rosa M. Alonso‐Salces"
+}
+},
+{
+"author": {
+"display_name": "Alejandro Barranco"
+}
+},
+{
+"author": {
+"display_name": "Beatriz Abad‐García"
+}
+},
+{
+"author": {
+"display_name": "Luis Á. Berrueta"
+}
+},
+{
+"author": {
+"display_name": "Blanca Gallo"
+}
+},
+{
+"author": {
+"display_name": "Francisca Vicente"
+}
+}
+],
+"abstract": "The polyphenolic compositions of 31 Basque cider apple cultivars were determined in pulp, peel, and juice by high-performance liquid chromatography with diode array detection analysis of crude extracts and after thiolysis. Total polyphenols are distributed in a wide concentration range depending on the cultivar. Procyanidins are the class of polyphenols that present major concentrations in apple. Their average degrees of polymerization range from 4 to 8 depending on the cultivar. Apple cultivars were technologically classified into bitter and nonbitter categories using different classification systems obtained by applying several pattern recognition techniques, such as principal component analysis, K-nearest neighbors, soft independent modeling of class analogy, partial least-squares, and multilayer feed-forward-artificial neural networks, to apple pulp, peel, or juice data (individual polyphenol concentrations, total procyanidin content, and the average degree of polymerization of procyanidins). Bitter apple cultivars present higher contents of flavan-3-ols and/or dihydrochalcones than nonbitter cultivars. Detailed knowledge of the polyphenolic profile of each apple cultivar affords information about their susceptibility to oxidation, their sensory properties (bitterness, astringency), and their possible influence on the characteristics and quality of the final product (juice, cider) when apples are processed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf035416l",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2029917497",
+"title": "Phenolic and polysaccharidic composition of applesauce is close to that of apple flesh",
+"publication_year": 2011,
+"cited_by_count": 116,
+"doi": "https://doi.org/10.1016/j.jfca.2010.12.012",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Carine Le Bourvellec"
+}
+},
+{
+"author": {
+"display_name": "Karima Bouzerzour"
+}
+},
+{
+"author": {
+"display_name": "Christian Giniès"
+}
+},
+{
+"author": {
+"display_name": "Sylvaine Régis"
+}
+},
+{
+"author": {
+"display_name": "Yves Plé"
+}
+},
+{
+"author": {
+"display_name": "Catherine M.G.C. Renard"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jfca.2010.12.012",
+"source": {
+"display_name": "Journal of Food Composition and Analysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W3039665123",
+"title": "Antioxidant Activity Modulated by Polyphenol Contents in Apple and Leaves during Fruit Development and Ripening",
+"publication_year": 2020,
+"cited_by_count": 114,
+"doi": "https://doi.org/10.3390/antiox9070567",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aneta Wojdyło"
+}
+},
+{
+"author": {
+"display_name": "Jan Oszmiański"
+}
+}
+],
+"abstract": "Apples (Malus domestica Borkh) are of particular interest for their high content of healthy phytochemicals. This study investigated the antioxidant activity and polyphenolic compounds of extracts from the fruits from Ozark Gold, Starkinson and Kosztela cultivars and additionally leaves from Ozark Gold cv. Phenolic compounds were identified and quantified by liquid chromatography- mass spectrometer (LC-MS) and high pressure liquid chromatography (HPLC). The samples were collected during fruit development at 60, 80, 130 and 145 days after full bloom. The concentration of apple phenolics was highest early in the season and decreased during fruit development. The leaf phenolics had a more steady level during all the period of collection than the fruits. Among the five groups of analyzed polyphenols, the procyanidins predominated in apple fruits and dihydrochalcones in leaves. The concentration of polyphenols decreased from 39.15, 5.97 and 33.39 g/kg dw (collected at 60 days after full bloom) to 14.22, 2.05 and 9.31 g/kg dw (collected at 145 days after full bloom) for apples Ozark Gold, Starkinson, Kosztela, respectively. The leaves characterized a much higher content of polyphenolic compounds and antioxidant capacity than unripe fruits. Antioxidant capacity measured by 2,2-azinobis-(3-ethyl-benzothiazoline-6-sulfonic acid (ABTS) and 2,2-diphenyl-picrylhydrazyl (DPPH) methods was higher when the apple was unripe and the leaves were young. The results indicate that, unripe fruits and leaves are very good raw material for polyphenol nutraceutical production with high antioxidant potential.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.3390/antiox9070567",
+"source": {
+"display_name": "Antioxidants"
+}
+}
+},
+{
+"id": "https://openalex.org/W2106510109",
+"title": "ANTIOXIDANT PROPERTIES OF DIFFERENT FRUIT SEEDS AND PEELS",
+"publication_year": 2007,
+"cited_by_count": 114,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aleksandra Duda‐Chodak"
+}
+},
+{
+"author": {
+"display_name": "Tomasz Tarko"
+}
+}
+],
+"abstract": "The objective of the investigations performed was to assess the antioxidant properties of the seeds and peels of selected fruits. The antioxidant activity as well as total polyphenol and tannin content were determined. The results obtained revealed essential diversities of the analysed parameters among the material examined. The peels were characterized by higher ability to scavenge free radicals and higher polyphenols concentration than the seeds, particularly those of citrus fruits imported to Poland. The highest antioxidant activity was observed in the peels of the Sampion cultivar of apples and white grapes, and in the seeds of the Idared cultivar apples and oranges. Tannins play a meaningful role as antioxidants in grape, apple and goosberry fruits. The peels and seeds of various fruits, which are waste products in fruit and vegetable industry, may be a potential source of antioxidants.",
+"primary_location": {
+"landing_page_url": "https://www.food.actapol.net/pub/3_3_2007.pdf",
+"source": {
+"display_name": "Acta Scientiarum Polonorum Technologia Alimentaria"
+}
+}
+},
+{
+"id": "https://openalex.org/W1555257233",
+"title": "Polyphenol content and antioxidant capacity of apple fruit: effect of cultivar and storage conditions",
+"publication_year": 2012,
+"cited_by_count": 107,
+"doi": "https://doi.org/10.5073/jabfq.2008.082.025",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anne Matthes"
+}
+},
+{
+"author": {
+"display_name": "Michaela A. Schmitz-Eiberger"
+}
+}
+],
+"abstract": "The benefits of fruits and vegetables are often attributed to their high antioxidant content. Research supports a role of secondary plant metabolites particulary polyphenols in the prevention of degenerative diseases e.g. cardiovascular diseases and cancer. Apple fruit are an important source of secondary plant metabolites and one of the major phenol sources being consumed during the whole year. The present investigation was undertaken to determine antioxidant capacity in selected apple cultivars depending on cultivar and different modes of postharvest storage. Additional storage at 20 °C was tested to simulate the conditions at the consumers’ home (shelf life). Antioxidant capacity differed between the cultivars. Cold storage (1 °C) for 4.5 months increased the antioxidative capacity and polyphenol content in most of the cultivars. Shelf life led to a decrease in polyphenol content and in antioxidant capacity. Storage under controlled atmosphere led to low increases of both antioxidant capacity and polyphenol content. In some cultivars polyphenol content remained stable. After the shelf life period lower values for antioxidant capacity were determined, in combination with no changes in phenol content. Correlation analysis showed a positive correlation between total phenols and antioxidant capacity (TEACValue). Lipophilic antioxidants decreased during storage. Storage experiments indicated that a high content of polyphenols and antioxidants can be sustained by optimal storage conditions, these fruit may contribute to an antioxidant rich diet and may impart health benefits.",
+"primary_location": {
+"landing_page_url": "https://ojs.openagrar.de/index.php/JABFQ/article/view/2095",
+"source": {
+"display_name": "Angewandte Botanik"
+}
+}
+},
+{
+"id": "https://openalex.org/W2086568028",
+"title": "Polyphenol Levels and Free Radical Scavenging Activities of Four Apple Cultivars from Integrated and Organic Farming in Different Italian Areas",
+"publication_year": 2008,
+"cited_by_count": 104,
+"doi": "https://doi.org/10.1021/jf801378m",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lavinia Lamperi"
+}
+},
+{
+"author": {
+"display_name": "Ugo Chiuminatto"
+}
+},
+{
+"author": {
+"display_name": "Alessandra Cincinelli"
+}
+},
+{
+"author": {
+"display_name": "Paola Galvan"
+}
+},
+{
+"author": {
+"display_name": "Edgardo Giordani"
+}
+},
+{
+"author": {
+"display_name": "Luciano Lepri"
+}
+},
+{
+"author": {
+"display_name": "Massimo DEL BUBBA"
+}
+}
+],
+"abstract": "This paper investigates the influence of cultivar (Annurca, Golden Delicious, Red Chief, and Stayman Neepling), rural practice (integrated and organic), and growing region (different Italian regions) on polyphenol composition and antiradical activity of the pulp and skin of apples, as presented to the consumer at the market. Antiradical activity of fruit was strongly related with the total polyphenolic content, determined both by the spectrophotometric Folin-Ciocalteu method ( R (2) = 0.90; P < 0.01) and by HPLC ( R (2) = 0.85; P < 0.01). Considering the edible portion of the fruit, polyphenolics contribute toward explaining approximately 90% of the overall antiradical activity, thus highlighting their important role in human health protection. Therefore, the data indirectly indicated that ascorbic acid and other antiradical molecules differing from polyphenols play a much less important role in explaining the health-protecting properties of apples. Cultivar effect was by far the most important, and Annurca and Golden Delicious were respectively the best and the worst apples from the point of view of the health-protecting attributes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf801378m",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2483294674",
+"title": "Relationship of Harvest Date, Storage Conditions, and Fruit Characteristics to Bruise Susceptibility of Apple",
+"publication_year": 1987,
+"cited_by_count": 96,
+"doi": "https://doi.org/10.21273/jashs.112.1.113",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joshua D. Klein"
+}
+}
+],
+"abstract": "Susceptibility of apples (Malus domestica Borkh. ‘Gala’ and ‘Granny Smith’) to impact damage increased from early to late harvest time and decreased during storage at 1°C. Impact damage was quantified as bruise depth, diameter, volume, or weight. Bruise weight calculated as a percentage of fruit weight was the least variable measurement of bruising that was also proportional to height to impact of the fruit. Although a range of 22 New Zealand-grown apple cultivars differed in susceptibility to bruising, the variation was not correlated with fruit density, fruit firmness, or polyphenol content and polyphenoloxidase (PPO) activity in epidermal and cortical fruit tissues.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.21273/jashs.112.1.113",
+"source": {
+"display_name": "Journal of the American Society for Horticultural Science"
+}
+}
+}
+]
+}

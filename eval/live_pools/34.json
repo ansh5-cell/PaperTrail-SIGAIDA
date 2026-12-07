@@ -1,0 +1,1346 @@
+{
+"question": "Do goldfish recognise different brands of bottled water?",
+"terms": [
+"goldfish",
+"recognise",
+"different",
+"brands",
+"bottled",
+"water"
+],
+"required": [
+"goldfish",
+"recognise",
+"brands",
+"bottled",
+"water"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2145496492",
+"title": "Bottled Water: The pure commodity in the age of branding",
+"publication_year": 2006,
+"cited_by_count": 372,
+"doi": "https://doi.org/10.1177/1469540506068681",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Richard R. Wilk"
+}
+}
+],
+"abstract": "Bottled water has become a pervasive global business, and bottled water consumption continues to increase rapidly, particularly in countries where clean potable tap water is available at very low or no cost. This article discusses the ways the rich cultural meanings of water are used in marketing and branding, and the forms of consumer resistance that oppose bottled water as a commodity. The contrast between tap water and bottled water can be seen as a reflection of a contest for authority and public trust between governments and corporations, in a context of heightened anxieties about risk and health. The article concludes that bottled water is a case where sound cultural logic leads to environmentally destructive behavior.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/1469540506068681",
+"source": {
+"display_name": "Journal of Consumer Culture"
+}
+}
+},
+{
+"id": "https://openalex.org/W4256520598",
+"title": "THE POLITICS OF BOTTLED WATER: Assembling bottled water as brand, waste and oil",
+"publication_year": 2009,
+"cited_by_count": 95,
+"doi": "https://doi.org/10.1080/17530350903064196",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gay Hawkins"
+}
+}
+],
+"abstract": "This paper investigates the rise of bottled water as a commodity that has inaugurated distinct drinking conducts and material politics. Rather than reiterate existing critiques of this phenomenon based on exposing the political economy of the industry, the focus, here, is on the constitutive role of bottles in social and political life. In seeking to understand the potency of bottles in various forms of everyday conduct the paper analyses the diversity of associations between humans and bottles and the ways in which the bottle, in some arrangements, can be understood as having political capacities. Once the bottle's contingent materiality is recognized, it ceases to be simply an inert bad object and becomes, instead, a heterogeneous and complex artefact that participates in political process in different ways; something that is, quite literally, the stuff of politics.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/17530350903064196",
+"source": {
+"display_name": "Journal of Cultural Economy"
+}
+}
+},
+{
+"id": "https://openalex.org/W4408759843",
+"title": "تقييم الجودة الكيميائية لعلامات تجارية مختارة من مياه الشرب المعبأة في تاجوراء، ليبيا",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.63359/aqs11b27",
+"type": "article",
+"language": "ar",
+"authorships": [
+{
+"author": {
+"display_name": "منصور بوفارس"
+}
+},
+{
+"author": {
+"display_name": "نورا علي خليفة"
+}
+}
+],
+"abstract": "ازداد في العصر الحديث استهلاك المياه المعبأة وأصبح هو الشائع وذلك بسبب المخاوف من جودة مياه الصنبور، وفي مواجهة التدقيق المتزايد على جودة المياه المعبأة وتداعياتها الصحية، فإن الهدف من هذا البحث هو تقييم المياه المعبأة لبعض العلامات التجارية في السوق الليبي بمنطقة تاجوراء. وركز هذا البحث على الخواص الفيزيائية والكيميائية للعينات المختبرة، وهي الرقم الهيدروجيني، والتوصيل الكهربائي (EC)، وإجمالي المواد الصلبة الذائبة (TDS)، وتركيزات الأيونات الموجبة مثل الصوديوم (Na⁺)، والبوتاسيوم (K⁺)، والكالسيوم (Ca²⁺)، والمغنيسيوم (Mg²⁺)، والبيكربونات (HCO₃⁻)، والكبريتات (SO₄²⁻)، باستخدام الطرق الكيميائية القياسية في المختبر.، تراوحت قياسات التوصيل الكهربائي (EC) من 114 ميكروثانية/سم إلى 193 ميكروثانية/سم، بينما تراوحت الصلابة الكلية بين 16.03 مجم/لتر و60.01 مجم/لتر. ووجد أن مستويات الرقم الهيدروجيني تتراوح بين 6.01 و7.16. وتراوحت تركيزات البوتاسيوم من 0.47 إلى 2.02 مجم/لتر، ومستويات الكالسيوم من 3.21 إلى 9.61 مجم/لتر، ومحتوى المغنيسيوم من 0.94 إلى 11.6 مجم/لتر. بالإضافة إلى ذلك، تراوحت مستويات البيكربونات من 17.1 إلى 30.6 مجم/لتر، وتراوحت تركيزات الكبريتات من 5.1 إلى 10.2 مجم/لتر. وتمت مقارنة النتائج مع كل من المواصفات الليبية ومنظمة الصحة العالمية والتي اظهرت أن مياه الشرب التي تم جمعها من علامات تجارية مختلفة كانت أكثر ملائمة للاستهلاك البشري من المياه الجوفية ومطابقة للمواصفات الليبية والعالمية.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.63359/aqs11b27",
+"source": {
+"display_name": "المجلة الليبية لعلوم وتكنولوجيا البيئة"
+}
+}
+},
+{
+"id": "https://openalex.org/W1975596166",
+"title": "Microbial quality of domestic and imported brands of bottled water in Trinidad",
+"publication_year": 2003,
+"cited_by_count": 98,
+"doi": "https://doi.org/10.1016/s0168-1605(02)00193-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "J. Bharath"
+}
+},
+{
+"author": {
+"display_name": "M. Mosodeen"
+}
+},
+{
+"author": {
+"display_name": "S. Motilal"
+}
+},
+{
+"author": {
+"display_name": "S. Sandy"
+}
+},
+{
+"author": {
+"display_name": "Saurabh Sharma"
+}
+},
+{
+"author": {
+"display_name": "T. Tessaro"
+}
+},
+{
+"author": {
+"display_name": "Kyla H Thomas"
+}
+},
+{
+"author": {
+"display_name": "M. Umamaheswaran"
+}
+},
+{
+"author": {
+"display_name": "Donald T. Simeon"
+}
+},
+{
+"author": {
+"display_name": "Abiodun Adewale Adesiyun"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0168-1605(02)00193-9",
+"source": {
+"display_name": "International Journal of Food Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4307050293",
+"title": "Microplastics in Malaysian bottled water brands: Occurrence and potential human exposure",
+"publication_year": 2022,
+"cited_by_count": 128,
+"doi": "https://doi.org/10.1016/j.envpol.2022.120494",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sarva Mangala Praveena"
+}
+},
+{
+"author": {
+"display_name": "Nur Izzati Shamsul Ariffin"
+}
+},
+{
+"author": {
+"display_name": "Ayu Lana Nafisyah"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.envpol.2022.120494",
+"source": {
+"display_name": "Environmental Pollution"
+}
+}
+},
+{
+"id": "https://openalex.org/W2751948899",
+"title": "QUALITY EVALUATION OF DIFFERENT BRANDS OF BOTTLED WATER SOLD IN UYO METROPOLIS",
+"publication_year": 2017,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.20959/wjpps20179-10130",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Arnold C. Igboasoiyi"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.20959/wjpps20179-10130",
+"source": {
+"display_name": "World Journal of Pharmacy and Pharmaceutical Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W4241395944",
+"title": "Microbiological Quality of Different Bottled Water Brands, Marketed in Trabzon, Turkey",
+"publication_year": 2013,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.14233/ajchem.2013.13209",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ömer Dalman"
+}
+},
+{
+"author": {
+"display_name": "Vildan Varer Kutanis"
+}
+},
+{
+"author": {
+"display_name": "Melek Col"
+}
+}
+],
+"abstract": "The microbiological quality of demijohn (19 L) and disposable bottled water products of six different brands were tested with membrane filter technique over a period of 6 months. Bacteriological quality of some of the demijohn bottled water samples was investigated after exposure to the sun light. Under this conditions, microbial contamination was mostly seen in the samples marked as C and E in terms of total coliforms and heterotrophic plate counts. Although their shelf-live was determined as one year, only the second sample (B) was evaluated as appropriate to standards determined by regulation on Intended Human Water Consumption and World Health Organization for 6 months.C and E were not consistent with standards beginning from 1st month. Eventually, in performed study, most of the samples tested were unsuitable for drinking purpose according to permitted levels, if they were consumed even a month after the date of manufacturing. Although, same investigations done for disposable bottled water disclosed that, such as packaged waters safer than the water in demijohn. Because, it was determined that 97 % of 36 tested water samples were found to appropriate to standards.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.14233/ajchem.2013.13209",
+"source": {
+"display_name": "Asian Journal of Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1992388963",
+"title": "The bacteriological quality of different brands of bottled water available to consumers in Ile-Ife, south-western Nigeria",
+"publication_year": 2014,
+"cited_by_count": 51,
+"doi": "https://doi.org/10.1186/1756-0500-7-859",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Oluwatoyin Abimbola Igbeneghu"
+}
+},
+{
+"author": {
+"display_name": "Adebayo Lamikanra"
+}
+}
+],
+"abstract": "BACKGROUND: The upsurge in the demand for bottled water has prompted the interest of many manufacturers in the production of bottled water and very many water bottling companies are therefore involved in its production. These range from large scale multinational companies to medium scale business enterprises, institutional and government business investment companies as well as small scale entrepreneurs. There is however little information on the comparative quality of bottled water brands produced by different classes of water bottling companies in Nigeria. This study was undertaken to determine the bacteriological quality of brands of bottled water available to consumers in Ile-Ife. METHODS: Forty-three samples of bottled water comprising of three batches each of thirteen bottled water brands and two batches of two brands were purchased and analyzed for total bacterial count, presence of coliform and the presence of other bacterial indicators of drinking water quality. RESULTS: Only 67.4% of the water samples representing the products of 10 companies or 66.7% of the brands had heterotrophic counts within the acceptable limits. Coliforms present in 100 ml of water were detected in 26.7% of the bottled water brands. Other indicator organisms detected included Staphylococci isolated from 27.9% of the samples (33.3% of the brands) and specifically Staphylococcus aureus found in four brands constituting 14% of the samples. Pseudomonas strains were consistently detected in consecutive batches of three brands of the water samples. CONCLUSIONS: Bottled water samples produced by the large scale multinational producers were of acceptable bacteriological quality unlike those produced by most small companies. SIGNIFICANCE AND IMPACT OF STUDY: There is need for a greater control of water bottling processes carried out by commercial bottled water producers in Nigeria.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1186/1756-0500-7-859",
+"source": {
+"display_name": "BMC Research Notes"
+}
+}
+},
+{
+"id": "https://openalex.org/W2089086407",
+"title": "Nicotine occurrence in bottled mineral water: Analysis of 10 brands of water in Spain",
+"publication_year": 2011,
+"cited_by_count": 56,
+"doi": "https://doi.org/10.1016/j.scitotenv.2011.11.046",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Silvia González Alonso"
+}
+},
+{
+"author": {
+"display_name": "Yolanda Valcárcel"
+}
+},
+{
+"author": {
+"display_name": "J.C. Montero"
+}
+},
+{
+"author": {
+"display_name": "Myriam Catalá"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.scitotenv.2011.11.046",
+"source": {
+"display_name": "The Science of The Total Environment"
+}
+}
+},
+{
+"id": "https://openalex.org/W4406970959",
+"title": "Analysis of the presence of microplastics in different brands of bottled water in Regional 6 - Ecuador",
+"publication_year": 2025,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.15446/rev.colomb.quim.v53n1.116512",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paula Gabriela Brito López"
+}
+},
+{
+"author": {
+"display_name": "Pablo Arévalo"
+}
+},
+{
+"author": {
+"display_name": "Karen Gabriela Orozco Gualoto"
+}
+},
+{
+"author": {
+"display_name": "Jenniffer Eliana Flores Calle"
+}
+},
+{
+"author": {
+"display_name": "Ximena Jamileth Cajamarca Rivadeneira"
+}
+}
+],
+"abstract": "Attributable to the immoderate insertion of plastics into the food chain humans, this investigation was conducted with the aim of assessing the presence of microplastics in bottled water in Regional 6 of Ecuador. Accordingly, 72 samples from four different brands of bottled water were analyzed, revealing various plastic particles (fibers and fragments) which were subsequently confirmed through FTIR (Fourier Transform Infrared) Spectroscopy. Furthermore, a complete range of fragment sizes ranging from 4,4 µm to 248,29 µm and a complete range of fiber sizes from 102,64 µm to 840,20 µm were acquired., recognizing them as secondary microplastics. Nevertheless, upon comparing means regarding the fibers and fragments discovered in each brand, it was established that brand B had a greater quantity of microplastics, with an average of 233,1. Finally, polyethylene was identified as the most probable type of particle detected by FTIR.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.15446/rev.colomb.quim.v53n1.116512",
+"source": {
+"display_name": "Revista Colombiana de Química"
+}
+}
+},
+{
+"id": "https://openalex.org/W2889784985",
+"title": "Synthetic Polymer Contamination in Bottled Water",
+"publication_year": 2018,
+"cited_by_count": 1308,
+"doi": "https://doi.org/10.3389/fchem.2018.00407",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sherri A. Mason"
+}
+},
+{
+"author": {
+"display_name": "Victoria G. Welch"
+}
+},
+{
+"author": {
+"display_name": "Joseph Neratko"
+}
+}
+],
+"abstract": "Eleven globally sourced brands of bottled water, purchased in 19 locations in nine different countries, were tested for microplastic contamination using Nile Red tagging. Of the 259 total bottles processed, 93% showed some sign of microplastic contamination. After accounting for possible background (lab) contamination, an average of 10.4 microplastic particles >100 um in size per liter of bottled water processed were found. Fragments were the most common morphology (66%) followed by fibers. Half of these particles were confirmed to be polymeric in nature using FTIR spectroscopy with polypropylene being the most common polymer type (54%), which matches a common plastic used for the manufacture of bottle caps. A small fraction of particles (4%) showed the presence of industrial lubricants. While spectroscopic analysis of particles smaller than 100 um was not possible, the adsorption of the Nile Red dye indicates that these particles are most probably plastic. Including these smaller particles (6.5-100 um), an average of 325 microplastic particles per liter of bottled water was found. Microplastic contamination range of 0 to over 10,000 microplastic particles per liter with 95% of particles being between 6.5 and 100 um in size. Data suggests the contamination is at least partially coming from the packaging and/or the bottling process itself. Given the prevalence of the consumption of bottled water across the globe, the results of this study support the need for further studies on the impacts of micro- and nano- plastics on human health.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fchem.2018.00407",
+"source": {
+"display_name": "Frontiers in Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1638648891",
+"title": "Agua embotellada en México: de la privatización del suministro a la mercantilización de los recursos hídricos",
+"publication_year": 2015,
+"cited_by_count": 70,
+"doi": "https://doi.org/10.32870/espiral.v22i63.1671",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Raúl Pacheco-Vega"
+}
+}
+],
+"abstract": "Actualmente el suministro suficiente de agua potable para consumo humano se encuentra en riesgo severo debido al cambio climático, y existe una crisis de (in)seguridad hídrica. Sorprende el crecimiento exponencial en el consumo del agua embotellada en México, uno de los países con mayor inseguridad hídrica en el mundo. En este artículo presento un análisis del proceso de privatización delsuministro del agua en México enfocándome en el negocio de la extracción, el embotellamiento y la distribución de agua embotellada. Utilizando el modelo del régimen de políticas públicas como marco analítico, en el artículo demuestro que el creciente consumo de agua embotellada en México es resultado de laconvergencia de ideas específicas con respecto de la salubridad del agua del grifo, un marco institucional débil que cede terreno ante la enorme presión de las empresas multinacionales proveedoras de agua embotellada, y la enorme fuerza tanto mercadotécnica como política con que cuentan las corporacionesembotelladoras del vital líquido.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.32870/espiral.v22i63.1671",
+"source": {
+"display_name": "Espiral estudios sobre Estado y sociedad"
+}
+}
+},
+{
+"id": "https://openalex.org/W2765944296",
+"title": "Chemical Composition of Different Brands of Bottled Drinking Water Sold in Oman as Labelled by Manufacturers",
+"publication_year": 2017,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.3233/ajw-170031",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zakariya M. Al Aamri"
+}
+},
+{
+"author": {
+"display_name": "Badreldin H. Ali"
+}
+}
+],
+"abstract": "Information about the safety of bottled drinking water in Oman is lacking. Therefore, we aimed to compare the chemical composition (as labelled by manufacturers) of 17 local and imported brands of bottled drinking water sold in Oman, and compare them with WHO and USEPA standards. Seventeen brands of bottled drinking water were purchased from local stores in Muscat, Oman. The chemical composition of those brands was recorded from the labels, and compared with WHO and USEPA standards. The results showed that the pH of the bottled water of all the brands was within the normal range prescribed by both WHO and USEPA. Total dissolved solids, hardness, sodium, chloride and nitrate were less than the primary or secondary (aesthetic) maximum limits set by WHO and/or USEPA. Fluoride levels were not reported in 53% of the brands and were less than recommended limits in the remaining brands. Further studies are warranted to analyze water samples of those brands and compare them with the labels.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3233/ajw-170031",
+"source": {
+"display_name": "Asian Journal of Water Environment and Pollution"
+}
+}
+},
+{
+"id": "https://openalex.org/W1998360738",
+"title": "Cruising Speed of Goldfish in Relation to Water Temperature",
+"publication_year": 1948,
+"cited_by_count": 245,
+"doi": "https://doi.org/10.1139/f47-018",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "F. E. J. Fry"
+}
+},
+{
+"author": {
+"display_name": "J. S. Hart"
+}
+}
+],
+"abstract": "When goldfish are placed in a rotating annular chamber of which the outer wall is glass, they can be induced to swim steadily at a rate which varies with the temperature when the water is aerated. When the subjects have been in each case previously acclimated to the experimental temperature the best performance is attained at temperatures from 20 to 30 °C., the highest temperature to which goldfish can be acclimated being 41 °C. Subjects acclimated to a variety of experimental temperatures gave curves of performance in relation to temperature which were unique for each level of acclimation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1139/f47-018",
+"source": {
+"display_name": "Journal of the Fisheries Research Board of Canada"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389998820",
+"title": "Les ressources en eau pour une mise en bouteilles",
+"publication_year": 2023,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.54563/asgn.2357",
+"type": "article",
+"language": "fr",
+"authorships": [
+{
+"author": {
+"display_name": "Thierry Vinay"
+}
+}
+],
+"abstract": "UNE ACTIVITÉ FAMILIALE DEVENUE UN GROUPE INDUSTRIELLa population française est très friande d'eau en bouteille. Et la géologie de la France métropolitaine, très diversifiée, offre une variété de gisements, tant en composition qu'en proportions. Certaines sources sont exploitées depuis des siècles. Les Sources ALMA sont une société d'origine familiale (Papillaud), crée dans l'Orne en 1954 et qui, comme d'autres groupes, s'est développée en rachetant dans d'autres régions les droits à exploiter diverses sources locales (une trentaine dont : St-Yorre, Vichy-Célestins, Courmayeur, Montcalm, Vals, Rozana, Cristaline…). En Hauts-de-France, les Sources ALMA sont représentées par le groupe Roxane-Nord qui exploite l'aquifère de la craie (Fig. 1) à Pérenchies, Mérignies (source Louise), Busigny. En outre deux sites de prélèvements sont localisés à Saint-Amand-les-Eaux qui ont la particularité d'exploiter une nappe captive dans le Calcaire Carbonifère, sous une couverture de marnes turoniennes.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.54563/asgn.2357",
+"source": {
+"display_name": "Annales de la Société Géologique du Nord"
+}
+}
+},
+{
+"id": "https://openalex.org/W2171737457",
+"title": "Quality of Bottled Water Brands in Egypt Part II: Biological Water Examination.",
+"publication_year": 2008,
+"cited_by_count": 30,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Magda Magdy Abd El-Salam"
+}
+},
+{
+"author": {
+"display_name": "Al-Ghitany Em"
+}
+},
+{
+"author": {
+"display_name": "Mohamed M Kassem"
+}
+}
+],
+"abstract": "People can survive several days without food, but just a few days without water. People buy bottled water for a variety of reasons, including convenience, fashion, and taste or because they think it is safer than tap water. The taste of the water has to do with the way it is treated and the quality of its source, including its natural mineral content. However, taste does not always indicate safeness. Refrigeration has a significant effect on the bacteriological quality of the purchased bottle. To asses the quality of bottled water in Egypt, samples of 14 Egyptian brands of uncarbonated natural bottled water were evaluated within 6 months. Biological examinations of a total of 84 samples were carried out using standard methods comparing them with the Egyptian standards No. 1589/2005. Also bacteriological examinations of 56 samples were carried out after \"1-3\" months and \"3-6\" months storage time at room temperature to detect the effect of storage on their quality. More than half (54.8%) of biological parameters were violated the Egyptian standards. A percentage of 28.6% of all bottled water samples were contaminated with coliform, but surprisingly fecal coliforms and E.coli were not detected. Moreover, Staphylococcus aureus and Pseudomonas aeruginosa were isolated from 5.95% and 3.6%, respectively of all samples. Giardia lamblia cysts has been found in 2.4% of samples, while absence of Cryptosporidium oocysts in all samples was reported. More than half (52%) of the unrefrigerated samples were unacceptable compared to only 19.4% of the refrigerated bottles. These results suggest the need for continuous monitoring for evidence of contamination at source or during the bottling process.",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/19493513",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W101054793",
+"title": "Der horizontale Wasserschöpfer",
+"publication_year": 1950,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1007/bf02306839",
+"type": "article",
+"language": "de",
+"authorships": [
+{
+"author": {
+"display_name": "Erich Wohlenberg"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/bf02306839",
+"source": {
+"display_name": "Ocean Dynamics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2129155652",
+"title": "Energy implications of bottled water",
+"publication_year": 2009,
+"cited_by_count": 286,
+"doi": "https://doi.org/10.1088/1748-9326/4/1/014009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter H. Gleick"
+}
+},
+{
+"author": {
+"display_name": "Heather Cooley"
+}
+}
+],
+"abstract": "As bottled water use continues to expand around the world, there is growing interest in the environmental, economical, and social implications of that use, including concerns about waste generation, proper use of groundwater, hydrologic effects on local surface and groundwater, economic costs, and more. A key concern is how much energy is required to produce and use bottled water. This paper estimates the energy footprint required for various phases of bottled water production, transportation, and use. We do not develop a single comprehensive life-cycle energy estimate because of differences among water sources, bottling processes, transportation costs, and other factors, but we quantify key energy inputs necessary for site-specific assessments. We also apply these inputs to three site-specific examples of the energy required from production to the point of use: local bottled water produced and used in Los Angeles, water bottled in the South Pacific and shipped by cargo ship to Los Angeles, and water bottled in France and shipped in various ways to Los Angeles. For water transported short distances, the energy requirements of bottled water are dominated by the energy used to produce the plastic bottles. Long-distance transport, however, can lead to energy costs comparable to, or even larger than, those of producing the bottle. All other energy costs—for processing, bottling, sealing, labeling, and refrigeration—are far smaller than those for the production of the bottle and transportation. These data can be used to generate specific estimates for different sources, treatments, and delivery options.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1088/1748-9326/4/1/014009",
+"source": {
+"display_name": "Environmental Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2366291177",
+"title": "Dynamic investigation on Hygienic Quality of different brands of bottled drinking water in Hengyang City",
+"publication_year": 2011,
+"cited_by_count": 1,
+"doi": null,
+"type": "article",
+"language": "zh",
+"authorships": [
+{
+"author": {
+"display_name": "Guo Wei-zhen"
+}
+}
+],
+"abstract": "Objective: Study on the Change of hygienic quality of different brands of bottled drinking water through use in Hengyang City,To provide experimental evidence for the expiry date of bottled drinking water. Method: Selectde 6 brands 3 types of bottled drinking water in Hengyang City,and collected water samples according to setteda date,then detected the aesthetic quality,some physicochemical properties and microorganism indexs. Results: From 1 day to 9 day all the water samples of 6 brands 3 types of bottled drinking water met the hygiene standards,general bacterial population have constantly increased as time goes by,unqualified rate of general bacterial population of bottled drinking water was 42% in twelfth day,and 100% in fifteenth day,aesthetic quality and physicochemical properties without marked change. Conclusion: From 1 day to 9 day all the bottled drinking water met the hygiene standards,and unqualified From 12 day to 15 day in general bacterial population,and bottled drinking water should be finished within 10 days as far as possible in winter.",
+"primary_location": {
+"landing_page_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=WYJK201102014",
+"source": {
+"display_name": "Weiliang yuansu yu jiankang yanjiu"
+}
+}
+},
+{
+"id": "https://openalex.org/W4383613616",
+"title": "CHEMICAL ANALYSIS OF DIFFERENT BRANDS OF BOTTLED WATER WITH WORLD HEALTH ORGANIZATION (WHO) STANDARDS",
+"publication_year": 2023,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.52764/jms.23.31.2.13",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Adeela Mustafa"
+}
+},
+{
+"author": {
+"display_name": "Hasnain Azam"
+}
+},
+{
+"author": {
+"display_name": "Sarmad Ayaz Khan"
+}
+},
+{
+"author": {
+"display_name": "Hoor Ul Ain"
+}
+},
+{
+"author": {
+"display_name": "Faryal Gul"
+}
+},
+{
+"author": {
+"display_name": "Muhammad Awais"
+}
+},
+{
+"author": {
+"display_name": "Inayatullah"
+}
+}
+],
+"abstract": "Objective: To assess the quality and compare different brands of bottled drinking water with WHO standards. Methods: This is a cross sectional descriptive study conducted in Peshawar, Pakistan in 2022. 14 brands of bottled water was selected randomly and two samples of each brand were analyzed for physiochemical parameters in the laboratory of Khyber medical college. Results: In our results the physiochemical parameters such as colour, odor, taste, turbidity, chloride, nitrate, total solids, calcium and sulphate of all samples were found within the of WHO standards. Conclusion: Our study concluded that the bottled drinking water of different brands available in Peshawar city is physiochemically fit for consumption as all the parameter tested were within the permissible limits of WHO. Key words: Bottled water, Drinking water, WHO water quality standards, Physiochemical parameters",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.52764/jms.23.31.2.13",
+"source": {
+"display_name": "Journal of Medical Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W3091809414",
+"title": "Occurrence of microplastic particles in the most popular Iranian bottled mineral water brands and an assessment of human exposure",
+"publication_year": 2020,
+"cited_by_count": 224,
+"doi": "https://doi.org/10.1016/j.jwpe.2020.101708",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Pouran Makhdoumi"
+}
+},
+{
+"author": {
+"display_name": "Abdulfattah Ahmad Amin"
+}
+},
+{
+"author": {
+"display_name": "Hazhir Karimi"
+}
+},
+{
+"author": {
+"display_name": "Meghdad Pirsaheb"
+}
+},
+{
+"author": {
+"display_name": "Hyunjung Kim"
+}
+},
+{
+"author": {
+"display_name": "Hooshyar Hossini"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jwpe.2020.101708",
+"source": {
+"display_name": "Journal of Water Process Engineering"
+}
+}
+},
+{
+"id": "https://openalex.org/W2212272486",
+"title": "Branded bottled water as evidence of product tampering",
+"publication_year": 2015,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sukhminder Kaur"
+}
+},
+{
+"author": {
+"display_name": "Nazia Tarannum"
+}
+},
+{
+"author": {
+"display_name": "Archana Negi"
+}
+}
+],
+"abstract": "The increasing trend of using the bottled water in the consumers is due to people’s perception of purity, safety, better taste and convenience. The positive effect of this trend has given a substitute for safe drinking water but has left few drawbacks as well. The lack of awareness in the consumers regarding destroying of water bottles after use has lead to severe accidents. Under 272 & 273 IPC, Central Forensic Science Laboratory in Chandigarh received case of branded bottled water bottles as an evidence of product tampering. The problem arose due to the lack of awareness in consumer who do not crush used bottled water bottles and also due to the ignorance of the locals who reuse these water bottles. Herein, this case, the branded water bottle was reused for keeping acid which led to a serious accident for another consumer who used the same bottle under the perception of bottled water without checking the seal of the cap. Keeping in view the statement of the problem, the article is focused to examine the bottled water and to bring awareness in the readers about the tampering of the bottled water bottles.",
+"primary_location": {
+"landing_page_url": "https://www.safetylit.org/citations/index.php?fuseaction=citations.viewdetails&citationIds[]=citjournalarticle_511986_10",
+"source": {
+"display_name": "International Journal of Innovative Research and Development"
+}
+}
+},
+{
+"id": "https://openalex.org/W32684899",
+"title": "Geochemistry of European Bottled Water",
+"publication_year": 2010,
+"cited_by_count": 158,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Clemens Reimann"
+}
+},
+{
+"author": {
+"display_name": "Manfred Birke"
+}
+}
+],
+"abstract": "In Europe, ca. 1900 \"mineral water\" brands are officially registered and bottled for drinking. Bottled waters is groundwater and is in large parts of the continent rapidly developing into the main supply of drinking water for the general population. This book is the first state of the art overview of the chemistry of groundwaters from 40 European countries from Portugal to Russia, measured on 1785 bottled water samples, equivalent to 1189 distinct bottled water brands from 1247 wells in 884 locations plus an additional 500 tap water samples acquired in 2008 by the network of EuroGeoSurveys experts all across Europe. In contrast to previously available compilations, all chemical data (contained on the enclosed CD) were measured in a single laboratory, under strict quality control with high internal and external reproducibility, affording a single high quality, internally consistent dataset. More than 70 parameters were determined on every sample using state of the art analytical ...",
+"primary_location": {
+"landing_page_url": "http://bvbr.bib-bvb.de:8991/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=020635373&sequence=000004&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W3166296770",
+"title": "Brand equity affects brand loyalty of the bottled mineral drinking water in Thailand",
+"publication_year": 2017,
+"cited_by_count": 13,
+"doi": "https://doi.org/10.20474/jabs-3.4.3",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "This study focused on the brand equity that affects brand loyalty of the bottled mineral drinking water by integrating brand equity and brand loyalty models. This study adopted self-administered questionnaires to collect data and used quantitative data analysis. Four hundred of customers who drank the bottled mineral drinking water were collected. The sample was selected using purposive sampling method. The statistics used to analyze data were frequency, percentage, mean, standard deviation, and multiple regression analysis. The result indicates a mediating relationship among the dimensions of brand equity and brand loyalty. The result from multiple regressions showed significant level 0.000 for brand equity that affects brand loyalty of the bottled mineral drinking water. When broken into details, brand association and brand perceived quality significantly affect brand loyalty. As well as the combined effect of the model indicated that 52.6 percent of the total variance in brand equity affects brand loyalty of the bottled mineral drinking water.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.20474/jabs-3.4.3",
+"source": {
+"display_name": "Journal of administrative and business studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W7225197166",
+"title": "Occurrence of Microplastics in Different Brands of Bottled Water and an Assessment of Human Exposure in Detroit, Michigan",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.3390/microplastics5040221",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shirli Qushku"
+}
+},
+{
+"author": {
+"display_name": "Eva N. Nyutu"
+}
+},
+{
+"author": {
+"display_name": "Katherine C. Lanigan"
+}
+}
+],
+"abstract": "A growing number of reports document microplastic (MP) contamination in bottled water, and because bottled water is consumed directly, it represents a plausible route of human exposure; however, published concentrations differ substantially across studies as a result of non-uniform detection approaches. Here we measured MP levels across five commercial bottled-water brands, plus an ultrapure water procedural blank, all purchased in Detroit, Michigan. After vacuum filtration, samples were stained with Nile Red and imaged with fluorescence microscopy; a custom ImageJ macro then recorded particle number, cumulative particle area, and average fluorescence intensity per sample, and each brand was compared statistically to the blank using t-tests. Every sample contained detectable MPs, with brand-level mean concentrations spanning 360–634 particles/L (180–317 particles per 500 mL filter); when brands were pooled, this exceeded the blank significantly (p = 0.0001), and total particle area was likewise significantly elevated relative to the blank for each individual brand (p < 0.05). Average fluorescence intensity reliably distinguished bottled-water samples from the blank, supporting the method’s ability to separate genuine particles from background noise. Together, these results establish bottled water as a quantifiable source of MP exposure that varies by brand. Estimated Daily Intake values spanned 2.2–3.9 particles/kg/day in adults and 7.2–12.7 particles/kg/day in children, pointing to bottled water as a persistent exposure route and underscoring the need for standardized measurement protocols and greater regulatory scrutiny of packaging as a contamination source.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/microplastics5040221",
+"source": {
+"display_name": "Microplastics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2030264124",
+"title": "Branding of Fiji's bottled water: edging into sustainable consumption",
+"publication_year": 2010,
+"cited_by_count": 10,
+"doi": "https://doi.org/10.1504/ijesb.2010.032404",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mahendra Reddy"
+}
+},
+{
+"author": {
+"display_name": "Gurmeet Singh"
+}
+}
+],
+"abstract": "Small developing economies are struggling to achieve the economic growth rates required to provide a decent standard of living to their population. For them to survive in an increasingly competitive global economy, they will have to differentiate their products by targeting issues which the consumers in the global market are quite responsive to. In this paper, we argue that Fiji bottled water exporters have successively marketed their products by exploiting the sustainable dimension of consumption, given the widespread concern for it in high-income countries. We argue that the branding of these products has been in relation to health, environment and lifestyle issues. We further demonstrate that the sustainable consumption dimension of branding has been enhanced thanks to the remoteness and exoticised small-island nature of Fiji.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1504/ijesb.2010.032404",
+"source": {
+"display_name": "International Journal of Entrepreneurship and Small Business"
+}
+}
+},
+{
+"id": "https://openalex.org/W3091907477",
+"title": "Radon concentration of different brands of bottled natural mineral water commercially sold in Turkey and radiological risk assessment",
+"publication_year": 2020,
+"cited_by_count": 32,
+"doi": "https://doi.org/10.1080/03067319.2020.1830989",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "A. M. A. Seid"
+}
+},
+{
+"author": {
+"display_name": "Şeref Turhan"
+}
+},
+{
+"author": {
+"display_name": "Aslı Kurnaz"
+}
+},
+{
+"author": {
+"display_name": "Temel Kan Bakır"
+}
+},
+{
+"author": {
+"display_name": "Aybaba Hançerlioğulları"
+}
+}
+],
+"abstract": "The consumption of bottled natural mineral water has become more popular in Turkey due to the faith about the helpful medicinal and therapeutic impacts of mineral waters including various dissolved minerals. However, mineral water derived from groundwater contains natural radioactive radon gas which is one of the important sources of natural radiation. In this study, the activity levels of radon in forty-nine bottled natural plain and fruit-flavoured mineral water samples of twenty-two commercially brands sold in Turkish markets were determined using an active radon gas monitoring system. The pH, conductivity, salinity, and total dissolved solids of mineral water samples were also measured using standard laboratory methods. The total annual effective dose due to ingestion and inhalation of radon in mineral water samples was estimated for infants, children, and adults to assess the health risk caused by internal exposure. The activity concentrations of radon measured in mineral water samples varied from 30.6 to 57.6 mBq L−1 with an average of 43.1 ± 6.1 mBq L−1. The average total annual effective dose was found as 0.42, 0.26 and 0.36 µSv for infants, children and adults, respectively. All measured radon concentrations and estimated annual effective dose values are within the within recommended limits by the WHO and European Union for drinking water. It can be concluded that the effective radiation dose from the radon in bottled natural mineral water samples investigated is very low and creates a negligible health risk for the public.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/03067319.2020.1830989",
+"source": {
+"display_name": "International Journal of Environmental & Analytical Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W3018324058",
+"title": "Radon concentration measurement and effective dose assessment in different brands of commercial bottled water produced in China",
+"publication_year": 2020,
+"cited_by_count": 16,
+"doi": "https://doi.org/10.2166/ws.2020.061",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jinlong Yong"
+}
+},
+{
+"author": {
+"display_name": "Guangwen Feng"
+}
+},
+{
+"author": {
+"display_name": "Qian Liu"
+}
+},
+{
+"author": {
+"display_name": "Chao Tang"
+}
+},
+{
+"author": {
+"display_name": "Baoshan Wu"
+}
+},
+{
+"author": {
+"display_name": "Youhua Hu"
+}
+},
+{
+"author": {
+"display_name": "Changlong Cai"
+}
+},
+{
+"author": {
+"display_name": "Peihong Mao"
+}
+}
+],
+"abstract": "Radon and its progeny often exist in daily drinking water, and may pose a potential health threat to the public. In this study, the radon concentrations of 15 different brands of bottled drinking water and their radiological hazards were measured and evaluated. The results indicate that the concentration range of radon in water is 13.3 ± 4.7 to 300.0 ± 21.6 mBq/L, and is lower than the limit level (11.11 Bq/L). The results compared with radon concentrations from other countries or regions show that the radon concentrations in this study are almost within the range of those of all the others. The average annual effective dose for infants, children and adults in the three age-groups is 0.657, 0.535 and 0.665 μSv/y respectively, which is lower than the recommended level of 0.1 mSv/y. The results also show that the bottled water does not pose a major health hazard to the public. Moreover, combined with statistical analysis, it is concluded that the concentration of total dissolved solids (TDS) and Ca2+ in bottled mineral water has a strong correlation with the radon concentration in the water.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2166/ws.2020.061",
+"source": {
+"display_name": "Water Science & Technology Water Supply"
+}
+}
+},
+{
+"id": "https://openalex.org/W4405894930",
+"title": "Brand Loyalty Analysis on Bottled Mineral Water (AMDK) with the Brand AQUA",
+"publication_year": 2024,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.33062/mjb.v9i02.70",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lady Diana Warpindyastuti"
+}
+},
+{
+"author": {
+"display_name": "Hieronimus Erwin Indrawan"
+}
+},
+{
+"author": {
+"display_name": "Ayu Azizah"
+}
+},
+{
+"author": {
+"display_name": "Rani Rani"
+}
+}
+],
+"abstract": "The bottled drinking water business is a highly competitive business. This is because people nowadays prefer practical things. In addition, some areas in Indonesia are experiencing a clean water crisis. In this highly competitive industry, AQUA needs to maintain customer satisfaction so as to create customers who are loyal to the AQUA brand. This research aims to analyze brand loyalty and marketing strategies of AQUA. For sampling techniques using purposive sampling. Analysis of research data using brand loyalty level analysis consisting of Switcher analysis, habitual buyer analysis, satisfied buyer analysis, liking the brand analysis and committed buyer analysis with the calculation of mean, standard deviation and percentage. AQUA is at the satisfied buyer and liking the brand level. Both have a value of 98% with an average value of 4.16, which is a good category. Relationship marketing strategies and loyalty rewards are expected to increase brand loyalty in AQUA customers",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.33062/mjb.v9i02.70",
+"source": {
+"display_name": "The Management Journal of Binaniaga"
+}
+}
+},
+{
+"id": "https://openalex.org/W2188135974",
+"title": "Chemical Water Quality of Bottled Drinking Water Brands Marketed in Mwanza City, Tanzania",
+"publication_year": 2012,
+"cited_by_count": 33,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mihayo I.Z"
+}
+}
+],
+"abstract": "Water is a useful resource for domestic, industrial and agricultural purposes and its importance to man cannot be overemphasized due to its essentiality in body metabolism and proper functioning of cells. The present study was carried out to determine the physico-chemical quality of bottled drinking water brands available in retail shops in Mwanza city (Tanzania), and compare with drinking water standards. The results show that water type for different bottled water brands when classified according to TDS ranged from very low concentrations (brands A and B) to low concentrations (brands C, D, E, and F). Based on the classification criteria of total hardness, most brands were considered to have soft water except for brand E which had moderately hard water. The dominant component to all bottled water brands was SO4 2− accounted 48% to 90% of the total major ions, whereas Cl − accounted for 8% to 25%. Somewhat high contributions up to 20% was observed for Ca 2+ , while Mg 2+ was below 9%, and Fe 2+ and NO3 − were below 6%. Brand D has exceptionally high levels for Cl − , NO3 − , and Mg 2+ ions. When compared with Tanzania Bureau of Standards (TBS) and World Health Organization (WHO) guidelines for drinking water, analysed parameters in all brands were within TBS and WHO limit values for drinking water. The study therefore concludes that the analysed bottled water brands are safe for human consumption. However, it recommends other water quality parameters such as microbiological and heavy metal be studied in future.",
+"primary_location": {
+"landing_page_url": "http://isca.in/rjcs/Archives/vol2/i7/4.ISCA-RJCS-2012-078.pdf",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2019770007",
+"title": "Microbiological evaluation of bottled non-carbonated (“still”) water from domestic brands in Greece",
+"publication_year": 2005,
+"cited_by_count": 92,
+"doi": "https://doi.org/10.1016/j.ijfoodmicro.2005.08.013",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Danae Venieri"
+}
+},
+{
+"author": {
+"display_name": "Apostolos Vantarakis"
+}
+},
+{
+"author": {
+"display_name": "G. Komninou"
+}
+},
+{
+"author": {
+"display_name": "Maria Papapetropoulou"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ijfoodmicro.2005.08.013",
+"source": {
+"display_name": "International Journal of Food Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1993859098",
+"title": "Simultaneous determination and assessment of 4-nonylphenol, bisphenol A and triclosan in tap water, bottled water and baby bottles",
+"publication_year": 2010,
+"cited_by_count": 312,
+"doi": "https://doi.org/10.1016/j.envint.2010.04.009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Li Xu"
+}
+},
+{
+"author": {
+"display_name": "Guang‐Guo Ying"
+}
+},
+{
+"author": {
+"display_name": "Haochang Su"
+}
+},
+{
+"author": {
+"display_name": "Xiao‐Bing Yang"
+}
+},
+{
+"author": {
+"display_name": "Li Wang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.envint.2010.04.009",
+"source": {
+"display_name": "Environment International"
+}
+}
+},
+{
+"id": "https://openalex.org/W4224054391",
+"title": "A Revision for the Different Reuses of Polyethylene Terephthalate (PET) Water Bottles",
+"publication_year": 2022,
+"cited_by_count": 60,
+"doi": "https://doi.org/10.3390/su14084583",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rahaf Ajaj"
+}
+},
+{
+"author": {
+"display_name": "Wisam M. Abu Jadayil"
+}
+},
+{
+"author": {
+"display_name": "Hamna Anver"
+}
+},
+{
+"author": {
+"display_name": "Eman Aqil"
+}
+}
+],
+"abstract": "According to studies on global plastic manufacturing and the resulting pollution, plastic wastes have been identified as a serious environmental concern. The impact of plastic garbage on marine species, humans, and the environment is a source of public concern, necessitating the need to save ecosystems and the lives that depend on them. Polyethylene terephthalate (PET) water bottles have a significant carbon footprint and represent tremendous waste. In the United Arab Emirates (UAE), PET water bottles are widely utilized, with yearly consumption reaching 450 water bottles per person. This study aims to review the literature on using PET water bottles in the UAE. A systematic literature search was conducted on journal articles, peer-reviewed journal articles, etc., published in the last 12 months. The main aspects of this systematic literature review include information on how plastic wastes are managed in the UAE and worldwide. In addition, it discusses the public health effects caused by plastic wastes, how the consumers of plastic bottles responded to the environmental policies, and so on. The article selection criteria included studies related to plastic water bottles in the UAE, waste management, environmental consequences, etc. A total of 30 articles were selected by initial screening, and 20 met the selection criteria and were included in the final review. To establish the credibility of this research, we understood that it was necessary to survey the UAE population to see the best approach to deal with PET water bottles.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/su14084583",
+"source": {
+"display_name": "Sustainability"
+}
+}
+},
+{
+"id": "https://openalex.org/W1517186345",
+"title": "Drinking to live: the work of ethically branded bottled water",
+"publication_year": 2011,
+"cited_by_count": 4,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Emily Potter"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://dro.deakin.edu.au/eserv/DU:30045342/potter-drinkingto-2011.pdf",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W3045727799",
+"title": "Comparison of the physicochemical and microbiological quality of different brands of bottled water with well water in Lesotho using principal component analysis",
+"publication_year": 2020,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.17159/wsa/2020.v46.i3.8664",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Khothalang E Molefe"
+}
+},
+{
+"author": {
+"display_name": "Lineo Williams"
+}
+},
+{
+"author": {
+"display_name": "Mosotho J. George"
+}
+},
+{
+"author": {
+"display_name": "Sissay Bekele Mekbib"
+}
+}
+],
+"abstract": "Water, though vital for life, is also the route for transmission of water-borne diseases. Bottled water is consumed worldwide for its accessibility and the public perception of purity. However, this perception is usually not based on experimental results to confirm or invalidate it, especially where the sample commodity is not adequately tested for quality. In this study, different bottled water brands in Lesotho were compared to tap and well water samples sourced locally. The standard water testing methods were used to assess the physicochemical and microbiological quality of these samples. The physicochemical parameters such as hardness, alkalinity, pH, chloride, conductivity and nitrate content were below WHO acceptable limits for all water samples tested. Upon the employment of multivariate statistics, one of the bottled water samples (C) was completely indistinguishable from the two well water samples collected in the local village. On the other hand, microbiological analysis indicated that the water samples designated as C (bottle water brand), F (tap water), G (Ha-Mafefooane) and H (Roma community water) had a high microbial load and were contaminated with Escherichia coli, while A, B, D and E samples contained Staphylococcus spp. The presence of such indicator organisms suggests possible poor hygiene during processing. It is therefore recommended that stricter policy measures be taken to regularly monitor bottled water quality, before and after production and storage, to fulfil the basic water quality standards of WHO. Public awareness should also be created that bottled water may still be impure, despite appearing attractive and convenient.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.17159/wsa/2020.v46.i3.8664",
+"source": {
+"display_name": "Water SA"
+}
+}
+},
+{
+"id": "https://openalex.org/W2090619741",
+"title": "The microbiology of bottled water",
+"publication_year": 2003,
+"cited_by_count": 111,
+"doi": "https://doi.org/10.1016/s0196-4399(03)80019-3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fred A. Rosenberg"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0196-4399(03)80019-3",
+"source": {
+"display_name": "Clinical Microbiology Newsletter"
+}
+}
+},
+{
+"id": "https://openalex.org/W2323808185",
+"title": "The 'Own Brand'-Same Stuff, Different-Shaped Bottle",
+"publication_year": 1989,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.2307/2845232",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "R. Putman"
+}
+},
+{
+"author": {
+"display_name": "Jenifer Gee"
+}
+},
+{
+"author": {
+"display_name": "Paul S. Giller"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2845232",
+"source": {
+"display_name": "Journal of Biogeography"
+}
+}
+},
+{
+"id": "https://openalex.org/W2313039746",
+"title": "Paradoxes of ethically branded bottled water: constituting the solution to the world water crisis",
+"publication_year": 2014,
+"cited_by_count": 16,
+"doi": "https://doi.org/10.1177/1474474014530961",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roberta Hawkins"
+}
+},
+{
+"author": {
+"display_name": "Jody Emel"
+}
+}
+],
+"abstract": "This paper draws attention to the growing role of corporate marketing in the cultural production of crisis narratives. We examine ethically branded bottled water products that encourage the purchase of bottled water as one means of solving the global water crisis. The brands make a donation to a development organization addressing water issues each time a bottle of water is purchased. Through this process consumers are encouraged to ‘save lives’ and ‘engage’ in ‘alleviating the world water crisis’ through buying one brand of bottled water over another. These brands are somewhat paradoxical because they portray the consumption of products that many consider environmentally, economically and socially harmful as an ethical practice. We undertake a discourse analysis of the marketing materials for Ethos Water (one such ethically branded water product) in order to examine how a version of the world water crisis is constituted by the brand. Using the concept of problem closure, we argue that the cultural production of the world water crisis as natural and apolitical; as dislocated from specific places and environments; and as an opportunity for ethical awakening among consumers, results in the consumption of Ethos Water being constituted as a viable solution to such a crisis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/1474474014530961",
+"source": {
+"display_name": "Cultural Geographies"
+}
+}
+},
+{
+"id": "https://openalex.org/W7221760386",
+"title": "Spinning the Bottle: Ethically Branded Bottled Water and the Rise of Cause-Related Marketing",
+"publication_year": 2015,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.26187/deakin.34466718",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gay Hawkins"
+}
+},
+{
+"author": {
+"display_name": "Emily Potter"
+}
+},
+{
+"author": {
+"display_name": "Kane Race"
+}
+}
+],
+"abstract": "How and why branded bottles of water have insinuated themselves into our daily lives, and what the implications are for safe urban water supplies. How did branded bottles of water insinuate themselves into our daily lives? Why did water become an economic good—no longer a common resource but a commercial product, in industry parlance a “fast moving consumer good,” or FMCG? Plastic Water examines the processes behind this transformation. It goes beyond the usual political and environmental critiques of bottled water to investigate its multiplicity, examining a bottle of water's simultaneous existence as, among other things, a product, personal health resource, object of boycotts, and part of accumulating waste matter. Throughout, the book focuses on the ontological dimensions of drinking bottled water—the ways in which this habit enacts new relations and meanings that may interfere with other drinking water practices. The book considers the assemblage and emergence of a mass market for water, from the invention of the polyethylene terephthalate (PET) bottle in 1973 to the development of “hydration science” that accompanied the rise of jogging in the United States. It looks at what bottles do in the world, tracing drinking and disposal practices in three Asian cities with unreliable access to safe water: Bangkok, Chennai, and Hanoi. And it considers the possibility of ethical drinking, examining campaigns to “say no” to the bottle and promote the consumption of tap water in Canada, the United States, and Australia.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.26187/deakin.34466718",
+"source": {
+"display_name": "Deakin Research Online (Deakin University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2933225542",
+"title": "Study of Physicochemical Properties of Commercial Drinking Bottled Water Brands",
+"publication_year": 2018,
+"cited_by_count": 11,
+"doi": "https://doi.org/10.48084/etasr.2173",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Abdul Rehman Jatoi"
+}
+},
+{
+"author": {
+"display_name": "Abdul Qayoom Jakhrani"
+}
+},
+{
+"author": {
+"display_name": "Kishan Chand Mukwana"
+}
+},
+{
+"author": {
+"display_name": "A. N. Laghari"
+}
+},
+{
+"author": {
+"display_name": "M. M. Tunio"
+}
+}
+],
+"abstract": "Drinking water quality is being affected by industrial effluents, pesticides and fertilizers, poor sanitation services and unhygienic practices. Thus, upper and middle-class people used to prefer bottled water for drinking instead of tap water. Increasing demand for bottled water leads to the presence of low quality branded waters in the market due to the high demand and improper quality checks. In this regard, this study is carried out to assess the physicochemical properties of various branded bottled waters. For that, ten different water brand samples, coded from S1 to S10, were collected from Safoora Goth, Karachi. Various physicochemical quality parameters of branded water samples were analyzed according to the set procedures of American Society for Testing and Materials. It was discovered that the pH levels of S9 and S8 bottled water brands were slightly less than World Health Organization guideline values. The physical and chemical quality parameters of S1, S2, S4, S5, S7, and S10 branded bottled water samples were found within standards.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.48084/etasr.2173",
+"source": {
+"display_name": "Engineering Technology & Applied Science Research"
+}
+}
+}
+],
+"most_cited": []
+}

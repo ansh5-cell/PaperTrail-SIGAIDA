@@ -1,0 +1,1317 @@
+{
+"question": "Does wearing purple socks improve chess performance?",
+"terms": [
+"wearing",
+"purple",
+"socks",
+"improve",
+"chess",
+"performance"
+],
+"required": [
+"wearing",
+"purple",
+"socks",
+"chess",
+"performance"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2809299384",
+"title": "Wearing compression socks during exercise aids subsequent performance",
+"publication_year": 2018,
+"cited_by_count": 40,
+"doi": "https://doi.org/10.1016/j.jsams.2018.06.010",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ned Brophy-Williams"
+}
+},
+{
+"author": {
+"display_name": "Matthew William Driller"
+}
+},
+{
+"author": {
+"display_name": "Cecilia M. Kitic"
+}
+},
+{
+"author": {
+"display_name": "James William Fell"
+}
+},
+{
+"author": {
+"display_name": "Shona Leigh Halson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jsams.2018.06.010",
+"source": {
+"display_name": "Journal of science and medicine in sport"
+}
+}
+},
+{
+"id": "https://openalex.org/W2066117900",
+"title": "Wearing and Washing Performance of Wool/Nylon Blend Socks",
+"publication_year": 1971,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1177/004051757104100706",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "K. Baird"
+}
+},
+{
+"author": {
+"display_name": "H. G. David"
+}
+}
+],
+"abstract": "Three wearer trials of mens socks are described. The trials tested the efficacy of the shrinkproofing treatments and the effect of blend ratio upon wear life. The 80/20 wool/nylon socks had about three times the wear life of similar pure wool socks. No socks failed through shrinkage. The wear life was unaffected by the type of shrinkproofing treatment. The socks which lost least fiber during wear and which retained the best appearance were those which had been treated with resin after manufacture. Irrespective of blends socks appear to be in moisture equilibrium with RH between 65 and 85%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/004051757104100706",
+"source": {
+"display_name": "Textile Research Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W4307468089",
+"title": "Effect of wearing and washing temperature on the performance of compression socks",
+"publication_year": 2022,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.35530/it.073.05.202194",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Engin Akçagün"
+}
+}
+],
+"abstract": "Compression socks regulate blood flow in venous systems and are used for therapeutic purposes. The present study, it was aimed to analyse the influence of multiple levels of wearing and washing temperature on compression pressure. 9 pieces of compression socks samples with 3 different combinations (with different polyamide/ elastane body and inlaid yarn) were developed using compression socks knitting machine with a 1×1 laid in, 1×1 knit-miss structure. After the production of the samples, to simulate the “wearing and washing effect” a test protocol was designed. Compression pressure values were measured by using MST Professional II Medical Stocking Tester in different phases and results were evaluated statistically. The results show that when compression socks are worn for 15 days and washed 5 times, their compression pressure and graduation values change. After wearing compression socks on wooden leg pressure values shows a slight decrease due to a long period of stretching. In addition, after wearing and washing cycles it is seen that the pressure values increase as the washing temperature increases. 50 ̊C results show the highest increase at compression pressure. Statistical results show a correlation between temperature and compression pressure. Many researches were carried out on the production factors of compression socks, however, there are very few research studies on the usage performance of socks. The study contains results for both the literature and the producers/end users",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.35530/it.073.05.202194",
+"source": {
+"display_name": "Industria Textila"
+}
+}
+},
+{
+"id": "https://openalex.org/W2052616676",
+"title": "Wearing Performances of Floret Silk/Cotton Blended Sports Socks",
+"publication_year": 2012,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.4028/www.scientific.net/amr.532-533.101",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wei Lai Chen"
+}
+},
+{
+"author": {
+"display_name": "Miao He"
+}
+},
+{
+"author": {
+"display_name": "Mao Yi Zhang"
+}
+},
+{
+"author": {
+"display_name": "Zhan Tang"
+}
+}
+],
+"abstract": "By using floret silk/cotton blended yarn, high-tech knitting technology and strict technical procedure, we designed and produced knitted sports socks. We had a series of test of socks' wearing capabilities, including tensile, burst, wear-resistant, air breathable, moisture permeable, anti-pilling property. Testing results showed that floret silk/cotton sports socks were comfortable and durable enough to wear.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4028/www.scientific.net/amr.532-533.101",
+"source": {
+"display_name": "Advanced materials research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2068521107",
+"title": "Influence of Sock's Shape for Wearing Comfort of Casual Socks.",
+"publication_year": 2001,
+"cited_by_count": 7,
+"doi": "https://doi.org/10.2115/fiber.57.334",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Toshio Matsuoka"
+}
+},
+{
+"author": {
+"display_name": "Toyonori Nishimatsu"
+}
+},
+{
+"author": {
+"display_name": "Tomohiko Hananouchi"
+}
+},
+{
+"author": {
+"display_name": "Masayoshi KAMIJO"
+}
+},
+{
+"author": {
+"display_name": "Eiji Toba"
+}
+},
+{
+"author": {
+"display_name": "Mikiya Kondou"
+}
+}
+],
+"abstract": "We investigated how the shape of socks influences the wearing comfort of casual socks. The adjectives used for sensory evaluation of wearing comfort were examined by the technique of the information theory. In the case of socks having different top lengths, the wearing comfort was evaluated by “easy to wear”, “stretch” and “good fit”, and the transmitted informations of the adjectives “pressure” and “stretch at the calf” are more than the other adjectives of the wearing comfort of socks. In the case of socks having different leg lengths, the wearing comfort was evaluated “stretch” and “pressure at the top”, and the transmitted informations of the adjectives “stretch at the calf” and “slipping down from the top” are more than the other adjectives.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2115/fiber.57.334",
+"source": {
+"display_name": "Sen i Gakkaishi"
+}
+}
+},
+{
+"id": "https://openalex.org/W4291982480",
+"title": "Wearing purple.",
+"publication_year": 2004,
+"cited_by_count": 0,
+"doi": null,
+"type": "letter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Judith Ann Johnson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/15739744",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W4299615953",
+"title": "Wearing purple.",
+"publication_year": 2004,
+"cited_by_count": 0,
+"doi": null,
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dame Lorna Muirhead"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/15736898",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W2947551037",
+"title": "Wearing socks in sandals: The height of Roman fashion?",
+"publication_year": 2016,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.2307/j.ctvh1dmn0.5",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barbara Köstner"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/j.ctvh1dmn0.5",
+"source": {
+"display_name": "Oxbow Books"
+}
+}
+},
+{
+"id": "https://openalex.org/W4312048852",
+"title": "Effect of Wearing Functional Socks on the Performance Factors of Adult Female Handball Players",
+"publication_year": 2022,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.23949/kjpe.2022.11.61.6.36",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Namsu Kim"
+}
+}
+],
+"abstract": "The purpose of this study is to find out how wearing functional socks affects the athletic performance of adult female handball players. Handball-related fitness factors - 10m sprint, 30m sprint, and dynamic balance were measured, and game-related fitness items were measured and analyzed with the total value of attack drill, defense drill, and attack drill and defense drill records combined. The dynamic balance test was conducted three times, and the remaining tests except for the dynamic balance were measured twice. A corresponding sample t-test was conducted as an analysis method to compare the result values of the two experiments. As a result, as a result of measuring functional socks by wearing general socks, significant result values were found from all measurement factors. Therefore, socks with anti-slip pads have a positive effect on the exercise performance of adult female handball players, and it is judged that wearing anti-slip pad socks to female handball players will have a positive result.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.23949/kjpe.2022.11.61.6.36",
+"source": {
+"display_name": "한국체육학회지"
+}
+}
+},
+{
+"id": "https://openalex.org/W2388977450",
+"title": "The comfort of wool socks and its wearing trials",
+"publication_year": 2006,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "zh",
+"authorships": [
+{
+"author": {
+"display_name": "Tao Chen"
+}
+}
+],
+"abstract": "Wool is of great affinity for water vapour, which is combined with natural repellency to liquid water. Wool socks not only delay liquid build-up by absorbing vapour, but also transfer liquid more efficiently profiting from its relative tardiness in wicking action. Moreover, wool socks are of good resistence to contamination of micro-organisms and tend to bind or inactive any odour formed in shoes. All these properties of wool socks give wearers a superior comfort and health-care over those made of other materials.",
+"primary_location": {
+"landing_page_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=SFXK200611029",
+"source": {
+"display_name": "Shanghai Textile Science & Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2000475491",
+"title": "Influence of Surface Color on Wearing Comfort of Casual Socks.",
+"publication_year": 2000,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.2115/fiber.56.537",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Toyonori Nishimatsu"
+}
+},
+{
+"author": {
+"display_name": "Tomohiko Hananouchi"
+}
+},
+{
+"author": {
+"display_name": "Eiji Toba"
+}
+},
+{
+"author": {
+"display_name": "Kenji Shoh"
+}
+},
+{
+"author": {
+"display_name": "Mikiya Kondou"
+}
+},
+{
+"author": {
+"display_name": "Toshio Matsuoka"
+}
+}
+],
+"abstract": "This is a paper concerned with investigating how the surface color of socks influences the wearing comfort of casual socks. The wearing comfort of socks, whose colors were changed, and material, yarn count and weave of socks were the same, was evaluated by the visual sensation, the tactual sensation, or the visual and tactual sensations of consumers. The adjectives used for the sensory evaluation of wearing comfort were examined by factor analysis. From the result of factor analysis, the wearing comfort of socks by the visual sensation was evaluated by three common factors “easy to wear”, “heavy and thick” and “showy”, and that by the visual and tactual sensations was evaluated by three common factors “dry”, “easy to wear”, and “good fit”. And the relationship between the sensory values and the measured L*, a*, b* and chroma values was discussed by correlation analysis. As the results, L* value has a positive correlation with adjectives “light”, “thin” and “dry”, b* value has a negative correlation with “good fit”, chroma value has a positive correlation with “showy”.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2115/fiber.56.537",
+"source": {
+"display_name": "Sen i Gakkaishi"
+}
+}
+},
+{
+"id": "https://openalex.org/W2068234174",
+"title": "Influence of Fiber Material on Wearing Comfort of Casual Socks.",
+"publication_year": 2001,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.2115/fiber.57.285",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Toyonori Nishimatsu"
+}
+},
+{
+"author": {
+"display_name": "Tomohiko Hananouchi"
+}
+},
+{
+"author": {
+"display_name": "Yoichi Matsumoto"
+}
+},
+{
+"author": {
+"display_name": "Eiji Toba"
+}
+},
+{
+"author": {
+"display_name": "Toshio Matsuoka"
+}
+},
+{
+"author": {
+"display_name": "Mikiya Kondou"
+}
+},
+{
+"author": {
+"display_name": "Hiroaki Ishizawa"
+}
+}
+],
+"abstract": "It is investigated how the fiber material of socks influences the wearing comfort of casual socks. The wearing comfort of socks, whose fiber materials were changed, and yarn count, size and weave of socks were the same, was evaluated by the tactual sensation of consumers using the paired comparison and the SD methods. As the result of the sensory test, the fiber material of socks influenced the wearing comfort. The adjectives used for the sensory evaluation of wearing comfort were examined by the factor analysis. From the result of the factor analysis, the wearing comfort of socks by the tactual sensation was evaluated by two common factors “good feel” and “warm”. The subjects evaluated the adjectives “warm”, “heavy”, “easy to wear”, “thick”, “stretch” and “expand” when putting on the socks and “soft” while putting on them for ten minutes from the transmitted information quantity calculated by the information theory.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2115/fiber.57.285",
+"source": {
+"display_name": "Sen i Gakkaishi"
+}
+}
+},
+{
+"id": "https://openalex.org/W1530202267",
+"title": "Acceptance and commitment therapy (ACT) and improving chess performance in promising young chess-players",
+"publication_year": 2009,
+"cited_by_count": 12,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Francisco José Ruiz"
+}
+},
+{
+"author": {
+"display_name": "Carmen Luciano"
+}
+}
+],
+"abstract": "Acceptance and Commitment Therapy (ACT) is shown to be effective in relatively distant fields from the so-called psychological disorders. One of these areas is sport performance improvement. The aim of the current study is to expand the application of brief ACT protocols to improve chess-players' performance. In a previous study, a brief protocol was applied to international-level adult chess-players that was effective. The current study aims to apply an equivalent brief ACT protocol, but in this case, applied in a group format to promising young chess-players. In addition, this brief protocol is compared to a non-intervention control condition. Results show that the ACT brief protocol improved the performance in 5 out of 7 participants, and that none of the chess-players in the control condition reached the established change criterion. The differences between the conditions in chess performance were statistically significant. The results are discussed, emphasizing the replicated impact of a brief ACT protocol on the improvement of chess-players' performance.",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/19622312",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W3193084230",
+"title": "Correlation Analysis on the Effects of Wearing Compression Socks and Smooth Socks on Running Kinematics among Runners",
+"publication_year": 2021,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.21834/ebpj.v6isi4.2915",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Muhammad Hanis Mohd Jefry"
+}
+},
+{
+"author": {
+"display_name": "Hosni Hasan"
+}
+},
+{
+"author": {
+"display_name": "Raja Mohammed Firhad Raja Azidin"
+}
+},
+{
+"author": {
+"display_name": "Mohd Azim Nural Azhan"
+}
+}
+],
+"abstract": "This study was conducted to determine running kinematics while using compression socks (CS) and smooth socks (SS) among 16 recreational runners. They were required to complete a maximal treadmill test with two different running sock conditions (smooth and compression). All kinematic parameters (ground contact time, heel strike, stride length and swing time) were reported in an average of the four stages of Bruce protocol. Results showed more significant correlations (p<0.05) among the kinematic variables in the compression socks condition as compared to the smooth socks. In conclusion, wearing compression socks improves movement kinematics while running may be due to the enriched somatosensory information received by the foot. Keywords: Running; Compression socks; Movement kinematics; Somatosensory feedback eISSN: 2398-4287© 2021. The Authors. Published for AMER ABRA cE-Bs by e-International Publishing House, Ltd., UK. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/). Peer–review under responsibility of AMER (Association of Malaysian Environment-Behaviour Researchers), ABRA (Association of Behavioural Researchers on Asians/Africans/Arabians) and cE-Bs (Centre for Environment-Behaviour Studies), Faculty of Architecture, Planning & Surveying, Universiti Teknologi MARA, Malaysia. DOI: https://doi.org/10.21834/ebpj.v6iSI4.2915",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.21834/ebpj.v6isi4.2915",
+"source": {
+"display_name": "Environment-Behaviour Proceedings Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2735775183",
+"title": "The Buying Selection Criteria and Wearing Satisfaction Related with Socks",
+"publication_year": 2017,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.12940/jfb.2017.21.2.91",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Young-Hee Park"
+}
+}
+],
+"abstract": "This study analyzed the difference of selection criteria when buying socks and wearing satisfaction related to socks according to demographic characteristics and fashion interest degree for the adults in their from 20s to 40s. Factor analysis, t-test, ANOVA, and Duncan multiple range test were used for data analysis. The result of factor analysis for selection criteria when buying socks showed that the drawn factors were design and coordination, hygiene and wearing comfort and practicality. The difference analysis results about selection criteria when buying socks showed that design and coordination, hygiene and wearing comfort, and practicality were significantly different according to gender, age, and occupation, and that design and coordination and practicality were significantly different according to marital status. The result of difference analysis for selection criteria when buying socks according to fashion interest degree showed that design, coordination, hygiene, wearing comfort and practicality were significantly different. The result of factor analysis for wearing satisfaction of socks showed that the drawn factors were wearing comfort, hygiene, durability, and design. The difference analysis results about wearing satisfaction of socks showed that design was significantly different according to gender and marital status, wearing comfort and design significantly different according to age, wearing comfort, hygiene, and design were significantly different according to occupation. According to fashion interest degree, wearing comfort and design showed the significant difference.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.12940/jfb.2017.21.2.91",
+"source": {
+"display_name": "Fashion business"
+}
+}
+},
+{
+"id": "https://openalex.org/W2366294583",
+"title": "Study on the Performance of Socks",
+"publication_year": 2005,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "zh",
+"authorships": [
+{
+"author": {
+"display_name": "Tong Limin"
+}
+}
+],
+"abstract": "The performance of socks are tested and some features are drawn from the results and the suggestions to improve deficiencies are given.",
+"primary_location": {
+"landing_page_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=SDKJ200505011",
+"source": {
+"display_name": "Shandong Textile Science & Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4409405216",
+"title": "The Effect of Wearing Sensory Stimulation Socks on Balance Capability",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.70033/joi.2025.2.1.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dohoon Koo"
+}
+},
+{
+"author": {
+"display_name": "Sang-guen No"
+}
+},
+{
+"author": {
+"display_name": "Byeong-hwi Park"
+}
+},
+{
+"author": {
+"display_name": "변세종"
+}
+},
+{
+"author": {
+"display_name": "Fang Zhu"
+}
+},
+{
+"author": {
+"display_name": "Siddhartha Bikram Panday"
+}
+}
+],
+"abstract": "본 연구는 발바닥 감각 자극 양말(SS)과 일반 양말(OS)의 착용이 정적 균형, 동적 안정성, 폭발적 힘 및 등척성 근력에 미치는 장기적 영향을 알아보기 위해 진행되었다. 10명의 참가자를 대상으로, SS와 OS 조건에서 VALD 압력판 을 활용하여 균형 및 운동 성능 지표를 분석하고, SPSS를 통해 통계적 유의성을 검증하였다. 연구 결과, SS는 정적 균 형에서 전방-후방 안정성(CoP-EO-AP)과 속도 비대칭성(MV-ASY-EC)을 유의한 차이를 보였으며(p<0.05), 동적 안정성 에서도 안정화 시간이 감소하는 긍정적 변화를 보였다. 폭발적 힘과 힘 발달 속도에서는 제한적인 변화를 보였으나, 지 속적인 착용과 훈련 병행 시 개선 가능성이 제시되었다. 본 연구는 발바닥 감각 자극 양말의 장기적 착용이 균형 및 안 정성을 향상시키며, 재활 및 스포츠 환경에서 유용한 도구로 활용될 수 있음을 시사한다.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.70033/joi.2025.2.1.1",
+"source": {
+"display_name": "JOURNAL OF ARBITRATION STUDIES"
+}
+}
+},
+{
+"id": "https://openalex.org/W2968737704",
+"title": "Neuroscientific evidence support that chess improves academic performance in school",
+"publication_year": 2019,
+"cited_by_count": 21,
+"doi": "https://doi.org/10.24875/rmn.m19000060",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ricardo Ortiz-Pulido"
+}
+},
+{
+"author": {
+"display_name": "Raúl Ortiz‐Pulido"
+}
+},
+{
+"author": {
+"display_name": "Luis I. García"
+}
+},
+{
+"author": {
+"display_name": "César Antonio Pérez-Estudillo"
+}
+},
+{
+"author": {
+"display_name": "María L Ramírez-Ortega"
+}
+}
+],
+"abstract": "In this work, we report the cognitive benefits of playing chess for school-aged children. The most benefitted areas appear to be math and reading. To validate these results, a diversity of scientific studies are described, in which brain activation is demonstrated through magnetic resonance imaging when novice, intermediate, and advance chess players play the game. Given this evidence, it is suggested that chess be used as a tool to improve academic performance in boys and girls. In addition, it is concluded that studying the use of chess could lead to new lines of research that could validate the neural mechanisms that occur when boys and girls play chess.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.24875/rmn.m19000060",
+"source": {
+"display_name": "Revista de Fomento Social"
+}
+}
+},
+{
+"id": "https://openalex.org/W2132680454",
+"title": "The Effects of Speed on Skilled Chess Performance",
+"publication_year": 2004,
+"cited_by_count": 100,
+"doi": "https://doi.org/10.1111/j.0956-7976.2004.00699.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bruce D. Burns"
+}
+}
+],
+"abstract": "Two types of mechanisms may underlie chess skill: fast mechanisms, such as recognition, and slow mechanisms, such as search through the space of possible moves and responses. Speed distinguishes these mechanisms, so I examined archival data on blitz chess (5 min for the whole game), in which the opportunities for search are greatly reduced. If variation in fast processes accounts for substantial variation in chess skill, performance in blitz chess should correlate highly with a player's overall skill. In addition, restricting search processes should tend to equalize skill difference between players, but this effect should decrease as overall skill level increases. Analyses of three samples of blitz chess tournaments supported both hypotheses. Search is undoubtedly important, but up to 81% of variance in chess skill (measured by rating) was accounted for by how players performed with less than 5% of the normal time available.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.0956-7976.2004.00699.x",
+"source": {
+"display_name": "Psychological Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2794118646",
+"title": "Effects of orthopedic insoles on static balance of older adults wearing thick socks",
+"publication_year": 2018,
+"cited_by_count": 28,
+"doi": "https://doi.org/10.1177/0309364617752982",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christina Zong‐Hao"
+}
+},
+{
+"author": {
+"display_name": "Duo Wai‐Chi Wong"
+}
+},
+{
+"author": {
+"display_name": "Anson Wan"
+}
+},
+{
+"author": {
+"display_name": "Winson C.C. Lee"
+}
+}
+],
+"abstract": "BACKGROUND: The wearing of socks and insoles may affect the ability of the foot to detect tactile input influencing postural balance. OBJECTIVES: The aim of this study was to investigate whether (1) thick socks adversely affected the elderly postural balance and (2) orthopedic insoles could improve the elderly postural balance while wearing thick socks. STUDY DESIGN: Repeated-measures study design. METHODS: In total, 14 healthy older adults were recruited. A monofilament test was conducted to evaluate foot plantar sensation with and without thick socks. Subjects then performed the Romberg tests under three conditions: (1) barefoot, (2) with socks only, and (3) with both socks and insoles. Postural balance was assessed by measuring the center of pressure movement during standing in each experimental condition. RESULTS: Thick socks significantly decreased the monofilament score ( p < 0.001), suggesting reduction in ability to detect external forces. All center of pressure parameters increased significantly while wearing thick socks ( p < 0.017), implying reduction of postural stability. They then decreased significantly with the additional use of insoles ( p < 0.017). CONCLUSION: Previous studies have documented the changes in plantar pressure distribution with the use of orthopedic insoles. This study further suggests that such changes in contact mechanics could produce some balance-improving effects, which appears not to have been reported earlier. Clinical relevance Wearing thick socks reduces plantar pressure sensitivity and increases postural sway which may increase risk of falls. Orthopedic insoles and footwear with similar design could potentially be a cost-effective method in maintaining postural balance when wearing thick socks.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0309364617752982",
+"source": {
+"display_name": "Prosthetics and Orthotics International"
+}
+}
+},
+{
+"id": "https://openalex.org/W2027528230",
+"title": "AIDS PREVENTION: IMPROVING NURSES' COMPLIANCE WITH GLOVE WEARING THROUGH PERFORMANCE FEEDBACK",
+"publication_year": 1991,
+"cited_by_count": 77,
+"doi": "https://doi.org/10.1901/jaba.1991.24-705",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jane E. DeVries"
+}
+},
+{
+"author": {
+"display_name": "M. Michele Burnette"
+}
+},
+{
+"author": {
+"display_name": "William K. Redmon"
+}
+}
+],
+"abstract": "A performance feedback procedure was used to increase glove wearing by nurses in a hospital emergency room in situations in which contact with body fluids was highly likely. Infection-control nurses provided biweekly performance feedback to staff nurses on an individual private basis to inform them of the percentage of contact opportunities in which they wore gloves. Observations made prior to (baseline) and during feedback in a multiple baseline design across 4 subjects indicated that substantial increases in glove wearing in target situations occurred after implementation of the feedback program and that increases occurred across most of the specific situations in which glove wearing was advised. Percentage increases in glove wearing ranged from 22% to 49% across subjects. The results are discussed in terms of prevention of acquired immune deficiency syndrome (AIDS) by use of universal precautions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1901/jaba.1991.24-705",
+"source": {
+"display_name": "Journal of Applied Behavior Analysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2091785129",
+"title": "Perception in chess",
+"publication_year": 1973,
+"cited_by_count": 5655,
+"doi": "https://doi.org/10.1016/0010-0285(73)90004-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William G. Chase"
+}
+},
+{
+"author": {
+"display_name": "Herbert Alexander Simon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0010-0285(73)90004-2",
+"source": {
+"display_name": "Cognitive Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2025621936",
+"title": "Physiological Responses and Wearing Sensation of Different Toes Socks Materials",
+"publication_year": 2008,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.5850/jksct.2008.32.7.1056",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jieun Lee"
+}
+},
+{
+"author": {
+"display_name": "Young-Ah Kwon"
+}
+}
+],
+"abstract": "Toes socks are used widely for the health of feet. However, discomfort is one of the major complains from toes socks users. The purpose of this study is to determine the effect of functional fibers on the physiological response and wearing sensation of toes socks. For experiment, two different toes socks with cotton/warm fiber(WS) and cotton/chitosan fiber(CS) were knitted automatically by a computer controlled flat knitting machine. The control toes socks with cotton/nylon/polyurethan(TS) were prepared to compare the properties. Experiments were conducted in a climate room of $16\\pm2^{\\circ}C$, $50\\pm5%$ R.H. The results of this study were as follows. The change of heart rate, pulse rate, and mean skin temperature showed no difference among three different socks. However, skin temperature of TS was evaluated higher than that of WS and CS. After exercise wearing WS both instep temperature and sole temperature of women tend to higher compared to men. Wet sensation and overall comfort sensation of toes socks were significantly influenced by different fiber contents. Subjects evaluated WS and CS more comfortable than TS.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5850/jksct.2008.32.7.1056",
+"source": {
+"display_name": "Journal of the Korean Society of Clothing and Textiles"
+}
+}
+},
+{
+"id": "https://openalex.org/W2357041472",
+"title": "Study on the Wearing Comfort of Corn Fiber / Cotton Blended Socks",
+"publication_year": 2014,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "zh",
+"authorships": [
+{
+"author": {
+"display_name": "Wang Ge-hu"
+}
+}
+],
+"abstract": "Corn fiber is new environment-friendly fiber. Based on the wearing test, a comparative study has been made on the comfort of two kinds of newly developed corn fiber and cotton blended socks and three kinds of cotton blended socks with similar structure. Ten female testers evaluated the sock properties in heat, moisture, stickiness, softness, elasticity and overall comfort. The results show that the two kinds of corn fiber and cotton blended socks are slightly inferior to the other three kinds of cotton blended socks in overall comfort mainly due to the slightly worse softness and tighter welt.",
+"primary_location": {
+"landing_page_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=NBFZ201401002",
+"source": {
+"display_name": "Journal of Zhejiang Textile & Fashion Vocational College"
+}
+}
+},
+{
+"id": "https://openalex.org/W4319296609",
+"title": "Quantifying human performance in chess",
+"publication_year": 2023,
+"cited_by_count": 36,
+"doi": "https://doi.org/10.1038/s41598-023-27735-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sandeep Chowdhary"
+}
+},
+{
+"author": {
+"display_name": "Iacopo Iacopini"
+}
+},
+{
+"author": {
+"display_name": "Federico Battiston"
+}
+}
+],
+"abstract": "From sports to science, the recent availability of large-scale data has allowed to gain insights on the drivers of human innovation and success in a variety of domains. Here we quantify human performance in the popular game of chess by leveraging a very large dataset comprising of over 120 million games between almost 1 million players. We find that individuals encounter hot streaks of repeated success, longer for beginners than for expert players, and even longer cold streaks of unsatisfying performance. Skilled players can be distinguished from the others based on their gaming behaviour. Differences appear from the very first moves of the game, with experts tending to specialize and repeat the same openings while beginners explore and diversify more. However, experts experience a broader response repertoire, and display a deeper understanding of different variations within the same line. Over time, the opening diversity of a player tends to decrease, hinting at the development of individual playing styles. Nevertheless, we find that players are often not able to recognize their most successful openings. Overall, our work contributes to quantifying human performance in competitive settings, providing a first large-scale quantitative analysis of individual careers in chess, helping unveil the determinants separating elite from beginner performance.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41598-023-27735-9",
+"source": {
+"display_name": "Scientific Reports"
+}
+}
+},
+{
+"id": "https://openalex.org/W2098398204",
+"title": "AN IMPROVER OF CHESS PROBLEMS",
+"publication_year": 1999,
+"cited_by_count": 11,
+"doi": "https://doi.org/10.1080/019697299125163",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yaakov Hacohen-Kerner"
+}
+}
+],
+"abstract": "Computer chess programs achieve outstanding results at playing chess. However, no existing program can compose adequate chess problems. In this paper, we present a model that is capable of improving the quality of some of the existing chess problems. We have formalized a major part of the knowledge needed for evaluating the quality of chess problems. In the model, we attempt to improve a given problem by a series of meaningful chess transformations, using a hill-climbing search, while satisfying several criteria at each step. This model has been implemented in a working system called Improver of Chess Problems (ICP). The results of the experiment we carried out show that the majority of the problems examined were optimal. However, the software has improved almost one-third of the tested problems most of them needing only slight changes. General lessons learned from this research may be useful in other composition domains.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/019697299125163",
+"source": {
+"display_name": "Cybernetics & Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2741257335",
+"title": "Effects of training on postural control and agility when wearing socks of different compression levels",
+"publication_year": 2017,
+"cited_by_count": 15,
+"doi": "https://doi.org/10.1515/bhk-2017-0016",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Timo Tapio Jaakkola"
+}
+},
+{
+"author": {
+"display_name": "Vesa Linnamo"
+}
+},
+{
+"author": {
+"display_name": "Mei Teng Woo"
+}
+},
+{
+"author": {
+"display_name": "Keith Davids"
+}
+},
+{
+"author": {
+"display_name": "Jarmo M. Piirainen"
+}
+},
+{
+"author": {
+"display_name": "Arto Gråstén"
+}
+}
+],
+"abstract": "Summary Study aim: The aim of this study was to evaluate the effects of training while wearing socks differing in compression level (clinical, sub-clinical, regular) on performance of static and dynamic balancing and agility tasks in healthy, physically active people. We sought to understand whether socks with different compression properties supported postural regulation and agility task performance by enhancing somatosensory perception, unskewed by specific age range effects. Material and methods: Participants comprised 61 adults aged 18-75 years, divided into three groups (two experimental groups wearing clinical or sub-clinical level compression socks, and one control group wearing regular non-compression socks during training). An 8-week (2 × 1h per week) intervention programme was administered to train static and dynamic balance and postural control, leg strength and agility. Results: A mixed model ANOVA revealed no differences in static and dynamic balance and postural control and agility performance between clinical, sub-clinical, and control groups before and after training. All groups significantly improved their test performance, suggesting that training had some benefit on motor performance. Conclusions: These results raised interesting questions requiring further investigation to examine the effects of wearing socks (with and without different levels of compression) on motor behaviours in specific groups of elderly vs. young participants, in physically active vs. less physically active people, and in performance settings outside standardized laboratory tests to study applications in natural performance environments.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1515/bhk-2017-0016",
+"source": {
+"display_name": "Biomedical Human Kinetics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2083713653",
+"title": "Improved Isolation Procedures for the Purple Membrane of Halobacterium Halobium",
+"publication_year": 1975,
+"cited_by_count": 270,
+"doi": "https://doi.org/10.1080/00327487508061568",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "B. Becher"
+}
+},
+{
+"author": {
+"display_name": "Seph Y. Cassim"
+}
+}
+],
+"abstract": "Techniques for purifying teh purple membrane of Halobacterium halobium are given. This purple membrane contains a chromoprotein with a retinal prosthetic group similar to rhodopsin, the chromprotein found in the visual systems of higher invertebrates and vertebrates. The described purple membrane isolation procedures yield a highly purified preparation as determined by transmitting electron microscopy and gel electrophoresis. Critical analysis of the absorption spectra of the purple membrane was also employed to establish criteria of purity for the preparation. The visible absorption spectra of the purified purple membrane preparation in buffer was found to have a maximum at 559 nm which shifted to 567 nm on light exposure. No indication of any spectral perturbation arising from bacterioruberin-containing membrane, the major contaminant in purple membrane preparations, was found. Furthermore, the ratio of protein aromatic amino acid absorbance at 280 nm to chromophore absorbance at 567 nm was found to be 1.5 in light-exposed preparations compared to the previously reported ratio of 2.3.-3 The decrease in the value of this ratio is also indicative of an increase in the purity of the purple membrane preparation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/00327487508061568",
+"source": {
+"display_name": "Preparative Biochemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1492847715",
+"title": "Understanding Distributions of Chess Performances",
+"publication_year": 2012,
+"cited_by_count": 29,
+"doi": "https://doi.org/10.1007/978-3-642-31866-5_20",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kenneth W. Regan"
+}
+},
+{
+"author": {
+"display_name": "Bartlomiej Macieja"
+}
+},
+{
+"author": {
+"display_name": "Guy Haworth"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-642-31866-5_20",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3202163067",
+"title": "Measurement of body surface vibration on lower leg wearing compression socks",
+"publication_year": 2021,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1299/jsmeiip.2021.iip2b2-3",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Takatoshi NARISAWA"
+}
+},
+{
+"author": {
+"display_name": "Takeshi OKUYAMA"
+}
+},
+{
+"author": {
+"display_name": "Mami TANAKA"
+}
+}
+],
+"abstract": "Compression garment has been used in sports in order to improve exercise performance, such as reducing fatigue. Various studies have been conducted to elucidate the mechanism improvement of exercise performance by compression garment, and various findings have been reported. However, since the compression pressure and exercise conditions vary from study to study, there is no certain view on the effect of compression garment on exercise performance, and the mechanism has not been clearly elucidated yet. In this study, as a fundamental study to elucidate the mechanism, we focused on the phenomena that compression garment can reduce muscle activity by reducing vibration of soft tissue. Therefore, we measure and analyze changes in the vibration propagation characteristics of the gastrocnemius muscle from the body surface when the plantar flexion force and the size of the compression socks were varied. From the results, it was found that wearing compression socks reduced the vibration propagation rate of the gastrocnemius muscle in the frequency range of 10 to 30 Hz in most subjects. It was suggested that wearing compression socks greatly suppressed the vibration of the lower leg during exercise.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1299/jsmeiip.2021.iip2b2-3",
+"source": {
+"display_name": "The Proceedings of the Conference on Information Intelligence and Precision Equipment IIP"
+}
+}
+},
+{
+"id": "https://openalex.org/W2001319849",
+"title": "Improving opening book performance through modeling of chess opponents",
+"publication_year": 1996,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.1145/228329.228334",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Steven Walczak"
+}
+}
+],
+"abstract": "Opening books play a vital part in the performance of current chess programs. Use of the opening book places the chess program in a position that is already several moves into the game and can be positionally inferior.A method for acquiring opening knowledge about a specific opponent is presented. The method analyzes the historic performance of the opponent to find the opening sequences that are known to the opponent. Knowledge about the opening preferences of an opponent affords a strategic advantage to a chess program. The performance of this method is demonstrated and analyzed. Current chess programs that utilize knowledge about the opening repertoire of an opponent will be able to decrease the size of their opening books and can develop a game strategy from the start of the chess game instead of the beginning of the middle game.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/228329.228334",
+"source": {
+"display_name": "ACM Annual Conference on Computer Science (CSC)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2107251723",
+"title": "De-noising with a SOCK can improve the performance of event-related ICA",
+"publication_year": 2014,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.3389/fnins.2014.00285",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kaushik Bhaganagarapu"
+}
+},
+{
+"author": {
+"display_name": "Graeme D. Jackson"
+}
+},
+{
+"author": {
+"display_name": "David F. Abbott"
+}
+}
+],
+"abstract": "Event-related ICA (eICA) is a partially data-driven analysis method for event-related fMRI that is particularly suited to analysis of simultaneous EEG-fMRI of patients with epilepsy. EEG-fMRI studies in epileptic patients are typically analyzed using the general linear model (GLM), often with assumption that the onset and offset of neuronal activity match EEG event onset and offset, the neuronal activation is sustained at a constant level throughout the epileptiform event and that associated fMRI signal changes follow the canonical HRF. The eICA method allows for less constrained analyses capable of detecting early, non-canonical responses. A key step of eICA is the initial deconvolution which can be confounded by various sources of structured noise present in the fMRI signal. To help overcome this, we have extend the eICA procedure by utilizing a fully standalone and automated fMRI de-noising procedure to process the fMRI data from an EEG-fMRI acquisition prior to running eICA. Specifically we first apply ICA to the entire fMRI time-series and use a classifier to remove noise-related components. The automated objective de-noiser, \"Spatially Organized Component Klassificator\" (SOCK) is used; it has previously been shown to distinguish a substantial fraction of noise from true activation, without rejecting the latter, in resting-state fMRI. A second ICA is then performed, this time on the event-related response estimates derived from the denoised data (according to the usual eICA procedure). We hypothesize that SOCK + eICA has the potential to be more sensitive than eICA alone. We test the effectiveness of SOCK by comparing activation obtained in an eICA analysis of EEG-fMRI data with and without the use of SOCK for 14 patients with rolandic epilepsy who exhibited stereotypical IEDs arising from a focus in the rolandic fissure.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fnins.2014.00285",
+"source": {
+"display_name": "Frontiers in Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2325105193",
+"title": "Studying The Performance of Men’s Socks",
+"publication_year": 2012,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.1108/rjta-16-01-2012-b009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aliaa A. Mohammad"
+}
+},
+{
+"author": {
+"display_name": "Zaynab M. Abdel Megeid"
+}
+},
+{
+"author": {
+"display_name": "Sanaa S. Saleh"
+}
+},
+{
+"author": {
+"display_name": "Khaled Mohamed Ahmed Mohamed Abdo"
+}
+}
+],
+"abstract": "Socks are one of the most important accessories, which have many kinds of blend composition, design, style and construction. In this study, an investigation was conducted to identify the blend composition ratio, stitch density, thickness, weight per unit area and air permeability to explore their effects on the durability and comfortability of socks. Other factors that affect durability were also investigated, such as the abrasion resistance. The result shows that the increase in weight and stitch density can lead to a decrease in air permeability, while the when the weight and stitch density increase lead to decrease in air permeability, while the increase in weight and thickness can lead to an increase in abrasion resistance.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/rjta-16-01-2012-b009",
+"source": {
+"display_name": "Research Journal of Textile and Apparel"
+}
+}
+},
+{
+"id": "https://openalex.org/W2080884762",
+"title": "Measuring the performance potential of chess programs",
+"publication_year": 1990,
+"cited_by_count": 40,
+"doi": "https://doi.org/10.1016/0004-3702(90)90067-a",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hans Berliner"
+}
+},
+{
+"author": {
+"display_name": "Gordon J. Goetsch"
+}
+},
+{
+"author": {
+"display_name": "Murray S. Campbell"
+}
+},
+{
+"author": {
+"display_name": "Carl Ebeling"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0004-3702(90)90067-a",
+"source": {
+"display_name": "Artificial Intelligence"
+}
+}
+},
+{
+"id": "https://openalex.org/W2003974300",
+"title": "Wearing socks does not affect markerless estimation of ankle and foot kinematics",
+"publication_year": 2009,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1016/j.gaitpost.2009.07.046",
+"type": "conference-abstract",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Elif Sürer"
+}
+},
+{
+"author": {
+"display_name": "Andrea Cereatti"
+}
+},
+{
+"author": {
+"display_name": "Ugo Della Croce"
+}
+},
+{
+"author": {
+"display_name": "Enrico Grosso"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.gaitpost.2009.07.046",
+"source": {
+"display_name": "Gait & Posture"
+}
+}
+},
+{
+"id": "https://openalex.org/W2571941414",
+"title": "Immersion, presence and performance in virtual environments: an experiment with tri-dimensional chess",
+"publication_year": 1996,
+"cited_by_count": 552,
+"doi": "https://doi.org/10.1145/3304181.3304216",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mel Slater"
+}
+},
+{
+"author": {
+"display_name": "Vasilis Linakis"
+}
+},
+{
+"author": {
+"display_name": "Martin Usoh"
+}
+},
+{
+"author": {
+"display_name": "Rob Kooper"
+}
+}
+],
+"abstract": "This paper describes an experiment to assess the influence of immersion on performance in immersive virtual environments. The task involved Tri-Dimensional Chess, and required subjects to reproduce on a real chess board the state of board learned from a sequence of moves witnessed in a virtual environment. Twenty four subjects were allocated to a factorial design consisting of two levels of immersion (exocentric screen based, and egocentric HMD based), and two kinds of environment (plain and realistic). The results suggest that egocentric subjects performed better than exocentric, and those in the more realistic environment performed better than those in the less realistic environment. Previous knowledge of chess, and amount of virtual practice were also significant, and may be considered as control variables to equalise these factors amongst the subjects. Other things being equal, males remembered the moves better than females, although female performance improved with higher spatial ability test score. The paper also attempts to clarify the relationship between immersion, presence and performance, and locates the experiment within such a theoretical framework.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3304181.3304216",
+"source": {
+"display_name": "ACM Symposium on Virtual Reality Software and Technology (VRST)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7126020393",
+"title": "How does wearing red socks in the hospital contribute to fall prevention, and how can patient awareness be improved?",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5281/zenodo.18416130",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tripdatabase"
+}
+}
+],
+"abstract": "Red socks may signify fall risk, but their use in fall prevention shows limited evidence of effectiveness. Enhanced educational efforts and advanced technologies might offer better results in reducing hospital falls.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5281/zenodo.18416130",
+"source": {
+"display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2531400101",
+"title": "El aula invertida como estrategia para la mejora del rendimiento académico",
+"publication_year": 2016,
+"cited_by_count": 139,
+"doi": "https://doi.org/10.22201/cuaed.20074751e.2016.16.57108",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Alma Elizabeth Merla González"
+}
+},
+{
+"author": {
+"display_name": "Carlota Georgina Yáñez Encizo"
+}
+}
+],
+"abstract": "The information and communication technology has changed the social sphere. Especially, the field of education has been significantly affected by it, since the learning management area introduced ICT into the classroom. The integration of ICT into the classroom has brought forth an unlimited amount of proposals to enhance academic results. Due to it, in this digital era, education demands innovative practices that allow teachers to integrate technology, in order to improve the quality of the teaching and learning process. Such situation, challenges the teachers who face the difficult task to develop new strategies that reinforce the process of knowledge acquisition. High-schools and higher education institutions, have been forced to prompt their teachers to use technology when giving a course, so to improve academic results. Then after, this document renders a detailed report of flipped classroom approach, as an innovative proposal, foregrounded on the results of a qualitative research of quasi-experimental designed and descriptive scope, performed within the context of a public high-school in Nuevo León. The aim was to find out whether the use of multimedia materials improved academic performance and positively influenced the attitude of science students.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.22201/cuaed.20074751e.2016.16.57108",
+"source": {
+"display_name": "Revista Mexicana de Bachillerato a Distancia"
+}
+}
+},
+{
+"id": "https://openalex.org/W2105539942",
+"title": "The perceptual aspect of skilled performance in chess: Evidence from eye movements",
+"publication_year": 2001,
+"cited_by_count": 335,
+"doi": "https://doi.org/10.3758/bf03206384",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Neil H. Charness"
+}
+},
+{
+"author": {
+"display_name": "Eyal M. Reingold"
+}
+},
+{
+"author": {
+"display_name": "Marc Pomplun"
+}
+},
+{
+"author": {
+"display_name": "Dave M. Stampe"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3758/bf03206384",
+"source": {
+"display_name": "Memory & Cognition"
+}
+}
+},
+{
+"id": "https://openalex.org/W1813811056",
+"title": "THE MIND'S EYE IN CHESS",
+"publication_year": 1973,
+"cited_by_count": 1628,
+"doi": "https://doi.org/10.1016/b978-0-12-170150-5.50011-1",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William G. Chase"
+}
+},
+{
+"author": {
+"display_name": "Herbert Alexander Simon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/b978-0-12-170150-5.50011-1",
+"source": {
+"display_name": "Elsevier eBooks"
+}
+}
+}
+],
+"most_cited": []
+}

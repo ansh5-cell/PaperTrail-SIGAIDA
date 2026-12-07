@@ -1,0 +1,1249 @@
+{
+"question": "Do left-handed cats prefer jazz?",
+"terms": [
+"left",
+"handed",
+"cats",
+"prefer",
+"jazz"
+],
+"required": [
+"left",
+"handed",
+"cats",
+"prefer",
+"jazz"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2053609165",
+"title": "Movement time of right- and left-handers using their preferred and non-preferred hands",
+"publication_year": 1997,
+"cited_by_count": 46,
+"doi": "https://doi.org/10.1016/0169-8141(95)00092-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Errol R. Hoffmann"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0169-8141(95)00092-5",
+"source": {
+"display_name": "International Journal of Industrial Ergonomics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2065974274",
+"title": "The Control of Movement in the Preferred and Non-Preferred Hands",
+"publication_year": 1979,
+"cited_by_count": 249,
+"doi": "https://doi.org/10.1080/14640747908400755",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Annett"
+}
+},
+{
+"author": {
+"display_name": "Marian Annett"
+}
+},
+{
+"author": {
+"display_name": "Patrick T. W. Hudson"
+}
+},
+{
+"author": {
+"display_name": "Ann Turner"
+}
+}
+],
+"abstract": "The nature of the difference in skill between the preferred and non-preferred hands was investigated using a peg-board task. The first experiment examined the effects of varying movement amplitude and target tolerance on performance. The difference between hands was found to be related to tolerance rather than movement amplitude. The second study analysed a film record of well-practised subjects, confirming the hypothesis that most of the difference between hands is due to relative slowness of the non-preferred hand in the positioning phase involving small corrective movements. Analysis of the type and number of errors further suggested that this result is not due to differences in duration of movements but to their increased frequency, implying greater accuracy of aiming with the preferred hand. Thus whilst the initial gross analysis implicated feedback processing in skill differences the more detailed analysis suggests that motor output of the nonpreferred hand is simply more variable.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/14640747908400755",
+"source": {
+"display_name": "Quarterly Journal of Experimental Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2046251111",
+"title": "Movement Times of Right and Left Handers Using Preferred and Non-Preferred Hands",
+"publication_year": 1994,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1177/154193129403800909",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Errol R. Hoffmann"
+}
+}
+],
+"abstract": "The aim of the present work was to quantify the difference in performance of hands when doing tasks of defined difficulty. Results of five experiments are reported in which strongly lateralised subjects performed movement tasks with their preferred and non-preferred hands. These tasks were (i) ballistic movements (ii) Fitts' task (iii) pin-to-hole transfer (iv) Drury tracking task (v) a modified form of the Drury tracking task in which subjects cut paper with scissors. The results showed that in ballistic tasks there was no significant effect of handedness or of hand used. With visually-controlled tasks, where there was considerable control of accuracy required, the preferred hand generally performed better than the non-preferred hand. There was however no significant difference, in any of the tests, between right and left handers when using their preferred hands. Left handers, in some tasks, performed better with their non-preferred hands than did right handed persons using the non-preferred hand.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/154193129403800909",
+"source": {
+"display_name": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting"
+}
+}
+},
+{
+"id": "https://openalex.org/W3048569677",
+"title": "6. JAZZ IN SIBERIA: LEFT-HANDED TIMES",
+"publication_year": 2017,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.12987/9780300127386-007",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mike Zwerin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.12987/9780300127386-007",
+"source": {
+"display_name": "Yale University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1996760556",
+"title": "Why the preferred hand taps more quickly than the non-preferred hand: Three experiments on handedness.",
+"publication_year": 1980,
+"cited_by_count": 201,
+"doi": "https://doi.org/10.1037/h0081014",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael Peters"
+}
+}
+],
+"abstract": "Three separate experiments pursue the question of why the preferred hand outperforms the non-preferred hand on a simple finger tapping task. Experiment I rules out possible differential effects of fatigue on the differences between hands. Experiment 11 shows that the singledirection components of the 'up' and 'down' travel of the index finger are not significantly related to tapping speed and contribute little to the performance differences between hands. This is not so for the reversal portion of the tapping movement, where the transition between movement directions is made. This portion contributes significantly to the superiority of the preferred hand. It is suggested that sensory feedback plays a minor role and that the principal factor in the preferred hand's better performance is precision of force modulation. Manipulation of this factor (Experiment m) leads to changes in the magnitude of the preferred hand's superiority.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/h0081014",
+"source": {
+"display_name": "Canadian Journal of Psychology/Revue Canadienne de Psychologie"
+}
+}
+},
+{
+"id": "https://openalex.org/W1593509099",
+"title": "The Left Hand of Darkness",
+"publication_year": 1969,
+"cited_by_count": 219,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Le Guin"
+}
+},
+{
+"author": {
+"display_name": "K Ursula"
+}
+}
+],
+"abstract": "When The Left Hand of Darkness first appeared in 1969, the original jacket copy read, Once in a long while a whole new world is created for us. Such worlds are Middle Earth, Dune - and such a world is Winter. Twenty-five years and a Hugo and Nebula Award later, these words remain true. In Winter, or Gethen, Ursula K. Le Guin has created a fully realized planet and people. But Gethen society is more than merely a fascinating creation. The concept of a society existing totally without sexual prejudices is even more relevant today than it was in 1969. This special 25th anniversary edition of The Left Hand of Darkness contains not only the complete, unaltered text of the landmark original but also a thought-provoking new afterword and four new appendixes by Ms. Le Guin. When the human ambassador Genly Ai is sent to Gethen, the planet known as Winter by those outsiders who have experienced its arctic climate, he thinks that his mission will be a standard one of making peace between warring factions. Instead the ambassador finds himself wildly unprepared. For Gethen is inhabited by a society with a rich, ancient culture full of strange beauty and deadly intrigue - a society of people who are both male and female in one, and neither. This lack of fixed gender, and the resulting lack of gender-based discrimination, is the very cornerstone of Gethen life. But Genly is all too human. Unless he can overcome his ingrained prejudices about the significance of male and female, he may destroy both his mission and himself.",
+"primary_location": {
+"landing_page_url": "https://www.mlook.mobi/files/month_1203/80e49eb29e78d387d11eb2927ebb8b0dff842941.pdf",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2002298556",
+"title": "Left-handed DNA helices",
+"publication_year": 1980,
+"cited_by_count": 549,
+"doi": "https://doi.org/10.1038/283743a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Struther Arnott"
+}
+},
+{
+"author": {
+"display_name": "R. Chandrasekaran"
+}
+},
+{
+"author": {
+"display_name": "D. L. Birdsall"
+}
+},
+{
+"author": {
+"display_name": "Andrew G. W. Leslie"
+}
+},
+{
+"author": {
+"display_name": "Robert L. Ratliff"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/283743a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2085342518",
+"title": "Cats prefer species-appropriate music",
+"publication_year": 2015,
+"cited_by_count": 126,
+"doi": "https://doi.org/10.1016/j.applanim.2015.02.012",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Charles T. Snowdon"
+}
+},
+{
+"author": {
+"display_name": "David Teie"
+}
+},
+{
+"author": {
+"display_name": "Megan Savage"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.applanim.2015.02.012",
+"source": {
+"display_name": "Applied Animal Behaviour Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2183261232",
+"title": "Switching handedness: fMRI study of hand motor control in right-handers, left-handers and converted left-handers",
+"publication_year": 2012,
+"cited_by_count": 107,
+"doi": "https://doi.org/10.55782/ane-2012-1914",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anna Grabowska"
+}
+},
+{
+"author": {
+"display_name": "Małgorzata Gut"
+}
+},
+{
+"author": {
+"display_name": "Marek Binder"
+}
+},
+{
+"author": {
+"display_name": "Lars E. Forsberg"
+}
+},
+{
+"author": {
+"display_name": "Krystyna Rymarczyk"
+}
+},
+{
+"author": {
+"display_name": "Andrzej Urbanik"
+}
+}
+],
+"abstract": "The purpose of this study was to investigate the differences in the brain organization of motor control in left- and right-handers and to study whether early left-to-right handwriting switch changes the cortical representation of finger movements in the left and right hemispheres. Echo-planar MR imaging was performed in 52 subjects: consistent right-handers (RH), consistent left-handers (LH), and subjects who had been forced at an early age to switch their left-hand preferences toward the right side. The scanning was performed during simple (flexion/extension of the index finger) and complex (successive finger-thumb opposition) tasks. Subjects performed the tasks using both the preferred and non-preferred hand. In right-handers, there was a general predominance of left-hemisphere activation relative to right hemisphere activation. In lefthanders this pattern was reversed. The switched subjects showed no such volumetric asymmetry. Increasing levels of complexity of motor activity resulted in an increase in the volume of consistently activated areas and the involvement of the ipsilateral in addition to contralateral activations. In both right- and left-handers, movements of the preferred hand activated mainly the contralateral hemisphere, whereas movements of the non-preferred hand resulted in a more balanced pattern of activation in the two hemispheres, indicating greater involvement of the ipsilateral activations. Overall, this study shows that in both left- and right-handed subjects, the preferred hand is controlled mainly by the hemisphere contralateral to that hand, whereas the non-preferred hand is controlled by both hemispheres. The switched individuals share features of both lefthanders and right-handers regarding their motor control architectures.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.55782/ane-2012-1914",
+"source": {
+"display_name": "Acta Neurobiologiae Experimentalis"
+}
+}
+},
+{
+"id": "https://openalex.org/W4244600719",
+"title": "Jazz cats",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1002/fee.2249",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Adrian Burton"
+}
+}
+],
+"abstract": "My cat Mati shows complete indifference towards jazz. It doesn't matter what kind of jazz. Trad, jazz funk, fusion, bebop, mainstream, cool, Latin, smooth – you name it – it makes no difference. Since jazz makes up 99% of the music listened to chez nous, I haven't checked her reactions to other genres, though I fear poor Mati just can't appreciate music. But are all animals musically sterile (Figure 1)? Nina G; CC BY-ND 2.0 Carthusian monk (cool jazz name!) Bonaventure d'Argonne asked himself that very question, and in his Mélanges d'Histoire et de Litterature; Recveillis par M de Vigneul-Marville (1700, volume II, Rotterdam: Chez Elie Yvans) (with Monsieur de Vigneul-Marville being a pseudonym he used for writing about matters of the present world rather than the next), he recounted how different animals in a corral reacted to his companion's playing of a trumpet marine, a now little-used instrument something like a brass-sounding double bass in which the hand positions are reversed (https://bit.ly/3jeYyrl). Just like Mati, a cat was completely indifferent, as was an ass, a rooster, and some hens. A horse gave the odd look, and some cows managed a cursory glance. A dog, however, sat up and paid continued attention, as did a captive deer, and some caged birds apparently sprang into song. Grown men knocking out a tune on a trumpet marine from a farmhouse window to an audience of barnyard animals (deer notwithstanding); it must have made for a humorous anecdote in the village tavern. But it is no more than that. d'Argonne's sample sizes were tiny, we don't know the piece(s) played, and his experiment was not repeated with any other instrument or type of music. Gradually, however, we might be moving towards answering what d'Argonne could not. Though hardly conclusive, what we've found out so far is intriguing. That long-held idea that cows give more when milked to music? Some research suggests that they do, and that the genre matters less than keeping to a tempo below 120 beats per minute. Other studies report that cotton-top tamarins (Saguinus oedipus) and common marmosets (Callithrix jacchus) have little interest in “human music”, and prefer silence when given the choice (and slower tempos when not). However, play them specially composed “monkey music” and things change. Compositions based on these creatures’ vocalizations that communicate calmness and fear seem to elicit these responses when played within the species’ frequency range and at upbeat tempos that better match small monkey metabolism. The same composers later wrote calming music specific for cats, and while their opuses have no effect on Mati (try them on your pet here: https://bit.ly/30kQi0q), the felines they tested seemed to show significantly greater interest in them than in calming human tunes. Further investigations have revealed that cockatoos and other parrots have rhythm and can change their movements to match a beat, as indeed can at least one California sea lion (Zalophus californianus), and bonobos (Pan paniscus) can get down on a drum kit if it's ergonomically designed for them. It's even been reported that their bigger brothers, chimpanzees (Pan troglodytes), have a preference for Indian and West African music over Japanese themes. And it may be that birds, and perhaps whales, compose music. Rather than just churn out old repertoires, some birds vary their songs, using musical devices such as repetition; they may even invent new material. Of course, there is controversy over whether birdsong qualifies as music, not least because it's hard to prove birds compose for aesthetic (rather than simply functional) reasons – something inherent to many definitions of music. “But if a definition hopes to take in all the world's music, we need a cross-species approach”, suggests Hollis Taylor, a research fellow who studies the Music of Nature and the Nature of Music at Macquarie University (Sydney, Australia). “To date, very few species have been canvassed for their musical capacities. Enter zoomusicology, a young field that recognizes that animals can have musical lives. It begins by ditching heritage Western art music as the persistent reference point. Instead, zoomusicology builds on the notion that the functional and the aesthetic are not mutually exclusive. If we share something of our ability to appreciate music with other [animals], this could provide insight into the evolution of music and language, and the neurobiology and psychology of our own and other species.” The things we discover might also have implications for our relationships with some animals. If we worry about the ethics of keeping chimpanzees captive because of their intelligence, how might we feel about species with proven aesthetic sensitivities? I'm still watching Mati for a reaction to jazz, but so far neither tempo, nor arrangement, nor virtuosity seem to affect her one bit. It's all the same to her whether the guitarist is some legendary figure or me. Actually, maybe I'll stop observing her right now! That's the best comparison with George Benson I'm ever going to get! Adrian Burton",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/fee.2249",
+"source": {
+"display_name": "Frontiers in Ecology and the Environment"
+}
+}
+},
+{
+"id": "https://openalex.org/W2083372046",
+"title": "USING NON‐PREFERRED HAND SKILL TO INVESTIGATE PATHOLOGICAL LEFT‐HANDEDNESS IN AN UNSELECTED POPULATION",
+"publication_year": 1984,
+"cited_by_count": 52,
+"doi": "https://doi.org/10.1111/j.1469-8749.1984.tb04434.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dorothy Bishop"
+}
+}
+],
+"abstract": "SUMMARY This paper considers whether pathological influences affect hand‐preference among children with epilepsy or mental retardation, for whom there is no evidence of gross motor defect. Data on two tasks of manual skill were analysed for a group of over 12,000 children. The predicted association between poor skill with the non‐preferred hand and left‐handedness was confirmed for the match‐sorting test, and was particularly strong among children with a neurological abnormality (excluding cerebral palsy). No association between poor skill and left‐handedness was found for the preferred hand. The data agreed well with a model which estimates that about 1 per cent of children in the normal population have a lateralized motor deficit sufficient to shift hand preference it it occurs on the previously preferred side. The probability of pathological left‐handedness among left‐handers in an unselected population is about 0·05—this is much higher for children with a history of neurological disease, epilepsy or mental retardation, and for children with poor performance of the non‐preferred hand. RÉSUMÉ Habileté de la main non préférée pour rechercher la gaucherie parhologique dans une population non sélectionnée Ce papier recherche si les influences pathologiques altèrent la préftrence manuelle parmi des enfants atteints d'épilepsie ou de retard mental, sans signe évident d'atteinte motrice. Les données dans deux tâches d'habileté manuelle ont été analystes dans un groupe de plus de 12,000 enfants. L'association prévue entre une habileté médiocre de la main non préférée et de la gaucherie a été confirmte par le test d'appariement et a été particulièrement marquée chez des enfants présentant des anomàlies neurologiques (IMC exclus). Aucune association entre une maladresse et une gaucherie n'a été trouvée pour la main préférée. Ces données concordent bien avec un modèle qui estime qu'environ un pour cent de la population générale a un déficit moteur unilatéral suffisant pour modifier la préférence manuelle lorsqu'il survient sur le côté précédemment préféré. La probabilité d'une gaucherie pathologique parmi les gauchers d'une population non stlectionnte est d'environ 0·05, elle est beaucoup plus tlevee pour les infants prtsentant une anamnèse d'affections neurologiques, une épilepsie ou un retard mental et pour les enfants avec des performances médiocres sur la main non préférée. ZUSAMMENFASSUNG Die Geschicklichkeit der nicht dominonten Hand wird zur Beurteilung der pathologischen Linkshändigkeit bei einer unausgewählten Population herangezogen Diese Arbeit beschäftigt sich damit, ob pathologische Einflüsse die Handdominanz bei Kindern mit Epilepsie oder geistiger Retardierung, bei denen kein grobmotorischer Defekt vorliegt, verändert. Für eine Gruppe von über 12000 Kindern wurden die Daten von zwei manuellen Geschicklichkeitsaufgaben analysiert. Die vorhergesagte Beziehung zwischen schlechter Geschicklichkeit der nicht dominanten Hand und Linkshändigkeit wurde für den Match‐Sortin Test bestätigt und war besonders auffällig bei Kindern mit neurologischen Befunden (Cerebralparese ausgenommen). Für die dominante Hand fand sich keine Beziehung zwischen schlechter Geschicklichkeit und Linkshändigkeit. Die Daten stimmen voll mit der Hypothese überein, die abschätzt, daβ etwa 1 Prozent der Kinder aus der Normalbevölkerung eine einseitige motorische Störung haben, die, wenn sie auf der zuvor dominanten Seite auftriff, ausreicht, um die Handdominanz zu verändern. Die Wahrscheinlichkeit der pathologischen Linkshändigkeit bei Linkshändern in einer unausgewählten Population beträgt etwa 0·05—für Kinder mit einer neurologischen Anamnese, Epilepsie oder geistige Retardierung, und für Kinder mit schlechter Geschicklichkeit der nicht dominanten Hand ist diese sehr viel höher. RESUMEN Utilización de la habilidad de la mono no preferente para investigar la zurderla patológica en una población no seleccionada Esta comunicación considera si las influencias patolhgicas afectan la preferencia manual en niños con epilepsia o retraso mental, sin evidencia de una alteración motora grosera. Se analizaron los datos de la habilidad de ambas manos en un grupo de mas de 12,000 niños. La predicha asociación entre pobre habilidad de la mano no preferente y la zurderia, quedó confirmada por el test comparativo y sobre todo en nirios con unn anomalia neurológica (excluyendo parálisis cerebral). So se halló ninguna asociación entre una habilidad pobre y la zurdería por lo que respecta a la mano preferente. Los datos esth perfectamente de acuerdo con un modelo que estima que alrededor del 1 por ciento de los niños de la población normal tiene una lateralizacion motora deficiente, suficiente para transferir la preferencia manual si ello ocurre en el lado previamente preferido. La probabilidad de una zurderia preferente entre los zurdos en una población no seleccionada es de alrededor de 0,05, y es mas alto en niños con una historia de enfermedad neurológica, epilepsia o retraso mental, y en niños con una manipulación pobre en la mano no preferente.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1469-8749.1984.tb04434.x",
+"source": {
+"display_name": "Developmental Medicine & Child Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2073492086",
+"title": "Processing biases towards the preferred hand: valid and invalid cueing of left- versus right-hand movements",
+"publication_year": 2004,
+"cited_by_count": 30,
+"doi": "https://doi.org/10.1016/j.neuropsychologia.2004.02.008",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patricia E.G. Bestelmeyer"
+}
+},
+{
+"author": {
+"display_name": "David P. Carey"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.neuropsychologia.2004.02.008",
+"source": {
+"display_name": "Neuropsychologia"
+}
+}
+},
+{
+"id": "https://openalex.org/W2147771055",
+"title": "Human performance using computer input devices in the preferred and non-preferred hands",
+"publication_year": 1993,
+"cited_by_count": 154,
+"doi": "https://doi.org/10.1145/169059.169414",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul Kabbash"
+}
+},
+{
+"author": {
+"display_name": "Ian Scott MacKenzie"
+}
+},
+{
+"author": {
+"display_name": "William Buxton"
+}
+}
+],
+"abstract": "Subjects' performance was compared in pointing and dragging tasks using the preferred and non-preferred hands. Tasks were tested using three different input devices: a mouse, a trackball, and a tablet-with-stylus. The trackball had the least degradation across hands in performing the tasks, however it remained inferior to both the mouse and stylus. For small distances and small targets, the preferred hand was superior. However, for larger targets and larger distances, both hands performed about the same. The experiment shows that the non-preferred hand is more than a poor approximation of the preferred hand. The hands are complementary, each having its own strength and weakness. One design implication is that the non-preferred hand is well suited for tasks that do not require precise action, such as scrolling.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/169059.169414",
+"source": {
+"display_name": "CHI Conference on Human Factors in Computing Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2022510549",
+"title": "Cerebral organization in left-handers",
+"publication_year": 1981,
+"cited_by_count": 249,
+"doi": "https://doi.org/10.1016/0093-934x(81)90018-3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "H. Hécaen"
+}
+},
+{
+"author": {
+"display_name": "Maria De Agostini"
+}
+},
+{
+"author": {
+"display_name": "A. Monzon-Montes"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0093-934x(81)90018-3",
+"source": {
+"display_name": "Brain and Language"
+}
+}
+},
+{
+"id": "https://openalex.org/W3137475379",
+"title": "On Knowing: Essays for the Left Hand",
+"publication_year": 1962,
+"cited_by_count": 276,
+"doi": "https://doi.org/10.1097/00005053-196210000-00014",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brunner"
+}
+},
+{
+"author": {
+"display_name": "Saint Jerome"
+}
+},
+{
+"author": {
+"display_name": "John R. Reid"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1097/00005053-196210000-00014",
+"source": {
+"display_name": "The Journal of Nervous and Mental Disease"
+}
+}
+},
+{
+"id": "https://openalex.org/W4295049018",
+"title": "Don't touch! Cats might prefer hands‐off owners",
+"publication_year": 2022,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1002/vetr.2195",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Georgina Mills"
+}
+}
+],
+"abstract": "Georgina Mills reports on new research that examined different interaction styles of cat owners.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/vetr.2195",
+"source": {
+"display_name": "Veterinary Record"
+}
+}
+},
+{
+"id": "https://openalex.org/W1994392629",
+"title": "Nonlinear Properties of Left-Handed Metamaterials",
+"publication_year": 2003,
+"cited_by_count": 628,
+"doi": "https://doi.org/10.1103/physrevlett.91.037401",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexander A. Zharov"
+}
+},
+{
+"author": {
+"display_name": "Ilya V. Shadrivov"
+}
+},
+{
+"author": {
+"display_name": "Yuri S. Kivshar"
+}
+}
+],
+"abstract": "We analyze the properties of microstructured materials with negative refraction, the so-called left-handed metamaterials. We consider a two-dimensional periodic structure created by arrays of wires and split-ring resonators embedded into a nonlinear dielectric, and calculate the effective nonlinear electric permittivity and magnetic permeability. We demonstrate that the hysteresis-type dependence of the magnetic permeability on the field intensity allows changing the material properties from left- to right-handed and back. These effects can be treated as the second-order phase transitions in the transmission properties induced by the variation of an external field.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.91.037401",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W1967560742",
+"title": "Left-Handed DNA in Vivo",
+"publication_year": 1987,
+"cited_by_count": 225,
+"doi": "https://doi.org/10.1126/science.3313728",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Adam Jaworski"
+}
+},
+{
+"author": {
+"display_name": "Wang‐Ting Hsieh"
+}
+},
+{
+"author": {
+"display_name": "John A. Blaho"
+}
+},
+{
+"author": {
+"display_name": "Jacquelynn E. Larson"
+}
+},
+{
+"author": {
+"display_name": "Robert D. Wells"
+}
+}
+],
+"abstract": "Left-handed DNA is shown to exist and elicit a biological response in Escherichia coli. A plasmid encoding the gene for a temperature-sensitive Eco RI methylase (MEco RI) was cotransformed with different plasmids containing inserts that had varying capacities to form left-handed helices or cruciforms with a target Eco RI site in the center or at the ends of the inserts. Inhibition of methylation in vivo was found for the stable inserts with the longest left-handed (presumably Z) helices. In vitro methylation with the purified MEco RI agreed with the results in vivo. Supercoil-induced changes in the structure of the primary helix in vitro provided confirmation that left-handed helices were responsible for this behavior. The presence in vivo of left-handed inserts elicits specific deletions and plasmid incompatibilities in certain instances.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.3313728",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4243976189",
+"title": "Jazz Hands",
+"publication_year": 2016,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5040/9781350980273",
+"type": "other",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9781350980273",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2004616194",
+"title": "Right‐ and left‐hand skill I: Effects of age, sex and hand preference showing superior skill in left‐handers",
+"publication_year": 1983,
+"cited_by_count": 183,
+"doi": "https://doi.org/10.1111/j.2044-8295.1983.tb01861.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Diana Kilshaw"
+}
+},
+{
+"author": {
+"display_name": "Marian Annett"
+}
+}
+],
+"abstract": "Hand preference and hand skill were examined in relation to sex and age from 3 1/2 to 50+ years. The data were drawn from several samples which avoided volunteer bias, either by selecting children according to birth-date or by taking complete class groups. The distribution of hand preference and of asymmetry of skill gave no evidence of systematic changes with age. Younger children were more variable and showed larger absolute differences in favour of the right hand than older children but L-R times were similar over most of the age range. Time for peg moving decreased with increasing age to a minimum in the late teens, remained stable for the next three decades and increased slightly in the 50+ age group. Males were faster than females with the left hand in almost all age groups. Females tended to be faster than males with the right hand up to 10 years of age but males then equalled and surpassed females, to be faster in most older groups. Correlations between hands did not vary systematically with age or sex. Left-handers were faster than right-handers and right mixed-handers were intermediate for peg-moving time by the non-preferred hand, in both sexes and both sets of samples. Differences for the preferred hand were less clear but still favoured left-handers in several comparisons. The findings raise the possibility that left hemisphere specialization for language is achieved through a right hemisphere handicap and that left-handers escape this risk to cerebral efficiency.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.2044-8295.1983.tb01861.x",
+"source": {
+"display_name": "British Journal of Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1977402503",
+"title": "Cerebral Dominance in Left-Handed Subjects",
+"publication_year": 1971,
+"cited_by_count": 496,
+"doi": "https://doi.org/10.1016/s0010-9452(71)80020-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "H. Hécaen"
+}
+},
+{
+"author": {
+"display_name": "J Sauguet"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0010-9452(71)80020-5",
+"source": {
+"display_name": "Cortex"
+}
+}
+},
+{
+"id": "https://openalex.org/W2187899443",
+"title": "Preferred swing ratio in jazz as a function of tempo",
+"publication_year": 1997,
+"cited_by_count": 30,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anders Friberg"
+}
+},
+{
+"author": {
+"display_name": "Andreas Sundström"
+}
+}
+],
+"abstract": "In jazz music it is common to perform consecutive eighth notes with an alternating duration pattern of long-short. The exact duration ratio (the swing ratio) of the long-short pattern has been largely unknown. The first experiment describes measurements of the swing ratio in the ride cymbal from well-known jazz recordings. The second experiment was a production task where subjects adjusted the swing ratio of a computer generated performance to a preferred value. Both these experiments show that the swing ratio varies approximately linearly with tempo. The swing ratio can be as high as 3.5:1 at comparatively slow tempi around 120 bpm. When the tempo is fast the swing ratio reaches 1:1, that is, the eighth notes are performed evenly. The duration of the short note in the long-short pattern is approximately constant (≅ 100 ms) for medium to fast tempi.",
+"primary_location": {
+"landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-234423",
+"source": {
+"display_name": "KTH Publication Database DiVA (KTH Royal Institute of Technology)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2012506178",
+"title": "Perception and expression of emotion in right-handers and left-handers",
+"publication_year": 1981,
+"cited_by_count": 228,
+"doi": "https://doi.org/10.1016/0028-3932(81)90110-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wendy Heller"
+}
+},
+{
+"author": {
+"display_name": "Jerre Levy"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0028-3932(81)90110-x",
+"source": {
+"display_name": "Neuropsychologia"
+}
+}
+},
+{
+"id": "https://openalex.org/W1993864551",
+"title": "Left-handed surgeons: Are they left out?",
+"publication_year": 2004,
+"cited_by_count": 92,
+"doi": "https://doi.org/10.1016/j.cursur.2004.05.022",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Prasad S. Adusumilli"
+}
+},
+{
+"author": {
+"display_name": "Christian Alexander Kell"
+}
+},
+{
+"author": {
+"display_name": "Jae‐Hyung Chang"
+}
+},
+{
+"author": {
+"display_name": "Scott Tuorto"
+}
+},
+{
+"author": {
+"display_name": "I. Michael Leitman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cursur.2004.05.022",
+"source": {
+"display_name": "Current Surgery"
+}
+}
+},
+{
+"id": "https://openalex.org/W2891673628",
+"title": "Compatibility between object size and response side in grasping: the left hand prefers smaller objects, the right hand prefers larger objects",
+"publication_year": 2018,
+"cited_by_count": 12,
+"doi": "https://doi.org/10.7717/peerj.6026",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christian Seegelke"
+}
+},
+{
+"author": {
+"display_name": "Peter Wühr"
+}
+}
+],
+"abstract": "It has been proposed that the brain processes quantities such as space, size, number, and other magnitudes using a common neural metric, and that this common representation system reflects a direct link to motor control, because the integration of spatial, temporal, and other quantity-related information is fundamental for sensorimotor transformation processes. In the present study, we examined compatibility effects between physical stimulus size and spatial (response) location during a sensorimotor task. Participants reached and grasped for a small or large object with either their non-dominant left or their dominant right hand. Our results revealed that participants initiated left hand movements faster when grasping the small cube compared to the large cube, whereas they initiated right hand movements faster when grasping the large cube compared to the small cube. Moreover, the compatibility effect influenced the timing of grip aperture kinematics. These findings indicate that the interaction between object size and response hand affects the planning of grasping movements and supports the notion of a strong link between the cognitive representation of (object) size, spatial (response) parameters, and sensorimotor control.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7717/peerj.6026",
+"source": {
+"display_name": "PeerJ"
+}
+}
+},
+{
+"id": "https://openalex.org/W2028025282",
+"title": "Left-handed currents and CP violation",
+"publication_year": 1976,
+"cited_by_count": 430,
+"doi": "https://doi.org/10.1016/0550-3213(76)90203-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John R. Ellis"
+}
+},
+{
+"author": {
+"display_name": "Mary K. Gaillard"
+}
+},
+{
+"author": {
+"display_name": "D.V. Nanopoulos"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0550-3213(76)90203-0",
+"source": {
+"display_name": "Nuclear Physics B"
+}
+}
+},
+{
+"id": "https://openalex.org/W1994099567",
+"title": "On the other hand: including left-handers in cognitive neuroscience and neurogenetics",
+"publication_year": 2014,
+"cited_by_count": 372,
+"doi": "https://doi.org/10.1038/nrn3679",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roel M. Willems"
+}
+},
+{
+"author": {
+"display_name": "Lise Van der Haegen"
+}
+},
+{
+"author": {
+"display_name": "Simon E. Fisher"
+}
+},
+{
+"author": {
+"display_name": "Clyde Francks"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nrn3679",
+"source": {
+"display_name": "Nature reviews. Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2017198591",
+"title": "The phenomenology of the next left-handed quarks",
+"publication_year": 1977,
+"cited_by_count": 399,
+"doi": "https://doi.org/10.1016/0550-3213(77)90374-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joshua P. Ellis"
+}
+},
+{
+"author": {
+"display_name": "Mary K. Gaillard"
+}
+},
+{
+"author": {
+"display_name": "D.V. Nanopoulos"
+}
+},
+{
+"author": {
+"display_name": "Serge L. Rudaz"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0550-3213(77)90374-1",
+"source": {
+"display_name": "Nuclear Physics B"
+}
+}
+},
+{
+"id": "https://openalex.org/W2159737788",
+"title": "Performance of subgroups of left-handers and right-handers.",
+"publication_year": 1989,
+"cited_by_count": 128,
+"doi": "https://doi.org/10.1037/h0084226",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael Peters"
+}
+},
+{
+"author": {
+"display_name": "Philip Servos"
+}
+}
+],
+"abstract": "Fifty-three left-handers with consistent left-hand preferences (CLH), 65 left-handers with inconsistent hand preferences (ILH), and 57 right-handers (RH) were given unimanual and bimanual performance tests involving skill, speed, and strength as well as tests of articulatory speed and verbal fluency. Contrary to claims in the current literature (Ponton, 1987), CLHs and ILHs do not differ in quality and speed of performance, but, in some tests, they do show asymmetries in opposite directions. Thus, when left-handers are treated as a combined group, the faulty impression of a lack of between-hand asymmetries arises. The results suggest that a distinction between CLHs and ILHs yields subgroups with reliably different and distinctive performance patterns which are not trivially attributable to differences in strength of lateralization. CLHs behave much like mirror image RHs, whereas ILHs show a dissociation between strength, fine manual skill, attentional asymmetries.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/h0084226",
+"source": {
+"display_name": "Canadian Journal of Psychology/Revue Canadienne de Psychologie"
+}
+}
+},
+{
+"id": "https://openalex.org/W2326352820",
+"title": "Left-Handers and Right-Handers Compared on a Motor Task",
+"publication_year": 1979,
+"cited_by_count": 141,
+"doi": "https://doi.org/10.1080/00222895.1979.10735178",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael Peters"
+}
+},
+{
+"author": {
+"display_name": "Bruce M. Durding"
+}
+}
+],
+"abstract": "Finger-tapping performance of 45 subjects of each sex and handedness combination, for a total of 180, was compared. Performance measures were speed (mean intertap interval) and regularity (standard deviation of intertap interval). Males tapped faster but not more regularly than females. The between-hand differences in performance were smaller for both measures in left-handers. When absolute magnitudes of between hand differences were compared, females showed smaller differences in regularity of tapping than males. Speed and regularity of tapping were statistically independent; both measures discriminated well between the preferred and nonpreferred hand of both handedness groups, but the differences in speed were more marked than the differences in regularity. Data on the performance of children on the same task are included for comparative purposes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/00222895.1979.10735178",
+"source": {
+"display_name": "Journal of Motor Behavior"
+}
+}
+},
+{
+"id": "https://openalex.org/W2138117525",
+"title": "LANGUAGE LATERALITY IN LEFT-HANDED APHASICS",
+"publication_year": 1954,
+"cited_by_count": 356,
+"doi": "https://doi.org/10.1093/brain/77.4.521",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Harold Goodglass"
+}
+},
+{
+"author": {
+"display_name": "F. A. Quadfasel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/brain/77.4.521",
+"source": {
+"display_name": "Brain"
+}
+}
+},
+{
+"id": "https://openalex.org/W2117305317",
+"title": "Negative Refractive Index in Left-Handed Materials",
+"publication_year": 2000,
+"cited_by_count": 1315,
+"doi": "https://doi.org/10.1103/physrevlett.85.2933",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David R. Smith"
+}
+},
+{
+"author": {
+"display_name": "Norman M. Kroll"
+}
+}
+],
+"abstract": "The real part of the refractive index n(omega) of a nearly transparent and passive medium is usually taken to have only positive values. Through an analysis of a current source radiating into a 1D \"left-handed\" material (LHM)-where the permittivity and permeability are simultaneously less than zero-we determine the analytic structure of n(omega), demonstrating frequency regions where the sign of Re[n(omega)] must, in fact, be negative. The regime of negative index, made relevant by a recent demonstration of an effective LHM, leads to unusual electromagnetic wave propagation and merits further exploration.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.85.2933",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2120495185",
+"title": "On Knowing: Essays for the Left Hand",
+"publication_year": 1963,
+"cited_by_count": 162,
+"doi": "https://doi.org/10.2307/3119384",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "H. E. O. James"
+}
+},
+{
+"author": {
+"display_name": "Jerome S. Bruner"
+}
+}
+],
+"abstract": "Introduction PART 1: THE SHAPE OF EXPERIENCE 1. The Conditions of Creativity 2. Myth and Identity 3. Identity and the Modern Novel 4. Art as a Mode of Knowing PART 2: THE QUEST FOR CLARITY 5. The Act of Discovery 6. On Learning Mathematics 7. After John Dewey, What? PART 3 THE IDEA OF ACTION 8. The Control of Human Behavior 9. Freud and the Image of Man 10. Fate and the Possible 11. Psychology and the Image of Man",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/3119384",
+"source": {
+"display_name": "British Journal of Educational Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2180006187",
+"title": "THE CHEMISTRY AND BIOLOGY OF LEFT-HANDED Z-DNA",
+"publication_year": 1984,
+"cited_by_count": 1299,
+"doi": "https://doi.org/10.1146/annurev.bi.53.070184.004043",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexander Rich"
+}
+},
+{
+"author": {
+"display_name": "Alfred Nordheim"
+}
+},
+{
+"author": {
+"display_name": "Andrew H.‐J. Wang"
+}
+}
+],
+"abstract": "The Hippo pathway was initially discovered in Drosophila melanogaster as a key regulator of tissue growth. It is an evolutionarily conserved signaling cascade regulating numerous biological processes, including cell growth and fate decision, organ size ...Read More",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1146/annurev.bi.53.070184.004043",
+"source": {
+"display_name": "Annual Review of Biochemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2104541148",
+"title": "Surface polaritons of a left-handed medium",
+"publication_year": 2000,
+"cited_by_count": 324,
+"doi": "https://doi.org/10.1016/s0375-9601(00)00694-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "R. Ruppin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0375-9601(00)00694-0",
+"source": {
+"display_name": "Physics Letters A"
+}
+}
+},
+{
+"id": "https://openalex.org/W2031217837",
+"title": "When Left-Handed Mice Live in Right-Handed Worlds",
+"publication_year": 1975,
+"cited_by_count": 281,
+"doi": "https://doi.org/10.1126/science.1111097",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert L. Collins"
+}
+}
+],
+"abstract": "Many C57BL/6J inbred mice were tested for paw preference. In unbiased worlds, half were left-handed, and females were more strongly lateralized. In biased worlds, approximately 10 percent exhibited lateral preferences inconsistent with the world bias, and males were more strongly lateralized. Influences of world bias appear to be superimposed upon an already laterally dichotomized population. Initial left-right sense, it is posited, arises as an outcome of a seemingly random process.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1111097",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W1968330562",
+"title": "Metals and DNA: Molecular Left-Handed Complements",
+"publication_year": 1986,
+"cited_by_count": 829,
+"doi": "https://doi.org/10.1126/science.3016894",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jacqueline K. Barton"
+}
+}
+],
+"abstract": "Chiral metal complexes provide unique molecular probes for DNA. Chiral reagents that \"recognize\" different local structures along the DNA strand have been designed by a process in which the asymmetry in shape and size of the complex is matched to that of the DNA helical groove. As a result, the chiral metal complexes provide very sensitive probes for local helical structure, both left- and right-handed. Direct coordination of chiral complexes to the DNA bases adds an element of sequence selectivity to the probe design. With a suitable reactive metal center, reagents that target chemically specific sites along the strand may be developed. One such chiral reagent, which cleaves left-handed DNA sites with photoactivation, has been useful in mapping this distinct conformation and examining its biological role. The conformation-specific molecular cleaver, much like a DNA-binding enzyme, recognizes and reacts at discrete sites along the DNA strand. These site-specific chiral metal complexes provide exciting new tools for probing the local variations in DNA structure and its role in the regulation of gene expression.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.3016894",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2025017591",
+"title": "An evaluation of touchless hand gestural interaction for pointing tasks with preferred and non-preferred hands",
+"publication_year": 2014,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1145/2639189.2641207",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alvin Jude"
+}
+},
+{
+"author": {
+"display_name": "G. Michael Poor"
+}
+},
+{
+"author": {
+"display_name": "Darren Guinness"
+}
+}
+],
+"abstract": "Performance evaluations of touchless gestural interaction are generally done by benchmarking pointing performance against existing interactive devices, requiring the use of user's preferred hand. However, as there is no reason for this interaction to be limited to only one hand, evaluation should rightfully consider both hands. In this paper we evaluate the performance of touchless gestural interaction for pointer manipulation with both the preferred and non-preferred hands. This interaction is benchmarked against the mouse and the touchpad with a multidirectional task. We compared the performance between all devices, improvement in performance between 2 rounds, and the degradation of performance between hands. The results show the mouse has no performance increase between rounds but high degradation across hands, the touchpad has medium performance increase and medium degradation, and gestural interaction has the highest performance increase and the lowest degradation between hands.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/2639189.2641207",
+"source": {
+"display_name": "Nordic Conference on Human-Computer Interaction"
+}
+}
+},
+{
+"id": "https://openalex.org/W4241879312",
+"title": "Compatibility between object size and response side in grasping: The left hand prefers smaller objects, the right hand prefers larger objects",
+"publication_year": 2018,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.7287/peerj.preprints.27194v1",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christian Seegelke"
+}
+},
+{
+"author": {
+"display_name": "Peter Wühr"
+}
+}
+],
+"abstract": "It has been proposed that the brain processes quantities such as space, size, number, and other magnitudes using a common neural metric, and that this common representation system reflects a direct link to motor control, because the integration of spatial, temporal, and other quantity-related information is fundamental for sensorimotor transformation processes. In the present study, we examined compatibility effects between physical stimulus size and spatial (response) location during a sensorimotor task. Participants reached and grasped for a small or large object with either their non-dominant left or their dominant right hand. Our results revealed that participants initiated left hand movements faster when grasping the small cube compared to the large cube, whereas they initiated right hand movements faster when grasping the large cube compared to the small cube. Moreover, the compatibility effect influenced the timing of grip aperture kinematics. These findings indicate that the interaction between object size and response hand affects the planning of grasping movements and supports the notion of a strong link between the cognitive representation of (object) size, spatial (response) parameters, and sensorimotor control.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7287/peerj.preprints.27194v1",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2077722826",
+"title": "APRAXIA AND AGRAPHIA IN A LEFT-HANDER",
+"publication_year": 1973,
+"cited_by_count": 131,
+"doi": "https://doi.org/10.1093/brain/96.1.21",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kenneth M. Heilman"
+}
+},
+{
+"author": {
+"display_name": "JOHN M. COYLE"
+}
+},
+{
+"author": {
+"display_name": "Edward F. Gonyea"
+}
+},
+{
+"author": {
+"display_name": "Norman Geschwind"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/brain/96.1.21",
+"source": {
+"display_name": "Brain"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W1990785346",
+"title": "The Politics of Nomenclature",
+"publication_year": 2006,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.1111/j.1524-2226.2006.00073.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ian Inglis"
+}
+}
+],
+"abstract": "Philosophers have long debated the relationship between the world and the language we use when we try to describe and understand the world. Whether grounded in metaphysical, epistemological, structuralist, or postmodernist terms, such discussions revolve, one way or another, around one inescapable observation, aptly summarized some 70 years ago by A. J. Ayer: “We cannot, in our language, refer to the sensible properties of a thing without introducing a word or phrase which appears to stand for the thing itself” (Ayer 56). In practice, what this means is that to attain and demonstrate knowledge of something, we must first name it. While the capacity to impose names thus empowers us, it simultaneously constrains us, because we are restricted to talking and thinking about the world only in the terms that (our) language permits. “Our idea of what belongs to the realm of reality is given for us in the language that we use. The concepts we have settle for us the form of the experience we have of the world” (Winch 15). This is as true for the routine relationships we have with the objects and activities of everyday behavior as it is for the more intangible conditions, emotions, and ethical systems that shape our personal and social lives. A telling example of this emerged in the second half of the nineteenth century when manufacturers, conscious of the commercial need to distinguish their product from that of their competitors, began to market packaged goods under specific brand names, rather than under the generic labels of “salt,”“flour,”“tea,”“coffee,” and so on. Patent medicines and tobaccos were among the first goods to be (regionally) identified and promoted in this way and were soon followed by a wide variety of household commodities—Bird's custard powder, Cadbury's cocoa, Robin starch, Colman's mustard. Improvements in transport, production processes, and packaging, and developments in trademark laws and advertising—particularly after the First World War—confirmed the significance of brand names. As the marketing industry is eager to point out, brands fulfill a wide range of functions and perform a variety of roles—ownership, identification, information, imagery, reassurance, differentiation, association, and symbolization (Cowley; Crainer; Franzen and Bouwman; Southgate). One hundred years on from that formative period in brand marketing, the products of popular music may be seen to be uniquely susceptible to the kind of pressures faced generally by other commodities. As they strive for commercial success within an intensely competitive market in which an overwhelming majority of records fail to sell in sufficient quantities to recoup their production/promotion costs, and in which the “life expectancy” of new bands tends to be measured in weeks or months rather than years or decades, the nomenclature of performers in rock and pop has become a central component in their overall presentation. More especially, it may be used “to organize the music's meaning and its consumption” (Street 100). Just as many household goods have been subjected to the imposition of new brand names in the search for increased profits and/or new markets (Opal Fruits to Starburst sweets; Jif to Cif cleaning fluid; Olivio to Bertolli margarine; Darkie to Darlie toothpaste), so too the history of popular music is littered with comparable changes of name, undertaken for similar reasons (the Vipers—the Drifters—the Shadows; the N'Betweens—Ambrose Slade—Slade; the Four Aims—the Four Tops; the High Numbers—the Who; the Quarrymen—Johnny & the Moondogs—the Silver Beetles—the Beatles; the New Yardbirds—Led Zeppelin; the Primettes—the Supremes; the Scorpions—the Spectres—Traffic Jam—Status Quo). In terms of its content, the choice of name, for any group or band, may be shaped by a number of factors. It may reflect geographic location (the Detroit Spinners, Chicago, the New York Dolls). It may be a family name (the Jackson Five, the Osmonds). It may derive from the individual names of one or more group members (Manfred Mann, the Paul Butterfield Blues Band, Abba, Fleetwood Mac). It may point, directly or indirectly, toward a particular musical genre (Metallica, the Stranglers, the Damned, the Nitty Gritty Dirt Band). It may be a homage to another performer (the Hollies, the Rolling Stones). It may be chosen to offend (the Slits, Dead Kennedys, the Sex Pistols), to amuse (the Bonzo Dog Doo Dah Band, Bow Wow Wow, Echo & the Bunnymen), or to confuse (Mott The Hoople, The Teardrop Explodes, Frankie Goes To Hollywood). It may be chosen to emphasize a political stance (Rage Against The Machine, the Flying Pickets, UB 40). It may be chosen—as was the case in pre-Civil Rights USA—to signify ethnicity (the Orioles, the Spiders, the Dixie Hummingbirds, the Ink Spots). It is undoubtedly interesting—and frankly enjoyable—to speculate in this way about the origins of group names. And it is clear that certain names have encouraged certain assumptions across different periods and genres of popular music (Laing 41–52; Rogan 20–40). The “meanings” conveyed by “Marilyn Manson” and “Sid Vicious” are quite different to those conveyed by “Brian Warner” and “John Ritchie;”“Reg Dwight” and “Elton John” may identify the same person but not the same persona; “Boy George” and “Elvis Costello” carry with them implicit suggestions that “George O'Dowd” and “Declan McManus” do not. In these and many similar cases, decisions about nomenclature lie at the heart of the popular music industry's desire to “brand” performers so that—like the household products mentioned earlier—they become “instantly recognizable and condensed into a specific image which could become a trademark” (Negus 71). Of course, these codes and our interpretations of them are not fixed or static; Ian Fleming's deliberate choice of an overtly dull and nondescript name for his newly created fictional spy in 1953 resulted in a huge resurgence of popularity for a traditional boy's forename that was fast disappearing from common usage. Nevertheless, attributions of multiple meanings to a single word remain less common than a general acceptance of its agreed meaning. “Although there are many words that have more than one meaning, ambiguities are in practice rather rare … if all our words could be interpreted in several ways, communication would be in danger of breaking down” (Quirk 78–79). It follows that, in a popular music context, not only do names assist us in preparing preliminary evaluations of the performer, but they also contribute to the ways in which we erect and maintain lines of demarcation between what is “ours” and what is “theirs”—a common tendency across all areas of social activity and cultural consumption: Making the boundaries as exact and precise as possible, so that they can be easily noticed and once noticed understood unambiguously, seems to be a matter of supreme importance for human beings living and trained to live in a man-made world. (Bauman 55) However, while the content of names (as the above examples indicate) can provide important clues to some of the external political characteristics of the group—its position within the popular music environment, its musical allegiances, its point of origin, its ideological persuasion—it reveals little about that group's internal politics. For that reason, I am concerned less with the content than with the form that such names, or brands, take. More than anything else, variations in the arrangement of the words used to distinguish and identify a group denote variations in the structure of the group, and therefore constrain, as discussed earlier, our idea of what is real. Moreover, this is as true for those “synthetic” or manufactured groups whose name is determined by their creators, as it is for the “organic” groups who name themselves. In both cases, group names provide not only a description but also a definition. There are four principal types: Leader and subordinates; Group members; Component parts; Collaborators. For many years, the conventional practice in the marketing and presentation of popular music was to draw attention to the lead vocalist; indeed, the first major chart success of the Rock'n'Roll era was by Bill Haley and the Comets. But while Haley's name is remembered and recognized, those of the Comets (Billy Gussak, Marshall Lytle, Danny Cedrone, Joey Ambrose, Billy Williamson, and Johnny Grande) are largely forgotten—not because of any musical deficiency, but because of their subsidiary position within the named structure of the group. Just as the removal of a person's true name is an effective strategy of marginalization—which is why it often accompanies slavery or incarceration—so too the decision to distinguish by name one person among several grants authority and power, and establishes a clear hierarchy. In the majority of cases where groups have utilized a leader-and-subordinates model, the decision may well have been prompted by commercial considerations. The major recording stars (pre- and post-Rock'n'Roll) of the 1950s were, almost without exception, solo performers and, particularly in the early years of an evolving popular music industry, it undoubtedly was easier to rely on traditional structures and cultures and to concentrate resources on the promotion of one person. However, the model quickly came to be recognized as the preferred choice, both in the US (Gene Vincent and the Blue Caps, Johnny and the Hurricanes) and in the UK (Cliff Richard and the Shadows, Johnny Kidd and the Pirates, Joe Brown and the Bruvvers, Marty Wilde and the Wild Cats). A less common alternative, but one which retained the identification of a leader and assistants, was to employ one person's name to represent the entire group (the Johnny Burnette Trio, the Karl Denver Trio, the Dave Clark Five, the Lonnie Donegan Trio). In fact, one of the reasons given by Decca to justify its decision in 1962 to offer a recording contract to the London-based Brian Poole and the Tremeloes, rather than the Beatles, was that they conformed to the familiar lead singer and backing group model. And when the Beatles did eventually sign to Parlophone, they encountered a similar response from George Martin: I went home wondering which one of them was going to be the star. My thinking was so colored by the success of people like Tommy Steele and Cliff Richard that I couldn't imagine a group being successful as a group. I felt that one of them was bound to come out as having a better voice than the others. Whoever that was would be the one, and the rest would become like Cliff Richard's backing group, the Shadows. (Martin 124) Following the success of the Beatles, the 1960s were marked by a tendency to move away from the leader-and-subordinates structure. But the practice has never disappeared. From Gladys Knight and the Pips to Country Joe and the Fish, from Freddy and the Dreamers to Adam and the Ants, from John Mayall's Bluesbreakers to Ian Dury and the Blockheads, from the Jimi Hendrix Experience to Tom Petty and the Heartbreakers, the construction of a group around a named leader—usually its lead singer—has remained a staple ingredient in the marketing of music. Not only is the leader privileged by the emphasis on his/her name, and its appearance, in speech and in print, above the names of the other members, but this sense of distance is physically reinforced through a performance topography which persistently places the lead singer at the front of the stage (closer to the audience) and the subsidiary members arranged behind, akin to the way in which troops line up behind their commander. This style of nomenclature unashamedly bestows and reflects authority. Motown's re-branding of the Supremes as Diana Ross & the Supremes in 1967 was as much dictated by the imbalance of power within the group and by Ross's growing ambitions as they were by the record label's desire to capitalize on one of its major commercial assets: [Mary] Wilson and [Cindy] Birdsong were powerless to prevent their lead singer becoming exclusive both on and off stage. By now Diana usually travelled separately from them, was referred to as “Miss Ross” by managers and record company personnel (Mary and Cindy continued to be addressed by their own Christian names) and had her own personal secretary. (Davis 81) Significantly, when Ross left the group in 1970 and was replaced by Jean Terrell, the trio reverted to its original leaderless name. The example of Bruce Springsteen and the E Street Band illustrates the manner in which the leader-and-subordinates model may work to suggest an apparent division of labor at odds with its reality and to restrict wider public recognition of musical contributions and expertise. While not questioning the undoubted success of Springsteen's brand image, it is, to say the least, surprising that musicians such as Steve Van Zandt, Clarence Clemons, Nils Lofgren, and Patti Scialfa should be (literally) labeled as backing musicians through the same linguistic device that was applied to Bill Haley's Comets half a century ago. One of the many ways in which the Beatles and their peers demonstrated their awareness of the themes and traditions of popular music in the US was through their adoption of a group image and a group name. While it is true that the solo singer was always the dominant vehicle of Rock'n'Roll, there were sets of performers who eschewed the leader-and-subordinates model in favor of a more egalitarian choice of name that clearly identified them as a group of (typically, four or five) equal participants—the Platters, the Drifters, the Coasters, the Shirelles. In the UK, this option was largely overlooked until the emergence of performers (the Beatles, the Rolling Stones, the Kinks, the Yardbirds, the Small Faces, the Searchers, the Animals, the Moody Blues) who not only offered new musics, but defined, presented, and named themselves in new ways. This development coincided with, and was clearly influenced by, the “codal shift” identified by Bradley, which “established music-making, rather than just music-listening, as an important, respected, even central practice in the lives of huge numbers of … working-class boys” (75). The re-alignment, from leader-and-subordinates to group membership in the early 1960s, was a specific example of the rejection of the deferential attitude toward “leaders,”“experts,” and “authorities” that was to define much of the decade's subsequent cultural activity. To suggest that this system of naming signifies equality does not, of course, infer equal contributions (not all members may be songwriters, or vocalists, for example), but it does assume equal rights and the arrangement within the leader-and-subordinates model the leader a and a of any (the may like a fixed group members to in But in a a name, after is a members also an idea of and being seen to to an exclusive or or of that one can In fact, through their group name, the same a a a an a Sex a a to be what they In when his membership of the group had to some years earlier, Brian remained Brian but to be a Rolling on the other a Rolling In some cases, the sense of membership is increased by to a common image, which brand The and of the Beatles, the of the and the and of the were, like of a common and A group is or more in of his or her membership in the group, of the who to the group, and of their as they strive to and While the above was to in social of group rather than in discussions about of popular it an of the which the faced by and of their The that group members are through their the they have in in from of those by where and are determined by the to which members similar and The adoption of a common name to such a the of and by those who only the name, and the public of those by the name clearly the sense of groups or which are … similar to other in their internal … it is a cultural because the members of the groups all to the same of common and any of such a can away without much to the … there is little for between individual is a of the the to identify and name in terms of their membership long after such have much about the of the of the group as a form of brand Just as the leader-and-subordinates style of nomenclature at in by a model of group so too that model began to in the 1960s, to an a structure of component By with a name (the the the and a name groups are that they to be not as a of several members, any of be but as one in which is an individual but it is that this strategy was with, and by, quite musical The first was the in and of a growing number of performers who were by a number of political to US in a to use at the of their for the rights a desire for and with a In this cultural the decision of many groups to one name retained an awareness of individual and within the of a wider as the are only to the of the changes that are … a such as the or the seems … what is is less than a new way of and a new who is of the living world” The of the form rather than the the Dead rather than the rather than the thus and the of a in which all had quite different but important contributions to The second which was more common in the UK, was the emergence of the by a desire to move away from traditional of membership and association, the offered musicians the to distance themselves from the structures preferred by the popular music it recognized individual for encouraged and In these the adoption of a name that rather than the of similar members and the of component in which individual characteristics can to simultaneously the success of the The from to of John Mayall's Bruce and under the name of was the first example of and presentation. In for one and Steve Steve the Small The and utilized the same their as from to Whether by the ideological of the groups or the of the the choice of a name system of and functions in In to the or with the system of group members, the system of component can be seen to be by a on the individual which into not from acceptance of a common of and but from in the division of between in their and The of with … but and do not As the between rock and pop have so that the is with of and while the is as and the of a naming system that some of those properties has become a matter of some so many rock groups have for a an of the musical and ideological characteristics implicit in their to musicians who are component in an And the has also become among pop groups for the brand of a single word its is an marketing The discussed above were to their individual contributions under a is not true for while to work with to their sense of The naming of person a group thus the the and the so that the musical product a between peers rather than a work by equal individual can be or for may be as little more than of solo marked by or from the other public of the of on the early of & & demonstrated this Of course, it can be that the naming of is the just and way to an attention to their equal significance and is also an important commercial for the of & not only a certain in the of and but also of The and to the musical activity of some of their The same the of the & & the & & & The idea was that we were in this and that one was the one of the reasons we used our own names. The other was so that could up the name and different people into we all had experience with that and However, with the of & and & of the for This may not be while and may some in the decision to employ this style of it is more the case that and a desire to be seen to a rather than a are more in its and in which individual his own within a of the naming of has been a rare option in popular music's history it was familiar across the band, and it has become more common from the The of and cultures has been among other by a desire to the musical contributions of a wide variety of vocalists, and as a many who had little into musical or whose have been have themselves and as named on many the same a desire to work and within these cultures has resulted in a much number of in the and in when such it has become to all In fact, as I the US and UK several such and and John and The and and and John and and The practice is not The between and The Band, which resulted in the The in and were named as the of the in In both of the single were to the Beatles with Billy in the same was to and the Group and and the single of The In The to the John Band John and the However, these were often of specific and live that common musical and personal the practice tends to reflect which are and and which as much to as to personal It may be that these unashamedly any or musical be as groups in the way that their the other it may be that the they provide for represent a for commercial music-making, in the As the familiar of a and from social the familiar of and groups from popular a and in to the ways we are or addressed in the cultural systems which The different at different which are not around a As the systems of meaning and cultural we are by a of any one of which we could identify The ways in which names are and utilized them the of or And a a number of it us to and … it is a to with … it is an image or of up in our a … it a or model of to it of … around which and around the that our of labels like it is to the way in which we organize our about popular we use names to groups into certain musical traditions or to and represent in and language a particular image, to and between sets of and to certain of musical knowledge and And in of these it is the brand name of the group that as the point of for our about its and internal hierarchy. the in that from these variations the musical and personnel of the groups remain of name to our and evaluations of may become members, may become In particular of language particular of is not it it it attain while we use the language of everyday … even with the language of the is and In this I have out to one way in which the language of popular even at its any of The presentation of names of power and the of names of and To the that we can only refer to for which we have names, the nomenclature of popular music is not a but a of any musical a single has been or the brand names of popular music some of the ideological in its production and",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1524-2226.2006.00073.x",
+"source": {
+"display_name": "Journal of Popular Music Studies"
+}
+}
+}
+]
+}

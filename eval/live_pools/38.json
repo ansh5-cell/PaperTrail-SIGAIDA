@@ -1,0 +1,1106 @@
+{
+"question": "Does the colour of a stapler affect office productivity?",
+"terms": [
+"colour",
+"stapler",
+"office",
+"productivity"
+],
+"required": [
+"colour",
+"stapler",
+"office",
+"productivity"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2067996081",
+"title": "Dissatisfaction and office productivity",
+"publication_year": 1995,
+"cited_by_count": 158,
+"doi": "https://doi.org/10.1108/02632779510078120",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Adrian Leaman"
+}
+}
+],
+"abstract": "Examines the question of whether people′s productivity in offices is affected by environmental conditions, such as heat, lighting, ventilation and noise. Findings point to individuals′ perception that uncomfortable working conditions affect their productivity. However, difficulties in measurement of tasks and study being too small and unrepresentative lead to uncertain conclusions. Outlines features of best possible buildings and suggests they will contain satisfied and productive occupants.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/02632779510078120",
+"source": {
+"display_name": "Facilities"
+}
+}
+},
+{
+"id": "https://openalex.org/W2065301504",
+"title": "The impact of office comfort on productivity",
+"publication_year": 2008,
+"cited_by_count": 226,
+"doi": "https://doi.org/10.1108/14725960810847459",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barry Haynes"
+}
+}
+],
+"abstract": "Purpose The aim of this paper is to evaluate the impact that office comfort has on office occupiers' productivity. Design/methodology/approach The author evaluates the literature that claims to make a linkage between the physical comfort of the office environment and the effect on the productivity of the office occupiers. Office comfort will initially be discussed as a generic concept and subsequently be broken down into sub‐components. Findings The review of the literature reveals that the evaluation of office comfort is a complex one. There appears to be no universally accepted definition of office comfort, and there is a clear lack of agreement as to how office comfort should be measured. This paper establishes that, there is enough evidence to support the claim that office comfort can affect productivity. Originality/value This paper adds to the debate by identifying the need for a common and universally accepted measurement of office comfort. It is proposed that this can largely be achieved by evaluating office comfort with a multi‐item scale, and adopting an office occupier perspective to any future research.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/14725960810847459",
+"source": {
+"display_name": "Journal of Facilities Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2044664577",
+"title": "The impact of office layout on productivity",
+"publication_year": 2008,
+"cited_by_count": 218,
+"doi": "https://doi.org/10.1108/14725960810885961",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barry Haynes"
+}
+}
+],
+"abstract": "Purpose The purpose of this paper is to evaluate the impact office layout has on office occupiers' productivity. Design/methodology/approach The paper evaluates the literature that claims to make a linkage between the office layout and the effect on office occupiers' productivity. Two main themes are developed. First, the literature that links office layout to work patterns is evaluated, and second, the open‐plan office vs cellular office debate is developed. Findings The review of the literature reveals that the connection between the three major components of office layout, office occupiers' work patterns and productivity is not clearly established. Originality/value The paper establishes that there is a requirement to link together office layout to the work patterns of office occupiers. It is only when the connection is made between the office layout and the office occupiers' work patterns that productivity gains can be achieved. To support the different work patterns undertaken, the facilities manager can create office environments that consist of a balance between private space and communal shared space. The amount of balance will be very much dependent on the mix of the work patterns in the office.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/14725960810885961",
+"source": {
+"display_name": "Journal of Facilities Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W1573743288",
+"title": "Is Office Productivity Stagnant?",
+"publication_year": 1991,
+"cited_by_count": 92,
+"doi": "https://doi.org/10.2307/249380",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Raymond R. Panko"
+}
+}
+],
+"abstract": "Has office productivity been stagnant in recent years, despite massive spending on information technology (IT)? This concern has been raised in both academic publications and the business trade press. This article examines the basis for that concern, which, if true, would have profound implications for both IT researchers and practitioners.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/249380",
+"source": {
+"display_name": "MIS Quarterly"
+}
+}
+},
+{
+"id": "https://openalex.org/W1531527886",
+"title": "Productivity, supervision, and morale in an office situation",
+"publication_year": 1987,
+"cited_by_count": 404,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel Katz"
+}
+},
+{
+"author": {
+"display_name": "Nathan Maccoby"
+}
+},
+{
+"author": {
+"display_name": "Nancy Morse Samelson"
+}
+},
+{
+"author": {
+"display_name": "Arthur P. Brief"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA01334526",
+"source": {
+"display_name": "Garland Pub. eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2065646693",
+"title": "The effect of sound on office productivity",
+"publication_year": 2011,
+"cited_by_count": 166,
+"doi": "https://doi.org/10.1177/0143624411412253",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cheuk Ming Mak"
+}
+},
+{
+"author": {
+"display_name": "YP Lui"
+}
+}
+],
+"abstract": "This article reports the results of a questionnaire survey examining the effects of sound on office productivity and assessing the relationship between changes in office productivity and noise sources as well as five environmental and office design factors, namely temperature, air quality, office layout, sound and lighting. The convenience sample for the survey comprised 259 office workers in 38 air-conditioned offices in Hong Kong. The subjects were requested to complete the questionnaires themselves. The results show that among the five environmental and office design factors examined, sound and temperature were the principal factors affecting office productivity. A strong and significant correlation was also found between changes in office productivity and sound, temperature and office layout. Participants were separated into low- and high-productivity groups using the mean productivity score of all participants as the cut-point. The three most annoying noise sources, including conversation, ringing phones and machines, differed little in mean annoyance scores for the low- and high-productivity participants, indicating that they had a significant negative impact on all participants. The results also indicate that low-productivity participants were easily influenced by noises such as background noise, closing doors, and human activity, as well as those coming from both inside and outside the office. Practical applications: This study evaluates the effects of sound and other environmental and office design factors on office productivity. It suggests that sound is a principal factor affecting office productivity in modern air-conditioned offices.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0143624411412253",
+"source": {
+"display_name": "Building Services Engineering Research and Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2024520412",
+"title": "Office productivity: a theoretical framework",
+"publication_year": 2007,
+"cited_by_count": 156,
+"doi": "https://doi.org/10.1108/14630010710828108",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barry Haynes"
+}
+}
+],
+"abstract": "Purpose The aim of this paper is to provide a validated theoretical framework for the measurement of office productivity. Design/methodology/approach The study's strength is that it is based on two sizable data sets. The data collected consists of data about the physical characteristics of the office environment and data pertaining to the behavioural environment. Findings One of the key contributions of this study was the development of the components of office productivity, which were: comfort, office layout, informal interaction points, environmental services, designated areas, interaction and distraction. The components were reduced to four in preparation for subsequent analysis. The four distinct components were comfort, office layout, interaction and distraction. Originality/value This study establishes that it is the behavioural environment that has the greatest impact on office productivity. It demonstrates that it is the dynamic elements of the office environment, interaction and distraction that are perceived as having the greatest positive and negative influences on self assessed productivity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/14630010710828108",
+"source": {
+"display_name": "Journal of Corporate Real Estate"
+}
+}
+},
+{
+"id": "https://openalex.org/W375016796",
+"title": "Using office design to increase productivity",
+"publication_year": 1984,
+"cited_by_count": 290,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael Brill"
+}
+},
+{
+"author": {
+"display_name": "Stephen T. Margulis"
+}
+},
+{
+"author": {
+"display_name": "Ellen Konar"
+}
+},
+{
+"author": {
+"display_name": "Bosti"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA55245871",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2185884793",
+"title": "Influence of Employees' Perceptions of Colour Preferences on Productivity in Malaysian Office Buildings",
+"publication_year": 2010,
+"cited_by_count": 10,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Emma Marinie"
+}
+},
+{
+"author": {
+"display_name": "Ahmad Zawawi"
+}
+}
+],
+"abstract": "In the Malaysian context, the designers of many office buildings are largely unaware of the effect of colour in the working environment. The choice of colours is made without further study of the problems that might arise from unsuitable colour choices. Employers should therefore be advised to improve the surroundings of the office in order to meet the needs and comfort of the employees. This study was conducted to enhance the awareness of both the building users and the facility managers on the importance of colour schemes in productivity. Three case study buildings were chosen, consisting of three office buildings in the capital city of Malaysia. Questionnaires were distributed in each case study and feedback from the respondents was gathered. This data was then analyzed and the findings are presented. In Malaysia nowadays, there is a lack of awareness about the preference of colour schemes for office buildings. Many are unaware of the effect of the colour scheme on the employees’ productivity. It is anticipated that this study will enhance the awareness and encourage the correlation between the working environment and colour matters amongst building users and management.",
+"primary_location": {
+"landing_page_url": "http://ccsenet.org/journal/index.php/jsd/article/download/6114/5723",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2017847099",
+"title": "An evaluation of the impact of the office environment on productivity",
+"publication_year": 2008,
+"cited_by_count": 219,
+"doi": "https://doi.org/10.1108/02632770810864970",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barry Haynes"
+}
+}
+],
+"abstract": "Purpose The purpose of this paper is to develop a validated theoretical framework for the evaluation of office productivity, which includes components to represent both the physical and the behavioural environment. It is proposed that by adopting such an approach, insights into the dynamic nature, or connectivity, of office environments can be established. The main objective of this paper is to investigate the effects of the office environment on its occupants' perceived productivity. Design/methodology/approach The study's strength is that it is based on two sizable data sets. The data collected consists of data about the physical characteristics of the office environment and data pertaining to the behavioural environment. Findings Results are analysed for specific work patterns, to establish meaning and relationships. In all of the four work patterns evaluated it was found that interaction was perceived to be the component to have the most positive affect on productivity and distraction was perceived to have the most negative. It is proposed that the results in this paper will provide support for the hypothesis that it is the behavioural components of the office environment that have the greatest impact on office productivity. Research limitations/implications This research establishes that to truly appreciate office productivity there is a need to further understand the behavioural environment. Whilst this research evaluates different work styles and office productivity, there is a possibility to extend this to investigate personality and team role types. Originality/value This study establishes that it is the behavioural environment that has the greatest impact on office productivity. It demonstrates that it is the dynamic elements of the office environment, interaction and distraction that are perceived as having the greatest positive and negative influences on self assessed productivity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/02632770810864970",
+"source": {
+"display_name": "Facilities"
+}
+}
+},
+{
+"id": "https://openalex.org/W282964012",
+"title": "Room temperature and productivity in office work",
+"publication_year": 2006,
+"cited_by_count": 187,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Olli Seppänen"
+}
+},
+{
+"author": {
+"display_name": "W.J. Fisk"
+}
+},
+{
+"author": {
+"display_name": "Quanhong Lei"
+}
+}
+],
+"abstract": "Indoor temperature is one of the fundamental characteristics of the indoor environment. It can be controlled with a degree of accuracy dependent on the building and its HVAC system. The indoor temperature affects several human responses, including thermal comfort, perceived air quality, sick building syndrome symptoms and performance at work. In this study, we focused on the effects of temperature on performance at office work. .We included those studies that had used objective indicators of performance that are likely to be relevant in office type work, such as text processing, simple calculations (addition, multiplication), length of telephone customer service time, and total handling time per customer for callcenter workers. We excluded data from studies of industrial work performance. We calculated from all studies the percentage of performance change per degree increase in temperature, and statistically analyzed measured work performance with temperature. The results show that performance increases with temperature up to 21-22 °C, and decreases with temperature above 23-24 °C.The highest productivity is at temperature of around 22 °C.For example, at the temperature of 30 °C the performance is only 91.1% of the maximum i.e. the reduction in performance is 8.9%",
+"primary_location": {
+"landing_page_url": "https://escholarship.org/uc/item/9bw3n707",
+"source": {
+"display_name": "eScholarship (California Digital Library)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1977893751",
+"title": "An evaluation of office productivity measurement",
+"publication_year": 2007,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.1108/14630010710845730",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barry Haynes"
+}
+}
+],
+"abstract": "Purpose The aim of this paper is to evaluate approaches to the measurement of office productivity. Design/methodology/approach The author presents an historical context to office design and reviews appropriate literature. The review aims to establish the limitations in defining office productivity and the range of approaches to its measurement. Findings The review of the literature reveals that there is no universally accepted means of measuring office productivity but the researchers that have produced the most research evidence have tended to adopt a self‐assessment approach. Originality/value This paper establishes that the “people‐centred” approach to office evaluation is most appropriate for office workers with varying job tasks and allows the end‐user or occupier perspective to be established.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/14630010710845730",
+"source": {
+"display_name": "Journal of Corporate Real Estate"
+}
+}
+},
+{
+"id": "https://openalex.org/W7108083661",
+"title": "Information displays vs. the office stapler",
+"publication_year": 1991,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1002/j.2637-496x.1991.tb06083.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kenneth I. Werner"
+}
+}
+],
+"abstract": "There is a staggering difference between business documents — the creation of which accounts for the sale of many displays — and magazines. The latter are documents that truly integrate words, photographs, and graphics. The resulting communication — at its most skillful — is powerful and convincing, even if its goal is no more earth-shaking than the selling of underwear. The text and graphics of most business and government documents, on the other hand, are still “integrated with a stapler,” as Bellcore's Stephen Walters comments in an article that appeared in the September issue of IEEE Communications Magazine. The tools for performing this integration electronically exist now, but they are not yet convenient enough for casual business use. In addition, file sizes for good-quality scanned photographs remain dauntingly large — although JPEG (see Information Display, July/August 1991) will help substantially when it is broadly implemented — and high-quality scanners are still relatively expensive. Of course, business and government documents should not look like consumer magazines. (For one thing, it takes a lot of hours from highly skilled professionals to perform that level of integration well.) But it is inevitable that we will be doing more and more integration on the screen and less and less with Stephen Walters' stapler. And that will intensify the trend to bigger displays with more pixels. Buyers will have to trade these features off against cost and — in those applications where they are important — bulk, weight, and power consumption. But the recent trend to 16– and 17–in. extended-VGA CRT displays for PCs is already well established, and prices will continue to decrease as traditionally lower-cost manufacturers increasingly pick up the production of advanced displays and as manufacturers generally move along the production curve. We have already seen the suggested list prices of 16– and 17–in. EVGA displays drop below $1500, with some street prices below $1000. Similarly, manufacturers of large high-resolution monochrome displays are reporting good business; plasma and EL manufacturers are flirting with larger “workstation” displays; and makers of 10-in. LCDs are trying to shoehorn more pixels into their “notebook”-defined dimensions. Even for those of us who are not yet inclined to throw out our staplers, there is every reason to expect the trend to continue.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/j.2637-496x.1991.tb06083.x",
+"source": {
+"display_name": "Information Display"
+}
+}
+},
+{
+"id": "https://openalex.org/W1981471617",
+"title": "Impact of workplace connectivity on office productivity",
+"publication_year": 2008,
+"cited_by_count": 133,
+"doi": "https://doi.org/10.1108/14630010810925145",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barry Haynes"
+}
+}
+],
+"abstract": "Purpose This paper aims to establish if office occupiers, who adopt different work patterns, can be segmented based on differences of perceived productivity with regards to the physical environment and the behavioural environment. Design/methodology/approach Components of office productivity were used in an office productivity model with categorical data enabling a unique opportunity to undertake an analysis of office occupiers by work process type. Findings The four distinct evaluative components used were comfort, office layout, interaction and distraction. The components were subsequently used for more detailed statistical analysis. This study establishes that statistical differences exist between the work styles under investigation. Research limitations/implications This research establishes that to truly appreciate office productivity there is a need to further understand the way that people work in offices and their specific requirements. The matching of office occupier need with space provision can only be achieved if the office occupier is involved in the creation of the office solution. Originality/value This study demonstrates that there is a need to consider how the office environment matches the work patterns of the office occupiers. This understanding of how the office works could be considered as establishing the office landscape or “officescape”.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/14630010810925145",
+"source": {
+"display_name": "Journal of Corporate Real Estate"
+}
+}
+},
+{
+"id": "https://openalex.org/W1980859992",
+"title": "The influence of office type on satisfaction and perceived productivity support",
+"publication_year": 2014,
+"cited_by_count": 413,
+"doi": "https://doi.org/10.1108/jfm-02-2013-0011",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Iris De Been"
+}
+},
+{
+"author": {
+"display_name": "M. Beijer"
+}
+}
+],
+"abstract": "Purpose – The aim of this research is to determine whether the type of office environment has an impact on satisfaction with the office environment and productivity support. Design/methodology/approach – Three office types that are most common in The Netherlands were distinguished: individual and shared room offices, combi offices and flex offices. 11,799 respondents filled out a questionnaire measuring satisfaction with the work environment and its contribution to productivity. Findings – Regression analysis was used to investigate whether these factors were influenced by office type. Results show that office type is a significant predictor. While in combi and flex offices people can choose to work at diverse workspaces, people evaluate productivity support, concentration and privacy less positive than people working in individual and shared room offices. In combi offices, but not in flex offices, people are more satisfied with communication than in individual and shared room offices. Practical implications – Nevertheless, satisfaction with the organization explains the most variance with regard to satisfaction with the office environment and productivity support. Originality/value – In The Netherlands, there are a lot of office buildings with a combi or flexible office concept. The large dataset on which the comparison is based, is a real plus for the research.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/jfm-02-2013-0011",
+"source": {
+"display_name": "Journal of Facilities Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2084911717",
+"title": "The impact of the behavioural environment on office productivity",
+"publication_year": 2007,
+"cited_by_count": 118,
+"doi": "https://doi.org/10.1108/14725960710775045",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barry Haynes"
+}
+}
+],
+"abstract": "Purpose The aim of this paper is to demonstrate the role the behavioural environment plays in office productivity. Design/methodology/approach The paper reviews the literature from the occupier perspective. This approach enables a greater appreciation of the social context of offices. The review establishes the need to link work process with the office environment. It identifies the need to understand how occupiers make sense of space through personalisation. The balance between the positive interactions in the office and negative distractions are explored. Findings The review of the literature reveals that by adopting the occupier perspective potential tensions can be identified between individual, private and team‐based collaborative work areas. These tensions can have an impact on the office occupier's productivity. Originality/value This paper establishes that to ensure office environments are designed for optimum productivity; consideration needs to be given to the role of the behavioural environment. Office environments need to be designed to enhance collaboration, whilst at the same time ensure individual private work is not compromised.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/14725960710775045",
+"source": {
+"display_name": "Journal of Facilities Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2898060576",
+"title": "Productivity paradox? The impact of office redesign on employee productivity",
+"publication_year": 2018,
+"cited_by_count": 69,
+"doi": "https://doi.org/10.1108/ijppm-12-2017-0350",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Erlinda Nusron Yunus"
+}
+},
+{
+"author": {
+"display_name": "Erni Ernawati"
+}
+}
+],
+"abstract": "Purpose The purpose of this paper is twofold: first, to investigate the relationship between office redesign and employee productivity; and second to highlight the impact of privacy on work productivity across different generations. Design/methodology/approach This study examines open-office policy more comprehensively by integrating socio-behavioral and physical aspects of the office, and by using a mixed-method approach that incorporates most significant change, factor analysis and hierarchical regression analysis. Using a census method, the respondents were all consultants and trainers in an educational institution who were experiencing office design changes from a combi, cellular-like office to a more open, non-territorial office. Findings Three variables emerged as impacts of office redesign perceived by respondents: friendship, collaboration and privacy. Collaboration and privacy exert a positive influence on work productivity, while friendship does not. The relationship between privacy and work productivity is stronger for the Generation Y than for senior employees, namely, the Baby Boomers and Generation X. Research limitations/implications This study examines the impacts of office redesign in one organization. Future studies should advance the findings by empirically testing the theoretical model in broader contexts. Future studies could also enrich the literature by bringing cultural aspects into the discussion and comparing Asian-based and European or Western-based findings. Practical implications For Gen Y employees who prefer freedom, mobility and flexibility to personalization in their workplace, the open office could be a better solution for organizations that aim for both work productivity and efficiency. Originality/value This study provides an empirical value by using a mixed method of qualitative and quantitative research. This study further contrasts the different perspectives of an office redesign between younger and older generations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/ijppm-12-2017-0350",
+"source": {
+"display_name": "International Journal of Productivity and Performance Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2411729288",
+"title": "Occupant productivity and office indoor environment quality: A review of the literature",
+"publication_year": 2016,
+"cited_by_count": 1080,
+"doi": "https://doi.org/10.1016/j.buildenv.2016.06.001",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yousef M. Alhorr"
+}
+},
+{
+"author": {
+"display_name": "Mohammed Arif"
+}
+},
+{
+"author": {
+"display_name": "Amit Kant Kaushik"
+}
+},
+{
+"author": {
+"display_name": "Ahmed Mazroei"
+}
+},
+{
+"author": {
+"display_name": "Martha C. Katafygiotou"
+}
+},
+{
+"author": {
+"display_name": "Esam Elsarrag"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.buildenv.2016.06.001",
+"source": {
+"display_name": "Building and Environment"
+}
+}
+},
+{
+"id": "https://openalex.org/W1973847368",
+"title": "Thermal Effects on Office Productivity",
+"publication_year": 2005,
+"cited_by_count": 47,
+"doi": "https://doi.org/10.1177/154193120504900807",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alan Hedge"
+}
+},
+{
+"author": {
+"display_name": "Wafa Sakr"
+}
+},
+{
+"author": {
+"display_name": "Anshu Agarwal"
+}
+}
+],
+"abstract": "A field study was conducted to investigate the associations between indoor thermal conditions and productivity for computer workers in an insurance company. Thermal environment conditions and productivity were logged every 15 minutes for 9 women workers for 16 consecutive work days. Results showed an association between thermal conditions and productivity, which was highest when conditions fell in a thermal comfort zone and lowest when conditions fell below this zone. The findings have important implications for the design and management of workplaces.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/154193120504900807",
+"source": {
+"display_name": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting"
+}
+}
+},
+{
+"id": "https://openalex.org/W4206362416",
+"title": "Office productivity",
+"publication_year": 1993,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1108/eum0000000002711",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barrie Daniels"
+}
+}
+],
+"abstract": "Considers the application of ′work study′ processes – typically used to analyse factory work‐to office environments. Recommends the basic procedure of method study and proposes a method for form design and control and office layout. Concludes that ′work study′ remain just as valid as business process re‐engineering for studies carried out in office environments.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/eum0000000002711",
+"source": {
+"display_name": "International Journal of Productivity and Performance Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2912222418",
+"title": "Office productivity",
+"publication_year": 1986,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.3233/isu-1986-62-304",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Frank Lekanne Deprez"
+}
+}
+],
+"abstract": "The results of a literature study on white collar / office productivity are presented. Traditional methods regarding the measurement of productivity in an office environment have focused on the efficiency rather than the effectiveness (quality, timeliness) aspects of the office. McDonald & Conrath's concept of total office productivity includes both aspects. Although this method can be considered as the first real attempt to measure office productivity in a comprehensive way, much work must be done to operationalize the given methodology.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3233/isu-1986-62-304",
+"source": {
+"display_name": "Information Services & Use"
+}
+}
+},
+{
+"id": "https://openalex.org/W2030734522",
+"title": "Impact of sustainable office buildings on occupant's comfort and productivity",
+"publication_year": 2013,
+"cited_by_count": 247,
+"doi": "https://doi.org/10.1108/jcre-01-2013-0004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Annika Feige"
+}
+},
+{
+"author": {
+"display_name": "Holger Wallbaum"
+}
+},
+{
+"author": {
+"display_name": "Marcel Janser"
+}
+},
+{
+"author": {
+"display_name": "Lukas Windlinger Inversini"
+}
+}
+],
+"abstract": "Purpose The purpose of this paper is to research the impact of sustainable office buildings on occupant's comfort and self‐assessed performance and work engagement. Design/methodology/approach The research consists in an empirical study of 18 office buildings and is based on survey data from almost 1,500 employees. Findings The study shows that the building itself has a clear impact on the comfort level of the building user. Also, the positive impact of certain features, such as operable windows and the absence of air conditioning, can be clearly identified. While productivity is not directly correlated to comfort levels, work engagement is. Generally, the analysis shows that specific building aspects seem to have an influence on user comfort and with that, also an impact on productivity; however, this impact appears to be limited. Originality/value This is a very important insight since this shows the connection between employee and company and thus demonstrates that a high user comfort can reduce the turnover rate of employees. Therefore, additional planning towards user comfort and social sustainability can be shown to yield real returns.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/jcre-01-2013-0004",
+"source": {
+"display_name": "Journal of Corporate Real Estate"
+}
+}
+},
+{
+"id": "https://openalex.org/W1980812736",
+"title": "Productivity in the office",
+"publication_year": 1974,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1108/eb001820",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William Walsh ACIS MISM"
+}
+}
+],
+"abstract": "As part of a research into flexible working hours in offices, the question ‘Has it improved productivity?’ was put to a number of executives. Their replies form the basis of the material in this article.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/eb001820",
+"source": {
+"display_name": "Education + Training"
+}
+}
+},
+{
+"id": "https://openalex.org/W2088582758",
+"title": "Effects of environmental colour on males and females: A red or white or green office",
+"publication_year": 1990,
+"cited_by_count": 212,
+"doi": "https://doi.org/10.1016/0003-6870(90)90197-6",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nancy Panak Kwallek"
+}
+},
+{
+"author": {
+"display_name": "C.M. Lewis"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0003-6870(90)90197-6",
+"source": {
+"display_name": "Applied Ergonomics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2586058283",
+"title": "Workplace productivity and office type: An evaluation of office occupier differences based on age and gender",
+"publication_year": 2017,
+"cited_by_count": 182,
+"doi": "https://doi.org/10.1108/jcre-11-2016-0037",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barry Haynes"
+}
+},
+{
+"author": {
+"display_name": "Louise Suckley"
+}
+},
+{
+"author": {
+"display_name": "Nick Nunnington"
+}
+}
+],
+"abstract": "Open-plan office environments are considered to offer workplace productivity benefits because of the opportunities that they create for interaction and knowledge exchange, but more recent research has highlighted noise, distraction and loss of privacy as significant productivity penalties with this office layout. This study aims to investigate if the purported productivity benefits of open plan outweigh the potential productivity penalties.,Previous research suggests that office environments are experienced differently according to the gender and age of the occupier across both open-plan and enclosed configurations. Empirical research undertaken with office occupiers in the Middle East (N = 220) led to evaluations to establish the impact different offices had on perceived productivity. Factor analysis was used to establish five underlying components of office productivity. The five factors are subsequently used as the basis for comparison between office occupiers based on age, gender and office type.,This research shows that benefits and penalties to workplace productivity are experienced equally across open-plan and enclosed office environments. The greatest impact on perceived workplace productivity however was availability of a variety of physical layouts, control over interaction and the “downtime” offered by social interaction points. Male occupiers and those from younger generations were also found to consider the office environment to have more of a negative impact on their perceived workplace productivity compared to female and older occupiers.,The originality of this paper is that it develops the concept of profiling office occupiers with the aim of better matching office provision. This paper aims to establish different occupier profiles based on age, gender and office type. Data analysis techniques such as factor analysis and t-test analysis identify the need for different spaces so that occupiers can choose the most appropriate space to best undertake a particular work task. In addition, it emphasises the value that occupiers place on “downtime” leading to the need for appropriate social space.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/jcre-11-2016-0037",
+"source": {
+"display_name": "Journal of Corporate Real Estate"
+}
+}
+},
+{
+"id": "https://openalex.org/W2015016744",
+"title": "Indoor Temperature, Productivity, and Fatigue in Office Tasks",
+"publication_year": 2007,
+"cited_by_count": 119,
+"doi": "https://doi.org/10.1080/10789669.2007.10390975",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shin‐ichi Tanabe"
+}
+},
+{
+"author": {
+"display_name": "Naoe Nishihara"
+}
+},
+{
+"author": {
+"display_name": "Masaoki Haneda"
+}
+}
+],
+"abstract": "The current status of Japanese office buildings is taken as an example and the balance of environmental concerns and office productivity are discussed. To promote the effort for energy conservation, it is important to estimate the indoor environmental quality from the aspect of office workers' productivity. Our experiments on the effect of moderately high temperature on productivity are noted. They showed that the effects of thermal environment on task performance were contradictory among the task types. However, the subjects complained of the feeling of mental fatigue more, and more cerebral blood flow was required to maintain the same level of task performance in the hot condition than at a thermal neutral condition. For evaluating task performance, the cost of maintaining performance, namely, fatigue and mental effort, is important in evaluating and predicting productivity. For long periods of exposure, indoor air temperature has effects on workers' performance.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/10789669.2007.10390975",
+"source": {
+"display_name": "Science and Technology for the Built Environment"
+}
+}
+},
+{
+"id": "https://openalex.org/W2087902052",
+"title": "Effects of Office Interior Color on Workers' Mood and Productivity",
+"publication_year": 1988,
+"cited_by_count": 199,
+"doi": "https://doi.org/10.2466/pms.1988.66.1.123",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nancy Panak Kwallek"
+}
+},
+{
+"author": {
+"display_name": "Carol M. Lewis"
+}
+},
+{
+"author": {
+"display_name": "Ann S. Robbins"
+}
+}
+],
+"abstract": "The experiment was designed to examine the effects of a red versus a blue office environment on a typing task and mood. Empirical evidence in this area is sparse, but the prevailing view is that “warm” colors ate more arousing than “cool” colors. The 36 paid subjects were given the task of typing business forms for 20 min. in either a monochromatic red or blue office space and then asked to fill out the Eight State Questionnaire. In the second half of the experiment, subjects either returned to the same-colored office or moved to the different-colored office where the same procedure was followed but with alternate business forms and an alternate form of the questionnaire. Significant main effects found were for the number of errors made on the typing task; the subjects who moved to the different-colored office made more errors than those subjects who remained in the same-colored office. On the questionnaire, group differences were not statistically significant, but the mean anxiety and stress scores were higher for the subjects who remained in the red office, the mean depression score was higher for the subjects who remained in the blue office, and the mean arousal score was higher for those subjects who switched to the different-colored office.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2466/pms.1988.66.1.123",
+"source": {
+"display_name": "Perceptual and Motor Skills"
+}
+}
+},
+{
+"id": "https://openalex.org/W2002280950",
+"title": "Productivity and office quality",
+"publication_year": 1990,
+"cited_by_count": 11,
+"doi": "https://doi.org/10.1108/eum0000000002104",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Adrian Leaman"
+}
+}
+],
+"abstract": "Argues that the assumption that raising the standard of the work environment will automatically raise productivity is not necessarily the case. Considers the role of management practice within the relationship: good management begets good office design. Describes a body of research that supports this thesis. Provides an overall strategy for improving office environments.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/eum0000000002104",
+"source": {
+"display_name": "Facilities"
+}
+}
+},
+{
+"id": "https://openalex.org/W47196088",
+"title": "Promoting Health and Productivity in the Computerized Office",
+"publication_year": 1990,
+"cited_by_count": 47,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Steven L. Sauter"
+}
+},
+{
+"author": {
+"display_name": "Marvin J. Dainoff"
+}
+},
+{
+"author": {
+"display_name": "Michael Smith"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dl.acm.org/citation.cfm?id=108362",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2767284587",
+"title": "The Effect of Musculoskeletal Problems on Fatigue and Productivity of Office Personnel",
+"publication_year": 2017,
+"cited_by_count": 130,
+"doi": "https://doi.org/10.15167/2421-4248/jpmh2017.58.3.785",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hadi Daneshmandi"
+}
+},
+{
+"author": {
+"display_name": "Alireza Choobineh"
+}
+},
+{
+"author": {
+"display_name": "Haleh Ghaem"
+}
+},
+{
+"author": {
+"display_name": "Mehdi Alhamd"
+}
+},
+{
+"author": {
+"display_name": "Anahita Fakherpour"
+}
+}
+],
+"abstract": "INTRODUCTION: Work-related Musculoskeletal Disorders (WMSDs) can impact on fatigue and productivity of office workers. This study aimed to investigate the effect of musculoskeletal problems on fatigue and productivity among office personnel. METHODS: This study was performed on 101 Iranian office workers. Data were gathered through a demographic questionnaire, Nordic Musculoskeletal Questionnaire, Numeric Rating Scale, Persian version of Multidimensional Assessment of Fatigue Scale, and Persian version of Health and Work Questionnaire. RESULTS: The results revealed that the highest prevalence rates of musculoskeletal symptoms in the past week were related to neck (41.6%), lower back (41.6%), and shoulders (40.6%). The mean score of discomfort/pain was 1.67, 1.55, and 1.31 in the neck, lower back, and shoulders, respectively. Additionally, the severity of discomfort/pain in neck, shoulders, lower back, and thighs was correlated to total fatigue. The severity of discomfort/pain in neck, lower back, buttock, and thighs was also correlated to the concentration/focus subscale of productivity. CONCLUSIONS: Improvement of working conditions is suggested to reduce musculoskeletal problems and fatigue and enhance productivity.",
+"primary_location": {
+"landing_page_url": "https://www.jpmh.org/index.php/jpmh/article/view/785",
+"source": {
+"display_name": "Journal of preventive medicine and hygiene"
+}
+}
+},
+{
+"id": "https://openalex.org/W3128296406",
+"title": "Productivity in the Office and the Factory",
+"publication_year": 1995,
+"cited_by_count": 5,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jaak Jurison"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.amazon.com/Productivity-Factory-Decision-Operations-Management/dp/0877097518",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2138054951",
+"title": "The effect of high correlated colour temperature office lighting on employee wellbeing and work performance",
+"publication_year": 2007,
+"cited_by_count": 471,
+"doi": "https://doi.org/10.1186/1740-3391-5-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter R Mills"
+}
+},
+{
+"author": {
+"display_name": "Susannah Tomkins"
+}
+},
+{
+"author": {
+"display_name": "Luc J. M. Schlangen"
+}
+}
+],
+"abstract": "BACKGROUND: The effects of lighting on the human circadian system are well-established. The recent discovery of 'non-visual' retinal receptors has confirmed an anatomical basis for the non-image forming, biological effects of light and has stimulated interest in the use of light to enhance wellbeing in the corporate setting. METHODS: A prospective controlled intervention study was conducted within a shift-working call centre to investigate the effect of newly developed fluorescent light sources with a high correlated colour temperature (17000 K) upon the wellbeing, functioning and work performance of employees. Five items of the SF-36 questionnaire and a modification of the Columbia Jet Lag scale, were used to evaluate employees on two different floors of the call centre between February and May 2005. Questionnaire completion occurred at baseline and after a three month intervention period, during which time one floor was exposed to new high correlated colour temperature lighting and the other remained exposed to usual office lighting. Two sided t-tests with Bonferroni correction for type I errors were used to compare the characteristics of the two groups at baseline and to evaluate changes in the intervention and control groups over the period of the study. RESULTS: Individuals in the intervention arm of the study showed a significant improvement in self-reported ability to concentrate at study end as compared to those within the control arm (p < 0.05). The mean individual score on a 5 point Likert scale improved by 36.8% in the intervention group, compared with only 1.7% in the control group. The majority of this improvement occurred within the first 7 weeks of the 14 week study. Substantial within group improvements were observed in the intervention group in the areas of fatigue (26.9%), alertness (28.2%), daytime sleepiness (31%) and work performance (19.4%), as assessed by the modified Columbia Scale, and in the areas of vitality (28.4%) and mental health (13.9%), as assessed by the SF-36 over the study period. CONCLUSION: High correlated colour temperature fluorescent lights could provide a useful intervention to improve wellbeing and productivity in the corporate setting, although further work is necessary in quantifying the magnitude of likely benefits.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1186/1740-3391-5-2",
+"source": {
+"display_name": "Journal of Circadian Rhythms"
+}
+}
+},
+{
+"id": "https://openalex.org/W2004958257",
+"title": "Unionization and Productivity in Office Building and School Construction",
+"publication_year": 1986,
+"cited_by_count": 73,
+"doi": "https://doi.org/10.1177/001979398603900202",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Steven G. Allen"
+}
+}
+],
+"abstract": "This study examines the difference in productivity between union and nonunion contractors in the construction industry within two samples, one of 83 commercial office buildings completed in 1973-74 and the other of 68 elementary and secondary schools completed in 1972. An analysis that includes controls for differences in capital-labor ratios, observable labor quality, region, and building characteristics shows that union productivity in the office building projects was at least 30 percent higher than nonunion productivity, measured in terms of square feet of floor space completed per hour worked; and from zero to 20 percent higher in school projects, measured in physical units and value added, respectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/001979398603900202",
+"source": {
+"display_name": "Industrial and Labor Relations Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4256522632",
+"title": "Measuring office productivity",
+"publication_year": 1984,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1016/0011-684x(84)90418-0",
+"type": "other",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0011-684x(84)90418-0",
+"source": {
+"display_name": "Data Processing"
+}
+}
+},
+{
+"id": "https://openalex.org/W4243972418",
+"title": "Productivity and the Office Environment",
+"publication_year": 1991,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1108/eb006523",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "Many people say that their productivity at work is affected by their office environment. People think that their offices make them perform less well. The data here show that over 70 per cent of respondents in each of the six study buildings believed that their productivity was adversely affected. The results are for self‐assessments. Performance is not measured directly because it is impossible to assess it across the broad spectrum of all office work. Other results encourage the belief that office productivity is at least partly building‐related.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/eb006523",
+"source": {
+"display_name": "Facilities"
+}
+}
+},
+{
+"id": "https://openalex.org/W85068727",
+"title": "Productivity Shortcomings in the Office",
+"publication_year": 1984,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1007/978-3-642-82062-5_6",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eberhard Witte"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-642-82062-5_6",
+"source": {
+"display_name": "Telecommunications"
+}
+}
+},
+{
+"id": "https://openalex.org/W2744160665",
+"title": "Productivity in the office and the factory",
+"publication_year": 2005,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "P. T. A. Gray"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://openlibrary.telkomuniversity.ac.id/home/catalog/id/4017/slug/productivity-in-the-office-and-the-factory.html",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4250670868",
+"title": "Office productivity solutions",
+"publication_year": 2000,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1108/f.2000.06918aab.029",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1108/f.2000.06918aab.029",
+"source": {
+"display_name": "Facilities"
+}
+}
+},
+{
+"id": "https://openalex.org/W7144871509",
+"title": "IT Infrastructure and Productivity in Office",
+"publication_year": 2001,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "ja",
+"authorships": [
+{
+"author": {
+"display_name": "靖洋 古川"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://kwansei.repo.nii.ac.jp/records/21670",
+"source": {
+"display_name": "Institutional Repositories DataBase (IRDB)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2410143951",
+"title": "Productivity in the dental office.",
+"publication_year": 1979,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Helen C. Gift"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/317660",
+"source": {
+"display_name": "PubMed"
+}
+}
+}
+],
+"most_cited": []
+}

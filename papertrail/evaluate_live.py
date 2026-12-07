@@ -18,6 +18,13 @@ The first twelve questions are the ones the search was tuned on, so their number
 ones marked "held_out" were written afterwards and nothing may be tuned on them; they are
 reported separately.
 
+The ones marked "floor_tuning" were written to set the relevance floor, after a made-up question
+came back with five papers. Eight are made up and should show nothing. Nine are "word traps":
+real questions with a word that also belongs to another subject (intermittent fasting, and
+intermittent exercise). Those have no landmarks; "on_subject" and "trap" are patterns, and a
+result is counted as off the subject when it doesn't match the first, or matches the second
+without the first in its title. A rough count, there to be read next to the titles.
+
 So that a run costs no requests and gives the same answer twice, what OpenAlex returned for each
 question is kept in eval/live_pools/ and the run reads that, ranking as of the year it was
 fetched. A question with no stored candidates is listed as not yet fetched and not scored.
@@ -31,6 +38,7 @@ when that has gone too far; reading the top five for each question in the report
 
 import argparse
 import json
+import re
 import time
 from datetime import date
 
@@ -146,6 +154,22 @@ def is_landmark(title: str, landmark: str) -> bool:
     return ":" in landmark and found.startswith(wanted + " ")
 
 
+def off_subject(item: dict, papers: list[dict]) -> int:
+    """How many of these results a word-trap question's patterns call off the subject. 0 for any other question."""
+    if "on_subject" not in item:
+        return 0
+
+    def on(text: str) -> bool:
+        return bool(re.search(item["on_subject"], text, re.IGNORECASE))
+
+    off = 0
+    for paper in papers:
+        everything = f"{paper['title']} {paper['abstract']}"
+        trapped = bool(re.search(item["trap"], everything, re.IGNORECASE)) and not on(paper["title"])
+        off += trapped or not on(everything)
+    return off
+
+
 def score_question(item: dict, pool_titles: list[str], ranked_titles: list[str]) -> dict:
     landmarks = item.get("landmarks", [])
     first = next((i + 1 for i, title in enumerate(ranked_titles) if any(is_landmark(title, wanted) for wanted in landmarks)), None)
@@ -153,6 +177,7 @@ def score_question(item: dict, pool_titles: list[str], ranked_titles: list[str])
         "question": item["question"],
         "field": item["field"],
         "held_out": bool(item.get("held_out")),
+        "floor_tuning": bool(item.get("floor_tuning")),
         "expect_empty": bool(item.get("expect_empty")),
         "landmarks": len(landmarks),
         "in_pool": sum(any(is_landmark(title, wanted) for title in pool_titles) for wanted in landmarks),
@@ -160,6 +185,21 @@ def score_question(item: dict, pool_titles: list[str], ranked_titles: list[str])
         "first_rank": first,
         "shown": len(ranked_titles),
         "top": ranked_titles[:TOP],
+    }
+
+
+def summarise_floor(rows: list[dict]) -> dict:
+    """The counts for the questions the relevance floor was set on: the made-up ones and the word traps."""
+    made_up = [row for row in rows if row["expect_empty"]]
+    traps = [row for row in rows if not row["expect_empty"]]
+    return {
+        "made_up": len(made_up),
+        "made_up_empty": sum(row["shown"] == 0 for row in made_up),
+        "made_up_papers_shown": sum(row["shown"] for row in made_up),
+        "word_traps": len(traps),
+        "word_traps_answered": sum(row["shown"] > 0 for row in traps),
+        "top_results": sum(len(row["top"]) for row in traps),
+        "top_results_off_subject": sum(row.get("off_subject", 0) for row in traps),
     }
 
 
@@ -183,8 +223,9 @@ def summarise(rows: list[dict]) -> dict:
 def evaluate() -> tuple[dict, list[dict]]:
     """Score every question that has stored candidates. Returns the summaries and a row per question.
 
-    The summaries are for the tuning set ("tuned") and the held-out set ("held_out"), with the
-    questions not yet fetched and the number of pools fetched with an earlier query beside them.
+    The summaries are for the tuning set ("tuned"), the held-out set ("held_out") and the
+    questions the relevance floor was set on ("floor"), with the questions not yet fetched and
+    the number of pools fetched with an earlier query beside them.
     """
     rows, not_fetched, earlier_query = [], [], 0
     for number, item in enumerate(load_questions()):
@@ -196,10 +237,12 @@ def evaluate() -> tuple[dict, list[dict]]:
         pool = live.merge_candidates(candidates_from_stored(stored))
         # As of the year the candidates were fetched: citations a year are counted to then
         ranked = live.rank(item["question"], pool, this_year=int(stored["fetched"][:4]))
-        rows.append(score_question(item, [c.paper.title for c in pool], [paper["title"] for paper in ranked]))
+        row = score_question(item, [c.paper.title for c in pool], [paper["title"] for paper in ranked])
+        rows.append({**row, "off_subject": off_subject(item, ranked[:TOP])})
     summary = {
-        "tuned": summarise([row for row in rows if not row["held_out"]]),
+        "tuned": summarise([row for row in rows if not row["held_out"] and not row["floor_tuning"]]),
         "held_out": summarise([row for row in rows if row["held_out"]]),
+        "floor": summarise_floor([row for row in rows if row["floor_tuning"]]),
         "not_fetched": not_fetched,
         "earlier_query": earlier_query,
     }
@@ -238,6 +281,21 @@ def report(summary: dict, rows: list[dict]) -> str:
     ]
     if held_out["questions"] or held_out["should_be_empty"]:
         lines += [f"{held_out['questions']} questions with {held_out['landmarks']} landmark papers, written after the tuning and never tuned on.", "", *table(held_out)]
+    floor = summary["floor"]
+    if floor["made_up"] or floor["word_traps"]:
+        lines += [
+            "## The questions the relevance floor was set on",
+            "",
+            f"{floor['made_up']} made-up questions nobody has written about, and {floor['word_traps']} real questions with a word that also belongs to another subject. "
+            "The floor and the weight of citations were adjusted while looking at these.",
+            "",
+            f"Made-up questions that came back empty, as they should: {floor['made_up_empty']} of {floor['made_up']} ({floor['made_up_papers_shown']} papers shown between them)",
+            "",
+            f"Word-trap questions that were answered: {floor['word_traps_answered']} of {floor['word_traps']}",
+            "",
+            f"Of their top {TOP} results, off the subject by the questions' own patterns: {floor['top_results_off_subject']} of {floor['top_results']}",
+            "",
+        ]
     if summary["not_fetched"]:
         lines += [f"Not yet fetched, so not scored: {len(summary['not_fetched'])} questions. `python -m papertrail.evaluate_live --fetch-missing` asks OpenAlex for them, two requests a question.", ""]
     if summary["earlier_query"]:
@@ -249,7 +307,10 @@ def report(summary: dict, rows: list[dict]) -> str:
     for row in rows:
         if row["expect_empty"]:
             outcome = "nothing shown, as it should be" if not row["shown"] else f"{row['shown']} papers shown where none should be"
-            lines += [f"## {row['question']}", "", f"{row['field']}; held out; nobody has written about this; {outcome}.", ""]
+            which = "the floor was set on this" if row["floor_tuning"] else "held out"
+            lines += [f"## {row['question']}", "", f"{row['field']}; {which}; nobody has written about this; {outcome}.", ""]
+        elif row["floor_tuning"]:
+            lines += [f"## {row['question']}", "", f"{row['field']}; the floor was set on this; {row['shown']} papers above the relevance floor; {row.get('off_subject', 0)} of the top {len(row['top'])} off the subject.", ""]
         else:
             rank = f"first landmark at {row['first_rank']}" if row["first_rank"] else "no landmark shown"
             held = "held out; " if row["held_out"] else ""

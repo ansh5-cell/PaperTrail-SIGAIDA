@@ -1,0 +1,979 @@
+{
+"question": "Can listening to bagpipes cure hiccups in horses?",
+"terms": [
+"listening",
+"bagpipes",
+"cure",
+"hiccups",
+"horses"
+],
+"required": [
+"listening",
+"bagpipes",
+"cure",
+"hiccups",
+"horses"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W1975676243",
+"title": "Hiccups: Causes and Cures",
+"publication_year": 1985,
+"cited_by_count": 207,
+"doi": "https://doi.org/10.1097/00004836-198512000-00021",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "James H. Lewis"
+}
+}
+],
+"abstract": "Hiccups result from a wide variety of conditions that act on the supraspinal hiccup center or that stimulate or disinhibit the limbs of its reflex arc. While scores of hiccup remedies have been reported over the centuries, no single \"cure\" stands out as being the most effective. Measures that stimulate the uvula or pharynx or disrupt diaphragmatic (respiratory) rhythm are simple to use and often help to speed the end of a bout of otherwise benign, self-limited hiccups. Such manueuvers may also terminate persistent hiccups. Drug therapy usually becomes necessary for more intractable hiccups; chlorpromazine and metoclopramide being two of the most widely employed agents for this purpose. Physical disruption of the phrenic nerve, hypnosis, and acupuncture are other modes of therapy that have been used in severe cases. Because so many reports of hiccup \"cures\" are based on anecdotal experience rather than controlled clinical studies, I review the available treatments to provide a rational approach for the management of hiccups.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1097/00004836-198512000-00021",
+"source": {
+"display_name": "Journal of Clinical Gastroenterology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1495500776",
+"title": "Curing Cognitive Hiccups: A Defense Of The Extended Mind",
+"publication_year": 2007,
+"cited_by_count": 184,
+"doi": "https://doi.org/10.5840/jphil2007104426",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andy Clark"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5840/jphil2007104426",
+"source": {
+"display_name": "The Journal of Philosophy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2522361918",
+"title": "Listening to Horses",
+"publication_year": 2016,
+"cited_by_count": 81,
+"doi": "https://doi.org/10.1163/15685306-12341426",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Katherine L. Dashper"
+}
+}
+],
+"abstract": "The involvement of nonhuman animals in human sport and leisure raises questions about the ethics of animal use (and sometimes abuse) for human pleasure. This article draws on a multispecies ethnography of amateur riding in the United Kingdom to consider some ways in which human participants try to develop attentive relationships with their equine partners. An ethical praxis of paying attention to horses as individual, sentient beings with intrinsic value beyond their relation to human activities can lead to the development of mutually rewarding interspecies relationships and partnerships within sport. However, these relationships always develop within the context of human-centric power relations that position animals as vulnerable subjects, placing moral responsibility on humans to safeguard animal interests in human sport and leisure.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1163/15685306-12341426",
+"source": {
+"display_name": "Society and Animals"
+}
+}
+},
+{
+"id": "https://openalex.org/W4239031516",
+"title": "Hiccup Cures",
+"publication_year": 1950,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.2307/1496601",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William D. Funk"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1496601",
+"source": {
+"display_name": "Western Folklore"
+}
+}
+},
+{
+"id": "https://openalex.org/W4302148987",
+"title": "Cure for Hiccups.",
+"publication_year": 1849,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7895171/",
+"source": {
+"display_name": "PubMed Central"
+}
+}
+},
+{
+"id": "https://openalex.org/W7205548410",
+"title": "Hiccup Cures",
+"publication_year": 2013,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Emily Vidmar"
+}
+}
+],
+"abstract": "This paper is about the folklore of hiccup cures. It gives several examples of cures and finds patterns in them. This paper compares where people have learned them and shows the culture and tradition of these hiccup cures.",
+"primary_location": {
+"landing_page_url": "http://cdm15999.contentdm.oclc.org/cdm/ref/collection/folklore/id/46",
+"source": {
+"display_name": "Digital Collections at BYU"
+}
+}
+},
+{
+"id": "https://openalex.org/W4246454995",
+"title": "To Cure the Hiccup",
+"publication_year": 1848,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1038/scientificamerican10071848-18d",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/scientificamerican10071848-18d",
+"source": {
+"display_name": "Scientific American"
+}
+}
+},
+{
+"id": "https://openalex.org/W4295852078",
+"title": "Hiccup cure",
+"publication_year": 2022,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1016/s0262-4079(22)01599-8",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0262-4079(22)01599-8",
+"source": {
+"display_name": "The New Scientist"
+}
+}
+},
+{
+"id": "https://openalex.org/W4231713133",
+"title": "Cure for Hiccups",
+"publication_year": 1852,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1038/scientificamerican04171852-248d",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/scientificamerican04171852-248d",
+"source": {
+"display_name": "Scientific American"
+}
+}
+},
+{
+"id": "https://openalex.org/W3015306735",
+"title": "Persistent Hiccup Cured by Amantadine",
+"publication_year": 1988,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.1056/nejm198803173181118",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "J. J. M. Askenasy"
+}
+},
+{
+"author": {
+"display_name": "M Boiangiu"
+}
+},
+{
+"author": {
+"display_name": "Shiri Davidovitch"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1056/nejm198803173181118",
+"source": {
+"display_name": "New England Journal of Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W2113293934",
+"title": "The listening cure",
+"publication_year": 2009,
+"cited_by_count": 42,
+"doi": "https://doi.org/10.1080/10304310903003288",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Justine Lloyd"
+}
+}
+],
+"abstract": "This article explores how the recent problematization of listening can be understood as a form of therapy beyond politics, and outlines some strategies for counteracting this tendency. Departing from Claus Offe's observation that increasingly the state addresses policy not to ‘constituted collective actors, but directly to the everyday life praxis of individuals … [giving] the impression that the state is incapable of steering, or that conditions in its problem environment are irremediable’, I ask whether listening in and of itself is being offered as a ‘remedy’, and for what? Susan Bickford's attention to listening as ‘communicative interaction’ and Roger Silverstone's interest in the mediation of everyday life both raise the possibility of listening as a sort of symptom and panacea to social discord. I suggest that the historical formation of practices of listening around management point to a need for a new, culturally historical approach to understanding contemporary anxieties over representation and reception. The question of ‘listening’ rather than ‘speaking’ positions in a mediated society underpins these changing social dynamics, which challenge established frameworks of rights, responsibilities and social action. The earwitness makes no effort to look, but he hears all the better. He comes, halts, huddles unnoticed in a corner, peers into a book or display, hears whatever is to be heard, and moves away untouched and absent. One would think he was not there for he is such an expert at vanishing. He is already somewhere else, he is already listening again, he knows all the places where there is something to be heard, stows it nicely away, and forgets nothing. Elias Canetti, Earwitness, 43",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/10304310903003288",
+"source": {
+"display_name": "Continuum"
+}
+}
+},
+{
+"id": "https://openalex.org/W4235741072",
+"title": "Cure for intractable hiccups",
+"publication_year": 1989,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.7748/ns.4.8.14.s33",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "Phrenic nerve stimulation may be a useful treatment for intractable hiccups.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7748/ns.4.8.14.s33",
+"source": {
+"display_name": "Nursing Standard"
+}
+}
+},
+{
+"id": "https://openalex.org/W841927700",
+"title": "Horsham hiccup cured",
+"publication_year": 2005,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Antony Williams"
+}
+}
+],
+"abstract": "This article describes the new signalling arrangements installed in the area of Horsham, south-east England. A traditional 90-lever signalbox was taken out of use and control moved to an existing regional signalling centre, where a new operating position has been added. Additional points near Horsham station reduce the need for shunting moves, and signals at the station have been relocated to meet new clearance requirements. Track circuits and three- and four-aspect signals are used throughout the area, with axle counters used for train detection in long intermediate block sections. The new area contains six level crossings and is controlled by solid state interlockings.",
+"primary_location": {
+"landing_page_url": "https://trid.trb.org/view/789266",
+"source": {
+"display_name": "Modern railways"
+}
+}
+},
+{
+"id": "https://openalex.org/W2036340500",
+"title": "An Infallible Cure for Hiccups",
+"publication_year": 1966,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1001/jama.1966.03100140160055",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ashley Montagu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1001/jama.1966.03100140160055",
+"source": {
+"display_name": "JAMA"
+}
+}
+},
+{
+"id": "https://openalex.org/W1594411378",
+"title": "The man who listens to horses",
+"publication_year": 1996,
+"cited_by_count": 91,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Monty Roberts"
+}
+}
+],
+"abstract": "When Monty Roberts was thirteen years old he went off on his own to the deserts of Nevada to watch mustangs in the wild. What he learned about their methods of communication changed his life forever. The Man Who Listens to Horses reveals his deep love and understanding of horses. We learn how, through his relationship with various horses, he gradually developed the methods which enabled him to communicate with horses in their own language, a silent language of gestures similar to sign language: the unique art of the horse whisperer. According to Monty, anyone can learn the language of the horse and anyone can learn his Join-Up(R) methods. In this amazing true life book he tells you how. This is the bestselling autobiography that spread Monty Roberts' message across the world and changed his life forever. Unique and inspirational, and with a message that resonates far wider than its application to horses, it might change your life too.",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BB18366648",
+"source": {
+"display_name": "Hutchinson eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2905826216",
+"title": "Intractable hiccup cured by anaesthesia",
+"publication_year": 2013,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.21466/ac.ihcba2.2013",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Howard D. Palte"
+}
+},
+{
+"author": {
+"display_name": "Albert Bahr"
+}
+},
+{
+"author": {
+"display_name": "Lana Srur"
+}
+}
+],
+"abstract": "Summary Hiccups (singultus) are paroxysmal involuntary contractions of the diaphragm and external intercostal muscles that are terminated by abrupt closure of the glottis, and result in the production of a characteristic sound. Aside from physical and psychological distress, prolonged hiccups produce sleep and alimentary disorders. During ophthalmic surgery, hiccup‐induced head movements are troublesome for the surgeon, and expose the patient to risk of unexpected eye injury and poor surgical outcome. We describe anaesthesia in a patient with intractable, therapy‐resistant hiccup of protracted duration (18 yr) scheduled for cataract extraction. In this case, general anaesthesia (without neuromuscular blocking agents) successfully inhibited the hiccup reflex arc and induced a sustained relief of symptoms. It is a reminder that not all hiccups derive from diaphragmatic stimulation, and that general anaesthesia may offer relief in hiccup mediated via central mechanisms.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.21466/ac.ihcba2.2013",
+"source": {
+"display_name": "Anaesthesia Cases"
+}
+}
+},
+{
+"id": "https://openalex.org/W126549211",
+"title": "Curing long-lasting hiccups.",
+"publication_year": 2001,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "K Bleything"
+}
+},
+{
+"author": {
+"display_name": "C Schug"
+}
+},
+{
+"author": {
+"display_name": "L Lorenzo"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/12420496",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W2546183243",
+"title": "Hiccups: a common problem with some unusual causes and cures",
+"publication_year": 2016,
+"cited_by_count": 45,
+"doi": "https://doi.org/10.3399/bjgp16x687913",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Juan Brañuelas Quiroga"
+}
+},
+{
+"author": {
+"display_name": "José Urbano García"
+}
+},
+{
+"author": {
+"display_name": "Julio Bolaños Guedes"
+}
+}
+],
+"abstract": "Hiccups is a reflex consisting of a sudden spasmodic contraction of the diaphragm causing shaking of the inspiratory muscles of the chest and abdomen, followed by the sudden closure of the glottis, which generates a characteristic noise of air being violently expelled from the lungs. The hiccup reflex consists of the afferent limb (phrenic nerve, vagus nerve, or thoracic sympathetic fibres), the central connection (not involving a specific centre), and the efferent limb (primarily the phrenic nerve).\n\nDepending on their duration, hiccups are classified as transient hiccups (episodes lasting seconds or minutes), persistent hiccups (longer than 48 hours), and recurrent hiccups (episodes of hiccups more lasting than transient and often with frequent repetition). In most bouts of transient hiccups the aetiology is unknown. In the case of persistent hiccups the most frequent causes are gastro-oesophageal diseases (Table 1).1\n\nView this table:\n\nTable 1. \nCauses of persistent hiccups\n\n\n\nThis article describes an unusual cause of persistent hiccups and considers some of the remedies that can be used for the condition.\n\nA 68-year-old man with a history of smoking (20 pack–years) and a left upper lobe lobectomy for tuberculosis 50 years ago, came to his primary care doctor following about 10 days of persistent hiccups, malaise, and costal and lumbar pain of mild intensity. A blood test was requested and omeprazole 20 mg daily was prescribed.\n\nThe patient came back 6 days later to collect the blood test results, with symptoms persisting. The tests revealed slight leucocytosis, C-reactive protein elevation (14.29 mg/dL), erythrocyte sedimentation rate (84 mm/hr), total bilirubin (2.6 mg/dL), direct (0.7 mg/dL), indirect (1.9 mg/dL), and rheumatoid …",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3399/bjgp16x687913",
+"source": {
+"display_name": "British Journal of General Practice"
+}
+}
+},
+{
+"id": "https://openalex.org/W2117390498",
+"title": "The “cotton bud technique” as a cure for hiccups",
+"publication_year": 2009,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1007/s00405-009-0920-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "J Brostoff"
+}
+},
+{
+"author": {
+"display_name": "Jonathan Birns"
+}
+},
+{
+"author": {
+"display_name": "E. Benjamin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00405-009-0920-0",
+"source": {
+"display_name": "European Archives of Oto-Rhino-Laryngology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4232734897",
+"title": "Cardioversion for Intractable Hiccups: a Frightening Cure",
+"publication_year": 1987,
+"cited_by_count": 6,
+"doi": "https://doi.org/10.1056/nejm198704023161419",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "I F Goldenberg"
+}
+},
+{
+"author": {
+"display_name": "R P Ochi"
+}
+},
+{
+"author": {
+"display_name": "A Almquist"
+}
+},
+{
+"author": {
+"display_name": "D G Benditt"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1056/nejm198704023161419",
+"source": {
+"display_name": "New England Journal of Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W3020496946",
+"title": "Remarks on Hiccup, Its Causes, and Cure.",
+"publication_year": 1833,
+"cited_by_count": 1,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas Shortt"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5785057/",
+"source": {
+"display_name": "PubMed Central"
+}
+}
+},
+{
+"id": "https://openalex.org/W2406859570",
+"title": "Case of uncontrollable hiccup cured with ultrasonics",
+"publication_year": 1956,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "it",
+"authorships": [
+{
+"author": {
+"display_name": "D A SCALA"
+}
+},
+{
+"author": {
+"display_name": "P Trinchieri"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/13314917",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W4230107398",
+"title": "Listening Cure",
+"publication_year": 2004,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4324/9780203695524-9",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Greg Mogenson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9780203695524-9",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2939728082",
+"title": "The listening cure",
+"publication_year": 2019,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4324/9781315639581-4",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Judith Pickering"
+}
+}
+],
+"abstract": "This chapter emphasises the importance of presence and awareness in psychotherapy. It argues that a regular practice of some form of meditation is beneficial to the therapist and outlines a simple meditation practice for therapists to employ before sessions. It stresses the importance of the psychoanalytic virtues of deep listening, attention, concentration, watchfulness, resonance, attunement, contemplation, analytic reverie, equanimity, compassion, intuition and discernment. The different facets of attention are explored, particularly the combination of single-pointed concentration, spaciously abiding in the present and watchfulness.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781315639581-4",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3130628402",
+"title": "Listening for horses",
+"publication_year": 2021,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1111/acem.14240",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gabriel Swenson"
+}
+}
+],
+"abstract": "my career. They will remind me to be open to feedback from other physicians in training, no matter their current status. Lastly,",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/acem.14240",
+"source": {
+"display_name": "Academic Emergency Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W77199248",
+"title": "Practice tips. Simple method for curing hiccups.",
+"publication_year": 1999,
+"cited_by_count": 3,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "R Goldstein"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2328464/",
+"source": {
+"display_name": "PubMed Central"
+}
+}
+},
+{
+"id": "https://openalex.org/W4414310886",
+"title": "A Cure for the Hiccups by Jennifer E. Smith (review)",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1353/bcc.2025.a969981",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cassidy Russell"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1353/bcc.2025.a969981",
+"source": {
+"display_name": "Bulletin of the Center for Children's Books./Bulletin of the Center for Children's Books"
+}
+}
+},
+{
+"id": "https://openalex.org/W4242819530",
+"title": "Bagpipes",
+"publication_year": 1934,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.2307/917960",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "W. Bethell"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/917960",
+"source": {
+"display_name": "The Musical Times"
+}
+}
+},
+{
+"id": "https://openalex.org/W4239138161",
+"title": "Bagpipes",
+"publication_year": 1866,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1093/nq/s3-ix.225.328c",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ignatius"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/nq/s3-ix.225.328c",
+"source": {
+"display_name": "Notes and Queries"
+}
+}
+},
+{
+"id": "https://openalex.org/W4292199821",
+"title": "Can you recommend any hiccup cures?",
+"publication_year": 2009,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/19718785",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W7221395886",
+"title": "Benjamin Tiso, self-proclaimed hiccup curer",
+"publication_year": null,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://hdl.handle.net/2047/D20651674",
+"source": {
+"display_name": "Digital Repository Service (Northeastern University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1643452505",
+"title": "Homeomorphisms of Bagpipes",
+"publication_year": 2009,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.48550/arxiv.0910.0924",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David B. Gauld"
+}
+}
+],
+"abstract": "We investigate the mapping class group of an orientable $ω$-bounded surface. Such a surface splits, by Nyikos's Bagpipe Theorem, into a union of a bag (a compact surface with boundary) and finitely many long pipes. The subgroup consisting of classes of homeomorphisms fixing the boundary of the bag is a normal subgroup and is a homomorphic image of the product of mapping class groups of the bag and the pipes.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/0910.0924",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W1518283589",
+"title": "Fiddles and Bagpipes",
+"publication_year": 1942,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "O'Donoghue, John"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://digitalcommons.framingham.edu/bell_index/330",
+"source": {
+"display_name": "Framingham State University Digital Repository (Framingham State University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2793556103",
+"title": "Bagpipes no Musick",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1093/oso/9780198736233.003.0003",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Richard Holmes"
+}
+}
+],
+"abstract": "Allan Ramsay (1684–1758) is known chiefly as the promoter of a revival in Scots poetry. This has been seen as a form of nationalist, even Jacobite resistance to post-Union anglicization and Whiggism. Ramsay’s efforts were criticized by some for ‘barbarity’; ‘Bagpipes no Musick’ was the title of a typical attack. One of his defenders was James Arbuckle (1700-42), a Glasgow/Irish poet, a unionist Whig, whose Scottish poems included Glotta (Latin for Clyde), an extended meditation on post-Union Scotland. Arbuckle’s poems were in standard English and acknowledged the influence of Pope, Addison, and Dryden. Nevertheless Ramsay and Arbuckle exchanged friendly poetic epistles, which recognized a joint enterprise of Scottish literary improvement. This chapter considers Ramsay through his relationship with Arbuckle, exploring themes in post-Union Scots culture including the poetic use of Scots, attitudes to union, Augustanism, Horatianism, and the literary patronage of the Scottish Whigs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/oso/9780198736233.003.0003",
+"source": {
+"display_name": "Oxford University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4232922703",
+"title": "Bagpipes",
+"publication_year": 1961,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.2307/842185",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "James MacGilliuray"
+}
+},
+{
+"author": {
+"display_name": "Anthony C. Baines"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/842185",
+"source": {
+"display_name": "The Galpin Society Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W4251531468",
+"title": "The Bagpipes",
+"publication_year": 2015,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1353/ner.2015.0135",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Giovanni Pascoli"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1353/ner.2015.0135",
+"source": {
+"display_name": "New England review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4248076636",
+"title": "Cat and bagpipes",
+"publication_year": 1850,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1093/nq/s1-ii.54.397a",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "R."
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/nq/s1-ii.54.397a",
+"source": {
+"display_name": "Notes and Queries"
+}
+}
+},
+{
+"id": "https://openalex.org/W2003554787",
+"title": "Hiccup for hiccups",
+"publication_year": 1990,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.1038/345774a0",
+"type": "letter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Beatrice Alexandra Golomb"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/345774a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W4252754222",
+"title": "Bagpipes",
+"publication_year": 1961,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.2307/894064",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lyndesay G. Langwill"
+}
+},
+{
+"author": {
+"display_name": "Anthony C. Baines"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/894064",
+"source": {
+"display_name": "Notes"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402596997",
+"title": "BAGPIPES",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1038/s41550-024-02360-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul Woods"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.1038/s41550-024-02360-2",
+"source": {
+"display_name": "Nature Astronomy"
+}
+}
+}
+],
+"most_cited": []
+}

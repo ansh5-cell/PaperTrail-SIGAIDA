@@ -1,0 +1,2423 @@
+{
+"question": "How do transformers handle long-range dependencies in text?",
+"terms": [
+"transformers",
+"handle",
+"long",
+"range",
+"dependencies",
+"text"
+],
+"required": [
+"transformers",
+"handle",
+"range",
+"dependencies",
+"text"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W3103682594",
+"title": "Long Range Arena: A Benchmark for Efficient Transformers",
+"publication_year": 2021,
+"cited_by_count": 1022,
+"doi": "https://doi.org/10.48550/arxiv.2011.04006",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yi Tay"
+}
+},
+{
+"author": {
+"display_name": "Mostafa Dehghani"
+}
+},
+{
+"author": {
+"display_name": "Samira Abnar"
+}
+},
+{
+"author": {
+"display_name": "Yikang Shen"
+}
+},
+{
+"author": {
+"display_name": "Dara Bahri"
+}
+},
+{
+"author": {
+"display_name": "Philip Pham"
+}
+},
+{
+"author": {
+"display_name": "Jinfeng Rao"
+}
+},
+{
+"author": {
+"display_name": "Liu Yang"
+}
+},
+{
+"author": {
+"display_name": "Sebastian Ruder"
+}
+},
+{
+"author": {
+"display_name": "Donald Metzler"
+}
+}
+],
+"abstract": "Transformers do not scale very well to long sequence lengths largely because of quadratic self-attention complexity. In the recent months, a wide spectrum of efficient, fast Transformers have been proposed to tackle this problem, more often than not claiming superior or comparable model quality to vanilla Transformer models. To this date, there is no well-established consensus on how to evaluate this class of models. Moreover, inconsistent benchmarking on a wide spectrum of tasks and datasets makes it difficult to assess relative model quality amongst many models. This paper proposes a systematic and unified benchmark, LRA, specifically focused on evaluating model quality under long-context scenarios. Our benchmark is a suite of tasks consisting of sequences ranging from $1K$ to $16K$ tokens, encompassing a wide range of data types and modalities such as text, natural, synthetic images, and mathematical expressions requiring similarity, structural, and visual-spatial reasoning. We systematically evaluate ten well-established long-range Transformer models (Reformers, Linformers, Linear Transformers, Sinkhorn Transformers, Performers, Synthesizers, Sparse Transformers, and Longformers) on our newly proposed benchmark suite. LRA paves the way towards better understanding this class of efficient Transformer models, facilitates more research in this direction, and presents new challenging tasks to tackle. Our benchmark code will be released at https://github.com/google-research/long-range-arena.",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=qVyeW-grC2k",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4225727438",
+"title": "LongT5: Efficient Text-To-Text Transformer for Long Sequences",
+"publication_year": 2022,
+"cited_by_count": 534,
+"doi": "https://doi.org/10.18653/v1/2022.findings-naacl.55",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mandy Guo"
+}
+},
+{
+"author": {
+"display_name": "Joshua Ainslie"
+}
+},
+{
+"author": {
+"display_name": "David Uthus"
+}
+},
+{
+"author": {
+"display_name": "Santiago Ontañón"
+}
+},
+{
+"author": {
+"display_name": "Jianmo Ni"
+}
+},
+{
+"author": {
+"display_name": "Yun-Hsuan Sung"
+}
+},
+{
+"author": {
+"display_name": "Yinfei Yang"
+}
+}
+],
+"abstract": "Recent work has shown that either (1) increasing the input length or (2) increasing model size can improve the performance of Transformer-based neural models. In this paper, we present LongT5, a new model that explores the effects of scaling both the input length and model size at the same time. Specifically, we integrate attention ideas from long-input transformers (ETC), and adopt pre-training strategies from summarization pre-training (PEGASUS) into the scalable T5 architecture. The result is a new attention mechanism we call Transient Global (TGlobal), which mimics ETC’s local/global attention mechanism, but without requiring additional side-inputs. We are able to achieve state-of-the-art results on several summarization and question answering tasks, as well as outperform the original T5 models on these tasks. We have open sourced our architecture and training code, as well as our pre-trained model checkpoints.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2022.findings-naacl.55",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: NAACL"
+}
+}
+},
+{
+"id": "https://openalex.org/W2986922898",
+"title": "Compressive Transformers for Long-Range Sequence Modelling",
+"publication_year": 2020,
+"cited_by_count": 1152,
+"doi": "https://doi.org/10.48550/arxiv.1911.05507",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jack W. Rae"
+}
+},
+{
+"author": {
+"display_name": "Anna Potapenko"
+}
+},
+{
+"author": {
+"display_name": "Siddhant M. Jayakumar"
+}
+},
+{
+"author": {
+"display_name": "Timothy Lillicrap"
+}
+}
+],
+"abstract": "We present the Compressive Transformer, an attentive sequence model which compresses past memories for long-range sequence learning. We find the Compressive Transformer obtains state-of-the-art language modelling results in the WikiText-103 and Enwik8 benchmarks, achieving 17.1 ppl and 0.97 bpc respectively. We also find it can model high-frequency speech effectively and can be used as a memory mechanism for RL, demonstrated on an object matching task. To promote the domain of long-range sequence learning, we propose a new open-vocabulary language modelling benchmark derived from books, PG-19.",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=SylKikSYDH",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4390784781",
+"title": "U-Mamba: Enhancing Long-range Dependency for Biomedical Image Segmentation",
+"publication_year": 2024,
+"cited_by_count": 2039,
+"doi": "https://doi.org/10.48550/arxiv.2401.04722",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jun Ma"
+}
+},
+{
+"author": {
+"display_name": "Feifei Li"
+}
+},
+{
+"author": {
+"display_name": "Bo Wang"
+}
+}
+],
+"abstract": "Convolutional Neural Networks (CNNs) and Transformers have been the most popular architectures for biomedical image segmentation, but both of them have limited ability to handle long-range dependencies because of inherent locality or computational complexity. To address this challenge, we introduce U-Mamba, a general-purpose network for biomedical image segmentation. Inspired by the State Space Sequence Models (SSMs), a new family of deep sequence models known for their strong capability in handling long sequences, we design a hybrid CNN-SSM block that integrates the local feature extraction power of convolutional layers with the abilities of SSMs for capturing the long-range dependency. Moreover, U-Mamba enjoys a self-configuring mechanism, allowing it to automatically adapt to various datasets without manual intervention. We conduct extensive experiments on four diverse tasks, including the 3D abdominal organ segmentation in CT and MR images, instrument segmentation in endoscopy images, and cell segmentation in microscopy images. The results reveal that U-Mamba outperforms state-of-the-art CNN-based and Transformer-based segmentation networks across all tasks. This opens new avenues for efficient long-range dependency modeling in biomedical image analysis. The code, models, and data are publicly available at https://wanglab.ai/u-mamba.html.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2401.04722",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W3006683367",
+"title": "Lite Transformer with Long-Short Range Attention",
+"publication_year": 2020,
+"cited_by_count": 467,
+"doi": "https://doi.org/10.48550/arxiv.2004.11886",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhanghao Wu"
+}
+},
+{
+"author": {
+"display_name": "Zhijian Liu"
+}
+},
+{
+"author": {
+"display_name": "Ji Lin"
+}
+},
+{
+"author": {
+"display_name": "Yujun Lin"
+}
+},
+{
+"author": {
+"display_name": "Song Han"
+}
+}
+],
+"abstract": "Transformer has become ubiquitous in natural language processing (e.g., machine translation, question answering); however, it requires enormous amount of computations to achieve high performance, which makes it not suitable for mobile applications that are tightly constrained by the hardware resources and battery. In this paper, we present an efficient mobile NLP architecture, Lite Transformer to facilitate deploying mobile NLP applications on edge devices. The key primitive is the Long-Short Range Attention (LSRA), where one group of heads specializes in the local context modeling (by convolution) while another group specializes in the long-distance relationship modeling (by attention). Such specialization brings consistent improvement over the vanilla transformer on three well-established language tasks: machine translation, abstractive summarization, and language modeling. Under constrained resources (500M/100M MACs), Lite Transformer outperforms transformer on WMT'14 English-French by 1.2/1.7 BLEU, respectively. Lite Transformer reduces the computation of transformer base model by 2.5x with 0.3 BLEU score degradation. Combining with pruning and quantization, we further compressed the model size of Lite Transformer by 18.2x. For language modeling, Lite Transformer achieves 1.8 lower perplexity than the transformer at around 500M MACs. Notably, Lite Transformer outperforms the AutoML-based Evolved Transformer by 0.5 higher BLEU for the mobile NLP setting without the costly architecture search that requires more than 250 GPU years. Code has been made available at https://github.com/mit-han-lab/lite-transformer.",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=ByeMPlHKPH",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W3085422212",
+"title": "Cluster-Former: Clustering-based Sparse Transformer for Long-Range Dependency Encoding",
+"publication_year": 2020,
+"cited_by_count": 41,
+"doi": "https://doi.org/10.48550/arxiv.2009.06097",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shuohang Wang"
+}
+},
+{
+"author": {
+"display_name": "Luowei Zhou"
+}
+},
+{
+"author": {
+"display_name": "Zhe Gan"
+}
+},
+{
+"author": {
+"display_name": "Yen-Chun Chen"
+}
+},
+{
+"author": {
+"display_name": "Yuwei Fang"
+}
+},
+{
+"author": {
+"display_name": "Siqi Sun"
+}
+},
+{
+"author": {
+"display_name": "Yu Cheng"
+}
+},
+{
+"author": {
+"display_name": "Jingjing Liu"
+}
+}
+],
+"abstract": "Transformer has become ubiquitous in the deep learning field. One of the key ingredients that destined its success is the self-attention mechanism, which allows fully-connected contextual encoding over input tokens. However, despite its effectiveness in modeling short sequences, self-attention suffers when handling inputs with extreme long-range dependencies, as its complexity grows quadratically with respect to the sequence length. Therefore, long sequences are often encoded by Transformer in chunks using a sliding window. In this paper, we propose Cluster-Former, a novel clustering-based sparse Transformer to perform attention across chunked sequences. The proposed framework is pivoted on two unique types of Transformer layer: Sliding-Window Layer and Cluster-Former Layer, which encode local sequence information and global context jointly and iteratively. This new design allows information integration beyond local windows, which is especially beneficial for question answering (QA) tasks that rely on long-range dependencies. Experiments show that Cluster-Former achieves state-of-the-art performance on several major QA benchmarks.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2009.06097",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4401306287",
+"title": "Evaluating Long Range Dependency Handling in Code Generation LLMs",
+"publication_year": 2025,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.48550/arxiv.2407.21049",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yannick Assogba"
+}
+},
+{
+"author": {
+"display_name": "Donghao Ren"
+}
+}
+],
+"abstract": "As language models support larger and larger context sizes, evaluating their ability to make effective use of that context becomes increasingly important. We analyze the ability of several code generation models to handle long range dependencies using a suite of multi-step key retrieval tasks in context windows up to 8k tokens in length. The tasks progressively increase in difficulty and allow more nuanced evaluation of model capabilities than tests like the popular needle-in-the-haystack test. We find that performance degrades significantly for many models (up to 2x) when a function references another function that is defined later in the prompt. We also observe that models that use sliding window attention mechanisms have difficulty handling references further than the size of a single window. We perform simple prompt modifications using call graph information to improve multi-step retrieval performance up to 3x. Our analysis highlights ways that long-context performance needs deeper consideration beyond retrieval of single facts within a document.",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=yzACI2vFaX",
+"source": {
+"display_name": "Transactions on machine learning research"
+}
+}
+},
+{
+"id": "https://openalex.org/W3203619751",
+"title": "Long-Range Transformers for Dynamic Spatiotemporal Forecasting",
+"publication_year": 2021,
+"cited_by_count": 210,
+"doi": "https://doi.org/10.48550/arxiv.2109.12218",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jake Grigsby"
+}
+},
+{
+"author": {
+"display_name": "Zhe Wang"
+}
+},
+{
+"author": {
+"display_name": "Nam Nguyen"
+}
+},
+{
+"author": {
+"display_name": "Yanjun Qi"
+}
+}
+],
+"abstract": "Multivariate time series forecasting focuses on predicting future values based on historical context. State-of-the-art sequence-to-sequence models rely on neural attention between timesteps, which allows for temporal learning but fails to consider distinct spatial relationships between variables. In contrast, methods based on graph neural networks explicitly model variable relationships. However, these methods often rely on predefined graphs that cannot change over time and perform separate spatial and temporal updates without establishing direct connections between each variable at every timestep. Our work addresses these problems by translating multivariate forecasting into a \"spatiotemporal sequence\" formulation where each Transformer input token represents the value of a single variable at a given time. Long-Range Transformers can then learn interactions between space, time, and value information jointly along this extended sequence. Our method, which we call Spacetimeformer, achieves competitive results on benchmarks from traffic forecasting to electricity demand and weather prediction while learning spatiotemporal relationships purely from data.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2109.12218",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415798497",
+"title": "Long-range Brain Graph Transformer",
+"publication_year": 2024,
+"cited_by_count": 72,
+"doi": "https://doi.org/10.52202/079017-0771",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shuo Yu"
+}
+},
+{
+"author": {
+"display_name": "Shan Jin"
+}
+},
+{
+"author": {
+"display_name": "Ming Li"
+}
+},
+{
+"author": {
+"display_name": "Tabinda Sarwar"
+}
+},
+{
+"author": {
+"display_name": "Feng Xia"
+}
+}
+],
+"abstract": "Understanding communication and information processing among brain regions of interest (ROIs) is highly dependent on long-range connectivity, which plays a crucial role in facilitating diverse functional neural integration across the entire brain. However, previous studies generally focused on the short-range dependencies within brain networks while neglecting the long-range dependencies, limiting an integrated understanding of brain-wide communication. To address this limitation, we propose Adaptive Long-range aware TransformER (ALTER), a brain graph transformer to capture long-range dependencies between brain ROIs utilizing biased random walk. Specifically, we present a novel long-range aware strategy to explicitly capture long-range dependencies between brain ROIs. By guiding the walker towards the next hop with higher correlation value, our strategy simulates the real-world brain-wide communication. Furthermore, by employing the transformer framework, ALERT adaptively integrates both short- and long-range dependencies between brain ROIs, enabling an integrated understanding of multi-level communication across the entire brain. Extensive experiments on ABIDE and ADNI datasets demonstrate that ALTER consistently outperforms generalized state-of-the-art graph learning methods (including SAN, Graphormer, GraphTrans, and LRGNN) and other graph learning based brain network analysis methods (including FBNETGEN, BrainNetGNN, BrainGNN, and BrainNETTF) in neurological disease diagnosis. Cases of long-range dependencies are also presented to further illustrate the effectiveness of ALTER. The implementation is available at https://github.com/yushuowiki/ALTER.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/079017-0771",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4390357613",
+"title": "Factorization Vision Transformer: Modeling Long-Range Dependency With Local Window Cost",
+"publication_year": 2023,
+"cited_by_count": 33,
+"doi": "https://doi.org/10.1109/tnnls.2023.3342172",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Haolin Qin"
+}
+},
+{
+"author": {
+"display_name": "Daquan Zhou"
+}
+},
+{
+"author": {
+"display_name": "Tingfa Xu"
+}
+},
+{
+"author": {
+"display_name": "Ziyang Bian"
+}
+},
+{
+"author": {
+"display_name": "Jianan Li"
+}
+}
+],
+"abstract": "Transformers have astounding representational power but typically consume considerable computation which is quadratic with image resolution. The prevailing Swin transformer reduces computational costs through a local window strategy. However, this strategy inevitably causes two drawbacks: 1) the local window-based self-attention (WSA) hinders global dependency modeling capability and 2) recent studies point out that local windows impair robustness. To overcome these challenges, we pursue a preferable trade-off between computational cost and performance. Accordingly, we propose a novel factorization self-attention (FaSA) mechanism that enjoys both the advantages of local window cost and long-range dependency modeling capability. By factorizing the conventional attention matrix into sparse subattention matrices, FaSA captures long-range dependencies, while aggregating mixed-grained information at a computational cost equivalent to the local WSA. Leveraging FaSA, we present the factorization vision transformer (FaViT) with a hierarchical structure. FaViT achieves high performance and robustness, with linear computational complexity concerning input image spatial resolution. Extensive experiments have shown FaViT's advanced performance in classification and downstream tasks. Furthermore, it also exhibits strong model robustness to corrupted and biased data and hence demonstrates benefits in favor of practical applications. In comparison to the baseline model Swin-T, our FaViT-B2 significantly improves classification accuracy by 1% and robustness by 7%, while reducing model parameters by 14%. Our code will soon be publicly available: at https://github.com/q2479036243/FaViT.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tnnls.2023.3342172",
+"source": {
+"display_name": "IEEE Transactions on Neural Networks and Learning Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4322760070",
+"title": "A Survey on Long Text Modeling with Transformers",
+"publication_year": 2023,
+"cited_by_count": 108,
+"doi": "https://doi.org/10.48550/arxiv.2302.14502",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zican Dong"
+}
+},
+{
+"author": {
+"display_name": "Tianyi Tang"
+}
+},
+{
+"author": {
+"display_name": "Junyi Li"
+}
+},
+{
+"author": {
+"display_name": "Wayne Xin Zhao"
+}
+}
+],
+"abstract": "Modeling long texts has been an essential technique in the field of natural language processing (NLP). With the ever-growing number of long documents, it is important to develop effective modeling methods that can process and analyze such texts. However, long texts pose important research challenges for existing text models, with more complex semantics and special characteristics. In this paper, we provide an overview of the recent advances on long texts modeling based on Transformer models. Firstly, we introduce the formal definition of long text modeling. Then, as the core content, we discuss how to process long input to satisfy the length limitation and design improved Transformer architectures to effectively extend the maximum context length. Following this, we discuss how to adapt Transformer models to capture the special characteristics of long texts. Finally, we describe four typical applications involving long text modeling and conclude this paper with a discussion of future directions. Our survey intends to provide researchers with a synthesis and pointer to related work on long text modeling.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2302.14502",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W2087148916",
+"title": "On the origin of long-range correlations in texts",
+"publication_year": 2012,
+"cited_by_count": 166,
+"doi": "https://doi.org/10.1073/pnas.1117723109",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eduardo G. Altmann"
+}
+},
+{
+"author": {
+"display_name": "Giampaolo Cristadoro"
+}
+},
+{
+"author": {
+"display_name": "Mirko Degli Esposti"
+}
+}
+],
+"abstract": "The complexity of human interactions with social and natural phenomena is mirrored in the way we describe our experiences through natural language. In order to retain and convey such a high dimensional information, the statistical properties of our linguistic output has to be highly correlated in time. An example are the robust observations, still largely not understood, of correlations on arbitrary long scales in literary texts. In this paper we explain how long-range correlations flow from highly structured linguistic levels down to the building blocks of a text (words, letters, etc..). By combining calculations and data analysis we show that correlations take form of a bursty sequence of events once we approach the semantically relevant topics of the text. The mechanisms we identify are fairly general and can be equally applied to other hierarchical settings.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1073/pnas.1117723109",
+"source": {
+"display_name": "Proceedings of the National Academy of Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W7133210863",
+"title": "Online learning of long-range dependencies",
+"publication_year": 2023,
+"cited_by_count": 48,
+"doi": "https://doi.org/10.52202/075280-0460",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nicolas Zucchet"
+}
+},
+{
+"author": {
+"display_name": "Robert Meier"
+}
+},
+{
+"author": {
+"display_name": "Simon Schug"
+}
+},
+{
+"author": {
+"display_name": "Asier Mujika"
+}
+},
+{
+"author": {
+"display_name": "João Sacramento"
+}
+}
+],
+"abstract": "Online learning holds the promise of enabling efficient long-term credit assignment in recurrent neural networks. However, current algorithms fall short of offline backpropagation by either not being scalable or failing to learn long-range dependencies. Here we present a high-performance online learning algorithm that merely doubles the memory and computational requirements of a single inference pass. We achieve this by leveraging independent recurrent modules in multi-layer networks, an architectural motif that has recently been shown to be particularly powerful. Experiments on synthetic memory problems and on the challenging long-range arena benchmark suite reveal that our algorithm performs competitively, establishing a new standard for what can be achieved through online learning. This ability to learn long-range dependencies offers a new perspective on learning in the brain and opens a promising avenue in neuromorphic computing.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/075280-0460",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2549476280",
+"title": "TopicRNN: A Recurrent Neural Network with Long-Range Semantic Dependency",
+"publication_year": 2016,
+"cited_by_count": 275,
+"doi": "https://doi.org/10.48550/arxiv.1611.01702",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Adji Bousso Dieng"
+}
+},
+{
+"author": {
+"display_name": "Chong Wang"
+}
+},
+{
+"author": {
+"display_name": "Jianfeng Gao"
+}
+},
+{
+"author": {
+"display_name": "John William Paisley"
+}
+}
+],
+"abstract": "In this paper, we propose TopicRNN, a recurrent neural network (RNN)-based language model designed to directly capture the global semantic meaning relating words in a document via latent topics. Because of their sequential nature, RNNs are good at capturing the local structure of a word sequence - both semantic and syntactic - but might face difficulty remembering long-range dependencies. Intuitively, these long-range dependencies are of semantic nature. In contrast, latent topic models are able to capture the global underlying semantic structure of a document but do not account for word ordering. The proposed TopicRNN model integrates the merits of RNNs and latent topic models: it captures local (syntactic) dependencies using an RNN and global (semantic) dependencies using latent topics. Unlike previous work on contextual RNN language modeling, our model is learned end-to-end. Empirical results on word prediction show that TopicRNN outperforms existing contextual RNN baselines. In addition, TopicRNN can be used as an unsupervised feature extractor for documents. We do this for sentiment analysis on the IMDB movie review dataset and report an error rate of $6.28\\%$. This is comparable to the state-of-the-art $5.91\\%$ resulting from a semi-supervised approach. Finally, TopicRNN also yields sensible topics, making it a useful alternative to document models such as latent Dirichlet allocation.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/1611.01702",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W3213783001",
+"title": "Focal Attention for Long-Range Interactions in Vision Transformers",
+"publication_year": 2021,
+"cited_by_count": 261,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jianwei Yang"
+}
+},
+{
+"author": {
+"display_name": "Chunyuan Li"
+}
+},
+{
+"author": {
+"display_name": "Pengchuan Zhang"
+}
+},
+{
+"author": {
+"display_name": "Xiyang Dai"
+}
+},
+{
+"author": {
+"display_name": "Bin Xiao"
+}
+},
+{
+"author": {
+"display_name": "Lu Yuan"
+}
+},
+{
+"author": {
+"display_name": "Jianfeng Gao"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://proceedings.neurips.cc/paper/2021/file/fc1a36821b02abbd2503fd949bfc9131-Paper.pdf",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W7133195146",
+"title": "Unlimiformer: Long-Range Transformers with Unlimited Length Input",
+"publication_year": 2023,
+"cited_by_count": 217,
+"doi": "https://doi.org/10.52202/075280-1543",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Amanda Bertsch"
+}
+},
+{
+"author": {
+"display_name": "Uri Alon"
+}
+},
+{
+"author": {
+"display_name": "Graham Neubig"
+}
+},
+{
+"author": {
+"display_name": "Matthew R. Gormley"
+}
+}
+],
+"abstract": "Since the proposal of transformers, these models have been limited to bounded input lengths, because of their need to attend to every token in the input. In this work, we propose Unlimiformer: a general approach that wraps any existing pretrained encoder-decoder transformer, and offloads the cross-attention computation to a single k-nearest-neighbor (kNN) index, while the returned kNN distances are the attention dot-product scores. This kNN index can be kept on either the GPU or CPU memory and queried in sub-linear time; this way, we can index practically unlimited input sequences, while every attention head in every decoder layer retrieves its top-k keys, instead of attending to every key. We evaluate Unlimiformer on several long-document and book-summarization benchmarks, showing that it can process even 500k token-long inputs from the BookSum dataset, without any input truncation at test time. We demonstrate that Unlimiformer improves pretrained models such as BART and Longformer by extending them to unlimited inputs without additional learned weights and without modifying their code. We make our code and models publicly available at https://github.com/abertsch72/unlimiformer .",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/075280-1543",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4387867810",
+"title": "基于金字塔长程Transformer的OCT图像超分辨率重建",
+"publication_year": 2023,
+"cited_by_count": 11,
+"doi": "https://doi.org/10.3788/cjl230624",
+"type": "article",
+"language": "zh",
+"authorships": [
+{
+"author": {
+"display_name": "芦焱琦 Lu Yanqi"
+}
+},
+{
+"author": {
+"display_name": "陈明惠 Chen Minghui"
+}
+},
+{
+"author": {
+"display_name": "秦楷博 Qin Kaibo"
+}
+},
+{
+"author": {
+"display_name": "吴玉全 Wu Yuquan"
+}
+},
+{
+"author": {
+"display_name": "尹志杰 Yin Zhijie"
+}
+},
+{
+"author": {
+"display_name": "杨政奇 Yang Zhengqi"
+}
+}
+],
+"abstract": "Objective Optical coherence tomography (OCT) is widely employed for ophthalmic imaging and diagnosis because of its low latency, noncontact nature, noninvasiveness, high resolution, and high sensitivity. However, two major issues have hindered the development of OCT diagnostics for ophthalmology. First, OCT images are inevitably corrupted by scattering noise owing to the low-coherence interferometric imaging modality, which severely degrades the quality of OCT images. Second, low sampling rates are often used to accelerate the acquisition process and reduce the impact of unconscious motion in clinical practice. This practice leads to a reduction in the resolution of OCT images. With the development of deep learning, the use of neural networks to achieve super-resolution reconstruction of OCT images has compensated for the shortcomings of traditional methods and has gradually become mainstream. Most current mainstream super-resolution OCT image reconstruction networks adopt convolutional neural networks, which mainly use local feature extraction to recover low-resolution OCT images. However, traditional models based on convolutional neural networks typically encounter two fundamental problems that originate from the underlying convolutional layers. First, the interaction between the image and convolutional kernel is content-independent, and second, using the same convolutional kernel to recover different image regions may not be the best choice. This often leads to problems, such as excessive image smoothing, missing edge structures, and failure to reliably reconstruct pathological structures. In addition, acquiring real OCT images affects the training effectiveness of previous models. First, deep learning models usually require a large amount of training data to avoid overfitting; however, it is difficult to obtain a large number of real OCT images. Second, even if the results are excellent, it is meaningless to train the model without using images acquired from OCT devices commonly used in today’s clinics. To address the above problems, this study proposes a new OCT image super-resolution model that has the advantages of a convolutional neural network and incorporates a transformer to compensate for its disadvantages, while simultaneously solving the data aspect problem considering recent real clinical images and data enhancement methods during training to increase the generalizability of the model. Methods In this study, a transformer-based TESR for OCT image super-resolution network was constructed. It constituting three parts: a shallow feature extraction module, a deep feature extraction module, and an image reconstruction module. First, the input image is fused with the extracted edge details using the edge enhancement module, and then shallow feature extraction is performed using a basic 3×3 convolution block. The deep feature extraction module comprises six feature fusion modules, FIB, and a convolution block to extract more abstract semantic information. The FIB module comprises six newly proposed pyramidal long-range transformer layers, PLT, and a convolutional block. The PLT module fuses two mechanisms of local and global information acquisition, where the shifted convolutional extraction module is used to expand the perceptual field and effectively extract local features of the image, and the pyramidal pooling self-attention module is used to strengthen the attentional relationships between different parts of the image and capture feature dependencies over long distances. Finally, image reconstruction was completed using a pixel-blending module. Results and Discussions We compare our model with four classical super-resolution reconstruction models for 2× and 4× reconstruction, namely, SRGAN, RCAN, IPT, and SwinIR. Quantitative evaluation metrics include the peak signal-to-noise ratio (PSNR), structural similarity (SSIM), and learning perceptual image patch similarity (LPIPS). For qualitative evaluation, we provide 4× reconstructed images sampled from both datasets for comparison. The experimental results show that TESR outperformed the other methods on both datasets. Objectively, the PSNR results of TESR improved by 7.1%, 6.5%, 3.2%, and 1.9%, the SSIM results improved by 5.9%, 5.3%, 3.5%, and 2.2% (Table 1), and the LPIPS results decreased by 0.1, 0.13, 0.06, and 0.01 (Table 2) for the 4× image reconstruction. Similar results are obtained for 2× image reconstruction. Zooming in on the key reconstructed areas, it is clear that the TESR-reconstructed images can better restore the hierarchical information of the retina using the edge enhancement module and image feature extraction (Fig. 9). The retinal edge structure is sharp, the texture details are clear, and there are no obvious noise or artifact problems (Fig. 10). The overall image is clean with high realism and is close to the HR reference image. The experiment verifies the effectiveness and superiority of TESR for super-resolution reconstruction of OCT images. Conclusions To address the problems that OCT image super-resolution reconstruction algorithms focus too much on local features and ignore the internal knowledge of the overall image, while lacking the extraction of retinal edge details, we proposes a transformer-based edge enhancement OCT image super-resolution network TESR. TESR restores the edge detail information of OCT images with high quality through the new edge enhancement module, while suppressing the noise problem of the images. The PLT module used in deep feature extraction further fuses the local and global information of the image to model the overall internal information of the image over a long range. This approach eliminates the artifact problem that tended to occur in previous algorithms and improves the realism of the reconstructed images. The experiment shows that the TESR model proposed in this study is better than other classical methods in terms of PSNR and SSIM, respectively. It is excellent in terms of LPIPS, and has a significant improvement in subjective visual quality. Additionally, the model has a strong generalization ability. In the future, more effective self-attentive implementations will be explored to reduce the computational complexity of the transformer and improve the convenience of the super-resolution reconstruction technique for clinical practice.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3788/cjl230624",
+"source": {
+"display_name": "Chinese Journal of Lasers"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389156824",
+"title": "On the Long Range Abilities of Transformers",
+"publication_year": 2024,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.48550/arxiv.2311.16620",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Itamar Zimerman"
+}
+},
+{
+"author": {
+"display_name": "Lior Wolf"
+}
+}
+],
+"abstract": "Despite their dominance in modern DL and, especially, NLP domains, transformer architectures exhibit sub-optimal performance on long-range tasks compared to recent layers that are specifically designed for this purpose. In this work, drawing inspiration from key attributes of long-range layers, such as state-space layers, linear RNN layers, and global convolution layers, we demonstrate that minimal modifications to the transformer architecture can significantly enhance performance on the Long Range Arena (LRA) benchmark, thus narrowing the gap with these specialized layers. We identify that two key principles for long-range tasks are (i) incorporating an inductive bias towards smoothness, and (ii) locality. As we show, integrating these ideas into the attention mechanism improves results with a negligible amount of additional computation and without any additional trainable parameters. Our theory and experiments also shed light on the reasons for the inferior performance of transformers on long-range tasks and identify critical properties that are essential for successfully capturing long-range dependencies.",
+"primary_location": {
+"landing_page_url": "https://proceedings.mlr.press/v235/zimerman24b.html",
+"source": {
+"display_name": "International Conference on Machine Learning"
+}
+}
+},
+{
+"id": "https://openalex.org/W2027353672",
+"title": "Testing for a break in persistence under long‐range dependencies",
+"publication_year": 2009,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.1111/j.1467-9892.2009.00611.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Philipp Sibbertsen"
+}
+},
+{
+"author": {
+"display_name": "Robinson Kruse"
+}
+}
+],
+"abstract": "We show that tests for a break in the persistence of a time series in the classical I(0)/I(1) framework have serious size distortions when the actual data‐generating process (DGP) exhibits long‐range dependencies. We prove that the limiting distribution of a CUSUM of squares‐based test depends on the true memory parameter if the DGP exhibits long memory. We propose adjusted critical values for the test and give finite sample response curves that allow easy implementation of the test by the practitioner and also ease in computing the relevant critical values. We furthermore prove the consistency of the test for a simple breakpoint estimator also under long memory. We show that the test has satisfying power properties when the correct critical values are used.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1467-9892.2009.00611.x",
+"source": {
+"display_name": "Journal of Time Series Analysis"
+}
+}
+},
+{
+"id": "https://openalex.org/W4200630998",
+"title": "Dependency Learning for Legal Judgment Prediction with a Unified Text-to-Text Transformer",
+"publication_year": 2021,
+"cited_by_count": 39,
+"doi": "https://doi.org/10.48550/arxiv.2112.06370",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yunyun Huang"
+}
+},
+{
+"author": {
+"display_name": "Xiaoyu Shen"
+}
+},
+{
+"author": {
+"display_name": "Chuanyi Li"
+}
+},
+{
+"author": {
+"display_name": "Jidong Ge"
+}
+},
+{
+"author": {
+"display_name": "Bin Luo"
+}
+}
+],
+"abstract": "Given the fact of a case, Legal Judgment Prediction (LJP) involves a series of sub-tasks such as predicting violated law articles, charges and term of penalty. We propose leveraging a unified text-to-text Transformer for LJP, where the dependencies among sub-tasks can be naturally established within the auto-regressive decoder. Compared with previous works, it has three advantages: (1) it fits in the pretraining pattern of masked language models, and thereby can benefit from the semantic prompts of each sub-task rather than treating them as atomic labels, (2) it utilizes a single unified architecture, enabling full parameter sharing across all sub-tasks, and (3) it can incorporate both classification and generative sub-tasks. We show that this unified transformer, albeit pretrained on general-domain text, outperforms pretrained models tailored specifically for the legal domain. Through an extensive set of experiments, we find that the best order to capture dependencies is different from human intuitions, and the most reasonable logical order for humans can be sub-optimal for the model. We further include two more auxiliary tasks: court view generation and article content prediction, showing they can not only improve the prediction accuracy, but also provide interpretable explanations for model outputs even when an error is made. With the best configuration, our model outperforms both previous SOTA and a single-tasked version of the unified transformer by a large margin.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2112.06370",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W7204730766",
+"title": "A Survey on Transformer-Based Long-Range Dependency Modeling in Intelligent Document Understanding",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1145/3844505",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xumu Jiang"
+}
+},
+{
+"author": {
+"display_name": "Yu Zhang"
+}
+},
+{
+"author": {
+"display_name": "Alireza Abbasi"
+}
+}
+],
+"abstract": "Transformers have revolutionized Natural Language Processing (NLP) by capturing complex patterns in data, but they still face challenges in modeling long-range dependency, especially in tasks like Intelligent Document Understanding (IDU), where maintaining coherence across lengthy and varied documents is crucial. This survey reviews Transformer-based models for addressing long-range dependency challenges in IDU. It introduces a taxonomy of key approaches and discusses representative models within memory-focused, attention-focused, and augmentation-focused strategies. Then, it explores the types of input modalities and datasets used in IDU, as well as practical applications in generation, text classification, information extraction, multimodal document understanding and sequence modeling. This survey also discusses practical deployment challenges that arise when applying these models to long and complex documents in real-world document processing pipelines. Finally, we outline future research directions, including enhancing memory efficiency, optimizing attention mechanisms, improving long-sequence processing, and advancing multimodal integration. We also emphasize the importance of developing models that can effectively handle complex multimodal documents, incorporate domain-specific knowledge (e.g., legal, medical) and generalize across domains for broader applicability. Overall, this article highlights advancements in Transformer-based models for long-range dependency handling in IDU and identifies key research directions for building more scalable and structurally aware document understanding systems.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3844505",
+"source": {
+"display_name": "ACM Computing Surveys"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389524599",
+"title": "CoLT5: Faster Long-Range Transformers with Conditional Computation",
+"publication_year": 2023,
+"cited_by_count": 129,
+"doi": "https://doi.org/10.18653/v1/2023.emnlp-main.309",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joshua Ainslie"
+}
+},
+{
+"author": {
+"display_name": "Tao Lei"
+}
+},
+{
+"author": {
+"display_name": "Michiel de Jong"
+}
+},
+{
+"author": {
+"display_name": "Santiago Ontañón"
+}
+},
+{
+"author": {
+"display_name": "Siddhartha Brahma"
+}
+},
+{
+"author": {
+"display_name": "Yury Zemlyanskiy"
+}
+},
+{
+"author": {
+"display_name": "David Uthus"
+}
+},
+{
+"author": {
+"display_name": "Mandy Guo"
+}
+},
+{
+"author": {
+"display_name": "James Lee-Thorp"
+}
+},
+{
+"author": {
+"display_name": "Yi Tay"
+}
+}
+],
+"abstract": "Many natural language processing tasks benefit from long inputs, but processing long documents with Transformers is expensive – not only due to quadratic attention complexity but also from applying feedforward and projection layers to every token. However, not all tokens are equally important, especially for longer documents. We propose CoLT5, a long-input Transformer model that builds on this intuition by employing conditional computation, devoting more resources to important tokens in both feedforward and attention layers. We show that CoLT5 achieves stronger performance than LongT5 with much faster training and inference, achieving SOTA on the long-input SCROLLS benchmark. Moreover, CoLT5 can effectively and tractably make use of extremely long inputs, showing strong gains up to 64k input length.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.emnlp-main.309",
+"source": {
+"display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2008234839",
+"title": "Long-range dependencies in heart rate signals—revisited",
+"publication_year": 2006,
+"cited_by_count": 72,
+"doi": "https://doi.org/10.1016/j.physa.2006.02.038",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Danuta Makowiec"
+}
+},
+{
+"author": {
+"display_name": "Rafał Gałąska"
+}
+},
+{
+"author": {
+"display_name": "A Dudkowska"
+}
+},
+{
+"author": {
+"display_name": "Andrzej Rynkiewicz"
+}
+},
+{
+"author": {
+"display_name": "Marcin Zwierz"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.physa.2006.02.038",
+"source": {
+"display_name": "Physica A Statistical Mechanics and its Applications"
+}
+}
+},
+{
+"id": "https://openalex.org/W2906625520",
+"title": "Transformer-XL: Language Modeling with Longer-Term Dependency",
+"publication_year": 2018,
+"cited_by_count": 51,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zihang Dai"
+}
+},
+{
+"author": {
+"display_name": "Zhilin Yang"
+}
+},
+{
+"author": {
+"display_name": "Yiming Yang"
+}
+},
+{
+"author": {
+"display_name": "William W. Cohen"
+}
+},
+{
+"author": {
+"display_name": "Jaime Carbonell"
+}
+},
+{
+"author": {
+"display_name": "Quoc Viet Le"
+}
+},
+{
+"author": {
+"display_name": "Ruslan Salakhutdinov"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://openreview.net/pdf?id=HJePno0cYm",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2804679195",
+"title": "Learning long-range spatial dependencies with horizontal gated-recurrent units",
+"publication_year": 2018,
+"cited_by_count": 204,
+"doi": "https://doi.org/10.32470/ccn.2018.1116-0",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Drew A. Linsley"
+}
+},
+{
+"author": {
+"display_name": "Junkyung Kim"
+}
+},
+{
+"author": {
+"display_name": "Vijay Veerabadran"
+}
+},
+{
+"author": {
+"display_name": "Thomas Serre"
+}
+}
+],
+"abstract": "Progress in deep learning has spawned great successes in many engineering applications. As a prime example, convolutional neural networks, a type of feedforward neural networks, are now approaching -- and sometimes even surpassing -- human accuracy on a variety of visual recognition tasks. Here, however, we show that these neural networks and their recent extensions struggle in recognition tasks where co-dependent visual features must be detected over long spatial ranges. We introduce the horizontal gated-recurrent unit (hGRU) to learn intrinsic horizontal connections -- both within and across feature columns. We demonstrate that a single hGRU layer matches or outperforms all tested feedforward hierarchical baselines including state-of-the-art architectures which have orders of magnitude more free parameters. We further discuss the biological plausibility of the hGRU in comparison to anatomical data from the visual cortex as well as human behavioral data on a classic contour detection task.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.32470/ccn.2018.1116-0",
+"source": {
+"display_name": "Conference on Cognitive Computational Neuroscience (CCN)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4382239616",
+"title": "PDFormer: Propagation Delay-Aware Dynamic Long-Range Transformer for Traffic Flow Prediction",
+"publication_year": 2023,
+"cited_by_count": 1143,
+"doi": "https://doi.org/10.1609/aaai.v37i4.25556",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiawei Jiang"
+}
+},
+{
+"author": {
+"display_name": "Chengkai Han"
+}
+},
+{
+"author": {
+"display_name": "Wayne Xin Zhao"
+}
+},
+{
+"author": {
+"display_name": "Jingyuan Wang"
+}
+}
+],
+"abstract": "As a core technology of Intelligent Transportation System, traffic flow prediction has a wide range of applications. The fundamental challenge in traffic flow prediction is to effectively model the complex spatial-temporal dependencies in traffic data. Spatial-temporal Graph Neural Network (GNN) models have emerged as one of the most promising methods to solve this problem. However, GNN-based models have three major limitations for traffic prediction: i) Most methods model spatial dependencies in a static manner, which limits the ability to learn dynamic urban traffic patterns; ii) Most methods only consider short-range spatial information and are unable to capture long-range spatial dependencies; iii) These methods ignore the fact that the propagation of traffic conditions between locations has a time delay in traffic systems. To this end, we propose a novel Propagation Delay-aware dynamic long-range transFormer, namely PDFormer, for accurate traffic flow prediction. Specifically, we design a spatial self-attention module to capture the dynamic spatial dependencies. Then, two graph masking matrices are introduced to highlight spatial dependencies from short- and long-range views. Moreover, a traffic delay-aware feature transformation module is proposed to empower PDFormer with the capability of explicitly modeling the time delay of spatial information propagation. Extensive experimental results on six real-world public traffic datasets show that our method can not only achieve state-of-the-art performance but also exhibit competitive computational efficiency. Moreover, we visualize the learned spatial-temporal attention map to make our model highly interpretable.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1609/aaai.v37i4.25556",
+"source": {
+"display_name": "Proceedings of the AAAI Conference on Artificial Intelligence"
+}
+}
+},
+{
+"id": "https://openalex.org/W4384695235",
+"title": "Convolutional-Transformer Model with Long-Range Temporal Dependencies for Bearing Fault Diagnosis Using Vibration Signals",
+"publication_year": 2023,
+"cited_by_count": 45,
+"doi": "https://doi.org/10.3390/machines11070746",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hosameldin Ahmed"
+}
+},
+{
+"author": {
+"display_name": "Asoke Kumar Nandi"
+}
+}
+],
+"abstract": "Fault diagnosis of bearings in rotating machinery is a critical task. Vibration signals are a valuable source of information, but they can be complex and noisy. A transformer model can capture distant relationships, which makes it a promising solution for fault diagnosis. However, its application in this field has been limited. This study aims to contribute to this growing area of research by proposing a novel deep-learning architecture that combines the strengths of CNNs and transformer models for effective fault diagnosis in rotating machinery. Thus, it captures both local and long-range temporal dependencies in the vibration signals. The architecture starts with CNN-based feature extraction, followed by temporal relationship modelling using the transformer. The transformed features are used for classification. Experimental evaluations are conducted on two datasets with six and ten health conditions. In both case studies, the proposed model achieves high accuracy, precision, recall, F1-score, and specificity all above 99% using different training dataset sizes. The results demonstrate the effectiveness of the proposed method in diagnosing bearing faults. The convolutional-transformer model proves to be a promising approach for bearing fault diagnosis. The method shows great potential for improving the accuracy and efficiency of fault diagnosis in rotating machinery.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/machines11070746",
+"source": {
+"display_name": "Machines"
+}
+}
+},
+{
+"id": "https://openalex.org/W4408936513",
+"title": "WeFormer: Efficient Long-Range Dependency Capture with Wavelet-Enhanced Vision Transformer",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.36227/techrxiv.174319628.88486121/v1",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Simegnew Yihunie Alaba"
+}
+},
+{
+"author": {
+"display_name": "John E. Ball"
+}
+}
+],
+"abstract": "Vision transformers successfully handle long-range dependencies, outperforming traditional CNNs in complex tasks like object detection and semantic segmentation. Nevertheless, they face challenges related to computational constraints because of the self-attention component, especially in multiscale models. This work presents a novel integration of the discrete wavelet transform (DWT) with vision transformers, enabling invertible downsampling in the wavelet domain while retaining crucial image details and minimizing computational demands. The proposed WeFormer model enhances transformer robustness with the DWT's noise filtering and sparsity properties. Operating in the frequency domain enables element-wise multiplication instead of matrix multiplication, simplifying the scaled dotproduct attention computational cost. The proposed model is trained solely on the ImageNet-1k dataset without pretraining on ImageNet-22k. Despite this, the model converges quickly, reaching 85.6% top-1 accuracy with an input size of 224×224. It also surpasses comparable state-of-the-art models in tasks like image classification, object detection, and semantic segmentation, while reducing computational cost. Comprehensive experiments across various vision tasks confirm the effectiveness of the proposed wavelet-enhanced vision transformer.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.36227/techrxiv.174319628.88486121/v1",
+"source": {
+"display_name": "TechRxiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4405851758",
+"title": "TRANSFORMER WITH LAGGED FEATURES FOR HANDLING LONG-TERM DATA DEPENDENCY IN TIME SERIES FORECASTING",
+"publication_year": 2024,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.33387/jiko.v7i3.9247",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eko Verianto"
+}
+},
+{
+"author": {
+"display_name": "Annisa Fikria Shimbun"
+}
+}
+],
+"abstract": "Data with long-term dependencies plays an important role in time series forecasting. However, studying data with long-term dependencies in time series data presents challenges for most algorithms. While some algorithms can forecast time series data, not all can model data with long-term dependencies effectively. The algorithm typically used for forecasting data with long-term dependencies is Long Short-Term Memory (LSTM), but LSTM can still face vanishing gradient issues, making it difficult to identify long-term dependencies in very long datasets. Another algorithm used for forecasting long-term time series data is the transformer. However, this algorithm has not yet shown better performance compared to simple linear models. The goal of this research is to develop an effective solution for forecasting time series data with long-term dependencies. The approach proposed in this research is the transformer with lagged features and also using time series cross-validation techniques. The results of this study show the performance of the transformer model in MAPE per fold on the BBCA stock dataset with a lag=5 and fold=5 configuration as follows: 0.0390, 0.0329, 0.0207, 0.0554, 0.0423. On the USD/IDR exchange rate dataset, the results are 0.0273, 0.0431, 0.0498, 0.0236, 0.237. The results of each fold are inconsistent and show unstable performance, indicating that the transformer with lagged features and using time series cross-validation techniques has not yet been able to provide its best performance in long-term time series forecasting.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.33387/jiko.v7i3.9247",
+"source": {
+"display_name": "JIKO (Jurnal Informatika dan Komputer)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4393171074",
+"title": "Transformer Helps Gnns Express Better Via Distillation of Long-Range Dependencies",
+"publication_year": 2024,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.2139/ssrn.4768939",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiaxing Li"
+}
+},
+{
+"author": {
+"display_name": "Xiaotong Zhang"
+}
+},
+{
+"author": {
+"display_name": "Ke Zhang"
+}
+},
+{
+"author": {
+"display_name": "Youyong Kong"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2139/ssrn.4768939",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W7223337240",
+"title": "Асимптотические свойства SURE-оценок риска в модели с долгосрочной зависимостью при использовании непрерывных функций пороговой обработки",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4213/tvp5916",
+"type": "article",
+"language": "ru",
+"authorships": [
+{
+"author": {
+"display_name": "Aleksey Andreevich Kudriavtsev"
+}
+},
+{
+"author": {
+"display_name": "Oleg Vladimirovich Shestakov"
+}
+}
+],
+"abstract": "Алгоритмы пороговой обработки широко используются в задачах непараметрической регрессии при оценивании функции сигнала по зашумленным данным. При этом, как правило, наблюдения подвергаются преобразованию с целью экономного представления. Часто в качестве такого преобразования используется вейвлет-разложение. При этом обычно распределение шума предполагается аддитивным и гауссовым. Такая модель хорошо изучена в литературе, и предложены различные виды пороговой обработки и стратегии выбора параметров, адаптированные для конкретных приложений. Анализ риска методов пороговой обработки является важной практической задачей, поскольку дает возможность оценивать качество шумоподавления на основе только наблюдаемых данных. В данной работе рассматривается модель сигнала, загрязненного аддитивным гауссовским коррелированным шумом, и обсуждается общая постановка задачи пороговой обработки с пороговыми функциями, принадлежащими некоторому специальному классу. Показано, что при определенных условиях несмещенная оценка риска оказывается асимптотически нормальной и сильно состоятельной.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4213/tvp5916",
+"source": {
+"display_name": "Теория вероятностей и ее применения"
+}
+}
+},
+{
+"id": "https://openalex.org/W3190066620",
+"title": "Cluster-Former: Clustering-based Sparse Transformer for Long-Range Dependency Encoding",
+"publication_year": 2021,
+"cited_by_count": 2,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shuohang Wang"
+}
+},
+{
+"author": {
+"display_name": "Luowei Zhou"
+}
+},
+{
+"author": {
+"display_name": "Zhe Gan"
+}
+},
+{
+"author": {
+"display_name": "Yen-Chun Chen"
+}
+},
+{
+"author": {
+"display_name": "Siqi Sun"
+}
+},
+{
+"author": {
+"display_name": "Yuwei Fang"
+}
+},
+{
+"author": {
+"display_name": "Yu Cheng"
+}
+},
+{
+"author": {
+"display_name": "Jingjing Liu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.microsoft.com/en-us/research/publication/cluster-former-clustering-based-sparse-transformer-for-long-range-dependency-encoding/",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4415823234",
+"title": "SNNs Are Not Transformers (Yet): The Architectural Problems for SNNs in Modeling Long-Range Dependencies",
+"publication_year": 2025,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1101/2025.10.31.685901",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William Fishell"
+}
+},
+{
+"author": {
+"display_name": "Suraj Honnuraiah"
+}
+}
+],
+"abstract": "Spiking neural networks (SNNs) have attracted growing interest for their ability to operate efficiently on low-power neuromorphic hardware, offering a biologically grounded route toward energy-efficient computation. However, despite advances in large-scale neuromorphic systems capable of simulating millions of spiking neurons and synapses, SNNs continue to underperform state-of-the-art (SOTA) artificial neural networks (ANNs) on complex sequence-processing tasks. Here, we present an explicit covering-number bound analysis for SNNs based on the non-leaky integrate and fire (nLIF) model. Leveraging recent work on causal partitions and local Lipschitz continuity, we derive a global Lipschitz constant and show that the sample complexity of nLIF networks scales quadratically with input sequence length. We analytically compare these bounds with those of Transformer and recurrent neural network (RNN) architectures, revealing fundamental constraints on how current SNNs process long-range dependencies. Finally, we show that these theoretical assumptions align with known cortical mechanisms, particularly inhibitory normalization and refractoriness, and discuss their implications for developing future neuromorphic architectures that more closely approximate biological computation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1101/2025.10.31.685901",
+"source": {
+"display_name": "bioRxiv (Cold Spring Harbor Laboratory)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7208722730",
+"title": "A Transformer-Based Method for Capturing Long-Range Dependencies in Tennis Joint Movements",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1145/3801438.3804842",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hui Feng"
+}
+},
+{
+"author": {
+"display_name": "Guangfu Zhang"
+}
+},
+{
+"author": {
+"display_name": "Zhiyuan Zhang"
+}
+}
+],
+"abstract": "Accurate recognition of tennis actions is essential for performance analysis and training feedback, yet traditional models based on convolution or graph convolution struggle to capture long-range dependencies across frames and joints. To address this limitation, this paper proposes a Transformer-based method specifically designed to model long-range spatiotemporal dependencies in tennis joint movements. A skeleton sequence dataset is constructed by extracting 17 keypoints (shoulders, elbows, wrists, hips, knees, etc.) from video frames using a pose estimation network, forming a tensor of dimensions T×J×C (frames × joints × coordinates). The proposed model integrates multi-head self-attention with positional encoding, joint identity encoding, and a skeleton adjacency mask to explicitly capture nonlocal correlations among distant joints throughout the swing cycle. Experiments on a self-collected tennis dataset containing over 4,200 samples demonstrate that the model achieves a Top-1 accuracy of 92.1% on 3,600 test samples, outperforming the standard Transformer by 3.7% and ST-GCN by 5.4%. Ablation studies confirm the contribution of each key module, with the skeleton adjacency mask alone improving accuracy by 2.8%. The proposed approach effectively models cross-frame and cross-joint interactions, offering a robust solution for fine-grained motion analysis. Its ability to capture long-range dependencies has significant implications for intelligent sports coaching, injury prevention, and real-time motion feedback systems.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3801438.3804842",
+"source": {
+"display_name": "International Conference on Machine Intelligence and Digital Applications (MIDA)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4386576812",
+"title": "The NLP Task Effectiveness of Long-Range Transformers",
+"publication_year": 2023,
+"cited_by_count": 49,
+"doi": "https://doi.org/10.18653/v1/2023.eacl-main.273",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Guanghui Qin"
+}
+},
+{
+"author": {
+"display_name": "Yukun Feng"
+}
+},
+{
+"author": {
+"display_name": "Benjamin Van Durme"
+}
+}
+],
+"abstract": "Transformer models cannot easily scale to long sequences due to their O(Nˆ2) time and space complexity. This has led to Transformer variants seeking to lower computational complexity, such as Longformer and Performer. While such models have theoretically greater efficiency, their effectiveness on real NLP tasks has not been well studied. We benchmark 7 variants of Transformer models on 5 difficult NLP tasks and 7 datasets. We design experiments to isolate the effect of pretraining and hyperparameter settings, to focus on their capacity for long-range attention. Moreover, we present various methods to investigate attention behaviors to illuminate model details beyond metric scores. We find that the modified attention in long-range transformers has advantages on content selection and query-guided decoding, but they come with previously unrecognized drawbacks such as insufficient attention to distant tokens and accumulated approximation error.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.eacl-main.273",
+"source": {
+"display_name": "Conference of the European Chapter of the Association for Computational Linguistics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4283732315",
+"title": "SwinFusion: Cross-domain Long-range Learning for General Image Fusion via Swin Transformer",
+"publication_year": 2022,
+"cited_by_count": 1812,
+"doi": "https://doi.org/10.1109/jas.2022.105686",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiayi Ma"
+}
+},
+{
+"author": {
+"display_name": "Linfeng Tang"
+}
+},
+{
+"author": {
+"display_name": "Fan Fan"
+}
+},
+{
+"author": {
+"display_name": "Jun Huang"
+}
+},
+{
+"author": {
+"display_name": "Xiaoguang Mei"
+}
+},
+{
+"author": {
+"display_name": "Yong Ma"
+}
+}
+],
+"abstract": "This study proposes a novel general image fusion framework based on cross-domain long-range learning and Swin Transformer, termed as SwinFusion. On the one hand, an attention-guided cross-domain module is devised to achieve sufficient integration of complementary information and global interaction. More specifically, the proposed method involves an intra-domain fusion unit based on self-attention and an inter-domain fusion unit based on cross-attention, which mine and integrate long dependencies within the same domain and across domains. Through long-range dependency modeling, the network is able to fully implement domain-specific information extraction and cross-domain complementary information integration as well as maintaining the appropriate apparent intensity from a global perspective. In particular, we introduce the shifted windows mechanism into the self-attention and cross-attention, which allows our model to receive images with arbitrary sizes. On the other hand, the multi-scene image fusion problems are generalized to a unified framework with structure maintenance, detail preservation, and proper intensity control. Moreover, an elaborate loss function, consisting of SSIM loss, texture loss, and intensity loss, drives the network to preserve abundant texture details and structural information, as well as presenting optimal apparent intensity. Extensive experiments on both multi-modal image fusion and digital photography image fusion demonstrate the superiority of our SwinFusion compared to the state-of-the-art unified image fusion algorithms and task-specific alternatives. Implementation code and pre-trained weights can be accessed at https://github.com/Linfeng-Tang/SwinFusion.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/jas.2022.105686",
+"source": {
+"display_name": "IEEE/CAA Journal of Automatica Sinica"
+}
+}
+},
+{
+"id": "https://openalex.org/W211912913",
+"title": "Abandoning emotion classes - towards continuous emotion recognition with modelling of long-range dependencies",
+"publication_year": 2008,
+"cited_by_count": 376,
+"doi": "https://doi.org/10.21437/interspeech.2008-192",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Martin Wöllmer"
+}
+},
+{
+"author": {
+"display_name": "Florian Eyben"
+}
+},
+{
+"author": {
+"display_name": "Stephan A. Reiter"
+}
+},
+{
+"author": {
+"display_name": "Björn Wolfgang Schuller"
+}
+},
+{
+"author": {
+"display_name": "Cate Cox"
+}
+},
+{
+"author": {
+"display_name": "Ellen Douglas‐Cowie"
+}
+},
+{
+"author": {
+"display_name": "Roddy Cowie"
+}
+}
+],
+"abstract": "Class based emotion recognition from speech, as performed in most works up to now, entails many restrictions for practical applications. Human emotion is a continuum and an automatic emotion recognition system must be able to recognise it as such. We present a novel approach for continuous emotion recognition based on Long Short-Term Memory Recurrent Neural Networks which include modelling of long-range dependencies between observations and thus outperform techniques like Support-Vector Regression. Transferring the innovative concept of additionally modelling emotional history to the classification of discrete levels for the emotional dimensions \"valence\" and \"activation\" we also apply Conditional Random Fields which prevail over the commonly used Support-Vector Machines. Experiments conducted on data that was recorded while humans interacted with a Sensitive Artificial Listener prove that for activation the derived classifiers perform as well as human annotators.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.21437/interspeech.2008-192",
+"source": {
+"display_name": "Interspeech (USB)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7221133247",
+"title": "BioBigBird: A Sparse Attention Model for Long-Range Dependency Processing in Biomedical Text",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.48550/arxiv.2610.11430",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roshan Balaji"
+}
+},
+{
+"author": {
+"display_name": "Pavan Kumar S"
+}
+},
+{
+"author": {
+"display_name": "Vasudev Gupta"
+}
+},
+{
+"author": {
+"display_name": "Sreejith N"
+}
+},
+{
+"author": {
+"display_name": "Keerthana Sridhar"
+}
+},
+{
+"author": {
+"display_name": "Nirav Bhatt"
+}
+}
+],
+"abstract": "While domain-specific Large Language Models (LLMs) have encoded vast biomedical knowledge, their limited context windows often hinder a deep understanding of nuanced relationships within and across texts. To address this limitation, we introduce BioBigBird, a bidirectional language model pre-trained on extensive biomedical literature and clinical data, specifically designed to handle long-range dependencies. BioBigBird leverages a sparse attention mechanism to process sequences up to 4096 tokens, and its training incorporates a multi-stage process to mitigate noise from the large-scale pre-training corpus. We further enhance its performance by employing a multi-task learning (MTL) framework that jointly optimizes for Named Entity Recognition and Relation Extraction. Comprehensive evaluations on the BLURB benchmark reveal that our MTL-enhanced BioBigBird achieves highly competitive results against state-of-the-art models. Our work contributes an effective methodology for developing powerful, long-context language models for specialized domains, demonstrating the value of extended sequence processing for complex text analysis. Our models are publicly available at https://huggingface.co/collections/bisectgroup/biobigbird.",
+"primary_location": {
+"landing_page_url": "https://arxiv.org/abs/2610.11430",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4413267659",
+"title": "MonoTrans: Long-Range Contextual Dependency Transformer for Monocular 3-D Object Detection",
+"publication_year": 2025,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1109/tce.2025.3593332",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yan Li"
+}
+},
+{
+"author": {
+"display_name": "Xuan Liu"
+}
+},
+{
+"author": {
+"display_name": "Zexi Hua"
+}
+},
+{
+"author": {
+"display_name": "Zi-Wei Sun"
+}
+}
+],
+"abstract": "Monocular 3D object detection has attracted widespread attention due to its simplicity and low cost. However, accurately localizing 3D objects from a single image without depth information is a highly challenging problem. Many existing methods use only local visual features for simple aggregation of multiple depth predictions, ignoring the long-range depth dependencies between objects, failing to utilize global information, and not considering the problem of depth information loss in the information extraction process. To alleviate this problem, we propose a novel framework, MonoTrans. It mainly consists of two components, the depth information enhancement module, which solves the problem of depth information loss and improves the extraction of model depth-aware features; the long-range contextual dependency fusion module for effective modeling the relationship between context fusion and depth-aware features of different depth-estimated feature values through deep cross-attention and window-shift spatial self-attention, thereby fully exploiting the interactions between multiple depth cues and capturing dependencies information. Furthermore, our depth information enhancement module can be lightweight and plug-and-play to enhance existing monocular 3D object detectors. Extensive experiments on the KITTI and Waymo datasets demonstrate that our method achieves state-of-the-art performance without introducing extra information.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tce.2025.3593332",
+"source": {
+"display_name": "IEEE Transactions on Consumer Electronics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4414804936",
+"title": "Why Can't Transformers Learn Multiplication? Reverse-Engineering Reveals Long-Range Dependency Pitfalls",
+"publication_year": 2025,
+"cited_by_count": 15,
+"doi": "https://doi.org/10.48550/arxiv.2510.00184",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaoyan Bai"
+}
+},
+{
+"author": {
+"display_name": "Itamar Pres"
+}
+},
+{
+"author": {
+"display_name": "Yuntian Deng"
+}
+},
+{
+"author": {
+"display_name": "Chenhao Tan"
+}
+},
+{
+"author": {
+"display_name": "Stuart M. Shieber"
+}
+},
+{
+"author": {
+"display_name": "Fernanda Bertini Viégas"
+}
+},
+{
+"author": {
+"display_name": "Martin P. Wattenberg"
+}
+},
+{
+"author": {
+"display_name": "Andrew Lee"
+}
+}
+],
+"abstract": "Language models are increasingly capable, yet still fail at a seemingly simple task of multi-digit multiplication. In this work, we study why, by reverse-engineering a model that successfully learns multiplication via \\emph{implicit chain-of-thought}, and report three findings: (1) Evidence of long-range structure: Logit attributions and linear probes indicate that the model encodes the necessary long-range dependencies for multi-digit multiplication. (2) Mechanism: the model encodes long-range dependencies using attention to construct a directed acyclic graph to ``cache'' and ``retrieve'' pairwise partial products. (3) Geometry: the model implements partial products in attention heads by forming Minkowski sums between pairs of digits, and digits are represented using a Fourier basis, both of which are intuitive and efficient representations that the standard fine-tuning model lacks. With these insights, we revisit the learning dynamics of standard fine-tuning and find that the model converges to a local optimum that lacks the required long-range dependencies. We further validate this understanding by introducing an auxiliary loss that predicts the ``running sum'' via a linear regression probe, which provides an inductive bias that enables the model to successfully learn multi-digit multiplication. In summary, by reverse-engineering the mechanisms of an implicit chain-of-thought model we uncover a pitfall for learning long-range dependencies in Transformers and provide an example of how the correct inductive bias can address this issue.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2510.00184",
+"source": {
+"display_name": "arXiv"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W4327958857",
+"title": "RoBERTa-GRU: A Hybrid Deep Learning Model for Enhanced Sentiment Analysis",
+"publication_year": 2023,
+"cited_by_count": 162,
+"doi": "https://doi.org/10.3390/app13063915",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kian Long Tan"
+}
+},
+{
+"author": {
+"display_name": "Chin Poo Lee"
+}
+},
+{
+"author": {
+"display_name": "Kian Ming Lim"
+}
+}
+],
+"abstract": "This paper proposes a novel hybrid model for sentiment analysis. The model leverages the strengths of both the Transformer model, represented by the Robustly Optimized BERT Pretraining Approach (RoBERTa), and the Recurrent Neural Network, represented by Gated Recurrent Units (GRU). The RoBERTa model provides the capability to project the texts into a discriminative embedding space through its attention mechanism, while the GRU model captures the long-range dependencies of the embedding and addresses the vanishing gradients problem. To overcome the challenge of imbalanced datasets in sentiment analysis, this paper also proposes the use of data augmentation with word embeddings by over-sampling the minority classes. This enhances the representation capacity of the model, making it more robust and accurate in handling the sentiment classification task. The proposed RoBERTa-GRU model was evaluated on three widely used sentiment analysis datasets: IMDb, Sentiment140, and Twitter US Airline Sentiment. The results show that the model achieved an accuracy of 94.63% on IMDb, 89.59% on Sentiment140, and 91.52% on Twitter US Airline Sentiment. These results demonstrate the effectiveness of the proposed RoBERTa-GRU hybrid model in sentiment analysis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/app13063915",
+"source": {
+"display_name": "Applied Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W3097821138",
+"title": "Indic-Transformers: An Analysis of Transformer Language Models for Indian Languages",
+"publication_year": 2020,
+"cited_by_count": 81,
+"doi": "https://doi.org/10.48550/arxiv.2011.02323",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kushal Jain"
+}
+},
+{
+"author": {
+"display_name": "Adwait Deshpande"
+}
+},
+{
+"author": {
+"display_name": "Kumar Shridhar"
+}
+},
+{
+"author": {
+"display_name": "Felix Laumann"
+}
+},
+{
+"author": {
+"display_name": "Ayushman Dash"
+}
+}
+],
+"abstract": "Language models based on the Transformer architecture have achieved state-of-the-art performance on a wide range of NLP tasks such as text classification, question-answering, and token classification. However, this performance is usually tested and reported on high-resource languages, like English, French, Spanish, and German. Indian languages, on the other hand, are underrepresented in such benchmarks. Despite some Indian languages being included in training multilingual Transformer models, they have not been the primary focus of such work. In order to evaluate the performance on Indian languages specifically, we analyze these language models through extensive experiments on multiple downstream tasks in Hindi, Bengali, and Telugu language. Here, we compare the efficacy of fine-tuning model parameters of pre-trained models against that of training a language model from scratch. Moreover, we empirically argue against the strict dependency between the dataset size and model performance, but rather encourage task-specific model and method selection. We achieve state-of-the-art performance on Hindi and Bengali languages for text classification task. Finally, we present effective strategies for handling the modeling of Indian languages and we release our model checkpoints for the community : https://huggingface.co/neuralspace-reverie.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2011.02323",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W2995515875",
+"title": "Multilingual Cyber Abuse Detection using Advanced Transformer Architecture",
+"publication_year": 2019,
+"cited_by_count": 46,
+"doi": "https://doi.org/10.1109/tencon.2019.8929493",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aditya Malte"
+}
+},
+{
+"author": {
+"display_name": "Pratik Ratadiya"
+}
+}
+],
+"abstract": "The rise in the number of active online users has subsequently increased the number of cyber abuse incidents being reported as well. Such events pose a harm to the privacy and liberty of users in the digital space. Conventionally, manual moderation and reporting mechanisms have been used to ensure that no such text is present online. However, there have been some flaws in this method including dependency on humans, increased delays and reduced data privacy. Previous approaches to automate this process have involved using supervised machine learning and traditional recurrent sequence models which tend to perform poorly on non-English text. Given the rising diversity of users being a part of the cyberspace, a flexible solution able to accommodate multilingual text is the need of the hour. Furthermore, text in colloquial languages often hold pertinent context and emotion that is lost after translation. In this paper, we propose a generative deep-learning based approach which involves the use of bidirectional transformer-based BERT architecture for cyber abuse detection across English, Hindi and code-mixed Hindi English(Hinglish) text. The proposed architecture can achieve state-of-the-art results on the code-mixed Hindi dataset in the TRAC-1 standard aggression identification task while being able to achieve very good results on the English task leaderboard as well. The results achieved are without using any ensemble-based methods or multiple models and thus prove to be a better alternative to the existing approaches. Deep learning based models which perform well on multilingual text will be able to handle a broader range of inputs and thus can prove to be crucial in cracking down on such social evils.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tencon.2019.8929493",
+"source": {
+"display_name": "IEEE Region 10 Conference (TENCON)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402823926",
+"title": "General-purpose pre-trained large cellular models for single-cell transcriptomics",
+"publication_year": 2024,
+"cited_by_count": 35,
+"doi": "https://doi.org/10.1093/nsr/nwae340",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Haiyang Bian"
+}
+},
+{
+"author": {
+"display_name": "Yixin Chen"
+}
+},
+{
+"author": {
+"display_name": "Erpai Luo"
+}
+},
+{
+"author": {
+"display_name": "Xinze Wu"
+}
+},
+{
+"author": {
+"display_name": "Minsheng Hao"
+}
+},
+{
+"author": {
+"display_name": "Lei Wei"
+}
+},
+{
+"author": {
+"display_name": "Xuegong Zhang"
+}
+}
+],
+"abstract": "The great capability of AI large language models (LLMs) pre-trained on massive natural language data has inspired scientists to develop a few large-scale AI foundation models for single-cell transcriptomics, or large cellular models (LCMs). LCMs are first pre-trained on massive single-cell RNA-seq data in a self-supervised manner without specific design for downstream tasks. Then, through transfer learning and model fine-tuning, they have demonstrated superior performance across a wide spectrum of tasks such as cell type annotation, data integration, and drug-sensitivity or perturbation response prediction. The success opened a promising new route toward developing AI models to grasp underlying biological knowledge from massive data to a scale that cannot be handled by human analysis. This review introduces the basic principles, major technical variations, and typical applications of current LCMs, and shares our perspective on open questions and future directions of this exciting field. High-throughput single-cell sequencing technologies have enabled the accumulation of massive transcriptome data on human cells, covering hundreds to thousands of cell types and various physiological or pathological states. There have been many efforts to collect, archive or assemble the data, such as the Human Cell Atlas (HCA) [1], the Human Ensembled Cell Atlas (hECA) [2] and CZ-CELLxGENE [3]. The accumulation of data and the development of many single-cell bioinformatic methods have advanced many fields of biological and medical studies. Most advances are discoveries that pertain to specific biological questions. Some scientists have also begun to study general questions about how to organize the massive data as a unified system, and how to build generic AI models to learn the biology underneath the data [4]. The success of pretrained foundation models in natural language processing (NLP), computer vision (CV) and other fields has inspired researchers to develop AI foundation models for single-cell transcriptomics that can learn the inherent ‘semantics’ and ‘grammar’ of the gene expression language of cells from massive single-cell data [5–11]. ‘Foundation model’ in AI refers to machine-learning models that can be adapted for a wide range of downstream tasks after being pretrained on large-scale data through extensive self-supervised learning. Foundational models were first used in the NLP field, where they are often called large language models (LLMs) as the models are very large. The Transformer structure [12] is currently the most powerful backbone architecture for LLMs and foundation models in other fields. It is a deep neural network model with many stacks of multilayer perceptrons (MLPs) and multi-head self-attention modules that enable the learning of multifaceted long-range relations among elements in data such as words (tokens) in sentences. The structural and algorithmic design empowers its scalability in order to utilize large-scale data. Currently, LCM efforts are all based on Transformer-like structures. Research into LCMs is still in the early stages. Representative publications and preprints include scBERT [5], Geneformer [6], scGPT [7], scFoundation [8], tGPT [9], GeneCompass [10], scMulan [11] and UCE [13]. This mini-review provides an overview of these studies, focusing on their general framework, pretraining data, pretraining task design, cell and gene embeddings, and typical downstream tasks. It is too early to ask which is the best practice. We provide our perspectives regarding the open questions in this field. Figure 1 shows the basic structure and information flow of typical Transformer-based LCMs. The gene expression data (and the extra metadata for scMulan) of each cell is taken as a training sample. The data first need to undergo a module to encode the genes as high-dimensional vectors called ‘embeddings’ to be input into the Transformer module. For building an LCM, one needs to collect and preprocess a large-scale single-cell transcriptomics data set, to design a method of tokenizing and encoding the data (see DATA TOKENIZATION AND ENCODING), to design a pretraining task on the data (see PRETRAINING TASK DESIGN) and a particular architecture of the Transformer modules (see TRANSFORMER STRUCTURE DESIGN). Different LCMs have different designs with regard to these key aspects. The studies used a variety of downstream tasks to show the utility and performance of the models (Table 1). Some of the tasks are common to all models, and some are more model-specific (see APPLYING SINGLE-CELL FOUNDATION MODELS TO DOWNSTREAM TASKS). Overview of a typical Transformer-based LCM or foundation model for single-cell transcriptomics. Genes and their expression values are tokenized and encoded as input embeddings for the Transformer model. The model is pretrained for either a mask language modeling (MLM) task or a causal language modeling (CLM) task. The MLM pretraining task uses predefined mask tokens to replace some randomly chosen genes or expressions, and uses the truth genes and/or their expressions as the prediction targets. The CLM pretraining task makes the model predict the next gene in a predefined order, or all unseen genes and their expressions by training a Transformer Decoder. Typically, a prediction head is used to process the hidden outputs generated from the Transformer layers based on the labels. Typical ways of applying single-cell foundation models. The table includes three major types of applications for single-cell foundation models categorized by the type of output information: gene-embedding applications for tasks such as gene property prediction and gene network inference; cell-embedding applications to analyze cell properties and similarities, supporting tasks such as batch correction, clustering, cell-type annotation and multi-omics integration; and applications of reconstructed or generated expression profiles, enabling tasks such as data augmentation, perturbation prediction and cross-modal prediction. The models consider each cell as a sentence. The pretraining is based on a large number of such cell sentences of diverse cell types, tissues and donor statuses. The size of data sets has grown from millions of cells (e.g. scBERT) and tens of millions (e.g. scGPT, scFoundation, Geneformer, tGPT, scMulan and UCE), to more than 100 million (e.g. GeneCompass and CellFM [14]). Most studies only used human single-cell transcriptomic data. tGPT also included bulk RNA sequencing data and some single cell ATAC-seq data. GeneCompass and UCE incorporated data from mice and other species. Cell atlases like hECA, CZ-CELLxGENE and DISCO [15] are typical sources of data. scGPT and UCE used CZ-CELLxGENE, while scFoundation used HCA, DISCO, hECA and other resources. scMulan further leveraged the systematically organized and standardized metadata from hECA for additional information. Data collected from different studies and sources need to undergo gene symbol unification and quality control. Gene symbol unification standardizes gene lists from different sources, providing a consistent gene expression space. Some models used highly variable genes (e.g. scMulan) and subsets of genes (e.g. tGPT), and some used all available protein-coding genes (e.g. scFoundation). The processed gene expression matrix is typically preprocessed with steps like normalization and log transformation. The Transformer was invented for serialized data like natural languages. But single-cell transcriptomics data are of a tabular type, composed of genes and their expression values without any natural order. Therefore, we need to design a way to arrange the transcriptomics data so that they can be processed by the Transformer model. In NLP, the basic unit of input is ‘token’, which could be a word, a sub-word or a punctuation mark. Tokens in sentences are obtained through a process called tokenization, which segments the sentence into tokens from a vocabulary. All tokens in a sentence are projected into high-dimensional vectors called representation embeddings, which together form the input to the Transformer. In transcriptomics, the genes (represented by their names) are the natural basic units and can be considered tokens. A cell can be represented as a ‘cell sentence’ composed of expressed gene tokens. However, unlike sentences in natural language, in each cell sentence, each gene is not only represented by its name token, but also has its expression value. It is necessary to separately encode the gene name (identity) and expression value into embeddings that can be processed by the Transformer. Typically, we can transform genes and their expression values into embedding spaces of the same dimensionality, and then obtain the final input embedding to the Transformer by element-wise summation of these two embeddings. There can be different ways to encode the gene names and the corresponding expression values. For gene name encoding, most models adopt the same method of token encoding used in NLP, where each gene is projected into a high-dimensional embedding space by one-hot encoding with a projection neural network. The projection process has learnable parameters that are updated during the training process, enabling the model to capture the relationships and differences between genes. In addition to learning the embedding directly from the training data, GeneCompass assigned other embeddings to genes by introducing external knowledge, including promoter embeddings, co-expression embeddings, gene family embeddings and gene regulatory network embeddings. This additional information on DNA sequences and co-expression patterns enriched the content of the gene embeddings. These embeddings are aggregated to compose the input to the Transformer. UCE used the gene's protein product to encode the gene name. It used the pretrained protein language model ESM2 [16] to encode the protein product of a gene and take the average of all proteins coded by a gene as the embedding of the gene name. This design better accommodated a broader range of gene sets across species, allowing the model to generalize to other species. Some studies also tried to encode gene names with the textual embeddings from LLMs, such as scELMo [17] and scInterpreter [18]. These models used scientific information on the gene from databases like NCBI [19] as a prompt, and got the embeddings from an LLM. These textual embeddings were regarded as the gene-name embedding, which may contain complex biological information about the gene. Currently there are four major encoding methods used to encode gene expression values into embedding space: rank encoding, continuous value encoding, discrete value encoding and reference encoding. These methods encode the information about gene expression values and add these encoded embeddings to the gene-name embeddings. Rank encoding: Genes expressed in the cell can be sorted in descending order according to their expression, thus forming a gene sequence. The positions of genes are then indicated by positional encoding similar to that in NLP, forming an embedding that contains information about the relative level of expression. Geneformer and tGPT employed this strategy. This way of encoding gene expression easily fits the original Transformer encoding process, but the original expression values cannot be recovered by the model. Continuous value encoding: The gene expression is a continuous value after preprocessing. We can map the value to the same space as the gene-name embedding with a projection neural network. scFoundation and GeneCompass used this strategy. It preserves the original continuous expression information at the price of bringing extra variability and complexity to the model. Discrete value encoding: Continuous gene expression values can be first discretized into multiple bins. Each expression value then becomes a one-hot vector and therefore can be projected into the embedding space in the same way gene names are encoded. scGPT, scMulan and BioFormers [20] all used this strategy but with different ways of dividing the bins. Reference encoding: The reference encoding method encodes expression value as a reference for the gene-name embeddings. For example, scEMLo used the expression value as the weight of gene-name embedding; UCE derived the probability of sampling a gene based on its expression value, and randomly selected a certain percentage of genes base on their probabilities. In addition to gene names and expression values, the extra information in the metadata can also be encoded into the inputs of the Transformer. The extra information can be important for the characterization of the cells. scMulan used this strategy to enable the model to capture relationships between gene expression and cell characters. It also included downstream task tokens to enable the model to perform zero-shot functions according to the task tokens. Other models used tokens such as batch tokens, classify tokens (CLS) and perturbation tokens. These tokens are encoded in the same way as gene name encoding, and are added into the gene name vocabularies. The embeddings of these special tokens can give additional information to the model. Different LCMs used different encoding methods for genes, expression values and other information. The specific contributions of these encoding designs in foundation models have not yet been systematically studied [21–23]. It is still for the community to determine the best practice for turning genes and their expressions into vectors that AI models can work on. Model pretraining aims to train the model using data, by constructing self-supervised tasks without relying on supervision for specific downstream tasks. This allows the model to learn data distribution and interrelations to achieve efficient transfer capabilities. In NLP, common pretraining tasks include predicting randomly masked words in a sentence or predicting the next word based on preceding words. These tasks were used in BERT [24]-style models and GPT [25]-style models, respectively. Current pretraining tasks in single-cell foundation models also fall into two categories: masked language modeling (MLM) tasks similar to BERT-style pretraining, and causal language modeling (CLM) tasks similar to GPT-style pretraining (Fig. 1). MLM is a common self-supervised pretraining method, typified by BERT and its variants in natural language processing [24,26–28]. Currently, most single-cell foundational models such as scBERT, Geneformer, scGPT and scFoundation use this pretraining task. In the MLM task, the gene names and their expressions in a cell are randomly masked, and the model is trained to predict masked genes and/or expression levels. scFoundation added a read-depth recovery task beyond the basic MLM task, which harmonizes the read-depth difference across data sets. In the pretraining with MLM task, the Transformer first generates high-dimensional representations for each gene. Then the representations of the masked positions are used to predict expression levels or gene names. The pretrained model captures the complex structures and dependencies in the cell, which is crucial for understanding gene expression patterns and cell states. One limitation of this approach is that it is not well-suited for integrating extra information such as cell types or tissue sources in the metadata. The MLM task can also be sensitive to the masking strategy. Advanced language models in natural language processing such as GPTs and Llama [25,29–31] utilize CLM as generative pretraining tasks. The CLM task involves predicting the next element given an input sequence, enabling task completion through generation during inference. Since single-cell gene expression lacks a natural order, different foundation models propose different variants of CLM tasks. tGPT formatted the gene order based on expression levels, defining the pretraining task as predicting the next gene given the preceding gene order, which is to sequentially predict lower-expressed genes from higher-expressed ones. scMulan randomly shuffled genes within cells to eliminate the order information. It defined the pretraining task as predicting the remaining genes and their expression values given seen genes. Besides, scMulan included metadata such as cell type, organ name, donor age and donor gender into pretraining. By assigning metadata terms to different positions of the ‘cell sentences’, scMulan formatted different tasks establishing connections between gene expression and metadata. By setting task prompts, scMulan can generate corresponding contents for different tasks, enabling multitask pretraining with a unified paradigm. The benefit of CLM pretraining is that it equips the foundation model with the ability to generate gene profiles and metadata, making it adaptable to a wide range of tasks, and also enabling zero-shot capabilities. However, a drawback is the need for large data sets that combine gene profiles with labeled metadata. Additionally, generative models trained with the CLM task do not explicitly obtain representations for each input gene from a single-cell expression profile, as the representation only contains information about this gene and its preceding genes. How to effectively extract gene representations remains an area for further research. In MLM and CLM pretraining, the is at the output of the Transformer. The is used to information through all layers of the Transformer to all learnable This is the that most of the in foundation models. The original Transformer architecture for language has two an and a Decoder. foundational models use only one of these according to the specific pretraining tasks. The models trained with such as scBERT, Geneformer, scGPT and scFoundation, only use the Transformer scBERT and scFoundation a of the the which has during pretraining. trained with including tGPT and only use the Transformer Decoder. The difference between the Transformer and is in their The the input using a that allows each element to to all other elements in the sequence. This the model to capture and dependencies within the data. In MLM tasks, the model is trained to predict the masked genes based on the genes, allowing the to the model in genes using information. In the the input using a causal Each element can only to and the preceding which is for generative tasks to generate the elements on the information. In CLM tasks, the model is trained to predict genes or metadata making the causal of the Transformer well-suited for this from the other of the and such as the neural normalization and are the and stacks of layers that include multi-head by a neural network. The output of each is through a normalization functions such as are typically used in the network. These to the ability to learn complex patterns and relationships in the data. In to pretrained single-cell foundation models show their in various downstream tasks and better Most of tasks by on different foundation models downstream tasks through gene embedding, cell embedding and cell generation (Table 1). foundation models output gene embeddings that biological after pretraining. Gene embeddings are a vector for each gene. are categorized as or embeddings. embeddings encode gene and are the model is gene embeddings are obtained by single-cell data into the model and outputs from the layers of capture from the encoding a gene's information and with in the input embeddings capture the or of genes without expression values, which are used to gene regulatory in embeddings the gene in certain input and can be used to predict properties such as or to build foundation models output cell embeddings as representations of cells. These embeddings are by all gene embeddings or using the embedding of a special token like Cell embeddings from single-cell foundation models enable tasks on cell in a A basic downstream task is cell-type for the annotation task, most models scMulan zero-shot cell-type annotation based on encoded cell-type information in pretraining. response prediction is key task. By using cell embeddings to replace gene expression representation of cells, scFoundation the and of response prediction on bulk and single-cell data. Cell embeddings also cellular and can performance of cell embeddings can be used to the of cell types and cellular across different and technical across models like scGPT and Geneformer use learning in while UCE and scMulan embeddings without additional Cell embeddings also provide a new strategy for integrating multi-omics data. scGPT incorporated additional tokens for or protein and used a strategy similar to the task. cell embeddings across a multifaceted of cellular and regulatory The profiles generated from the process in models or the generation process in CLM models enable applications such as data augmentation, perturbation prediction and cross-modal prediction. For scFoundation and cell-type predict the response to gene or foundation models are on perturbation data or with methods like In cross-modal models use one to predict For example, uses transcriptomics data to predict data. models enable generation tasks. For scMulan can generate expression profiles on metadata and some gene expression. generated data can predict perturbation or the cell information in a without additional foundation models also show in transcriptomics For example, models like scGPT, and have been directly to data, in expression tasks. and encode of cells into the positional encoding in the model foundation models have demonstrated performance on multiple downstream tasks based on general pretraining with massive single-cell transcriptomic data. This the and of using large AI models to capture the underlying biology in complex biology data. However, this is the Current are still with many important technical and scientific questions still to be on the AI and biology The in NLP and fields have the of the size and quality of data, and the size of the models, to achieve levels of Current of large cellular models this could also be in the of but more is still We be of the difference between AI for and and AI for In AI for we AI to do is to into data that are too for human to and to questions that human to the community is to the best foundation models to their scientific it is too early to the best are in many of the A of standardized data sets and tasks are to technologies and but they are to technical and biological data and tasks at different levels of has a major in the and development of AI models in and This is also for developing AI models for We therefore for more efforts with regard to building data sets and tasks using all in biology and as as on model could major The future of single-cell foundation models also more data and enable multi-omics tasks. By integrating transcriptomics, models can achieve a more understanding of cellular within specific data, such as RNA enable models to learn data in the learning of more regulatory These the and of single-cell foundation models, to more and biological models further applications in such as gene perturbation for and which could new and the development of This is an exciting of a new the of building AI foundation models to and the biology of cells and of Current is There are many open questions. But many more can be This work was in by the of the of and of of",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/nsr/nwae340",
+"source": {
+"display_name": "National Science Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4391840625",
+"title": "Enriching Urdu NER with BERT Embedding, Data Augmentation, and Hybrid Encoder-CNN Architecture",
+"publication_year": 2024,
+"cited_by_count": 27,
+"doi": "https://doi.org/10.1145/3648362",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anil Ahmed"
+}
+},
+{
+"author": {
+"display_name": "Degen Huang"
+}
+},
+{
+"author": {
+"display_name": "Syed Yasser Arafat"
+}
+},
+{
+"author": {
+"display_name": "Imran Hameed ."
+}
+}
+],
+"abstract": "Named Entity Recognition (NER) is an indispensable component of Natural Language Processing (NLP), which aims to identify and classify entities within text data. While Deep Learning (DL) models have excelled in NER for well-resourced languages such as English, Spanish, and Chinese, they face significant hurdles when dealing with low-resource languages such as Urdu. These challenges stem from the intricate linguistic characteristics of Urdu, including morphological diversity, a context-dependent lexicon, and the scarcity of training data. This study addresses these issues by focusing on Urdu Named Entity Recognition (U-NER) and introducing three key contributions. First, various pre-trained embedding methods are employed, encompassing Word2vec (W2V), GloVe, FastText, Bidirectional Encoder Representations from Transformers (BERT), and Embeddings from language models (ELMo). In particular, fine-tuning is performed on BERT BASE and ELMo using Urdu Wikipedia and news articles. Second, a novel generative Data Augmentation (DA) technique replaces Named Entities (NEs) with mask tokens, employing pre-trained masked language models to predict masked tokens, effectively expanding the training dataset. Finally, the study introduces a novel hybrid model combining a Transformer Encoder with a Convolutional Neural Network (CNN) to capture the intricate morphology of Urdu. These modules enable the model to handle polysemy, extract short- and long-range dependencies, and enhance learning capacity. Empirical experiments demonstrate that the proposed model, incorporating BERT embeddings and an innovative DA approach, attains the highest F1-score of 93.99%, highlighting its efficacy for the U-NER task.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3648362",
+"source": {
+"display_name": "ACM Transactions on Asian and Low-Resource Language Information Processing"
+}
+}
+},
+{
+"id": "https://openalex.org/W4414982151",
+"title": "A Comprehensive Survey of Transformers in Text Recognition: Techniques, Challenges, and Future Directions",
+"publication_year": 2025,
+"cited_by_count": 23,
+"doi": "https://doi.org/10.1145/3771273",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ali Afkari-Fahandari"
+}
+},
+{
+"author": {
+"display_name": "Elham Shabaninia"
+}
+},
+{
+"author": {
+"display_name": "Fatemeh Asadi-Zeydabadi"
+}
+},
+{
+"author": {
+"display_name": "Hossein Nezamabadi–pour"
+}
+}
+],
+"abstract": "Optical character recognition is a rapidly evolving field within pattern recognition, enabling the automatic conversion of printed or handwritten text images into machine-readable formats. This technology plays a critical role across various sectors, including banking, healthcare, government, and education. While Optical character recognition systems encompass multiple stages such as text detection, segmentation, and post-processing, this article focuses on text recognition as a core and technically challenging component. In particular, we provide an in-depth review of recent advances driven by Transformer-based models, which have significantly pushed the state-of-the-art. To contextualize these advancements, a detailed comparative analysis of Transformer-based techniques is presented against earlier deep learning approaches, highlighting their respective limitations and the improvements introduced by Transformers, including parallel sequence processing, global context modeling, better handling of long-range dependencies, and enhanced robustness to irregular or noisy text layouts. We also examine widely used benchmark datasets in the literature and provide a detailed discussion of the performance achieved by recent state-of-the-art methods. Finally, this survey outlines open research challenges and potential future directions. It aims to serve as a comprehensive reference for both novice and experienced researchers by summarizing the latest developments in text recognition, including architectures, datasets, evaluation metrics, and practical considerations in model performance trade-offs and deployment.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3771273",
+"source": {
+"display_name": "ACM Computing Surveys"
+}
+}
+},
+{
+"id": "https://openalex.org/W4405957633",
+"title": "Text Classification: Neural Networks VS Machine Learning Models VS Pre-trained Models",
+"publication_year": 2024,
+"cited_by_count": 23,
+"doi": "https://doi.org/10.48550/arxiv.2412.21022",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christos Petridis"
+}
+}
+],
+"abstract": "Text classification is a very common task nowadays and there are many efficient methods and algorithms that we can employ to accomplish it. Transformers have revolutionized the field of deep learning, particularly in Natural Language Processing (NLP) and have rapidly expanded to other domains such as computer vision, time-series analysis and more. The transformer model was firstly introduced in the context of machine translation and its architecture relies on self-attention mechanisms to capture complex relationships within data sequences. It is able to handle long-range dependencies more effectively than traditional neural networks (such as Recurrent Neural Networks and Multilayer Perceptrons). In this work, we present a comparison between different techniques to perform text classification. We take into consideration seven pre-trained models, three standard neural networks and three machine learning models. For standard neural networks and machine learning models we also compare two embedding techniques: TF-IDF and GloVe, with the latter consistently outperforming the former. Finally, we demonstrate the results from our experiments where pre-trained models such as BERT and DistilBERT always perform better than standard models/algorithms.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2412.21022",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W3197799845",
+"title": "Transformer Models for Text Coherence Assessment",
+"publication_year": 2021,
+"cited_by_count": 23,
+"doi": "https://doi.org/10.48550/arxiv.2109.02176",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tushar Abhishek"
+}
+},
+{
+"author": {
+"display_name": "Daksh Rawat"
+}
+},
+{
+"author": {
+"display_name": "Manish Gupta"
+}
+},
+{
+"author": {
+"display_name": "Vasudeva Varma"
+}
+}
+],
+"abstract": "Coherence is an important aspect of text quality and is crucial for ensuring its readability. It is essential desirable for outputs from text generation systems like summarization, question answering, machine translation, question generation, table-to-text, etc. An automated coherence scoring model is also helpful in essay scoring or providing writing feedback. A large body of previous work has leveraged entity-based methods, syntactic patterns, discourse relations, and more recently traditional deep learning architectures for text coherence assessment. Previous work suffers from drawbacks like the inability to handle long-range dependencies, out-of-vocabulary words, or model sequence information. We hypothesize that coherence assessment is a cognitively complex task that requires deeper models and can benefit from other related tasks. Accordingly, in this paper, we propose four different Transformer-based architectures for the task: vanilla Transformer, hierarchical Transformer, multi-task learning-based model, and a model with fact-based input representation. Our experiments with popular benchmark datasets across multiple domains on four different coherence assessment tasks demonstrate that our models achieve state-of-the-art results outperforming existing models by a good margin.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2109.02176",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W2981710752",
+"title": "An Empirical Study of Efficient ASR Rescoring with Transformers",
+"publication_year": 2019,
+"cited_by_count": 23,
+"doi": "https://doi.org/10.48550/arxiv.1910.11450",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hongzhao Huang"
+}
+},
+{
+"author": {
+"display_name": "Fuchun Peng"
+}
+}
+],
+"abstract": "Neural language models (LMs) have been proved to significantly outperform classical n-gram LMs for language modeling due to their superior abilities to model long-range dependencies in text and handle data sparsity problems. And recently, well configured deep Transformers have exhibited superior performance over shallow stack of recurrent neural network layers for language modeling. However, these state-of-the-art deep Transformer models were mostly engineered to be deep with high model capacity, which makes it computationally inefficient and challenging to be deployed into large-scale real-world applications. Therefore, it is important to develop Transformer LMs that have relatively small model sizes, while still retaining good performance of those much larger models. In this paper, we aim to conduct empirical study on training Transformers with small parameter sizes in the context of ASR rescoring. By combining techniques including subword units, adaptive softmax, large-scale model pre-training, and knowledge distillation, we show that we are able to successfully train small Transformer LMs with significant relative word error rate reductions (WERR) through n-best rescoring. In particular, our experiments on a video speech recognition dataset show that we are able to achieve WERRs ranging from 6.46% to 7.17% while only with 5.5% to 11.9% parameter sizes of the well-known large GPT model [1], whose WERR with rescoring on the same dataset is 7.58%.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/1910.11450",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4413411983",
+"title": "From Detection to Understanding: A Systematic Survey of Deep Learning for Scene Text Processing",
+"publication_year": 2025,
+"cited_by_count": 21,
+"doi": "https://doi.org/10.3390/app15179247",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhandong Liu"
+}
+},
+{
+"author": {
+"display_name": "Ruixia Song"
+}
+},
+{
+"author": {
+"display_name": "Ke Li"
+}
+},
+{
+"author": {
+"display_name": "Yong Li"
+}
+}
+],
+"abstract": "Scene text understanding, serving as a cornerstone technology for autonomous navigation, document digitization, and accessibility tools, has witnessed a paradigm shift from traditional methods relying on handcrafted features and multi-stage processing pipelines to contemporary deep learning frameworks capable of learning hierarchical representations directly from raw image inputs. This survey distinctly categorizes modern scene text recognition (STR) methodologies into three principal paradigms: two-stage detection frameworks that employ region proposal networks for precise text localization, single-stage detectors designed to optimize computational efficiency, and specialized architectures tailored to handle arbitrarily shaped text through geometric-aware modeling techniques. Concurrently, an in-depth analysis of text recognition paradigms elucidates the evolutionary trajectory from connectionist temporal classification (CTC) and sequence-to-sequence models to transformer-based architectures, which excel in contextual modeling and demonstrate superior performance. In contrast to prior surveys, this work uniquely emphasizes several key differences and contributions. Firstly, it provides a comprehensive and systematic taxonomy of STR methods, explicitly highlighting the trade-offs between detection accuracy, computational efficiency, and geometric adaptability across different paradigms. Secondly, it delves into the nuances of text recognition, illustrating how transformer-based models have revolutionized the field by capturing long-range dependencies and contextual information, thereby addressing challenges in recognizing complex text layouts and multilingual scripts. Furthermore, the survey pioneers the exploration of critical research frontiers, such as multilingual text adaptation, enhancing model robustness against environmental variations (e.g., lighting conditions, occlusions), and devising data-efficient learning strategies to mitigate the dependency on large-scale annotated datasets. By synthesizing insights from technical advancements across 28 benchmark datasets and standardized evaluation protocols, this study offers researchers a holistic perspective on the current state-of-the-art, persistent challenges, and promising avenues for future research, with the ultimate goal of achieving human-level scene text comprehension.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/app15179247",
+"source": {
+"display_name": "Applied Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W4280646885",
+"title": "Tweets Topic Classification and Sentiment Analysis Based on Transformer-Based Language Models",
+"publication_year": 2022,
+"cited_by_count": 21,
+"doi": "https://doi.org/10.1142/s2196888822500269",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ranju Mandal"
+}
+},
+{
+"author": {
+"display_name": "Jinyan Chen"
+}
+},
+{
+"author": {
+"display_name": "Susanne Becken"
+}
+},
+{
+"author": {
+"display_name": "Bela Stantić"
+}
+}
+],
+"abstract": "People provide information on their thoughts, perceptions, and activities through a wide range of channels, including social media. The wide acceptance of social media results in vast volume of valuable data, in variety of format as well as veracity. Analysis of such ‘big data’ allows organizations and analysts to make better and faster decisions. However, this data had to be quantified and information has to be extracted, which can be very challenging because of possible data ambiguity and complexity. To address information extraction, many analytic techniques, such as text mining, machine learning, predictive analytics, and diverse natural language processing, have been proposed in the literature. Recent advances in Natural Language Understanding-based techniques more specifically transformer-based architectures can solve sequence-to-sequence modeling tasks while handling long-range dependencies efficiently. In this work, we applied transformer-based sequence modeling on short texts’ topic classification and sentiment analysis from user-posted tweets. Applicability of models is investigated on posts from the Great Barrier Reef tweet dataset and obtained findings are encouraging providing insight that can be valuable for researchers working on classification of large datasets as well as large number of target classes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1142/s2196888822500269",
+"source": {
+"display_name": "Vietnam Journal of Computer Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402664945",
+"title": "Exploring the frontier of microbiome biomarker discovery with artificial intelligence",
+"publication_year": 2024,
+"cited_by_count": 19,
+"doi": "https://doi.org/10.1093/nsr/nwae325",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Liwen Xiao"
+}
+},
+{
+"author": {
+"display_name": "Fangqing Zhao"
+}
+}
+],
+"abstract": "The human microbiome refers to the entirety of bacteria, archaea, fungi and viruses in the human body, which are extensively linked to human health and play crucial roles in the occurrence and progression of various diseases, including cancers. Due to their feasible sampling and clear representation, components of the microbiome, particularly bacteria, act as disease signatures or ‘biomarkers’ for predicting and diagnosing various diseases [1]. Traditional biomarker identification strategies rely on the differential abundance of specific taxa. Microbiome sequencing data result in a taxonomy abundance matrix in which the rows represent taxa and the columns represent samples [2]. Specific statistical tests are used to determine which taxa are significantly different between groups, with the most significant taxa being considered biomarkers related to particular biological conditions such as diseases or interventions (Fig. 1). Microbiome biomarker identification based on traditional strategy and AI strategy. Metagenomic sequencing data analysis involves several key steps, including sample collection and processing, sequencing, quality control, quantification, taxonomic classification and normalization. Traditional biomarker identification methods rely on statistical techniques (e.g. t-test, ANOVA, network analysis algorithms) to find differentially abundant taxa or disturbed network modules. AI-based approaches offer refined frameworks for feature representation, model fine-tuning, prediction and interpretation. These approaches leverage various machine-learning and deep-learning techniques, such as random forests, support vector machines and neural networks, that show promising performance for future applications in personalized medicine and microbiome-based diagnostics. The integration of AI algorithms with cutting-edge sequencing technologies, such as multimodal/multi-omics integration, large language models and generative models, will significantly enhance the efficiency and precision of microbiome biomarker identification. Nevertheless, robust microbial biomarker identification faces several challenges. Genetic and external factors, including ethnicity, diet, living environments and varying experimental conditions, can confound microbial sequencing and annotation, introducing unwanted biases and variations in results. Additionally, intrinsic features of microbial data, such as sparsity and compositionality, pose challenges for accurately identifying differential abundance bacteria [3–5]. Recent studies have attempted to address these issues by employing various approaches to correct and remove variations in microbial abundance quantification. For instance, the spike-in approach involves adding known quantities of exogenous microbial species to samples before sequencing, providing internal standards for absolute quantification. Alternatively, post-hoc statistical methods such as ANOVA-like differential expression (ALDEx2) or analysis of the compositions of microbiomes with bias correction (ANCOM-BC) use computational techniques to infer absolute abundances from relative abundance data [6,7]. While these methods enhance quantification accuracy, they also affect downstream analyses. For instance, spike-in taxa may interact with the native microbiome or have different extraction and amplification efficiencies, potentially altering community composition. Statistical transformations, although powerful, rely on assumptions about data distribution and compositionality that may not always hold true in complex microbial ecosystems. Recent studies that reanalysed differentially abundant taxa across multiple data sets using various strategies have found that no single statistical approach consistently performs well across multiple data sets [8,9]. This finding suggests that microbiome abundance data from sequencing may obscure genuine differences, necessitating the careful selection of current statistical strategies during biomarker identification. To address these issues, researchers are exploring alternative strategies, such as analysing microbiome co-occurrence [10]. By treating the microbiome as a cohesive community and using co-occurrence networks to identify significantly disturbed modules between populations, the efficiency and robustness of biomarker identification can be improved [2]. Nonetheless, these methods still face challenges, as microbiome co-occurrence may be influenced by the selection of different network construction methods. Recently, artificial intelligence (AI) has offered a novel approach to tackling complex problems. Compared with traditional methodologies, AI provides significant advantages in pattern recognition, natural language processing (NLP), causal inference and outcome prediction. These capabilities make AI highly suitable for processing complex and high-dimensional microbiome data. Previous studies have shown that AI performs well in biomarker identification and phenotype prediction [3,11]. A typical machine-learning (ML) algorithm, a prominent branch of AI, comprises two phases: during the training phase, a robust model is constructed using labeled data, while the prediction phase uses this trained model to predict targets with unlabeled data (Fig. 1). By translating complex metagenomic data into ML-compatible formats and applying appropriate algorithms, researchers can uncover taxa or functional elements such as genes or bacteria-related metabolites that significantly contribute to specific phenotypes or conditions, helping to predict disease outcomes or responses to interventions [12]. Beyond model accuracy, interpretability is critical in understanding how these biomarkers influence predictions. Interpretability tools such as SHAP (SHapley Additive exPlanations) make AI models more transparent by revealing the impact of specific features on disease prediction. Performance metrics such as area under the receiver operating characteristic curve (AUROC) for classification tasks, mean squared error for regression problems, and F1-score for precision and recall balance help evaluate the accuracy of an algorithm in biomarker discovery and the prediction of microbial dynamics [11]. These metrics, combined with interpretability methods, ensure that AI-driven insights are both accurate and explainable, which is crucial for the advancement of microbiome-based biomarker research (Fig. 1). Support vector machines (SVM) and partial least squares discriminant analysis (PLS-DA) are both classic supervised ML algorithms. They implement different strategies to identify features that are most correlated with the host phenotypes, such as disease states, treatment responses or genetic variations. Other methods, such as the least absolute shrinkage and selection operator (LASSO) and ridge regression, have also demonstrated effectiveness in feature selection and prediction tasks. Compared with these algorithms, ensemble learning methods, particularly random forests (RFs) and gradient-boosting decision trees (GBDTs), have demonstrated promising results due to their ability to handle high-dimensional data and capability to capture complex interactions between microbial features. Recent studies have applied these models to disease evaluation and dynamics prediction, achieving AUROC scores of 0.7–0.9 across various diseases and physiological states [13–17]. While supervised learning methods dominate current research, unsupervised learning algorithms, such as clustering and dimensionality reduction techniques, are gaining traction. These methods can reveal inherent patterns in microbiome data without prior labeling, potentially uncovering novel microbial associations or subgroups within diseases. Despite their superior interpretability, classic ML methods often find it difficult to extract latent patterns that are hidden within complex microbiome data sets and generalize them to extensive data sets. Compared with that, deep learning (DL), a subset of ML, employs neural networks (NNs) with multiple layers to model complex patterns from input data, potentially identifying microbiome markers more accurately by integrating large data sets [3]. Numerous studies have developed tools to enhance biomarker discovery efficiency based on NN frameworks. The fundamental approach involves using k-mer-based embedding or other representations (e.g. one-hot encoding and phylogenetic tree-based encoding) to encode taxonomic reads or the relationships between them. By utilizing these biologically informed representations, the hidden nodes in the NNs can potentially correspond to meaningful biological features or taxonomic relationships. This approach not only enhances the performance of the model in biomarker discovery, but also improves interpretability, allowing researchers to gain insights into the underlying mechanisms that are driving the observed patterns in the microbiome data. NNs encompass various architectures that are tailored to different situations. Convolutional neural networks (CNNs), for instance, contain convolutional layers that are specialized for processing grid-like data such as images and have been adapted for microbiome biomarker identification. Recurrent neural networks (RNNs), on the other hand, are well suited for sequential data, as they maintain hidden states and incorporate recurrent connections to capture information from previous inputs, making them ideal for tasks in which order matters. Autoencoders (AEs) are another popular NNs framework that compresses input data into a lower-dimensional latent-space representation to extract salient features. This architecture is particularly suitable for unsupervised learning tasks, such as predicting microbiome composition alteration during disease or dietary intervention and identifying robust biomarkers. Recently, these models and their extensions have been used to predict host phenotypes, disease progression and microbial dynamics, showing promising results compared with traditional methods [18–20]. The choice of AI algorithm often depends on the specific research objectives and the characteristics of the microbiome data. 16S rRNA amplicon sequencing data may benefit more from unsupervised techniques that can extract meaningful taxonomic representations, while shotgun metagenomic sequencing data may be better suited for supervised methods that can uncover functional relationships. Considering their advantages, contemporary studies typically employ multiple AI algorithms for disease prediction to enhance the interpretability and robustness of microbiome-based insights across diverse data sets. However, this observation also suggests potential biases in different studies during sampling and sequencing, emphasizing the importance of input metagenomic data preprocessing and an embedding strategy during model construction. While a variety of AI algorithms have demonstrated promising results in microbiome biomarker identification, several emerging frontiers hold significant potential for advancing the field. One promising area is the integration of multimodal data, going beyond just taxonomic and functional profiles of the microbiome. By combining microbiome data with other omics, such as host genetics, transcriptomics, proteomics and metabolomics, AI models can uncover complex systems-level relationships that drive disease phenotypes. This approach reveals novel microbial biomarkers that are predictive of clinical outcomes while also providing mechanistic explanations for their associations. A notable advancement in AI is the application of NLP—particularly large language models (LLMs). By utilizing a transformer architecture with attention mechanisms, LLMs can dynamically weigh the importance of different parts of the input data, such as text and metadata, capturing long-range dependencies and complex relationships within the data. This enhances their ability to understand sequence context and integrate knowledge from diverse sources, improving their potential to identify biomarkers, combining them with scientific literature, patient records and microbiome-related annotations. Although their application in microbiome research is still emerging, LLMs hold great potential to analyse large-scale textual data to generate new hypotheses, prioritize biomarker candidates and synthesize existing knowledge. For example, LLMs can predict microbial functions and disease associations by processing metadata from clinical trials, experimental annotations or textual descriptions of microbial traits. These context-aware capabilities and emergent properties, which are highly relevant for understanding microbial communities, potentially offer a revolutionary approach to disease prediction methodologies. Another exciting frontier is the application of generative AI models such as generative adversarial networks (GANs) and variational autoencoders (VAEs). In the context of microbiomes, these models could create diverse in silico microbial communities, allowing researchers to test the robustness of biomarker identification algorithms and generate synthetic data sets for model training when real-world data are scarce. Such capabilities can accelerate the development and validation of AI-powered biomarker detection tools (Fig. 1). Looking ahead, the integration of long-read sequencing technologies with advanced AI methods also holds immense potential. The ability of long-read platforms to capture full-length 16S rRNA genes, reconstruct complete microbial genomes and provide strain-level resolution can unlock new frontiers in microbiome biomarker identification. AI algorithms offer notable advantages for biomarker identification in metagenomic data sets; however, it is important to acknowledge the substantial challenges that this approach faces. One major issue is the acquisition of metadata, particularly clinical information, which often involves personal privacy concerns and is difficult to access. This limitation significantly hinders comprehensive evaluation and clear interpretation of the results. Given that AI models are frequently characterized as ‘black boxes’, facilitating access to critical metadata becomes particularly crucial for enhancing model interpretability. Another challenge is the intensive computational cost associated with training large AI models, especially when integrating extensive and complex data sets. A thoughtful balance between model performance and computational efficiency must be carefully considered. Furthermore, the selection of appropriate normalization and embedding strategies plays a crucial role in feature selection and model construction, which ensures the generation of unbiased and accurate results. Addressing these challenges necessitates significant efforts to integrate AI effectively into microbiome research and clinical applications. By improving these methods and tackling these challenges, AI can become a powerful tool to enhance our understanding of microbiome-related health and disease, paving the way for microbiome-based diagnosis and therapeutic strategies. This work was supported by the National Key R&D Project (2022YFC2703200, 2021YFA1300500, 2021YFA1302000 and 2023YFC3503600), the National Natural Science Foundation of China (32025009 and 32130020), the Postdoctoral Fellowship Program of CPSF (GZC20232650) and the China Postdoctoral Science Foundation (2023M743479). Conflict of interest statement. None declared.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/nsr/nwae325",
+"source": {
+"display_name": "National Science Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4403817516",
+"title": "Applications of Natural Language Processing in the Domain of Mental Health",
+"publication_year": 2024,
+"cited_by_count": 17,
+"doi": "https://doi.org/10.36227/techrxiv.173014748.80471770/v1",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ritwik Raj Saxena"
+}
+}
+],
+"abstract": "Introduction: Natural Language Processing (NLP) has the potential to bring about a quantum shift to the field of mental health. NLP techniques engender the birth of strategies to analyze text which may bode significant mental health outcomes, individually as well as socially. It can help us anticipate and intercept fallouts associated with any kind of deterioration in mental health statistics, most commonly depression and suicide, leading to better social upshots. It also establishes pathbreaking approaches to preventing, detecting, diagnosing, and treating various mental health conditions. This book article provides an extensive overview of the applications of NLP approaches in mental health. It will focus on both well-established methods and emerging trends within this area. Scope and Objectives: The article aims to explore the wide range of NLP applications in mental health, inter alia, sentiment analysis, emotion recognition, and predictive modeling. It discusses the utility of these applications in mental health screening, diagnosis, treatment, and monitoring. The article examines the role of NLP in identifying specific mental health conditions such as depression, anxiety, post-traumatic stress disorder (PTSD), and schizophrenia, as well as its integration into therapy settings and self-help tools like accessible online chatbots that assist with behavioral and mental struggles. Key Applications of NLP in Mental Health: There is a plethora of applications of NLP that can be thought of in the field of mental health. A summary of some of these applications is hereby provided. Potential applications of sentiment analysis, a practice in NLP, include detection of mood fluctuations and mental states by analyzing user-generated content. Emotion recognition in text identifies specific feelings to assist in affect assessments. Depression and suicide risk detection, assessment, and prevention, including detection of suicidal ideation in text data, are also prospective applications. The text data fundamentally includes social media posts and online communication. Cognitive Behavioral Therapy (CBT) chatbots automate therapeutic interventions by acting as digital or virtual therapists. Automated analysis of therapy transcripts helps us discern corrective insights. NLP is also employed in mental health screening through surveys when text-based responses to online posts and publications are linguistically analyzed. The identification of PTSD symptomatology involves detecting signs of PTSD in text, especially text data generated by veterans, because they form a category most susceptible to PTSD. Predictive modeling for mental health crises uses NLP to predict potential emergencies, most commonly suicide, crimes like manslaughter, incidents involving bodily harm to oneself or to another person, and vengeful destruction of valuable property through arson and other means. Detection of substance abuse identifies discussions related to sale, purchase, use and addiction of drugs in online forums, telephonic conversations, and conversations incidentally overheard and recorded in public spaces. Monitoring relapse risks entails tracking recovery and relapse risks in patients. Among other applications of NLP in the domain mental healthcare, early detection of psychological conditions like bipolar disorder (BPD), which are enhanced by NLP techniques which brandish the facility to identify the occurrence of such ailments using text and speech. NLP methodologies: The article aims to throw light on a variety of NLP methodologies including text classification, sentiment analysis, emotion detection algorithms, statistical machine learning models, and deep learning architectures. Tools such as speech-to-text analytics, topic modeling, dependency parsing, and vectors and word embeddings are highlighted to illustrate their use in mental health applications. The article will further explore the integration of machine learning and deep learning methods, such as Recurrent Neural Networks (RNNs), Long Short-Term Memory networks (LSTMs) and transformers, in mental health domains like diagnostics. NLP includes several methods for analyzing applications in mental health. Sentiment analysis detects emotional tones in text. This helps in various aspects connected to mental health, notably identifying signs of anxiety. Topic modeling demystifies common themes in mental health discussions. Text classification categorizes textual data and helps discern mental health insights from it. The textual data includes social media posts, hospital-obtained data like patient notes and therapy transcripts, suicide letters and voice notes of people just before they attempted suicide and so on. Named entity recognition supplements and enhances the amount and relevance of information obtained from clinical records. Chatbots based on advanced language models, especially large language models (LLMs) like Mistral, simulate therapeutic conversations. They are also used in automating medical diagnostics, and to provide self-help advice to caregivers of patients undergoing mental health treatments. Speech and audio analysis detect emotional states through changes in tone and pitch. Longitudinal analysis tracks language use over time to monitor mental health progression and intervention effectiveness, while cross-sectional analysis investigates the similarities and differences in mental health outcomes over various regions, populations, languages, cultures, ethnicities, and other determinants of social identity. Challenges: The application of NLP within mental health encompasses several significant challenges. Data privacy and security are paramount challenges. Most data analyzed involves personal and confidential information of potential mental health patients and sometimes also of medical staff and others. Stringent measures must be put in place to protect sensitive information and comply with regulations such as Health Insurance Portability and Accountability Act (HIPAA) in the United States and General Data Protection Regulation (GDPR) in Europe. Issues associated with data quality and completeness arise from gathering such data which is noisy, incomplete, and inconsistent. These issues necessitate robust data cleaning and preprocessing within the NLP pipeline. Fairness concerns are critical, as NLP models can possibly inherit biases from training data (and, in case of transfer learning, from parent models). Unresolved biases in training data may cause class imbalances. Inherent class imbalances are handled using tools like Synthetic Minority Oversampling Technique (SMOTE). Biases negatively influence the accuracy and fairness of predictions, whereby the models beg regular auditing and updating. The context and nuance of mental health expressions can be challenging for NLP models to interpret accurately. It highlights the requirement of generating advanced contextual embeddings and vectors. Ambiguity and polysemy in language, where terms can have multiple meanings, pose difficulties in text analysis. This needs sophisticated semantic analysis to resolve. Integration with clinical practice involves complexities in adapting to novel technologies and affirming their utility. It necessitates user-friendly interfaces and seamless Emergency Help Response (EHR) system integration. Ethical concerns, such as potential misuse of data, emphasize the demand for establishing ethical guidelines. Generalization and adaptation of models to miscellaneous populations is another challenge. This involves continuous adaptation and retraining of the model using various datasets. Real-time processing stipulates efficiency and scalability to confront computational challenges. The interpretation of results from NLP models can be arduous, particularly with complex language patterns. This necessitates the use of explainable AI (XAI) methods like Shapley Additive Explanations (SHAP) and Local Interpretable Model-agnostic Explanations (LIME). Cultural and linguistic variability not only affects the prevalence of mental health issues but also the effectiveness of NLP tools across different demographics. It calls for customization and validation of architectures and algorithms across varied populations. Reliability of NLP tools through rigorous testing must be ensured to validate their clinical relevance. Impact and Future Directions: The article emphasizes how NLP tools provide actionable inferences in mental health. They assist in enhancing early detection of mental health conditions, in automating therapy support, in providing new opportunities for large-scale mental health monitoring, and so on. Current cutting-edge advancements and future applications of NLP, including the integration of multimodal data (e.g., combining text, audio, video, music, images etc.), the use of more sophisticated machine learning models (e.g., Transformers, Generative Adversarial Networks or GANs, Graph Neural Networks or GNNs), and ethical considerations surrounding data privacy and mental health, are discussed. The article lays weight to the fact that Artificial Intelligence (AI) must be used responsibly in the domains of mental health, especially in interventions to prevent incidence of depression and suicide. Conclusion: This article is an endeavor to provide a comprehensive exploration of the growing intersection of NLP and mental health. It attempts to provide a general assessment of the potential applications, benefits, challenges, and future directions of NL",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.36227/techrxiv.173014748.80471770/v1",
+"source": {
+"display_name": "TechRxiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410562835",
+"title": "Polarity of Yelp Reviews: A BERT–LSTM Comparative Study",
+"publication_year": 2025,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.3390/bdcc9050140",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rachid Belaroussi"
+}
+},
+{
+"author": {
+"display_name": "Sié Cyriac Noufe"
+}
+},
+{
+"author": {
+"display_name": "Francis Dupin"
+}
+},
+{
+"author": {
+"display_name": "Pierre‐Olivier Vandanjon"
+}
+}
+],
+"abstract": "With the rapid growth in social network comments, the need for more effective methods to classify their polarity—negative, neutral, or positive—has become essential. Sentiment analysis, powered by natural language processing, has evolved significantly with the adoption of advanced deep learning techniques. Long Short-Term Memory networks capture long-range dependencies in text, while transformers, with their attention mechanisms, excel at preserving contextual meaning and handling high-dimensional, semantically complex data. This study compares the performance of sentiment analysis models based on LSTM and BERT architectures using key evaluation metrics. The dataset consists of business reviews from the Yelp Open Dataset. We tested LSTM-based methods against BERT and its variants—RoBERTa, BERTweet, and DistilBERT—leveraging popular pipelines from the Hugging Face Hub. A class-by-class performance analysis is presented, revealing that more complex BERT-based models do not always guarantee superior results in the classification of Yelp reviews. Additionally, the use of bidirectionality in LSTMs does not necessarily lead to better performance. However, across a diversity of test sets, transformer models outperform traditional RNN-based models, as their generalization capability is greater than that of a simple LSTM model.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/bdcc9050140",
+"source": {
+"display_name": "Big Data and Cognitive Computing"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402978511",
+"title": "Doctor or AI? Efficient Neural Network for Response Classification in Health Consultations",
+"publication_year": 2024,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.1109/access.2024.3470134",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Olumide Ebenezer Ojo"
+}
+},
+{
+"author": {
+"display_name": "Olaronke Oluwayemisi Adebanji"
+}
+},
+{
+"author": {
+"display_name": "Hiram Calvo"
+}
+},
+{
+"author": {
+"display_name": "Alexander F. Gelbukh"
+}
+},
+{
+"author": {
+"display_name": "Anna Feldman"
+}
+},
+{
+"author": {
+"display_name": "Ofir Ben Shoham"
+}
+}
+],
+"abstract": "Patients seek quality healthcare because they trust their doctors and the healthcare system. However, the use of AI models in medical consultations has undermined this trust. AI systems typically depend on accurate and large volumes of data for training, but in cases of insufficient or incorrect data, this can lead to incomplete or flawed outputs. The inaccuracies in the response generated by AI systems may result in biased outcomes, compromising patient care and further eroding the trust patients place in the healthcare system. In this paper, we describe an innovative approach to distinguishing between responses generated by AI and those written by human doctors during health consultations, using an efficient neural network. As part of our feature extraction approach, we converted text into numerical representations via word-level tokenization, mapping to integer sequences. This allows the neural network to efficiently process text while preserving semantic structure and handling a large vocabulary with fixed sequence lengths. Through rigorous experimentation and evaluation, we showcase the effectiveness and reliability of our proposed neural network architecture, MedXNet, in accurately classifying diverse responses encountered in health consultations. For the classification approach, we combined BiLSTM, Transformer, and CNN layers to capture local and global dependencies in sequence inputs and a dense layer that was fully connected with dropout regularization and softmax activation. We compared MedXNet performance with different RNNs, including LSTM, Bi-LSTM, GRU, and 1D-CNN, across three datasets of increasing complexity. Dataset A represents simple data, dataset B introduces greater complexity, and dataset C poses the highest level of challenge. Our findings revealed that MedXNet outperforms the others with an accuracy of 98.74% on dataset A. Although the accuracy of MedXNet decreased on B, it remains the top performer. With 94.63% accuracy, MedXNet still achieves the highest accuracy in dataset C. Based on these findings, MedXNet demonstrated robustness across a wide range of data complexity levels, making it an ideal classification tool for doctor-written and AI-generated text in health consultations. This can enhance the trust patients have in the responses they receive during online medical consultations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/access.2024.3470134",
+"source": {
+"display_name": "IEEE Access"
+}
+}
+},
+{
+"id": "https://openalex.org/W4417291084",
+"title": "Advancing Text Classification with Large Language Models and Neural Attention Mechanisms",
+"publication_year": 2026,
+"cited_by_count": 12,
+"doi": "https://doi.org/10.1109/caibda70336.2026.11621203",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ning Lyu"
+}
+},
+{
+"author": {
+"display_name": "Yuxi Wang"
+}
+},
+{
+"author": {
+"display_name": "Feng Chen"
+}
+},
+{
+"author": {
+"display_name": "Qingyuan Zhang"
+}
+}
+],
+"abstract": "This study proposes a text classification algorithm based on large language models, aiming to address the limitations of traditional methods in capturing long-range dependencies, understanding contextual semantics, and handling class imbalance. The framework includes text encoding, contextual representation modeling, attention-based enhancement, feature aggregation, and classification prediction. In the representation stage, deep semantic embeddings are obtained through large-scale pretrained language models, and attention mechanisms are applied to enhance the selective representation of key features. In the aggregation stage, global and weighted strategies are combined to generate robust text-level vectors. In the classification stage, a fully connected layer and Softmax output are used to predict class distributions, and cross-entropy loss is employed to optimize model parameters. Comparative experiments introduce multiple baseline models, including recurrent neural networks, graph neural networks, and Transformers, and evaluate them on Precision, Recall, F1-Score, and AUC. Results show that the proposed method outperforms existing models on all metrics, with especially strong improvements in Recall and AUC. In addition, sensitivity experiments are conducted on hyperparameters and data conditions, covering the impact of hidden dimensions on AUC and the impact of class imbalance ratios on Recall. The findings demonstrate that proper model configuration has a significant effect on performance and reveal the adaptability and stability of the model under different conditions. Overall, the proposed text classification method not only achieves effective performance improvement but also verifies its robustness and applicability in complex data environments through systematic analysis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/caibda70336.2026.11621203",
+"source": {
+"display_name": "International Conference on Artificial Intelligence, Big Data and Algorithms (CAIBDA)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4287854475",
+"title": "UC3M-PUCPR at SemEval-2022 Task 11: An Ensemble Method of Transformer-based Models for Complex Named Entity Recognition",
+"publication_year": 2022,
+"cited_by_count": 11,
+"doi": "https://doi.org/10.18653/v1/2022.semeval-1.199",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Elisa Terumi Rubel Schneider"
+}
+},
+{
+"author": {
+"display_name": "Renzo M. Rivera-Zavala"
+}
+},
+{
+"author": {
+"display_name": "Paloma Martínez"
+}
+},
+{
+"author": {
+"display_name": "Claudia Maria Cabral Moro"
+}
+},
+{
+"author": {
+"display_name": "Emerson Cabrera Paraíso"
+}
+}
+],
+"abstract": "This study introduces the system submitted to the SemEval 2022 Task 11: MultiCoNER (Multilingual Complex Named Entity Recognition) by the UC3M-PUCPR team. We proposed an ensemble of transformer-based models for entity recognition in cross-domain texts. Our deep learning method benefits from the transformer architecture, which adopts the attention mechanism to handle the long-range dependencies of the input text. Also, the ensemble approach for named entity recognition (NER) improved the results over baselines based on individual models on two of the three tracks we participated in. The ensemble model for the code-mixed task achieves an overall performance of 76.36% F1-score, a 2.85 percentage point increase upon our individually best model for this task, XLM-RoBERTa-large (73.51%), outperforming the baseline provided for the shared task by 18.26 points. Our preliminary results suggest that contextualized language models ensembles can, even if modestly, improve the results in extracting information from unstructured data.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2022.semeval-1.199",
+"source": {
+"display_name": "International Workshop on Semantic Evaluation (SemEval)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4414537749",
+"title": "Chestxgen: Dynamic Memory-Augmented Vision-Language Transformer with Context-Aware Gating for Radiology Report Generation",
+"publication_year": 2025,
+"cited_by_count": 10,
+"doi": "https://doi.org/10.2478/jaiscr-2026-0003",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sharofiddin Allaberdiev"
+}
+},
+{
+"author": {
+"display_name": "Asif Khan"
+}
+},
+{
+"author": {
+"display_name": "Sardor Mamarasulov"
+}
+},
+{
+"author": {
+"display_name": "Xiaojun Chen"
+}
+}
+],
+"abstract": "Chest X-ray analysis is vital for clinical screening, diagnosis, and treatment planning. The increasing workload on radiologists calls for robust automated solutions to generate accurate and standardized reports. Conventional report generation models often struggle to detect rare and anomalous diseases, particularly when faced with imbalanced datasets, which can compromise diagnostic knowledge accuracy. To address these limitations, we propose ChestXGen, a novel multimodal framework for automated radiology report generation. Our model is based on a fully Transformer-based encoder-decoder architecture that integrates Memory Augmented Transformer (MAT) blocks with a Context-Aware Bi-Gate (CABG) mechanism. These enable the model to capture long-range dependencies, effectively fuse visual and textual features, and better handle underrepresented conditions. Visual features are extracted using a ResNet-101-V2 backbone and refined through a shared memory module that continuously reinforces cross-modal associations. This integrated approach facilitates the generation of comprehensive, accurate, and contextually coherent reports. Extensive evaluation on the large-scale MIMIC-CXR dataset, comprising 377,110 images and corresponding free-text reports demonstrate that ChestXGen outperforms previous models on BLEU-1, BLEU-2, BLEU-3, and METEOR metrics. The results demonstrate the efficacy of Transformer-based models in substantially reducing radiologists’ reporting burden while concurrently enhancing the precision and reliability of diagnostic interpretations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2478/jaiscr-2026-0003",
+"source": {
+"display_name": "Journal of Artificial Intelligence and Soft Computing Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W4411929216",
+"title": "Cluster-Aggregated Transformer: Enhancing lightweight parameter models",
+"publication_year": 2025,
+"cited_by_count": 10,
+"doi": "https://doi.org/10.1016/j.engappai.2025.111468",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zikun Guo"
+}
+},
+{
+"author": {
+"display_name": "Adeyinka Peace Adedigba"
+}
+},
+{
+"author": {
+"display_name": "Rammohan Mallipeddi"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.engappai.2025.111468",
+"source": {
+"display_name": "Engineering Applications of Artificial Intelligence"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410197292",
+"title": "TransTab: A transformer-based approach for table detection and tabular data extraction from scanned document images",
+"publication_year": 2025,
+"cited_by_count": 10,
+"doi": "https://doi.org/10.1016/j.mlwa.2025.100665",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yongzhou Wang"
+}
+},
+{
+"author": {
+"display_name": "Wenliang Lv"
+}
+},
+{
+"author": {
+"display_name": "Weijie Wu"
+}
+},
+{
+"author": {
+"display_name": "Guanheng Xie"
+}
+},
+{
+"author": {
+"display_name": "Bibo Lu"
+}
+},
+{
+"author": {
+"display_name": "Chunyang Wang"
+}
+},
+{
+"author": {
+"display_name": "Chao Zhan"
+}
+},
+{
+"author": {
+"display_name": "Baishun Su"
+}
+}
+],
+"abstract": "Table detection and content extraction are crucial tasks in document analysis. Traditional convolutional neural network (CNN) methods often face limitations when dealing with complex tables, such as cross-column, cross-row, and multi-dimensional tables. Although existing methods have shown good performance in recognizing simpler tables, the model’s effectiveness often falls short of meeting practical application needs in the case of complex layouts. The structural intricacy of tables requires more advanced recognition and extraction strategies, particularly in the precise localization and extraction of rows and columns. To address the shortcomings of traditional methods in handling complex table structures, this paper proposes an end-to-end document table detection and content extraction method based on Transformer, named TransTab. TransTab effectively overcomes the limitations of traditional CNN approaches by incorporating Vision Transformer (ViT) into the table recognition task, enabling it to handle complex table structures across columns and rows. The self-attention mechanism of ViT allows the model to capture long-range dependencies within the table, resulting in high accuracy in detecting table boundaries, cell separations, and internal table structures. This paper also introduces separate modules for table detection and column detection, which are responsible for recognizing the overall table structure and accurately positioning columns, respectively. Through this modular design, the model can better adapt to tables with diverse complex layouts, thereby improving its ability to process intricate tables. Finally, EasyOCR technology is employed to extract text from the table. Experimental results demonstrate that TransTab outperforms the state-of-the-art methods across several metrics. This research provides a novel solution for the automatic recognition and processing of document tables, paving the way for future developments in document analysis tasks.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.mlwa.2025.100665",
+"source": {
+"display_name": "Machine Learning with Applications"
+}
+}
+}
+]
+}

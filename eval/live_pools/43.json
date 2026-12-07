@@ -1,0 +1,1841 @@
+{
+"question": "How does the Python global interpreter lock affect multithreading?",
+"terms": [
+"python",
+"global",
+"interpreter",
+"lock",
+"multithreading"
+],
+"required": [
+"python",
+"global",
+"interpreter",
+"lock",
+"multithreading"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2153843289",
+"title": "Analyzing lock contention in multithreaded applications",
+"publication_year": 2010,
+"cited_by_count": 112,
+"doi": "https://doi.org/10.1145/1693453.1693489",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nathan R. Tallent"
+}
+},
+{
+"author": {
+"display_name": "John Mellor‐Crummey"
+}
+},
+{
+"author": {
+"display_name": "Allan Porterfield"
+}
+}
+],
+"abstract": "Many programs exploit shared-memory parallelism using multithreading. Threaded codes typically use locks to coordinate access to shared data. In many cases, contention for locks reduces parallel efficiency and hurts scalability. Being able to quantify and attribute lock contention is important for understanding where a multithreaded program needs improvement. This paper proposes and evaluates three strategies for gaining insight into performance losses due to lock contention. First, we consider using a straightforward strategy based on call stack profiling to attribute idle time and show that it fails to yield insight into lock contention. Second, we consider an approach that builds on a strategy previously used for analyzing idleness in work-stealing computations; we show that this strategy does not yield insight into lock contention. Finally, we propose a new technique for measurement and analysis of lock contention that uses data associated with locks to blame lock holders for the idleness of spinning threads. Our approach incurs ≤ 5% overhead on a quantum chemistry application that makes extensive use of locking (65M distinct locks, a maximum of 340K live locks, and an average of 30K lock acquisitions per second per thread) and attributes lock contention to its full static and dynamic calling contexts. Our strategy, implemented in HPCToolkit, is fully distributed and should scale well to systems with large core counts.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/1693453.1693489",
+"source": {
+"display_name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming"
+}
+}
+},
+{
+"id": "https://openalex.org/W2099661831",
+"title": "Speculative lock elision: enabling highly concurrent multithreaded execution",
+"publication_year": 2001,
+"cited_by_count": 440,
+"doi": null,
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ravi Rajwar"
+}
+},
+{
+"author": {
+"display_name": "James R. Goodman"
+}
+}
+],
+"abstract": "Serialization of threads due to critical sections is a fundamental bottleneck to achieving high performance in multithreaded programs. Dynamically, such serialization may be unnecessary because these critical sections could have safely executed concurrently without locks. Current processors cannot fully exploit such parallelism because they do not have mechanisms to dynamically detect such false inter-thread dependences. We propose Speculative Lock Elision (SLE), a novel micro-architectural technique to remove dynamically unnecessary lock-induced serialization and enable highly concurrent multithreaded execution. The key insight is that locks do not always have to be acquired for a correct execution. Synchronization instructions are predicted as being unnecessary and elided. This allows multiple threads to concurrently execute critical sections protected by the same lock. Misspeculation due to inter-thread data conflicts is detected using existing cache mechanisms and rollback is used for recovery. Successful speculative elision is validated and committed without acquiring the lock. SLE can be implemented entirely in microarchitecture without instruction set support and without system-level modifications, is transparent to programmers, and requires only trivial additional hardware support. SLE can provide programmers a fast path to writing correct high-performance multithreaded programs.",
+"primary_location": {
+"landing_page_url": "http://pages.cs.wisc.edu/~rajwar/papers/micro01.pdf",
+"source": {
+"display_name": "IEEE/ACM International Symposium on Microarchitecture (MICRO)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4200435136",
+"title": "PyOMP: Multithreaded Parallel Programming in Python",
+"publication_year": 2021,
+"cited_by_count": 29,
+"doi": "https://doi.org/10.1109/mcse.2021.3128806",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Timothy G. Mattson"
+}
+},
+{
+"author": {
+"display_name": "Todd A. Anderson"
+}
+},
+{
+"author": {
+"display_name": "Giorgis Georgakoudis"
+}
+}
+],
+"abstract": "Python is a widely used language in scientific computing. When the goal is high performance, however, Python lags far behind low-level languages such as C and Fortran. To support applications that stress performance, Python needs to access the full capabilities of modern CPUs. That means support for parallel multithreading. In this article, we describe PyOMP, a system that enables OpenMP in Python. Programmers write code in Python with OpenMP, Numba generates code that compiles to LLVM, and the resulting programs run with performance that approaches that from code written with C and OpenMP. In this article, we provide an update on the PyOMP project and explain how to install it and use it to write parallel multithreaded code in Python.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/mcse.2021.3128806",
+"source": {
+"display_name": "Computing in Science & Engineering"
+}
+}
+},
+{
+"id": "https://openalex.org/W2120839989",
+"title": "Extending and embedding the python interpreter",
+"publication_year": 1995,
+"cited_by_count": 38,
+"doi": null,
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Guido van Rossum"
+}
+}
+],
+"abstract": "Python is an interpreted, object-oriented programming language. This document describes how to write modules in C or C++ to extend the Python interpreter with new modules. Those modules can define new functions but also new object types and their methods. The document also describes how to embed the Python interpreter in another application, for use as an extension language. Finally, it shows how to compile and link extension modules so that they can be loaded dynamically (at run time) into the interpreter, if the underlying operating system supports this feature. This document assumes basic knowledge about Python. For an informal introduction to the language, see the Python Tutorial. The Python Reference Manual gives a more formal definition of the language. The Python Library Reference documents the existing object types, functions and modules (both built-in and written in Python) that give the language its wide application range.",
+"primary_location": {
+"landing_page_url": "http://www.aero.iitb.ac.in/~prabhu/tmp/python_cep07/python2.5_docs/ext.pdf",
+"source": {
+"display_name": "Department of Computer Science [CS]"
+}
+}
+},
+{
+"id": "https://openalex.org/W4251446455",
+"title": "Analyzing lock contention in multithreaded applications",
+"publication_year": 2010,
+"cited_by_count": 38,
+"doi": "https://doi.org/10.1145/1837853.1693489",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nathan R. Tallent"
+}
+},
+{
+"author": {
+"display_name": "John Mellor‐Crummey"
+}
+},
+{
+"author": {
+"display_name": "Allan Porterfield"
+}
+}
+],
+"abstract": "Many programs exploit shared-memory parallelism using multithreading. Threaded codes typically use locks to coordinate access to shared data. In many cases, contention for locks reduces parallel efficiency and hurts scalability. Being able to quantify and attribute lock contention is important for understanding where a multithreaded program needs improvement. This paper proposes and evaluates three strategies for gaining insight into performance losses due to lock contention. First, we consider using a straightforward strategy based on call stack profiling to attribute idle time and show that it fails to yield insight into lock contention. Second, we consider an approach that builds on a strategy previously used for analyzing idleness in work-stealing computations; we show that this strategy does not yield insight into lock contention. Finally, we propose a new technique for measurement and analysis of lock contention that uses data associated with locks to blame lock holders for the idleness of spinning threads. Our approach incurs ≤ 5% overhead on a quantum chemistry application that makes extensive use of locking (65M distinct locks, a maximum of 340K live locks, and an average of 30K lock acquisitions per second per thread) and attributes lock contention to its full static and dynamic calling contexts. Our strategy, implemented in HPCToolkit, is fully distributed and should scale well to systems with large core counts.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/1837853.1693489",
+"source": {
+"display_name": "ACM SIGPLAN Notices"
+}
+}
+},
+{
+"id": "https://openalex.org/W2007341641",
+"title": "Python Interpreter Performance Deconstructed",
+"publication_year": 2014,
+"cited_by_count": 29,
+"doi": "https://doi.org/10.1145/2617548.2617552",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gergö Barany"
+}
+}
+],
+"abstract": "The Python programming language is known for performing poorly on many tasks. While to some extent this is to be expected from a dynamic language, it is not clear how much each dynamic feature contributes to the costs of interpreting Python. In this study we attempt to quantify the costs of language features such as dynamic typing, reference counting for memory management, boxing of numbers, and late binding of function calls. We use an experimental compilation framework for Python that can make use of type annotations provided by the user to specialize the program as well as elide unnecessary reference counting operations and function lookups. The compiled programs run within the Python interpreter and use its internal API to implement language semantics. By separately enabling and disabling compiler optimizations, we can thus measure how much each language feature contributes to total execution time in the interpreter. We find that a boxed representation of numbers as heap objects is the single most costly language feature on numeric codes, accounting for up to 43% of total execution time in our benchmark set. On symbolic object-oriented code, late binding of function and method calls costs up to 30%. Redundant reference counting, dynamic type checks, and Python's elaborate function calling convention have comparatively smaller costs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/2617548.2617552",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2053499293",
+"title": "Globalizing carbon lock-in",
+"publication_year": 2004,
+"cited_by_count": 463,
+"doi": "https://doi.org/10.1016/j.enpol.2004.10.013",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gregory C. Unruh"
+}
+},
+{
+"author": {
+"display_name": "Javier Carrillo‐Hermosilla"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.enpol.2004.10.013",
+"source": {
+"display_name": "Energy Policy"
+}
+}
+},
+{
+"id": "https://openalex.org/W37544366",
+"title": "Locking in the multithreaded FreeBSD kernel",
+"publication_year": 2002,
+"cited_by_count": 12,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John H. Baldwin"
+}
+}
+],
+"abstract": "About a year ago, the FreeBSD Project embarked on the ambitious task of multithreading its kernel. The primary goal of this project is to improve performance on multiprocessor (MP) systems by allowing concurrent access to the kernel while not drastically hurting performance on uniprocessor (UP) systems. As a result, the project has been dubbed the SMP next generation project, or SMPng for short.\r\n\r\nMultithreading a BSD kernel is not just a one-time change; it changes the way that data integrity within the kernel is maintained. Thus, not only does the existing code need to be reworked, but new code must also use these different methods. The purpose of this paper is to aid kernel programmers in using these methods.\r\n\r\nIt is assumed that the audience is familiar with the data integrity methods used in the traditional BSD kernel. The paper will open with a brief overview of these traditional methods. Next, it will describe the synchronization primitives new to the multithreaded FreeBSD kernel including a set of guidelines concerning their use. Finally, the paper will describe the tools provided to assist developers in using these synchronization primitives properly.",
+"primary_location": {
+"landing_page_url": "http://people.freebsd.org/~jhb/papers/bsdcon/2002/paper.pdf",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W7123715177",
+"title": "Multithreading in Python using OpenMP?",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5446/72064",
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dorian Ouakli"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5446/72064",
+"source": {
+"display_name": "TIB AV-Portal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2913429022",
+"title": "Python interpreter for Ansible",
+"publication_year": 2017,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "it",
+"authorships": [
+{
+"author": {
+"display_name": "Ruben Schade"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://rubenerd.com/python-path-for-ansible/",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2051965449",
+"title": "Lock Trace Reduction for Multithreaded Programs",
+"publication_year": 2013,
+"cited_by_count": 24,
+"doi": "https://doi.org/10.1109/tpds.2013.13",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yan Cai"
+}
+},
+{
+"author": {
+"display_name": "W. K. Chan"
+}
+}
+],
+"abstract": "Many happened-before-based detectors for debugging multithreaded programs implement vector clocks to incrementally track the casual relations among synchronization events produced by concurrent threads and generate trace logs. They update the vector clocks via vector-based comparison and content assignment in every case. We observe that many such tracking comparison and assignment operations are removable in part or in whole, which if identified and used properly, have the potential to reduce the log traces thus produced. This paper presents our analysis to identify such removable tracking operations and shows how they could be used to reduce log traces. We implement our analysis result as a technique entitled LOFT. We evaluate LOFT on the well-studied PARSEC benchmarking suite and five large-scale real-world applications. The main experimental result shows that on average, LOFT identifies 63.9 percent of all synchronization operations incurred by the existing approach as removable and does not compromise the efficiency of the latter.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tpds.2013.13",
+"source": {
+"display_name": "IEEE Transactions on Parallel and Distributed Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2908892278",
+"title": "Lock Contention Management in Multithreaded MPI",
+"publication_year": 2018,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.1145/3275443",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Abdelhalim Amer"
+}
+},
+{
+"author": {
+"display_name": "Huiwei Lu"
+}
+},
+{
+"author": {
+"display_name": "Pavan Balaji"
+}
+},
+{
+"author": {
+"display_name": "Milind Chabbi"
+}
+},
+{
+"author": {
+"display_name": "Yanjie Wei"
+}
+},
+{
+"author": {
+"display_name": "Jeff R. Hammond"
+}
+},
+{
+"author": {
+"display_name": "Satoshi Matsuoka"
+}
+}
+],
+"abstract": "In this article, we investigate contention management in lock-based thread-safe MPI libraries. Specifically, we make two assumptions: (1) locks are the only form of synchronization when protecting communication paths; and (2) contention occurs, and thus serialization is unavoidable. Our work distinguishes between lock acquisitions with respect to work being performed inside a critical section; productive vs. unproductive. Waiting for message reception without doing anything else inside a critical section is an example of unproductive lock acquisition. We show that the high-throughput nature of modern scalable locking protocols translates into better communication progress for throughput-intensive MPI communication but negatively impacts latency-sensitive communication because of overzealous unproductive lock acquisition. To reduce unproductive lock acquisitions, we devised a method that promotes threads with productive work using a generic two-level priority locking protocol. Our results show that using a high-throughput protocol for productive work and a fair protocol for less productive code paths ensures the best tradeoff for fine-grained communication, whereas a fair protocol is sufficient for more coarse-grained communication. Although these efforts have been rewarding, scalability degradation remains significant. We discuss techniques that diverge from the pure locking model and offer the potential to further improve scalability.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3275443",
+"source": {
+"display_name": "ACM Transactions on Parallel Computing"
+}
+}
+},
+{
+"id": "https://openalex.org/W4255353403",
+"title": "Speculative lock elision: enabling highly concurrent multithreaded execution",
+"publication_year": 2005,
+"cited_by_count": 129,
+"doi": "https://doi.org/10.1109/micro.2001.991127",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ravi Rajwar"
+}
+},
+{
+"author": {
+"display_name": "J.R. Goodman"
+}
+}
+],
+"abstract": "Serialization of threads due to critical sections is a fundamental bottleneck to achieving high performance in multithreaded programs. Dynamically, such serialization may be unnecessary because these critical sections could have safely executed concurrently without locks. Current processors cannot fully exploit such parallelism because they do not have mechanisms to dynamically detect such false inter-thread dependences. We propose Speculative Lock Elision (SLE), a novel micro-architectural technique to remove dynamically unnecessary lock-induced serialization and enable highly concurrent multithreaded execution. The key insight is that locks do not always have to be acquired for a correct execution. Synchronization instructions are predicted as being unnecessary and elided. This allows multiple threads to concurrently execute critical sections protected by the same lock. Misspeculation due to inter-thread data conflicts is detected using existing cache mechanisms and rollback is used for recovery. Successful speculative elision is validated and committed without acquiring the lock. SLE can be implemented entirely in microarchitecture without instruction set support and without system-level modifications, is transparent to programmers, and requires only trivial additional hardware support. SLE can provide programmers a fast path to writing correct high-performance multithreaded programs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/micro.2001.991127",
+"source": {
+"display_name": "IEEE/ACM International Symposium on Microarchitecture (MICRO)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4405294098",
+"title": "OPTIMIZATION OF COMPUTATIONAL TASKS USING MULTITHREADING IN PYTHON",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.36871/ek.up.p.r.2024.11.09.007",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Niyaz R. Galimullin"
+}
+},
+{
+"author": {
+"display_name": "Elina Ruslanovna Guzueva"
+}
+}
+],
+"abstract": "The article explores the use of multithreading and multiprocessing to optimize computational tasks in Python, taking into account the features of the global interpreter lock (GIL). The principles of multithreading, its advantages for I/O tasks, and limitations for CPU-intensive computing are considered. The possibilities of the multiprocessor approach and its effectiveness in bypassing GIL for high-load computing tasks are also analyzed. Examples of implementation and comparative results are provided to assess which approach is most effective for specific tasks.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.36871/ek.up.p.r.2024.11.09.007",
+"source": {
+"display_name": "EKONOMIKA I UPRAVLENIE PROBLEMY RESHENIYA"
+}
+}
+},
+{
+"id": "https://openalex.org/W4311387132",
+"title": "Towards understanding bugs in Python interpreters",
+"publication_year": 2022,
+"cited_by_count": 27,
+"doi": "https://doi.org/10.1007/s10664-022-10239-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Di Liu"
+}
+},
+{
+"author": {
+"display_name": "Yang Feng"
+}
+},
+{
+"author": {
+"display_name": "Yanyan Yan"
+}
+},
+{
+"author": {
+"display_name": "Baowen Xu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s10664-022-10239-x",
+"source": {
+"display_name": "Empirical Software Engineering"
+}
+}
+},
+{
+"id": "https://openalex.org/W4226528208",
+"title": "An Empirical Study on Bugs in Python Interpreters",
+"publication_year": 2022,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1109/tr.2022.3159812",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ziyuan Wang"
+}
+},
+{
+"author": {
+"display_name": "Dexin Bu"
+}
+},
+{
+"author": {
+"display_name": "Aiyue Sun"
+}
+},
+{
+"author": {
+"display_name": "Shanyi Gou"
+}
+},
+{
+"author": {
+"display_name": "Yong Wang"
+}
+},
+{
+"author": {
+"display_name": "Lin Chen"
+}
+}
+],
+"abstract": "Python is an interpreted programming language that has been widely used in many fields. The successful execution of a Python program depends on both the correctness of Python program and the correctness of Python interpreter. As an infrastructure software, there are many bugs in the Python interpreter. Exploring the bugs in Python interpreters can help developers and maintainers of Python interpreters detect and fix bugs and help users of Python avoid risks. In this article, we conduct an empirical study on the bugs in two mainstream Python interpreters: CPython and PyPy. By analyzing 25 958 fixed bugs, 18 824 revisions, 2 116 test cases, and root causes of randomly sampled 510 bugs, we have summarized the following findings.1)The distribution of bugs in the Python interpreter is so uneven that the vast majority of bugs are distributed in a few components and source files.2)The scales of the testing programs that reveal bugs are small.3)The fixing works seem to be not complicated since the number of modified source files and lines of code are limited; however, most bugs need a long time to be fixed; nearly 15% of the bugs need more than one year to fix.4)The priorities of bugs are independent of their locations, but they significantly correlate with duration of bugs.5)Semantic bugs are the most frequent root causes of bugs, and their proportion exceeds other types of root causes. These results could indicate some potential problems during the detecting and fixing of Python interpreter’s bugs, and provide some assistance to developers and maintainers of Python interpreters, users of Python, as well as researchers in related fields.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/tr.2022.3159812",
+"source": {
+"display_name": "IEEE Transactions on Reliability"
+}
+}
+},
+{
+"id": "https://openalex.org/W4387781802",
+"title": "Morello MicroPython: A Python Interpreter for CHERI",
+"publication_year": 2023,
+"cited_by_count": 16,
+"doi": "https://doi.org/10.1145/3617651.3622991",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Duncan Lowther"
+}
+},
+{
+"author": {
+"display_name": "Dejice Jacob"
+}
+},
+{
+"author": {
+"display_name": "Jeremy Singer"
+}
+}
+],
+"abstract": "Arm Morello is a prototype system that supports CHERI hardware capabilities for improving runtime security. As Morello becomes more widely available, there is a growing effort to port open source code projects to this novel platform. Although high-level applications generally need minimal code refactoring for CHERI compatibility, low-level systems code bases require significant modification to comply with the stringent memory safety constraints that are dynamically enforced by Morello. In this paper, we describe our work on porting the MicroPython interpreter to Morello with the CheriBSD OS. Our key contribution is to present a set of generic lessons for adapting managed runtime execution environments to CHERI, including (1) a characterization of necessary source code changes, (2) an evaluation of runtime performance of the interpreter on Morello, and (3) a demonstration of pragmatic memory safety bug detection. Although MicroPython is a lightweight interpreter, mostly written in C, we believe that the changes we have implemented and the lessons we have learned are more widely applicable. To the best of our knowledge, this is the first published description of meaningful experience for scripting language runtime engineering with CHERI and Morello.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3617651.3622991",
+"source": {
+"display_name": "ACM SIGPLAN International Conference on Managed Programming Languages and Runtimes (MPLR)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3002845413",
+"title": "PyLearn: A Python Interpreter for Beginners",
+"publication_year": 2013,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Matthew Charles Adams"
+}
+},
+{
+"author": {
+"display_name": "Michael David Domingues"
+}
+},
+{
+"author": {
+"display_name": "Rhys William Lindmark"
+}
+},
+{
+"author": {
+"display_name": "Michael Jacob Reardon"
+}
+},
+{
+"author": {
+"display_name": "Tung Nguyen Viet Phan"
+}
+},
+{
+"author": {
+"display_name": "Alexander Willis Voorhees"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://works.bepress.com/rhys_williams/20/",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W1528097685",
+"title": "A Lock-Free Multithreaded Monte-Carlo Tree Search Algorithm",
+"publication_year": 2010,
+"cited_by_count": 68,
+"doi": "https://doi.org/10.1007/978-3-642-12993-3_2",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Markus Enzenberger"
+}
+},
+{
+"author": {
+"display_name": "Martin Müller"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-642-12993-3_2",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3047000542",
+"title": "LOCK-FREE MULTITHREADED SEMI-GLOBAL MATCHING WITH AN ARBITRARY NUMBER OF PATH DIRECTIONS",
+"publication_year": 2020,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.5194/isprs-annals-v-2-2020-143-2020",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dirk Frommholz"
+}
+}
+],
+"abstract": "This paper describes an efficient implementation of the semi-global matching (SGM) algorithm on multi-core processors that allows a nearly arbitrary number of path directions for the cost aggregation stage. The scanlines for each orientation are discretized iteratively once, and the regular substructures of the obtained template are reused and shifted to concurrently sum up the path cost in at most two sweeps per direction over the disparity space image. Since path overlaps do not occur at any time, no expensive thread synchronization will be needed. To further reduce the runtime on high counts of path directions, pixel-wise disparity gating is applied, and both the cost function and disparity loop of SGM are optimized using current single instruction multiple data (SIMD) intrinsics for two major CPU architectures. Performance evaluation of the proposed implementation on synthetic ground truth reveals a reduced height error if the number of aggregation directions is significantly increased or when the paths start with an angular offset. Overall runtime shows a speedup that is nearly linear to the number of available processors.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5194/isprs-annals-v-2-2020-143-2020",
+"source": {
+"display_name": "ISPRS annals of the photogrammetry, remote sensing and spatial information sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2180095311",
+"title": "Durability semantics for lock-based multithreaded programs",
+"publication_year": 2013,
+"cited_by_count": 11,
+"doi": null,
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dhruva R. Chakrabarti"
+}
+},
+{
+"author": {
+"display_name": "Hans‐J. Boehm"
+}
+}
+],
+"abstract": "Non-volatile storage connected as memory (NVRAM) offers promising opportunities for simplifying and accelerating manipulation of persistent data. Load and store latency is potentially comparable to that of ordinary memory. The challenge is to ensure that the persisted data remains consistent if a failure occurs during execution, especially in a multithreaded programming environment. In this paper, we provide semantics for identifying a globally consistent state for a lock-based multithreaded program. We show how to conveniently ensure that programs are returned to such a globally consistent state after a crash. We discuss challenges and opportunities along the way, and explain why adding durability to transactional programs may be less expensive.",
+"primary_location": {
+"landing_page_url": "http://0b4af6cdc2f0c5998459-c0245c5c937c5dedcca3f1764ecc9b2f.r43.cf2.rackcdn.com/11440-hotpar13-chakrabarti_0.pdf",
+"source": {
+"display_name": "USENIX conference on Hot topics in parallelism"
+}
+}
+},
+{
+"id": "https://openalex.org/W2094407713",
+"title": "Lightweight lock-free synchronization methods for multithreading",
+"publication_year": 2006,
+"cited_by_count": 11,
+"doi": "https://doi.org/10.1145/1183401.1183452",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Arun Kejariwal"
+}
+},
+{
+"author": {
+"display_name": "Hideki Saito"
+}
+},
+{
+"author": {
+"display_name": "Xinmin Tian"
+}
+},
+{
+"author": {
+"display_name": "Milind Girkar"
+}
+},
+{
+"author": {
+"display_name": "Wel Li"
+}
+},
+{
+"author": {
+"display_name": "Utpal K. Banerjee"
+}
+},
+{
+"author": {
+"display_name": "Alexandru Eugen Nicolau"
+}
+},
+{
+"author": {
+"display_name": "Constantine D. Polychronopoulos"
+}
+}
+],
+"abstract": "Emergence of chip multiprocessors has created a need for exploitation of beyond DOALL-type thread-level parallelism (TLP). This calls for development of efficient thread synchronization techniques to exploit TLP in general parallel programs with dependences. For this, several thread synchronization techniques have been proposed in the past. However, these limit the exploitation of fine-grain TLP due to large run-time overhead. Furthermore, the existing approaches can potentially result in (i) deadlocks between the different threads and (ii) non-deterministic run-time execution behavior as these techniques are oblivious of the underlying memory model. In this paper, we propose lightweight lock-free thread synchronization methods to exploit TLP in general parallel programs with dependences. Each synchronization method intrinsically guarantees the following in a multithreaded program: (a) sequential consistency, (b) atomicity of writes to the shared synchronization construct and (c) absence of deadlocks. This reduces the programming effort considerably, thereby easing the development of software for multithreaded systems. For each method we formally prove that there cannot occur a deadlock between the different threads. This obviates the cumbersome and time-consuming process of detecting and eliminating deadlocks from the programmer. Experiments show that our synchronization methods incur a minimal overhead of 7.16% on an average. Further, we achieve performance speedups upto 3.39x on kernels extracted from the industry standard SPEC OMPM 2001 benchmarks, on a dedicated Intel® Xeon® 2.78 GHz 4-way multiprocessor.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/1183401.1183452",
+"source": {
+"display_name": "International Conference on Supercomputing"
+}
+}
+},
+{
+"id": "https://openalex.org/W115310691",
+"title": "Delegation Locking Libraries for Improved Performance of Multithreaded Programs",
+"publication_year": 2014,
+"cited_by_count": 18,
+"doi": "https://doi.org/10.1007/978-3-319-09873-9_48",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David Klaftenegger"
+}
+},
+{
+"author": {
+"display_name": "Konstantinos Sagonas"
+}
+},
+{
+"author": {
+"display_name": "Kjell Winblad"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-319-09873-9_48",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4409685795",
+"title": "Leveraging Python Interpreters for Concurrency in SeQUeNCe",
+"publication_year": 2025,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1007/978-3-031-85902-1_5",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brett M. Martin"
+}
+},
+{
+"author": {
+"display_name": "Douglas D. Hodson"
+}
+},
+{
+"author": {
+"display_name": "Michael R. Grimaila"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-031-85902-1_5",
+"source": {
+"display_name": "Communications in computer and information science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3118928820",
+"title": "Python interpreter beágyazása többszálú környezetben",
+"publication_year": 2019,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "hu",
+"authorships": [
+{
+"author": {
+"display_name": "Gábor Péter Bencze"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://edit.elte.hu/xmlui/handle/10831/46563",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4392242525",
+"title": "PERFORMANCE EVALUATION OF PYTHON LIBRARIES FOR MULTITHREADING DATA PROCESSING",
+"publication_year": 2024,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.20998/2522-9052.2024.1.05",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Serhii Krivtsov"
+}
+},
+{
+"author": {
+"display_name": "Yurii Parfeniuk"
+}
+},
+{
+"author": {
+"display_name": "Kseniia Bazilevych"
+}
+},
+{
+"author": {
+"display_name": "Ievgen Meniailov"
+}
+},
+{
+"author": {
+"display_name": "Dmytro Chumachenko"
+}
+}
+],
+"abstract": "Topicality. The rapid growth of data in various domains has necessitated the development of efficient tools and libraries for data processing and analysis. Python, a popular programming language for data analysis, offers several libraries, such as NumPy and Numba, for numerical computations. However, there is a lack of comprehensive studies comparing the performance of these libraries across different tasks and data sizes. The aim of the study. This study aims to fill this gap by comparing the performance of Python, NumPy, Numba, and Numba. Cuda across different tasks and data sizes. Additionally, it evaluates the impact of multithreading and GPU utilization on computation speed. Research results. The results indicate that Numba and Numba. Cuda significantly optimizes the performance of Python applications, especially for functions involving loops and array operations. Moreover, GPU and multithreading in Python further enhance computation speed, although with certain limitations and considerations. Conclusion. This study contributes to the field by providing valuable insights into the performance of different Python libraries and the effectiveness of GPU and multithreading in Python, thereby aiding researchers and practitioners in selecting the most suitable tools for their computational needs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.20998/2522-9052.2024.1.05",
+"source": {
+"display_name": "Advanced Information Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W1863196152",
+"title": "Remote Core Locking: Migrating Critical-Section Execution to Improve the Performance of Multithreaded Applications",
+"publication_year": 2012,
+"cited_by_count": 155,
+"doi": null,
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jean-Pierre Lozi"
+}
+},
+{
+"author": {
+"display_name": "Florian David"
+}
+},
+{
+"author": {
+"display_name": "Gaël Thomas"
+}
+},
+{
+"author": {
+"display_name": "Julia Lawall"
+}
+},
+{
+"author": {
+"display_name": "Gilles Muller"
+}
+}
+],
+"abstract": "The scalability of multithreaded applications on current multicore systems is hampered by the performance of lock algorithms, due to the costs of access contention and cache misses. In this paper, we propose a new lock algorithm, Remote Core Locking (RCL), that aims to improve the performance of critical sections in legacy applications on multicore architectures. The idea of RCL is to replace lock acquisitions by optimized remote procedure calls to a dedicated server core.RCL limits the performance collapse observed with other lock algorithms when many threads try to acquire a lock concurrently and removes the need to transfer lock-protected shared data to the core acquiring the lock because such data can typically remain in the server core's cache. We have developed a profiler that identifies the locks that are the bottlenecks in multithreaded applications and that can thus benefit from RCL, and a reengineering tool that transforms POSIX locks into RCL locks. We have evaluated our approach on 18 applications: Memcached, Berkeley DB, the 9 applications of the SPLASH-2 benchmark suite and the 7 applications of the Phoenix2 benchmark suite.10 of these applications, including Memcached and Berkeley DB, are unable to scale because of locks, and benefit from RCL.Using RCL locks, we get performance improvements of up to 2.6 times with respect to POSIX locks on Memcached, and up to 14 times with respect to Berkeley DB.",
+"primary_location": {
+"landing_page_url": "https://hal.inria.fr/hal-00991709",
+"source": {
+"display_name": "HAL"
+}
+}
+},
+{
+"id": "https://openalex.org/W3187355740",
+"title": "Multithreaded parallel Python through OpenMP support in Numba",
+"publication_year": 2021,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.25080/majora-1b6fd038-012",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Todd A. Anderson"
+}
+},
+{
+"author": {
+"display_name": "Tim Mattson"
+}
+}
+],
+"abstract": "A modern CPU delivers performance through parallelism. A program that exploits the performance available from a CPU must run in parallel on multiple cores. This is usually best done through multithreading. Threads belong to a process and share the memory associated with that process. The most popular approach for writing multithreaded code is to use directives to tell the compiler how to convert code into multithreaded code. The most commonly used directive-based API for writing multithreaded code is OpenMP. Python is not designed for parallel programming with threads. The GlobalInterpreterLock (GIL) prevents multiple threads from simultaneously accessing Python objects. This effectively prevents data races and makes Python naturally thread safe. Consequently, the GIL prevents parallel programming with multiple threads and therefore keeps Python from accessing the full performance from a CPU. In this paper, we describe a solution to this problem. We implement OpenMP in Python so programmers can easily annotate their code and then let the Numba just-in-time (JIT) compiler generate multithreaded, OpenMP code in LLVM, thereby bypassing the GIL. We describe this new multithreading system for Python and and show that the performance in our early tests is on par with the analogous C code.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.25080/majora-1b6fd038-012",
+"source": {
+"display_name": "Proceedings of the Python in Science Conferences"
+}
+}
+},
+{
+"id": "https://openalex.org/W4249598672",
+"title": "Critical lock analysis: Diagnosing critical section bottlenecks in multithreaded applications",
+"publication_year": 2012,
+"cited_by_count": 52,
+"doi": "https://doi.org/10.1109/sc.2012.40",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Guancheng Chen"
+}
+},
+{
+"author": {
+"display_name": "Per Stenström"
+}
+}
+],
+"abstract": "Critical sections are well known potential performance bottlenecks in multithreaded applications and identifying the ones that inhibit scalability are important for performance optimizations. While previous approaches use idle time as a key measure, we show such a measure is not reliable. The reason is that idleness does not necessarily mean the critical section is on the critical path. We introduce critical lock analysis, a new method for diagnosing critical section bottlenecks in multithreaded applications. Our method firstly identifies the critical sections appearing on the critical path, and then quantifies the impact of such critical sections on the overall performance by using quantitative performance metrics. Case studies show that our method can successfully identify critical sections that are most beneficial for improving overall performance as well as quantify their performance impact on the critical path, which results in a more reliable establishment of the inherent critical section bottlenecks than previous approaches.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/sc.2012.40",
+"source": {
+"display_name": "International Conference for High Performance Computing, Networking, Storage and Analysis (SC)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2102740706",
+"title": "Efficient deterministic multithreading without global barriers",
+"publication_year": 2014,
+"cited_by_count": 41,
+"doi": "https://doi.org/10.1145/2555243.2555252",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kai Lü"
+}
+},
+{
+"author": {
+"display_name": "Xu Zhou"
+}
+},
+{
+"author": {
+"display_name": "Tom Bergan"
+}
+},
+{
+"author": {
+"display_name": "Xiaoping Wang"
+}
+}
+],
+"abstract": "Multithreaded programs execute nondeterministically on conventional architectures and operating systems. This complicates many tasks, including debugging and testing. Deterministic multithreading (DMT) makes the output of a multithreaded program depend on its inputs only, which can totally solve the above problem. However, current DMT implementations suffer from a common inefficiency: they use frequent global barriers to enforce a deterministic ordering on memory accesses. In this paper, we eliminate that inefficiency using an execution model we call deterministic lazy release consistency (DLRC). Our execution model uses the Kendo algorithm to enforce a deterministic ordering on synchronization, and it uses a deterministic version of the lazy release consistency memory model to propagate memory updates across threads. Our approach guarantees that programs execute deterministically even when they contain data races. We implemented a DMT system based on these ideas (RFDet) and evaluated it using 16 parallel applications. Our implementation targets C/C++ programs that use POSIX threads. Results show that RFDet gains nearly 2x speedup compared with DThreads-a start-of-the-art DMT system.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/2555243.2555252",
+"source": {
+"display_name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming"
+}
+}
+},
+{
+"id": "https://openalex.org/W2005986723",
+"title": "HaLock: hardware-assisted lock contention detection in multithreaded applications",
+"publication_year": 2012,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1145/2370816.2370854",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yongbing Huang"
+}
+},
+{
+"author": {
+"display_name": "Zehan Cui"
+}
+},
+{
+"author": {
+"display_name": "Licheng Chen"
+}
+},
+{
+"author": {
+"display_name": "Wenli Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yungang Bao"
+}
+},
+{
+"author": {
+"display_name": "Mingyu Chen"
+}
+}
+],
+"abstract": "Multithreaded programming relies on locks to ensure the consistency of shared data. Lock contention is the main reason of low parallel efficiency and poor scalability of multithreaded programs. Lock profiling is the primary approach to detect lock contention. Prior lock profiling tools are able to track lock behaviors but directly store profiling data into local memory regardless of the memory interference on targeted programs. In this paper, we find that the memory interference is non-trivial and can significantly affect programs' execution as thread number increases. To address this problem, we propose a hardware assisted lock profiling mechanism (HaLock) which leverages a specific hardware memory tracing tool (HMTT) to record large amount of profiling data with negligible overhead and impact on even large scale multithreaded programs. Experimental results show that HaLock incurs only about 14.8% additional L3 cache misses and 34.3% extra memory requests for a lock-intensive workload (bodytrack of PARSEC benchmark) with 512 threads, while the previous state of the art low-overhead approach causes 25.9% additional L3 cache misses and 73.8% additional memory requests. Compared with HaLock's profiling data, we find that the lock behaviors obtained by the state of art lock profiling tools have substantial distortions, resulting in non-negligible inaccuracy problems.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/2370816.2370854",
+"source": {
+"display_name": "International Conference on Parallel Architectures and Compilation Techniques (PACT)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7131128174",
+"title": "Unlocking Python Multithreading Capabilities using OpenMP-Based Programming with OMP4Py",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/cgo68049.2026.11395224",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "César Piñeiro"
+}
+},
+{
+"author": {
+"display_name": "Juan C. Pichel"
+}
+}
+],
+"abstract": "Python exhibits inferior performance relative to traditional high performance computing (HPC) languages such as C, C++, and Fortran. This performance gap is largely due to Python’s interpreted nature and the Global Interpreter Lock (GIL), which restricts multithreading efficiency. However, the introduction of a GIL-free variant in the Python interpreter opens the door to more effective exploitation of multithreading parallelism in Python. Based on this important new feature, we introduce OMP4Py with the aim of bringing OpenMP’s familiar directive-based parallelization paradigm to Python. Its dual-runtime architecture design combines the benefits of a pure Python implementation with the performance and low-level capabilities required to maximize efficiency in compute-intensive tasks. In this way, OMP4Py offers both full Python support and the high performance required by HPC workloads.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/cgo68049.2026.11395224",
+"source": {
+"display_name": "Proceedings of the CGO/Proceedings of the ... CGO"
+}
+}
+},
+{
+"id": "https://openalex.org/W4311786350",
+"title": "A General Approach for Running Python Codes in OpenFOAM Using an Embedded PYBIND11 Python Interpreter",
+"publication_year": 2022,
+"cited_by_count": 15,
+"doi": "https://doi.org/10.51560/ofj.v2.79",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Simon Antonio Rodriguez Luzardo"
+}
+},
+{
+"author": {
+"display_name": "Philip Cardiff"
+}
+}
+],
+"abstract": "As the overlap between traditional computational mechanics and machine learning grows, there is an increasing demand for straight-forward approaches to interface Python-based procedures with C++-based OpenFOAM. This article introduces one such general methodology, allowing the execution of Python code directly within an OpenFOAM solver without the need for Python code translation. The proposed approach is based on the lightweight library pybind11, where OpenFOAM data is transferred to an embedded Python interpreter for manipulation, and results are returned as needed. Following a review of related approaches, the article describes the approach, with a particular focus on data transfer between Python and OpenFOAM, executing Python scripts and functions, and practical details about the implementation in OpenFOAM. Three complementary test cases are presented to highlight the functionality and demonstrate the effect of different data transfer approaches: a Python-based velocity profile boundary condition; a Python-based solver for prototyping; and a machine learning mechanical constitutive law class for solids4foam which performs field calculations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.51560/ofj.v2.79",
+"source": {
+"display_name": "OpenFOAM® Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W1542514523",
+"title": "Debugging Multithreaded Programs that Incorporate User-Level Locking",
+"publication_year": 1998,
+"cited_by_count": 2,
+"doi": null,
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andrew F. Stark"
+}
+}
+],
+"abstract": "A multithreaded program with a bug may behave nondeterministically, and this nondeterminism typically makes the bug hard to localize. This thesis presents a debugging tool, the Nondeterminator-2, which automatically finds certain nondeterminacy bugs in programs coded in the Cilk multithreaded language. Specifically, the Nondeterminator-2 finds \"dag races,\" which occur when two logically parallel threads access the same memory location while holding no locks in common, and at least one of the accesses writes the location. The Nondeterminator-2 contains two dynamic algorithms, All-Sets and Brelly, which check for dag races in the computation generated by the serial execution of a Cilk program on a given input. For a program that runs serially in time T , accesses V shared memory locations, uses a total of n locks, and holds at most k ø n locks simultaneously, All-Sets runs in O(n k T ff(V; V )) time and O(n k V ) space, where ff is Tarjan's functional inverse of Ackermann's functio...",
+"primary_location": {
+"landing_page_url": "https://hdl.handle.net/1721.1/149875",
+"source": {
+"display_name": "DSpace@MIT (Massachusetts Institute of Technology)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2488002180",
+"title": "Lock-free atom garbage collection for multithreaded Prolog",
+"publication_year": 2016,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1017/s1471068416000272",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jan Wielemaker"
+}
+},
+{
+"author": {
+"display_name": "Keri Harris"
+}
+}
+],
+"abstract": "The runtime system of dynamic languages such as Prolog or Lisp and their derivatives contain a symbol table, in Prolog often called the atom table. A simple dynamically resizing hash-table used to be an adequate way to implement this table. As Prolog becomes fashionable for 24 × 7 server processes we need to deal with atom garbage collection and concurrent access to the atom table. Classical lock-based implementations to ensure consistency of the atom table scale poorly and a stop-the-world approach to implement atom garbage collection quickly becomes a bottle-neck, making Prolog unsuitable for soft real-time applications. In this article we describe a novel implementation for the atom table using lock-free techniques where the atom-table remains accessible even during atom garbage collection. Relying only on CAS (Compare And Swap) and not on external libraries, the implementation is straightforward and portable.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s1471068416000272",
+"source": {
+"display_name": "Theory and Practice of Logic Programming"
+}
+}
+},
+{
+"id": "https://openalex.org/W4236006093",
+"title": "Integration of OpenNURBS, MOAB and Geompack++ with a Python Interpreter",
+"publication_year": 2009,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4203/ccp.90.13",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roman Putanowicz"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4203/ccp.90.13",
+"source": {
+"display_name": "Civil-comp proceedings"
+}
+}
+},
+{
+"id": "https://openalex.org/W4307168806",
+"title": "RegCPython: A Register-based Python Interpreter for Better Performance",
+"publication_year": 2022,
+"cited_by_count": 13,
+"doi": "https://doi.org/10.1145/3568973",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qiang Zhang"
+}
+},
+{
+"author": {
+"display_name": "Lei Xu"
+}
+},
+{
+"author": {
+"display_name": "Baowen Xu"
+}
+}
+],
+"abstract": "Interpreters are widely used in the implementation of many programming languages, such as Python, Perl, and Java. Even though various JIT compilers emerge in an endless stream, interpretation efficiency still plays a critical role in program performance. Does a stack-based interpreter or a register-based interpreter perform better? The pros and cons of the pair of architectures have long been discussed. The stack architecture is attractive for its concise model and compact bytecode, but our study finds that the register-based interpreter can also be implemented easily and that its bytecode size only grows by a small margin. Moreover, the latter turns out to be appreciably faster. Specifically, we implemented an open source Python interpreter named RegCPython based on CPython v3.10.1. The former is register based, while the latter is stack based. Without changes in syntax, Application Programming Interface, and Application Binary Interface, RegCPython is excellently compatible with CPython, as it does not break existing syntax or interfaces. It achieves a speedup of 1.287 on the most favorable benchmark and 0.977 even on the most unfavorable benchmark. For all Python-intensive benchmarks, the average speedup reaches 1.120 on x86 and 1.130 on ARM. Our evaluation work, which also serves as an empirical study, provides a detailed performance survey of both interpreters on modern hardware. It points out that the register-based interpreters are more efficient mainly due to the elimination of machine instructions needed, while changes in branch mispredictions and cache misses have a limited impact on performance. Additionally, it confirms that the register-based implementation is also satisfactory in terms of memory footprint, compilation cost, and implementation complexity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3568973",
+"source": {
+"display_name": "ACM Transactions on Architecture and Code Optimization"
+}
+}
+},
+{
+"id": "https://openalex.org/W2114291863",
+"title": "Assuring Lock Usage in Multithreaded Programs with Fractional Permissions",
+"publication_year": 2009,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1109/aswec.2009.43",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yang Zhao"
+}
+},
+{
+"author": {
+"display_name": "John Boyland"
+}
+}
+],
+"abstract": "Lock-based synchronization is widely used to avoid data races in multithreaded programs. However, it is hard to assure or verify the safety and correctness of lock usage because of unpredictable interferences between threads. This paper proposes to use a fractional permission system to assure the correct usage of mutual-exclusion locks, that neither data races and deadlocks occur. A permission is an abstract value associated with some piece of state in a program and it is designed to permit corresponding operations. Our permission system includes two characteristic properties: fractions and nesting. Fractions allows one permission to be split into several pieces. Nesting builds a protection relation between the nested and nester permissions. Using our system, we can express the semantics of several lock annotations and then use a permission checker to determine whether given annotations match with underlying program code.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/aswec.2009.43",
+"source": {
+"display_name": "Australasian Software Engineering Conference (ASWEC)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2081331739",
+"title": "The multithreaded version of FORM",
+"publication_year": 2010,
+"cited_by_count": 328,
+"doi": "https://doi.org/10.1016/j.cpc.2010.04.009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mikhail Tentyukov"
+}
+},
+{
+"author": {
+"display_name": "Jos A. M. Vermaseren"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cpc.2010.04.009",
+"source": {
+"display_name": "Computer Physics Communications"
+}
+}
+},
+{
+"id": "https://openalex.org/W3195499151",
+"title": "An embedded Python model interpreter for XyceTM (Xyce-PyMi)",
+"publication_year": 2021,
+"cited_by_count": 7,
+"doi": "https://doi.org/10.2172/1813650",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul Kuberry"
+}
+},
+{
+"author": {
+"display_name": "Eric R. Keiter"
+}
+}
+],
+"abstract": "This is the documentation for the Xyce-PyMi embedded Python model interpreter in Xyce.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2172/1813650",
+"source": {
+"display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2765950489",
+"title": "Pomegranate: fast and flexible probabilistic modeling in python",
+"publication_year": 2017,
+"cited_by_count": 219,
+"doi": "https://doi.org/10.48550/arxiv.1711.00137",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jacob Matthew Schreiber"
+}
+}
+],
+"abstract": "We present pomegranate, an open source machine learning package for probabilistic modeling in Python. Probabilistic modeling encompasses a wide range of methods that explicitly describe uncertainty using probability distributions. Three widely used probabilistic models implemented in pomegranate are general mixture models, hidden Markov models, and Bayesian networks. A primary focus of pomegranate is to abstract away the complexities of training models from their definition. This allows users to focus on specifying the correct model for their application instead of being limited by their understanding of the underlying algorithms. An aspect of this focus involves the collection of additive sufficient statistics from data sets as a strategy for training models. This approach trivially enables many useful learning strategies, such as out-of-core learning, minibatch learning, and semi-supervised learning, without requiring the user to consider how to partition data or modify the algorithms to handle these tasks themselves. pomegranate is written in Cython to speed up calculations and releases the global interpreter lock to allow for built-in multithreaded parallelism, making it competitive with---or outperform---other implementations of similar algorithms. This paper presents an overview of the design choices in pomegranate, and how they have enabled complex features to be supported by simple code.",
+"primary_location": {
+"landing_page_url": "http://jmlr.org/papers/volume18/17-636/17-636.pdf",
+"source": {
+"display_name": "Journal of Machine Learning Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2980225691",
+"title": "Reflections on the compatibility, performance, and scalability of parallel Python",
+"publication_year": 2019,
+"cited_by_count": 21,
+"doi": "https://doi.org/10.1145/3359619.3359747",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Remigius Meier"
+}
+},
+{
+"author": {
+"display_name": "Thomas R. Gross"
+}
+}
+],
+"abstract": "Today's hardware is increasingly parallel, and to increase performance, applications must be able to use this parallelism. Hence, programming languages must provide the means for parallel execution. The language Python offers a multithreading, shared-memory model for concurrency. However, simultaneous execution of threads, i.e., parallel execution, is not a standard feature of current virtual machines (VM) for Python. Instead, the predominant Python VMs depend on a global interpreter lock, which serializes the execution. In a parallel VM, replicating Python's concurrency semantics is challenging. Today, there are three parallel VMs, which use one of two approaches to address the challenges: Jython, IronPython, and PyPy-STM. These VMs use two fundamentally different approaches to synchronize parallel execution under Python's concurrency semantics: Jython and IronPython use fine-grained locking, and PyPy-STM uses software transactional memory (STM). The two approaches result in different performance characteristics and levels of Python compatibility for these VMs. In this paper, we report on our experience with the three parallel VMs by comparing their compatibility, performance, and scalability. The comparison shows that fine-grained locking can yield better scalability than the STM approach. However, regarding the faithful reproduction of Python's concurrency semantics and the absolute performance, the STM approach currently has the advantage.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3359619.3359747",
+"source": {
+"display_name": "Symposium on Dynamic Languages (DLS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7203688571",
+"title": "Concurrency is hard: Java vs Python pitfalls you can't ignore",
+"publication_year": 2022,
+"cited_by_count": 10,
+"doi": "https://doi.org/10.67228/30716357/ijmrse-2022pii8e1y",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Madhurima Kommuru"
+}
+}
+],
+"abstract": "Concurrency is touted as the route to faster, more responsive software, yet it continues to be one of the hardest things to master in programming today. As software gets distributed over multiple CPU cores, machines, and interacts with users in real-time, it is the developer who has to orchestrate the simultaneous execution of multiple tasks very skillfully to avoid tricky and unusual bugs. This paper examines the practical challenges developers face when implementing concurrency in Java and Python by first presenting a comparative analysis of two very popular programming languages, namely Java and Python. Both languages support concurrent programming, but they differ significantly in their models, tools, and limitations. Java through its comprehensive multithreading and concurrency API, and Python through its simpler syntax which however comes with a very serious limitation in the form of the GIL (Global Interpreter Lock). This comparison highlights how these architectural decisions profoundly affect the ways in which programmers interact with the language, how efficient the programs are, and how dependable they turn out. Our narrative revolves around concurrency-related mishaps such as race conditions, deadlocks, thread starvation, and inconsistent state management, which arise in distinctive ways in the two considered languages. Java programmers are confronted with the need to synchronize threads correctly and prevent over-engineering while Python developers have to find ways of circumventing constraints that hinder parallelism. By looking at examples of real-life concurrency dilemmas and the respective solutions that have emerged over time, the paper explains how minor oversights can result in massive outages.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.67228/30716357/ijmrse-2022pii8e1y",
+"source": {
+"display_name": "International Journal of Modern Research in Science & Engineering"
+}
+}
+},
+{
+"id": "https://openalex.org/W4412955258",
+"title": "OMP4Py: A pure Python implementation of openMP",
+"publication_year": 2025,
+"cited_by_count": 6,
+"doi": "https://doi.org/10.1016/j.future.2025.108035",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "César Piñeiro"
+}
+},
+{
+"author": {
+"display_name": "Juan C. Pichel"
+}
+}
+],
+"abstract": "Python demonstrates lower performance in comparison to traditional high performance computing (HPC) languages such as C, C++, and Fortran. This performance gap is largely due to Python’s interpreted nature and the Global Interpreter Lock (GIL), which hampers multithreading efficiency. However, the latest version of Python includes the necessary changes to make the interpreter thread-safe, allowing Python code to run without the GIL. This important update will enable users to fully exploit multithreading parallelism in Python. In order to facilitate that task, this paper introduces OMP4Py, the first pure Python implementation of OpenMP. We demonstrate that it is possible to bring OpenMP’s familiar directive-based parallelization paradigm to Python, allowing developers to write parallel code with the same level of control and flexibility as in C, C++, or Fortran. The experimental evaluation shows that OMP4Py significantly impacts the performance of various types of applications, although the current threading limitations of Python’s interpreter (v3.13) reduce its effectiveness for numerical applications. • OMP4Py: First pure Python implementation of OpenMP for parallel programming. • Brings OpenMP’s directive-based parallelism to Python. • Combines with mpi4py for hybrid parallelism on clusters. • Supports broader applications than PyOMP, which is limited to numerical tasks.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.future.2025.108035",
+"source": {
+"display_name": "Future Generation Computer Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4404914932",
+"title": "Omp4py: A Pure Python Implementation of Openmp",
+"publication_year": 2024,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.2139/ssrn.5041369",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "César Piñeiro"
+}
+},
+{
+"author": {
+"display_name": "Juan C. Pichel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2139/ssrn.5041369",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W7158215129",
+"title": "Block-Aware Distributed Data Pipelines for Out-of-Core Tabular Machine Learning",
+"publication_year": 2026,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1145/3805621.3807646",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dimitris Metaxakis"
+}
+},
+{
+"author": {
+"display_name": "Argiris Sofotasios"
+}
+},
+{
+"author": {
+"display_name": "Chrysostomos D. Stylios"
+}
+},
+{
+"author": {
+"display_name": "Panagiotis E. Hadjidoukas"
+}
+}
+],
+"abstract": "Modern Machine Learning (ML) pipelines are often bottle-necked by prolonged data stalls, particularly in out-of-core settings where data volumes exceed main memory capacity. In such cases, preprocessing and batch-wise data loading impose substantial I/O overhead, resulting in underutilization of accelerators and, consequently, limited scalability. In this work, we present a block-aware distributed data pipeline system for out-of-core tabular ML composed of two complementary components. The first extends the Mneme preprocessing framework to distributed environments through an MPI-based, multi-level parallel execution model. Python multithreading is also employed, as the preprocessing workload is dominated by disk I/O and native backend execution, both of which release the Global Interpreter Lock (GIL). The second is a cache-aware PyTorch DataLoader that reduces I/O operations by retrieving data batches from a dedicated application-level in-memory cache and applying preprocessing operators on the fly. Experimental results show that the proposed system enforces block-level locality, reducing memory I/O amplification from 44.9× the dataset size to 3.7×, and translates these reductions into up to 9.3× higher data-loading throughput and significant end-to-end training time savings on a large-scale tabular dataset stored in raw-text CSV format.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3805621.3807646",
+"source": {
+"display_name": "Workshop on Machine Learning and Systems (EuroMLSys)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7167329083",
+"title": "Increasing the performance of a high-load text vectorization service using the Rust programming language",
+"publication_year": 2026,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.7256/2454-0714.2026.3.80756",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniil Olegovich Morozov"
+}
+}
+],
+"abstract": "In modern natural language processing systems (semantic search, clustering, recommendation systems, RAG systems), the key operation is obtaining dense vector representations of texts—embeddings. The quality of Russian embeddings is primarily determined by the encoder model used; however, with a large number of requests, the embedding generation stage becomes an architectural \"bottleneck\" that limits the throughput of the entire system. This article explores the possibility of removing this limitation by designing and implementing an embedding generation service in the system programming language Rust, using the dynamic batching algorithm and the ONNX Runtime engine for running machine learning models, as well as comparing its performance metrics with a classical solution in Python. For experimental comparison, two versions of the service were designed and implemented: in Python (using the FastAPI, PyTorch, and Transformers frameworks) and in Rust (using the Axum and ort frameworks). Load testing was conducted to simulate a short-term stress load on the RAG system, analyzing the main performance metrics of the systems using the Locust tool. The results of the load testing show that the Rust service demonstrates multiple advantages over the Python version in all scenarios across all assessed metrics (throughput, latency at the 50th and 99th percentiles, and average RAM consumption). The article analyzes the reasons for the superiority of the developed service in Rust: conversion of the model to the ONNX format, absence of global interpreter lock, true multithreading, application of the dynamic batching algorithm, and efficient memory management without a garbage collector. The results of the study prove the suitability of the system programming language Rust for building high-performance embedding generation services and confirm its significant advantages over the classical Python solution under limited computational resources.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7256/2454-0714.2026.3.80756",
+"source": {
+"display_name": "Программные системы и вычислительные методы"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415659700",
+"title": "PYTHON CONCURRENCY FOR HIGH-LOAD MULTICORE PROCESSING",
+"publication_year": 2025,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.51889/2959-5894.2025.91.3.018",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "Python's concurrency techniques for processor-intensive activities on multicore computers are thoroughly evaluated in this article. For workloads that are CPU-bound, I/O-bound, and mixed, we contrast multithreading, multiprocessing, and a hybrid threading + multiprocessing strategy. Execution time, CPU utilization, memory consumption, and realized speedup were measured against a sequential baseline in experimental benchmarks on a multi-core computer. The Global Interpreter Lock (GIL) prevents Python threadsfrom providing any speedup for CPU-bound applications, according to the results. In contrast, numerous processes obtain near-linear speedup (3.7× on 4 cores) at the expense of increased memory utilization. Both multiprocessing and multithreading greatly increase throughput (by more than 3× speedup) for I/O-bound tasks by overlapping I/O delays, while threading has a smaller overhead. By overlapping computation and I/O, a hybrid concurrency technique outperforms pure multiprocessing by 3.3×, providing the best performance in a hybrid workload that combines compute and I/O. We examine the findings in light of Amdahl's Law and talk about how Python thread parallelism is essentially constrained by the GIL. Future attempts to eliminate the GIL and its effects onPython's concurrency environment are also discussed in the article. The results emphasize the trade-offs in speed and resource utilization for each strategy on multicore processors and offer recommendations for choosing efficient concurrency strategies inPython.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.51889/2959-5894.2025.91.3.018",
+"source": {
+"display_name": "Habaršy. Fizika-matematikalyķ ġylymdary seriâsy"
+}
+}
+},
+{
+"id": "https://openalex.org/W4412044981",
+"title": "PYTHON CONCURRENCY FOR HIGH-LOAD MULTICORE PROCESSING",
+"publication_year": 2025,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.32743/unitech.2025.134.5.20073",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aslan Zholdybay"
+}
+},
+{
+"author": {
+"display_name": "Askar Aituov"
+}
+}
+],
+"abstract": "This article evaluates Python’s concurrency methods for processor-intensive tasks on multicore systems. Multithreading, multiprocessing, and hybrid strategies were compared for CPU-bound, I/O-bound, and mixed workloads. Benchmarks showed that Python’s Global Interpreter Lock (GIL) prevents threads from accelerating CPU-bound tasks, while multiprocessing achieves near-linear speedup (3.7× on 4 cores) at the cost of memory. For I/O tasks, both methods boost throughput (3×), with threads having lower overhead. A hybrid approach excels in mixed workloads, outperforming multiprocessing by 3.3×. The results, discussed with Amdahl’s Law, highlight GIL limitations and offer guidance on choosing optimal concurrency strategies in Python.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.32743/unitech.2025.134.5.20073",
+"source": {
+"display_name": "Universum Technical sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W4292348313",
+"title": "Bottlenecks in Implementation of the Mode Decomposition Algorithm Based on Phase-Only Spatial Light Modulator",
+"publication_year": 2022,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1109/edm55285.2022.9855062",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "N. N. Smolyaninov"
+}
+},
+{
+"author": {
+"display_name": "Denis S. Kharenko"
+}
+}
+],
+"abstract": "The article covers automation of a mode decomposition experiment made for a highly multimode laser beam and the issues of applied algorithm’s software implementation which have occurred in the process. A short description of the experimental setup and the architecture of the resulting automation solution are given. It was established that the bottlenecks were pseudoparallel threads’ execution implemented in Python language interpreter and ineffective direct data copying by the tools of this language from subsystems implemented on C# language. The article also shares the description of methods helping to minimize the negative impact of these “bottlenecks”. Due to efficient use of NumPy library procedures and native Python threads we managed to partially get round the restrictions of global interpreter lock which allows to use real multithreading of multicore computation systems. With regard to the automation of the installation at hand, we succeeded in reducing the time for one measurement by an average factor of 4, namely from 20 to 5 minutes. This allowed to reduce the full measurement cycle, which would earlier run for over 5 hours, by the same factor.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/edm55285.2022.9855062",
+"source": {
+"display_name": "International Siberian workshops and tutorials on electron devices and materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W4287848482",
+"title": "AI layer reference generator engine for early enablement of workloads over multiple frameworks",
+"publication_year": 2022,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1109/wintechcon55229.2022.9832139",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mansi Agarwal"
+}
+},
+{
+"author": {
+"display_name": "Chandan Kumar"
+}
+},
+{
+"author": {
+"display_name": "Pramod Kumar"
+}
+},
+{
+"author": {
+"display_name": "Swadesh Verma"
+}
+}
+],
+"abstract": "Compute operators/kernels (like Convolution, Relu, Gemm etc.) form the backbone of Deep Neural Network (DNN) models. With the advent of AI accelerators, there is a need to have specialized and optimized kernels for these operators to take full advantage of the features provided by the hardware. Kernels are mostly developed at High level languages like C, C++. They should work with almost the same accuracy and functionality as they would work on CPU/GPU machine. There are various ways listed below to check kernel accuracy and functionality. One of the common ways is to use Python interface provided by the different AI/ML frameworks. However, there are certain disadvantages like script level exposure which requires full stack integration and lack of multithreading because of python global interpreter lock. Another way is to develop a reference generator engine based on understanding of operators from frameworks. This strategy requires validating the correctness of the reference generator engine itself. Also, the generated reference could be at times in incompatible format and gets difficult to consume in the kernel validation code. In this paper we propose PyTeNet++ which stands for AI framework Pytorch[1], TensorFlow[2], Mxnet[3] using C++ APIs. The proposed solution is one of its kind and no such reference generator framework exists at the high-level language utilizing listed frameworks as backends. PyTeNet++ sits on top of C++ APIs exposed by these frameworks and helps to generate reference which could be seamlessly integrated with the kernel development/validation stack of the operators. It also helps to achieve maturity while kernel development. It exploits various benefits C++ provides like multithreading, low latency, high performance and OpenMP[4]. All these features are useful for faster kernel maturity. The smarter way of doing validation close to development environment helps in the early enablement (without full stack integration) of the DNN models, leading to quick maturity of the product and improved time-to-market.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/wintechcon55229.2022.9832139",
+"source": {
+"display_name": "IEEE Women in Technology Conference (WINTECHCON)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4312851622",
+"title": "Features of the Implementation of Multitasking on the Raspberry Pi and Arduino Platforms",
+"publication_year": 2022,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.31649/1997-9266-2022-164-5-80-85",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "A.V. Brusko"
+}
+},
+{
+"author": {
+"display_name": "Oleksandr Myronchuk"
+}
+}
+],
+"abstract": "The most popular platforms for developers of embedded systems among beginners are Arduino and Raspberry Pi. These platforms are different and have different purposes, but both may need to perform multiple operations in parallel. The article shows ways to implement multitasking on the above-mentioned platforms. Since Arduinos are mostly based on single-core AVR microcontrollers, with a rather low clock frequency, the multitasking of this platform is only conditional. Time-consuming operations will occupy the only core and the only thread of the microcontroller, which will not allow doing anything else. This does not apply to the hardware components of the microcontroller, such as timers, which work independently from the software part and allow the implementation of short tasks with a fixed period. There are libraries for simply writing a program that uses such controller capabilities. The most famous of them is TimedAction, which can be found on the official Arduino website. Also, most microcontrollers have a hardware input that can be used to generate software interrupts. During the interruption, operations can also be performed, after the completion of which the work of the main loop of the program will be resumed. On the Raspberry Pi, as on similar microcomputers running the Linux OS, you can fully consider threads and processes. A process is an instance of a program and is created by the operating system. Individual processes do not share a common memory. Parallel processes are used when complex calculations need to be accelerated. Threads are subtasks, which can be several within a process. There is a common amount of memory between several threads, which allows convenient data exchange. Parallel threads are used when you need to perform long I/O operations. In the Python language, which is widely used in embedded systems, the Threading library is used to implement multithreading. A feature of multitasking in Python is the Global Interpreter Lock. This mechanism ensures that the code of only one application process will be executed at a time. This feature of Python has supporters and detractors, as well as advantages and disadvantages.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.31649/1997-9266-2022-164-5-80-85",
+"source": {
+"display_name": "Visnyk of Vinnytsia Politechnical Institute"
+}
+}
+},
+{
+"id": "https://openalex.org/W7224125638",
+"title": "Tying Up Loose Threads: Making your Project No-GIL Ready",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5281/zenodo.23745145",
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Charlie Lin"
+}
+}
+],
+"abstract": "If you messed around with Python's command line options or read the official documentation, you might wonder what the -Xgil option or the PYTHON_GIL environment variable did to your scripts, and whether setting either affects performance. The hubbub on popular wheels such as pyo3, python-zstandard, numpy, uv, cffi, and cython supporting the free-threaded interpreter is no passing fad either. For Pythonistas that don't read PEPs in their spare time or contribute to the cpython project itself, an adventure that delves into a less known, yet jaw-dropping aspect of Python awaits! Python's Global Interpreter Lock, which determines which single thread can execute native Python code and call C API functions, simplifies writing multithreaded code. However, sticking with this execution model leaves out extra performance afforded by modern multicore CPUs with hyperthreading, as automatic locking and unlocking of the GIL does not scale well with thread counts, especially in performance-sensitive workloads. The newfangled free-threaded interpreter promises salvation when running either pure Python code or with compiled extensions. General multithreading rules apply (prefer thread-local variables, using locks to prevent simultaneous access of shared data), but when dealing with projects containing compiled extensions that directly or indirectly interface with Python's C API, more porting rules also apply. Key porting tips, including projects using the Limited API, include: port native code away from C API functions that avoid borrowed references because they aren't thread-safe; modify unit tests to catch concurrency bugs arising from assuming the presence of the GIL; and extend CI coverage of Python interpreters both for testing and to build free-threaded compatible wheels.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5281/zenodo.23745145",
+"source": {
+"display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7131128174",
+"title": "Unlocking Python Multithreading Capabilities using OpenMP-Based Programming with OMP4Py",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/cgo68049.2026.11395224",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "César Piñeiro"
+}
+},
+{
+"author": {
+"display_name": "Juan C. Pichel"
+}
+}
+],
+"abstract": "Python exhibits inferior performance relative to traditional high performance computing (HPC) languages such as C, C++, and Fortran. This performance gap is largely due to Python’s interpreted nature and the Global Interpreter Lock (GIL), which restricts multithreading efficiency. However, the introduction of a GIL-free variant in the Python interpreter opens the door to more effective exploitation of multithreading parallelism in Python. Based on this important new feature, we introduce OMP4Py with the aim of bringing OpenMP’s familiar directive-based parallelization paradigm to Python. Its dual-runtime architecture design combines the benefits of a pure Python implementation with the performance and low-level capabilities required to maximize efficiency in compute-intensive tasks. In this way, OMP4Py offers both full Python support and the high performance required by HPC workloads.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/cgo68049.2026.11395224",
+"source": {
+"display_name": "Proceedings of the CGO/Proceedings of the ... CGO"
+}
+}
+},
+{
+"id": "https://openalex.org/W7223496213",
+"title": "Увеличение производительности высоконагруженного сервиса векторизации текста с использованием языка программирования Rust",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "ru",
+"authorships": [
+{
+"author": {
+"display_name": "Daniil Olegovich Morozov"
+}
+}
+],
+"abstract": "In modern natural language processing systems (semantic search, clustering, recommendation systems, RAG systems), the key operation is obtaining dense vector representations of texts—embeddings. The quality of Russian embeddings is primarily determined by the encoder model used; however, with a large number of requests, the embedding generation stage becomes an architectural \"bottleneck\" that limits the throughput of the entire system. This article explores the possibility of removing this limitation by designing and implementing an embedding generation service in the system programming language Rust, using the dynamic batching algorithm and the ONNX Runtime engine for running machine learning models, as well as comparing its performance metrics with a classical solution in Python. For experimental comparison, two versions of the service were designed and implemented: in Python (using the FastAPI, PyTorch, and Transformers frameworks) and in Rust (using the Axum and ort frameworks). Load testing was conducted to simulate a short-term stress load on the RAG system, analyzing the main performance metrics of the systems using the Locust tool. The results of the load testing show that the Rust service demonstrates multiple advantages over the Python version in all scenarios across all assessed metrics (throughput, latency at the 50th and 99th percentiles, and average RAM consumption). The article analyzes the reasons for the superiority of the developed service in Rust: conversion of the model to the ONNX format, absence of global interpreter lock, true multithreading, application of the dynamic batching algorithm, and efficient memory management without a garbage collector. The results of the study prove the suitability of the system programming language Rust for building high-performance embedding generation services and confirm its significant advantages over the classical Python solution under limited computational resources.",
+"primary_location": {
+"landing_page_url": "https://cyberleninka.ru/article/n/uvelichenie-proizvoditelnosti-vysokonagruzhennogo-servisa-vektorizatsii-teksta-s-ispolzovaniem-yazyka-programmirovaniya-rust",
+"source": {
+"display_name": "Программные системы и вычислительные методы"
+}
+}
+},
+{
+"id": "https://openalex.org/W7220153263",
+"title": "EMPIRICAL PERFORMANCE EVALUATION OF SEQUENTIAL, MULTITHREADING, AND MULTIPROCESSING MODELS FOR CPU-BOUND WORKLOADS IN PYTHON",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Muhadi M. Ilyas Gultom"
+}
+},
+{
+"author": {
+"display_name": "Demonius Sarumaha"
+}
+}
+],
+"abstract": "The increasing demand for high-performance computing has made parallel processing a critical approach for optimizing computational workloads. Python, despite its popularity in scientific and general-purpose computing, faces architectural limitations due to the Global Interpreter Lock (GIL), which restricts true multithreaded execution in CPU-bound tasks. This study empirically evaluates the performance differences between sequential execution, multithreading, and multiprocessing in Python using controlled benchmarking experiments on an Apple M1 multicore architecture. CPU-bound numerical workloads ranging from 20 million to 120 million iterations were executed under each model, with execution time, speedup, and parallel efficiency measured across multiple repetitions. The results indicate that multithreading provides negligible performance improvement, achieving speedup values of approximately 1.05, confirming the limiting effect of the GIL. In contrast, multiprocessing achieved speedup values between 3.16 and 3.55 using four worker processes, with a maximum parallel efficiency of approximately 89%. These findings demonstrate that process-based parallelism significantly outperforms thread-based parallelism for CPU-intensive workloads in CPython. The study provides empirical validation of theoretical parallel computing models and offers practical guidance for performance optimization in Python-based computational systems. Keywords : Parallel computing, Multiprocessing, Multithreading, Python performance, CPU-bound workload, Speedup analysis",
+"primary_location": {
+"landing_page_url": "https://publication.arstech.co.id/index.php/JICDA/article/view/83",
+"source": {
+"display_name": "JICDA: Journal of Informatics, Computer Science, Data Science And Artificial Intelligence"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415971308",
+"title": "Prospects for Improving the Performance of Parallel Computing Using Python Subinterpreter Technology",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.3103/s0005105525700785",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roman Dmitrievich Sinitsyn"
+}
+}
+],
+"abstract": "The problem of the impact of global interpreter locking on the performance of multithreaded applications in Python is considered. The concept of subinterpreters is described as a solution that circumvents the limitations of the GIL and ensure efficient parallel code execution. A comparative analysis of subinterpreters with traditional methods of parallel computing, such as the use of processes and threads, is carried out. Experimental results have shown that subinterpreters significantly increase performance in conditions of high computing loads. In addition, the possibilities of using subinterpreters in web development are explored. The advantages of using this approach for query processing and resource management in modern web applications are indicated, which can significantly improve their scalability and responsiveness. The novelty of this research lies in the in-depth analysis of subinterpreters in the context of specific use cases, which had not previously received sufficient coverage in the scientific literature. The results of the work emphasize the need for further study of subinterpreters as an alternative approach in Python and the interest of developers and researchers in the field of high-performance computing in this.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3103/s0005105525700785",
+"source": {
+"display_name": "Automatic Documentation and Mathematical Linguistics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4403342348",
+"title": "Дослідження ефективності розпаралелювання процесорозалежних задач мовою Python на основі механізму потоків",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.31558/2786-9482.2024.1.2",
+"type": "article",
+"language": "uk",
+"authorships": [
+{
+"author": {
+"display_name": "Донецький національний університет імені Василя Стуса"
+}
+},
+{
+"author": {
+"display_name": "Бабаков Роман Маркович"
+}
+},
+{
+"author": {
+"display_name": "Олександр Баркалов"
+}
+},
+{
+"author": {
+"display_name": "Донецький національний університет імені Василя Стуса"
+}
+}
+],
+"abstract": "The objective of the paper is to study the effectiveness of using parallel data processing based on threads in the Python language to solve problems that require significant CPU resources. The task of processing a two-dimensional array of large sizes using standard Python tools without using specialized libraries such as Numpy was considered as such a problem. As a result of the research, an unexpected decrease in the execution time of the multi-threaded program by 30% was found in comparison with the sequential (non-parallel) implementation of the problem being solved. This makes it possible to question the well-known statement that multi-threaded solving of processor-dependent tasks in the Python language is not effective, as it does not lead to a decrease in the running time of programs. Previously, it was believed that due to the use of the so-called global lock (GIL), the Python language interpreter, when executing multithreaded programs using Threading module, directs all program threads to one processor core, which excludes the physical parallel execution of threads and under no circumstances allows to reduce time of program execution. A well-known recommendation for obtaining a real gain in time is the use of parallelization based on the process mechanism and the \"multiprocessing\" module, which allows several physical processor cores to be used. However, this approach requires additional processor resources (cores) and additional time spent on data exchange between processes, which can nullify the effect of multi-core processing. The experiments conducted by the authors proved that the use of a multithreaded approach can also be appropriate in the case of processor-dependent tasks, since the time gain achieved does not require additional resources from the computer's central processor and unnecessary time spent on data exchange between threads.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.31558/2786-9482.2024.1.2",
+"source": {
+"display_name": "Ukrainian Journal of Information Systems and Data Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4405294098",
+"title": "OPTIMIZATION OF COMPUTATIONAL TASKS USING MULTITHREADING IN PYTHON",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.36871/ek.up.p.r.2024.11.09.007",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Niyaz R. Galimullin"
+}
+},
+{
+"author": {
+"display_name": "Elina Ruslanovna Guzueva"
+}
+}
+],
+"abstract": "The article explores the use of multithreading and multiprocessing to optimize computational tasks in Python, taking into account the features of the global interpreter lock (GIL). The principles of multithreading, its advantages for I/O tasks, and limitations for CPU-intensive computing are considered. The possibilities of the multiprocessor approach and its effectiveness in bypassing GIL for high-load computing tasks are also analyzed. Examples of implementation and comparative results are provided to assess which approach is most effective for specific tasks.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.36871/ek.up.p.r.2024.11.09.007",
+"source": {
+"display_name": "EKONOMIKA I UPRAVLENIE PROBLEMY RESHENIYA"
+}
+}
+},
+{
+"id": "https://openalex.org/W4386770789",
+"title": "Concurrency in Python",
+"publication_year": 2023,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1201/9781003316909-4",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rongpeng Li"
+}
+}
+],
+"abstract": "This book chapter provides a top-down perspective on concurrency and its use in improving the performance of I/O bound tasks. It introduces the Global Interpreter Lock (GIL) and discusses its impact on multithreading in Python. The chapter explores the use of multithreading for I/O bound tasks and provides practical guidance and best practices for implementing concurrent solutions. Limitations and challenges of using concurrency are also discussed, along with ways to avoid common pitfalls. By the end of the chapter, readers will have a better understanding of how to optimize their code using concurrency and multithreading in Python.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.1201/9781003316909-4",
+"source": {
+"display_name": "Chapman & Hall/CRC eBooks"
+}
+}
+}
+]
+}

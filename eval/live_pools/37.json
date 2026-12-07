@@ -1,0 +1,945 @@
+{
+"question": "Do penguins prefer watching romantic comedies?",
+"terms": [
+"penguins",
+"prefer",
+"watching",
+"romantic",
+"comedies"
+],
+"required": [
+"penguins",
+"prefer",
+"watching",
+"romantic",
+"comedies"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W4214731854",
+"title": "Romantic Comedy",
+"publication_year": 2010,
+"cited_by_count": 107,
+"doi": "https://doi.org/10.4324/9780203851432",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Claire Mortimer"
+}
+}
+],
+"abstract": "Romantic comedy is an enduringly popular genre which has maintained its appeal by constantly evolving, from the screwball comedy to the recent emergence of the bromance. Romantic Comedy examines the history of the genre, considering the social and cultural context for key developments in new genre cycles. It studies the key themes and issues at work within romantic comedy films, focusing in particular on the representation of gender and how the genre acts as a barometer for gender politics in the course of the twentieth century. Claire Mortimer provides the reader with a comprehensive overview of the genre, tracing its development, enduring appeal, stars and the nature of its comedy. Mortimer discusses both British and Hollywood classic and contemporary romantic comedies, ranging from canonical films to more recent examples which have taken the genre in new directions. In-depth case studies span a wide variety of films, including: It Happened One Night Bringing Up Baby Annie Hall Four Weddings and a Funeral Bridget Jones’s Diary Wimbledon Knocked Up Sex and the City This book is the perfect introduction to the romantic comedy genre and will be particularly useful for all those investigating this area within film, media or women's studies.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9780203851432",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W284424298",
+"title": "Watches and Watching Time in British Romantic Comedy",
+"publication_year": 2008,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1086/twc24045187",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marjean D. Purinton"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/twc24045187",
+"source": {
+"display_name": "The Wordsworth Circle"
+}
+}
+},
+{
+"id": "https://openalex.org/W2248075090",
+"title": "Husbands, lovers and penguins: Alice, moonstruck and romantic comedy",
+"publication_year": 1999,
+"cited_by_count": 0,
+"doi": null,
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Virginia Luzón Aguado"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=601446",
+"source": {
+"display_name": "Dialnet (Universidad de la Rioja)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4241804391",
+"title": "Comedy / Romantic Comedy",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5040/9781350988408.ch-007",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9781350988408.ch-007",
+"source": {
+"display_name": "I.B. Tauris & Co Ltd eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2892917193",
+"title": "Effects of an Actor and an Actress on Viewers' Intentions to Watch Romantic Comedies",
+"publication_year": 2011,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "ko",
+"authorships": [
+{
+"author": {
+"display_name": "Namin Kim"
+}
+},
+{
+"author": {
+"display_name": "정근미"
+}
+},
+{
+"author": {
+"display_name": "Moonkyu Lee"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001522743",
+"source": {
+"display_name": "Journal of Marketing Management Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W4388396784",
+"title": "Romantic comedies",
+"publication_year": 2003,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1093/oso/9780199245222.003.0016",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William C Carroll"
+}
+}
+],
+"abstract": "When Shakespeare’s colleagues assembled the collection of his works known as the First Folio in 1623, seven years after his death, they divided the plays into three genres, or categories of drama: ‘Comedies’, ‘Histories’, ‘Tragedies’; these are largely still the genres modern critics invoke (though Cymbeline is no longer considered a tragedy, as it was in the Folio).",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.1093/oso/9780199245222.003.0016",
+"source": {
+"display_name": "Oxford University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4205608602",
+"title": "Romantic Comedy",
+"publication_year": 2022,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.5040/9781350183407",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Trevor R. Griffiths"
+}
+}
+],
+"abstract": "‘The course of true love never did run smooth’ – so says Lysander in A Midsummer Night’s Dream, and for more than 2000 years the problems faced by young men and women fighting to find and keep an appropriate sexual partner have been a theatrical staple. This book explores the shapes that Romantic Comedy has assumed from Greek New Comedy via Shakespeare to the present. Changing social values have helped to redefine the genre’s traditional hetero-normativity, while the recent trend towards more fluid casting has opened up many romantic comedies to radical reinterpretations. Organized chronologically to allow readers to trace the development of the form against changing societal norms, the book features a range of case studies of key works from the British tradition, including A Midsummer Night’s Dream, Twelfth Night, Susanna Centlivre’s A Bold Stroke for a Wife, Oliver Goldsmith’s She Stoops to Conquer, Stanley Houghton’s Hindle Wakes, Noël Coward’s Private Lives, Shelagh Delaney’s A Taste of Honey, Ayub Khan-Din’s East is East and David Eldridge’s Beginning.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9781350183407",
+"source": {
+"display_name": "Bloomsbury Publishing Plc eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4250723750",
+"title": "Romantic comedy",
+"publication_year": 2008,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1017/cbo9780511793226.006",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Penny Gay"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9780511793226.006",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1976985614",
+"title": "The Romantic Comedy",
+"publication_year": 1949,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.2307/3717005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Douglas Bush"
+}
+},
+{
+"author": {
+"display_name": "D. G. James"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/3717005",
+"source": {
+"display_name": "The Modern Language Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4413828165",
+"title": "Romantic Comedy",
+"publication_year": 2012,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5040/9798881824594.ch-002",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9798881824594.ch-002",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4247536744",
+"title": "Romantic Comedies",
+"publication_year": 1952,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.2307/3203762",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Henry Schnitzler"
+}
+},
+{
+"author": {
+"display_name": "Ferenc Molnar"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/3203762",
+"source": {
+"display_name": "Educational Theatre Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W4248678567",
+"title": "Romantic Comedy",
+"publication_year": 2014,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4135/9781483346175.n290",
+"type": "reference-entry",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Salvatore Attardo"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4135/9781483346175.n290",
+"source": {
+"display_name": "Sage eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4416493422",
+"title": "Romantic Comedy",
+"publication_year": 2002,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5040/9798881837242.ch-003",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9798881837242.ch-003",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W3116013819",
+"title": "THE ROMANTIC COMEDIES",
+"publication_year": 2014,
+"cited_by_count": 0,
+"doi": null,
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "George Wilson Knight"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.taylorfrancis.com/chapters/romantic-comedies-wilson-knight/10.4324/9781315824079-3",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4254971098",
+"title": "Romantic Comedy",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1002/9781119429128.iegmc262",
+"type": "reference-entry",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mary M. Irwin"
+}
+}
+],
+"abstract": "The film romantic comedy or “romcom” is a much‐loved popular genre in which women and relationships are most usually central themes. Such subject matter and its feminine appeal are often used to denigrate both its quality and its significance, typified by dismissive terms such as “chick flick.” This entry demonstrates that the cinematic romcoms, contrary to such dismissive classification encodes ideas, attitudes, and behaviors redolent of the historical political, cultural, and social climate in which they were conceived and produced, ranging from the witty escapist double talk of the 1930s and 1940s “screwball” films through the uneasy sex comedies of the 1950s and 1960s and the sexual questioning of the 1970s to the return of the more traditional neo‐traditional romcoms of the later 1980s. At the same time, the entry demonstrates that some films in the romcom genre have received substantial critical and popular success locating and acknowledging them as classics within cinematic canons.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/9781119429128.iegmc262",
+"source": {
+"display_name": "Wiley eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4242578244",
+"title": "Romantic Comedy",
+"publication_year": 2016,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4324/9781315665870-5",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Terry Lindvall"
+}
+},
+{
+"author": {
+"display_name": "J. Dennis Bounds"
+}
+},
+{
+"author": {
+"display_name": "Chris Lindvall"
+}
+}
+],
+"abstract": "Romantic comedy begins with a conflict, a crisis, an obstacle to true love. The salvation of all mankind rests on one very improbable romantic comedy. Romantic comedy differs from screwball in that it tends toward a sentimental closure. The divine romantic comedy centers on that volatile dance that happens between potential lovers of any age. In romantic comedy, laughter is the result not of the expressing of emotion, but of the responding to the emotion. The basic structure of the romantic comedy film is made up of four acts. First, the story begins with the proto-lovers meeting. The second type of romantic comedy highlights mismatched lovers. The third type of romantic comedy is the sort of story where the proto-lovers do not become physical lovers. Finally to the resolution that transforms the proto-lovers into lovers who are then united in time for the end credits.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781315665870-5",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W7152999747",
+"title": "Watch [The Drama] 4k Online Watch Review - A Bold, Provocative Twist on Romantic Comedy 2026",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.55277/researchhub.0u0bcbe9.1",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rabia Shakaib"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.55277/researchhub.0u0bcbe9.1",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4237128288",
+"title": "The Hollywood Romantic Comedy: Conventions, History, Controversies",
+"publication_year": 2011,
+"cited_by_count": 93,
+"doi": "https://doi.org/10.1002/9781444395969",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Leger Grindon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/9781444395969",
+"source": {
+"display_name": "Wiley eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2335590471",
+"title": "Shakespeare's Romantic Comedies",
+"publication_year": 1952,
+"cited_by_count": 7,
+"doi": "https://doi.org/10.1632/459960",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Karl F. Thompson"
+}
+}
+],
+"abstract": "Readers of Mr. Brooks Atkinson's review (New York Times, 19 Feb. 1950) of a recent production of As You Like It must have felt that the critic was at a loss for something relevant to say. The cluttered stage elicited objections (the danger of Miss Hepburn's barking her shins made the reviewer apprehensive—her legs “deserve every possible protection”). But the play itself was dismissed as pleasant but not suitable for tough-minded modern grown-ups: Shakespeare wrote it “carelessly as far as construction and logic were concerned,” and “By modern standards the plot is silly.” After these remarks, it would seem, nothing good could be said for the play. But the day is saved for Shakespeare's fame by the redeeming fact that despite all its demerits the play shows “the matchless genius of Shakespeare.”",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1632/459960",
+"source": {
+"display_name": "PMLA/Publications of the Modern Language Association of America"
+}
+}
+},
+{
+"id": "https://openalex.org/W4242672430",
+"title": "Comedy-Centered & Romantic Comedy Genres",
+"publication_year": 2008,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5040/9781501340338.ch-006",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9781501340338.ch-006",
+"source": {
+"display_name": "Continuum eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W614619452",
+"title": "The Penguin Book of Romantic Poetry",
+"publication_year": 2001,
+"cited_by_count": 8,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan Wordsworth"
+}
+},
+{
+"author": {
+"display_name": "Jessica Wordsworth"
+}
+}
+],
+"abstract": "The Romanticism that emerged after the American and French revolutions of 1776 and 1789 represented a new flowering of the imagination and the spirit, and a celebration of the soul of humanity with its capacity for love. This extraordinary collection sets the acknowledged genius of poems such as Blake's 'Tyger', Coleridge's 'Khubla Khan' and Shelley's 'Ozymandias' alongside verse from less familiar figures and women poets such as Charlotte Smith and Mary Robinson. We also see familiar poets in an unaccustomed light, as Blake, Wordsworth and Shelley demonstrate their comic skills, while Coleridge, Keats and Clare explore the Gothic and surreal.",
+"primary_location": {
+"landing_page_url": "http://bvbr.bib-bvb.de:8991/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=009693705&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W7224765115",
+"title": "Theme Songs, Comedies, and Romantic Comedies",
+"publication_year": 2017,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5040/9798216518914.ch07",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9798216518914.ch07",
+"source": {
+"display_name": "Rowman & Littlefield Publishers eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2909546531",
+"title": "The theory of romantic comedy",
+"publication_year": 2019,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.7765/9781526141835.00007",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Celestino Deleyto"
+}
+}
+],
+"abstract": "Romantic comedy has been described as a narrative of the heterosexual couple with a happy ending in which humour does not necessarily play an important part. The comic, protective, erotically-charged space is the space of romantic comedy. Humour can be theorised as integral to the genre even if there are some films that do not provoke laughter. There can be little doubt that the happy ending is a recurrent convention of the genre, but excessive concentration on this feature has tended to obscure the importance of humour. Another consequence of this critical emphasis has been the relegation of the rest of the comic narrative from critical discussion, especially of the middle section. The chapter also briefly illustrates how a film generally taken as a romantic comedy (although not only) might be analysed taking into account the main characteristics of the genre.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7765/9781526141835.00007",
+"source": {
+"display_name": "Manchester University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W594381582",
+"title": "Romantic Comedy: Boy Meets Girl Meets Genre",
+"publication_year": 2007,
+"cited_by_count": 120,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tamar Jeffers McDonald"
+}
+}
+],
+"abstract": "Romantic Comedy offers an introduction to the analysis of a popular but overlooked film genre. The book provides an overview of Hollywood's romantic comedy conventions, examining iconography, narrative patterns, and ideology. Chapters discuss important subgroupings within the genre: screwball sex comedy and the radical romantic comedy of the 1970s. A final chapter traces the lasting influence of these earlier forms within current romantic comedies. Films include: Pillow Talk (1959), Annie Hall (1977), and You've Got Mail (1998).",
+"primary_location": {
+"landing_page_url": "https://cup.columbia.edu/book/romantic-comedy/9781905674022",
+"source": {
+"display_name": "University of Brighton Repository (University of Brighton)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2794322341",
+"title": "American Romantic Comedy",
+"publication_year": 2012,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1093/obo/9780199791286-0131",
+"type": "reference-entry",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Leger Grindon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/obo/9780199791286-0131",
+"source": {
+"display_name": "Oxford University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W634667081",
+"title": "The secret life of romantic comedy",
+"publication_year": 2009,
+"cited_by_count": 16,
+"doi": "https://doi.org/10.5860/choice.47-0168",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Celestino Deleyto"
+}
+}
+],
+"abstract": "This title proposes a new theory for romantic comedy, one of the most popular film genres of the last few decades. It complements this theory with detailed textual analyses of a variety of films which have never been discussed before from the perspective of this genre",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5860/choice.47-0168",
+"source": {
+"display_name": "Choice Reviews Online"
+}
+}
+},
+{
+"id": "https://openalex.org/W2921308613",
+"title": "Romantic comedy and disability",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4324/9781315582368-4",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alison Wilde"
+}
+}
+],
+"abstract": "Romantic comedy, commonly referred to as rom-com, is a genre which has come to occupy a dominant role in cinema, especially within mainstream films. Romantic comedies have a long cinematic history, having been a 'cornerstone of Hollywood entertainment since the coming of sound'. Contemporary romantic comedy in European/American films is often considered to be 'slavishly formulaic' and 'essentially calculating in its execution, cynically manipulating an emotional and sentimental response from the viewer'. Lippman draws on the work of Green and Brock to suggest that the meanings attributed to these portrayals of stalking, and of love, are influenced to the degree of 'transportation' experienced by the viewer. In addition to the ways in which romantic comedies tend to strengthen the agency of the male protagonists and their comedic discourses and persona, the biases suggested earlier are very evident in compilations of 'Top Romantic Comedies'. Romantic leads are usually middle-class, and rarely disabled.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781315582368-4",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4205383924",
+"title": "Shakespeare and Romantic Comedy",
+"publication_year": 2022,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5040/9781350183407.ch-001",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Trevor R. Griffiths"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9781350183407.ch-001",
+"source": {
+"display_name": "Bloomsbury Publishing Plc eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3014229943",
+"title": "THE ROMANTIC COMEDY: An introduction",
+"publication_year": 2010,
+"cited_by_count": 0,
+"doi": null,
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Claire Mortimer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.taylorfrancis.com/books/9780203851432/chapters/10.4324/9780203851432-7",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4391220159",
+"title": "The romantic comedy film",
+"publication_year": 2017,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.7765/9781526130525.00010",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Mundy"
+}
+},
+{
+"author": {
+"display_name": "Glyn White"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7765/9781526130525.00010",
+"source": {
+"display_name": "Manchester University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3113844627",
+"title": "THE HEROINE OF THE ROMANTIC COMEDY",
+"publication_year": 2010,
+"cited_by_count": 0,
+"doi": null,
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Claire Mortimer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.taylorfrancis.com/chapters/heroine-romantic-comedy-claire-mortimer/10.4324/9780203851432-8",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W623152438",
+"title": "The tempest : a romantic comedy",
+"publication_year": 1902,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William Shakespeare"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA29362368",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2239474852",
+"title": "The Theory of Romantic Comedy",
+"publication_year": 1902,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul Hamélius"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://www.dbnl.org/tekst/_van002190101_01/_van002190101_01_0016.php",
+"source": {
+"display_name": "ORBi (University of Liège)"
+}
+}
+},
+{
+"id": "https://openalex.org/W592104940",
+"title": "Janus, a romantic comedy",
+"publication_year": 1956,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Carolyn Green"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA83109317",
+"source": {
+"display_name": "Random House eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3025644792",
+"title": "The Resurgence of Romantic Comedies",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Devyani Sawant"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://digitalcommons.buffalostate.edu/srcc-sp20-commhum/11/",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4387488366",
+"title": "8 Romantic Comedy",
+"publication_year": 2023,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.12987/9780300274417-008",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Devorah Baum"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.12987/9780300274417-008",
+"source": {
+"display_name": "Yale University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4283378696",
+"title": "9. Romantic Comedies",
+"publication_year": 2022,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.18574/nyu/9780814752869.003.0013",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John C. Lyden"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18574/nyu/9780814752869.003.0013",
+"source": {
+"display_name": "New York University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4285565012",
+"title": "8. Romantic Comedies",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.18574/nyu/9781479855926.003.0012",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John C. Lyden"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18574/nyu/9781479855926.003.0012",
+"source": {
+"display_name": "New York University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2999839468",
+"title": "Romantic comedy and the virtues of predictability",
+"publication_year": 2020,
+"cited_by_count": 13,
+"doi": "https://doi.org/10.1080/17400309.2019.1664059",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kyle Stevens"
+}
+}
+],
+"abstract": "While cinematic narratives are often evaluated and enjoyed in terms of their ability to captivate through suspense and revelation, in this essay, I mount a defense of narrative predictability. I take the genre of romantic comedy, arguably the most critically derided for its formulaic nature, as a case study, arguing that not only are there virtues to predictability but that the negative values that have been attached to it are often masculinist and politically suspect. More specifically, through a close reading of Nelson Lyon’s 1971 film The Telephone Book, I consider what romantic comedy shares with pornography, another genre that trades on the knowledge – evident from the start – that characters will, in the end, come together.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/17400309.2019.1664059",
+"source": {
+"display_name": "New Review of Film and Television Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W3213463064",
+"title": "The romantic comedy film",
+"publication_year": 2017,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.2307/j.ctt1vwmft8.8",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/j.ctt1vwmft8.8",
+"source": {
+"display_name": "Manchester University Press eBooks"
+}
+}
+}
+],
+"most_cited": []
+}
