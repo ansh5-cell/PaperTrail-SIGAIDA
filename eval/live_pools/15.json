@@ -1,0 +1,2952 @@
+{
+"question": "How does retrieval-augmented generation help language models with knowledge-intensive tasks?",
+"terms": [
+"retrieval",
+"augmented",
+"generation",
+"help",
+"language",
+"models",
+"knowledge",
+"intensive",
+"tasks"
+],
+"required": [
+"retrieval",
+"augmented",
+"generation",
+"language",
+"models",
+"knowledge"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W3098425262",
+"title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+"publication_year": 2020,
+"cited_by_count": 21845,
+"doi": null,
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patrick Lewis"
+}
+},
+{
+"author": {
+"display_name": "Ethan Perez"
+}
+},
+{
+"author": {
+"display_name": "Aleksandra Piktus"
+}
+},
+{
+"author": {
+"display_name": "Fabio Petroni"
+}
+},
+{
+"author": {
+"display_name": "Vladimir Karpukhin"
+}
+},
+{
+"author": {
+"display_name": "Naman Goyal"
+}
+},
+{
+"author": {
+"display_name": "Heinrich Küttler"
+}
+},
+{
+"author": {
+"display_name": "Mike Lewis"
+}
+},
+{
+"author": {
+"display_name": "Wen-tau Yih"
+}
+},
+{
+"author": {
+"display_name": "Tim Rocktäschel"
+}
+}
+],
+"abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+"primary_location": {
+"landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W3027879771",
+"title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+"publication_year": 2020,
+"cited_by_count": 10307,
+"doi": "https://doi.org/10.48550/arxiv.2005.11401",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patrick Lewis"
+}
+},
+{
+"author": {
+"display_name": "Ethan Perez"
+}
+},
+{
+"author": {
+"display_name": "Aleksandra Piktus"
+}
+},
+{
+"author": {
+"display_name": "Fabio Petroni"
+}
+},
+{
+"author": {
+"display_name": "Vladimir Karpukhin"
+}
+},
+{
+"author": {
+"display_name": "Naman Goyal"
+}
+},
+{
+"author": {
+"display_name": "Heinrich Küttler"
+}
+},
+{
+"author": {
+"display_name": "Mike Lewis"
+}
+},
+{
+"author": {
+"display_name": "Wen-tau Yih"
+}
+},
+{
+"author": {
+"display_name": "Tim Rocktäschel"
+}
+}
+],
+"abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2005.11401",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389984066",
+"title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+"publication_year": 2023,
+"cited_by_count": 9331,
+"doi": "https://doi.org/10.48550/arxiv.2312.10997",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yunfan Gao"
+}
+},
+{
+"author": {
+"display_name": "Yun Xiong"
+}
+},
+{
+"author": {
+"display_name": "Xinyu Gao"
+}
+},
+{
+"author": {
+"display_name": "Kangxiang Jia"
+}
+},
+{
+"author": {
+"display_name": "Jinliu Pan"
+}
+},
+{
+"author": {
+"display_name": "Yuxi Bi"
+}
+},
+{
+"author": {
+"display_name": "Yi Qi Dai"
+}
+},
+{
+"author": {
+"display_name": "Jiawei Sun"
+}
+},
+{
+"author": {
+"display_name": "Meng Wang"
+}
+},
+{
+"author": {
+"display_name": "Haofen Wang"
+}
+}
+],
+"abstract": "Large Language Models (LLMs) showcase impressive capabilities but encounter challenges like hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by incorporating knowledge from external databases. This enhances the accuracy and credibility of the generation, particularly for knowledge-intensive tasks, and allows for continuous knowledge updates and integration of domain-specific information. RAG synergistically merges LLMs' intrinsic knowledge with the vast, dynamic repositories of external databases. This comprehensive review paper offers a detailed examination of the progression of RAG paradigms, encompassing the Naive RAG, the Advanced RAG, and the Modular RAG. It meticulously scrutinizes the tripartite foundation of RAG frameworks, which includes the retrieval, the generation and the augmentation techniques. The paper highlights the state-of-the-art technologies embedded in each of these critical components, providing a profound understanding of the advancements in RAG systems. Furthermore, this paper introduces up-to-date evaluation framework and benchmark. At the end, this article delineates the challenges currently faced and points out prospective avenues for research and development.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2312.10997",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4391801218",
+"title": "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+"publication_year": 2025,
+"cited_by_count": 827,
+"doi": "https://doi.org/10.48550/arxiv.2402.07867",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wei Zou"
+}
+},
+{
+"author": {
+"display_name": "Runpeng Geng"
+}
+},
+{
+"author": {
+"display_name": "Binghui Wang"
+}
+},
+{
+"author": {
+"display_name": "Jinyuan Jia"
+}
+}
+],
+"abstract": "Large language models (LLMs) have achieved remarkable success due to their exceptional generative capabilities. Despite their success, they also have inherent limitations such as a lack of up-to-date knowledge and hallucination. Retrieval-Augmented Generation (RAG) is a state-of-the-art technique to mitigate these limitations. The key idea of RAG is to ground the answer generation of an LLM on external knowledge retrieved from a knowledge database. Existing studies mainly focus on improving the accuracy or efficiency of RAG, leaving its security largely unexplored. We aim to bridge the gap in this work. We find that the knowledge database in a RAG system introduces a new and practical attack surface. Based on this attack surface, we propose PoisonedRAG, the first knowledge corruption attack to RAG, where an attacker could inject a few malicious texts into the knowledge database of a RAG system to induce an LLM to generate an attacker-chosen target answer for an attacker-chosen target question. We formulate knowledge corruption attacks as an optimization problem, whose solution is a set of malicious texts. Depending on the background knowledge (e.g., black-box and white-box settings) of an attacker on a RAG system, we propose two solutions to solve the optimization problem, respectively. Our results show PoisonedRAG could achieve a 90% attack success rate when injecting five malicious texts for each target question into a knowledge database with millions of texts. We also evaluate several defenses and our results show they are insufficient to defend against PoisonedRAG, highlighting the need for new defenses.",
+"primary_location": {
+"landing_page_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag",
+"source": {
+"display_name": "USENIX Security Symposium"
+}
+}
+},
+{
+"id": "https://openalex.org/W7133195493",
+"title": "Knowledge-Augmented Reasoning Distillation for Small Language Models in Knowledge-Intensive Tasks",
+"publication_year": 2023,
+"cited_by_count": 158,
+"doi": "https://doi.org/10.52202/075280-2109",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Minki Kang"
+}
+},
+{
+"author": {
+"display_name": "Seanie Lee"
+}
+},
+{
+"author": {
+"display_name": "Jinheon Baek"
+}
+},
+{
+"author": {
+"display_name": "Kenji Kawaguchi"
+}
+},
+{
+"author": {
+"display_name": "Sung Ju Hwang"
+}
+}
+],
+"abstract": "Large Language Models (LLMs) have shown promising performance in knowledge-intensive reasoning tasks that require a compound understanding of knowledge. However, deployment of the LLMs in real-world applications can be challenging due to their high computational requirements and concerns on data privacy. Previous studies have focused on building task-specific small Language Models (LMs) by fine-tuning them with labeled data or distilling LLMs. However, these approaches are ill-suited for knowledge-intensive reasoning tasks due to the limited capacity of small LMs in memorizing the knowledge required. Motivated by our theoretical analysis on memorization, we propose Knowledge-Augmented Reasoning Distillation (KARD), a novel method that fine-tunes small LMs to generate rationales obtained from LLMs with augmented knowledge retrieved from an external knowledge base. Moreover, we further propose a neural reranker to obtain documents relevant to rationale generation. We empirically show that KARD significantly improves the performance of small T5 and GPT models on the challenging knowledge-intensive reasoning datasets, namely MedQA-USMLE, StrategyQA, and OpenbookQA. Notably, our method makes the 250M T5 models achieve superior performance against the fine-tuned 3B models, having 12 times larger parameters, on both MedQA-USMLE and StrategyQA benchmarks.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/075280-2109",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4414957389",
+"title": "Multilingual Retrieval-Augmented Generation for Knowledge-Intensive Question Answering Task",
+"publication_year": 2026,
+"cited_by_count": 63,
+"doi": "https://doi.org/10.18653/v1/2026.findings-eacl.35",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Leonardo Ranaldi"
+}
+}
+],
+"abstract": "Retrieval-augmented generation (RAG) has become a cornerstone of contemporary NLP, enhancing large language models (LLMs) by allowing them to access richer factual contexts through in-context retrieval. While effective in monolingual settings, especially in English, its use in multilingual tasks remains unexplored. This paper investigates the effectiveness of RAG across multiple languages by proposing novel approaches for multilingual opendomain question-answering. We evaluate the performance of various multilingual RAG strategies, including question-translation (tRAG), which translates questions into English before retrieval, and Multilingual RAG (MultiRAG), where retrieval occurs directly across multiple languages. Our findings reveal that tRAG, while useful, suffers from limited coverage. In contrast, MultiRAG improves efficiency by enabling multilingual retrieval but introduces inconsistencies due to crosslingual variations in the retrieved content. To address these issues, we propose Crosslingual RAG (CrossRAG), a method that translates retrieved documents into a common language (e.g., English) before generating the response. Our experiments show that CrossRAG significantly enhances performance on knowledgeintensive tasks, benefiting both high-resource and low-resource languages. Question Il principio di \"uniformità della natura\" è un framework teorico sviluppato da Aristotele.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2026.findings-eacl.35",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: EACL"
+}
+}
+},
+{
+"id": "https://openalex.org/W7222896472",
+"title": "Kurumsal Bilgi Yönetiminde Büyük Dil Modelleri ve Retrieval-Augmented Generation Yaklaşımı",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.58830/ozgur.pub1539.c6222",
+"type": "book-chapter",
+"language": "tr",
+"authorships": [
+{
+"author": {
+"display_name": "Cihan Bayraktar"
+}
+}
+],
+"abstract": "Bu çalışma, büyük dil modelleri (Large Language Models–LLM) ile Retrieval-Augmented Generation (RAG) teknolojisinin kurumsal bilgi yönetimindeki kullanımını Yönetim Bilişim Sistemleri (YBS) perspektifinden incelemektedir. Çalışmanın temel amacı, RAG mimarisinin teknik özelliklerini bilgi yönetimi ve karar destek kuramlarıyla ilişkilendirmek ve Türkçe/yerel kurumsal bağlamdaki uygulanabilirliğini sınırlı ölçekli bir kavram kanıtı aracılığıyla somutlaştırmaktır. Bu doğrultuda öncelikle kurumsal bilgi yönetiminin kuramsal temelleri, SECI modeli ve bilgi yönetimi sistemleri çerçevesi üzerinden ele alınmış; RAG'in örgütsel bilgi süreçlerinde özellikle erişim ve açık bilginin yeniden bağlamsallaştırılması işlevlerine odaklandığı ortaya konulmuştur. Ardından RAG mimarisinin erişim, zenginleştirme ve üretim bileşenleri ile gömütleme, vektör veritabanı, hibrit erişim ve gelişmiş RAG varyantları incelenmiş; halüsinasyon, veri gizliliği, erişim kontrolü, etik ve hesap verebilirlik gibi kurumsal riskler değerlendirilmiştir. Kavram kanıtı kapsamında iki tamamlayıcı veri kaynağı kullanılmıştır: Türkçe soru-cevap erişim performansını değerlendirmek amacıyla TQuAD veri seti ve kurumsal mevzuat sorgulama senaryosunu göstermek amacıyla Yıllık Ücretli İzin Yönetmeliği. Bulgular, erişim yöntemlerinin korpus özelliklerine duyarlı olduğunu ve RAG'in özellikle parametrik bellekte bulunmayan niş bilginin erişilmesi ile kaynak temelli yanıt üretimi açısından işlevsel olabildiğini göstermektedir. Çalışma, RAG'in kurumsal değerinin yalnızca yanıt doğruluğuyla değil, bilgiye erişim, kaynak izlenebilirliği ve karar süreçlerinde kanıta dayalı bilgi kullanımını destekleme kapasitesiyle birlikte değerlendirilmesi gerektiğini ortaya koymaktadır. Bununla birlikte küçük örneklem, kullanılan gömütleme yönteminin ikamesi ve basitleştirilmiş değerlendirme ölçütleri nedeniyle bulguların genellenebilir olmadığı vurgulanmaktadır.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.58830/ozgur.pub1539.c6222",
+"source": {
+"display_name": "Özgür Yayınları eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4393147129",
+"title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+"publication_year": 2024,
+"cited_by_count": 1460,
+"doi": "https://doi.org/10.1609/aaai.v38i16.29728",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiawei Chen"
+}
+},
+{
+"author": {
+"display_name": "Hongyu Lin"
+}
+},
+{
+"author": {
+"display_name": "Xianpei Han"
+}
+},
+{
+"author": {
+"display_name": "Le Sun"
+}
+}
+],
+"abstract": "Retrieval-Augmented Generation (RAG) is a promising approach for mitigating the hallucination of large language models (LLMs). However, existing research lacks rigorous evaluation of the impact of retrieval-augmented generation on different large language models, which make it challenging to identify the potential bottlenecks in the capabilities of RAG for different LLMs. In this paper, we systematically investigate the impact of Retrieval-Augmented Generation on large language models. We analyze the performance of different large language models in 4 fundamental abilities required for RAG, including noise robustness, negative rejection, information integration, and counterfactual robustness. To this end, we establish Retrieval-Augmented Generation Benchmark (RGB), a new corpus for RAG evaluation in both English and Chinese. RGB divides the instances within the benchmark into 4 separate testbeds based on the aforementioned fundamental abilities required to resolve the case. Then we evaluate 6 representative LLMs on RGB to diagnose the challenges of current LLMs when applying RAG. Evaluation reveals that while LLMs exhibit a certain degree of noise robustness, they still struggle significantly in terms of negative rejection, information integration, and dealing with false information. The aforementioned assessment outcomes indicate that there is still a considerable journey ahead to effectively apply RAG to LLMs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1609/aaai.v38i16.29728",
+"source": {
+"display_name": "Proceedings of the AAAI Conference on Artificial Intelligence"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389520468",
+"title": "Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy",
+"publication_year": 2023,
+"cited_by_count": 795,
+"doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.620",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhihong Shao"
+}
+},
+{
+"author": {
+"display_name": "Yeyun Gong"
+}
+},
+{
+"author": {
+"display_name": "Yelong Shen"
+}
+},
+{
+"author": {
+"display_name": "Minlie Huang"
+}
+},
+{
+"author": {
+"display_name": "Nan Duan"
+}
+},
+{
+"author": {
+"display_name": "Weizhu Chen"
+}
+}
+],
+"abstract": "Retrieval-augmented generation has raise extensive attention as it is promising to address the limitations of large language models including outdated knowledge and hallucinations. However, retrievers struggle to capture relevance, especially for queries with complex information needs. Recent work has proposed to improve relevance modeling by having large language models actively involved in retrieval, i.e., to guide retrieval with generation. In this paper, we show that strong performance can be achieved by a method we call Iter-RetGen, which synergizes retrieval and generation in an iterative manner: a model’s response to a task input shows what might be needed to finish the task, and thus can serve as an informative context for retrieving more relevant knowledge which in turn helps generate a better response in another iteration. Compared with recent work which interleaves retrieval with generation when completing a single output, Iter-RetGen processes all retrieved knowledge as a whole and largely preserves the flexibility in generation without structural constraints. We evaluate Iter-RetGen on multi-hop question answering, fact verification, and commonsense reasoning, and show that it can flexibly leverage parametric knowledge and non-parametric knowledge, and is superior to or competitive with state-of-the-art retrieval-augmented baselines while causing fewer overheads of retrieval and generation. We can further improve performance via generation-augmented retrieval adaptation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.findings-emnlp.620",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4392904187",
+"title": "Retrieval-Generation Synergy Augmented Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 125,
+"doi": "https://doi.org/10.1109/icassp48485.2024.10448015",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhangyin Feng"
+}
+},
+{
+"author": {
+"display_name": "Xiaocheng Feng"
+}
+},
+{
+"author": {
+"display_name": "Dezhi Zhao"
+}
+},
+{
+"author": {
+"display_name": "Maojin Yang"
+}
+},
+{
+"author": {
+"display_name": "Bing Qin"
+}
+}
+],
+"abstract": "Large language models augmented with task-relevant documents have demonstrated impressive performance on knowledge-intensive tasks. However, regarding how to obtain effective documents, the existing methods are mainly divided into two categories. One is to retrieve from an external knowledge base, and the other is to utilize large language models to generate documents. We propose an iterative retrieval-generation collaborative framework. It is not only able to leverage both parametric and non-parametric knowledge, but also helps to find the correct reasoning path through retrieval-generation interactions, which is very important for tasks that require multi-step reasoning. We conduct experiments on four question answering datasets, including single-hop QA and multi-hop QA tasks. Empirical results show that our method significantly improves the reasoning ability of large language models and outperforms previous baselines.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/icassp48485.2024.10448015",
+"source": {
+"display_name": "IEEE International Conference on Acoustics Speech and Signal Processing"
+}
+}
+},
+{
+"id": "https://openalex.org/W4388778348",
+"title": "In-Context Retrieval-Augmented Language Models",
+"publication_year": 2023,
+"cited_by_count": 1500,
+"doi": "https://doi.org/10.1162/tacl_a_00605",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ori Ram"
+}
+},
+{
+"author": {
+"display_name": "Yoav Levine"
+}
+},
+{
+"author": {
+"display_name": "Itay Dalmedigos"
+}
+},
+{
+"author": {
+"display_name": "Dor Muhlgay"
+}
+},
+{
+"author": {
+"display_name": "Amnon Shashua"
+}
+},
+{
+"author": {
+"display_name": "Kevin Leyton‐Brown"
+}
+},
+{
+"author": {
+"display_name": "Yoav Shoham"
+}
+}
+],
+"abstract": "Retrieval-Augmented Language Modeling (RALM) methods, which condition a language model (LM) on relevant documents from a grounding corpus during generation, were shown to significantly improve language modeling performance. In addition, they can mitigate the problem of factually inaccurate text generation and provide natural source attribution mechanism. Existing RALM approaches focus on modifying the LM architecture in order to facilitate the incorporation of external information, significantly complicating deployment. This paper considers a simple alternative, which we dub In-Context RALM: leaving the LM architecture unchanged and prepending grounding documents to the input, without any further training of the LM. We show that In-Context RALM that builds on off-the-shelf general purpose retrievers provides surprisingly large LM gains across model sizes and diverse corpora. We also demonstrate that the document retrieval and ranking mechanism can be specialized to the RALM setting to further boost performance. We conclude that In-Context RALM has considerable potential to increase the prevalence of LM grounding, particularly in settings where a pretrained LM must be used without modification or even via API access.1",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1162/tacl_a_00605",
+"source": {
+"display_name": "Transactions of the Association for Computational Linguistics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4292215729",
+"title": "CorpusBrain: Pre-train a Generative Retrieval Model for Knowledge-Intensive Language Tasks",
+"publication_year": 2022,
+"cited_by_count": 97,
+"doi": "https://doi.org/10.1145/3511808.3557271",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiangui Chen"
+}
+},
+{
+"author": {
+"display_name": "Ruqing Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jiafeng Guo"
+}
+},
+{
+"author": {
+"display_name": "Yiqun Liu"
+}
+},
+{
+"author": {
+"display_name": "Yixing Fan"
+}
+},
+{
+"author": {
+"display_name": "Xueqi Cheng"
+}
+}
+],
+"abstract": "Knowledge-intensive language tasks (KILT) usually require a large body of information to provide correct answers. A popular paradigm to solve this problem is to combine a search system with a machine reader, where the former retrieves supporting evidences and the latter examines them to produce answers. Recently, the reader component has witnessed significant advances with the help of large-scale pre-trained generative models. Meanwhile most existing solutions in the search component rely on the traditional \"index-retrieve-then-rank'' pipeline, which suffers from large memory footprint and difficulty in end-to-end optimization. Inspired by recent efforts in constructing model-based IR models, we propose to replace the traditional multi-step search pipeline with a novel single-step generative model, which can dramatically simplify the search process and be optimized in an end-to-end manner. We show that a strong generative retrieval model can be learned with a set of adequately designed pre-training tasks, and be adopted to improve a variety of downstream KILT tasks with further fine-tuning. We name the pre-trained generative retrieval model as CorpusBrain as all information about the corpus is encoded in its parameters without the need of constructing additional index. Empirical results show that CorpusBrain can significantly outperform strong baselines for the retrieval task on the KILT benchmark and establish new state-of-the-art downstream performances. We also show that CorpusBrain works well under zero- and low-resource settings.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3511808.3557271",
+"source": {
+"display_name": "ACM International Conference on Information and Knowledge Management (CIKM)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4394947112",
+"title": "A Survey on Retrieval-Augmented Text Generation for Large Language Models",
+"publication_year": 2026,
+"cited_by_count": 385,
+"doi": "https://doi.org/10.1145/3805774",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yizheng Huang"
+}
+},
+{
+"author": {
+"display_name": "Jimmy Xiangji Huang"
+}
+}
+],
+"abstract": "Retrieval-Augmented Generation (RAG) merges information retrieval (IR) techniques with deep learning advancements to address the static limitations of large language models (LLMs) by enabling the dynamic integration of up-to-date external information. This methodology, focusing primarily on the text domain, provides a cost-effective solution to the generation of plausible but possibly incorrect responses by LLMs, thereby enhancing the accuracy and reliability of their outputs through the use of real-world data. As RAG grows in complexity and incorporates multiple concepts that can influence its performance, this article organizes the RAG paradigm into four categories: pre-retrieval, retrieval, post-retrieval, and generation, offering a detailed perspective from the retrieval viewpoint. It outlines RAG’s mechanics and discusses the field’s progression through the analysis of significant studies. Additionally, the article introduces evaluation methods for RAG, addressing the challenges faced and proposing future research directions. By offering an organized framework and categorization, the study aims at consolidating existing research on RAG, clarify its technological underpinnings, and highlight its potential to broaden the adaptability and applications of LLMs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3805774",
+"source": {
+"display_name": "ACM Computing Surveys"
+}
+}
+},
+{
+"id": "https://openalex.org/W4411119292",
+"title": "Knowledge Graph-Guided Retrieval Augmented Generation",
+"publication_year": 2025,
+"cited_by_count": 335,
+"doi": "https://doi.org/10.18653/v1/2025.naacl-long.449",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiangrong Zhu"
+}
+},
+{
+"author": {
+"display_name": "Yuexiang Xie"
+}
+},
+{
+"author": {
+"display_name": "Yi Liu"
+}
+},
+{
+"author": {
+"display_name": "Yuanman Li"
+}
+},
+{
+"author": {
+"display_name": "Wei Ping Hu"
+}
+}
+],
+"abstract": "Retrieval-augmented generation (RAG) has emerged as a promising technology for addressing hallucination issues in the responses generated by large language models (LLMs). Existing studies on RAG primarily focus on applying semantic-based approaches to retrieve isolated relevant chunks, which ignore their intrinsic relationships. In this paper, we propose a novel Knowledge Graph-Guided Retrieval Augmented Generation (KG 2 RAG) framework that utilizes knowledge graphs (KGs) to provide fact-level relationships between chunks, improving the diversity and coherence of the retrieved results. Specifically, after performing a semantic-based retrieval to provide seed chunks, KG 2 RAG employs a KG-guided chunk expansion process and a KG-based chunk organization process to deliver relevant and important knowledge in well-organized paragraphs. Extensive experiments conducted on the HotpotQA dataset and its variants demonstrate the advantages of KG 2 RAG compared to existing RAG-based approaches, in terms of both response quality and retrieval quality.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2025.naacl-long.449",
+"source": {
+"display_name": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7160907120",
+"title": "Retrieval-Augmented Generation for Knowledge-Intensive Language Applications",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5281/zenodo.20135684",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Meena Jose Komban"
+}
+}
+],
+"abstract": "Retrieval-augmented generation (RAG) couples a parametric language model with a non-parametric retrieval system, allowing factual grounding to be supplied at inference time rather than baked into model weights. Since the original RAG formulation in 2020, the technique has become the dominant production pattern for question answering, enterprise search, and knowledge assistants. This paper provides a structured survey of RAG: its theoretical motivation, core architectures, advances in retrieval (dense, sparse, hybrid), reranking, query rewriting, and graph-augmented variants. We analyse evaluation methodologies, deployment patterns, and open challenges including factual faithfulness, multi-hop reasoning, and long-context interaction. We argue that RAG is best understood as a system design pattern rather than a single algorithm, and that engineering decisions in chunking, indexing, and orchestration often dominate model-side choices.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5281/zenodo.20135684",
+"source": {
+"display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4411203672",
+"title": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+"publication_year": 2025,
+"cited_by_count": 514,
+"doi": "https://doi.org/10.1371/journal.pdig.0000877",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lameck Mbangula Amugongo"
+}
+},
+{
+"author": {
+"display_name": "Pietro Mascheroni"
+}
+},
+{
+"author": {
+"display_name": "Steven Brooks"
+}
+},
+{
+"author": {
+"display_name": "Stefan Doering"
+}
+},
+{
+"author": {
+"display_name": "Jan Seidel"
+}
+}
+],
+"abstract": "Large Language Models (LLMs) have demonstrated promising capabilities to solve complex tasks in critical sectors such as healthcare. However, LLMs are limited by their training data which is often outdated, the tendency to generate inaccurate (\"hallucinated\") content and a lack of transparency in the content they generate. To address these limitations, retrieval augmented generation (RAG) grounds the responses of LLMs by exposing them to external knowledge sources. However, in the healthcare domain there is currently a lack of systematic understanding of which datasets, RAG methodologies and evaluation frameworks are available. This review aims to bridge this gap by assessing RAG-based approaches employed by LLMs in healthcare, focusing on the different steps of retrieval, augmentation and generation. Additionally, we identify the limitations, strengths and gaps in the existing literature. Our synthesis shows that 78.9% of studies used English datasets and 21.1% of the datasets are in Chinese. We find that a range of techniques are employed RAG-based LLMs in healthcare, including Naive RAG, Advanced RAG, and Modular RAG. Surprisingly, proprietary models such as GPT-3.5/4 are the most used for RAG applications in healthcare. We find that there is a lack of standardised evaluation frameworks for RAG-based applications. In addition, the majority of the studies do not assess or address ethical considerations related to RAG in healthcare. It is important to account for ethical challenges that are inherent when AI systems are implemented in the clinical setting. Lastly, we highlight the need for further research and development to ensure responsible and effective adoption of RAG in the medical domain.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pdig.0000877",
+"source": {
+"display_name": "PLOS Digital Health"
+}
+}
+},
+{
+"id": "https://openalex.org/W4404954244",
+"title": "Graph Retrieval-Augmented Generation for Large Language Models: A Survey",
+"publication_year": 2024,
+"cited_by_count": 208,
+"doi": "https://doi.org/10.1109/aixset62544.2024.00030",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tyler Procko"
+}
+},
+{
+"author": {
+"display_name": "Omar Ochoa"
+}
+}
+],
+"abstract": "Large Language Models (LLMs) demonstrate general knowledge, but they suffer when specifically needed knowledge is not present in their training set. Two approaches to ameliorating this, without retraining, are 1) prompt engineering and 2) Retrieval-Augmented Generation (RAG). RAG is a form of prompt engineering, insofar as relevant lexical snippets retrieved from RAG corpora are vectorized and aggregated with prompts. However, RAG documents are often noisy, i.e., while relevant to a given prompt, they can contain much other information that obfuscates the desired snippet. If the purpose of pretraining a LLM on massive and general corpora is to engender a generally applicable model, RAG is not: it is a means of LLM optimization, and as such, RAG document selection must be precise, not general. For expert tasks, it is imperative that a RAG corpus be as noise-free as possible, in much the same way a good prompt should be free of irrelevant text. Knowledge Graphs (KGs) provide a concise means of representing domain knowledge free of noisy information. This paper surveys work incorporating KGs with LLM RAG, intending to equip scientists with a better understanding of this novel research area for future work.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/aixset62544.2024.00030",
+"source": {
+"display_name": "Conference on AI, Science, Engineering, and Technology (AIxSET)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4309953147",
+"title": "Retrieval-Augmented Multimodal Language Modeling",
+"publication_year": 2023,
+"cited_by_count": 324,
+"doi": "https://doi.org/10.48550/arxiv.2211.12561",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michihiro Yasunaga"
+}
+},
+{
+"author": {
+"display_name": "Armen Aghajanyan"
+}
+},
+{
+"author": {
+"display_name": "Weijia Shi"
+}
+},
+{
+"author": {
+"display_name": "Rich James"
+}
+},
+{
+"author": {
+"display_name": "Jure Leskovec"
+}
+},
+{
+"author": {
+"display_name": "Percy Liang"
+}
+},
+{
+"author": {
+"display_name": "Lewis, Mike"
+}
+},
+{
+"author": {
+"display_name": "Luke Zettlemoyer"
+}
+},
+{
+"author": {
+"display_name": "Wen-tau Yih"
+}
+}
+],
+"abstract": "Recent multimodal models such as DALL-E and CM3 have achieved remarkable progress in text-to-image and image-to-text generation. However, these models store all learned knowledge (e.g., the appearance of the Eiffel Tower) in the model parameters, requiring increasingly larger models and training data to capture more knowledge. To integrate knowledge in a more scalable and modular way, we propose a retrieval-augmented multimodal model, which enables a base multimodal model (generator) to refer to relevant text and images fetched by a retriever from external memory (e.g., documents on the web). Specifically, for the retriever, we use a pretrained CLIP, and for the generator, we train a CM3 Transformer on the LAION dataset. Our resulting model, named Retrieval-Augmented CM3 (RA-CM3), is the first multimodal model that can retrieve and generate both text and images. We show that RA-CM3 significantly outperforms baseline multimodal models such as DALL-E and CM3 on both image and caption generation tasks (12 FID and 17 CIDEr improvements on MS-COCO), while requiring much less compute for training (<30% of DALL-E). Moreover, we show that RA-CM3 exhibits novel capabilities, such as faithful image generation and multimodal in-context learning (e.g., image generation from demonstrations).",
+"primary_location": {
+"landing_page_url": "https://proceedings.mlr.press/v202/yasunaga23a.html",
+"source": {
+"display_name": "International Conference on Machine Learning"
+}
+}
+},
+{
+"id": "https://openalex.org/W4416059908",
+"title": "LoRA-Augmented Generation (LAG) for Knowledge-Intensive Language Tasks",
+"publication_year": 2025,
+"cited_by_count": 10,
+"doi": "https://doi.org/10.48550/arxiv.2507.05346",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William Fleshman"
+}
+},
+{
+"author": {
+"display_name": "Benjamin Van Durme"
+}
+}
+],
+"abstract": "The proliferation of fine-tuned language model experts for specific tasks and domains signals the need for efficient selection and combination methods. We propose LoRA-Augmented Generation (LAG) for leveraging large libraries of knowledge and task-specific LoRA adapters. LAG requires no additional training or access to data, and efficiently filters, retrieves, and applies experts on a per-token and layer basis. We evaluate LAG on various knowledge-intensive tasks, achieving superior performance over existing data-free methods. We explore scenarios where additional data is available, demonstrating LAG's compatibility with alternative solutions such as retrieval-augmented generation (RAG).",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2507.05346",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4406840433",
+"title": "A Survey of Graph Retrieval-Augmented Generation for Customized Large Language Models",
+"publication_year": 2025,
+"cited_by_count": 385,
+"doi": "https://doi.org/10.48550/arxiv.2501.13958",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qinggang Zhang"
+}
+},
+{
+"author": {
+"display_name": "Shengyuan Chen"
+}
+},
+{
+"author": {
+"display_name": "Yuanchen Bei"
+}
+},
+{
+"author": {
+"display_name": "Zheng Yuan"
+}
+},
+{
+"author": {
+"display_name": "Huachi Zhou"
+}
+},
+{
+"author": {
+"display_name": "Zijin Hong"
+}
+},
+{
+"author": {
+"display_name": "Chen, Hao"
+}
+},
+{
+"author": {
+"display_name": "Yilin Xiao"
+}
+},
+{
+"author": {
+"display_name": "Chuang Zhou"
+}
+},
+{
+"author": {
+"display_name": "Junnan Dong"
+}
+}
+],
+"abstract": "Large language models (LLMs) have demonstrated remarkable capabilities in a wide range of tasks, yet their application to specialized domains remains challenging due to the need for deep expertise. Retrieval-Augmented generation (RAG) has emerged as a promising solution to customize LLMs for professional fields by seamlessly integrating external knowledge bases, enabling real-time access to domain-specific expertise during inference. Despite its potential, traditional RAG systems, based on flat text retrieval, face three critical challenges: (i) complex query understanding in professional contexts, (ii) difficulties in knowledge integration across distributed sources, and (iii) system efficiency bottlenecks at scale. This survey presents a systematic analysis of Graph-based Retrieval-Augmented Generation (GraphRAG), a new paradigm that revolutionizes domain-specific LLM applications. GraphRAG addresses traditional RAG limitations through three key innovations: (i) graph-structured knowledge representation that explicitly captures entity relationships and domain hierarchies, (ii) efficient graph-based retrieval techniques that enable context-preserving knowledge retrieval with multihop reasoning ability, and (iii) structure-aware knowledge integration algorithms that leverage retrieved knowledge for accurate and logical coherent generation of LLMs. In this survey, we systematically analyze the technical foundations of GraphRAG and examine current implementations across various professional domains, identifying key technical challenges and promising research directions. All the related resources of GraphRAG, including research papers, open-source data, and projects, are collected for the community in https://github.com/DEEP-PolyU/Awesome-GraphRAG.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2501.13958",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389519118",
+"title": "Active Retrieval Augmented Generation",
+"publication_year": 2023,
+"cited_by_count": 2037,
+"doi": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhengbao Jiang"
+}
+},
+{
+"author": {
+"display_name": "Frank F. Xu"
+}
+},
+{
+"author": {
+"display_name": "Luyu Gao"
+}
+},
+{
+"author": {
+"display_name": "Zhiqing Sun"
+}
+},
+{
+"author": {
+"display_name": "Qian Liu"
+}
+},
+{
+"author": {
+"display_name": "Jane Dwivedi-Yu"
+}
+},
+{
+"author": {
+"display_name": "Yiming Yang"
+}
+},
+{
+"author": {
+"display_name": "Jamie Callan"
+}
+},
+{
+"author": {
+"display_name": "Graham Neubig"
+}
+}
+],
+"abstract": "Despite the remarkable ability of large language models (LMs) to comprehend and generate language, they have a tendency to hallucinate and create factually inaccurate output. Augmenting LMs by retrieving information from external knowledge resources is one promising solution. Most existing retrieval augmented LMs employ a retrieve-and-generate setup that only retrieves information once based on the input. This is limiting, however, in more general scenarios involving generation of long texts, where continually gathering information throughout generation is essential. In this work, we provide a generalized view of active retrieval augmented generation, methods that actively decide when and what to retrieve across the course of the generation. We propose Forward-Looking Active REtrieval augmented generation (FLARE), a generic method which iteratively uses a prediction of the upcoming sentence to anticipate future content, which is then utilized as a query to retrieve relevant documents to regenerate the sentence if it contains low-confidence tokens. We test FLARE along with baselines comprehensively over 4 long-form knowledge-intensive generation tasks/datasets. FLARE achieves superior or competitive performance on all tasks, demonstrating the effectiveness of our method.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+"source": {
+"display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3083182073",
+"title": "KILT: a Benchmark for Knowledge Intensive Language Tasks",
+"publication_year": 2021,
+"cited_by_count": 1050,
+"doi": "https://doi.org/10.18653/v1/2021.naacl-main.200",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fabio Petroni"
+}
+},
+{
+"author": {
+"display_name": "Aleksandra Piktus"
+}
+},
+{
+"author": {
+"display_name": "Angela Fan"
+}
+},
+{
+"author": {
+"display_name": "Patrick Lewis"
+}
+},
+{
+"author": {
+"display_name": "Majid Yazdani"
+}
+},
+{
+"author": {
+"display_name": "Nicola De Cao"
+}
+},
+{
+"author": {
+"display_name": "James Thorne"
+}
+},
+{
+"author": {
+"display_name": "Yacine Jernite"
+}
+},
+{
+"author": {
+"display_name": "Vladimir Karpukhin"
+}
+},
+{
+"author": {
+"display_name": "Jean Maillard"
+}
+}
+],
+"abstract": "Fabio Petroni, Aleksandra Piktus, Angela Fan, Patrick Lewis, Majid Yazdani, Nicola De Cao, James Thorne, Yacine Jernite, Vladimir Karpukhin, Jean Maillard, Vassilis Plachouras, Tim Rocktäschel, Sebastian Riedel. Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies. 2021.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2021.naacl-main.200",
+"source": {
+"display_name": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3120772090",
+"title": "Multi-Task Retrieval for Knowledge-Intensive Tasks",
+"publication_year": 2021,
+"cited_by_count": 83,
+"doi": "https://doi.org/10.18653/v1/2021.acl-long.89",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jean Maillard"
+}
+},
+{
+"author": {
+"display_name": "Vladimir Karpukhin"
+}
+},
+{
+"author": {
+"display_name": "Fabio Petroni"
+}
+},
+{
+"author": {
+"display_name": "Wen-tau Yih"
+}
+},
+{
+"author": {
+"display_name": "Barlas Oğuz"
+}
+},
+{
+"author": {
+"display_name": "Veselin Stoyanov"
+}
+},
+{
+"author": {
+"display_name": "Gargi Ghosh"
+}
+}
+],
+"abstract": "Retrieving relevant contexts from a large corpus is a crucial step for tasks such as open-domain question answering and fact checking. Although neural retrieval outperforms traditional methods like tf-idf and BM25, its performance degrades considerably when applied to out-of-domain data. Driven by the question of whether a neural retrieval model can be _universal_ and perform robustly on a wide variety of problems, we propose a multi-task trained model. Our approach not only outperforms previous methods in the few-shot setting, but also rivals specialised neural retrievers, even when in-domain training data is abundant. With the help of our retriever, we improve existing models for downstream tasks and closely match or improve the state of the art on multiple benchmarks.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2021.acl-long.89",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4313304293",
+"title": "Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP",
+"publication_year": 2022,
+"cited_by_count": 501,
+"doi": "https://doi.org/10.48550/arxiv.2212.14024",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Omar Khattab"
+}
+},
+{
+"author": {
+"display_name": "Keshav Santhanam"
+}
+},
+{
+"author": {
+"display_name": "Xiang Lisa Li"
+}
+},
+{
+"author": {
+"display_name": "David Hall"
+}
+},
+{
+"author": {
+"display_name": "Percy Liang"
+}
+},
+{
+"author": {
+"display_name": "Christopher E. Potts"
+}
+},
+{
+"author": {
+"display_name": "Matei Zaharia"
+}
+}
+],
+"abstract": "Retrieval-augmented in-context learning has emerged as a powerful approach for addressing knowledge-intensive tasks using frozen language models (LM) and retrieval models (RM). Existing work has combined these in simple \"retrieve-then-read\" pipelines in which the RM retrieves passages that are inserted into the LM prompt. To begin to fully realize the potential of frozen LMs and RMs, we propose Demonstrate-Search-Predict (DSP), a framework that relies on passing natural language texts in sophisticated pipelines between an LM and an RM. DSP can express high-level programs that bootstrap pipeline-aware demonstrations, search for relevant passages, and generate grounded predictions, systematically breaking down problems into small transformations that the LM and RM can handle more reliably. We have written novel DSP programs for answering questions in open-domain, multi-hop, and conversational settings, establishing in early evaluations new state-of-the-art in-context learning results and delivering 37-120%, 8-39%, and 80-290% relative gains against the vanilla LM (GPT-3.5), a standard retrieve-then-read pipeline, and a contemporaneous self-ask pipeline, respectively. We release DSP at https://github.com/stanfordnlp/dsp",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2212.14024",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4398795761",
+"title": "Automated Evaluation of Retrieval-Augmented Language Models with Task-Specific Exam Generation",
+"publication_year": 2024,
+"cited_by_count": 64,
+"doi": "https://doi.org/10.48550/arxiv.2405.13622",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gauthier Guinet"
+}
+},
+{
+"author": {
+"display_name": "Behrooz Omidvar-Tehrani"
+}
+},
+{
+"author": {
+"display_name": "Anoop Deoras"
+}
+},
+{
+"author": {
+"display_name": "Laurent Callot"
+}
+}
+],
+"abstract": "We propose a new method to measure the task-specific accuracy of Retrieval-Augmented Large Language Models (RAG). Evaluation is performed by scoring the RAG on an automatically-generated synthetic exam composed of multiple choice questions based on the corpus of documents associated with the task. Our method is an automated, cost-efficient, interpretable, and robust strategy to select the optimal components for a RAG system. We leverage Item Response Theory (IRT) to estimate the quality of an exam and its informativeness on task-specific accuracy. IRT also provides a natural way to iteratively improve the exam by eliminating the exam questions that are not sufficiently informative about a model's ability. We demonstrate our approach on four new open-ended Question-Answering tasks based on Arxiv abstracts, StackExchange questions, AWS DevOps troubleshooting guides, and SEC filings. In addition, our experiments reveal more general insights into factors impacting RAG performance like size, retrieval mechanism, prompting and fine-tuning. Most notably, our findings show that choosing the right retrieval algorithms often leads to bigger performance gains than simply using a larger language model.",
+"primary_location": {
+"landing_page_url": "https://proceedings.mlr.press/v235/guinet24a.html",
+"source": {
+"display_name": "International Conference on Machine Learning"
+}
+}
+},
+{
+"id": "https://openalex.org/W4414371540",
+"title": "RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation",
+"publication_year": 2025,
+"cited_by_count": 330,
+"doi": "https://doi.org/10.1145/3768628",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chao Jin"
+}
+},
+{
+"author": {
+"display_name": "Zili Zhang"
+}
+},
+{
+"author": {
+"display_name": "Xuanlin Jiang"
+}
+},
+{
+"author": {
+"display_name": "Fangyue Liu"
+}
+},
+{
+"author": {
+"display_name": "Shufan Liu"
+}
+},
+{
+"author": {
+"display_name": "Xuanzhe Liu"
+}
+},
+{
+"author": {
+"display_name": "Xin Jin"
+}
+}
+],
+"abstract": "Retrieval-Augmented Generation (RAG) has demonstrated substantial advancements in various natural language processing tasks by integrating the strengths of large language models (LLMs) and external knowledge databases. However, the retrieval step introduces long sequence generation and extra data dependency, resulting in long end-to-end latency. Our analysis benchmarks current RAG systems and reveals that, while the retrieval step poses performance challenges, it also offers optimization opportunities through its retrieval pattern and streaming search behavior. We propose RAGCache, a latency-optimized serving system tailored for RAG. RAGCache leverages the retrieval pattern to organize and cache the intermediate states of retrieved knowledge in a knowledge tree across the GPU and host memory hierarchy, reducing LLM generation time. RAGCache employs dynamic speculative pipelining to exploit the streaming search behavior, overlapping retrieval with LLM generation to minimize end-to-end latency. We implement RAGCache based on vLLM and Faiss, and evaluate it on both open-source and production datasets. Experimental results demonstrate that RAGCache reduces the time to first token (TTFT) by up to 4× and improves the throughput by up to 2.1× compared to vLLM integrated with Faiss.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3768628",
+"source": {
+"display_name": "ACM Transactions on Computer Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W3034671305",
+"title": "Retrieval Augmented Language Model Pre-Training",
+"publication_year": 2020,
+"cited_by_count": 2636,
+"doi": null,
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kelvin Guu"
+}
+},
+{
+"author": {
+"display_name": "Kenton Lee"
+}
+},
+{
+"author": {
+"display_name": "Zora Tung"
+}
+},
+{
+"author": {
+"display_name": "Panupong Pasupat"
+}
+},
+{
+"author": {
+"display_name": "Ming-Wei Chang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://proceedings.mlr.press/v119/guu20a/guu20a.pdf",
+"source": {
+"display_name": "International Conference on Machine Learning"
+}
+}
+},
+{
+"id": "https://openalex.org/W4399354120",
+"title": "BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 238,
+"doi": "https://doi.org/10.48550/arxiv.2406.00083",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiaqi Xue"
+}
+},
+{
+"author": {
+"display_name": "Mengxin Zheng"
+}
+},
+{
+"author": {
+"display_name": "Yebowen Hu"
+}
+},
+{
+"author": {
+"display_name": "Fei Liu"
+}
+},
+{
+"author": {
+"display_name": "Xun Chen"
+}
+},
+{
+"author": {
+"display_name": "Qian Lou"
+}
+}
+],
+"abstract": "Retrieval-Augmented Generation (RAG) enhances Large Language Models (LLMs) by retrieving relevant information from external knowledge bases to provide more accurate, contextually informed, and up-to-date responses. However, this reliance on external knowledge introduces significant security vulnerabilities, as many RAG systems (e.g., Google Search) rely on large and unsanitized data repositories (e.g., Reddit). In this paper, we unveil a novel threat in which attackers steer the RAG system's response by injecting malicious passages into its knowledge base. When a user's query contains attacker-specified trigger words, the RAG retrieves and refers to these malicious passages, enabling the attacker to steer the response without altering the user input or modifying the RAG weights. BadRAG operates in two phases: (i) malicious passages are optimized to be retrieved exclusively when trigger words appear in user queries; (ii) these passages are meticulously crafted to achieve adversarial generation objectives, including denial of service, sentiment manipulation, context leakage, and tool misuse. Our experiments show that injecting just 10 malicious passages (0.04\\% of the external corpora) achieves a 98.2\\% retrieval success rate and increases negative response rates from 0.22\\% to 72\\% for queries containing triggers.",
+"primary_location": {
+"landing_page_url": "https://arxiv.org/abs/2406.00083",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4404280355",
+"title": "Performance comparison of retrieval-augmented generation and fine-tuned large language models for construction safety management knowledge retrieval",
+"publication_year": 2024,
+"cited_by_count": 188,
+"doi": "https://doi.org/10.1016/j.autcon.2024.105846",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jungwon Lee"
+}
+},
+{
+"author": {
+"display_name": "Seungjun Ahn"
+}
+},
+{
+"author": {
+"display_name": "Daeho Kim"
+}
+},
+{
+"author": {
+"display_name": "Dongkyun Kim"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.autcon.2024.105846",
+"source": {
+"display_name": "Automation in Construction"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402854593",
+"title": "Retrieval-augmented generation for natural language processing: a survey",
+"publication_year": 2026,
+"cited_by_count": 300,
+"doi": "https://doi.org/10.1007/s10462-026-11605-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shangyu Wu"
+}
+},
+{
+"author": {
+"display_name": "Ying Xiong"
+}
+},
+{
+"author": {
+"display_name": "Yufei Cui"
+}
+},
+{
+"author": {
+"display_name": "Haolun Wu"
+}
+},
+{
+"author": {
+"display_name": "Can Chen"
+}
+},
+{
+"author": {
+"display_name": "Ye Yuan"
+}
+},
+{
+"author": {
+"display_name": "Lianming Huang"
+}
+},
+{
+"author": {
+"display_name": "Xue Liu"
+}
+},
+{
+"author": {
+"display_name": "Tei‐Wei Kuo"
+}
+},
+{
+"author": {
+"display_name": "Nan Guan"
+}
+}
+],
+"abstract": "Large language models (LLMs) have achieved strong empirical performance in various fields, benefiting from their huge amount of parameters that store knowledge. However, LLMs still suffer from several key issues, such as hallucination problems, knowledge update issues, and lacking domain-specific expertise. The appearance of retrieval-augmented generation (RAG), which leverages an external knowledge base to augment LLMs, mitigates these limitations. This paper presents a systematic review of RAG techniques for natural language processing (NLP), with a focus on retrievers and retrieval fusions. We introduce a novel taxonomy of retrieval fusions, such as query-based, logits-based, latent, and parametric fusion, and provide structured comparisons across accessibility, efficiency, and use cases. The paper further examines RAG applications across diverse NLP tasks, discusses evaluation methodologies and benchmark limitations, and analyzes training paradigms with and without knowledge base updates. Finally, we explore industrial deployment considerations and identify emerging challenges and future directions, including security, efficiency, and graph-based retrieval.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s10462-026-11605-7",
+"source": {
+"display_name": "Artificial Intelligence Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W3007672467",
+"title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+"publication_year": 2020,
+"cited_by_count": 1704,
+"doi": "https://doi.org/10.48550/arxiv.2002.08909",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kelvin Guu"
+}
+},
+{
+"author": {
+"display_name": "Kenton Lee"
+}
+},
+{
+"author": {
+"display_name": "Zora Tung"
+}
+},
+{
+"author": {
+"display_name": "Panupong Pasupat"
+}
+},
+{
+"author": {
+"display_name": "Ming-Wei Chang"
+}
+}
+],
+"abstract": "Language model pre-training has been shown to capture a surprising amount of world knowledge, crucial for NLP tasks such as question answering. However, this knowledge is stored implicitly in the parameters of a neural network, requiring ever-larger networks to cover more facts. To capture knowledge in a more modular and interpretable way, we augment language model pre-training with a latent knowledge retriever, which allows the model to retrieve and attend over documents from a large corpus such as Wikipedia, used during pre-training, fine-tuning and inference. For the first time, we show how to pre-train such a knowledge retriever in an unsupervised manner, using masked language modeling as the learning signal and backpropagating through a retrieval step that considers millions of documents. We demonstrate the effectiveness of Retrieval-Augmented Language Model pre-training (REALM) by fine-tuning on the challenging task of Open-domain Question Answering (Open-QA). We compare against state-of-the-art models for both explicit and implicit knowledge storage on three popular Open-QA benchmarks, and find that we outperform all previous methods by a significant margin (4-16% absolute accuracy), while also providing qualitative benefits such as interpretability and modularity.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2002.08909",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4404399468",
+"title": "Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation",
+"publication_year": 2025,
+"cited_by_count": 222,
+"doi": "https://doi.org/10.48550/arxiv.2410.20724",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mufei Li"
+}
+},
+{
+"author": {
+"display_name": "Siqi Miao"
+}
+},
+{
+"author": {
+"display_name": "Li Pan"
+}
+}
+],
+"abstract": "Large Language Models (LLMs) demonstrate strong reasoning abilities but face limitations such as hallucinations and outdated knowledge. Knowledge Graph (KG)-based Retrieval-Augmented Generation (RAG) addresses these issues by grounding LLM outputs in structured external knowledge from KGs. However, current KG-based RAG frameworks still struggle to optimize the trade-off between retrieval effectiveness and efficiency in identifying a suitable amount of relevant graph information for the LLM to digest. We introduce SubgraphRAG, extending the KG-based RAG framework that retrieves subgraphs and leverages LLMs for reasoning and answer prediction. Our approach innovatively integrates a lightweight multilayer perceptron with a parallel triple-scoring mechanism for efficient and flexible subgraph retrieval while encoding directional structural distances to enhance retrieval effectiveness. The size of retrieved subgraphs can be flexibly adjusted to match the query's need and the downstream LLM's capabilities. This design strikes a balance between model complexity and reasoning power, enabling scalable and generalizable retrieval processes. Notably, based on our retrieved subgraphs, smaller LLMs like Llama3.1-8B-Instruct deliver competitive results with explainable reasoning, while larger models like GPT-4o achieve state-of-the-art accuracy compared with previous baselines -- all without fine-tuning. Extensive evaluations on the WebQSP and CWQ benchmarks highlight SubgraphRAG's strengths in efficiency, accuracy, and reliability by reducing hallucinations and improving response grounding.",
+"primary_location": {
+"landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/11e1900e680f5fe1893a8e27362dbe2c-Abstract-Conference.html",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4400718844",
+"title": "Think-on-Graph 2.0: Deep and Faithful Large Language Model Reasoning with Knowledge-guided Retrieval Augmented Generation",
+"publication_year": 2025,
+"cited_by_count": 273,
+"doi": "https://doi.org/10.48550/arxiv.2407.10805",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shengjie Ma"
+}
+},
+{
+"author": {
+"display_name": "Chengjin Xu"
+}
+},
+{
+"author": {
+"display_name": "Xuhui Jiang"
+}
+},
+{
+"author": {
+"display_name": "Muzhi Li"
+}
+},
+{
+"author": {
+"display_name": "Huaren Qu"
+}
+},
+{
+"author": {
+"display_name": "Yang, Cehao"
+}
+},
+{
+"author": {
+"display_name": "Mao, Jiaxin"
+}
+},
+{
+"author": {
+"display_name": "Guo, Jian"
+}
+}
+],
+"abstract": "Retrieval-augmented generation (RAG) has improved large language models (LLMs) by using knowledge retrieval to overcome knowledge deficiencies. However, current RAG methods often fall short of ensuring the depth and completeness of retrieved information, which is necessary for complex reasoning tasks. In this work, we introduce Think-on-Graph 2.0 (ToG-2), a hybrid RAG framework that iteratively retrieves information from both unstructured and structured knowledge sources in a tight-coupling manner. Specifically, ToG-2 leverages knowledge graphs (KGs) to link documents via entities, facilitating deep and knowledge-guided context retrieval. Simultaneously, it utilizes documents as entity contexts to achieve precise and efficient graph retrieval. ToG-2 alternates between graph retrieval and context retrieval to search for in-depth clues relevant to the question, enabling LLMs to generate answers. We conduct a series of well-designed experiments to highlight the following advantages of ToG-2: 1) ToG-2 tightly couples the processes of context retrieval and graph retrieval, deepening context retrieval via the KG while enabling reliable graph retrieval based on contexts; 2) it achieves deep and faithful reasoning in LLMs through an iterative knowledge retrieval process of collaboration between contexts and the KG; and 3) ToG-2 is training-free and plug-and-play compatible with various LLMs. Extensive experiments demonstrate that ToG-2 achieves overall state-of-the-art (SOTA) performance on 6 out of 7 knowledge-intensive datasets with GPT-3.5, and can elevate the performance of smaller models (e.g., LLAMA-2-13B) to the level of GPT-3.5's direct reasoning. The source code is available on https://github.com/IDEA-FinAI/ToG-2.",
+"primary_location": {
+"landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/830b1abc6d2da85f23d41169fa44d185-Abstract-Conference.html",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389518671",
+"title": "Query Rewriting in Retrieval-Augmented Large Language Models",
+"publication_year": 2023,
+"cited_by_count": 1075,
+"doi": "https://doi.org/10.18653/v1/2023.emnlp-main.322",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xinbei Ma"
+}
+},
+{
+"author": {
+"display_name": "Yeyun Gong"
+}
+},
+{
+"author": {
+"display_name": "Pengcheng He"
+}
+},
+{
+"author": {
+"display_name": "Hai Zhao"
+}
+},
+{
+"author": {
+"display_name": "Nan Duan"
+}
+}
+],
+"abstract": "Large Language Models (LLMs) play powerful, black-box readers in the retrieve-then-read pipeline, making remarkable progress in knowledge-intensive tasks. This work introduces a new framework, Rewrite-Retrieve-Read instead of the previous retrieve-then-read for the retrieval-augmented LLMs from the perspective of the query rewriting. Unlike prior studies focusing on adapting either the retriever or the reader, our approach pays attention to the adaptation of the search query itself, for there is inevitably a gap between the input text and the needed knowledge in retrieval. We first prompt an LLM to generate the query, then use a web search engine to retrieve contexts. Furthermore, to better align the query to the frozen modules, we propose a trainable scheme for our pipeline. A small language model is adopted as a trainable rewriter to cater to the black-box LLM reader. The rewriter is trained using the feedback of the LLM reader by reinforcement learning. Evaluation is conducted on downstream tasks, open-domain QA and multiple-choice QA. Experiments results show consistent performance improvement, indicating that our framework is proven effective and scalable, and brings a new framework for retrieval-augmented LLM.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.emnlp-main.322",
+"source": {
+"display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4378945185",
+"title": "Knowledge Graph-Augmented Language Models for Knowledge-Grounded Dialogue Generation",
+"publication_year": 2023,
+"cited_by_count": 139,
+"doi": "https://doi.org/10.48550/arxiv.2305.18846",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Minki Kang"
+}
+},
+{
+"author": {
+"display_name": "Jin Myung Kwak"
+}
+},
+{
+"author": {
+"display_name": "Jinheon Baek"
+}
+},
+{
+"author": {
+"display_name": "Sung Ju Hwang"
+}
+}
+],
+"abstract": "Language models have achieved impressive performances on dialogue generation tasks. However, when generating responses for a conversation that requires factual knowledge, they are far from perfect, due to an absence of mechanisms to retrieve, encode, and reflect the knowledge in the generated responses. Some knowledge-grounded dialogue generation methods tackle this problem by leveraging facts from Knowledge Graphs (KGs); however, they do not guarantee that the model utilizes a relevant piece of knowledge from the KG. To overcome this limitation, we propose SUbgraph Retrieval-augmented GEneration (SURGE), a framework for generating context-relevant and knowledge-grounded dialogues with the KG. Specifically, our SURGE framework first retrieves the relevant subgraph from the KG, and then enforces consistency across facts by perturbing their word embeddings conditioned by the retrieved subgraph. Then, we utilize contrastive learning to ensure that the generated texts have high similarity to the retrieved subgraphs. We validate our SURGE framework on OpendialKG and KOMODIS datasets, showing that it generates high-quality dialogues that faithfully reflect the knowledge from KG.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2305.18846",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4287891177",
+"title": "Retrieval-augmented Generation across Heterogeneous Knowledge",
+"publication_year": 2022,
+"cited_by_count": 105,
+"doi": "https://doi.org/10.18653/v1/2022.naacl-srw.7",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wenhao Yu"
+}
+}
+],
+"abstract": "Retrieval-augmented generation (RAG) methods have been receiving increasing attention from the NLP community and achieved state-of-the-art performance on many NLP downstream tasks. Compared with conventional pre-trained generation models, RAG methods have remarkable advantages such as easy knowledge acquisition, strong scalability, and low training cost. Although existing RAG models have been applied to various knowledge-intensive NLP tasks, such as open-domain QA and dialogue systems, most of the work has focused on retrieving unstructured text documents from Wikipedia. In this paper, I first elaborate on the current obstacles to retrieving knowledge from a single-source homogeneous corpus. Then, I demonstrate evidence from both existing literature and my experiments, and provide multiple solutions on retrieval-augmented generation methods across heterogeneous knowledge.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2022.naacl-srw.7",
+"source": {
+"display_name": "Conference of the North American Chapter of the Association for Computational Linguistics: Student Research Workshop (NAACL SRW)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4301243929",
+"title": "Atlas: Few-shot Learning with Retrieval Augmented Language Models",
+"publication_year": 2022,
+"cited_by_count": 1507,
+"doi": "https://doi.org/10.48550/arxiv.2208.03299",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gautier Izacard"
+}
+},
+{
+"author": {
+"display_name": "Patrick Lewis"
+}
+},
+{
+"author": {
+"display_name": "María Lomelí"
+}
+},
+{
+"author": {
+"display_name": "Lucas Hosseini"
+}
+},
+{
+"author": {
+"display_name": "Fabio Petroni"
+}
+},
+{
+"author": {
+"display_name": "Timo Schick"
+}
+},
+{
+"author": {
+"display_name": "Jane Dwivedi-Yu"
+}
+},
+{
+"author": {
+"display_name": "Armand Joulin"
+}
+},
+{
+"author": {
+"display_name": "Sebastian Riedel"
+}
+},
+{
+"author": {
+"display_name": "Édouard Grave"
+}
+}
+],
+"abstract": "Large language models have shown impressive few-shot results on a wide range of tasks. However, when knowledge is key for such results, as is the case for tasks such as question answering and fact checking, massive parameter counts to store knowledge seem to be needed. Retrieval augmented models are known to excel at knowledge intensive tasks without the need for as many parameters, but it is unclear whether they work in few-shot settings. In this work we present Atlas, a carefully designed and pre-trained retrieval augmented language model able to learn knowledge intensive tasks with very few training examples. We perform evaluations on a wide range of tasks, including MMLU, KILT and NaturalQuestions, and study the impact of the content of the document index, showing that it can easily be updated. Notably, Atlas reaches over 42% accuracy on Natural Questions using only 64 examples, outperforming a 540B parameters model by 3% despite having 50x fewer parameters.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2208.03299",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410705984",
+"title": "Corrective Retrieval Augmented Generation",
+"publication_year": 2026,
+"cited_by_count": 831,
+"doi": "https://doi.org/10.18653/2026.findings-aacl.151",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shi-Qi Yan"
+}
+},
+{
+"author": {
+"display_name": "Jia-Chen Gu"
+}
+},
+{
+"author": {
+"display_name": "Yun Zhu"
+}
+},
+{
+"author": {
+"display_name": "Zhen-Hua Ling"
+}
+}
+],
+"abstract": "Large language models (LLMs) inevitably exhibit hallucinations since the accuracy of generated texts cannot be secured solely by the parametric knowledge they encapsulate. Although retrieval-augmented generation (RAG) is a practicable complement to LLMs, it relies heavily on the relevance of retrieved documents, raising concerns about how the model behaves if retrieval goes wrong. To this end, we propose Corrective Retrieval Augmented Generation (CRAG), an autonomous agent that dynamically corrects and refines the retrieval content. Specifically, an agent core is introduced that perceives, decides, and executes in a closed loop. It dynamically selects and orchestrates tools, including internal retrieval, web search, keyword evaluators, semantic evaluators, and LLM evaluators, to perform multi-dimensional contextual quality evaluation and knowledge supplementation, thereby constructing accurate and precise retrieval content. Furthermore, because CRAG refines and corrects retrieved context without requiring modifications to the underlying system, it naturally serves as a plug-and-play framework that can be seamlessly integrated with a wide range of RAG-based approaches. Experiments on five datasets demonstrate that CRAG outperforms previous approaches, while its autonomous decision-making capabilities improve tool-calling efficiency and retrieval context quality.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/2026.findings-aacl.151",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4403560390",
+"title": "CRUD-RAG: A Comprehensive Chinese Benchmark for Retrieval-Augmented Generation of Large Language Models",
+"publication_year": 2025,
+"cited_by_count": 279,
+"doi": "https://doi.org/10.1145/3701228",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuanjie Lyu"
+}
+},
+{
+"author": {
+"display_name": "Zhiyu li"
+}
+},
+{
+"author": {
+"display_name": "Simin Niu"
+}
+},
+{
+"author": {
+"display_name": "Feiyu Xiong"
+}
+},
+{
+"author": {
+"display_name": "Bo Tang"
+}
+},
+{
+"author": {
+"display_name": "Wenjin Wang"
+}
+},
+{
+"author": {
+"display_name": "Hao Wu"
+}
+},
+{
+"author": {
+"display_name": "Huanyong Liu"
+}
+},
+{
+"author": {
+"display_name": "Tong Xu"
+}
+},
+{
+"author": {
+"display_name": "Enhong Chen"
+}
+}
+],
+"abstract": "Retrieval-augmented generation (RAG) is a technique that enhances the capabilities of large language models (LLMs) by incorporating external knowledge sources. This method addresses common LLM limitations, including outdated information and the tendency to produce inaccurate “hallucinated” content. However, evaluating RAG systems is a challenge. Most benchmarks focus primarily on question-answering applications, neglecting other potential scenarios where RAG could be beneficial. Accordingly, in the experiments, these benchmarks often assess only the LLM components of the RAG pipeline or the retriever in knowledge-intensive scenarios, overlooking the impact of external knowledge base construction and the retrieval component on the entire RAG pipeline in non-knowledge-intensive scenarios. To address these issues, this article constructs a large-scale and more comprehensive benchmark and evaluates all the components of RAG systems in various RAG application scenarios. Specifically, we refer to the CRUD actions that describe interactions between users and knowledge bases and also categorize the range of RAG applications into four distinct types—create, read, update, and delete (CRUD). “Create” refers to scenarios requiring the generation of original, varied content. “Read” involves responding to intricate questions in knowledge-intensive situations. “Update” focuses on revising and rectifying inaccuracies or inconsistencies in pre-existing texts. “Delete” pertains to the task of summarizing extensive texts into more concise forms. For each of these CRUD categories, we have developed different datasets to evaluate the performance of RAG systems. We also analyze the effects of various components of the RAG system, such as the retriever, context length, knowledge base construction, and LLM. Finally, we provide useful insights for optimizing the RAG technology for different scenarios. The source code is available at GitHub: https://github.com/IAAR-Shanghai/CRUD_RAG.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3701228",
+"source": {
+"display_name": "ACM Transactions on Information Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4408188072",
+"title": "Application of retrieval-augmented generation for interactive industrial knowledge management via a large language model",
+"publication_year": 2025,
+"cited_by_count": 113,
+"doi": "https://doi.org/10.1016/j.csi.2025.103995",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lun-Chi Chen"
+}
+},
+{
+"author": {
+"display_name": "Mayuresh Sunil Pardeshi"
+}
+},
+{
+"author": {
+"display_name": "Yixiang Liao"
+}
+},
+{
+"author": {
+"display_name": "Kai-Chih Pai"
+}
+}
+],
+"abstract": "Industrial data processing and retrieval are necessary for adoption in Industry 5.0. Large Language Model (LLMs) revolutionize natural language process (NLP) but face challenges in domain-specific applications due to specialized terminology and context. Artificial Intelligence (AI) assistants for industrial-related work enquiry and customer support services are necessary for increasing demand and quality of service (QoS). Our research aims to design a novel customized model with a retrieval-augmented generation (RAG)-based LLM as a sustainable solution for industrial integration with AI. The goal is to provide an interactive industrial knowledge management (IIKM) system that can be applied to technical services: assisting technicians in the search for precise technical repair details and company internal regulation searches: personnel can easily inquire about regulations, such as business trips and leave requirements. The IIKM model architecture consists of BM25 and embedding sequence processing in the chroma database, where the top k-chunks are selected by the BAAI ranker to respond effectively to the queries. A group of documents of 234 MB size and pdf, pptx, docx, csv and txt formats are used for the experimental analysis. The designed interactive knowledge management system has a mean reciprocal rank (MRR) of 88 %, a recall of 85 % and a mean average precision (mAP) of 75 % in technical service. The internal regulatory documents have a generation-based retrieval evaluation prediction of recall of 91.62 %, MRR of 97.97 % and mAP of 91.12 %. We conclude with insights gained and experiences shared from IIKM deployment with Sakura incorporation, highlighting the importance of the hybrid approach integrating RAG-based generative pretrained transformer (GPT) models for customized solutions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.csi.2025.103995",
+"source": {
+"display_name": "Computer Standards & Interfaces"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W3098425262",
+"title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+"publication_year": 2020,
+"cited_by_count": 21845,
+"doi": null,
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patrick Lewis"
+}
+},
+{
+"author": {
+"display_name": "Ethan Perez"
+}
+},
+{
+"author": {
+"display_name": "Aleksandra Piktus"
+}
+},
+{
+"author": {
+"display_name": "Fabio Petroni"
+}
+},
+{
+"author": {
+"display_name": "Vladimir Karpukhin"
+}
+},
+{
+"author": {
+"display_name": "Naman Goyal"
+}
+},
+{
+"author": {
+"display_name": "Heinrich Küttler"
+}
+},
+{
+"author": {
+"display_name": "Mike Lewis"
+}
+},
+{
+"author": {
+"display_name": "Wen-tau Yih"
+}
+},
+{
+"author": {
+"display_name": "Tim Rocktäschel"
+}
+}
+],
+"abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+"primary_location": {
+"landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W3027879771",
+"title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+"publication_year": 2020,
+"cited_by_count": 10307,
+"doi": "https://doi.org/10.48550/arxiv.2005.11401",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patrick Lewis"
+}
+},
+{
+"author": {
+"display_name": "Ethan Perez"
+}
+},
+{
+"author": {
+"display_name": "Aleksandra Piktus"
+}
+},
+{
+"author": {
+"display_name": "Fabio Petroni"
+}
+},
+{
+"author": {
+"display_name": "Vladimir Karpukhin"
+}
+},
+{
+"author": {
+"display_name": "Naman Goyal"
+}
+},
+{
+"author": {
+"display_name": "Heinrich Küttler"
+}
+},
+{
+"author": {
+"display_name": "Mike Lewis"
+}
+},
+{
+"author": {
+"display_name": "Wen-tau Yih"
+}
+},
+{
+"author": {
+"display_name": "Tim Rocktäschel"
+}
+}
+],
+"abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2005.11401",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389984066",
+"title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+"publication_year": 2023,
+"cited_by_count": 9331,
+"doi": "https://doi.org/10.48550/arxiv.2312.10997",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yunfan Gao"
+}
+},
+{
+"author": {
+"display_name": "Yun Xiong"
+}
+},
+{
+"author": {
+"display_name": "Xinyu Gao"
+}
+},
+{
+"author": {
+"display_name": "Kangxiang Jia"
+}
+},
+{
+"author": {
+"display_name": "Jinliu Pan"
+}
+},
+{
+"author": {
+"display_name": "Yuxi Bi"
+}
+},
+{
+"author": {
+"display_name": "Yi Qi Dai"
+}
+},
+{
+"author": {
+"display_name": "Jiawei Sun"
+}
+},
+{
+"author": {
+"display_name": "Meng Wang"
+}
+},
+{
+"author": {
+"display_name": "Haofen Wang"
+}
+}
+],
+"abstract": "Large Language Models (LLMs) showcase impressive capabilities but encounter challenges like hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by incorporating knowledge from external databases. This enhances the accuracy and credibility of the generation, particularly for knowledge-intensive tasks, and allows for continuous knowledge updates and integration of domain-specific information. RAG synergistically merges LLMs' intrinsic knowledge with the vast, dynamic repositories of external databases. This comprehensive review paper offers a detailed examination of the progression of RAG paradigms, encompassing the Naive RAG, the Advanced RAG, and the Modular RAG. It meticulously scrutinizes the tripartite foundation of RAG frameworks, which includes the retrieval, the generation and the augmentation techniques. The paper highlights the state-of-the-art technologies embedded in each of these critical components, providing a profound understanding of the advancements in RAG systems. Furthermore, this paper introduces up-to-date evaluation framework and benchmark. At the end, this article delineates the challenges currently faced and points out prospective avenues for research and development.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2312.10997",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4395686609",
+"title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+"publication_year": 2024,
+"cited_by_count": 3926,
+"doi": "https://doi.org/10.48550/arxiv.2404.16130",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Darren Edge"
+}
+},
+{
+"author": {
+"display_name": "Ha Trinh"
+}
+},
+{
+"author": {
+"display_name": "Newman Cheng"
+}
+},
+{
+"author": {
+"display_name": "Joshua Bradley"
+}
+},
+{
+"author": {
+"display_name": "Alex Chao"
+}
+},
+{
+"author": {
+"display_name": "Apurva Mody"
+}
+},
+{
+"author": {
+"display_name": "Steven Truitt"
+}
+},
+{
+"author": {
+"display_name": "Dasha Metropolitansky"
+}
+},
+{
+"author": {
+"display_name": "Robert Osazuwa Ness"
+}
+},
+{
+"author": {
+"display_name": "Jonathan Larson"
+}
+}
+],
+"abstract": "The use of retrieval-augmented generation (RAG) to retrieve relevant information from an external knowledge source enables large language models (LLMs) to answer questions over private and/or previously unseen document collections. However, RAG fails on global questions directed at an entire text corpus, such as \"What are the main themes in the dataset?\", since this is inherently a query-focused summarization (QFS) task, rather than an explicit retrieval task. Prior QFS methods, meanwhile, do not scale to the quantities of text indexed by typical RAG systems. To combine the strengths of these contrasting methods, we propose GraphRAG, a graph-based approach to question answering over private text corpora that scales with both the generality of user questions and the quantity of source text. Our approach uses an LLM to build a graph index in two stages: first, to derive an entity knowledge graph from the source documents, then to pregenerate community summaries for all groups of closely related entities. Given a question, each community summary is used to generate a partial response, before all partial responses are again summarized in a final response to the user. For a class of global sensemaking questions over datasets in the 1 million token range, we show that GraphRAG leads to substantial improvements over a conventional RAG baseline for both the comprehensiveness and diversity of generated answers.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2404.16130",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4387800173",
+"title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+"publication_year": 2024,
+"cited_by_count": 3669,
+"doi": "https://doi.org/10.48550/arxiv.2310.11511",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Akari Asai"
+}
+},
+{
+"author": {
+"display_name": "Zeqiu Wu"
+}
+},
+{
+"author": {
+"display_name": "Yizhong Wang"
+}
+},
+{
+"author": {
+"display_name": "Avirup Sil"
+}
+},
+{
+"author": {
+"display_name": "Hannaneh Hajishirzi"
+}
+}
+],
+"abstract": "Despite their remarkable capabilities, large language models (LLMs) often produce responses containing factual inaccuracies due to their sole reliance on the parametric knowledge they encapsulate. Retrieval-Augmented Generation (RAG), an ad hoc approach that augments LMs with retrieval of relevant knowledge, decreases such issues. However, indiscriminately retrieving and incorporating a fixed number of retrieved passages, regardless of whether retrieval is necessary, or passages are relevant, diminishes LM versatility or can lead to unhelpful response generation. We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (Self-RAG) that enhances an LM's quality and factuality through retrieval and self-reflection. Our framework trains a single arbitrary LM that adaptively retrieves passages on-demand, and generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens. Generating reflection tokens makes the LM controllable during the inference phase, enabling it to tailor its behavior to diverse task requirements. Experiments show that Self-RAG (7B and 13B parameters) significantly outperforms state-of-the-art LLMs and retrieval-augmented models on a diverse set of tasks. Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+"primary_location": {
+"landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389519598",
+"title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+"publication_year": 2023,
+"cited_by_count": 2603,
+"doi": "https://doi.org/10.18653/v1/2023.emnlp-main.741",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sewon Min"
+}
+},
+{
+"author": {
+"display_name": "Kalpesh Krishna"
+}
+},
+{
+"author": {
+"display_name": "Xinxi Lyu"
+}
+},
+{
+"author": {
+"display_name": "Mike Lewis"
+}
+},
+{
+"author": {
+"display_name": "Wen-tau Yih"
+}
+},
+{
+"author": {
+"display_name": "Pang Wei Koh"
+}
+},
+{
+"author": {
+"display_name": "Mohit Iyyer"
+}
+},
+{
+"author": {
+"display_name": "Luke Zettlemoyer"
+}
+},
+{
+"author": {
+"display_name": "Hannaneh Hajishirzi"
+}
+}
+],
+"abstract": "Evaluating the factuality of long-form text generated by large language models (LMs) is non-trivial because (1) generations often contain a mixture of supported and unsupported pieces of information, making binary judgments of quality inadequate, and (2) human evaluation is time-consuming and costly. In this paper, we introduce FACTSCORE, a new evaluation that breaks a generation into a series of atomic facts and computes the percentage of atomic facts supported by a reliable knowledge source. We conduct an extensive human evaluation to obtain FACTSCOREs of people biographies generated by several state-of-the-art commercial LMs—InstructGPT, ChatGPT, and the retrieval-augmented PerplexityAI—and report new analysis demonstrating the need for such a fine-grained score (e.g., ChatGPT only achieves 58%). Since human evaluation is costly, we also introduce an automated model that estimates FACTSCORE using retrieval and a strong language model, with less than a 2% error rate. Finally, we use this automated metric to evaluate 6,500 generations from a new set of 13 recent LMs that would have cost $26K if evaluated by humans, with various findings: GPT-4 and ChatGPT are more factual than public models, and Vicuna and Alpaca are some of the best public models. FACTSCORE is available for public use via ‘pip install factscore‘.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.emnlp-main.741",
+"source": {
+"display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4401857375",
+"title": "A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 2156,
+"doi": "https://doi.org/10.1145/3637528.3671470",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wenqi Fan"
+}
+},
+{
+"author": {
+"display_name": "Yujuan Ding"
+}
+},
+{
+"author": {
+"display_name": "Liangbo Ning"
+}
+},
+{
+"author": {
+"display_name": "Shijie Wang"
+}
+},
+{
+"author": {
+"display_name": "Hengyun Li"
+}
+},
+{
+"author": {
+"display_name": "Dawei Yin"
+}
+},
+{
+"author": {
+"display_name": "Tat‐Seng Chua"
+}
+},
+{
+"author": {
+"display_name": "Qing Li"
+}
+}
+],
+"abstract": "As one of the most advanced techniques in AI, Retrieval-Augmented Generation (RAG) can offer reliable and up-to-date external knowledge, providing huge convenience for numerous tasks. Particularly in the era of AI-Generated Content (AIGC), the powerful capacity of retrieval in providing additional knowledge enables RAG to assist existing generative AI in producing high-quality outputs. Recently, Large Language Models (LLMs) have demonstrated revolutionary abilities in language understanding and generation, while still facing inherent limitations such as hallucinations and out-of-date internal knowledge. Given the powerful abilities of RAG in providing the latest and helpful auxiliary information, Retrieval-Augmented Large Language Models (RA-LLMs) have emerged to harness external and authoritative knowledge bases, rather than solely relying on the model's internal knowledge, to augment the quality of the generated content of LLMs. In this survey, we comprehensively review existing research studies in RA-LLMs, covering three primary technical perspectives: Furthermore, to deliver deeper insights, we discuss current limitations and several promising directions for future research. Updated information about this survey can be found at: https://advanced-recommender-systems.github.io/RAG-Meets-LLMs/",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3637528.3671470",
+"source": {
+"display_name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389519118",
+"title": "Active Retrieval Augmented Generation",
+"publication_year": 2023,
+"cited_by_count": 2037,
+"doi": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhengbao Jiang"
+}
+},
+{
+"author": {
+"display_name": "Frank F. Xu"
+}
+},
+{
+"author": {
+"display_name": "Luyu Gao"
+}
+},
+{
+"author": {
+"display_name": "Zhiqing Sun"
+}
+},
+{
+"author": {
+"display_name": "Qian Liu"
+}
+},
+{
+"author": {
+"display_name": "Jane Dwivedi-Yu"
+}
+},
+{
+"author": {
+"display_name": "Yiming Yang"
+}
+},
+{
+"author": {
+"display_name": "Jamie Callan"
+}
+},
+{
+"author": {
+"display_name": "Graham Neubig"
+}
+}
+],
+"abstract": "Despite the remarkable ability of large language models (LMs) to comprehend and generate language, they have a tendency to hallucinate and create factually inaccurate output. Augmenting LMs by retrieving information from external knowledge resources is one promising solution. Most existing retrieval augmented LMs employ a retrieve-and-generate setup that only retrieves information once based on the input. This is limiting, however, in more general scenarios involving generation of long texts, where continually gathering information throughout generation is essential. In this work, we provide a generalized view of active retrieval augmented generation, methods that actively decide when and what to retrieve across the course of the generation. We propose Forward-Looking Active REtrieval augmented generation (FLARE), a generic method which iteratively uses a prediction of the upcoming sentence to anticipate future content, which is then utilized as a query to retrieve relevant documents to regenerate the sentence if it contains low-confidence tokens. We test FLARE along with baselines comprehensively over 4 long-form knowledge-intensive generation tasks/datasets. FLARE achieves superior or competitive performance on all tasks, demonstrating the effectiveness of our method.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+"source": {
+"display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4417422257",
+"title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning",
+"publication_year": 2025,
+"cited_by_count": 2030,
+"doi": "https://doi.org/10.48550/arxiv.2503.09516",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bowen Jin"
+}
+},
+{
+"author": {
+"display_name": "Hansi Zeng"
+}
+},
+{
+"author": {
+"display_name": "Zhenrui Yue"
+}
+},
+{
+"author": {
+"display_name": "Jinsung Yoon"
+}
+},
+{
+"author": {
+"display_name": "Sercan Ö. Arık"
+}
+},
+{
+"author": {
+"display_name": "Dong Yang Wang"
+}
+},
+{
+"author": {
+"display_name": "Hamed Zamani"
+}
+},
+{
+"author": {
+"display_name": "Jiawei Han"
+}
+}
+],
+"abstract": "Efficiently acquiring external knowledge and up-to-date information is essential for effective reasoning and text generation in large language models (LLMs). Prompting advanced LLMs with reasoning capabilities to use search engines during inference is often suboptimal, as the LLM might not fully possess the capability on how to interact optimally with the search engine. This paper introduces Search-R1, an extension of reinforcement learning (RL) for reasoning frameworks where the LLM learns to autonomously generate (multiple) search queries during step-by-step reasoning with real-time retrieval. Search-R1 optimizes LLM reasoning trajectories with multi-turn search interactions, leveraging retrieved token masking for stable RL training and a simple outcome-based reward function. Experiments on seven question-answering datasets show that Search-R1 improves performance by 41% (Qwen2.5-7B) and 20% (Qwen2.5-3B) over various RAG baselines under the same setting. This paper further provides empirical insights into RL optimization methods, LLM choices, and response length dynamics in retrieval-augmented reasoning. The code and model checkpoints are available at https://github.com/PeterGriffinJin/Search-R1.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2503.09516",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415797504",
+"title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 1275,
+"doi": "https://doi.org/10.52202/079017-1902",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bernal Gutiérrez"
+}
+},
+{
+"author": {
+"display_name": "Yiheng Shu"
+}
+},
+{
+"author": {
+"display_name": "Yu Gu"
+}
+},
+{
+"author": {
+"display_name": "Michihiro Yasunaga"
+}
+},
+{
+"author": {
+"display_name": "Yu Su"
+}
+}
+],
+"abstract": "In order to thrive in hostile and ever-changing natural environments, mammalian brains evolved to store large amounts of knowledge about the world and continually integrate new information while avoiding catastrophic forgetting. Despite the impressive accomplishments, large language models (LLMs), even with retrieval-augmented generation (RAG), still struggle to efficiently and effectively integrate a large amount of new experiences after pre-training. In this work, we introduce HippoRAG, a novel retrieval framework inspired by the hippocampal indexing theory of human long-term memory to enable deeper and more efficient knowledge integration over new experiences. HippoRAG synergistically orchestrates LLMs, knowledge graphs, and the Personalized PageRank algorithm to mimic the different roles of neocortex and hippocampus in human memory. We compare HippoRAG with existing RAG methods on multi-hop question answering and show that our method outperforms the state-of-the-art methods remarkably, by up to 20%. Single-step retrieval with HippoRAG achieves comparable or better performance than iterative retrieval like IRCoT while being 10-30 times cheaper and 6-13 times faster, and integrating HippoRAG into IRCoT brings further substantial gains. Finally, we show that our method can tackle new types of scenarios that are out of reach of existing methods. Code and data are available at https://github.com/OSU-NLP-Group/HippoRAG.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/079017-1902",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4416034797",
+"title": "LightRAG: Simple and Fast Retrieval-Augmented Generation",
+"publication_year": 2025,
+"cited_by_count": 1237,
+"doi": "https://doi.org/10.18653/v1/2025.findings-emnlp.568",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zirui Guo"
+}
+},
+{
+"author": {
+"display_name": "Lianghao Xia"
+}
+},
+{
+"author": {
+"display_name": "Yanhua Yu"
+}
+},
+{
+"author": {
+"display_name": "Tu Ao"
+}
+},
+{
+"author": {
+"display_name": "Chao Huang"
+}
+}
+],
+"abstract": "Retrieval-Augmented Generation (RAG) systems enhance large language models (LLMs) by integrating external knowledge sources, enabling more accurate and contextually relevant responses tailored to user needs. However, existing RAG systems have significant limitations, including reliance on flat data representations and inadequate contextual awareness, which can lead to fragmented answers that fail to capture complex interdependencies. To address these challenges, we propose LightRAG, a novel framework that incorporates graph structures into text indexing and retrieval processes. This innovative approach employs a dual-level retrieval system that enhances comprehensive information retrieval from both low- and high-level knowledge discovery. Additionally, the integration of graph structures with vector representations facilitates efficient retrieval of related entities and their relationships, significantly improving response times while maintaining contextual relevance. This capability is further enhanced by an incremental update algorithm that ensures the timely integration of new data, allowing the system to remain effective and responsive in rapidly changing data environments. Extensive experimental validation demonstrates considerable improvements in retrieval accuracy and efficiency compared to existing approaches. We have made our LightRAG framework open source and anonymously available at the link: https://anonymous.4open.science/r/LightRAG-2BEE.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.568",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4390602555",
+"title": "A Comprehensive Survey of Hallucination Mitigation Techniques in Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 1105,
+"doi": "https://doi.org/10.48550/arxiv.2401.01313",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "S. M Towhidul Islam Tonmoy"
+}
+},
+{
+"author": {
+"display_name": "S M Mehedi Zaman"
+}
+},
+{
+"author": {
+"display_name": "Vinija Jain"
+}
+},
+{
+"author": {
+"display_name": "Anku Rani"
+}
+},
+{
+"author": {
+"display_name": "Vipula Rawte"
+}
+},
+{
+"author": {
+"display_name": "Aman R. Chadha"
+}
+},
+{
+"author": {
+"display_name": "Amitava Das"
+}
+}
+],
+"abstract": "As Large Language Models (LLMs) continue to advance in their ability to write human-like text, a key challenge remains around their tendency to hallucinate generating content that appears factual but is ungrounded. This issue of hallucination is arguably the biggest hindrance to safely deploying these powerful LLMs into real-world production systems that impact people's lives. The journey toward widespread adoption of LLMs in practical settings heavily relies on addressing and mitigating hallucinations. Unlike traditional AI systems focused on limited tasks, LLMs have been exposed to vast amounts of online text data during training. While this allows them to display impressive language fluency, it also means they are capable of extrapolating information from the biases in training data, misinterpreting ambiguous prompts, or modifying the information to align superficially with the input. This becomes hugely alarming when we rely on language generation capabilities for sensitive applications, such as summarizing medical records, financial analysis reports, etc. This paper presents a comprehensive survey of over 32 techniques developed to mitigate hallucination in LLMs. Notable among these are Retrieval Augmented Generation (Lewis et al, 2021), Knowledge Retrieval (Varshney et al,2023), CoNLI (Lei et al, 2023), and CoVe (Dhuliawala et al, 2023). Furthermore, we introduce a detailed taxonomy categorizing these methods based on various parameters, such as dataset utilization, common tasks, feedback mechanisms, and retriever types. This classification helps distinguish the diverse approaches specifically designed to tackle hallucination issues in LLMs. Additionally, we analyze the challenges and limitations inherent in these techniques, providing a solid foundation for future research in addressing hallucinations and related phenomena within the realm of LLMs.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2401.01313",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4416379250",
+"title": "Graph Retrieval-Augmented Generation: A Survey",
+"publication_year": 2025,
+"cited_by_count": 1050,
+"doi": "https://doi.org/10.1145/3777378",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Boci Peng"
+}
+},
+{
+"author": {
+"display_name": "Yun Zhu"
+}
+},
+{
+"author": {
+"display_name": "Yongchao Liu"
+}
+},
+{
+"author": {
+"display_name": "Xiaohe Bo"
+}
+},
+{
+"author": {
+"display_name": "Haizhou Shi"
+}
+},
+{
+"author": {
+"display_name": "Chuntao Hong"
+}
+},
+{
+"author": {
+"display_name": "Yan Zhang"
+}
+},
+{
+"author": {
+"display_name": "Siliang Tang"
+}
+}
+],
+"abstract": "Recently, Retrieval-Augmented Generation (RAG) has achieved remarkable success in addressing the challenges of Large Language Models (LLMs) without necessitating retraining. By referencing an external knowledge base, RAG refines LLM outputs, effectively mitigating issues such as “hallucination,” lack of domain-specific knowledge, and outdated information. However, the complex structure of relationships among different entities in databases presents challenges for RAG systems. In response, GraphRAG leverages structural information across entities to enable more precise and comprehensive retrieval, capturing relational knowledge and facilitating more accurate, context-aware responses. Given the novelty and potential of GraphRAG, a systematic review of current technologies is imperative. This article provides the first comprehensive overview of GraphRAG methodologies. We formalize the GraphRAG workflow, encompassing Graph-Based Indexing, Graph-Guided Retrieval, and Graph-Enhanced Generation. We then outline the core technologies and training methods at each stage. Additionally, we examine downstream tasks, application domains, evaluation methodologies, and industrial use cases of GraphRAG. Finally, we explore future research directions to inspire further inquiries and advance progress in the field. In order to track recent progress, we set up a repository at https://github.com/pengboci/GraphRAG-Survey.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/3777378",
+"source": {
+"display_name": "ACM Transactions on Information Systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402670290",
+"title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+"publication_year": 2024,
+"cited_by_count": 984,
+"doi": "https://doi.org/10.18653/v1/2024.findings-acl.372",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Guangzhi Xiong"
+}
+},
+{
+"author": {
+"display_name": "Qiao Jin"
+}
+},
+{
+"author": {
+"display_name": "Zhiyong Lu"
+}
+},
+{
+"author": {
+"display_name": "Aidong Zhang"
+}
+}
+],
+"abstract": "While large language models (LLMs) have achieved state-of-the-art performance on a wide range of medical question answering (QA) tasks, they still face challenges with hallucinations and outdated knowledge. Retrieval-augmented generation (RAG) is a promising solution and has been widely adopted. However, a RAG system can involve multiple flexible components, and there is a lack of best practices regarding the optimal RAG setting for various medical purposes. To systematically evaluate such systems, we propose the Medical Information Retrieval-Augmented Generation Evaluation (MIRAGE), a first-of-its-kind benchmark including 7,663 questions from five medical QA datasets. Using MIRAGE, we conducted large-scale experiments with over 1.8 trillion prompt tokens on 41 combinations of different corpora, retrievers, and backbone LLMs through the MedRAG toolkit introduced in this work. Overall, MedRAG improves the accuracy of six different LLMs by up to 18% over chain-of-thought prompting, elevating the performance of GPT-3.5 and Mixtral to GPT-4-level. Our results show that the combination of various medical corpora and retrievers achieves the best performance. In addition, we discovered a log-linear scaling property and the “lost-in-the-middle” effects in medical RAG. We believe our comprehensive evaluations can serve as practical guidelines for implementing RAG systems for medicine.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2024.findings-acl.372",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415800738",
+"title": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering",
+"publication_year": 2024,
+"cited_by_count": 873,
+"doi": "https://doi.org/10.52202/079017-4224",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaoxin He"
+}
+},
+{
+"author": {
+"display_name": "Yijun Tian"
+}
+},
+{
+"author": {
+"display_name": "Yifei Sun"
+}
+},
+{
+"author": {
+"display_name": "Nitesh V. Chawla"
+}
+},
+{
+"author": {
+"display_name": "Thomas Laurent"
+}
+},
+{
+"author": {
+"display_name": "Yann LeCun"
+}
+},
+{
+"author": {
+"display_name": "Xavier Bresson"
+}
+},
+{
+"author": {
+"display_name": "Bryan Hooi"
+}
+}
+],
+"abstract": "Given a graph with textual attributes, we enable users to `chat with their graph': that is, to ask questions about the graph using a conversational interface. In response to a user's questions, our method provides textual replies and highlights the relevant parts of the graph. While existing works integrate large language models (LLMs) and graph neural networks (GNNs) in various ways, they mostly focus on either conventional graph tasks (such as node, edge, and graph classification), or on answering simple graph queries on small or synthetic graphs. In contrast, we develop a flexible question-answering framework targeting real-world textual graphs, applicable to multiple applications including scene graph understanding, common sense reasoning, and knowledge graph reasoning. Toward this goal, we first develop a Graph Question Answering (GraphQA) benchmark with data collected from different tasks. Then, we propose our G-Retriever method, introducing the first retrieval-augmented generation (RAG) approach for general textual graphs, which can be fine-tuned to enhance graph understanding via soft prompting. To resist hallucination and to allow for textual graphs that greatly exceed the LLM's context window size, G-Retriever performs RAG over a graph by formulating this task as a Prize-Collecting Steiner Tree optimization problem. Empirical evaluations show that our method outperforms baselines on textual graph tasks from multiple domains, scales well with larger graph sizes, and mitigates hallucination.~\\footnote{Our codes and datasets are available at: \\url{https://github.com/XiaoxinHe/G-Retriever}}",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/079017-4224",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410705984",
+"title": "Corrective Retrieval Augmented Generation",
+"publication_year": 2026,
+"cited_by_count": 831,
+"doi": "https://doi.org/10.18653/2026.findings-aacl.151",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shi-Qi Yan"
+}
+},
+{
+"author": {
+"display_name": "Jia-Chen Gu"
+}
+},
+{
+"author": {
+"display_name": "Yun Zhu"
+}
+},
+{
+"author": {
+"display_name": "Zhen-Hua Ling"
+}
+}
+],
+"abstract": "Large language models (LLMs) inevitably exhibit hallucinations since the accuracy of generated texts cannot be secured solely by the parametric knowledge they encapsulate. Although retrieval-augmented generation (RAG) is a practicable complement to LLMs, it relies heavily on the relevance of retrieved documents, raising concerns about how the model behaves if retrieval goes wrong. To this end, we propose Corrective Retrieval Augmented Generation (CRAG), an autonomous agent that dynamically corrects and refines the retrieval content. Specifically, an agent core is introduced that perceives, decides, and executes in a closed loop. It dynamically selects and orchestrates tools, including internal retrieval, web search, keyword evaluators, semantic evaluators, and LLM evaluators, to perform multi-dimensional contextual quality evaluation and knowledge supplementation, thereby constructing accurate and precise retrieval content. Furthermore, because CRAG refines and corrects retrieved context without requiring modifications to the underlying system, it naturally serves as a plug-and-play framework that can be seamlessly integrated with a wide range of RAG-based approaches. Experiments on five datasets demonstrate that CRAG outperforms previous approaches, while its autonomous decision-making capabilities improve tool-calling efficiency and retrieval context quality.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/2026.findings-aacl.151",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4391801218",
+"title": "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+"publication_year": 2025,
+"cited_by_count": 827,
+"doi": "https://doi.org/10.48550/arxiv.2402.07867",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wei Zou"
+}
+},
+{
+"author": {
+"display_name": "Runpeng Geng"
+}
+},
+{
+"author": {
+"display_name": "Binghui Wang"
+}
+},
+{
+"author": {
+"display_name": "Jinyuan Jia"
+}
+}
+],
+"abstract": "Large language models (LLMs) have achieved remarkable success due to their exceptional generative capabilities. Despite their success, they also have inherent limitations such as a lack of up-to-date knowledge and hallucination. Retrieval-Augmented Generation (RAG) is a state-of-the-art technique to mitigate these limitations. The key idea of RAG is to ground the answer generation of an LLM on external knowledge retrieved from a knowledge database. Existing studies mainly focus on improving the accuracy or efficiency of RAG, leaving its security largely unexplored. We aim to bridge the gap in this work. We find that the knowledge database in a RAG system introduces a new and practical attack surface. Based on this attack surface, we propose PoisonedRAG, the first knowledge corruption attack to RAG, where an attacker could inject a few malicious texts into the knowledge database of a RAG system to induce an LLM to generate an attacker-chosen target answer for an attacker-chosen target question. We formulate knowledge corruption attacks as an optimization problem, whose solution is a set of malicious texts. Depending on the background knowledge (e.g., black-box and white-box settings) of an attacker on a RAG system, we propose two solutions to solve the optimization problem, respectively. Our results show PoisonedRAG could achieve a 90% attack success rate when injecting five malicious texts for each target question into a knowledge database with millions of texts. We also evaluate several defenses and our results show they are insufficient to defend against PoisonedRAG, highlighting the need for new defenses.",
+"primary_location": {
+"landing_page_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag",
+"source": {
+"display_name": "USENIX Security Symposium"
+}
+}
+},
+{
+"id": "https://openalex.org/W4308900200",
+"title": "What Makes Good In-Context Examples for GPT-$3$?",
+"publication_year": 2021,
+"cited_by_count": 798,
+"doi": "https://doi.org/10.48550/arxiv.2101.06804",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiachang Liu"
+}
+},
+{
+"author": {
+"display_name": "Dinghan Shen"
+}
+},
+{
+"author": {
+"display_name": "Yizhe Zhang"
+}
+},
+{
+"author": {
+"display_name": "Bill Dolan"
+}
+},
+{
+"author": {
+"display_name": "Lawrence Carin"
+}
+},
+{
+"author": {
+"display_name": "Weizhu Chen"
+}
+}
+],
+"abstract": "GPT-$3$ has attracted lots of attention due to its superior performance across a wide range of NLP tasks, especially with its powerful and versatile in-context few-shot learning ability. Despite its success, we found that the empirical results of GPT-$3$ depend heavily on the choice of in-context examples. In this work, we investigate whether there are more effective strategies for judiciously selecting in-context examples (relative to random sampling) that better leverage GPT-$3$'s few-shot capabilities. Inspired by the recent success of leveraging a retrieval module to augment large-scale neural network models, we propose to retrieve examples that are semantically-similar to a test sample to formulate its corresponding prompt. Intuitively, the in-context examples selected with such a strategy may serve as more informative inputs to unleash GPT-$3$'s extensive knowledge. We evaluate the proposed approach on several natural language understanding and generation benchmarks, where the retrieval-based prompt selection approach consistently outperforms the random baseline. Moreover, it is observed that the sentence encoders fine-tuned on task-related datasets yield even more helpful retrieval results. Notably, significant gains are observed on tasks such as table-to-text generation (41.9% on the ToTTo dataset) and open-domain question answering (45.5% on the NQ dataset). We hope our investigation could help understand the behaviors of GPT-$3$ and large-scale pre-trained LMs in general and enhance their few-shot capabilities.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2101.06804",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389520468",
+"title": "Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy",
+"publication_year": 2023,
+"cited_by_count": 795,
+"doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.620",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhihong Shao"
+}
+},
+{
+"author": {
+"display_name": "Yeyun Gong"
+}
+},
+{
+"author": {
+"display_name": "Yelong Shen"
+}
+},
+{
+"author": {
+"display_name": "Minlie Huang"
+}
+},
+{
+"author": {
+"display_name": "Nan Duan"
+}
+},
+{
+"author": {
+"display_name": "Weizhu Chen"
+}
+}
+],
+"abstract": "Retrieval-augmented generation has raise extensive attention as it is promising to address the limitations of large language models including outdated knowledge and hallucinations. However, retrievers struggle to capture relevance, especially for queries with complex information needs. Recent work has proposed to improve relevance modeling by having large language models actively involved in retrieval, i.e., to guide retrieval with generation. In this paper, we show that strong performance can be achieved by a method we call Iter-RetGen, which synergizes retrieval and generation in an iterative manner: a model’s response to a task input shows what might be needed to finish the task, and thus can serve as an informative context for retrieving more relevant knowledge which in turn helps generate a better response in another iteration. Compared with recent work which interleaves retrieval with generation when completing a single output, Iter-RetGen processes all retrieved knowledge as a whole and largely preserves the flexibility in generation without structural constraints. We evaluate Iter-RetGen on multi-hop question answering, fact verification, and commonsense reasoning, and show that it can flexibly leverage parametric knowledge and non-parametric knowledge, and is superior to or competitive with state-of-the-art retrieval-augmented baselines while causing fewer overheads of retrieval and generation. We can further improve performance via generation-augmented retrieval adaptation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.findings-emnlp.620",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4406542750",
+"title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
+"publication_year": 2025,
+"cited_by_count": 745,
+"doi": "https://doi.org/10.48550/arxiv.2501.09136",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aditi Singh"
+}
+},
+{
+"author": {
+"display_name": "Abul Ehtesham"
+}
+},
+{
+"author": {
+"display_name": "Saket Kumar"
+}
+},
+{
+"author": {
+"display_name": "Tala Talaei Khoei"
+}
+},
+{
+"author": {
+"display_name": "Athanasios V. Vasilakos"
+}
+}
+],
+"abstract": "Large Language Models (LLMs) have advanced artificial intelligence by enabling human-like text generation and natural language understanding. However, their reliance on static training data limits their ability to respond to dynamic, real-time queries, resulting in outdated or inaccurate outputs. Retrieval-Augmented Generation (RAG) has emerged as a solution, enhancing LLMs by integrating real-time data retrieval to provide contextually relevant and up-to-date responses. Despite its promise, traditional RAG systems are constrained by static workflows and lack the adaptability required for multi-step reasoning and complex task management. Agentic Retrieval-Augmented Generation (Agentic RAG) transcends these limitations by embedding autonomous AI agents into the RAG pipeline. These agents leverage agentic design patterns reflection, planning, tool use, and multi-agent collaboration to dynamically manage retrieval strategies, iteratively refine contextual understanding, and adapt workflows through operational structures ranging from sequential steps to adaptive collaboration. This integration enables Agentic RAG systems to deliver flexibility, scalability, and context-awareness across diverse applications. This paper presents an analytical survey of Agentic RAG systems. It traces the evolution of RAG paradigms, introduces a principled taxonomy of Agentic RAG architectures based on agent cardinality, control structure, autonomy, and knowledge representation, and provides a comparative analysis of design trade-offs across existing frameworks. The survey examines applications in healthcare, finance, education, and enterprise document processing, and distills practical lessons for system designers and practitioners. Finally, it identifies key open research challenges related to evaluation, coordination, memory management, efficiency, and governance, outlining directions for future research.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2501.09136",
+"source": {
+"display_name": "arXiv"
+}
+}
+}
+]
+}

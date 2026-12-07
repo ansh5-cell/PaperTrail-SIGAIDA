@@ -1,0 +1,956 @@
+{
+"question": "Is the colour of a lighthouse keeper's socks related to shipwreck rates?",
+"terms": [
+"colour",
+"lighthouse",
+"keeper",
+"socks",
+"related",
+"shipwreck",
+"rates"
+],
+"required": [
+"colour",
+"lighthouse",
+"keeper",
+"socks",
+"related",
+"shipwreck"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W4409859079",
+"title": "The Lighthouse Keepers",
+"publication_year": 2015,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.2307/jj.28297697.13",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul Autier"
+}
+},
+{
+"author": {
+"display_name": "Paul Cloquemin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/jj.28297697.13",
+"source": {
+"display_name": "University of Exeter Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4206561170",
+"title": "The Lighthouse Keeper",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.12987/9780300213775-016",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ansel Elkins"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.12987/9780300213775-016",
+"source": {
+"display_name": "Yale University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2799263091",
+"title": "The Lighthouse Keeper",
+"publication_year": 2017,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cynthia Ellingsen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.amazon.com/Lighthouse-Keeper-Starlight-Cove-Novel-ebook/dp/B01LZF038I",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2006048061",
+"title": "The Lighthouse Keeper",
+"publication_year": 2010,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1145/1836623.1836661",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Annabel Sebag"
+}
+}
+],
+"abstract": "A lighthouse keeper is suddenly aroused from his sleep by a strange bug --- a truly unusual night will ensue.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1145/1836623.1836661",
+"source": {
+"display_name": "ACM SIGGRAPH Computer Animation Festival"
+}
+}
+},
+{
+"id": "https://openalex.org/W2320434492",
+"title": "The Lighthouse Keeper",
+"publication_year": 1999,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.2307/4613908",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joshua Harmon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/4613908",
+"source": {
+"display_name": "The Antioch Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W1972369550",
+"title": "The Lighthouse Keeper",
+"publication_year": 2013,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1353/ect.2013.0008",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ansel Elkins"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1353/ect.2013.0008",
+"source": {
+"display_name": "Ecotone"
+}
+}
+},
+{
+"id": "https://openalex.org/W2798736407",
+"title": "The Lighthouse Keeper",
+"publication_year": 2000,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "James Michael Pratt"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://openlibrary.org/books/OL23244047M/The_lighthouse_keeper",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W1480275050",
+"title": "The lighthouse keeper's lunch",
+"publication_year": 1994,
+"cited_by_count": 10,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ronda Armitage"
+}
+},
+{
+"author": {
+"display_name": "David Armitage"
+}
+}
+],
+"abstract": "Mr Grinling, the lighthouse keeper, tends his light come rain or shine. And, each day Mrs Grinling makes him a delicious lunch and sends it across by a special cable system. But the greedy seagulls keep stealing the food. What is Mr Grinling to do?",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA52205881",
+"source": {
+"display_name": "Scholastic eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W785092274",
+"title": "The Lighthouse Keeper's Daughter",
+"publication_year": 1970,
+"cited_by_count": 4,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Olson"
+}
+},
+{
+"author": {
+"display_name": "Arielle North"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://openlibrary.org/books/OL2726376M/The_lighthouse_keeper's_daughter",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W3210032124",
+"title": "Lighthouse Keepers Reunion",
+"publication_year": 1990,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "NULL AUTHOR_ID"
+}
+}
+],
+"abstract": "Contains two group portraits of attendees of the Lighthouse Keepers Reunion in Lower Hutt, April 1990. Taken by Photonews (Wainuiomata). One photograph is mounted on thick card and the other is mounted on a lighter card. Both are laminated. One of the two group portraits is titled Pre 1900 Descendants and those in it are Sandra Greig, Winston Woodbury, Iris Garside, Yvonne Chisholm, and Eileen Tiller. Those in the larger Pre 1930group are also identified. Also containes a photocopy of a group of lighthouse keepers and their families on a beach picnic at Portland Island in 1989. Identified people are Nick Sciascia and Anders and Elizabeth Hansen. The photograph was originally published in New Zealand Memories magazine, Issue 26 in ,2000. Title transcribed from item. Quantity: 2 colour original photographic print(s) mounted on card. 1 photocopy/ies. Physical Description: Dye coupler photographic prints mounted on card and laminated, photocopies",
+"primary_location": {
+"landing_page_url": "https://natlib.govt.nz/records/42719959?search%5Bi%5D%5Brecordtype_authority_id%5D=-336629&search%5Bpath%5D=items",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4243086800",
+"title": "Shipwrecks, Lifesaving, and Lighthouses",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.2307/j.ctvvnfmh.10",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/j.ctvvnfmh.10",
+"source": {
+"display_name": "Rutgers University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1504261778",
+"title": "Lighthouses and Shipwrecks of Maine",
+"publication_year": 2006,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jackie Rolleri"
+}
+}
+],
+"abstract": "The Lighthouses and Shipwrecks of Maine map was created using data from the Maine Office of GIS, the National Oceanic and Atmospheric Administration's Automated Wreck and Obstruction Information System, and the Great American Lighthouse Resource. The map shows the lighthouses located within the state and shipwrecks that have been recorded off the coast of Maine. The map also shows the location of boat ramps within the state.",
+"primary_location": {
+"landing_page_url": "https://digitalcommons.colby.edu/atlas_docs/vol2006/iss1/12/",
+"source": {
+"display_name": "Atlas of Maine"
+}
+}
+},
+{
+"id": "https://openalex.org/W2170520241",
+"title": "The Lighthouse Keeper's Lunch",
+"publication_year": 2001,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.12968/ftse.2001.1.1.16984",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maria Rodrigues del Gado"
+}
+}
+],
+"abstract": "The Lighthouse Keeper's Lunch by Ronda and David Armitage is a great text to develop in the literacy hour. Its colourful illustrations quickly capture a child's imagination and its rich vocabulary challenges children to widen their knowledge and understanding of words.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.12968/ftse.2001.1.1.16984",
+"source": {
+"display_name": "Five to Seven"
+}
+}
+},
+{
+"id": "https://openalex.org/W3107153882",
+"title": "The Lighthouse Keeper's Daughter",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cherry Radford"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://openlibrary.org/books/OL32244495M/The_Lighthouse_Keeper's_Daughter",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W15206847",
+"title": "The Captain and the Lighthouse Keeper",
+"publication_year": 2011,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "RonPanzer"
+}
+}
+],
+"abstract": "The Lord by wisdom founded the earth; by understanding He established the heavens. (Proverbs 3:19) We see the infinitely complex and wonderfully-ordered Creation before us, even in each human being we serve. How can we not wonder at the miracle that is the life before us? How can we forget all that is involved in and part of each patient we serve? We must, with humility and reverence for life, understand the wisdom of those who have given us guidance and respect those entrusted into our care.",
+"primary_location": {
+"landing_page_url": "https://www.lifeissues.net/writers/pan/pan_42lighthousekeeper.html",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2971351989",
+"title": "The Lighthouse Keeper's Daughter",
+"publication_year": 2008,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "E L Wohlford"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.amazon.com/Lighthouse-Keepers-Daughter-L-Wohlford/dp/0533157420",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W93816250",
+"title": "The lighthouse keeper's log",
+"publication_year": 1994,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bruce Bawer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=386844",
+"source": {
+"display_name": "The New York times book review"
+}
+}
+},
+{
+"id": "https://openalex.org/W1547457825",
+"title": "The Scope of the Lighthouse Keeper",
+"publication_year": 2009,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1002/9781118257944.ch14",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Adam Morgan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/9781118257944.ch14",
+"source": {
+"display_name": "Wiley eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3189214236",
+"title": "The Lighthouse-Keeper's Daughter",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "PJ Marvell"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.amazon.com/Lighthouse-Keepers-Daughter-PJ-Marvell-ebook/dp/B07DN2FJS2",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2271951896",
+"title": "The Lighthouse Keeper's Wife",
+"publication_year": 2005,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Barbara Temperton"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://research-repository.uwa.edu.au/en/publications/the-lighthouse-keepers-wife(b72110ff-f54e-47e3-863d-48edcc0edd45).html",
+"source": {
+"display_name": "UWA Profiles and Research Repository (University of Western Australia)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2810193350",
+"title": "Teachers are lighthouse keepers",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel Xerri"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6365608",
+"source": {
+"display_name": "English teaching professional"
+}
+}
+},
+{
+"id": "https://openalex.org/W2951705140",
+"title": "The Lighthouse Keeper's Wife",
+"publication_year": 1999,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Connie Scovill Small"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.amazon.com/Lighthouse-Keepers-Connie-Scovill-Small/dp/089101098X",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W643777776",
+"title": "The Lighthouse Keeper's Catastrophe",
+"publication_year": 1986,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ronda Armitage"
+}
+},
+{
+"author": {
+"display_name": "David Armitage"
+}
+}
+],
+"abstract": "When Mr Grinling accidentally locks Hamish and the lighthouse key inside the lighthouse, trouble starts to loom. Unless he can get back in, no-one will be able to shine the light for the ships that night. Luckily Mrs Grinling comes up with a solution.",
+"primary_location": {
+"landing_page_url": "https://openlibrary.org/books/OL7884705M/The_Lighthouse_Keeper%27s_Catastrophe_%28Picture_Books%29",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W1486543117",
+"title": "The lighthouse keeper's rescue",
+"publication_year": 1991,
+"cited_by_count": 0,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ronda Armitage"
+}
+},
+{
+"author": {
+"display_name": "David Armitage"
+}
+}
+],
+"abstract": "This is the story of Mr Grinling the lighthouse keeper who loves his job so much he can't imagine doing anything else. But one day, on his way to turn on the lights, he falls asleep and disaster ensues - then something happens that brings the joy back into Mr Grinling's life.",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA5099590X",
+"source": {
+"display_name": "Puffin Books"
+}
+}
+},
+{
+"id": "https://openalex.org/W2916710904",
+"title": "The Lighthouse Keeper's Tale",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Helen Gavin"
+}
+}
+],
+"abstract": "The Lighthouse Keeper's Tale\r\n9 Apr 2019\r\n2:30pm\r\n£7.00 / £25.00 family (x4)\r\nRutherglen Town Hall",
+"primary_location": {
+"landing_page_url": "https://www.slleisureandculture.co.uk/news/article/3066/the_lighthouse_keepers_tale",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2949502735",
+"title": "The Lighthouse Keeper's Daughter",
+"publication_year": 2018,
+"cited_by_count": 1,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hazel Gaynor"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://openlibrary.org/books/OL28691198M/Lighthouse_Keeper's_Daughter",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2259329637",
+"title": "Lighthouse keepers in the spotlight",
+"publication_year": 2004,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "MC Jenkin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://ecite.utas.edu.au/30365",
+"source": {
+"display_name": "UTAS Research Repository"
+}
+}
+},
+{
+"id": "https://openalex.org/W2161213328",
+"title": "Lighthouses of Walesï¿½Shipwrecks of Ceredigion",
+"publication_year": 2010,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1111/j.1095-9270.2009.00260_29.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Owain T. P. Roberts"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1095-9270.2009.00260_29.x",
+"source": {
+"display_name": "The International Journal of Nautical Archaeology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4247474055",
+"title": "7. Shipwrecks, Lifesaving, And Lighthouses",
+"publication_year": 2019,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.36019/9780813593777-010",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dominick Mazzagetti"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.36019/9780813593777-010",
+"source": {
+"display_name": "Rutgers University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2473047943",
+"title": "Helen Glaser--the lighthouse keeper.",
+"publication_year": 1999,
+"cited_by_count": 1,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "F T Fitzgerald"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/10992911",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W2029886009",
+"title": "The Lighthouse Keeper With Stargardt's Disease",
+"publication_year": 1995,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1001/jama.1995.03520440033032",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael O’Reilly"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1001/jama.1995.03520440033032",
+"source": {
+"display_name": "JAMA"
+}
+}
+},
+{
+"id": "https://openalex.org/W2977997182",
+"title": "Nelson Lighthouse and keepers' residences",
+"publication_year": 1910,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "NULL AUTHOR_ID"
+}
+}
+],
+"abstract": "Nelson Lighthouse and keepers' residences, with four men in the middle ground. A radio mast is on the left. Taken by Frederick Nelson Jones circa 1910. \nQuantity: 1 b&w original negative(s).",
+"primary_location": {
+"landing_page_url": "https://natlib.govt.nz/records/22468051",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2945266071",
+"title": "The Catholic Priest as Lighthouse Keeper",
+"publication_year": 2019,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "JudieBrown"
+}
+}
+],
+"abstract": "The one thing that each of these ordained priests and bishops share in common is their love of truth, their love of Christ, and their dedication to the people of God. Such men remind us that every Catholic priest should strive to be the lighthouse keeper who guides the faithful by simply proclaiming the truth that has become Incarnate in Jesus Christ.",
+"primary_location": {
+"landing_page_url": "https://www.lifeissues.net/writers/brown/brown_509lighthousekeeper.html",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4411106100",
+"title": "14 The Shaman And The Lighthouse-Keeper",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1515/9781399531399-016",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1515/9781399531399-016",
+"source": {
+"display_name": "Edinburgh University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W7171352125",
+"title": "The Lighthouse Keeper's Last Lantern",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5281/zenodo.21627550",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eroll C. Bravante"
+}
+}
+],
+"abstract": "There was once a lighthouse on the edge of the sea where the cliffs were too sharp for ships to forgive. Every night, an old man named Elias climbed one hundred and forty-three steps to light the great lantern. Sailors never knew his face. They knew only the warm beam that cut through the darkness and carried them safely home.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5281/zenodo.21627550",
+"source": {
+"display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4250507267",
+"title": "Lighthouses & keepers: the U.S Lighthouse Service and its legacy",
+"publication_year": 1998,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5860/choice.35-5270",
+"type": "book-review",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5860/choice.35-5270",
+"source": {
+"display_name": "Choice Reviews Online"
+}
+}
+},
+{
+"id": "https://openalex.org/W2808425286",
+"title": "Keeping the Light: Lighthouse Keepers, Status, and the St. Augustine Lighthouse",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter Burke"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://core.tdar.org/document/441454/keeping-the-light-lighthouse-keepers-status-and-the-st-augustine-lighthouse",
+"source": {
+"display_name": "Society for Historical Archaeology"
+}
+}
+},
+{
+"id": "https://openalex.org/W7216637124",
+"title": "THAT WAS THEN THIS IS NOW (I want to be a lighthouse keeper)",
+"publication_year": 2019,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Abby Donovan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://udspace.udel.edu/handle/19716/34701",
+"source": {
+"display_name": "Library, Museums and Press - UDSpace (University of Delaware)"
+}
+}
+},
+{
+"id": "https://openalex.org/W7219455548",
+"title": "Demanding Communities of Pilots and Lighthouse Keepers",
+"publication_year": 2011,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "fi",
+"authorships": [
+{
+"author": {
+"display_name": "Katriina Siivonen"
+}
+}
+],
+"abstract": "Nyman, Harri 2011. Uloimmalla rannalla. Luotsi- ja majakkamiesperheet asemayhdyskunnissaan. (English summary: On the furthest shore. Maritime pilot and lighthouse keeper families in their station communities.) Kansatieteellinen arkisto 54. Helsinki: Suomen Muinaismuistoyhdistys. 513 pp. Diss. ISBN 978-951-9057-83-5.",
+"primary_location": {
+"landing_page_url": "https://journal.fi/ethnolfenn/article/view/65920",
+"source": {
+"display_name": "Ethnologia Fennica"
+}
+}
+},
+{
+"id": "https://openalex.org/W2625148123",
+"title": "Stories of Tasmanian lighthouse keepers and their families",
+"publication_year": 2004,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "MC Jenkin"
+}
+},
+{
+"author": {
+"display_name": "C Wisbey"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://ecite.utas.edu.au/30204",
+"source": {
+"display_name": "UTAS Research Repository"
+}
+}
+}
+],
+"most_cited": []
+}

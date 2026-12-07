@@ -1,0 +1,1054 @@
+{
+"question": "Do judges rule more harshly just before a meal break?",
+"terms": [
+"judges",
+"rule",
+"harshly",
+"just",
+"meal",
+"break"
+],
+"required": [
+"judges",
+"rule",
+"harshly",
+"just",
+"meal",
+"break"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2113613647",
+"title": "A Crew Scheduling with Chinese Meal Break Rules",
+"publication_year": 2013,
+"cited_by_count": 25,
+"doi": "https://doi.org/10.1016/s1570-6672(13)60105-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shijun Chen"
+}
+},
+{
+"author": {
+"display_name": "Yindong Shen"
+}
+},
+{
+"author": {
+"display_name": "Xuan Su"
+}
+},
+{
+"author": {
+"display_name": "Heming Chen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s1570-6672(13)60105-1",
+"source": {
+"display_name": "Journal of Transportation Systems Engineering and Information Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2050656150",
+"title": "IgG4 breaking the rules",
+"publication_year": 2002,
+"cited_by_count": 515,
+"doi": "https://doi.org/10.1046/j.0019-2805.2001.01341.x",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rob C. Aalberse"
+}
+},
+{
+"author": {
+"display_name": "Janine Schuurman"
+}
+}
+],
+"abstract": "Immunoglobulin G4 (IgG4) antibodies have been known for some time to be functionally monovalent. Recently, the structural basis for this monovalency has been elucidated: the in vivo exchange of IgG half-molecules (one H-plus one L-chain) among IgG4. This process results in bispecific antibodies that in most situations will behave as functionally monovalent antibodies. The structural basis for the abnormal behaviour of IgG4 seems to be largely the result of a single amino acid change relative to human IgG1: the change of a proline in core hinge of IgG1 to serine. This results in a marked shift in the equilibrium between interchain disulphide bridges and intrachain disulphide bridges, which for IgG4 results in 25-75% absence of a covalent interaction between the H-chains. Because of strong non-covalent interactions between the CH3 domains (and possibly also between the CH1 domain and the trans-CH2 domain) IgG4 is a stable four-chain molecule and does not easily exchange half-molecules under standard physiological conditions in vitro. We postulate that the exchange is catalysed in vivo by protein disulphide isomerase (PDI) and/or FcRn (the major histocompatibility complex (MHC)-related Fc receptor) during transit of IgG4 in the endosomal pathway in endothelial cells. Because IgG4 is predominantly expressed under conditions of chronic antigen exposure, the biological relevance of this exchange of half-molecules is that it generates antibodies that are unable to form large immune complexes and therefore have a low potential for inducing immune inflammation. In contrast to monovalent immunoglobulin fragments, these scrambled immunoglobulins have a normal half-life. The significance of the ensuing bispecificity needs further evaluation, because this will be relevant only in situations where high IgG4 responses are found to two unrelated antigens that happen to be present in the body at the same time and place. In this context the significance of IgG4 autoreactivity might have to be re-evaluated. The main function of IgG4, however, is presumably to interfere with immune inflammation induced by complement-fixing antibodies, or, in the case of helminth infection or allergy, by IgE antibodies.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1046/j.0019-2805.2001.01341.x",
+"source": {
+"display_name": "Immunology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2769590617",
+"title": "Protac-Induced Protein Degradation in Drug Discovery: Breaking the Rules or Just Making New Ones?",
+"publication_year": 2017,
+"cited_by_count": 501,
+"doi": "https://doi.org/10.1021/acs.jmedchem.7b01272",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ian Churcher"
+}
+}
+],
+"abstract": "Targeted protein degradation, using bifunctional small molecules (Protacs) to remove specific proteins from within cells, has emerged as a novel drug discovery strategy with the potential to offer therapeutic interventions not achievable with existing approaches. In this Perspective, the brief history of the field is surveyed from a drug discovery perspective with a focus on the key advances in knowledge which have led to the definition and exemplification of protein degradation concepts and their resulting applications to medicine discovery. The approach has the potential to bring disruptive change to drug discovery; the many potential advantages and outstanding challenges which lie ahead of this technology are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acs.jmedchem.7b01272",
+"source": {
+"display_name": "Journal of Medicinal Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2161851389",
+"title": "Breaking rules for the right reasons? An investigation of pro‐social rule breaking",
+"publication_year": 2010,
+"cited_by_count": 302,
+"doi": "https://doi.org/10.1002/job.730",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jason J. Dahling"
+}
+},
+{
+"author": {
+"display_name": "Samantha Le Chau"
+}
+},
+{
+"author": {
+"display_name": "David M. Mayer"
+}
+},
+{
+"author": {
+"display_name": "Jane Brodie Gregory"
+}
+}
+],
+"abstract": "Summary Pro‐social rule breaking (PSRB) is a form of constructive deviance characterized by volitional rule breaking in the interest of the organization or its stakeholders. Over the course of three studies, we developed a generalizable measure of PSRB and placed it in a nomological network with personality, workplace perceptions, counterproductive behaviors, and task and contextual performance ratings made by supervisors and coworkers. Results indicate that PSRB is negatively related to task performance ratings across both sources despite its pro‐social motivation intended to help the organization. Potential directions for future research concerning reactions to constructive deviance are discussed. Copyright © 2010 John Wiley & Sons, Ltd.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/job.730",
+"source": {
+"display_name": "Journal of Organizational Behavior"
+}
+}
+},
+{
+"id": "https://openalex.org/W2748856070",
+"title": "Breaking the Rules",
+"publication_year": 2015,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.1016/bs.adms.2015.05.001",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Edwin A. Locke"
+}
+},
+{
+"author": {
+"display_name": "Gary P. Latham"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/bs.adms.2015.05.001",
+"source": {
+"display_name": "Advances in motivation science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2491761440",
+"title": "Sometimes You Just Gotta Break the Rules",
+"publication_year": 1997,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.9783/9781512803822-004",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kim Ryan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.9783/9781512803822-004",
+"source": {
+"display_name": "University of Pennsylvania Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2089852495",
+"title": "Rules of thumb for judging ecological theories",
+"publication_year": 2003,
+"cited_by_count": 185,
+"doi": "https://doi.org/10.1016/j.tree.2003.11.004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lev R. Ginzburg"
+}
+},
+{
+"author": {
+"display_name": "Christopher X. Jon Jensen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.tree.2003.11.004",
+"source": {
+"display_name": "Trends in Ecology & Evolution"
+}
+}
+},
+{
+"id": "https://openalex.org/W2518621168",
+"title": "Why Can’t You Just Follow the Rules? Volunteer Rule Breaking and Disruptive Behavior",
+"publication_year": 2017,
+"cited_by_count": 21,
+"doi": "https://doi.org/10.1007/s11266-016-9784-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Molly S. Jacobs"
+}
+}
+],
+"abstract": "While the benefits volunteers offer nonprofit organizations are substantial, they can also cause problems for these groups. In an environment where people willingly donate their time and energy to a cause that they ostensibly support, why is disruptive behavior so common? This ethnographic study of volunteers at an animal shelter identifies the factors that lead to problematic behavior. The paper argues that disruptions occur when there is a mismatch between the needs of the volunteer and the needs of the organization and because of structural conditions that lead to uncertainty among volunteers. These findings shed light on volunteer behavior broadly and present the opportunity to address disruptive behavior. As a result, the benefits volunteers provide for an organization can be maximized.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s11266-016-9784-2",
+"source": {
+"display_name": "VOLUNTAS International Journal of Voluntary and Nonprofit Organizations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4328142506",
+"title": "Just Judge",
+"publication_year": 2023,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.5406/21521123.60.2.05",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joe Slater"
+}
+}
+],
+"abstract": "Content note: This paper discusses rape throughout.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5406/21521123.60.2.05",
+"source": {
+"display_name": "American Philosophical Quarterly"
+}
+}
+},
+{
+"id": "https://openalex.org/W7154212022",
+"title": "Just Breaking The Rules, 4.8 by Lauren Blakely (PDF)",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.55277/researchhub.y6zf8hcd.1",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jogo Nndas"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.55277/researchhub.y6zf8hcd.1",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2035813594",
+"title": "Breaking the rules",
+"publication_year": 2013,
+"cited_by_count": 45,
+"doi": "https://doi.org/10.1038/nchem.1702",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Torsten Beweries"
+}
+},
+{
+"author": {
+"display_name": "Uwe Rosenthal"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nchem.1702",
+"source": {
+"display_name": "Nature Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W4405122720",
+"title": "The Just Judges?",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1007/978-981-97-8529-2_8",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rupert Taylor"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-981-97-8529-2_8",
+"source": {
+"display_name": "Springer eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W7156218249",
+"title": "(Unlocking the World of) Just Breaking The Rules by Lauren Blakely",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.55277/researchhub.6nic93w8.1",
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "tujiloperiks wirenikasilo"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.55277/researchhub.6nic93w8.1",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2255424419",
+"title": "Metal-based drugs that break the rules",
+"publication_year": 2016,
+"cited_by_count": 345,
+"doi": "https://doi.org/10.1039/c5dt03919c",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Claire S. Allardyce"
+}
+},
+{
+"author": {
+"display_name": "Paul J. Dyson"
+}
+}
+],
+"abstract": "Cisplatin and other platinum compounds have had a huge impact in the treatment of cancers and are applied in the majority of anticancer chemotherapeutic regimens. The success of these compounds has biased the approaches used to discover new metal-based anticancer drugs. In this perspective we highlight compounds that are apparently incompatible with the more classical (platinum-derived) concepts employed in the development of metal-based anticancer drugs, with respect to both compound design and the approaches used to validate their utility. Possible design approaches for the future are also suggested.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/c5dt03919c",
+"source": {
+"display_name": "Dalton Transactions"
+}
+}
+},
+{
+"id": "https://openalex.org/W4237147512",
+"title": "THE JUST JUDGES.",
+"publication_year": 1845,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1016/s0140-6736(02)65189-x",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0140-6736(02)65189-x",
+"source": {
+"display_name": "The Lancet"
+}
+}
+},
+{
+"id": "https://openalex.org/W4238758286",
+"title": "Judge rules against employer over scrutinized bathroom breaks",
+"publication_year": 2021,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1002/nba.31036",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "Hostile work environment",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/nba.31036",
+"source": {
+"display_name": "Nonprofit Business Advisor"
+}
+}
+},
+{
+"id": "https://openalex.org/W1525736399",
+"title": "Judging Rules, Ruling Judges",
+"publication_year": 1998,
+"cited_by_count": 11,
+"doi": "https://doi.org/10.2307/1192423",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stephen C. Yeazell"
+}
+}
+],
+"abstract": "Bureaucracy and complexity are not pejorative terms, but they are limiting terms, and it makes sense to examine the limitations that inhere in them. The US needs to return from a system of judicially created rules back to a system of judicially scrutinized rules.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1192423",
+"source": {
+"display_name": "Law and Contemporary Problems"
+}
+}
+},
+{
+"id": "https://openalex.org/W2162052483",
+"title": "Innovation, rule breaking and the ethics of entrepreneurship",
+"publication_year": 2008,
+"cited_by_count": 278,
+"doi": "https://doi.org/10.1016/j.jbusvent.2008.04.004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "George G. Brenkert"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jbusvent.2008.04.004",
+"source": {
+"display_name": "Journal of Business Venturing"
+}
+}
+},
+{
+"id": "https://openalex.org/W2072506848",
+"title": "Breaking the rule of three",
+"publication_year": 1997,
+"cited_by_count": 67,
+"doi": "https://doi.org/10.1038/386767a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jean‐Louis Mandel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/386767a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2921294223",
+"title": "Vladavina prava i legitimnost upravnih sudaca",
+"publication_year": 2019,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.31141/zrpfs.2019.56.131.125",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dario Đerđa"
+}
+},
+{
+"author": {
+"display_name": "Boris Ljubanović"
+}
+}
+],
+"abstract": "The way in which the Republic of Croatia founds the legitimacy of judiciary duties and thereby enhances the rule of law is analyzed in this paper. It is aimed in particular at the legitimacy of administrative judges upon resolving administrative disputes and passing judgements. To this aim, the independence of administrative judges is considered as well as the mechanisms to which the independence of judicial powers contribute. Then, the way judges are appointed is analyzed, which results in whether citizens can trust the judges’ expertise and moral values. Also analyzed is the mechanism for establishing the expertise of judges through evaluating judges' implementation of duties. Finally, the legitimacy of administrative judges' decisions is also considered through the composition of the court in first instance administrative judicial decisions and through the trust given by citizens in the resolution of administrative disputes according to the individual judge. How administrative court judges in the Republic of Croatia are appointed and assessed in the same way as judges of other regular or specialized courts and how the question of independent implementation of judicial duties correlates regardless of the court wherein the judge is appointed for judicial duty make up a large part of the conclusions related to all judges in the Republic of Croatia. This paper therefore in some way exceeds the very problem area of rule of law and administrative judge legitimacy.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.31141/zrpfs.2019.56.131.125",
+"source": {
+"display_name": "Zbornik radova Pravnog fakulteta u Splitu"
+}
+}
+},
+{
+"id": "https://openalex.org/W2762006196",
+"title": "Breaking the Kasha Rule for More Efficient Photochemistry",
+"publication_year": 2017,
+"cited_by_count": 516,
+"doi": "https://doi.org/10.1021/acs.chemrev.7b00110",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexander P. Demchenko"
+}
+},
+{
+"author": {
+"display_name": "Vladimir I. Tomin"
+}
+},
+{
+"author": {
+"display_name": "Pi‐Tai Chou"
+}
+}
+],
+"abstract": "This paper provides a systematic review and analysis of different phenomena that violate a basic principle, Kasha's rule, when applied to photochemical reactions. In contrast to the classical route of ultrafast transition to the lowest energy excited state and photochemical reaction starting therein, in some cases, these reactions proceed directly from high-energy excited states. Nowadays, this phenomenon can be observed for a number of major types of excited-state reactions: harvesting product via intersystem crossing; photoisomerizations; bond-breaking; and electron, proton, and energy transfers. We show that specific conditions for their observation are determined by kinetic factors. They should be among the fastest reactions in studied systems, competing with vibrational relaxation and radiative or nonradiative processes occurring in upper excited states. The anti-Kasha effects, which provide an important element that sheds light on the mechanisms of excited-state transformations, open new possibilities of selective control of these reactions for a variety of practical applications. Efficient utilization of excess electronic energy should enhance performance in the systems of artificial photosynthesis and photovoltaic devices. The modulation of the reporting signal by the energy of excitation of light should lead to new technologies in optical sensing and imaging.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acs.chemrev.7b00110",
+"source": {
+"display_name": "Chemical Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2061257137",
+"title": "Picornaviruses break the rules",
+"publication_year": 1988,
+"cited_by_count": 59,
+"doi": "https://doi.org/10.1038/334292a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Richard J. Jackson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/334292a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W759294222",
+"title": "The Just Judge, the Just Law and the Just Society",
+"publication_year": 1953,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Max Rheinstein"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://chicagounbound.uchicago.edu/journal_articles/2885",
+"source": {
+"display_name": "bepress Legal Repository"
+}
+}
+},
+{
+"id": "https://openalex.org/W4248941162",
+"title": "Judging Rules",
+"publication_year": 1998,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.1080/00220979809604410",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Keith A. Markus"
+}
+}
+],
+"abstract": "With the help of some familiar interlocutors, I have come to see that Marsh and Hau (1996) is open to more than one reading. On my reading, the assertion that we have to use judgment in assessing model fit, as opposed to simply following rules, is an important theme of the article. This theme is a familiar refrain. Nevertheless, my several attempts to formulate the theme are open to criticism. Judgment presupposes rules rather than being opposed to the following of rules. Refining our rules is what the game is all about. Anyone for croquet?",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/00220979809604410",
+"source": {
+"display_name": "The Journal of Experimental Education"
+}
+}
+},
+{
+"id": "https://openalex.org/W4384565645",
+"title": "What Drives Tourists to Break the Rules Just to Take Photos?",
+"publication_year": 2023,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.24992/kjht.2023.6.32.03.53",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yang Yang"
+}
+},
+{
+"author": {
+"display_name": "Jin-hoo Kim"
+}
+}
+],
+"abstract": "Travelers\" behavior of entering off-limit areas for photo-taking is a problem for tourism attractions management in mainland China. The research aims to explain Chinese travelers\" intention to enter off-limit areas to take photos, which is a problem for tourism attractions management, by extending the theory of planned behavior (TPB). The research extended the TPB model by integrating the degree of photo-related activities on social network services (SNS) as an antecedent and motivation to take pictures as an additional predictor. Data were collected via an online survey from 301 tourists who have travel experiences within a year. Model 4 of the PROCESS macro for SPSS was used to test the hypotheses. Results revealed that norms are the best indicator of travelers\" intention of entering an off-limited area to take photos. Moreover, tourists\" SNS photo activity indirectly affects the behavioral intention through photo-taking motivations, attitudes, pro-entering norms, and perceived behavioral control (PBC). This study is the first attempt to investigate tourists\" illegal entry behavior for photography reasons from a belief-forming perspective and confirm the significant role of SNS photo activity in forming beliefs. These findings can help tourism attractions to develop more effective management measures based on SNS. Meanwhile, the results can prompt reflection on public opinion guidance on SNS platforms and facilitate strategies for improvement.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.24992/kjht.2023.6.32.03.53",
+"source": {
+"display_name": "Korean Journal of Hospitality and Tourism(KJHT)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2063481538",
+"title": "Structural biology: Breaking the protein rules",
+"publication_year": 2011,
+"cited_by_count": 180,
+"doi": "https://doi.org/10.1038/471151a",
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tanguy Chouard"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/471151a",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2254858520",
+"title": "Empathetic Judging and the Rule of Law",
+"publication_year": 2009,
+"cited_by_count": 46,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Susan Bandes"
+}
+}
+],
+"abstract": "This short essay addresses the contention that empathy in judging is inconsistent with the rule of law. It first argues that empathy, defined as the ability to take the perspective of another, is an essential judicial attribute. Some of those who argue against empathy are in fact taking issue with the notion of sympathy for particular litigants or classes of litigants. Empathy aids a judge in grasping the stakes for all the litigants. However, it does not help resolve whose claims should prevail. The essay then explores the more difficult question that follows: if empathy for all litigants is desirable, does President Obama’s expressed desire to appoint judges with “the empathy to recognize what it’s like to be a young teenage mom” and empathy for other historically disadvantaged groups conflict with rule of law values? Obama’s remarks can be interpreted as a direct challenge to a particular conception of the rule of law - the notion of the judge as umpire who approaches legal issues with no preconceptions. As the “pop quiz” that begins the article illustrates, judges routinely exercise empathy for particular groups, finding some perspectives more accessible than others. This sort of selective empathy can be ameliorated, to an extent, by judges who are aware of their own blind spots and the limits of individual perspective. More effectively, it can be addressed by aiming for a Court with a range of backgrounds and life experiences. Supreme Court justices, like the rest of us, make better decisions in an atmosphere of lively debate than in an echo chamber.",
+"primary_location": {
+"landing_page_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1431230",
+"source": {
+"display_name": "Digital Commons-DePaul  (DePaul University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2341356694",
+"title": "Judging Harshly: The Bush Doctrine in Practice",
+"publication_year": 2005,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.6017/eurj.v5i2.8896",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christopher Scullin"
+}
+}
+],
+"abstract": "The Bush Doctrine, formally known as the United States National Security Strategy 2002, reorients United States foreign and domestic security policy to reocgnize the increasing threat of terroristic warfare. The doctrine mandates taking any action deemed necessary for American security, maintaining the option for preventative, unilateral war. This paper will explore the doctrine's impact on US foreign policy as well as its shortcomings as a component of international law. It concludes that a shift in foreign policy is necessary to improve the doctrine's effectiveness.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.6017/eurj.v5i2.8896",
+"source": {
+"display_name": "Elements"
+}
+}
+},
+{
+"id": "https://openalex.org/W3061150064",
+"title": "Are others really breaking the shutdown rules? Or is it just our perception?",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shane Timmons"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.esri.ie/publications/are-others-really-breaking-the-shutdown-rules-or-is-it-just-our-perception",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4413701002",
+"title": "‘Parents these days’ are judged too harshly",
+"publication_year": 2015,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.64628/aa.xkwu4cgtr",
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Pickering"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.64628/aa.xkwu4cgtr",
+"source": {
+"display_name": "The Conversation"
+}
+}
+},
+{
+"id": "https://openalex.org/W3210783097",
+"title": "Breaking Ostwald’s Rule.",
+"publication_year": 2001,
+"cited_by_count": 50,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John C. Deelman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902186985226588",
+"source": {
+"display_name": "Geochemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1572951380",
+"title": "Judges as Rule Makers",
+"publication_year": 2007,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.1017/cbo9780511551116.002",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Larry Alexander"
+}
+},
+{
+"author": {
+"display_name": "Emily L. Sherwin"
+}
+}
+],
+"abstract": "The sources of law recognized by common law courts are generally understood to include not only legislation and constitutions but also prior judicial decisions. Lawyers rely on judicial precedents in advising clients, and courts cite precedents in their opinions. Yet exactly what courts do, or should do, with precedents is a surprisingly complex problem. In this chapter, we outline competing views of the proper role of precedent in judicial decision making and defend one such view. Our position is that, subject to certain qualifications, courts can best serve the ends of the legal system by treating rules announced in past cases as binding. In other words, courts should apply previously announced rules to present cases that fall within the rules' terms even when the courts' own best judgment, all things considered, points to a different result. In defending this approach to precedent rules, we adopt the point of view of an imaginary authority designing a legal system. We assume that the subjects of this legal system share a set of general aims and moral values but do not always agree on what these aims and values require in particular settings. Accordingly, the dominant end of the legal system, and the reason why its subjects have enlisted our imaginary authority to design it, is to settle peacefully and correctly the controversies that arise over how best to carry out shared aims and values in the course of daily life.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9780511551116.002",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3150028644",
+"title": "Molluscan mitochondrial genomes break the rules",
+"publication_year": 2021,
+"cited_by_count": 163,
+"doi": "https://doi.org/10.1098/rstb.2020.0159",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fabrizio Ghiselli"
+}
+},
+{
+"author": {
+"display_name": "André Gomes‐dos‐Santos"
+}
+},
+{
+"author": {
+"display_name": "Coen M. Adema"
+}
+},
+{
+"author": {
+"display_name": "Manuel Lopes‐Lima"
+}
+},
+{
+"author": {
+"display_name": "Joel Sharbrough"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey L. Boore"
+}
+}
+],
+"abstract": "The first animal mitochondrial genomes to be sequenced were of several vertebrates and model organisms, and the consistency of genomic features found has led to a 'textbook description'. However, a more broad phylogenetic sampling of complete animal mitochondrial genomes has found many cases where these features do not exist, and the phylum Mollusca is especially replete with these exceptions. The characterization of full mollusc mitogenomes required considerable effort involving challenging molecular biology, but has created an enormous catalogue of surprising deviations from that textbook description, including wide variation in size, radical genome rearrangements, gene duplications and losses, the introduction of novel genes, and a complex system of inheritance dubbed 'doubly uniparental inheritance'. Here, we review the extraordinary variation in architecture, molecular functioning and intergenerational transmission of molluscan mitochondrial genomes. Such features represent a great potential for the discovery of biological history, processes and functions that are novel for animal mitochondrial genomes. This provides a model system for studying the evolution and the manifold roles that mitochondria play in organismal physiology, and many ways that the study of mitochondrial genomes are useful for phylogeny and population biology. This article is part of the Theo Murphy meeting issue 'Molluscan genomics: broad insights and future directions for a neglected phylum'.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1098/rstb.2020.0159",
+"source": {
+"display_name": "Philosophical Transactions of the Royal Society B Biological Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2589886077",
+"title": "Rule Breaking and Political Imagination",
+"publication_year": 2017,
+"cited_by_count": 83,
+"doi": "https://doi.org/10.7208/chicago/9780226473352.001.0001",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kenneth A. Shepsle"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7208/chicago/9780226473352.001.0001",
+"source": {
+"display_name": "University of Chicago Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2508006487",
+"title": "To Judge But Not to Rule",
+"publication_year": 2016,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1093/acprof:oso/9780190278502.003.0002",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel Friedmann"
+}
+}
+],
+"abstract": "This chapter describes the history, functions, and notable rulings issued by the Supreme Court of Israel. The Supreme Court, in addition to being the highest appellate court for civil and criminal cases, also serves as the court of original jurisdiction in matters regarding the legality of the actions of the state or other bodies and persons performing public functions. In this capacity, the Supreme Court expanded the protection of human rights in broad areas including freedom of speech and freedom of occupation. Notably, despite their ongoing friction with the Supreme Court and lower courts, the government and the Knesset displayed good judgment when it came to critical issues such as judicial independence, authority, and appointments. For its part, the classic Supreme Court respected the Knesset’s sovereignty and did not hand down rulings that were likely to incur the ire of the other branches of government. The legislative and executive branches almost always respected and acted in accordance with the high court’s decisions. Following the six day war, legal issues relating to the settlements in the areas conquered during the war came to be decided by the Supreme Court.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/acprof:oso/9780190278502.003.0002",
+"source": {
+"display_name": "Oxford University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410687156",
+"title": "Judging More Justly",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5040/9781666987263.ch-003",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Raymond Blanton"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9781666987263.ch-003",
+"source": {
+"display_name": "Lexington Books"
+}
+}
+},
+{
+"id": "https://openalex.org/W2049819075",
+"title": "JUDGING JUST WAR",
+"publication_year": 2005,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1080/15435725.2005.9523218",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel Young"
+}
+}
+],
+"abstract": "A review of: Oliver O'Donovan, The Just War Revisited (Cambridge: Cambridge University Press, 2003). 150pp. $19.99. Oliver O'Donovan sees just war as grounded in the establishment of an evangelical, or gospel-based, judgment. This view is contrasted to those of pacifism and realism. The two relevant principles of O'Donovan's vision of just war are discrimination, the attempt to distinguish between guilt and innocence, and proportion, the use of rational and appropriate means.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/15435725.2005.9523218",
+"source": {
+"display_name": "The Review of Faith & International Affairs"
+}
+}
+},
+{
+"id": "https://openalex.org/W4242640427",
+"title": "The Judge Rules",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.2307/j.ctvqhsz7.15",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/j.ctvqhsz7.15",
+"source": {
+"display_name": "University of Iowa Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2404116531",
+"title": "Will it be the Rule of Judges",
+"publication_year": 2016,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Enrico Colombatto"
+}
+}
+],
+"abstract": "The Gregorian revolution introduced the rule of law in the West and created necessary (but not sufficient) conditions for growth to take off. This paper ana lyzes some of the consequences provoked by the evolution in the notion of the rule of law -from being based upon God-given natural law to relying on popular sovereignty. It concludes that the importance of the rule of law, of the differences in legal systems and of constitutions is probably overstated. It suggests that the successor to the medieval notion of the rule of law is in fact a mix of procedural political correctness, social preferences and efficiency. As a result the main player becomes the judiciary, whose behavioral patterns should become the object of further analysis.",
+"primary_location": {
+"landing_page_url": "https://www.jstor.org/stable/pdfplus/25483887.pdf",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2482119296",
+"title": "The rule of the judges",
+"publication_year": 1979,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1017/cbo9780511562563.012",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "James Casey"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9780511562563.012",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2139284198",
+"title": "The Health Crisis in the USSR*",
+"publication_year": 2006,
+"cited_by_count": 23,
+"doi": "https://doi.org/10.1093/ije/dyl238",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nick Eberstadt"
+}
+}
+],
+"abstract": "Review of Rising Infant Mortality in the USSR in the 1970s By Christopher Davis and Murray Feshbach, United States Bureau of the Census. Series P-95, No 74, September 1980, 33 pp., free. If we could judge it solely by advances in health, the twentieth century would be a fabulous success. Few of us who take food and doctors for granted realize or appreciate this. In 1900 life expectancy for the whole of the human race was about thirty years.1 Today it is twice as long: at least sixty-one years, possibly sixty-three or more.2 Since the human lifespan was probably never much less than twenty for any length of time—to drop much below that level is to court eventual extinction3—this means that about three-fourths of the improvement in longevity in the history of our species has occurred in the last eighty years.4 Over much of this century the nation in the vanguard of the revolution in health was the Soviet Union. In 1897 Imperial Russia offered its people a life expectancy of perhaps thirty years. In European Russia, from what we can make out, infant mortality (that is, death in the first year) claimed about one child in four,5 and in Russian's Asian hinterlands the toll was probably closer to one in three. Yet by the late 1950s the average Soviet citizen could expect to live 68.7 years:6 longer than his American counterpart, who had begun the century with a seventeen-year lead. By 1960 the Soviet infant mortality rate, higher than any in Europe as late as the Twenties, was lower than that of Italy, Austria, or East Germany and seemed sure to undercut such nations as Belgium and West Germany any year. Results like this could not have been achieved without a total transformation of living conditions for the USSR's sizable Asian and Muslim minority. This indeed has taken place.7 By mid 1960 Moscow could demonstrate that its Central Asians were living fifteen years longer than the Iranians, twenty years longer than the peoples of Pakistan, and nearly twice as long as the Afghanis. In the face of these and other equally impressive material accomplishments, Soviet claims about the superiority of their “socialist” system, its relevance to the poor countries, and the inevitability of its triumph over the capitalist order were not easily refuted. Things look very different today. The Sixties and the Seventies have proved devastating to Soviet society. To observant travellers and analysts this is apparent in a hundred different ways; none, however, is so dramatic as the turn in health of the Soviet peoples. As Christopher Davis and Murray Feshbach's startling report argues in convincing detail, health conditions in the USSR have worsened steadily since the mid-1960s, and the deterioration shows no signs of stopping. Although its findings are sensational, Rising Infant Mortality in the USSR is a very careful piece of work. The credentials of its authors are unimpeachable: Davis is now England's leading authority on Soviet health care, Feshbach the foremost American expert on Soviet population trends. Their study is based on data not from spy satellites, intelligence agencies, or “think tanks,” but rather from reports released by the Soviets themselves. As the title suggests, Davis and Feshbach pay closest attention to infant mortality. According to Moscow's Central Statistical Bureau (TsSU), infant mortality increased by more than a third between 1970 and 1975. Since 1975 TsSu has not reported the USSR's infant mortality rate, but Feshbach's estimate, based on the fragmentary evidence of local reports and adjusted for the approximately 14 percent of all infant deaths that authorities do not include in their mortality totals,8 is that it could be as high as forty per thousand today.9 Infant mortality rates in both Western Europe and the United States are currently under thirteen per thousand. Epidemic infant mortality, however, is only part of the picture. Except for teenagers, who are virtually indestructible so long as they do not kill themselves or each other, nearly every age group in the Soviet Union had higher death rates in 1975, the last year in which such figures were published, than in 1960. For men and women over thirty, trends were particularly harsh. Death rates jumped almost 20 percent for people in their fifties, and by more than 30 percent for those in their forties. Men fared much worse than women: since 1965 their life expectancy may have declined as much as four years to something like sixty-two today. Women, however, have not been spared: their life expectancy peaked at around seventy-three in the early 1970s, and may have dropped since then. This means that the average Soviet life span could be under sixty-eight today—lower, in other words, than it was in the late 1950s. Measured by the health of its people, the Soviet Union is no longer a developed nation. Caloric intake, educational attainment, and the ratio of doctors to people all seem to be higher in the USSR than in Western Europe, and yet in the USSR life expectancy is six years lower, and its infant mortality rate three times as high. There is not a single country in all of Europe, in fact, in which lives are so short, or babies' death rates so high—not even impoverished, half-civilized Albania.10 In the realm of health, the Soviet Union's peers are to be found in Latin America and Asia. If Feshbach's estimates are right, life expectancy in the USSR is about the same as the average for Costa Rica, Jamaica, Malaysia, Mexico, and Sri Lanka. By the same token, the infant mortality rate could be replicated in a nation composed in equal parts of Chile, the Dominican Republic, Panama, Taiwan, and Trinidad. These nations, however, are moving up, while the Soviet Union is moving down. If current trends persist, most of Latin American and East Asia will surpass the Soviet Union in a matter of years. There can be no mistaking it: the Soviet Union is in the grip of a devastating health crisis. We can only understand the full severity of this situation when we remember how difficult it is to push life expectancy down these days. The amenities of modern life—cheap food, clean water, mass education, rapid communication, easy travel, competent doctors, wonder drugs, and the like—make it extremely hard to stay sick or die young. The health-promoting force of these innovations is so powerful that it cannot be overcome even by modern warfare: World War I did not in life or World War The only country in modern times to have a more in life expectancy was the of something in Russia is very is it that the Soviet We cannot be The only people in a to are the Soviet and they have been to their health or to the in their for As a are with a in which most are of the can be in and Davis and Feshbach turn to be very is a study of infant mortality, and every age group has its of The of food and the by Western rate of and the by the six to the average Soviet the of which Davis and Feshbach the in infant mortality, but it will not for the death rates of in men in or the women who on the USSR's We are not in the The of these is themselves a nation of and not without but the for in the Soviet Union is a of different In the early 1970s, to a study by the Soviet Union's per of hard was more than twice as high as or report by that is even in part to the in Soviet the years of in the Soviet Union nearly the same of their to that American to and have to the their and for they can Mortality by of death are hard to by for the Soviet but a now at has a for the of in death and this is something can or even and seem to take their toll on women and as Davis and Feshbach that Soviet doctors now rate the third most of for and that a report from on the part of and with or more of the infant deaths in that is we of this as a Western which indeed it The however, to take on in the most is Western have the in Soviet with Davis and Feshbach that the of is rather with what Soviet doctors in the with those of which can be are probably the least and of and the of and the and from or only more in Rising Infant the of the Soviet peoples may be for their to these based on this study by claims that in the USSR are by to six percent a and that the of be to the is by more than The of is as yet but is in this of on the it be as Soviet reports to death by this to include and in the USSR may be on the but is no of for it not a of could a death rate, but for such a of all than percent even in this is The same for a from high rates do in a of life but is no evidence that any of the Soviet peoples are are and are under the of and no when on and in the of The Soviet Union may have only a as as the United but it has as The in the and in the under the or the of the is even Davis and Feshbach have that as much as a of the in death rates from men in their late may be to the of a in the health of people of nearly every and nearly every age take without a in the In the is but the of the Soviet but a but improvement in a and of in would seem almost a Davis and Feshbach, in their they evidence to the Soviet health is in the they however, which has been to a in the of the is not yet under in the Soviet and of of each year. The of from in fact, is to be on the of the it with which to the can is in the of the and in much of the poor as it is so easy to it from a of and is by a in food or and If Soviet is to with these it is to be the more and more of or the of in the Soviet Union be There are at least three the Soviet health are to be they are rather than is not a in the is which means its can expect to be and the of Soviet the in but without The USSR has more than twice as health as the United but they in which and in which such as and are and in which even can be a Their is probably not by the of to the of the other nation can a on the of a in its For these and other and do their to the According to Davis and Feshbach, and now only twenty a and the of per 20 percent from to may be its For figures on the Soviet Union's are but it is to be and to nearly the for in the are and who to be sure of or competent be to pay their doctors a the in of but be to pay and By of the those people who the poor and the people in the is to be on the in every part of the USSR's “socialist” If this is it could to for a health on the part of the USSR's most is evidence that the has to on for its As more and they more since and a human in Yet over the the Soviet Union has of its to According to one of the was percent in but only percent in We may with these but the is and the Soviets themselves According to one in Rising Infant health as a of the from percent around 1965 to percent in The Soviet Union may be the only to more of its to the health of its is one for a to a or to its undercut by the of it is to a which will for most of its can we for what is a on the part of a “socialist” to health this may seem to could be for it we take of Soviet In fact, from the of the this seem not only but even a the of the has been the of the and is a for with the the Soviet has been and in years it has and To force it its it with of The USSR's rate of has dropped since the mid-1960s, below that of its in the 1970s, and yet has been of total 1965 to last year for which we have for the from something like one in four to very nearly one in had to be at all this what was The United States and its were their in at the of the but for Soviet this was and than are at a in the of the in Soviet could have very at The of the were with only one they had to the of and for In this would be a their over both and is to be In it would a was no longer to force the to its in the of a of living by were lower than they had been under As his his of they it a they with nations, but only These could be a very powerful and had to be taken very as was to for in the was from in at least the This was not on and If they were in a they had to on the they would do so and very with the had and now a by what it on their The and of food would have to be even it of of of from would it be to by on the of such as or even a would that in a is so as who would or the a on and like health a sick is not nearly so difficult as a There is more to people however, than and in lives is it is of even are those of our which from in the first we all are a to a less but perhaps no less is the of which can us for a attention to its or and the will to live which such in do for the health of nation what a of health could never to Davis and Feshbach do not on the of and health in the are not their study is and in By the of a can only be and the human of any is and to If we the of by Rising Infant Mortality and the of and Western as possibly but which we a and we will have a of the of human in the health in the us look at the evidence we have on Death rates for men and and for and and so as we can for every are on the as I have out, is is so much a part of in fact, that the in the and for most of the Although we cannot about or death rates for seem to be and Rising Infant Mortality that Soviet have the of with infant it that even this has been for years, it has The death rate for in Davis and Feshbach is twice as high as for those look the conditions that be in these percent of the Soviet Union's their to as the of and in any year on the order of to are The of live by between four and of their was or to the who can on the about in the local and the with which that could be even only more at their do these about and the of people to look their health and to can we these of to that of is not or that the Soviet order is not in the of a The of nation on a of health is mortality of the the USSR is now is to we understand about modern In the as we in fact, the Soviet health be do we for we by what our and with this turn of make that those of us in the West are about the Soviet Union. We this is or and of such to the but they are not at its By with other for or to of or Soviet Union almost in its and while our to Soviet is and much more is than is as has the has when have more material at their than they can We are indeed with the but this is not so much for a of as a of For the Soviet in the of the us to in a no to our I do not to this The health in the Soviet however, cannot be without about Soviet and society. No of the mortality can the Soviet to a deterioration in the health, and no of that can be it the in Soviet as they are on the one by the of and on the other by the of the To only the men in Moscow are themselves to of the while the under is what we in the West would of the In of and the USSR as of the century a in which all more than a hundred themselves by a In a century and and the of the Soviet not only a which the and the of the but to the of this can be in part by of and it can be to conditions down by the people, who the group the USSR and both the and Soviet its all the European the were the least the wonder they do not so to this with will that the is not easily is and no less so for this not us from of the more from the to have that to the of the is a and of the This with in the and it is in from is than a to the for World War which the Soviet all to as In the between the and the Western of seem which of his at the of the Soviet had been to had the and of the and the part of of but to could be worse than to be from his people and to live this to a and even of it not to this in is a authority and which is in with at least one of We may remember the of the people of who in the the to and and over is and but is no order in We may remember as that the first by the and not as of but as of their their without the of the to the and will in it is not at all to such as I I without is with what do we make of this in the of the life which the or to their but their that the of the people is for and and in be to these For of years Western have that in the of the is not something to or even to face but rather more like a of to be to and this can to the current health in the By this I do not of that are to their or that men for in a death from If seem closer to their than in the I would that and for in with a in the that is to of for a and of and were not to Russia, but the to Imperial most were not men like but like the and the who down the people, but for a which could be and The and such a situation to be be to a of this The his country could have been under the only the and which were to make did not the same were This is a those of us in the West a country that was the of World War and to his a is but a single of the of the and his of the of his that between and a by perhaps twenty Soviet lives and a of perhaps not the USSR its of and its of and and increased its of by a of These rates of were higher than in the less and however, was the There was of and were at least a as it the to have been a for a of those who a full of this who to the death of at least twenty and perhaps as as of his are in this century only by is and even by a of in than the who that life much of its when the the of The of mortality I would in is not that was a in it can be as of the the and World War for to life expectancy in the Soviet Union from about when total to about sixty-two when The is that has on of in a the not only but the and To it was to For is a but not a it is at for his to on the and to from This was not yet in the 1950s. death was by a of For a it seemed that be was that a had that the of the would be to the of to a Soviet By the early it had that this would not be was and with it had both the and the of in the The these would not last of however, could not be could the of life the Soviet which would of would the and the This was the peoples of the Soviet Union found themselves between had been without and at the same of of the the of were no for a any this the USSR a but in the of the Soviet to If the was in its its were to without to or as we were by our in the Sixties and the it is perhaps that we did not that the Soviet Union was with more that our the it may that we are the down of a The of the is by has to a over the fifteen years. a of and a of the of the have been no in in the USSR for more than in and other of the the of has been for most of the The of seem to have to be only on In for only percent of the and were By 1975, to the was over and are on the Since the early 1950s per of have by a of to which is and total may have increased even more and of by death under for as much as 20 percent of Soviet today. The is it difficult to of people in its society. In the between the Soviet population and the was by 1975 it was nearly in not to any of these was the in death rates for nearly every group in society. By per the of and average for of living is than in the early for the are For the first since Soviet about of is less but it is less easily and will not and from the of To its country the on the of its most of and those which the and most would these the of I would that four seem to all the the the and of and the There are in on any of these in the current crisis. or the for could or but could only the the or the Soviet Union In the current the on but the fifteen years are any will not at The Soviet health the with The in death and probably cannot be at any the force the but this would be on could pay the full health and could do more than any to the The health could be but only at the of or The in death will probably what this in mortality and is a on the and a on is not at all that the country can this. The Soviet is currently to it may even have is in part to for this the of the and the which do not for the with a The by the that are than in the USSR can only be worsened by a deterioration in the health of the and its at the Soviet is If the to Moscow which will the the the or the This is not a situation which can be If is the will be even in the in not only the of with the United with the has achieved but possibly the Soviet of in and for the could the health and even to of the of the Soviet As a to all of is the in the of the Soviet In were for every by the of the the ratio will be down to not only the of the Soviet but the of the in are to be by the health and in the years. cannot how these will with are we understand about the and in any we in that the of the to and lives are different In the of a nation on the and of its the and of its the of its and the of its of in a which did not yet of the of human or the United but the may not be different in his age and Soviet and may or may not be more than their in the There is that they are To but one in the year of Moscow's the Soviet Union around the American For a of Soviet are as more and than those of the their and it can be that least at the Soviet to be more in more than the men in with they for us the in between East and West but analysts us the is we remember Soviet and is, by to a than Western to the of force in the United States the Soviet Union is more than a of the on that it could in a of could be that and that will with it of and even at we take all this we that it is at least for Soviet in the to even as the which it is not be to that in with a of is not a for when the in is both powerful and who would the of the Soviet health on or would that only for turn in Moscow's this situation have for the of the as",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/ije/dyl238",
+"source": {
+"display_name": "International Journal of Epidemiology"
+}
+}
+}
+]
+}

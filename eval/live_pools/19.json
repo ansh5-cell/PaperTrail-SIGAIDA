@@ -1,0 +1,2505 @@
+{
+"question": "What caused the Younger Dryas cold period?",
+"terms": [
+"younger",
+"dryas",
+"cold",
+"period"
+],
+"required": [
+"younger",
+"dryas",
+"cold",
+"period"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2181472041",
+"title": "Multiple causes of the Younger Dryas cold period",
+"publication_year": 2015,
+"cited_by_count": 185,
+"doi": "https://doi.org/10.1038/ngeo2557",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "H. Renssen"
+}
+},
+{
+"author": {
+"display_name": "Aurélien Mairesse"
+}
+},
+{
+"author": {
+"display_name": "Hugues Goosse"
+}
+},
+{
+"author": {
+"display_name": "Pierre Mathiot"
+}
+},
+{
+"author": {
+"display_name": "Oliver Heiri"
+}
+},
+{
+"author": {
+"display_name": "Didier M. Roche"
+}
+},
+{
+"author": {
+"display_name": "Kerim H. Nisancioglu"
+}
+},
+{
+"author": {
+"display_name": "Paul J. Valdes"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/ngeo2557",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W1984069597",
+"title": "Rapid oceanic and atmospheric changes during the Younger Dryas cold period",
+"publication_year": 2009,
+"cited_by_count": 408,
+"doi": "https://doi.org/10.1038/ngeo439",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jostein Bakke"
+}
+},
+{
+"author": {
+"display_name": "Øyvind Lie"
+}
+},
+{
+"author": {
+"display_name": "Einar Heegaard"
+}
+},
+{
+"author": {
+"display_name": "Trond Dokken"
+}
+},
+{
+"author": {
+"display_name": "Gerald H. Haug"
+}
+},
+{
+"author": {
+"display_name": "Hilary Helen Birks"
+}
+},
+{
+"author": {
+"display_name": "Peter Dulski"
+}
+},
+{
+"author": {
+"display_name": "Trygve S. Nilsen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/ngeo439",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2154425567",
+"title": "An abrupt wind shift in western Europe at the onset of the Younger Dryas cold period",
+"publication_year": 2008,
+"cited_by_count": 370,
+"doi": "https://doi.org/10.1038/ngeo263",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Achim Brauer"
+}
+},
+{
+"author": {
+"display_name": "Gerald H. Haug"
+}
+},
+{
+"author": {
+"display_name": "Peter Dulski"
+}
+},
+{
+"author": {
+"display_name": "Daniel M. Sigman"
+}
+},
+{
+"author": {
+"display_name": "Jörg F. W. Negendank"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/ngeo263",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2011654501",
+"title": "Putting the Younger Dryas cold event into context",
+"publication_year": 2010,
+"cited_by_count": 348,
+"doi": "https://doi.org/10.1016/j.quascirev.2010.02.019",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wallace S. Broecker"
+}
+},
+{
+"author": {
+"display_name": "George H. Denton"
+}
+},
+{
+"author": {
+"display_name": "Richard Lawrence Edwards"
+}
+},
+{
+"author": {
+"display_name": "Hai Cheng"
+}
+},
+{
+"author": {
+"display_name": "Richard B. Alley"
+}
+},
+{
+"author": {
+"display_name": "Aaron E. Putnam"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.quascirev.2010.02.019",
+"source": {
+"display_name": "Quaternary Science Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W1975697763",
+"title": "Arctic freshwater forcing of the Younger Dryas cold reversal",
+"publication_year": 2005,
+"cited_by_count": 366,
+"doi": "https://doi.org/10.1038/nature03617",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lev Tarasov"
+}
+},
+{
+"author": {
+"display_name": "W. R. Peltier"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nature03617",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2110116713",
+"title": "The Younger Dryas cold interval as viewed from central Greenland",
+"publication_year": 2000,
+"cited_by_count": 1142,
+"doi": "https://doi.org/10.1016/s0277-3791(99)00062-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Richard B. Alley"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0277-3791(99)00062-1",
+"source": {
+"display_name": "Quaternary Science Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W1597888181",
+"title": "The Younger Dryas: Cold, Cold Everywhere?",
+"publication_year": 2000,
+"cited_by_count": 25,
+"doi": "https://doi.org/10.1126/science.290.5490.285",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Donald T. Rodbell"
+}
+}
+],
+"abstract": "During the Younger Dryas (YD) period, climatic conditions returned to near full glacial conditions for about 1000 years, midway through the transition from the last glacial period to the present interglacial. This event has fascinated Earth scientists because it demonstrates a relatively recent instability in regional and possibly global climate. Evidence for this event was first documented in glacial deposits and pollen records from Scandinavia (1), which revealed a reexpansion of ice and a brief return of Dryas octopetala, a cold-tolerant flower, to the landscape. Subsequent marine and ice-core evidence has demonstrated a YD cooling in and around much of the North Atlantic (2).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.290.5490.285",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W1963551362",
+"title": "The younger dryas cold spell—a quest for causes",
+"publication_year": 1990,
+"cited_by_count": 103,
+"doi": "https://doi.org/10.1016/0031-0182(90)90063-d",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wolfgang Berger"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0031-0182(90)90063-d",
+"source": {
+"display_name": "Palaeogeography Palaeoclimatology Palaeoecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2782303561",
+"title": "Opening of glacial Lake Agassiz’s eastern outlets by the start of the Younger Dryas cold period",
+"publication_year": 2018,
+"cited_by_count": 106,
+"doi": "https://doi.org/10.1130/g39501.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David J. Leydet"
+}
+},
+{
+"author": {
+"display_name": "Anders E. Carlson"
+}
+},
+{
+"author": {
+"display_name": "James T. Teller"
+}
+},
+{
+"author": {
+"display_name": "Andrew Breckenridge"
+}
+},
+{
+"author": {
+"display_name": "Aaron M. Barth"
+}
+},
+{
+"author": {
+"display_name": "David J. Ullman"
+}
+},
+{
+"author": {
+"display_name": "Gaylen Sinclair"
+}
+},
+{
+"author": {
+"display_name": "Glenn A. Milne"
+}
+},
+{
+"author": {
+"display_name": "Joshua Cuzzone"
+}
+},
+{
+"author": {
+"display_name": "Marc W. Caffee"
+}
+}
+],
+"abstract": "The Younger Dryas (12.9 ± 0.1 to 11.7 ± 0.1 ka) was a return to cold conditions in the Northern Hemisphere during the last deglaciation. This climatic event was hypothesized to have been caused by a change in glacial Lake Agassiz (north-central North America) overflow from its routing to the Gulf of Mexico to an easterly route to the North Atlantic due to Laurentide ice-sheet retreat from the Lake Superior basin, which caused a reduction in Atlantic meridional overturning circulation. Alternative models argue that Lake Agassiz triggered the Younger Dryas via northwestward routing to the Arctic Ocean. We present new 10Be surface exposure ages that directly date ice retreat from eastern Lake Agassiz outlets and show that the area was ice free at the onset of the Younger Dryas. The southernmost eastern channels opened at 14.0 ± 0.4 ka and 13.6 ± 0.2 ka, but an ice-free route through the Lake Superior basin only opened after 13.5 ± 0.5 ka. The main eastern channel to the eastern Great Lakes and North Atlantic opened at 13.0 ± 0.1 ka to 12.7 ± 0.3 ka. This channel opening was concurrent with decreased runoff to the Gulf of Mexico and increased runoff through the lower Great Lakes to the Gulf of St. Lawrence and North Atlantic. Gulf of St. Lawrence runoff records and isostatic-rebound modeling suggest eastern outlet abandonment at ca. 12.2 ka, with possible northwestward routing of runoff. Our results confirm that Lake Agassiz overflow could have been routed eastward to the North Atlantic at the Younger Dryas onset and caused the canonical abrupt climate change event.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1130/g39501.1",
+"source": {
+"display_name": "Geology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2799641219",
+"title": "Warm summers during the Younger Dryas cold reversal",
+"publication_year": 2018,
+"cited_by_count": 183,
+"doi": "https://doi.org/10.1038/s41467-018-04071-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Frederik Schenk"
+}
+},
+{
+"author": {
+"display_name": "Minna Väliranta"
+}
+},
+{
+"author": {
+"display_name": "Francesco Muschitiello"
+}
+},
+{
+"author": {
+"display_name": "Lev Tarasov"
+}
+},
+{
+"author": {
+"display_name": "Maija Heikkilä"
+}
+},
+{
+"author": {
+"display_name": "Svante Björck"
+}
+},
+{
+"author": {
+"display_name": "Jenny Brandefelt"
+}
+},
+{
+"author": {
+"display_name": "Arne V. Johansson"
+}
+},
+{
+"author": {
+"display_name": "Jens-Öve Näslund"
+}
+},
+{
+"author": {
+"display_name": "Barbara Wohlfarth"
+}
+}
+],
+"abstract": "The Younger Dryas (YD) cold reversal interrupts the warming climate of the deglaciation with global climatic impacts. The sudden cooling is typically linked to an abrupt slowdown of the Atlantic Meridional Overturning Circulation (AMOC) in response to meltwater discharges from ice sheets. However, inconsistencies regarding the YD-response of European summer temperatures have cast doubt whether the concept provides a sufficient explanation. Here we present results from a high-resolution global climate simulation together with a new July temperature compilation based on plant indicator species and show that European summers remain warm during the YD. Our climate simulation provides robust physical evidence that atmospheric blocking of cold westerly winds over Fennoscandia is a key mechanism counteracting the cooling impact of an AMOC-slowdown during summer. Despite the persistence of short warm summers, the YD is dominated by a shift to a continental climate with extreme winter to spring cooling and short growing seasons.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41467-018-04071-5",
+"source": {
+"display_name": "Nature Communications"
+}
+}
+},
+{
+"id": "https://openalex.org/W2126089164",
+"title": "What Caused the Younger Dryas Cold Event?",
+"publication_year": 2010,
+"cited_by_count": 86,
+"doi": "https://doi.org/10.1130/focus042010.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anders E. Carlson"
+}
+}
+],
+"abstract": "The Younger Dryas Cold Event (ca. 12.9–11.6 ka) has long been viewed as the canonical abrupt climate event ([Fig. 1][1]). The North Atlantic region cooled during this interval with a weakening of Northern Hemisphere monsoon strength. The reduction in northward heat transport warmed the Southern",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1130/focus042010.1",
+"source": {
+"display_name": "Geology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4293582989",
+"title": "Absolute and radiocarbon chronologies of the Younger Dryas cold period",
+"publication_year": 2003,
+"cited_by_count": 2,
+"doi": null,
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Édouard Bard"
+}
+},
+{
+"author": {
+"display_name": "Bernd Kromer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://hal.science/hal-03763225",
+"source": {
+"display_name": "HAL"
+}
+}
+},
+{
+"id": "https://openalex.org/W1624931765",
+"title": "Was the Younger Dryas Triggered by a Flood?",
+"publication_year": 2006,
+"cited_by_count": 259,
+"doi": "https://doi.org/10.1126/science.1123253",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wallace S. Broecker"
+}
+}
+],
+"abstract": "As Earth's surface warmed at the end of the last glacial period, the Laurentide ice sheet that covered much of North America retreated and a vast melt water lake—Lake Agassiz—formed in the area of today's Great Lakes. But the transition from glacial to interglacial conditions was not smooth: Between ∼12,900 and ∼11,500 years ago, cold conditions returned during the Younger Dryas.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1123253",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W1974789843",
+"title": "Ocean lead at the termination of the Younger Dryas cold spell",
+"publication_year": 2013,
+"cited_by_count": 86,
+"doi": "https://doi.org/10.1038/ncomms2686",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christof Pearce"
+}
+},
+{
+"author": {
+"display_name": "Marit‐Solveig Seidenkrantz"
+}
+},
+{
+"author": {
+"display_name": "Antoon Kuijpers"
+}
+},
+{
+"author": {
+"display_name": "Guillaume Massé"
+}
+},
+{
+"author": {
+"display_name": "N.F. Reynisson"
+}
+},
+{
+"author": {
+"display_name": "Søren Munch Kristiansen"
+}
+}
+],
+"abstract": "The Younger Dryas (YD) cold interval is one of the most abrupt climate events of Earth's recent history. The origin of this rapid, severe cooling episode is still widely debated, but it was probably triggered by a large freshwater influx to the North Atlantic resulting in disruption of the Atlantic Meridional Overturning Circulation. The YD termination, despite having been even more abrupt than the onset has, however, received significantly less attention. Here using multi-proxy data from a high-resolution marine sediment record, we present evidence for a gradual decrease of the Labrador Current influence, northward migration of the Gulf Stream oceanic front and a rapid decline of sea-ice cover at the YD termination. Our data indicate a stepwise sequence of events with changes in ocean circulation clearly preceding those in atmospheric conditions, in contrast to the hitherto commonly assumed single-event rapid climatic shift at the YD-Holocene transition.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/ncomms2686",
+"source": {
+"display_name": "Nature Communications"
+}
+}
+},
+{
+"id": "https://openalex.org/W2004732768",
+"title": "High concentration of atmospheric 14C during the Younger Dryas cold episode",
+"publication_year": 1995,
+"cited_by_count": 245,
+"doi": "https://doi.org/10.1038/377414a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tomasz Goślar"
+}
+},
+{
+"author": {
+"display_name": "Maurice Arnold"
+}
+},
+{
+"author": {
+"display_name": "Édouard Bard"
+}
+},
+{
+"author": {
+"display_name": "Tadeusz Kuc"
+}
+},
+{
+"author": {
+"display_name": "Mieczysław F. Pazdur"
+}
+},
+{
+"author": {
+"display_name": "Magdalena Rałska-Jasiewiczowa"
+}
+},
+{
+"author": {
+"display_name": "Kazimierz Różański"
+}
+},
+{
+"author": {
+"display_name": "Nadine Tisnérat‐Laborde"
+}
+},
+{
+"author": {
+"display_name": "Adam Walanus"
+}
+},
+{
+"author": {
+"display_name": "Bogumił Wicik"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/377414a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2051087039",
+"title": "Global Younger Dryas?",
+"publication_year": 1995,
+"cited_by_count": 202,
+"doi": "https://doi.org/10.1016/1040-6182(95)00049-o",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dorothy M. Peteet"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/1040-6182(95)00049-o",
+"source": {
+"display_name": "Quaternary International"
+}
+}
+},
+{
+"id": "https://openalex.org/W4211061886",
+"title": "The younger dryas cold spell—a quest for causes",
+"publication_year": 1990,
+"cited_by_count": 49,
+"doi": "https://doi.org/10.1016/0921-8181(90)90018-8",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wolfgang Berger"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0921-8181(90)90018-8",
+"source": {
+"display_name": "Global and Planetary Change"
+}
+}
+},
+{
+"id": "https://openalex.org/W2033994827",
+"title": "Routing of meltwater from the Laurentide Ice Sheet during the Younger Dryas cold episode",
+"publication_year": 1989,
+"cited_by_count": 746,
+"doi": "https://doi.org/10.1038/341318a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wallace S. Broecker"
+}
+},
+{
+"author": {
+"display_name": "James P. Kennett"
+}
+},
+{
+"author": {
+"display_name": "B. P. Flower"
+}
+},
+{
+"author": {
+"display_name": "James T. Teller"
+}
+},
+{
+"author": {
+"display_name": "S.E. Trumbore"
+}
+},
+{
+"author": {
+"display_name": "Georges Bonani"
+}
+},
+{
+"author": {
+"display_name": "W. Wölfli"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/341318a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2091376824",
+"title": "The Atmosphere During the Younger Dryas",
+"publication_year": 1993,
+"cited_by_count": 286,
+"doi": "https://doi.org/10.1126/science.261.5118.195",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul A. Mayewski"
+}
+},
+{
+"author": {
+"display_name": "L. David Meeker"
+}
+},
+{
+"author": {
+"display_name": "Sallie I. Whitlow"
+}
+},
+{
+"author": {
+"display_name": "Mark S. Twickler"
+}
+},
+{
+"author": {
+"display_name": "M. C. Morrison"
+}
+},
+{
+"author": {
+"display_name": "Richard B. Alley"
+}
+},
+{
+"author": {
+"display_name": "Peter Bloomfield"
+}
+},
+{
+"author": {
+"display_name": "K. C. Taylor"
+}
+}
+],
+"abstract": "One of the most dramatic climate change events observed in marine and ice core records is the Younger Dryas, a return to near-glacial conditions that punctuated the last deglaciation. High-resolution, continuous glaciochemical records, newly retrieved from central Greenland, record the chemical composition of the arctic atmosphere at this time. This record shows that both the onset and the termination of the Younger Dryas occurred within 10 to 20 years and that massive, frequent, and short-term (decadal or less) changes in atmospheric composition occurred throughout this event. Changes in atmospheric composition are attributable to changes in the size of the polar atmospheric cell and resultant changes in source regions and to the growth and decay of continental biogenic source regions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.261.5118.195",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2009729800",
+"title": "A modeling study of oceanic nitrous oxide during the Younger Dryas cold period",
+"publication_year": 2003,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1029/2002gl016418",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Beat Goldstein"
+}
+},
+{
+"author": {
+"display_name": "Fortunat Joos"
+}
+},
+{
+"author": {
+"display_name": "Thomas F. Stocker"
+}
+}
+],
+"abstract": "The marine production, cycling, and air‐sea gas exchange of nitrous oxide (N2O) are simulated in a coupled climate‐biogeochemical model of reduced complexity. The model gives a good representation of the large‐scale features of the observed oceanic N2O distribution and emissions to the atmosphere. The transient behavior of the model is tested for the Younger Dryas (Y‐D) cold period (12,700–11,550 BP), which is simulated by releasing a freshwater pulse into the North Atlantic, causing a temporary collapse of the model's Atlantic thermohaline circulation (THC). A temporary drop in atmospheric N2O of about 10 ppb results, while ice‐core measurements show a total drop of 25 to 30 ppb. This suggests that terrestrial changes have also contributed to the observed variations. The main cause of the modeled reduction in atmospheric N2O is increased oceanic storage in the short‐term and a reduction of new production in the long‐term due to increased stratification.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2002gl016418",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2106102617",
+"title": "Meltwater routing and the Younger Dryas",
+"publication_year": 2012,
+"cited_by_count": 217,
+"doi": "https://doi.org/10.1073/pnas.1207381109",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alan Condron"
+}
+},
+{
+"author": {
+"display_name": "Peter R. Winsor"
+}
+}
+],
+"abstract": "The Younger Dryas--the last major cold episode on Earth--is generally considered to have been triggered by a meltwater flood into the North Atlantic. The prevailing hypothesis, proposed by Broecker et al. [1989 Nature 341:318-321] more than two decades ago, suggests that an abrupt rerouting of Lake Agassiz overflow through the Great Lakes and St. Lawrence Valley inhibited deep water formation in the subpolar North Atlantic and weakened the strength of the Atlantic Meridional Overturning Circulation (AMOC). More recently, Tarasov and Peltier [2005 Nature 435:662-665] showed that meltwater could have discharged into the Arctic Ocean via the Mackenzie Valley ~4,000 km northwest of the St. Lawrence outlet. Here we use a sophisticated, high-resolution, ocean sea-ice model to study the delivery of meltwater from the two drainage outlets to the deep water formation regions in the North Atlantic. Unlike the hypothesis of Broecker et al., freshwater from the St. Lawrence Valley advects into the subtropical gyre ~3,000 km south of the North Atlantic deep water formation regions and weakens the AMOC by <15%. In contrast, narrow coastal boundary currents efficiently deliver meltwater from the Mackenzie Valley to the deep water formation regions of the subpolar North Atlantic and weaken the AMOC by >30%. We conclude that meltwater discharge from the Arctic, rather than the St. Lawrence Valley, was more likely to have triggered the Younger Dryas cooling.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1073/pnas.1207381109",
+"source": {
+"display_name": "Proceedings of the National Academy of Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W1999459484",
+"title": "Cold climatic episode of Younger Dryas age in Tierra del Fuego",
+"publication_year": 1987,
+"cited_by_count": 176,
+"doi": "https://doi.org/10.1038/328609a0",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Calvin J. Heusser"
+}
+},
+{
+"author": {
+"display_name": "Jorge Oscar Rabassa"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/328609a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2059699700",
+"title": "The abrupt termination of the Younger Dryas climate event",
+"publication_year": 1989,
+"cited_by_count": 849,
+"doi": "https://doi.org/10.1038/339532a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "W. Dansgaard"
+}
+},
+{
+"author": {
+"display_name": "James W. C. White"
+}
+},
+{
+"author": {
+"display_name": "S. J. Johnsen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/339532a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2011210753",
+"title": "The Younger Dryas in the Eastern Mediterranean",
+"publication_year": 1995,
+"cited_by_count": 150,
+"doi": "https://doi.org/10.1016/0277-3791(95)00069-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sytze Bottema"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0277-3791(95)00069-0",
+"source": {
+"display_name": "Quaternary Science Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2105912681",
+"title": "Prolonged wet period in the southwestern United States through the Younger Dryas",
+"publication_year": 2003,
+"cited_by_count": 138,
+"doi": "https://doi.org/10.1130/g19957.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Victor James Polyak"
+}
+},
+{
+"author": {
+"display_name": "Jessica B. T. Rasmussen"
+}
+},
+{
+"author": {
+"display_name": "Yemane Asmerom"
+}
+}
+],
+"abstract": "The Younger Dryas was one of the more dramatic climatic transitions ever recorded. How these types of climatic shifts are expressed in continental interiors is of primary scientific interest and of vital societal concern. Here we present a speleothem-based absolutely dated record (using uranium-series data) of climate change for the southwestern United States from growth chronology of multiple speleothems. The stalagmite growth represents the onset of wetter climate (12,500 yr B.P.) soon after the start of the Younger Dryas; the wetter climate persisted a millennium beyond the termination of the Younger Dryas. This wet cycle is likely related to a more southern positioning of the polar jet stream in response to cooler Northern Hemisphere climate. The end of the wet period coincides with the peak of the Holocene summer insolation maximum ca. 10,500 yr B.P. The Ållerød (prior to the Younger Dryas), which corresponds to Clovis occupation in the southwestern United States, was drier in comparison and seems in line with a climatic contribution to megafauna extinction.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1130/g19957.1",
+"source": {
+"display_name": "Geology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2095512616",
+"title": "Timing of the Antarctic cold reversal and the atmospheric CO2 increase with respect to the Younger Dryas Event",
+"publication_year": 1997,
+"cited_by_count": 234,
+"doi": "https://doi.org/10.1029/97gl02658",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas Blunier"
+}
+},
+{
+"author": {
+"display_name": "Jakob Schwander"
+}
+},
+{
+"author": {
+"display_name": "B. Stauffer"
+}
+},
+{
+"author": {
+"display_name": "Thomas F. Stocker"
+}
+},
+{
+"author": {
+"display_name": "A. Dällenbach"
+}
+},
+{
+"author": {
+"display_name": "Andreas Indermuehle"
+}
+},
+{
+"author": {
+"display_name": "Jürg Tschumi"
+}
+},
+{
+"author": {
+"display_name": "J. Chappellaz"
+}
+},
+{
+"author": {
+"display_name": "Dominique Raynaud"
+}
+},
+{
+"author": {
+"display_name": "Jean-Marc Barnola"
+}
+}
+],
+"abstract": "The transition from the Last Glacial to the Holocene is a key period for understanding the mechanisms of global climate change. Ice cores from the large polar ice sheets provide a wealth of information with good time resolution for this period. However, interactions between the two hemispheres can only be investigated if ice core records from Greenland and Antarctica can be synchronised accurately and reliably. The atmospheric methane concentration shows large and very fast changes during this period. These variations are well suited for a synchronisation of the age scales of ice cores from Greenland and Antarctica. Here we confirm the proposed lead of the Antarctic Cold Reversal on the Younger Dryas cold event. The Antarctic cooling precedes the Younger Dryas by at least 1.8 kyr. This suggests that northern and southern hemispheres were in anti‐phase during the Younger Dryas cold event. A further result of the synchronisation is that the long‐term glacial‐interglacial increase of atmospheric CO2 was not interrupted during the Younger Dryas event and that atmospheric CO2 changes are not necessarily dominated by changes in the North Atlantic circulation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/97gl02658",
+"source": {
+"display_name": "Geophysical Research Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W3083871944",
+"title": "Changing winter conditions in the Alps during the Younger Dryas cold period",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5194/egusphere-egu2020-12049",
+"type": "conference-abstract",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gabriella Koltai"
+}
+},
+{
+"author": {
+"display_name": "Christoph Spötl"
+}
+},
+{
+"author": {
+"display_name": "Hai Cheng"
+}
+}
+],
+"abstract": "The Younger Dryas (YD, GS-1) is the latest of the canonical millennial-scale stadials of the last glacial period. Proxy data from terrestrial archives point to a climate dominated by extreme seasonality and continentality across Europe. YD summers were characterised by large meridional temperature gradients and remained quite warm despite the prominent slowdown of the Atlantic Meridional Overturning Circulation. The few available winter proxy records point to cold and dry winters. In the Alps, the YD was characterised by the last major glacier advance and the development of rock glaciers. Dating these cryogenic geomorphological features, however, is associated with substantial uncertainties. A new type of secondary carbonate archive (coarsely crystalline cryogenic cave carbonates, or CCCcoarse) has received increasing attention as a promising quantitative cryogenic indicator for the shallow subsurface environment. CCCcoarse are found in karst caves and their formation is directly linked to thawing of perennial cave ice and U-series disequilibrium methods allow to date these events at high precision. CCCcoarse formed during the YD were found in three caves covering an approximately 170 km-long SW-NE transect. The entrance of Cioccherloch cave is located at 2245 m in the Dolomites; Frauenofen opens in the Tennengebirge at 1635 m, while the third cave, Großes Almbergloch, is situated in Totes Gebirge at an elevation of 1475 m. The thermal regime in Cioccherloch reflects the ambient mean annual air temperature, while the cave microclimate of Frauenofen and Großes Almbergloch is partially influenced by cold air intrusions in winter. 230Th dating of twenty-two CCCcoarse samples demonstrates that perennial ice was present in these caves during the first part of the YD, and Großes Almbergloch, Cioccherloch and Frauenofen warmed to 0°C at 12.32 ±0.09, 12.20 ±0.09, and 12.01 ±0.04 ka BP (weighted means), respectively, initiating slow thawing of cave ice bodies. Due to the partial cold trap behaviour of Frauenofen and Großes Almbergloch, a delay in cave ice demise and thus CCCcoarse formation is likely. This and the higher elevation could explain the centennial lag observed in CCCcoarse deposition in Frauenofen compared to Großes Almbergloch. The change in the thermal condition of these caves commencing at ~12.3 ±0.1 ka BP is attributed to a change in the winter climate in the Alps, from dry to snow-rich and/or from extremely cold to milder winters. A snowpack could effectively insulate the shallow subsurface from the YD winter coldness, allowing the subsurface to slowly warm. The timing of this warming of the subsurface coincides with the mid-YD transition recorded in other archives across Europe (e.g., Meerfelder Maar, central Germany; El Soplao cave, northern Spain) and corroborates the hypothesis of a northward movement of the Westerlies during the mid-YD, bringing warmer air and moisture to the Alps. Our study also demonstrates that the interpretation of CCCcoarse data requires a sound understanding of the cave geometry and the resulting mode of air exchange, since both the onset of perennial ice build-up and the eventual thawing may lag the atmospheric forcing outside the cave.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5194/egusphere-egu2020-12049",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2312644202",
+"title": "North Atlantic Deep Water and climate variability during the Younger Dryas cold period",
+"publication_year": 2011,
+"cited_by_count": 24,
+"doi": "https://doi.org/10.1130/g31376.1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aurora C. Elmore"
+}
+},
+{
+"author": {
+"display_name": "James D. Wright"
+}
+}
+],
+"abstract": "The Younger Dryas, the last large millennial-scale climate oscillation (12.9–11.6 ka), has been widely attributed to a massive meltwater discharge event that disrupted ocean circulation and plunged the circum–North Atlantic back into a near-glacial state. Low-resolution deep-water reconstructions indicate lower North Atlantic Deep Water (NADW) production during the Younger Dryas, though the Δ14C record requires some deep-water production. Herein, we reconstruct deep-water mass variations using a southern Gardar Drift sediment core with an expanded Younger Dryas section. We show that southern-sourced water invaded the deep North Atlantic to start the Younger Dryas, but was replaced by NADW within 500 yr. Southern-sourced waters briefly reappeared at the end of the Younger Dryas. These deep-water reorganizations to start and end the Younger Dryas suggest that increased meltwater fluxes were limited temporally and focused on regions where deep-water convection occurred during the deglaciation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1130/g31376.1",
+"source": {
+"display_name": "Geology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2136977988",
+"title": "Geochemical proxies of North American freshwater routing during the Younger Dryas cold event",
+"publication_year": 2007,
+"cited_by_count": 223,
+"doi": "https://doi.org/10.1073/pnas.0611313104",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anders E. Carlson"
+}
+},
+{
+"author": {
+"display_name": "Peter U. Clark"
+}
+},
+{
+"author": {
+"display_name": "Brian A. Haley"
+}
+},
+{
+"author": {
+"display_name": "Gary P. Klinkhammer"
+}
+},
+{
+"author": {
+"display_name": "Kathleen R. Simmons"
+}
+},
+{
+"author": {
+"display_name": "Edward J. Brook"
+}
+},
+{
+"author": {
+"display_name": "Katrin J. Meißner"
+}
+}
+],
+"abstract": "The Younger Dryas cold interval represents a time when much of the Northern Hemisphere cooled from approximately 12.9 to 11.5 kiloyears B.P. The cause of this event, which has long been viewed as the canonical example of abrupt climate change, was initially attributed to the routing of freshwater to the St. Lawrence River with an attendant reduction in Atlantic meridional overturning circulation. However, this mechanism has recently been questioned because current proxies and dating techniques have been unable to confirm that eastward routing with an increase in freshwater flux occurred during the Younger Dryas. Here we use new geochemical proxies (DeltaMg/Ca, U/Ca, and (87)Sr/(86)Sr) measured in planktonic foraminifera at the mouth of the St. Lawrence estuary as tracers of freshwater sources to further evaluate this question. Our proxies, combined with planktonic delta(18)O(seawater) and delta(13)C, confirm that routing of runoff from western Canada to the St. Lawrence River occurred at the start of the Younger Dryas, with an attendant increase in freshwater flux of 0.06 +/- 0.02 Sverdrup (1 Sverdrup = 10(6) m(3).s(-1)). This base discharge increase is sufficient to have reduced Atlantic meridional overturning circulation and caused the Younger Dryas cold interval. In addition, our data indicate subsequent fluctuations in the freshwater flux to the St. Lawrence River of approximately 0.06-0.12 Sverdrup, thus explaining the variability in the overturning circulation and climate during the Younger Dryas.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1073/pnas.0611313104",
+"source": {
+"display_name": "Proceedings of the National Academy of Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2063829138",
+"title": "The Allerød‐Bølling complex and the Younger Dryas cold period of the southern Kattegat",
+"publication_year": 1996,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1080/11035899609546389",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kjell Nordberg"
+}
+},
+{
+"author": {
+"display_name": "Helene Bergsten"
+}
+},
+{
+"author": {
+"display_name": "Ingemar Cato"
+}
+},
+{
+"author": {
+"display_name": "Eystein Jansen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/11035899609546389",
+"source": {
+"display_name": "GFF"
+}
+}
+},
+{
+"id": "https://openalex.org/W1897519172",
+"title": "14C and Other Parameters During the Younger Dryas Cold Phase",
+"publication_year": 1980,
+"cited_by_count": 48,
+"doi": "https://doi.org/10.1017/s0033822200009590",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "H. Oeschger"
+}
+},
+{
+"author": {
+"display_name": "Max Welten"
+}
+},
+{
+"author": {
+"display_name": "Ulrich Eicher"
+}
+},
+{
+"author": {
+"display_name": "Markus Möll"
+}
+},
+{
+"author": {
+"display_name": "Trudi Riesen"
+}
+},
+{
+"author": {
+"display_name": "U. Siegenthaler"
+}
+},
+{
+"author": {
+"display_name": "Samuel Wegmüller"
+}
+}
+],
+"abstract": "Pollen analysis as well as18O/16O results on lake marl show that the Younger Dryas climatic period, between about 11,000 and 10,300 bp, was the last vigorous cold phase of the Würm Glacial. Detailed14C analyses from a peat bog near Wachseldorn (Switzerland) point to a14C anomaly in this period. Further indication of a14C anomaly is given by the observation that, during the Younger Dryas period, the sedimentation rates in several lakes apparently were higher than in adjacent periods; an explanation might be that the14C time scale was compressed between 11,000 and 10,000 bp,ie, the atmospheric14C/C ratio varied. If real, this suggested14C variation would probably be connected to the climatic events during this transition period from Later Glacial to Postglacial.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s0033822200009590",
+"source": {
+"display_name": "Radiocarbon"
+}
+}
+},
+{
+"id": "https://openalex.org/W148238071",
+"title": "Rapid oceanic and atmospheric changes at the end of the Younger Dryas cold period",
+"publication_year": 2009,
+"cited_by_count": 1,
+"doi": null,
+"type": "conference-abstract",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jostein Bakke"
+}
+},
+{
+"author": {
+"display_name": "Ø. Lie"
+}
+},
+{
+"author": {
+"display_name": "Einar Heegaard"
+}
+},
+{
+"author": {
+"display_name": "Trond Dokken"
+}
+},
+{
+"author": {
+"display_name": "Gerald H. Haug"
+}
+},
+{
+"author": {
+"display_name": "Hilary Helen Birks"
+}
+},
+{
+"author": {
+"display_name": "Peter Dulski"
+}
+},
+{
+"author": {
+"display_name": "Tine Nilsen"
+}
+}
+],
+"abstract": "(1) Bjerknes Centre for Climate Research, Allegaten 55, N-5007 Bergen, Norway, (2) Department of Geography, University of Bergen, Fosswinckelsgt 6, N-5020 Bergen, Norway, (3) Department of Biology, University of Bergen, Allegaten 41, N-5007 Bergen, Norway, (4) Geological Institute, Department of Earth Sciences, ETH Zurich, CH-8092 Zurich, Switzerland, (5) Section 3.3., GeoForschungsZentrum Potsdam, Telegrafenberg, D-14473 Potsdam, Germany, (6) Department of Mathematics, University of Bergen, Johannes Brunsgate 12, N-5008 Bergen, Norway",
+"primary_location": {
+"landing_page_url": "https://meetingorganizer.copernicus.org/EGU2009/EGU2009-14016.pdf",
+"source": {
+"display_name": "EGU General Assembly Conference Abstracts"
+}
+}
+},
+{
+"id": "https://openalex.org/W1983203580",
+"title": "The Younger Dryas and the Sea of Ancient Ice",
+"publication_year": 2008,
+"cited_by_count": 145,
+"doi": "https://doi.org/10.1016/j.yqres.2008.03.002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Raymond S. Bradley"
+}
+},
+{
+"author": {
+"display_name": "John England"
+}
+}
+],
+"abstract": "We propose that prior to the Younger Dryas period, the Arctic Ocean supported extremely thick multi-year fast ice overlain by superimposed ice and firn. We re-introduce the historical term paleocrystic ice to describe this. The ice was independent of continental (glacier) ice and formed a massive floating body trapped within the almost closed Arctic Basin, when sea-level was lower during the last glacial maximum. As sea-level rose and the Barents Sea Shelf became deglaciated, the volume of warm Atlantic water entering the Arctic Ocean increased, as did the corresponding egress, driving the paleocrystic ice towards Fram Strait. New evidence shows that Bering Strait was resubmerged around the same time, providing further dynamical forcing of the ice as the Transpolar Drift became established. Additional freshwater entered the Arctic Basin from Siberia and North America, from proglacial lakes and meltwater derived from the Laurentide Ice Sheet. Collectively, these forces drove large volumes of thick paleocrystic ice and relatively fresh water from the Arctic Ocean into the Greenland Sea, shutting down deepwater formation and creating conditions conducive for extensive sea-ice to form and persist as far south as 60°N. We propose that the forcing responsible for the Younger Dryas cold episode was thus the result of extremely thick sea-ice being driven from the Arctic Ocean, dampening or shutting off the thermohaline circulation, as sea-level rose and Atlantic and Pacific waters entered the Arctic Basin. This hypothesis focuses attention on the potential role of Arctic sea-ice in causing the Younger Dryas episode, but does not preclude other factors that may also have played a role.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.yqres.2008.03.002",
+"source": {
+"display_name": "Quaternary Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2184600416",
+"title": "Younger Dryas Experiments",
+"publication_year": 1993,
+"cited_by_count": 47,
+"doi": "https://doi.org/10.1007/978-3-642-85016-5_23",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel G. Wright"
+}
+},
+{
+"author": {
+"display_name": "Thomas F. Stocker"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-642-85016-5_23",
+"source": {
+"display_name": "Springer eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2208444949",
+"title": "The Younger Dryas Cold Event—Was It Synchronous Over the North Atlantic Region?",
+"publication_year": 1995,
+"cited_by_count": 55,
+"doi": "https://doi.org/10.1017/s003382220001479x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tomasz Goślar"
+}
+},
+{
+"author": {
+"display_name": "Maurice Arnold"
+}
+},
+{
+"author": {
+"display_name": "Mieczysław F. Pazdur"
+}
+}
+],
+"abstract": "Determined independently from annually laminated ice cores and lake sediments, and German pines, the calendar ages of Younger Dryas (YD) boundaries significantly disagree with one another. 14C dates, plotted vs. calendar ages for samples from different sediments, also reveal distinct offsets. The adjustment of varve chronologies to synchronize the boundaries of the YD nearly cancels the discrepancies between 14C data, and supports the synchronism of the YD cold period over the North Atlantic region. However, the exact timing of the event cannot be estimated in this way.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s003382220001479x",
+"source": {
+"display_name": "Radiocarbon"
+}
+}
+},
+{
+"id": "https://openalex.org/W2046764851",
+"title": "Expression of the Younger Dryas cold event in the Carpathian Mountains, Ukraine?",
+"publication_year": 2012,
+"cited_by_count": 38,
+"doi": "https://doi.org/10.1016/j.quascirev.2012.02.005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Vincent R. Rinterknecht"
+}
+},
+{
+"author": {
+"display_name": "Andreï V. Matoshko"
+}
+},
+{
+"author": {
+"display_name": "Yuri Gorokhovich"
+}
+},
+{
+"author": {
+"display_name": "Derek Fabel"
+}
+},
+{
+"author": {
+"display_name": "Sheng Xu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.quascirev.2012.02.005",
+"source": {
+"display_name": "Quaternary Science Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W1972791284",
+"title": "Younger Dryas deglaciation at Mt. Billingen, and clay varve dating of the Younger Dryas/Preboreal transition",
+"publication_year": 1994,
+"cited_by_count": 84,
+"doi": "https://doi.org/10.1111/j.1502-3885.1994.tb00598.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "BO STRÖMBERG"
+}
+}
+],
+"abstract": "A clay varve chronology has been established for the Late Weichselian ice recession east of Mt. Billingen in Västergötland, Sweden. In this area the Middle‐Swedish end moraine zone was built up as a consequence of cold climate during the Younger Dryas stadial. A change‐over from rapid to slow retreat as a result of climatic deterioration at the Alleröd/Younger Dryas transition cannot be traced with certainty in the varve sequences, but it seems to have taken place just before 11,600 varve years BP. The following deglaciation was very slow for about 700 years — within the Middle‐Swedish end moraine zone the annual ice‐front retreat was only c. 10 m on average. A considerable time‐lag is to be expected between the Younger Dryas climatic event and this period of slow retreat. The 700 years of slow retreat were succeeded by 200 years of more rapid recession, about 50–75 m annually, and then by a mainly rapid and uncomplicated retreat of the ice‐front by 100–200 m/year or more, characterizing the next 1500 years of deglaciation in south and central Sweden. The change from about 50–75 m to 100–200 m of annual ice‐front retreat may reflect the Younger Dryas/Preboreal transition. Clay‐stratigraph‐ically defined, the transition is dated at c. 10,740 varve years BP, with an error of +100 to ‐250 years. In the countings of ice layers in Greenland ice cores (GRIP and GISP‐2) the end of the Younger Dryas climatic event is 800–900 years older. However, a climatic amelioration after the cold part of the Younger Dryas and in early Preboreal should rapidly be reflected by for example chemical components and dust in Greenland ice cores, and by increasing δ13C content in tree rings. On the other hand, the start of a rapid retreat of the inland ice margin can be delayed by several centuries. This can explain at least a part of the discrepancy between the time‐scales.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1502-3885.1994.tb00598.x",
+"source": {
+"display_name": "Boreas"
+}
+}
+},
+{
+"id": "https://openalex.org/W2055758348",
+"title": "Modelling the younger dryas",
+"publication_year": 1989,
+"cited_by_count": 42,
+"doi": "https://doi.org/10.1016/0277-3791(89)90002-4",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "L. D. Danny Harvey"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0277-3791(89)90002-4",
+"source": {
+"display_name": "Quaternary Science Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W1619211036",
+"title": "Was the Younger Dryas Global?",
+"publication_year": 2008,
+"cited_by_count": 25,
+"doi": "https://doi.org/10.1126/science.1160148",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas V. Lowell"
+}
+},
+{
+"author": {
+"display_name": "M. A. Kelly"
+}
+}
+],
+"abstract": "The Younger Dryas cold event, which lasted from 12,900 to 11,600 years ago, was a rapid return to near-glacial conditions during the transition from the Last Glacial Maximum to the current Holocene warm period. Similar rapid climate reversals have been identified during earlier glacial-to-interglacial transitions (1). Such millennial-scale climate events may thus play an important role in the transition from glacial to interglacial periods.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1160148",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2095299334",
+"title": "The Younger Dryas impact hypothesis: A requiem",
+"publication_year": 2011,
+"cited_by_count": 149,
+"doi": "https://doi.org/10.1016/j.earscirev.2011.02.005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nicholas Pinter"
+}
+},
+{
+"author": {
+"display_name": "Andrew C. Scott"
+}
+},
+{
+"author": {
+"display_name": "Tyrone L. Daulton"
+}
+},
+{
+"author": {
+"display_name": "Andrew Podoll"
+}
+},
+{
+"author": {
+"display_name": "Christian Koeberl"
+}
+},
+{
+"author": {
+"display_name": "R. Scott Anderson"
+}
+},
+{
+"author": {
+"display_name": "Scott E. Ishman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.earscirev.2011.02.005",
+"source": {
+"display_name": "Earth-Science Reviews"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W1996862213",
+"title": "A new Greenland ice core chronology for the last glacial termination",
+"publication_year": 2006,
+"cited_by_count": 2272,
+"doi": "https://doi.org/10.1029/2005jd006079",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sune Olander Rasmussen"
+}
+},
+{
+"author": {
+"display_name": "K. K. Andersen"
+}
+},
+{
+"author": {
+"display_name": "Anders M. Svensson"
+}
+},
+{
+"author": {
+"display_name": "Jørgen Peder Steffensen"
+}
+},
+{
+"author": {
+"display_name": "Bo Møllesøe Vinther"
+}
+},
+{
+"author": {
+"display_name": "Henrik Clausen"
+}
+},
+{
+"author": {
+"display_name": "Marie‐Louise Siggaard‐Andersen"
+}
+},
+{
+"author": {
+"display_name": "S. J. Johnsen"
+}
+},
+{
+"author": {
+"display_name": "L. B. Larsen"
+}
+},
+{
+"author": {
+"display_name": "Dorthe Dahl‐Jensen"
+}
+}
+],
+"abstract": "We present a new common stratigraphic timescale for the North Greenland Ice Core Project (NGRIP) and GRIP ice cores. The timescale covers the period 7.9–14.8 kyr before present and includes the Bølling, Allerød, Younger Dryas, and early Holocene periods. We use a combination of new and previously published data, the most prominent being new high‐resolution Continuous Flow Analysis (CFA) impurity records from the NGRIP ice core. Several investigators have identified and counted annual layers using a multiparameter approach, and the maximum counting error is estimated to be up to 2% in the Holocene part and about 3% for the older parts. These counting error estimates reflect the number of annual layers that were hard to interpret, but not a possible bias in the set of rules used for annual layer identification. As the GRIP and NGRIP ice cores are not optimal for annual layer counting in the middle and late Holocene, the timescale is tied to a prominent volcanic event inside the 8.2 kyr cold event, recently dated in the DYE‐3 ice core to 8236 years before A. D. 2000 (b2k) with a maximum counting error of 47 years. The new timescale dates the Younger Dryas‐Preboreal transition to 11,703 b2k, which is 100–150 years older than according to the present GRIP and NGRIP timescales. The age of the transition matches the GISP2 timescale within a few years, but viewed over the entire 7.9–14.8 kyr section, there are significant differences between the new timescale and the GISP2 timescale. The transition from the glacial into the Bølling interstadial is dated to 14,692 b2k. The presented timescale is a part of a new Greenland ice core chronology common to the DYE‐3, GRIP, and NGRIP ice cores, named the Greenland Ice Core Chronology 2005 (GICC05). The annual layer thicknesses are observed to be log‐normally distributed with good approximation, and compared to the early Holocene, the mean accumulation rates in the Younger Dryas and Bølling periods are found to be 47 ± 2% and 88 ± 2%, respectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/2005jd006079",
+"source": {
+"display_name": "Journal of Geophysical Research Atmospheres"
+}
+}
+},
+{
+"id": "https://openalex.org/W2131740309",
+"title": "Deglacial sea-level record from Tahiti corals and the timing of global meltwater discharge",
+"publication_year": 1996,
+"cited_by_count": 1210,
+"doi": "https://doi.org/10.1038/382241a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Édouard Bard"
+}
+},
+{
+"author": {
+"display_name": "Bruno Hamelin"
+}
+},
+{
+"author": {
+"display_name": "Maurice Arnold"
+}
+},
+{
+"author": {
+"display_name": "Lucien François Montaggioni"
+}
+},
+{
+"author": {
+"display_name": "Guy Cabioch"
+}
+},
+{
+"author": {
+"display_name": "G. Faure"
+}
+},
+{
+"author": {
+"display_name": "Francis Rougerie"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/382241a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2404462665",
+"title": "East Asian summer monsoon precipitation variability since the last deglaciation",
+"publication_year": 2015,
+"cited_by_count": 1141,
+"doi": "https://doi.org/10.1038/srep11186",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fahu Chen"
+}
+},
+{
+"author": {
+"display_name": "Qinghai Xu"
+}
+},
+{
+"author": {
+"display_name": "Jianhui Chen"
+}
+},
+{
+"author": {
+"display_name": "H. J. B. Birks"
+}
+},
+{
+"author": {
+"display_name": "Jianbao Liu"
+}
+},
+{
+"author": {
+"display_name": "Shengrui Zhang"
+}
+},
+{
+"author": {
+"display_name": "Liya Jin"
+}
+},
+{
+"author": {
+"display_name": "Chengbang An"
+}
+},
+{
+"author": {
+"display_name": "Richard James Telford"
+}
+},
+{
+"author": {
+"display_name": "Xianyong Cao"
+}
+}
+],
+"abstract": "The lack of a precisely-dated, unequivocal climate proxy from northern China, where precipitation variability is traditionally considered as an East Asian summer monsoon (EASM) indicator, impedes our understanding of the behaviour and dynamics of the EASM. Here we present a well-dated, pollen-based, ~20-yr-resolution quantitative precipitation reconstruction (derived using a transfer function) from an alpine lake in North China, which provides for the first time a direct record of EASM evolution since 14.7 ka (ka = thousands of years before present, where the \"present\" is defined as the year AD 1950). Our record reveals a gradually intensifying monsoon from 14.7-7.0 ka, a maximum monsoon (30% higher precipitation than present) from ~7.8-5.3 ka, and a rapid decline since ~3.3 ka. These insolation-driven EASM trends were punctuated by two millennial-scale weakening events which occurred synchronously to the cold Younger Dryas and at ~9.5-8.5 ka, and by two centennial-scale intervals of enhanced (weakened) monsoon during the Medieval Warm Period (Little Ice Age). Our precipitation reconstruction, consistent with temperature changes but quite different from the prevailing view of EASM evolution, points to strong internal feedback processes driving the EASM, and may aid our understanding of future monsoon behaviour under ongoing anthropogenic climate change.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/srep11186",
+"source": {
+"display_name": "Scientific Reports"
+}
+}
+},
+{
+"id": "https://openalex.org/W2113660406",
+"title": "Formal definition and dating of the GSSP (Global Stratotype Section and Point) for the base of the Holocene using the Greenland NGRIP ice core, and selected auxiliary records",
+"publication_year": 2008,
+"cited_by_count": 931,
+"doi": "https://doi.org/10.1002/jqs.1227",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mike J.C. Walker"
+}
+},
+{
+"author": {
+"display_name": "S. J. Johnsen"
+}
+},
+{
+"author": {
+"display_name": "Sune Olander Rasmussen"
+}
+},
+{
+"author": {
+"display_name": "Trevor Popp"
+}
+},
+{
+"author": {
+"display_name": "Jørgen Peder Steffensen"
+}
+},
+{
+"author": {
+"display_name": "Phil Gibbard"
+}
+},
+{
+"author": {
+"display_name": "Wim Z. Hoek"
+}
+},
+{
+"author": {
+"display_name": "J. John Lowe"
+}
+},
+{
+"author": {
+"display_name": "John T. Andrews"
+}
+},
+{
+"author": {
+"display_name": "Svante Björck"
+}
+}
+],
+"abstract": "The Greenland ice core from NorthGRIP (NGRIP) contains a proxy climate record across the Pleistocene–Holocene boundary of unprecedented clarity and resolution. Analysis of an array of physical and chemical parameters within the ice enables the base of the Holocene, as reflected in the first signs of climatic warming at the end of the Younger Dryas/Greenland Stadial 1 cold phase, to be located with a high degree of precision. This climatic event is most clearly reflected in an abrupt shift in deuterium excess values, accompanied by more gradual changes in δ18O, dust concentration, a range of chemical species, and annual layer thickness. A timescale based on multi‐parameter annual layer counting provides an age of 11 700 calendar yr b2 k (before AD 2000) for the base of the Holocene, with a maximum counting error of 99 yr. A proposal that an archived core from this unique sequence should constitute the Global Stratotype Section and Point (GSSP) for the base of the Holocene Series/Epoch (Quaternary System/Period) has been ratified by the International Union of Geological Sciences. Five auxiliary stratotypes for the Pleistocene–Holocene boundary have also been recognised. Copyright © 2008 John Wiley & Sons, Ltd.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/jqs.1227",
+"source": {
+"display_name": "Journal of Quaternary Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2051433456",
+"title": "The Eastern Mediterranean paleoclimate as a reflection of regional events: Soreq cave, Israel",
+"publication_year": 1999,
+"cited_by_count": 858,
+"doi": "https://doi.org/10.1016/s0012-821x(98)00275-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Miryam Bar‐Matthews"
+}
+},
+{
+"author": {
+"display_name": "Avner Ayalon"
+}
+},
+{
+"author": {
+"display_name": "Aaron Kaufman"
+}
+},
+{
+"author": {
+"display_name": "Gerald J. Wasserburg"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0012-821x(98)00275-1",
+"source": {
+"display_name": "Earth and Planetary Science Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2059699700",
+"title": "The abrupt termination of the Younger Dryas climate event",
+"publication_year": 1989,
+"cited_by_count": 849,
+"doi": "https://doi.org/10.1038/339532a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "W. Dansgaard"
+}
+},
+{
+"author": {
+"display_name": "James W. C. White"
+}
+},
+{
+"author": {
+"display_name": "S. J. Johnsen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/339532a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2131649942",
+"title": "Identification of refugia and post-glacial colonisation routes of European white oaks based on chloroplast DNA and fossil pollen evidence",
+"publication_year": 2002,
+"cited_by_count": 805,
+"doi": "https://doi.org/10.1016/s0378-1127(01)00634-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rémy J. Petit"
+}
+},
+{
+"author": {
+"display_name": "Simon Brewer"
+}
+},
+{
+"author": {
+"display_name": "Sándor Bordács"
+}
+},
+{
+"author": {
+"display_name": "Kornél Burg"
+}
+},
+{
+"author": {
+"display_name": "Rachid Cheddadi"
+}
+},
+{
+"author": {
+"display_name": "Els Coart"
+}
+},
+{
+"author": {
+"display_name": "Joan Cottrell"
+}
+},
+{
+"author": {
+"display_name": "Ulrike M. Csaikl"
+}
+},
+{
+"author": {
+"display_name": "Barbara van Dam"
+}
+},
+{
+"author": {
+"display_name": "John D Deans"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0378-1127(01)00634-x",
+"source": {
+"display_name": "Forest Ecology and Management"
+}
+}
+},
+{
+"id": "https://openalex.org/W2036258677",
+"title": "Palaeoclimatic changes in the Qinghai Lake area during the last 18,000 years",
+"publication_year": 2005,
+"cited_by_count": 747,
+"doi": "https://doi.org/10.1016/j.quaint.2004.11.014",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ji Shen"
+}
+},
+{
+"author": {
+"display_name": "Xingqi Liu"
+}
+},
+{
+"author": {
+"display_name": "Sumin Wang"
+}
+},
+{
+"author": {
+"display_name": "Ryo Matsumoto"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.quaint.2004.11.014",
+"source": {
+"display_name": "Quaternary International"
+}
+}
+},
+{
+"id": "https://openalex.org/W2059474755",
+"title": "Evidence of Lateglacial and Holocene climatic change and human impact in eastern Anatolia: high-resolution pollen, charcoal, isotopic and geochemical records from the laminated sediments of Lake Van, Turkey",
+"publication_year": 2003,
+"cited_by_count": 728,
+"doi": "https://doi.org/10.1191/0959683603hl653rp",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lucia Wick"
+}
+},
+{
+"author": {
+"display_name": "Genry Lemcke"
+}
+},
+{
+"author": {
+"display_name": "Michael Sturm"
+}
+}
+],
+"abstract": "Annually laminated sediments from Lake Van, spanning about 13000 varve years, were sampled for stable-isotopic, geochemical, pollen and charcoal analyses in order to find evidence of past regional climatic changes and human impact in the semi-arid region of eastern Anatolia, Turkey. The Lateglacial period was cold and dry, with steppe vegetation and saline lake water. During the Younger Dryas the lake level dropped dramatically, and the vegetation tumed to a semi-desert. Geochemical and isotopic records indicate a strong increase in moisture at the onset of the Holocene, and Arteinisia-chenopod steppes were partly replaced by grass steppe and pistachio scrub. A delay of about 3000 years in the expansion of deciduous oak woodlands and high steppe-fire frequencies suggest dry spring and summer weather during the early Holocene. At 8200 yr BP, a shift in the regional climate regime facilitated the transport of more moisture into the interior areas of the Taurus mountains and caused a change in the seasonal distribution of precipitation. The steppe-forests dominated by Quercus advanced and reached their maximum extention at about 6200 yr BP. All the proxy data indicate optimum climatic conditions, low water salinity and high lake level between 6200 and 4000 yr BP. After 4000 yr BP, aridity increased again and the modern climatic situation was established. Human impact in the catchment of Lake Van started at 3800 yr BP and was intensified during the last 600 years.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1191/0959683603hl653rp",
+"source": {
+"display_name": "The Holocene"
+}
+}
+},
+{
+"id": "https://openalex.org/W2002077961",
+"title": "Freshwater outbursts to the oceans from glacial Lake Agassiz and their role in climate change during the last deglaciation",
+"publication_year": 2002,
+"cited_by_count": 695,
+"doi": "https://doi.org/10.1016/s0277-3791(01)00145-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "James T. Teller"
+}
+},
+{
+"author": {
+"display_name": "David W. Leverington"
+}
+},
+{
+"author": {
+"display_name": "Jason D. Mann"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0277-3791(01)00145-7",
+"source": {
+"display_name": "Quaternary Science Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2005536752",
+"title": "Meltwater Pulse 1A from Antarctica as a Trigger of the Bølling-Allerød Warm Interval",
+"publication_year": 2003,
+"cited_by_count": 658,
+"doi": "https://doi.org/10.1126/science.1081002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andrew J. Weaver"
+}
+},
+{
+"author": {
+"display_name": "Oleg A. Saenko"
+}
+},
+{
+"author": {
+"display_name": "Peter U. Clark"
+}
+},
+{
+"author": {
+"display_name": "Jerry X. Mitrovica"
+}
+}
+],
+"abstract": "Meltwater pulse 1A (mwp-1A) was a prominent feature of the last deglaciation, which led to a sea-level rise of approximately 20 meters in less than 500 years. Concurrent with mwp-1A was the onset of the Bølling-Allerød interstadial event (14,600 years before the present), which marked the termination of the last glacial period. Previous studies have been unable to reconcile a warm Northern Hemisphere with mwp-1A originating from the Laurentide or Fennoscandian ice sheets. With the use of a climate model of intermediate complexity, we demonstrate that with mwp-1A originating from the Antarctic Ice Sheet, consistent with recent sea-level fingerprinting inferences, the strength of North Atlantic Deep Water (NADW) formation increases, thereby warming the North Atlantic region and providing an explanation for the onset of the Bølling-Allerød warm interval. The established mode of active NADW formation is then able to respond to subsequent freshwater forcing from the Laurentide and Fennoscandian ice sheets, setting the stage for the Younger Dryas cold period.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1081002",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2041265046",
+"title": "Rapid climate changes in the tropical Atlantic region during the last deglaciation",
+"publication_year": 1996,
+"cited_by_count": 584,
+"doi": "https://doi.org/10.1038/380051a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Konrad A Hughen"
+}
+},
+{
+"author": {
+"display_name": "Jonathan T. Overpeck"
+}
+},
+{
+"author": {
+"display_name": "Larry C. Peterson"
+}
+},
+{
+"author": {
+"display_name": "Susan Elizabeth Trumbore"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/380051a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2154787858",
+"title": "Latest Pleistocene and Holocene glacier variations in the European Alps",
+"publication_year": 2009,
+"cited_by_count": 578,
+"doi": "https://doi.org/10.1016/j.quascirev.2009.03.009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Susan D. Ivy-Ochs"
+}
+},
+{
+"author": {
+"display_name": "Hanns Kerschner"
+}
+},
+{
+"author": {
+"display_name": "Max Maisch"
+}
+},
+{
+"author": {
+"display_name": "Marcus Christl"
+}
+},
+{
+"author": {
+"display_name": "Peter W. Kubik"
+}
+},
+{
+"author": {
+"display_name": "Christian Schlüchter"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.quascirev.2009.03.009",
+"source": {
+"display_name": "Quaternary Science Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W2051773982",
+"title": "Lake Qinghai, China: closed-basin like levels and the oxygen isotope record for ostracoda since the latest Pleistocene",
+"publication_year": 1991,
+"cited_by_count": 528,
+"doi": "https://doi.org/10.1016/0031-0182(91)90041-o",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Guy S. Lister"
+}
+},
+{
+"author": {
+"display_name": "Kerry Kelts"
+}
+},
+{
+"author": {
+"display_name": "Chen Ke Zao"
+}
+},
+{
+"author": {
+"display_name": "Junqing Yu"
+}
+},
+{
+"author": {
+"display_name": "Frank Niessen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0031-0182(91)90041-o",
+"source": {
+"display_name": "Palaeogeography Palaeoclimatology Palaeoecology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2047554914",
+"title": "High resolution palynological record off the Iberian margin: direct land-sea correlation for the Last Interglacial complex",
+"publication_year": 1999,
+"cited_by_count": 475,
+"doi": "https://doi.org/10.1016/s0012-821x(99)00141-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "María Fernanda Sánchez Goñi"
+}
+},
+{
+"author": {
+"display_name": "Frédérique Eynaud"
+}
+},
+{
+"author": {
+"display_name": "Jean‐Louis Turon"
+}
+},
+{
+"author": {
+"display_name": "Nicholas John Shackleton"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0012-821x(99)00141-7",
+"source": {
+"display_name": "Earth and Planetary Science Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W1644214006",
+"title": "Deglacial changes in ocean circulation from an extended radiocarbon calibration",
+"publication_year": 1998,
+"cited_by_count": 415,
+"doi": "https://doi.org/10.1038/34150",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Konrad A Hughen"
+}
+},
+{
+"author": {
+"display_name": "Jonathan T. Overpeck"
+}
+},
+{
+"author": {
+"display_name": "Scott J. Lehman"
+}
+},
+{
+"author": {
+"display_name": "Michaele Kashgarian"
+}
+},
+{
+"author": {
+"display_name": "John R. Southon"
+}
+},
+{
+"author": {
+"display_name": "Larry C. Peterson"
+}
+},
+{
+"author": {
+"display_name": "Richard B. Alley"
+}
+},
+{
+"author": {
+"display_name": "Daniel M. Sigman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/34150",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W1984069597",
+"title": "Rapid oceanic and atmospheric changes during the Younger Dryas cold period",
+"publication_year": 2009,
+"cited_by_count": 408,
+"doi": "https://doi.org/10.1038/ngeo439",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jostein Bakke"
+}
+},
+{
+"author": {
+"display_name": "Øyvind Lie"
+}
+},
+{
+"author": {
+"display_name": "Einar Heegaard"
+}
+},
+{
+"author": {
+"display_name": "Trond Dokken"
+}
+},
+{
+"author": {
+"display_name": "Gerald H. Haug"
+}
+},
+{
+"author": {
+"display_name": "Hilary Helen Birks"
+}
+},
+{
+"author": {
+"display_name": "Peter Dulski"
+}
+},
+{
+"author": {
+"display_name": "Trygve S. Nilsen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/ngeo439",
+"source": {
+"display_name": "Nature Geoscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W1981267808",
+"title": "Deglacial Meltwater Pulse 1B and Younger Dryas Sea Levels Revisited with Boreholes at Tahiti",
+"publication_year": 2010,
+"cited_by_count": 393,
+"doi": "https://doi.org/10.1126/science.1180557",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Édouard Bard"
+}
+},
+{
+"author": {
+"display_name": "Bruno Hamelin"
+}
+},
+{
+"author": {
+"display_name": "Doriane Delanghe"
+}
+}
+],
+"abstract": "Episodic Rise Sea-level rise between the end of the Last Glacial Maximum and the beginning of the Holocene accelerated episodically, with the fastest rate occurring during meltwater pulse 1A (14,000 years ago) and perhaps during another interval called meltwater pulse 1B (11,300 years ago). However, existing records are not precise enough to confidently assess sea-level change during meltwater pulse 1B or the Younger Dryas cold event (12,900 to 11,600 years ago). Bard et al. (p. 1235, published online 14 January) present data from three cores drilled in coral reefs in Tahiti that allow a better quantification of sea-level changes between 14,000 and 9000 years ago. No significant change in the rate of sea-level rise could be detected for the period previously identified as meltwater pulse 1B; reducing the likelihood that such an episode occurred. Furthermore, sea level rose more rapidly at the start of the Younger Dryas but slowed during the rest of the cold event. These findings have implications for our understanding of the dynamics of deglaciation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1180557",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2095910031",
+"title": "A high‐resolution diatom record of the last deglaciation from the SE Norwegian Sea: Documentation of rapid climatic changes",
+"publication_year": 1992,
+"cited_by_count": 385,
+"doi": "https://doi.org/10.1029/92pa01651",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nalân Karpuz"
+}
+},
+{
+"author": {
+"display_name": "Eystein Jansen"
+}
+}
+],
+"abstract": "Although the pulsating nature and the abruptness of the last deglaciation are well documented in marine and land records, very few marine records have so far been able to capture the high‐frequency climatic changes recorded in the Greenland ice core Dye 3. We studied high‐resolution sediment cores from SE Norwegian Sea, which display a detailed climatic record during the last deglaciation comparable to that of Dye 3. Accelerator mass spectrometry age control of the cores enables us to correlate this record in detail with continental records. The results indicate that the surface waters of the SE Norwegian Sea were seasonally ice free after 13,400 B.P. The Bølling/Allerød interstadial complex (13,200–11,200 B.P.) was a climatically unstable period with changing Arctic‐Subarctic conditions. This period was punctuated by four progressively more severe sea surface temperature (SST) minima: between 12,900–12,800 B.P. (BCP I); 12,500–12,400 B.P. (BCP II); 12,300–12,000 B.P. (OD I); and 11,800–11,500 B.P. (OD II). The Younger Dryas (YD) (11,200–10,200 B.P.) represents the severest and most prolonged cold episode of this series of climatic deteriorations. It was bounded by very rapid SST changes and characterized by Arctic‐Polar conditions. The first true warm Atlantic water incursion to the SE Norwegian Sea took place around 10,100 B.P., followed by a brief cooler condition between 9900–9600 B.P. (YD II). The early Holocene climatic optimum occurred between 8000–5000 B.P. A conceptual model is proposed where meltwater fluxes are suggested to cause the observed instability in the SST record.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1029/92pa01651",
+"source": {
+"display_name": "Paleoceanography"
+}
+}
+},
+{
+"id": "https://openalex.org/W2033816942",
+"title": "Retreat velocity of the North Atlantic polar front during the last deglaciation determined by 14C accelerator mass spectrometry",
+"publication_year": 1987,
+"cited_by_count": 375,
+"doi": "https://doi.org/10.1038/328791a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Édouard Bard"
+}
+},
+{
+"author": {
+"display_name": "Maurice Arnold"
+}
+},
+{
+"author": {
+"display_name": "Pierre Maurice"
+}
+},
+{
+"author": {
+"display_name": "Josette M Duprat"
+}
+},
+{
+"author": {
+"display_name": "Jean Moyes"
+}
+},
+{
+"author": {
+"display_name": "Jean‐Claude Duplessy"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/328791a0",
+"source": {
+"display_name": "Nature"
+}
+}
+}
+]
+}

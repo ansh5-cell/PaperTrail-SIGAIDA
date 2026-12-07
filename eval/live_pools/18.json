@@ -1,0 +1,3265 @@
+{
+"question": "Why does twisted bilayer graphene become superconducting at the magic angle?",
+"terms": [
+"twisted",
+"bilayer",
+"graphene",
+"become",
+"superconducting",
+"magic",
+"angle"
+],
+"required": [
+"twisted",
+"bilayer",
+"graphene",
+"superconducting",
+"magic",
+"angle"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2887373946",
+"title": "Origin of Magic Angles in Twisted Bilayer Graphene",
+"publication_year": 2019,
+"cited_by_count": 971,
+"doi": "https://doi.org/10.1103/physrevlett.122.106405",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Grigory Tarnopolsky"
+}
+},
+{
+"author": {
+"display_name": "Alexander Kruchkov"
+}
+},
+{
+"author": {
+"display_name": "Ashvin Vishwanath"
+}
+}
+],
+"abstract": "Twisted bilayer graphene (TBG) was recently shown to host superconductivity when tuned to special \"magic angles\" at which isolated and relatively flat bands appear. However, until now the origin of the magic angles and their irregular pattern have remained a mystery. Here we report on a fundamental continuum model for TBG which features not just the vanishing of the Fermi velocity, but also the perfect flattening of the entire lowest band. When parametrized in terms of α∼1/θ, the magic angles recur with a remarkable periodicity of Δα≃3/2. We show analytically that the exactly flat band wave functions can be constructed from the doubly periodic functions composed of ratios of theta functions-reminiscent of quantum Hall wave functions on the torus. We further report on the unusual robustness of the experimentally relevant first magic angle, address its properties analytically, and discuss how lattice relaxation effects help justify our model parameters.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.122.106405",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2884381403",
+"title": "All Magic Angles in Twisted Bilayer Graphene are Topological",
+"publication_year": 2019,
+"cited_by_count": 579,
+"doi": "https://doi.org/10.1103/physrevlett.123.036401",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhida Song"
+}
+},
+{
+"author": {
+"display_name": "Zhijun Wang"
+}
+},
+{
+"author": {
+"display_name": "Wujun Shi"
+}
+},
+{
+"author": {
+"display_name": "Gang Li"
+}
+},
+{
+"author": {
+"display_name": "Chen Fang"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Andrei Bernevig"
+}
+}
+],
+"abstract": "We show that the electronic structure of the low-energy bands in the small angle-twisted bilayer graphene consists of a series of semimetallic and topological phases. In particular, we are able to prove, using an approximate low-energy particle-hole symmetry, that the gapped set of bands that exist around all magic angles have a nontrivial topology stabilized by a magnetic symmetry, provided band gaps appear at fillings of ±4 electrons per moiré unit cell. The topological index is given as the winding number (a Z number) of the Wilson loop in the moiré Brillouin zone. Furthermore, we also claim that, when the gapped bands are allowed to couple with higher-energy bands, the Z index collapses to a stable Z_{2} index. The approximate, emergent particle-hole symmetry is essential to the topology of graphene: When strongly broken, nontopological phases can appear. Our Letter underpins topology as the crucial ingredient to the description of low-energy graphene. We provide a four-band short-range tight-binding model whose two lower bands have the same topology, symmetry, and flatness as those of the twisted bilayer graphene and which can be used as an effective low-energy model. We then perform large-scale (11000 atoms per unit cell, 40 days per k-point computing time) ab initio calculations of a series of small angles, from 3° to 1°, which show a more complex and somewhat different evolution of the symmetry of the low-energy bands than that of the theoretical moiré model but which confirm the topological nature of the system.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.123.036401",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2904994892",
+"title": "Maximized electron interactions at the magic angle in twisted bilayer graphene",
+"publication_year": 2019,
+"cited_by_count": 1064,
+"doi": "https://doi.org/10.1038/s41586-019-1431-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexander Kerelsky"
+}
+},
+{
+"author": {
+"display_name": "L. J. McGilly"
+}
+},
+{
+"author": {
+"display_name": "Dante Marvin Kennes"
+}
+},
+{
+"author": {
+"display_name": "Lede Xian"
+}
+},
+{
+"author": {
+"display_name": "Matthew Yankowitz"
+}
+},
+{
+"author": {
+"display_name": "Shao-Wen Chen"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "James Hone"
+}
+},
+{
+"author": {
+"display_name": "Cory R. Dean"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-1431-9",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2913655566",
+"title": "Correlated insulating and superconducting states in twisted bilayer graphene below the magic angle",
+"publication_year": 2019,
+"cited_by_count": 248,
+"doi": "https://doi.org/10.1126/sciadv.aaw9770",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Emilio A. Codecido"
+}
+},
+{
+"author": {
+"display_name": "Qiyue Wang"
+}
+},
+{
+"author": {
+"display_name": "Ryan Koester"
+}
+},
+{
+"author": {
+"display_name": "Shi Che"
+}
+},
+{
+"author": {
+"display_name": "Haidong Tian"
+}
+},
+{
+"author": {
+"display_name": "Rui Lv"
+}
+},
+{
+"author": {
+"display_name": "Son Tran"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Fan Zhang"
+}
+}
+],
+"abstract": "The emergence of flat bands and correlated behaviors in \"magic angle\" twisted bilayer graphene (tBLG) has sparked tremendous interest, though its many aspects are under intense debate. Here we report observation of both superconductivity and the Mott-like insulating state in a tBLG device with a twist angle of ~0.93°, which is smaller than the magic angle by 15%. At an electron concentration of ±5 electrons/moiré unit cell, we observe a narrow resistance peak with an activation energy gap ~0.1 meV. This indicates additional correlated insulating state, and is consistent with theory predicting a high-energy flat band. At doping of ±12 electrons/moiré unit cell we observe resistance peaks arising from the Dirac points in the spectrum. Our results reveal that the \"magic\" range of tBLG is in fact larger than what is previously expected, and provide a wealth of new information to help decipher the strongly correlated phenomena observed in tBLG.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/sciadv.aaw9770",
+"source": {
+"display_name": "Science Advances"
+}
+}
+},
+{
+"id": "https://openalex.org/W2909496552",
+"title": "Electronic correlations in twisted bilayer graphene near the magic angle",
+"publication_year": 2019,
+"cited_by_count": 776,
+"doi": "https://doi.org/10.1038/s41567-019-0606-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Youngjoon Choi"
+}
+},
+{
+"author": {
+"display_name": "Jeannette Kemmer"
+}
+},
+{
+"author": {
+"display_name": "Yang Peng"
+}
+},
+{
+"author": {
+"display_name": "Alex Thomson"
+}
+},
+{
+"author": {
+"display_name": "Harpreet Singh Arora"
+}
+},
+{
+"author": {
+"display_name": "Robert Polski"
+}
+},
+{
+"author": {
+"display_name": "Yiran Zhang"
+}
+},
+{
+"author": {
+"display_name": "Hechen Ren"
+}
+},
+{
+"author": {
+"display_name": "Jason Alicea"
+}
+},
+{
+"author": {
+"display_name": "Gil Refael"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41567-019-0606-5",
+"source": {
+"display_name": "Nature Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3184227177",
+"title": "Fractional Chern insulators in magic-angle twisted bilayer graphene",
+"publication_year": 2021,
+"cited_by_count": 711,
+"doi": "https://doi.org/10.1038/s41586-021-04002-3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yonglong Xie"
+}
+},
+{
+"author": {
+"display_name": "Andrew T. Pierce"
+}
+},
+{
+"author": {
+"display_name": "Jeong Min Park"
+}
+},
+{
+"author": {
+"display_name": "Daniel E. Parker"
+}
+},
+{
+"author": {
+"display_name": "Eslam Khalaf"
+}
+},
+{
+"author": {
+"display_name": "Patrick J. Ledwith"
+}
+},
+{
+"author": {
+"display_name": "Yuan Cao"
+}
+},
+{
+"author": {
+"display_name": "Seung Hwan Lee"
+}
+},
+{
+"author": {
+"display_name": "Shao-Wen Chen"
+}
+},
+{
+"author": {
+"display_name": "Patrick Forrester"
+}
+}
+],
+"abstract": "Fractional Chern insulators (FCIs) are lattice analogues of fractional quantum Hall states that may provide a new avenue towards manipulating non-Abelian excitations. Early theoretical studies1-7 have predicted their existence in systems with flat Chern bands and highlighted the critical role of a particular quantum geometry. However, FCI states have been observed only in Bernal-stacked bilayer graphene (BLG) aligned with hexagonal boron nitride (hBN)8, in which a very large magnetic field is responsible for the existence of the Chern bands, precluding the realization of FCIs at zero field. By contrast, magic-angle twisted BLG9-12 supports flat Chern bands at zero magnetic field13-17, and therefore offers a promising route towards stabilizing zero-field FCIs. Here we report the observation of eight FCI states at low magnetic field in magic-angle twisted BLG enabled by high-resolution local compressibility measurements. The first of these states emerge at 5 T, and their appearance is accompanied by the simultaneous disappearance of nearby topologically trivial charge density wave states. We demonstrate that, unlike the case of the BLG/hBN platform, the principal role of the weak magnetic field is merely to redistribute the Berry curvature of the native Chern bands and thereby realize a quantum geometry favourable for the emergence of FCIs. Our findings strongly suggest that FCIs may be realized at zero magnetic field and pave the way for the exploration and manipulation of anyonic excitations in flat moiré Chern bands.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-021-04002-3",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W3015917372",
+"title": "Cascade of electronic transitions in magic-angle twisted bilayer graphene",
+"publication_year": 2020,
+"cited_by_count": 536,
+"doi": "https://doi.org/10.1038/s41586-020-2339-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dillon Wong"
+}
+},
+{
+"author": {
+"display_name": "Kevin P. Nuckolls"
+}
+},
+{
+"author": {
+"display_name": "Myungchul Oh"
+}
+},
+{
+"author": {
+"display_name": "Biao Lian"
+}
+},
+{
+"author": {
+"display_name": "Yonglong Xie"
+}
+},
+{
+"author": {
+"display_name": "Sangjun Jeon"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Andrei Bernevig"
+}
+},
+{
+"author": {
+"display_name": "Ali Yazdani"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-020-2339-0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2982376788",
+"title": "Superconductors, orbital magnets and correlated states in magic-angle bilayer graphene",
+"publication_year": 2019,
+"cited_by_count": 1826,
+"doi": "https://doi.org/10.1038/s41586-019-1695-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaobo Lu"
+}
+},
+{
+"author": {
+"display_name": "Petr Stepanov"
+}
+},
+{
+"author": {
+"display_name": "Wei Yang"
+}
+},
+{
+"author": {
+"display_name": "Ming Xie"
+}
+},
+{
+"author": {
+"display_name": "Mohammed Ali Aamir"
+}
+},
+{
+"author": {
+"display_name": "Ipsita Das"
+}
+},
+{
+"author": {
+"display_name": "C. Urgell"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Guangyu Zhang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-1695-0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W4367050342",
+"title": "Symmetry-broken Josephson junctions and superconducting diodes in magic-angle twisted bilayer graphene",
+"publication_year": 2023,
+"cited_by_count": 228,
+"doi": "https://doi.org/10.1038/s41467-023-38005-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jaime Díez-Mérida"
+}
+},
+{
+"author": {
+"display_name": "A. Díez-Carlón"
+}
+},
+{
+"author": {
+"display_name": "S. Y. Yang"
+}
+},
+{
+"author": {
+"display_name": "Ying-Ming Xie"
+}
+},
+{
+"author": {
+"display_name": "Xue-Jian Gao"
+}
+},
+{
+"author": {
+"display_name": "Jorden Senior"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Xiaobo Lu"
+}
+},
+{
+"author": {
+"display_name": "Andrew P. Higginbotham"
+}
+}
+],
+"abstract": "The coexistence of gate-tunable superconducting, magnetic and topological orders in magic-angle twisted bilayer graphene provides opportunities for the creation of hybrid Josephson junctions. Here we report the fabrication of gate-defined symmetry-broken Josephson junctions in magic-angle twisted bilayer graphene, where the weak link is gate-tuned close to the correlated insulator state with a moiré filling factor of υ = -2. We observe a phase-shifted and asymmetric Fraunhofer pattern with a pronounced magnetic hysteresis. Our theoretical calculations of the junction weak link-with valley polarization and orbital magnetization-explain most of these unconventional features. The effects persist up to the critical temperature of 3.5 K, with magnetic hysteresis observed below 800 mK. We show how the combination of magnetization and its current-induced magnetization switching allows us to realise a programmable zero-field superconducting diode. Our results represent a major advance towards the creation of future superconducting quantum electronic devices.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41467-023-38005-7",
+"source": {
+"display_name": "Nature Communications"
+}
+}
+},
+{
+"id": "https://openalex.org/W4407157714",
+"title": "Superfluid stiffness of magic-angle twisted bilayer graphene",
+"publication_year": 2025,
+"cited_by_count": 146,
+"doi": "https://doi.org/10.1038/s41586-024-08494-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M. Tanaka"
+}
+},
+{
+"author": {
+"display_name": "Joel I-Jan Wang"
+}
+},
+{
+"author": {
+"display_name": "Thao H. Dinh"
+}
+},
+{
+"author": {
+"display_name": "Daniel Rodan‐Legrain"
+}
+},
+{
+"author": {
+"display_name": "Sameia Zaman"
+}
+},
+{
+"author": {
+"display_name": "Max Hays"
+}
+},
+{
+"author": {
+"display_name": "Aziza Almanakly"
+}
+},
+{
+"author": {
+"display_name": "Bharath Kannan"
+}
+},
+{
+"author": {
+"display_name": "David K. Kim"
+}
+},
+{
+"author": {
+"display_name": "Bethany M. Niedzielski"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-024-08494-7",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W4223442932",
+"title": "Quantum critical behaviour in magic-angle twisted bilayer graphene",
+"publication_year": 2022,
+"cited_by_count": 243,
+"doi": "https://doi.org/10.1038/s41567-022-01556-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexandre Jaoui"
+}
+},
+{
+"author": {
+"display_name": "Ipsita Das"
+}
+},
+{
+"author": {
+"display_name": "Giorgio Di Battista"
+}
+},
+{
+"author": {
+"display_name": "Jaime Díez-Mérida"
+}
+},
+{
+"author": {
+"display_name": "Xiaobo Lu"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Hiroaki Ishizuka"
+}
+},
+{
+"author": {
+"display_name": "Leonid S Levitov"
+}
+},
+{
+"author": {
+"display_name": "Dmitri K. Efetov"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41567-022-01556-5",
+"source": {
+"display_name": "Nature Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3042899672",
+"title": "Strongly correlated Chern insulators in magic-angle twisted bilayer graphene",
+"publication_year": 2020,
+"cited_by_count": 589,
+"doi": "https://doi.org/10.1038/s41586-020-3028-8",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kevin P. Nuckolls"
+}
+},
+{
+"author": {
+"display_name": "Myungchul Oh"
+}
+},
+{
+"author": {
+"display_name": "Dillon Wong"
+}
+},
+{
+"author": {
+"display_name": "Biao Lian"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Andrei Bernevig"
+}
+},
+{
+"author": {
+"display_name": "Ali Yazdani"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-020-3028-8",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2964385087",
+"title": "Charge order and broken rotational symmetry in magic-angle twisted bilayer graphene",
+"publication_year": 2019,
+"cited_by_count": 777,
+"doi": "https://doi.org/10.1038/s41586-019-1460-4",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuhang Jiang"
+}
+},
+{
+"author": {
+"display_name": "Xinyuan Lai"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Kristjan Haule"
+}
+},
+{
+"author": {
+"display_name": "Jinhai Mao"
+}
+},
+{
+"author": {
+"display_name": "Eva Y. Andrei"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-1460-4",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2902560661",
+"title": "Ferromagnetic Mott state in Twisted Graphene Bilayers at the Magic Angle",
+"publication_year": 2019,
+"cited_by_count": 226,
+"doi": "https://doi.org/10.1103/physrevlett.122.246402",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kangjun Seo"
+}
+},
+{
+"author": {
+"display_name": "Valeri N. Kotov"
+}
+},
+{
+"author": {
+"display_name": "Bruno Uchoa"
+}
+}
+],
+"abstract": "We address the effective tight-binding Hamiltonian that describes the insulating Mott state of twisted graphene bilayers at a magic angle. In that configuration, twisted bilayers form a honeycomb superlattice of localized states, characterized by the appearance of flat bands with fourfold degeneracy. After calculating the maximally localized superlattice Wannier wave functions, we derive the effective spin model that describes the Mott state. We suggest that the system is an exotic ferromagnetic Mott insulator, with well-defined experimental signatures.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.122.246402",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W4286221706",
+"title": "Magic-Angle Twisted Bilayer Graphene as a Topological Heavy Fermion Problem",
+"publication_year": 2022,
+"cited_by_count": 369,
+"doi": "https://doi.org/10.1103/physrevlett.129.047601",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhida Song"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Andrei Bernevig"
+}
+}
+],
+"abstract": "Magic-angle (θ=1.05°) twisted bilayer graphene (MATBG) has shown two seemingly contradictory characters: the localization and quantum-dot-like behavior in STM experiments, and delocalization in transport experiments. We construct a model, which naturally captures the two aspects, from the Bistritzer-MacDonald (BM) model in a first principle spirit. A set of local flat-band orbitals (f) centered at the AA-stacking regions are responsible to the localization. A set of extended topological semimetallic conduction bands (c), which are at small energetic separation from the local orbitals, are responsible to the delocalization and transport. The topological flat bands of the BM model appear as a result of the hybridization of f and c electrons. This model then provides a new perspective for the strong correlation physics, which is now described as strongly correlated f electrons coupled to nearly free c electrons-we hence name our model as the topological heavy fermion model. Using this model, we obtain the U(4) and U(4)×U(4) symmetries of Refs. [1-5] as well as the correlated insulator phases and their energies. Simple rules for the ground states and their Chern numbers are derived. Moreover, features such as the large dispersion of the charge ±1 excitations [2,6,7], and the minima of the charge gap at the Γ_{M} point can now, for the first time, be understood both qualitatively and quantitatively in a simple physical picture. Our mapping opens the prospect of using heavy-fermion physics machinery to the superconducting physics of MATBG.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.129.047601",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2965205629",
+"title": "Spectroscopic signatures of many-body correlations in magic-angle twisted bilayer graphene",
+"publication_year": 2019,
+"cited_by_count": 744,
+"doi": "https://doi.org/10.1038/s41586-019-1422-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yonglong Xie"
+}
+},
+{
+"author": {
+"display_name": "Biao Lian"
+}
+},
+{
+"author": {
+"display_name": "Berthold Jäck"
+}
+},
+{
+"author": {
+"display_name": "Xiaomeng Liu"
+}
+},
+{
+"author": {
+"display_name": "Cheng-Li Chiu"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Andrei Bernevig"
+}
+},
+{
+"author": {
+"display_name": "Ali Yazdani"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-1422-x",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W3124201952",
+"title": "Correlation-driven topological phases in magic-angle twisted bilayer graphene",
+"publication_year": 2021,
+"cited_by_count": 351,
+"doi": "https://doi.org/10.1038/s41586-020-03159-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Youngjoon Choi"
+}
+},
+{
+"author": {
+"display_name": "Hyunjin Kim"
+}
+},
+{
+"author": {
+"display_name": "Yang Peng"
+}
+},
+{
+"author": {
+"display_name": "Alex Thomson"
+}
+},
+{
+"author": {
+"display_name": "Cyprian Lewandowski"
+}
+},
+{
+"author": {
+"display_name": "Robert Polski"
+}
+},
+{
+"author": {
+"display_name": "Yiran Zhang"
+}
+},
+{
+"author": {
+"display_name": "Harpreet Singh Arora"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-020-03159-7",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W4289521637",
+"title": "Revealing the Thermal Properties of Superconducting Magic-Angle Twisted Bilayer Graphene",
+"publication_year": 2022,
+"cited_by_count": 45,
+"doi": "https://doi.org/10.1021/acs.nanolett.1c04512",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Giorgio Di Battista"
+}
+},
+{
+"author": {
+"display_name": "Paul Seifert"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Kin Chung Fong"
+}
+},
+{
+"author": {
+"display_name": "Alessandro Principi"
+}
+},
+{
+"author": {
+"display_name": "Dmitri K. Efetov"
+}
+}
+],
+"abstract": "The allegedly unconventional superconducting phase of magic-angle twisted bilayer graphene (MATBG) has been predicted to possess extraordinary thermal properties, as it is formed from a highly diluted electron ensemble with a record-low carrier density (n) of ∼1011 cm-2 and electronic heat capacity (Ce) of <100kB. While these attributes position MATBG as a ground-breaking material platform for revolutionary calorimetric applications, these properties have so far not been experimentally shown. Here, we reveal the thermal properties of superconducting MATBG by monitoring its temperature dependent critical current (Ic) under continuous laser heating at 1550 nm. From the bolometric effect, we extract the temperature dependence of the electronic thermal conductance (Gth), which has a value of Gth = 0.2 pW/K at 35 mK and in the low temperature limit is consistent with a power law dependence, as expected for nodal superconductors. Our work lays the foundation for future thermal transport studies on this system.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acs.nanolett.1c04512",
+"source": {
+"display_name": "Nano Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W3202288314",
+"title": "Magnetic Josephson Junctions and Superconducting Diodes in Magic Angle Twisted Bilayer Graphene",
+"publication_year": 2021,
+"cited_by_count": 66,
+"doi": "https://doi.org/10.48550/arxiv.2110.01067",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jaime Díez-Mérida"
+}
+},
+{
+"author": {
+"display_name": "A. Díez-Carlón"
+}
+},
+{
+"author": {
+"display_name": "S. Y. Yang"
+}
+},
+{
+"author": {
+"display_name": "Ying-Ming Xie"
+}
+},
+{
+"author": {
+"display_name": "Xue-Jian Gao"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Lu, X."
+}
+},
+{
+"author": {
+"display_name": "K. T. Law"
+}
+},
+{
+"author": {
+"display_name": "Dmitri K. Efetov"
+}
+}
+],
+"abstract": "The simultaneous co-existence and gate-tuneability of the superconducting (SC), magnetic and topological orders in magic angle twisted bilayer graphene (MATBG) open up entirely new possibilities for the creation of complex hybrid Josephson junctions (JJ). Here we report on the creation of gate-defined, magnetic Josephson junctions in MATBG, where the weak link is gate-tuned close to the correlated state at a moiré filling factor of ν=-2. A highly unconventional Fraunhofer pattern emerges, which is phase-shifted and asymmetric with respect to the current and magnetic field directions, and shows a pronounced magnetic hysteresis. Interestingly, our theoretical calculations of the JJ with a valley polarized ν=-2 with orbital magnetization as the weak link explain most of these unconventional features without fine tuning the parameters. While these unconventional Josephson effects persist up to the critical temperature Tc ~ 3.5K of the superconducting state, at temperatures below T < 800mK, we observed a pronounced magnetic hysteresis possibly due to further spin-polarization of the ν=-2 state. We demonstrate how the combination of magnetization and its current induced magnetization switching in the MATBG JJ allows us to realize a programmable zero field superconducting diode, which represents a major building block for a new generation of superconducting quantum electronics.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2110.01067",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W2823732984",
+"title": "Twisted Bilayer Graphene: A Phonon-Driven Superconductor",
+"publication_year": 2019,
+"cited_by_count": 463,
+"doi": "https://doi.org/10.1103/physrevlett.122.257002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Biao Lian"
+}
+},
+{
+"author": {
+"display_name": "Zhijun Wang"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Andrei Bernevig"
+}
+}
+],
+"abstract": "We study the electron-phonon coupling in twisted bilayer graphene (TBG), which was recently experimentally observed to exhibit superconductivity around the magic twist angle $\\ensuremath{\\theta}\\ensuremath{\\approx}1.05\\ifmmode^\\circ\\else\\textdegree\\fi{}$. We show that phonon-mediated electron attraction at the magic angle is strong enough to induce a conventional intervalley pairing between graphene valleys $K$ and ${K}^{\\ensuremath{'}}$ with a superconducting critical temperature ${T}_{c}\\ensuremath{\\sim}1\\text{ }\\text{ }\\mathrm{K}$, in agreement with the experiment. We predict that superconductivity can also be observed in TBG at many other angles $\\ensuremath{\\theta}$ and higher electron densities in higher moir\\'e bands, which may also explain the possible granular superconductivity of highly oriented pyrolytic graphite. We support our conclusions by ab initio calculations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.122.257002",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W3129010061",
+"title": "Exact Diagonalization for Magic-Angle Twisted Bilayer Graphene",
+"publication_year": 2021,
+"cited_by_count": 84,
+"doi": "https://doi.org/10.1103/physrevlett.127.147203",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paweł Potasz"
+}
+},
+{
+"author": {
+"display_name": "Ming Xie"
+}
+},
+{
+"author": {
+"display_name": "Allan H. MacDonald"
+}
+}
+],
+"abstract": "We report on finite-size exact-diagonalization calculations in a Hilbert space defined by the continuum-model flat moiré bands of magic angle twisted bilayer graphene. For moiré band filling 3>|ν|>2, where superconductivity is strongest, we obtain evidence that the ground state is a spin ferromagnet. Near |ν|=3, we find Chern insulator ground states that have spontaneous spin, valley, and sublattice polarization, and demonstrate that the anisotropy energy in this order-parameter space is strongly band-filling-factor dependent. We emphasize that inclusion of the remote band self-energy is necessary for a reliable description of magic angle twisted bilayer graphene flat band correlations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.127.147203",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W4366483814",
+"title": "Magic angle in thermal conductivity of twisted bilayer graphene",
+"publication_year": 2023,
+"cited_by_count": 77,
+"doi": "https://doi.org/10.1016/j.mtphys.2023.101093",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yajuan Cheng"
+}
+},
+{
+"author": {
+"display_name": "Zheyong Fan"
+}
+},
+{
+"author": {
+"display_name": "Tao Zhang"
+}
+},
+{
+"author": {
+"display_name": "Masahiro Nomura"
+}
+},
+{
+"author": {
+"display_name": "Sebastian G. Volz"
+}
+},
+{
+"author": {
+"display_name": "Guimei Zhu"
+}
+},
+{
+"author": {
+"display_name": "Baowen Li"
+}
+},
+{
+"author": {
+"display_name": "Shiyun Xiong"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.mtphys.2023.101093",
+"source": {
+"display_name": "Materials Today Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3011568461",
+"title": "Visualization of the flat electronic band in twisted bilayer graphene near the magic angle twist",
+"publication_year": 2020,
+"cited_by_count": 213,
+"doi": "https://doi.org/10.1038/s41567-020-0974-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M. Iqbal Bakti Utama"
+}
+},
+{
+"author": {
+"display_name": "Roland J. Koch"
+}
+},
+{
+"author": {
+"display_name": "Kyunghoon Lee"
+}
+},
+{
+"author": {
+"display_name": "Nicolas Leconte"
+}
+},
+{
+"author": {
+"display_name": "Hongyuan Li"
+}
+},
+{
+"author": {
+"display_name": "Sihan Zhao"
+}
+},
+{
+"author": {
+"display_name": "Lili Jiang"
+}
+},
+{
+"author": {
+"display_name": "Jiayi Zhu"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41567-020-0974-x",
+"source": {
+"display_name": "Nature Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3091367328",
+"title": "Soft modes in magic angle twisted bilayer graphene",
+"publication_year": 2020,
+"cited_by_count": 77,
+"doi": "https://doi.org/10.48550/arxiv.2009.14827",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eslam Khalaf"
+}
+},
+{
+"author": {
+"display_name": "Nick Bultinck"
+}
+},
+{
+"author": {
+"display_name": "Ashvin Vishwanath"
+}
+},
+{
+"author": {
+"display_name": "Michael P. Zaletel"
+}
+}
+],
+"abstract": "We present a systematic study of the low-energy collective modes for different insulating states at integer fillings in twisted bilayer graphene. In particular, we provide a simple counting rule for the total number of soft modes, and analyze their energies and symmetry quantum numbers in detail. To study the soft mode spectra, we employ time dependent Hartree-Fock whose results are reproduced analytically via an effective sigma model description. We find two different types of low-energy modes - (i) approximate Goldstone modes associated with breaking an enlarged U(4)$\\times$U(4) symmetry and, surprisingly, a set of (ii) nematic modes with non-zero angular momentum under three-fold rotation. The modes of type (i) include true gapless Goldstone modes associated with exact symmetries in addition to gapped \"pseudo-Goldstone\" modes associated with approximate symmetries. While the modes of type (ii) are always gapped, we show that their gap decreases as the Berry curvature grows more concentrated. For realistic parameter values, the gapped soft modes of both types have comparable gaps of only a few meV, and lie completely inside the mean-field bandgap. The entire set of soft modes emerge as Goldstone modes of a different idealized model in which Berry flux is limited to a solenoid, which enjoys an enlarged U(8) symmetry. Furthermore, we discuss the number of Goldstone modes for each symmetry-broken state, distinguishing the linearly vs quadratically dispersing modes. Finally, we present a general symmetry analysis of the soft modes for all possible insulating Slater determinant states at integer fillings that preserve translation symmetry, independent of the energetic details. The resulting soft mode degeneracies and symmetry quantum numbers provide a fingerprint of the different insulting states enabling their experimental identification from a measurement of their soft modes.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2009.14827",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W3155720798",
+"title": "Magnetism of magic-angle twisted bilayer graphene",
+"publication_year": 2021,
+"cited_by_count": 42,
+"doi": "https://doi.org/10.21468/scipostphys.11.4.083",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Javad Vahedi"
+}
+},
+{
+"author": {
+"display_name": "Robert Peters"
+}
+},
+{
+"author": {
+"display_name": "Ahmed Missaoui"
+}
+},
+{
+"author": {
+"display_name": "A. Honecker"
+}
+},
+{
+"author": {
+"display_name": "Guy Trambly de Laissardière"
+}
+}
+],
+"abstract": "We investigate magnetic instabilities in charge-neutral twisted bilayer graphene close to so-called ``magic angles’’ using a combination of real-space Hartree-Fock and dynamical mean-field theories. In view of the large size of the unit cell close to magic angles, we examine a previously proposed rescaling that permits to mimic the same underlying flat minibands at larger twist angles. We find that localized magnetic states emerge for values of the Coulomb interaction U U that are significantly smaller than what would be required to render an isolated layer antiferromagnetic. However, this effect is overestimated in the rescaled system, hinting at a complex interplay of flatness of the minibands close to the Fermi level and the spatial extent of the corresponding localized states. Our findings shed new light on perspectives for experimental realization of magnetic states in charge-neutral twisted bilayer graphene.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.21468/scipostphys.11.4.083",
+"source": {
+"display_name": "SciPost Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3096660331",
+"title": "Gate-defined Josephson junctions in magic-angle twisted bilayer graphene",
+"publication_year": 2021,
+"cited_by_count": 143,
+"doi": "https://doi.org/10.1038/s41565-021-00896-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Folkert K. de Vries"
+}
+},
+{
+"author": {
+"display_name": "Elías Portolés"
+}
+},
+{
+"author": {
+"display_name": "Giulia Zheng"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Thomas Ihn"
+}
+},
+{
+"author": {
+"display_name": "K. Ensslin"
+}
+},
+{
+"author": {
+"display_name": "Peter Rickhaus"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41565-021-00896-2",
+"source": {
+"display_name": "Nature Nanotechnology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3052891656",
+"title": "Mathematics of magic angles in a model of twisted bilayer graphene",
+"publication_year": 2022,
+"cited_by_count": 74,
+"doi": "https://doi.org/10.2140/pmp.2022.3.69",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Simon Becker"
+}
+},
+{
+"author": {
+"display_name": "Mark Embree"
+}
+},
+{
+"author": {
+"display_name": "Jens Wittsten"
+}
+},
+{
+"author": {
+"display_name": "Maciej Zworski"
+}
+}
+],
+"abstract": "We provide a mathematical account of the recent letter by Tarnopolsky, Kruchkov and Vishwanath ( Phys. Rev. Lett. 122 :10 (2019), art. id. 106405 ). The new contributions are a spectral characterization of magic angles, its accurate numerical implementation and an exponential estimate on the squeezing of all bands as the angle decreases. Pseudospectral phenomena due to the nonhermitian nature of operators appearing in the model considered in the letter of Tarnopolsky et al. play a crucial role in our analysis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2140/pmp.2022.3.69",
+"source": {
+"display_name": "Probability and Mathematical Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4383874884",
+"title": "Kondo Lattice Model in Magic-Angle Twisted Bilayer Graphene",
+"publication_year": 2023,
+"cited_by_count": 106,
+"doi": "https://doi.org/10.1103/physrevlett.131.026501",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yang-Zhi Chou"
+}
+},
+{
+"author": {
+"display_name": "S. Das Sarma"
+}
+}
+],
+"abstract": "We systematically study emergent Kondo lattice models from magic-angle twisted bilayer graphene using the topological heavy fermion representation. At the commensurate fillings, we demonstrate a series of symmetric strongly correlated metallic states driven by the hybridization between a triangular lattice of SU(8) local moments and delocalized fermions. In particular, a (fragile) topological Dirac Kondo semimetal can be realized, providing a potential explanation for the symmetry-preserving correlated state at ν=0. We further investigate the stability of the Dirac Kondo semimetal by constructing a quantum phase diagram showing the interplay between Kondo hybridization and magnetic correlation. The destruction of Kondo hybridization suggests that the magic-angle twisted bilayer graphene may be on the verge of a solid-state quantum simulator for novel magnetic orders on a triangular lattice. Experimental implications are also discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.131.026501",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W4307282793",
+"title": "Pseudospin Paramagnons and the Superconducting Dome in Magic Angle Twisted Bilayer Graphene",
+"publication_year": 2022,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1103/physrevlett.129.187001",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chunli Huang"
+}
+},
+{
+"author": {
+"display_name": "Nemin Wei"
+}
+},
+{
+"author": {
+"display_name": "Wei Qin"
+}
+},
+{
+"author": {
+"display_name": "Allan H. MacDonald"
+}
+}
+],
+"abstract": "We present a theory of superconductivity in twisted bilayer graphene in which attraction is generated between electrons on the same honeycomb sublattice when the system is close to a sublattice polarization instability. The resulting Cooper pairs are spin-polarized valley singlets. Because the sublattice polarizability is mainly contributed by interband fluctuations, superconductivity occurs over a wide range of filling fraction. It is suppressed by (i) applying a sublattice polarizing field (generated by an aligned BN substrate) or (ii) changing moiré band filling to favor valley polarization. The enhanced intrasublattice attraction close to sublattice polarization instability is analogous to enhanced like-spin attraction in liquid ^{3}He near the melting curve and the enhanced valley-singlet repulsion close to valley-polarization instabilities is analogous to enhanced spin-singlet repulsion in metals that are close to a ferromagnetic instability. We comment on the relationship between our pseudospin paramagnon model and the rich phenomenology of superconductivity in twisted bilayer and multilayer graphene.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.129.187001",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W3013345219",
+"title": "Tuning electron correlation in magic-angle twisted bilayer graphene using Coulomb screening",
+"publication_year": 2021,
+"cited_by_count": 332,
+"doi": "https://doi.org/10.1126/science.abb8754",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaoxue Liu"
+}
+},
+{
+"author": {
+"display_name": "Zhi Wang"
+}
+},
+{
+"author": {
+"display_name": "K. Watanabe"
+}
+},
+{
+"author": {
+"display_name": "T. Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Oskar Vafek"
+}
+},
+{
+"author": {
+"display_name": "J. I. A. Li"
+}
+}
+],
+"abstract": "Controlling the strength of interactions is essential for studying quantum phenomena emerging in systems of correlated fermions. We introduce a device geometry whereby magic-angle twisted bilayer graphene is placed in close proximity to a Bernal bilayer graphene, separated by a 3-nanometer-thick barrier. By using charge screening from the Bernal bilayer, the strength of electron-electron Coulomb interaction within the twisted bilayer can be continuously tuned. Transport measurements show that tuning Coulomb screening has opposite effects on the insulating and superconducting states: As Coulomb interaction is weakened by screening, the insulating states become less robust, whereas the stability of superconductivity at the optimal doping is enhanced. The results provide important constraints on theoretical models for understanding the mechanism of superconductivity in magic-angle twisted bilayer graphene.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.abb8754",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4297453865",
+"title": "Moiré Phonons in Magic-Angle Twisted Bilayer Graphene",
+"publication_year": 2022,
+"cited_by_count": 59,
+"doi": "https://doi.org/10.1021/acs.nanolett.2c02010",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaoqian Liu"
+}
+},
+{
+"author": {
+"display_name": "Ran Peng"
+}
+},
+{
+"author": {
+"display_name": "Zhaoru Sun"
+}
+},
+{
+"author": {
+"display_name": "Jianpeng Liu"
+}
+}
+],
+"abstract": "Magic-angle twisted bilayer graphene (TBG) has attracted significant interest recently due to the discoveries of diverse correlated and topological states. In this work, we study the phonon properties in magic-angle TBG based on many-body classical potential and interatomic forces generated by a deep neural network trained with data from ab initio calculations. We have discovered a number of soft modes which can exhibit dipolar, quadrupolar, and octupolar vibrational patterns in real space, as well as some time-reversal breaking chiral phonon modes. We have further studied the phonon effects on the electronic structures by freezing certain soft phonon modes. We find that if a soft quadrupolar phonon mode is assumed to be frozen, the system would exhibit a charge order which is perfectly consistent with recent experiments. Moreover, once some low-frequency C2z-breaking modes get frozen, the Dirac points at the charge neutrality point would be gapped out, which provides an alternative perspective to the origin of correlated insulator state at charge neutrality point.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acs.nanolett.2c02010",
+"source": {
+"display_name": "Nano Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402454629",
+"title": "Dynamical Correlations and Order in Magic-Angle Twisted Bilayer Graphene",
+"publication_year": 2024,
+"cited_by_count": 92,
+"doi": "https://doi.org/10.1103/physrevx.14.031045",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gautam Rai"
+}
+},
+{
+"author": {
+"display_name": "Lorenzo Crippa"
+}
+},
+{
+"author": {
+"display_name": "Dumitru Călugăru"
+}
+},
+{
+"author": {
+"display_name": "Haoyu Hu"
+}
+},
+{
+"author": {
+"display_name": "Francesca Paoletti"
+}
+},
+{
+"author": {
+"display_name": "Luca de’ Medici"
+}
+},
+{
+"author": {
+"display_name": "Antoine Georges"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Andrei Bernevig"
+}
+},
+{
+"author": {
+"display_name": "Roser Valentí"
+}
+},
+{
+"author": {
+"display_name": "Giorgio Sangiovanni"
+}
+}
+],
+"abstract": "The interplay of dynamical correlations and electronic ordering is pivotal in shaping phase diagrams of correlated quantum materials. In magic-angle twisted bilayer graphene, transport, thermodynamic, and spectroscopic experiments pinpoint a competition between distinct low-energy states with and without electronic order, as well as between localized and delocalized charge carriers. In this study, we utilize dynamical mean-field theory on the topological heavy fermion model of twisted bilayer graphene to investigate the emergence of electronic correlations and long-range order in the absence of strain. We contrast moment formation, Kondo screening, and ordering on a temperature basis and explain the nature of emergent correlated states based on three central phenomena: (i) the formation of local spin and valley isospin moments around 100 K, (ii) the ordering of the local isospin moments around 10 K preempting Kondo screening, and (iii) a cascadic redistribution of charge between localized and delocalized electronic states upon doping. At integer fillings, we find that low-energy spectral weight is depleted in the symmetric phase, while we find insulating states with gaps enhanced by exchange coupling in the zero-strain ordered phases. Doping away from integer filling results in distinct metallic states: a “bad metal” above the ordering temperature, where scattering off the disordered local moments suppresses electronic coherence, and a “good metal” in the ordered states with coherence of quasiparticles facilitated by isospin order. This finding reveals coherence from order as the microscopic mechanism behind the Pomeranchuk effect observed experimentally by Rozen [] and by Saito []. Upon doping, there is a periodic charge reshuffling between localized and delocalized electronic orbitals leading to cascades of doping-induced Lifshitz transitions, local spectral weight redistributions, and periodic variations of the electronic compressibility ranging from nearly incompressible to negative. Our findings highlight the essential role of charge transfer, hybridization, and ordering in shaping the electronic excitations and thermodynamic properties in twisted bilayer graphene and provide a unified understanding of the most puzzling aspects of scanning tunneling spectroscopy, transport, and compressibility experiments. Published by the American Physical Society 2024",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevx.14.031045",
+"source": {
+"display_name": "Physical Review X"
+}
+}
+},
+{
+"id": "https://openalex.org/W4405268604",
+"title": "Strong electron–phonon coupling in magic-angle twisted bilayer graphene",
+"publication_year": 2024,
+"cited_by_count": 116,
+"doi": "https://doi.org/10.1038/s41586-024-08227-w",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cheng Chen"
+}
+},
+{
+"author": {
+"display_name": "Kevin P. Nuckolls"
+}
+},
+{
+"author": {
+"display_name": "Shuhan Ding"
+}
+},
+{
+"author": {
+"display_name": "Wangqian Miao"
+}
+},
+{
+"author": {
+"display_name": "Dillon Wong"
+}
+},
+{
+"author": {
+"display_name": "Myungchul Oh"
+}
+},
+{
+"author": {
+"display_name": "Ryan L. Lee"
+}
+},
+{
+"author": {
+"display_name": "Shanmei He"
+}
+},
+{
+"author": {
+"display_name": "Cheng Peng"
+}
+},
+{
+"author": {
+"display_name": "Ding Pei"
+}
+}
+],
+"abstract": "The unusual properties of superconductivity in magic-angle twisted bilayer graphene (MATBG) have sparked considerable research interest1-13. However, despite the dedication of intensive experimental efforts and the proposal of several possible pairing mechanisms14-24, the origin of its superconductivity remains elusive. Here, by utilizing angle-resolved photoemission spectroscopy with micrometre spatial resolution, we reveal flat-band replicas in superconducting MATBG, where MATBG is unaligned with its hexagonal boron nitride substrate11. These replicas show uniform energy spacing, approximately 150 ± 15 meV apart, indicative of strong electron-boson coupling. Strikingly, these replicas are absent in non-superconducting twisted bilayer graphene (TBG) systems, either when MATBG is aligned to hexagonal boron nitride or when TBG deviates from the magic angle. Calculations suggest that the formation of these flat-band replicas in superconducting MATBG are attributed to the strong coupling between flat-band electrons and an optical phonon mode at the graphene K point, facilitated by intervalley scattering. These findings, although they do not necessarily put electron-phonon coupling as the main driving force for the superconductivity in MATBG, unravel the electronic structure inherent in superconducting MATBG, thereby providing crucial information for understanding the unusual electronic landscape from which its superconductivity is derived.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-024-08227-w",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2991405141",
+"title": "Independent superconductors and correlated insulators in twisted bilayer graphene",
+"publication_year": 2020,
+"cited_by_count": 554,
+"doi": "https://doi.org/10.1038/s41567-020-0928-3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yu Saito"
+}
+},
+{
+"author": {
+"display_name": "Jingyuan Ge"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Andrea F. Young"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41567-020-0928-3",
+"source": {
+"display_name": "Nature Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2914874622",
+"title": "Magic angle hierarchy in twisted graphene multilayers",
+"publication_year": 2019,
+"cited_by_count": 290,
+"doi": "https://doi.org/10.1103/physrevb.100.085109",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eslam Khalaf"
+}
+},
+{
+"author": {
+"display_name": "Alexander Kruchkov"
+}
+},
+{
+"author": {
+"display_name": "Grigory Tarnopolsky"
+}
+},
+{
+"author": {
+"display_name": "Ashvin Vishwanath"
+}
+}
+],
+"abstract": "The recent discovery of correlated insulating states and superconductivity in twisted bilayer graphene has opened the door to a new approach to designing correlated materials by controlling the twist angles. In this study, the authors propose a large class of graphene-based moir\\'e heterostructures which similarly exhibit flat bands at a sequence of magic angles whose pattern is analytically related to the bilayer magic angles. The proposed setup may be experimentally more stable compared to the bilayer case and features the coexistence of a flat band with Dirac dispersing bands, potentially leading to qualitatively different types of flat-band induced correlated phases.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevb.100.085109",
+"source": {
+"display_name": "Physical review. B./Physical review. B"
+}
+}
+},
+{
+"id": "https://openalex.org/W3062278829",
+"title": "Graphene bilayers with a twist",
+"publication_year": 2020,
+"cited_by_count": 1144,
+"doi": "https://doi.org/10.1038/s41563-020-00840-0",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eva Y. Andrei"
+}
+},
+{
+"author": {
+"display_name": "Allan H. MacDonald"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41563-020-00840-0",
+"source": {
+"display_name": "Nature Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W3092110904",
+"title": "Spectral characterization of magic angles in twisted bilayer graphene",
+"publication_year": 2021,
+"cited_by_count": 54,
+"doi": "https://doi.org/10.1103/physrevb.103.165113",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Simon Becker"
+}
+},
+{
+"author": {
+"display_name": "Mark Embree"
+}
+},
+{
+"author": {
+"display_name": "Jens Wittsten"
+}
+},
+{
+"author": {
+"display_name": "Maciej Zworski"
+}
+}
+],
+"abstract": "Twisted bilayer graphene (TBG) has been experimentally observed to exhibit almost flat bands when the twisting occurs at certain magic angles. In this Letter we show that in the approximation of vanishing AA coupling, the magic angles (at which there exist entirely flat bands) are given as the eigenvalues of a non-Hermitian operator, and that all bands start squeezing exponentially fast as the angle $\\ensuremath{\\theta}$ tends to 0. In particular, as the interaction potential changes, the dynamics of magic angles involves the nonphysical complex eigenvalues. Using our new spectral characterization, we show that the equidistant scaling of inverse magic angles is special for the choice of tunneling potentials in the continuum model, and is not protected by symmetries. While we also show that the protection of zero-energy states holds in the continuum model as long as particle-hole symmetry is preserved, we observe that the existence of flat bands and the exponential squeezing are special properties of the chiral model.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevb.103.165113",
+"source": {
+"display_name": "Physical review. B./Physical review. B"
+}
+}
+},
+{
+"id": "https://openalex.org/W3120768715",
+"title": "Unconventional sequence of correlated Chern insulators in magic-angle twisted bilayer graphene",
+"publication_year": 2021,
+"cited_by_count": 228,
+"doi": "https://doi.org/10.1038/s41567-021-01347-4",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andrew T. Pierce"
+}
+},
+{
+"author": {
+"display_name": "Yonglong Xie"
+}
+},
+{
+"author": {
+"display_name": "Jeong Min Park"
+}
+},
+{
+"author": {
+"display_name": "Eslam Khalaf"
+}
+},
+{
+"author": {
+"display_name": "Seung Hwan Lee"
+}
+},
+{
+"author": {
+"display_name": "Yuan Cao"
+}
+},
+{
+"author": {
+"display_name": "Daniel E. Parker"
+}
+},
+{
+"author": {
+"display_name": "Patrick Forrester"
+}
+},
+{
+"author": {
+"display_name": "Shao-Wen Chen"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41567-021-01347-4",
+"source": {
+"display_name": "Nature Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402593529",
+"title": "Infrared single-photon detection with superconducting magic-angle twisted bilayer graphene",
+"publication_year": 2024,
+"cited_by_count": 38,
+"doi": "https://doi.org/10.1126/sciadv.adp3725",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Giorgio Di Battista"
+}
+},
+{
+"author": {
+"display_name": "Kin Chung Fong"
+}
+},
+{
+"author": {
+"display_name": "A. Díez-Carlón"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Dmitri K. Efetov"
+}
+}
+],
+"abstract": "The moiré superconductor magic-angle twisted bilayer graphene (MATBG) shows exceptional properties, with an electron (hole) ensemble of only ~1011 carriers per square centimeter, which is five orders of magnitude lower than traditional superconductors (SCs). This results in an ultralow electronic heat capacity and a large kinetic inductance of this truly two-dimensional SC, providing record-breaking parameters for quantum sensing applications, specifically thermal sensing and single-photon detection. To fully exploit these unique superconducting properties for quantum sensing, here, we demonstrate a proof-of-principle experiment to detect single near-infrared photons by voltage biasing an MATBG device near its superconducting phase transition. We observe complete destruction of the SC state upon absorption of a single infrared photon even in a 16-square micrometer device, showcasing exceptional sensitivity. Our work offers insights into the MATBG-photon interaction and demonstrates pathways to use moiré superconductors as an exciting platform for revolutionary quantum devices and sensors.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/sciadv.adp3725",
+"source": {
+"display_name": "Science Advances"
+}
+}
+},
+{
+"id": "https://openalex.org/W4213427708",
+"title": "Isospin order in superconducting magic-angle twisted trilayer graphene",
+"publication_year": 2022,
+"cited_by_count": 109,
+"doi": "https://doi.org/10.1038/s41567-022-01515-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaoxue Liu"
+}
+},
+{
+"author": {
+"display_name": "Naiyuan James Zhang"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "J. I. A. Li"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41567-022-01515-0",
+"source": {
+"display_name": "Nature Physics"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2793369479",
+"title": "Unconventional superconductivity in magic-angle graphene superlattices",
+"publication_year": 2018,
+"cited_by_count": 9686,
+"doi": "https://doi.org/10.1038/nature26160",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuan Cao"
+}
+},
+{
+"author": {
+"display_name": "Valla Fatemi"
+}
+},
+{
+"author": {
+"display_name": "Shiang Fang"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Efthimios Kaxiras"
+}
+},
+{
+"author": {
+"display_name": "Pablo Jarillo‐Herrero"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nature26160",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2787584289",
+"title": "Correlated insulator behaviour at half-filling in magic-angle graphene superlattices",
+"publication_year": 2018,
+"cited_by_count": 5633,
+"doi": "https://doi.org/10.1038/nature26154",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuan Cao"
+}
+},
+{
+"author": {
+"display_name": "Valla Fatemi"
+}
+},
+{
+"author": {
+"display_name": "Ahmet Demir"
+}
+},
+{
+"author": {
+"display_name": "Shiang Fang"
+}
+},
+{
+"author": {
+"display_name": "Spencer Tomarken"
+}
+},
+{
+"author": {
+"display_name": "Jason Y. Luo"
+}
+},
+{
+"author": {
+"display_name": "Javier Sanchez-Yamagishi"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Efthimios Kaxiras"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nature26154",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2982376788",
+"title": "Superconductors, orbital magnets and correlated states in magic-angle bilayer graphene",
+"publication_year": 2019,
+"cited_by_count": 1826,
+"doi": "https://doi.org/10.1038/s41586-019-1695-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaobo Lu"
+}
+},
+{
+"author": {
+"display_name": "Petr Stepanov"
+}
+},
+{
+"author": {
+"display_name": "Wei Yang"
+}
+},
+{
+"author": {
+"display_name": "Ming Xie"
+}
+},
+{
+"author": {
+"display_name": "Mohammed Ali Aamir"
+}
+},
+{
+"author": {
+"display_name": "Ipsita Das"
+}
+},
+{
+"author": {
+"display_name": "C. Urgell"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Guangyu Zhang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-1695-0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W3012267159",
+"title": "Mott and generalized Wigner crystal states in WSe2/WS2 moiré superlattices",
+"publication_year": 2020,
+"cited_by_count": 1195,
+"doi": "https://doi.org/10.1038/s41586-020-2092-4",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Emma C. Regan"
+}
+},
+{
+"author": {
+"display_name": "Danqing Wang"
+}
+},
+{
+"author": {
+"display_name": "Chenhao Jin"
+}
+},
+{
+"author": {
+"display_name": "M. Iqbal Bakti Utama"
+}
+},
+{
+"author": {
+"display_name": "Beini Gao"
+}
+},
+{
+"author": {
+"display_name": "Xin Wei"
+}
+},
+{
+"author": {
+"display_name": "Sihan Zhao"
+}
+},
+{
+"author": {
+"display_name": "Wenyu Zhao"
+}
+},
+{
+"author": {
+"display_name": "Zuocheng Zhang"
+}
+},
+{
+"author": {
+"display_name": "Kentaro Yumigeta"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-020-2092-4",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2904994892",
+"title": "Maximized electron interactions at the magic angle in twisted bilayer graphene",
+"publication_year": 2019,
+"cited_by_count": 1064,
+"doi": "https://doi.org/10.1038/s41586-019-1431-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexander Kerelsky"
+}
+},
+{
+"author": {
+"display_name": "L. J. McGilly"
+}
+},
+{
+"author": {
+"display_name": "Dante Marvin Kennes"
+}
+},
+{
+"author": {
+"display_name": "Lede Xian"
+}
+},
+{
+"author": {
+"display_name": "Matthew Yankowitz"
+}
+},
+{
+"author": {
+"display_name": "Shao-Wen Chen"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "James Hone"
+}
+},
+{
+"author": {
+"display_name": "Cory R. Dean"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-1431-9",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W3127466677",
+"title": "Tunable strongly coupled superconductivity in magic-angle twisted trilayer graphene",
+"publication_year": 2021,
+"cited_by_count": 1034,
+"doi": "https://doi.org/10.1038/s41586-021-03192-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeong Min Park"
+}
+},
+{
+"author": {
+"display_name": "Yuan Cao"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Pablo Jarillo‐Herrero"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-021-03192-0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2919682265",
+"title": "Resonantly hybridized excitons in moiré superlattices in van der Waals heterostructures",
+"publication_year": 2019,
+"cited_by_count": 963,
+"doi": "https://doi.org/10.1038/s41586-019-0986-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Evgeny M. Alexeev"
+}
+},
+{
+"author": {
+"display_name": "David A. Ruiz‐Tijerina"
+}
+},
+{
+"author": {
+"display_name": "Mark Danovich"
+}
+},
+{
+"author": {
+"display_name": "Matthew J. Hamer"
+}
+},
+{
+"author": {
+"display_name": "Daniel J. Terry"
+}
+},
+{
+"author": {
+"display_name": "Pramoda Kumar Nayak"
+}
+},
+{
+"author": {
+"display_name": "Seongjoon Ahn"
+}
+},
+{
+"author": {
+"display_name": "Sangyeon Pak"
+}
+},
+{
+"author": {
+"display_name": "Juwon Lee"
+}
+},
+{
+"author": {
+"display_name": "Jung Inn Sohn"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-0986-9",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2964385087",
+"title": "Charge order and broken rotational symmetry in magic-angle twisted bilayer graphene",
+"publication_year": 2019,
+"cited_by_count": 777,
+"doi": "https://doi.org/10.1038/s41586-019-1460-4",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuhang Jiang"
+}
+},
+{
+"author": {
+"display_name": "Xinyuan Lai"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Kristjan Haule"
+}
+},
+{
+"author": {
+"display_name": "Jinhai Mao"
+}
+},
+{
+"author": {
+"display_name": "Eva Y. Andrei"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-1460-4",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2909737023",
+"title": "Signatures of tunable superconductivity in a trilayer graphene moiré superlattice",
+"publication_year": 2019,
+"cited_by_count": 768,
+"doi": "https://doi.org/10.1038/s41586-019-1393-y",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Guorui Chen"
+}
+},
+{
+"author": {
+"display_name": "Aaron L. Sharpe"
+}
+},
+{
+"author": {
+"display_name": "Patrick Gallagher"
+}
+},
+{
+"author": {
+"display_name": "Ilan T. Rosen"
+}
+},
+{
+"author": {
+"display_name": "Eli J. Fox"
+}
+},
+{
+"author": {
+"display_name": "Lili Jiang"
+}
+},
+{
+"author": {
+"display_name": "Bosai Lyu"
+}
+},
+{
+"author": {
+"display_name": "Hongyuan Li"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-1393-y",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2965205629",
+"title": "Spectroscopic signatures of many-body correlations in magic-angle twisted bilayer graphene",
+"publication_year": 2019,
+"cited_by_count": 744,
+"doi": "https://doi.org/10.1038/s41586-019-1422-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yonglong Xie"
+}
+},
+{
+"author": {
+"display_name": "Biao Lian"
+}
+},
+{
+"author": {
+"display_name": "Berthold Jäck"
+}
+},
+{
+"author": {
+"display_name": "Xiaomeng Liu"
+}
+},
+{
+"author": {
+"display_name": "Cheng-Li Chiu"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Andrei Bernevig"
+}
+},
+{
+"author": {
+"display_name": "Ali Yazdani"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-019-1422-x",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2795007394",
+"title": "Origin of Mott Insulating Behavior and Superconductivity in Twisted Bilayer Graphene",
+"publication_year": 2018,
+"cited_by_count": 735,
+"doi": "https://doi.org/10.1103/physrevx.8.031089",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hoi Chun Po"
+}
+},
+{
+"author": {
+"display_name": "Liujun Zou"
+}
+},
+{
+"author": {
+"display_name": "Ashvin Vishwanath"
+}
+},
+{
+"author": {
+"display_name": "T. Senthil"
+}
+}
+],
+"abstract": "A remarkable recent experiment has observed Mott insulator and proximate superconductor phases in twisted bilayer graphene when electrons partly fill a nearly flat miniband that arises a “magic” twist angle. However, the nature of the Mott insulator, the origin of superconductivity, and an effective low-energy model remain to be determined. We propose a Mott insulator with intervalley coherence that spontaneously breaks U ( 1 ) valley symmetry and describe a mechanism that selects this order over the competing magnetically ordered states favored by the Hund’s coupling. We also identify symmetry-related features of the nearly flat band that are key to understanding the strong correlation physics and constrain any tight-binding description. First, although the charge density is concentrated on the triangular-lattice sites of the moiré pattern, the Wannier states of the tight-binding model must be centered on different sites which form a honeycomb lattice. Next, spatially localizing electrons derived from the nearly flat band necessarily breaks valley and other symmetries within any mean-field treatment, which is suggestive of a valley-ordered Mott state, and also dictates that additional symmetry breaking is present to remove symmetry-enforced band contacts. Tight-binding models describing the nearly flat miniband are derived, which highlight the importance of further neighbor hopping and interactions. We discuss consequences of this picture for superconducting states obtained on doping the valley-ordered Mott insulator. We show how important features of the experimental phenomenology may be explained and suggest a number of further experiments for the future. We also describe a model for correlated states in trilayer graphene heterostructures and contrast it with the bilayer case.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevx.8.031089",
+"source": {
+"display_name": "Physical Review X"
+}
+}
+},
+{
+"id": "https://openalex.org/W3041558139",
+"title": "Untying the insulating and superconducting orders in magic-angle graphene",
+"publication_year": 2020,
+"cited_by_count": 643,
+"doi": "https://doi.org/10.1038/s41586-020-2459-6",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Petr Stepanov"
+}
+},
+{
+"author": {
+"display_name": "Ipsita Das"
+}
+},
+{
+"author": {
+"display_name": "Xiaobo Lu"
+}
+},
+{
+"author": {
+"display_name": "Ali Fahimniya"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Frank H. L. Koppens"
+}
+},
+{
+"author": {
+"display_name": "Johannes Lischner"
+}
+},
+{
+"author": {
+"display_name": "Leonid S Levitov"
+}
+},
+{
+"author": {
+"display_name": "Dmitri K. Efetov"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-020-2459-6",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2804628806",
+"title": "Theory of Phonon-Mediated Superconductivity in Twisted Bilayer Graphene",
+"publication_year": 2018,
+"cited_by_count": 564,
+"doi": "https://doi.org/10.1103/physrevlett.121.257001",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fengcheng Wu"
+}
+},
+{
+"author": {
+"display_name": "Allan H. MacDonald"
+}
+},
+{
+"author": {
+"display_name": "Ivar Martin"
+}
+}
+],
+"abstract": "We present a theory of phonon-mediated superconductivity in near magic angle twisted bilayer graphene. Using a microscopic model for phonon coupling to moiré band electrons, we find that phonons generate attractive interactions in both s- and d-wave pairing channels and that the attraction is strong enough to explain the experimental superconducting transition temperatures. Before including Coulomb repulsion, the s-wave channel is more favorable; however, on-site Coulomb repulsion can suppress s-wave pairing relative to d wave. The pair amplitude varies spatially with the moiré period, and is identical in the two layers in the s-wave channel but phase shifted by π in the d-wave channel. We discuss experiments that can distinguish the two pairing states.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.121.257001",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2991405141",
+"title": "Independent superconductors and correlated insulators in twisted bilayer graphene",
+"publication_year": 2020,
+"cited_by_count": 554,
+"doi": "https://doi.org/10.1038/s41567-020-0928-3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yu Saito"
+}
+},
+{
+"author": {
+"display_name": "Jingyuan Ge"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Andrea F. Young"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41567-020-0928-3",
+"source": {
+"display_name": "Nature Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2995341400",
+"title": "Cascade of phase transitions and Dirac revivals in magic-angle graphene",
+"publication_year": 2020,
+"cited_by_count": 546,
+"doi": "https://doi.org/10.1038/s41586-020-2373-y",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Uri Zondiner"
+}
+},
+{
+"author": {
+"display_name": "Asaf Rozen"
+}
+},
+{
+"author": {
+"display_name": "Daniel Rodan‐Legrain"
+}
+},
+{
+"author": {
+"display_name": "Yuan Cao"
+}
+},
+{
+"author": {
+"display_name": "R. Queiroz"
+}
+},
+{
+"author": {
+"display_name": "T. Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "K. Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Yuval Oreg"
+}
+},
+{
+"author": {
+"display_name": "Felix von Oppen"
+}
+},
+{
+"author": {
+"display_name": "Ady Stern"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-020-2373-y",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W3015917372",
+"title": "Cascade of electronic transitions in magic-angle twisted bilayer graphene",
+"publication_year": 2020,
+"cited_by_count": 536,
+"doi": "https://doi.org/10.1038/s41586-020-2339-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dillon Wong"
+}
+},
+{
+"author": {
+"display_name": "Kevin P. Nuckolls"
+}
+},
+{
+"author": {
+"display_name": "Myungchul Oh"
+}
+},
+{
+"author": {
+"display_name": "Biao Lian"
+}
+},
+{
+"author": {
+"display_name": "Yonglong Xie"
+}
+},
+{
+"author": {
+"display_name": "Sangjun Jeon"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Andrei Bernevig"
+}
+},
+{
+"author": {
+"display_name": "Ali Yazdani"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-020-2339-0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W3015210135",
+"title": "Nematicity and competing orders in superconducting magic-angle graphene",
+"publication_year": 2021,
+"cited_by_count": 534,
+"doi": "https://doi.org/10.1126/science.abc2836",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuan Cao"
+}
+},
+{
+"author": {
+"display_name": "Daniel Rodan‐Legrain"
+}
+},
+{
+"author": {
+"display_name": "Jeong Min Park"
+}
+},
+{
+"author": {
+"display_name": "Noah F. Q. Yuan"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Rafael M. Fernandes"
+}
+},
+{
+"author": {
+"display_name": "Liang Fu"
+}
+},
+{
+"author": {
+"display_name": "Pablo Jarillo‐Herrero"
+}
+}
+],
+"abstract": "Strongly interacting electrons in solid-state systems often display multiple broken symmetries in the ground state. The interplay between different order parameters can give rise to a rich phase diagram. We report on the identification of intertwined phases with broken rotational symmetry in magic-angle twisted bilayer graphene (TBG). Using transverse resistance measurements, we find a strongly anisotropic phase located in a \"wedge\" above the underdoped region of the superconducting dome. Upon its crossing with the superconducting dome, a reduction of the critical temperature is observed. Furthermore, the superconducting state exhibits an anisotropic response to a direction-dependent in-plane magnetic field, revealing nematic ordering across the entire superconducting dome. These results indicate that nematic fluctuations might play an important role in the low-temperature phases of magic-angle TBG.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.abc2836",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3204940466",
+"title": "Evidence for unconventional superconductivity in twisted bilayer graphene",
+"publication_year": 2021,
+"cited_by_count": 510,
+"doi": "https://doi.org/10.1038/s41586-021-04121-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Myungchul Oh"
+}
+},
+{
+"author": {
+"display_name": "Kevin P. Nuckolls"
+}
+},
+{
+"author": {
+"display_name": "Dillon Wong"
+}
+},
+{
+"author": {
+"display_name": "Ryan L. Lee"
+}
+},
+{
+"author": {
+"display_name": "Xiaomeng Liu"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Ali Yazdani"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-021-04121-x",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2967788151",
+"title": "Mapping the twist-angle disorder and Landau levels in magic-angle graphene",
+"publication_year": 2020,
+"cited_by_count": 475,
+"doi": "https://doi.org/10.1038/s41586-020-2255-3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aviram Uri"
+}
+},
+{
+"author": {
+"display_name": "Sameer Grover"
+}
+},
+{
+"author": {
+"display_name": "Yuan Cao"
+}
+},
+{
+"author": {
+"display_name": "J. A. Crosse"
+}
+},
+{
+"author": {
+"display_name": "K. Bagani"
+}
+},
+{
+"author": {
+"display_name": "Daniel Rodan‐Legrain"
+}
+},
+{
+"author": {
+"display_name": "Yuri Myasoedov"
+}
+},
+{
+"author": {
+"display_name": "Kenji Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takashi Taniguchi"
+}
+},
+{
+"author": {
+"display_name": "Pilkyung Moon"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-020-2255-3",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2823732984",
+"title": "Twisted Bilayer Graphene: A Phonon-Driven Superconductor",
+"publication_year": 2019,
+"cited_by_count": 463,
+"doi": "https://doi.org/10.1103/physrevlett.122.257002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Biao Lian"
+}
+},
+{
+"author": {
+"display_name": "Zhijun Wang"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Andrei Bernevig"
+}
+}
+],
+"abstract": "We study the electron-phonon coupling in twisted bilayer graphene (TBG), which was recently experimentally observed to exhibit superconductivity around the magic twist angle $\\ensuremath{\\theta}\\ensuremath{\\approx}1.05\\ifmmode^\\circ\\else\\textdegree\\fi{}$. We show that phonon-mediated electron attraction at the magic angle is strong enough to induce a conventional intervalley pairing between graphene valleys $K$ and ${K}^{\\ensuremath{'}}$ with a superconducting critical temperature ${T}_{c}\\ensuremath{\\sim}1\\text{ }\\text{ }\\mathrm{K}$, in agreement with the experiment. We predict that superconductivity can also be observed in TBG at many other angles $\\ensuremath{\\theta}$ and higher electron densities in higher moir\\'e bands, which may also explain the possible granular superconductivity of highly oriented pyrolytic graphite. We support our conclusions by ab initio calculations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.122.257002",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+}
+]
+}

@@ -1,0 +1,2864 @@
+{
+"question": "What limits the efficiency of a single-junction solar cell?",
+"terms": [
+"limits",
+"efficiency",
+"single",
+"junction",
+"solar",
+"cell"
+],
+"required": [
+"limits",
+"efficiency",
+"single",
+"junction",
+"solar",
+"cell"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2091631480",
+"title": "Efficiency limits for single-junction and tandem solar cells",
+"publication_year": 2006,
+"cited_by_count": 462,
+"doi": "https://doi.org/10.1016/j.solmat.2006.06.002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fanny Meillaud"
+}
+},
+{
+"author": {
+"display_name": "A. Shah"
+}
+},
+{
+"author": {
+"display_name": "C. Droz"
+}
+},
+{
+"author": {
+"display_name": "Evelyne Vallat‐Sauvain"
+}
+},
+{
+"author": {
+"display_name": "C. Miazza"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.solmat.2006.06.002",
+"source": {
+"display_name": "Solar Energy Materials and Solar Cells"
+}
+}
+},
+{
+"id": "https://openalex.org/W2029637177",
+"title": "Detailed Balance Limit of Efficiency of p-n Junction Solar Cells",
+"publication_year": 1961,
+"cited_by_count": 16308,
+"doi": "https://doi.org/10.1063/1.1736034",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "W. Shockley"
+}
+},
+{
+"author": {
+"display_name": "Hans Joachim Queisser"
+}
+}
+],
+"abstract": "In order to find an upper theoretical limit for the efficiency of p-n junction solar energy converters, a limiting efficiency, called the detailed balance limit of efficiency, has been calculated for an ideal case in which the only recombination mechanism of hole-electron pairs is radiative as required by the principle of detailed balance. The efficiency is also calculated for the case in which radiative recombination is only a fixed fraction fc of the total recombination, the rest being nonradiative. Efficiencies at the matched loads have been calculated with band gap and fc as parameters, the sun and cell being assumed to be blackbodies with temperatures of 6000°K and 300°K, respectively. The maximum efficiency is found to be 30% for an energy gap of 1.1 ev and fc = 1. Actual junctions do not obey the predicted current-voltage relationship, and reasons for the difference and its relevance to efficiency are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1063/1.1736034",
+"source": {
+"display_name": "Journal of Applied Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2280467629",
+"title": "Tabulated values of the Shockley–Queisser limit for single junction solar cells",
+"publication_year": 2016,
+"cited_by_count": 2538,
+"doi": "https://doi.org/10.1016/j.solener.2016.02.015",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sven Rühle"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.solener.2016.02.015",
+"source": {
+"display_name": "Solar Energy"
+}
+}
+},
+{
+"id": "https://openalex.org/W1981934547",
+"title": "Single-junction polymer solar cells with high efficiency and photovoltage",
+"publication_year": 2015,
+"cited_by_count": 1767,
+"doi": "https://doi.org/10.1038/nphoton.2015.6",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhicai He"
+}
+},
+{
+"author": {
+"display_name": "Biao Xiao"
+}
+},
+{
+"author": {
+"display_name": "Feng Liu"
+}
+},
+{
+"author": {
+"display_name": "Hongbin Wu"
+}
+},
+{
+"author": {
+"display_name": "Yali Yang"
+}
+},
+{
+"author": {
+"display_name": "Steven Xiao"
+}
+},
+{
+"author": {
+"display_name": "Cheng Wang"
+}
+},
+{
+"author": {
+"display_name": "Thomas P. Russell"
+}
+},
+{
+"author": {
+"display_name": "Yong Cao"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nphoton.2015.6",
+"source": {
+"display_name": "Nature Photonics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4236360742",
+"title": "Detailed Balance Limit of Efficiency of p–n Junction Solar Cells",
+"publication_year": 2018,
+"cited_by_count": 416,
+"doi": "https://doi.org/10.4324/9781315793245-44",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "W. Shockley"
+}
+},
+{
+"author": {
+"display_name": "Hans Joachim Queisser"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781315793245-44",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2920980890",
+"title": "Achieving over 16% efficiency for single-junction organic solar cells",
+"publication_year": 2019,
+"cited_by_count": 890,
+"doi": "https://doi.org/10.1007/s11426-019-9457-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Baobing Fan"
+}
+},
+{
+"author": {
+"display_name": "Difei Zhang"
+}
+},
+{
+"author": {
+"display_name": "Meijing Li"
+}
+},
+{
+"author": {
+"display_name": "Wenkai Zhong"
+}
+},
+{
+"author": {
+"display_name": "Zhaomiyi Zeng"
+}
+},
+{
+"author": {
+"display_name": "Lei Ying"
+}
+},
+{
+"author": {
+"display_name": "Fei Huang"
+}
+},
+{
+"author": {
+"display_name": "Yong Cao"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s11426-019-9457-5",
+"source": {
+"display_name": "Science China Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2127149287",
+"title": "High efficiency single-junction semitransparent perovskite solar cells",
+"publication_year": 2014,
+"cited_by_count": 337,
+"doi": "https://doi.org/10.1039/c4ee01389a",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cristina Roldán‐Carmona"
+}
+},
+{
+"author": {
+"display_name": "Olga Malinkiewicz"
+}
+},
+{
+"author": {
+"display_name": "Rafael Betancur"
+}
+},
+{
+"author": {
+"display_name": "Giulia Longo"
+}
+},
+{
+"author": {
+"display_name": "Cristina Momblona"
+}
+},
+{
+"author": {
+"display_name": "Franklin Jaramillo"
+}
+},
+{
+"author": {
+"display_name": "Luis Camacho"
+}
+},
+{
+"author": {
+"display_name": "Henk J. Bolink"
+}
+}
+],
+"abstract": "Semitransparent efficient methylammonium lead iodide perovskite based solar cells.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1039/c4ee01389a",
+"source": {
+"display_name": "Energy & Environmental Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2051684812",
+"title": "Single‐Junction Polymer Solar Cells Exceeding 10% Power Conversion Efficiency",
+"publication_year": 2014,
+"cited_by_count": 1149,
+"doi": "https://doi.org/10.1002/adma.201404535",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jingde Chen"
+}
+},
+{
+"author": {
+"display_name": "Chaohua Cui"
+}
+},
+{
+"author": {
+"display_name": "Yanqing Li"
+}
+},
+{
+"author": {
+"display_name": "Lei Zhou"
+}
+},
+{
+"author": {
+"display_name": "Qingdong Ou"
+}
+},
+{
+"author": {
+"display_name": "Chi Li"
+}
+},
+{
+"author": {
+"display_name": "Yongfang Li"
+}
+},
+{
+"author": {
+"display_name": "Jianxin Tang"
+}
+}
+],
+"abstract": "A single-junction polymer solar cell with an efficiency of 10.1% is demonstrated by using deterministic aperiodic nanostructures for broadband light harvesting with optimum charge extraction. The performance enhancement is ascribed to the self-enhanced absorption due to collective effects, including pattern-induced anti-reflection and light scattering, as well as surface plasmonic resonance, together with a minimized recombination probability.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adma.201404535",
+"source": {
+"display_name": "Advanced Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W2795891774",
+"title": "Energy Yield Limits for Single-Junction Solar Cells",
+"publication_year": 2018,
+"cited_by_count": 71,
+"doi": "https://doi.org/10.1016/j.joule.2018.03.009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ian Marius Peters"
+}
+},
+{
+"author": {
+"display_name": "Tonio Buonassisi"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.joule.2018.03.009",
+"source": {
+"display_name": "Joule"
+}
+}
+},
+{
+"id": "https://openalex.org/W2038552546",
+"title": "Efficiency limits in photovoltaics: Case of single junction solar cells",
+"publication_year": 2014,
+"cited_by_count": 17,
+"doi": "https://doi.org/10.2298/fuee1404631j",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marko Jošt"
+}
+},
+{
+"author": {
+"display_name": "Marko Topič"
+}
+}
+],
+"abstract": "The conversion efficiency of solar energy into electrical energy is the most important parameter when discussing solar cells, photovoltaic (PV) modules or PV power plants. So far many papers have been written to address the limiting efficiency of solar cells, the theoretical maximum conversion efficiency an ideal solar cell could achieve. However, most of the researches modelled sun?s spectrum as a blackbody which does not represent a realistic case. In this paper we have calculated the limiting efficiency as a function of absorbers band gap at standard test conditions using the solar spectrum AM1.5. In addition, the other key solar cells performance parameters (open-circuit voltage, short-circuit current density and fill factor) are evaluated while the intrinsic losses in the solar cells are also explained and presented in light of a cell temperature.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2298/fuee1404631j",
+"source": {
+"display_name": "Facta universitatis - series Electronics and Energetics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2591826571",
+"title": "Single‐Junction Binary‐Blend Nonfullerene Polymer Solar Cells with 12.1% Efficiency",
+"publication_year": 2017,
+"cited_by_count": 704,
+"doi": "https://doi.org/10.1002/adma.201700144",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fuwen Zhao"
+}
+},
+{
+"author": {
+"display_name": "Shuixing Dai"
+}
+},
+{
+"author": {
+"display_name": "Yang Wu"
+}
+},
+{
+"author": {
+"display_name": "Qianqian Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jiayu Wang"
+}
+},
+{
+"author": {
+"display_name": "Li Jiang"
+}
+},
+{
+"author": {
+"display_name": "Qidan Ling"
+}
+},
+{
+"author": {
+"display_name": "Zhixiang Wei"
+}
+},
+{
+"author": {
+"display_name": "Wei Ma"
+}
+},
+{
+"author": {
+"display_name": "Wei You"
+}
+}
+],
+"abstract": "A new fluorinated nonfullerene acceptor, ITIC-Th1, has been designed and synthesized by introducing fluorine (F) atoms onto the end-capping group 1,1-dicyanomethylene-3-indanone (IC). On the one hand, incorporation of F would improve intramolecular interaction, enhance the push-pull effect between the donor unit indacenodithieno[3,2-b]thiophene and the acceptor unit IC due to electron-withdrawing effect of F, and finally adjust energy levels and reduce bandgap, which is beneficial to light harvesting and enhancing short-circuit current density (JSC ). On the other hand, incorporation of F would improve intermolecular interactions through CF···S, CF···H, and CF···π noncovalent interactions and enhance electron mobility, which is beneficial to enhancing JSC and fill factor. Indeed, the results show that fluorinated ITIC-Th1 exhibits redshifted absorption, smaller optical bandgap, and higher electron mobility than the nonfluorinated ITIC-Th. Furthermore, nonfullerene organic solar cells (OSCs) based on fluorinated ITIC-Th1 electron acceptor and a wide-bandgap polymer donor FTAZ based on benzodithiophene and benzotriazole exhibit power conversion efficiency (PCE) as high as 12.1%, significantly higher than that of nonfluorinated ITIC-Th (8.88%). The PCE of 12.1% is the highest in fullerene and nonfullerene-based single-junction binary-blend OSCs. Moreover, the OSCs based on FTAZ:ITIC-Th1 show much better efficiency and better stability than the control devices based on FTAZ:PC71 BM (PCE = 5.22%).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adma.201700144",
+"source": {
+"display_name": "Advanced Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W7171026504",
+"title": "Efficiency Limits for Single and Double Junction Solar Cells",
+"publication_year": 2008,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5281/zenodo.21577499",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jitendra Singh"
+}
+}
+],
+"abstract": "The basic limits of single-junction and tandem p–n and p–i–n diodes are established from thermodynamical considerations on radiation recombination and quasi-empirical considerations on classical diode equations. These limits are compared with actual values of short-circuit current, open-circuit voltage, fill factor and efficiency for amorphous (a-Si:H) and microcrystalline (μc-Si:H) silicon solar cells. For a single-junction cell, the dominant efficiency should be achieved by increasing the short-circuit current density by better light trapping. The boundaries of the p–i–n junctions are inferred from the recombination effect in the inner layer. The efficiency of double-junction cells is presented as a function of the energy gaps of the top and bottom cells, which 'micromorph' tandem (a-Si:H/μc-Si:H) to the optimum of tandem solar cells confirms in conjunction.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5281/zenodo.21577499",
+"source": {
+"display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415962651",
+"title": "What is the efficiency limit of a single-junction silicon solar cell?",
+"publication_year": 2025,
+"cited_by_count": 7,
+"doi": "https://doi.org/10.1063/5.0299237",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexander P. Kirk"
+}
+}
+],
+"abstract": "Silicon solar cells have an indirect bandgap, and so radiative recombination is an inefficient process. As such, their maximum power conversion efficiency is assumed to be less than the Shockley–Queisser limit, which has historically been associated with the radiative recombination process that results in luminescence radiation. Instead, the Auger–Meitner recombination process that ultimately results in thermal radiation is thought to prevent silicon solar cells from reaching the Shockley–Queisser limit. However, the Shockley–Queisser formalism is fundamentally based on a balance between the absorbed radiation and externally emitted recombination radiation, regardless if this is luminescence radiation or thermal radiation. Therefore, the limiting efficiency of a 1.12 eV bandgap silicon solar cell is 33.4% when the cell is irradiated by the standard AM1.5G solar spectrum and the temperature of the cell is 298.15 K. This revised efficiency limit is larger than the reported efficiency limit of 29.4% for the same solar spectrum and cell temperature. In general, while Auger–Meitner recombination is a loss in light-emitting diodes, it is not necessarily a loss in solar cells. In order to achieve peak power conversion efficiency, luminescence radiation and thermal radiation should be emitted externally out of the cell. Additionally, thinning the cells without sacrificing current density will result in reduced entropy per photogenerated electron, and this will help in the quest to maximize the voltage.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1063/5.0299237",
+"source": {
+"display_name": "Applied Physics Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W1923391552",
+"title": "High‐efficiency microcrystalline silicon single‐junction solar cells",
+"publication_year": 2013,
+"cited_by_count": 119,
+"doi": "https://doi.org/10.1002/pip.2398",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Simon Hänni"
+}
+},
+{
+"author": {
+"display_name": "Grégory Bugnon"
+}
+},
+{
+"author": {
+"display_name": "Gaetano Parascandolo"
+}
+},
+{
+"author": {
+"display_name": "Mathieu Boccard"
+}
+},
+{
+"author": {
+"display_name": "Jordi Escarré"
+}
+},
+{
+"author": {
+"display_name": "Matthieu Despeisse"
+}
+},
+{
+"author": {
+"display_name": "Fanny Meillaud"
+}
+},
+{
+"author": {
+"display_name": "Christophe Ballif"
+}
+}
+],
+"abstract": "This short communication highlights our latest results towards high‐efficiency microcrystalline silicon single‐junction solar cells. By combining adequate cell design with high‐quality material, a new world record efficiency was achieved for single‐junction microcrystalline silicon solar cell, with a conversion efficiency of 10.69%, independently confirmed at ISE CalLab PV Cells. Such significant conversion efficiency could be achieved with only 1.8 µm of Si. Copyright © 2013 John Wiley & Sons, Ltd.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/pip.2398",
+"source": {
+"display_name": "Progress in Photovoltaics Research and Applications"
+}
+}
+},
+{
+"id": "https://openalex.org/W2790203610",
+"title": "Thermostable single-junction organic solar cells with a power conversion efficiency of 14.62%",
+"publication_year": 2018,
+"cited_by_count": 278,
+"doi": "https://doi.org/10.1016/j.scib.2018.02.015",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hui Li"
+}
+},
+{
+"author": {
+"display_name": "Zuo Xiao"
+}
+},
+{
+"author": {
+"display_name": "Liming Ding"
+}
+},
+{
+"author": {
+"display_name": "Jizheng Wang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.scib.2018.02.015",
+"source": {
+"display_name": "Science Bulletin"
+}
+}
+},
+{
+"id": "https://openalex.org/W1545532890",
+"title": "The efficiency limit of CH3NH3PbI3 perovskite solar cells",
+"publication_year": 2015,
+"cited_by_count": 656,
+"doi": "https://doi.org/10.1063/1.4922150",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wei E. I. Sha"
+}
+},
+{
+"author": {
+"display_name": "Xingang Ren"
+}
+},
+{
+"author": {
+"display_name": "Luzhou Chen"
+}
+},
+{
+"author": {
+"display_name": "Wallace C. H. Choy"
+}
+}
+],
+"abstract": "With the consideration of photon recycling effect, the efficiency limit of methylammonium lead iodide (CH3NH3PbI3) perovskite solar cells is predicted by a detailed balance model. To obtain convincing predictions, both AM 1.5 spectrum of Sun and experimentally measured complex refractive index of perovskite material are employed in the detailed balance model. The roles of light trapping and angular restriction in improving the maximal output power of thin-film perovskite solar cells are also clarified. The efficiency limit of perovskite cells (without the angular restriction) is about 31%, which approaches to Shockley-Queisser limit (33%) achievable by gallium arsenide (GaAs) cells. Moreover, the Shockley-Queisser limit could be reached with a 200 nm-thick perovskite solar cell, through integrating a wavelength-dependent angular-restriction design with a textured light-trapping structure. Additionally, the influence of the trap-assisted nonradiative recombination on the device efficiency is investigated. The work is fundamentally important to high-performance perovskite photovoltaics.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1063/1.4922150",
+"source": {
+"display_name": "Applied Physics Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2902913023",
+"title": "Silicon solar cells: toward the efficiency limits",
+"publication_year": 2018,
+"cited_by_count": 630,
+"doi": "https://doi.org/10.1080/23746149.2018.1548305",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lucio Claudio Andreani"
+}
+},
+{
+"author": {
+"display_name": "Angelo Bozzola"
+}
+},
+{
+"author": {
+"display_name": "Piotr Kowalczewski"
+}
+},
+{
+"author": {
+"display_name": "Marco Liscidini"
+}
+},
+{
+"author": {
+"display_name": "Lisa Redorici"
+}
+}
+],
+"abstract": "Photovoltaic (PV) conversion of solar energy starts to give an appreciable contribution to power generation in many countries, with more than 90% of the global PV market relying on solar cells based on crystalline silicon (c-Si). The current efficiency record of c-Si solar cells is 26.7%, against an intrinsic limit of ~29%. Current research and production trends aim at increasing the efficiency, and reducing the cost, of industrial modules. In this paper, we review the main concepts and theoretical approaches that allow calculating the efficiency limits of c-Si solar cells as a function of silicon thickness. For a given material quality, the optimal thickness is determined by a trade-off between the competing needs of high optical absorption (requiring a thicker absorbing layer) and of efficient carrier collection (best achieved by a thin silicon layer). The efficiency limits can be calculated by solving the transport equations in the assumption of optimal (Lambertian) light trapping, which can be achieved by inserting proper photonic structures in the solar cell architecture. The effects of extrinsic (bulk and surface) recombinations on the conversion efficiency are discussed. We also show how the main conclusions and trends can be described using relatively simple analytic models. Prospects for overcoming the 29% limit by means of silicon/perovskite tandems are briefly discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/23746149.2018.1548305",
+"source": {
+"display_name": "Advances in Physics X"
+}
+}
+},
+{
+"id": "https://openalex.org/W2013943268",
+"title": "Enhanced external radiative efficiency for 20.8% efficient single-junction GaInP solar cells",
+"publication_year": 2013,
+"cited_by_count": 329,
+"doi": "https://doi.org/10.1063/1.4816837",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John F. Geisz"
+}
+},
+{
+"author": {
+"display_name": "Myles A. Steiner"
+}
+},
+{
+"author": {
+"display_name": "Iván García"
+}
+},
+{
+"author": {
+"display_name": "Sarah Kurtz"
+}
+},
+{
+"author": {
+"display_name": "D. J. Friedman"
+}
+}
+],
+"abstract": "We demonstrate 1.81 eV GaInP solar cells approaching the Shockley-Queisser limit with 20.8% solar conversion efficiency, 8% external radiative efficiency, and 80–90% internal radiative efficiency at one-sun AM1.5 global conditions. Optically enhanced voltage through photon recycling that improves light extraction was achieved using a back metal reflector. This optical enhancement was realized at one-sun currents when the non-radiative Sah-Noyce-Shockley junction recombination current was reduced by placing the junction at the back of the cell in a higher band gap AlGaInP layer. Electroluminescence and dark current-voltage measurements show the separate effects of optical management and non-radiative dark current reduction.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1063/1.4816837",
+"source": {
+"display_name": "Applied Physics Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2072487632",
+"title": "Detailed balance limit of the efficiency of tandem solar cells",
+"publication_year": 1980,
+"cited_by_count": 1300,
+"doi": "https://doi.org/10.1088/0022-3727/13/5/018",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexis De Vos"
+}
+}
+],
+"abstract": "The fundamental (detailed balance) limit of the performance of a tandem structure is presented. The model takes into account the fact that a particular cell is not only illuminated by part of the solar irradiance but also by the electroluminescence of other cells of the set. Whereas, under 1 sun irradiance, a single solar cell only converts 30% of the solar energy, a tandem structure of two cells can convert 42%, a tandem structure of three cells can convert 49%, etc. Under the highest possible light concentration, these efficiencies are 40% (one cell), 55% (two cells), 63% (three cells), etc. The model also allows us to predict the ideal efficiency of a stack with an infinite number of solar cells. Such a tandem system can convert 68% of the unconcentrated sunlight, and 86% of the concentrated sunlight.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1088/0022-3727/13/5/018",
+"source": {
+"display_name": "Journal of Physics D Applied Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3197814413",
+"title": "Single‐Junction Organic Photovoltaic Cell with 19% Efficiency",
+"publication_year": 2021,
+"cited_by_count": 1510,
+"doi": "https://doi.org/10.1002/adma.202102420",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yong Yan Cui"
+}
+},
+{
+"author": {
+"display_name": "Ye Xu"
+}
+},
+{
+"author": {
+"display_name": "Huifeng Yao"
+}
+},
+{
+"author": {
+"display_name": "Pengqing Bi"
+}
+},
+{
+"author": {
+"display_name": "Ling Hong"
+}
+},
+{
+"author": {
+"display_name": "Jianqi Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yunfei Zu"
+}
+},
+{
+"author": {
+"display_name": "Tao Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jinzhao Qin"
+}
+},
+{
+"author": {
+"display_name": "Junzhen Ren"
+}
+}
+],
+"abstract": "Improving power conversion efficiency (PCE) is important for broadening the applications of organic photovoltaic (OPV) cells. Here, a maximum PCE of 19.0% (certified value of 18.7%) is achieved in single-junction OPV cells by combining material design with a ternary blending strategy. An active layer comprising a new wide-bandgap polymer donor named PBQx-TF and a new low-bandgap non-fullerene acceptor (NFA) named eC9-2Cl is rationally designed. With optimized light utilization, the resulting binary cell exhibits a good PCE of 17.7%. An NFA F-BTA3 is then added to the active layer as a third component to simultaneously improve the photovoltaic parameters. The improved light unitization, cascaded energy level alignment, and enhanced intermolecular packing result in open-circuit voltage of 0.879 V, short-circuit current density of 26.7 mA cm-2 , and fill factor of 0.809. This study demonstrates that further improvement of PCEs of high-performance OPV cells requires fine tuning of the electronic structures and morphologies of the active layers.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adma.202102420",
+"source": {
+"display_name": "Advanced Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W2948430407",
+"title": "Single‐Junction Polymer Solar Cells with 16.35% Efficiency Enabled by a Platinum(II) Complexation Strategy",
+"publication_year": 2019,
+"cited_by_count": 549,
+"doi": "https://doi.org/10.1002/adma.201901872",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaopeng Xu"
+}
+},
+{
+"author": {
+"display_name": "Kui Feng"
+}
+},
+{
+"author": {
+"display_name": "Zhaozhao Bi"
+}
+},
+{
+"author": {
+"display_name": "Wei Ma"
+}
+},
+{
+"author": {
+"display_name": "Guangjun Zhang"
+}
+},
+{
+"author": {
+"display_name": "Qiang Peng"
+}
+}
+],
+"abstract": "A new strategy of platinum(II) complexation is developed to regulate the crystallinity and molecular packing of polynitrogen heterocyclic polymers, optimize the morphology of the active blends, and improve the efficiency of the resulting nonfullerene polymer solar cells (NF-PSCs). The newly designed s-tetrazine (s-TZ)-containing copolymer of PSFTZ (4,8-bis(5-((2-butyloctyl)thio)-4-fluorothiophen-2-yl)benzo[1,2-b:4,5-b']dithiophene-alt-3,6-bis(4-octylthiophen-2-yl)-1,2,4,5-tetrazine) has a strong aggregation property, which results in serious phase separation and large domains when blending with Y6 ((2,2'-((2Z,2'Z)-((12,13-bis(2-ethylhexyl)-3,9-diundecyl-12,13-dihydro-[1,2,5]thiadiazolo[3,4-e]thieno[2″,3″:4',5']thieno[2',3':4,5]pyrrolo[3,2-g]thieno[2',3':4,5]thieno[3,2-b]indole-2,10-diyl)bis(methanylylidene))bis(5,6-difluoro-3-oxo-2,3-dihydro-1H-indene-2,1-diylidene))dimalononitrile)), and produces a power-conversion efficiency (PCE) of 13.03%. By adding small amount of Pt(Ph)2 (DMSO)2 (Ph, phenyl and DMSO, dimethyl sulfoxide), platinum(II) complexation would occur between Pt(Ph)2 (DMSO)2 and PSFTZ. The bulky benzene ring on the platinum(II) complex increases the steric hindrance along the polymer main chain, inhibits the polymer aggregation strength, regulates the phase separation, optimizes the morphology, and thus improves the efficiency to 16.35% in the resulting devices. 16.35% is the highest efficiency for single-junction PSCs reported so far.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adma.201901872",
+"source": {
+"display_name": "Advanced Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W2021279959",
+"title": "Single‐Junction Organic Solar Cells Based on a Novel Wide‐Bandgap Polymer with Efficiency of 9.7%",
+"publication_year": 2015,
+"cited_by_count": 542,
+"doi": "https://doi.org/10.1002/adma.201500647",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lijun Huo"
+}
+},
+{
+"author": {
+"display_name": "Tao Liu"
+}
+},
+{
+"author": {
+"display_name": "Xiaobo Sun"
+}
+},
+{
+"author": {
+"display_name": "Yunhao Cai"
+}
+},
+{
+"author": {
+"display_name": "Alan J. Heeger"
+}
+},
+{
+"author": {
+"display_name": "Yanming Sun"
+}
+}
+],
+"abstract": "A novel wide-bandgap copolymer (PDBT-T1) is developed and applied in organic solar cells, which yield a high efficiency of 9.74% and a high fill factor of 75%. The high photovoltaic performance is due to efficient photogenerated exciton dissociation and charge collection in PDBT-T1-based solar cells. The results show that PDBT-T1 is an outstanding candidate as a wide-bandgap material for tandem (or multi-junction) organic solar cells.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adma.201500647",
+"source": {
+"display_name": "Advanced Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W2056199093",
+"title": "What limits the efficiency of chalcopyrite solar cells?",
+"publication_year": 2011,
+"cited_by_count": 253,
+"doi": "https://doi.org/10.1016/j.solmat.2010.12.014",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Susanne Siebentritt"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.solmat.2010.12.014",
+"source": {
+"display_name": "Solar Energy Materials and Solar Cells"
+}
+}
+},
+{
+"id": "https://openalex.org/W3013363765",
+"title": "Single‐Junction Organic Photovoltaic Cells with Approaching 18% Efficiency",
+"publication_year": 2020,
+"cited_by_count": 2023,
+"doi": "https://doi.org/10.1002/adma.201908205",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yong Yan Cui"
+}
+},
+{
+"author": {
+"display_name": "Huifeng Yao"
+}
+},
+{
+"author": {
+"display_name": "Jianqi Zhang"
+}
+},
+{
+"author": {
+"display_name": "Kaihu Xian"
+}
+},
+{
+"author": {
+"display_name": "Tao Zhang"
+}
+},
+{
+"author": {
+"display_name": "Ling Hong"
+}
+},
+{
+"author": {
+"display_name": "Yuming Wang"
+}
+},
+{
+"author": {
+"display_name": "Ye Xu"
+}
+},
+{
+"author": {
+"display_name": "Kangqiao Ma"
+}
+},
+{
+"author": {
+"display_name": "Cunbin An"
+}
+}
+],
+"abstract": "Optimizing the molecular structures of organic photovoltaic (OPV) materials is one of the most effective methods to boost power conversion efficiencies (PCEs). For an excellent molecular system with a certain conjugated skeleton, fine tuning the alky chains is of considerable significance to fully explore its photovoltaic potential. In this work, the optimization of alkyl chains is performed on a chlorinated nonfullerene acceptor (NFA) named BTP-4Cl-BO (a Y6 derivative) and very impressive photovoltaic parameters in OPV cells are obtained. To get more ordered intermolecular packing, the n-undecyl is shortened at the edge of BTP-eC11 to n-nonyl and n-heptyl. As a result, the NFAs of BTP-eC9 and BTP-eC7 are synthesized. The BTP-eC7 shows relatively poor solubility and thus limits its application in device fabrication. Fortunately, the BTP-eC9 possesses good solubility and, at the same time, enhanced electron transport property than BTP-eC11. Significantly, due to the simultaneously enhanced short-circuit current density and fill factor, the BTP-eC9-based single-junction OPV cells record a maximum PCE of 17.8% and get a certified value of 17.3%. These results demonstrate that minimizing the alkyl chains to get suitable solubility and enhanced intermolecular packing has a great potential in further improving its photovoltaic performance.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adma.201908205",
+"source": {
+"display_name": "Advanced Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W4224216567",
+"title": "Single‐Junction Organic Solar Cells with 19.17% Efficiency Enabled by Introducing One Asymmetric Guest Acceptor",
+"publication_year": 2022,
+"cited_by_count": 646,
+"doi": "https://doi.org/10.1002/adma.202110147",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rui Sun"
+}
+},
+{
+"author": {
+"display_name": "Yao Wu"
+}
+},
+{
+"author": {
+"display_name": "Xinrong Yang"
+}
+},
+{
+"author": {
+"display_name": "Yuan Gao"
+}
+},
+{
+"author": {
+"display_name": "Zeng Chen"
+}
+},
+{
+"author": {
+"display_name": "Kai Li"
+}
+},
+{
+"author": {
+"display_name": "Jiawei Qiao"
+}
+},
+{
+"author": {
+"display_name": "Tao Wang"
+}
+},
+{
+"author": {
+"display_name": "Jing Guo"
+}
+},
+{
+"author": {
+"display_name": "Chao Liu"
+}
+}
+],
+"abstract": "The ternary strategy has been widely identified as an effective approach to obtain high-efficiency organic solar cells (OSCs). However, for most ternary OSCs, the nonradiative voltage loss lies between those of the two binary devices, which limits further efficiency improvements. Herein, an asymmetric guest acceptor BTP-2F2Cl is designed and incorporated into a PM1:L8-BO host blend. Compared with the L8-BO neat film, the L8-BO:BTP-2F2Cl blend film shows higher photoluminescence quantum yield and larger exciton diffusion length. Introducing BTP-2F2Cl into the host blend extends its absorption spectrum, improves the molecular packing of host materials, and suppresses the nonradiative charge recombination of the ternary OSCs. Consequently, the power conversion efficiency is improved up to 19.17% (certified value 18.7%), which represents the highest efficiency value reported for single-junction OSCs so far. The results show that improving the exciton behaviors is a promising approach to reducing the nonradiative voltage loss and realizing high-performance OSCs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adma.202110147",
+"source": {
+"display_name": "Advanced Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W4413822230",
+"title": "What is the efficiency limit of commercial single-junction silicon solar cells? The case for 50% single junction silicon solar cells",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1109/pvsc59419.2025.11132480",
+"type": "conference-abstract",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christiana B. Honsberg"
+}
+},
+{
+"author": {
+"display_name": "Stuart Bowden"
+}
+},
+{
+"author": {
+"display_name": "Ian Roberts Sellers"
+}
+},
+{
+"author": {
+"display_name": "Stephen Marshall Goodnick"
+}
+},
+{
+"author": {
+"display_name": "Richard R. King"
+}
+},
+{
+"author": {
+"display_name": "Nicholas Rolston"
+}
+}
+],
+"abstract": "Achieving 50% efficient solar cells is typically considered well outside the possibility for a single-junction silicon photovoltaic solar cell, particularly a commercial silicon solar cell. The goal of this paper is to show that a combination of innovations can put silicon solar cells on a path to 50% efficiency using physical processes that have been physically observed but not optimized in structures consistent with commercial solar cells. A central feature of an ultra-high efficiency solar cell, and a critical challenge in making such devices, is the need for very thin solar cells below 10 microns. An ultra-thin solar cell allows the incorporation of other innovations, giving efficiencies approaching 50% using conventional physics and structures. Ultra-thin solar cells, in combination with other physical processes, such as nanostructured light trapping, allow new processes and further increase possible efficiencies. Overall, innovations include limited acceptance angles, low concentration, and effective light trapping, leading to an efficiency potential of 36% without sacrificing yearly energy generation. Adding the extraction of carriers at the quasi-Fermi level rather than the Fermi level and two-carrier generation gives an efficiency of up to 51%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/pvsc59419.2025.11132480",
+"source": {
+"display_name": "Conference record of the IEEE Photovoltaic Specialists Conference"
+}
+}
+},
+{
+"id": "https://openalex.org/W2105957151",
+"title": "Single-nanowire solar cells beyond the Shockley–Queisser limit",
+"publication_year": 2013,
+"cited_by_count": 937,
+"doi": "https://doi.org/10.1038/nphoton.2013.32",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter Krogstrup"
+}
+},
+{
+"author": {
+"display_name": "H. I. Jørgensen"
+}
+},
+{
+"author": {
+"display_name": "Martin Heiß"
+}
+},
+{
+"author": {
+"display_name": "Olivier Demichel"
+}
+},
+{
+"author": {
+"display_name": "Jeppe V. Holm"
+}
+},
+{
+"author": {
+"display_name": "Martin Aagesen"
+}
+},
+{
+"author": {
+"display_name": "Jesper Nygård"
+}
+},
+{
+"author": {
+"display_name": "Anna Fontcuberta i Morral"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nphoton.2013.32",
+"source": {
+"display_name": "Nature Photonics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2316933386",
+"title": "Performance Limits and Status of Single-Junction Solar Cells With Emphasis on CIGS",
+"publication_year": 2014,
+"cited_by_count": 50,
+"doi": "https://doi.org/10.1109/jphotov.2014.2359135",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marko Topič"
+}
+},
+{
+"author": {
+"display_name": "Russell M. Geisthardt"
+}
+},
+{
+"author": {
+"display_name": "James R. Sites"
+}
+}
+],
+"abstract": "Limitations in performance and the status of single-junction solar cells are reviewed. Conversion efficiency in single-junction solar cells is systematically analyzed in terms of energy conversion efficiency, the Shockley-Queisser (SQ) efficiency limit, and two remaining efficiencies, i.e., optical efficiency and electrical efficiency normalized to the SQ limit of performance parameters. There is a weak dependence of the SQ efficiency limit in single-junction solar cells on the bandgap of the absorber and much stronger dependence of the electrical efficiency. In the case of Cu(In,Ga)(Se,S)2(CIGS) solar cells, the bandgap can be varied through In/Ga and/or Se/S content from 1.04 to 1.7 eV, which allows considerable opportunity to optimize the bandgap. Although the record CIGS cells have a bandgap below 1.2 eV, the SQ efficiency limit predicts slightly higher efficiencies for bandgaps near 1.34 eV.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/jphotov.2014.2359135",
+"source": {
+"display_name": "IEEE Journal of Photovoltaics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2027426921",
+"title": "27.6% Conversion efficiency, a new record for single-junction solar cells under 1 sun illumination",
+"publication_year": 2011,
+"cited_by_count": 599,
+"doi": "https://doi.org/10.1109/pvsc.2011.6185831",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brendan M. Kayes"
+}
+},
+{
+"author": {
+"display_name": "Hui Fan Nie"
+}
+},
+{
+"author": {
+"display_name": "Rose Twist"
+}
+},
+{
+"author": {
+"display_name": "Sylvia G. Spruytte"
+}
+},
+{
+"author": {
+"display_name": "Frank Reinhardt"
+}
+},
+{
+"author": {
+"display_name": "Isik C. Kizilyalli"
+}
+},
+{
+"author": {
+"display_name": "Gregg S. Higashi"
+}
+}
+],
+"abstract": "Alta Devices, Inc. has fabricated a thin-film GaAs device on a flexible substrate with an independently-confirmed solar energy conversion efficiency of 27.6%, under AM1.5G solar illumination at 1 sun intensity. This represents a new record for single-junction devices under non-concentrated sunlight. This surpasses the previous record, for conversion efficiency of a single-junction device under non-concentrated light, by more than 1%. This is due largely to the high open-circuit voltage (Voc) of this device. The high Vocresults from precise control of the dark current. The fact that this record result has been achieved with a thin-film shows that, for GaAs material systems, the majority of the growth substrate is not needed for device performance. This allows one to consider amortizing the potentially high cost of a GaAs growth substrate by growing a thin-film, lifting it off, and reusing the same substrate multiple times. This technology therefore has the potential to be a novel high-performance, thin-film option for terrestrial photovoltaics.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/pvsc.2011.6185831",
+"source": {
+"display_name": "Conference record of the IEEE Photovoltaic Specialists Conference"
+}
+}
+},
+{
+"id": "https://openalex.org/W2073989922",
+"title": "Thermodynamic efficiency limit of excitonic solar cells",
+"publication_year": 2011,
+"cited_by_count": 197,
+"doi": "https://doi.org/10.1103/physrevb.83.195326",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Noel C. Giebink"
+}
+},
+{
+"author": {
+"display_name": "Gary P. Wiederrecht"
+}
+},
+{
+"author": {
+"display_name": "Michael R. Wasielewski"
+}
+},
+{
+"author": {
+"display_name": "Stephen R. Forrest"
+}
+}
+],
+"abstract": "Excitonic solar cells, comprised of materials such as organic semiconductors, inorganic colloidal quantum dots, and carbon nanotubes, are fundamentally different than crystalline, inorganic solar cells in that photogeneration of free charge occurs through intermediate, bound exciton states. Here, we show that the Second Law of Thermodynamics limits the maximum efficiency of excitonic solar cells below the maximum of 31% established by Shockley and Queisser [J. Appl. Phys. 32, 510 (1961)] for inorganic solar cells (whose exciton-binding energy is small). In the case of ideal heterojunction excitonic cells, the free energy for charge transfer at the interface, \\ensuremath{\\Delta}$G$, places an additional constraint on the limiting efficiency due to a fundamental increase in the recombination rate, with typical \\ensuremath{-}\\ensuremath{\\Delta}$G$ in the range 0.3 to 0.5 eV decreasing the maximum efficiency to 27% and 22%, respectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevb.83.195326",
+"source": {
+"display_name": "Physical Review B"
+}
+}
+},
+{
+"id": "https://openalex.org/W4229013424",
+"title": "Single-junction organic solar cells with over 19% efficiency enabled by a refined double-fibril network morphology",
+"publication_year": 2022,
+"cited_by_count": 2609,
+"doi": "https://doi.org/10.1038/s41563-022-01244-y",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lei Zhu"
+}
+},
+{
+"author": {
+"display_name": "Ming Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jinqiu Xu"
+}
+},
+{
+"author": {
+"display_name": "Chao Li"
+}
+},
+{
+"author": {
+"display_name": "Jun Yan"
+}
+},
+{
+"author": {
+"display_name": "Guanqing Zhou"
+}
+},
+{
+"author": {
+"display_name": "Wenkai Zhong"
+}
+},
+{
+"author": {
+"display_name": "Tianyu Hao"
+}
+},
+{
+"author": {
+"display_name": "Jiali Song"
+}
+},
+{
+"author": {
+"display_name": "Xiaonan Xue"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41563-022-01244-y",
+"source": {
+"display_name": "Nature Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W4286214502",
+"title": "Recent Advances in Single‐Junction Organic Solar Cells",
+"publication_year": 2022,
+"cited_by_count": 270,
+"doi": "https://doi.org/10.1002/anie.202209021",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Huifeng Yao"
+}
+},
+{
+"author": {
+"display_name": "Jianhui Hou"
+}
+}
+],
+"abstract": "Single-junction organic solar cells (OSCs) have made significant progress in recent years. Innovations in material design and device optimization have improved the power conversion efficiencies to over 19 %. In this Minireview, based on recent advances, we discuss molecular design strategies to tune the absorption spectrum, energy level, and intermolecular aggregation as well as highlight the role of molecular electrostatic potential in decreasing energy loss. Then, we introduce the latest progress in four types of OSCs composed of different donor:acceptor combinations: polymer donor:small-molecule acceptor, all-polymer, all-small-molecule, and small-molecule donor:polymer acceptor. Finally, the challenges of OSCs in practical applications, including material cost, stability, and multi-function integration, are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/anie.202209021",
+"source": {
+"display_name": "Angewandte Chemie International Edition"
+}
+}
+},
+{
+"id": "https://openalex.org/W2092442918",
+"title": "Simulation of In0.65Ga0.35N single-junction solar cell",
+"publication_year": 2007,
+"cited_by_count": 133,
+"doi": "https://doi.org/10.1088/0022-3727/40/23/013",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaobin Zhang"
+}
+},
+{
+"author": {
+"display_name": "Xiaoliang Wang"
+}
+},
+{
+"author": {
+"display_name": "Hongling Xiao"
+}
+},
+{
+"author": {
+"display_name": "Cuibai Yang"
+}
+},
+{
+"author": {
+"display_name": "Junxue Ran"
+}
+},
+{
+"author": {
+"display_name": "Cuimei Wang"
+}
+},
+{
+"author": {
+"display_name": "Qifeng Hou"
+}
+},
+{
+"author": {
+"display_name": "Jinmin Li"
+}
+}
+],
+"abstract": "The performances of In0.65Ga0.35N single-junction solar cells with different structures, including various doping densities and thicknesses of each layer, have been simulated. It is found that the optimum efficiency of a In0.65Ga0.35N solar cell is 20.284% with 5 x 10(17) cm(-3) carrier concentration of the front and basic regions, a 130 nm thick p-layer and a 270 nm thick n-layer.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1088/0022-3727/40/23/013",
+"source": {
+"display_name": "Journal of Physics D Applied Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2047227381",
+"title": "Efficiency Limits of Organic Bulk Heterojunction Solar Cells",
+"publication_year": 2009,
+"cited_by_count": 279,
+"doi": "https://doi.org/10.1021/jp906292h",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas Kirchartz"
+}
+},
+{
+"author": {
+"display_name": "K. Taretto"
+}
+},
+{
+"author": {
+"display_name": "Uwe Rau"
+}
+}
+],
+"abstract": "We calculate the radiative efficiency limits of organic bulk heterojunction solar cells according to the theory of Shockley and Queisser and compare the results with experimental device performance. The difference between limiting theory (23% power conversion efficiency) and experimental data (4%) is explained and quantified by five reasons, namely the energy level misalignment at the donor/acceptor heterointerface of the bulk heterojunction, insufficient light trapping, low exciton diffusion lengths, nonradiative recombination, and low charge carrier mobilities. Comparison of the impact of the different loss mechanisms by numerical simulation reveals that efficiencies above 10% using PF10TBT/PCBM blends will require mostly a strong reduction of nonradiative recombination. The energy misalignment and the low carrier mobilities appear as a second-order restriction in this type of blend.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jp906292h",
+"source": {
+"display_name": "The Journal of Physical Chemistry C"
+}
+}
+},
+{
+"id": "https://openalex.org/W3011733147",
+"title": "Efficiency Limits of Underwater Solar Cells",
+"publication_year": 2020,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.1016/j.joule.2020.02.005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jason A. Röhr"
+}
+},
+{
+"author": {
+"display_name": "Jason Lipton"
+}
+},
+{
+"author": {
+"display_name": "Jaemin Kong"
+}
+},
+{
+"author": {
+"display_name": "Stephen A. Maclean"
+}
+},
+{
+"author": {
+"display_name": "André D. Taylor"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.joule.2020.02.005",
+"source": {
+"display_name": "Joule"
+}
+}
+},
+{
+"id": "https://openalex.org/W1973514492",
+"title": "Detailed balance limit for solar cell efficiency",
+"publication_year": 2008,
+"cited_by_count": 109,
+"doi": "https://doi.org/10.1016/j.mseb.2008.06.033",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hans Joachim Queisser"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.mseb.2008.06.033",
+"source": {
+"display_name": "Materials Science and Engineering B"
+}
+}
+},
+{
+"id": "https://openalex.org/W1581504414",
+"title": "Approaching the 29% limit efficiency of silicon solar cells",
+"publication_year": 2005,
+"cited_by_count": 262,
+"doi": "https://doi.org/10.1109/pvsc.2005.1488274",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Richard M. Swanson"
+}
+}
+],
+"abstract": "The so-called \"limit efficiency\" of a silicon solar operating at one-sun is well established at approximately 29%, and laboratory cells have reached 25%. The efficiencies of commercially available silicon solar cells have been increasing over time, however, only recently have the highest performance commercial cells reached 20% efficiency. This presentation discusses the prospects of how the limit efficiency may be approached more closely in practical cells. Surprisingly, presently available silicon has sufficient minority carrier lifetime to achieve the goal. In fact, all aspects are in place for approaching 29% except for the existence of a suitable passivated contact technology.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/pvsc.2005.1488274",
+"source": {
+"display_name": "Conference record of the IEEE Photovoltaic Specialists Conference"
+}
+}
+},
+{
+"id": "https://openalex.org/W2909990379",
+"title": "Single-Junction Organic Solar Cell with over 15% Efficiency Using Fused-Ring Acceptor with Electron-Deficient Core",
+"publication_year": 2019,
+"cited_by_count": 6171,
+"doi": "https://doi.org/10.1016/j.joule.2019.01.004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jun Yuan"
+}
+},
+{
+"author": {
+"display_name": "Yunqiang Zhang"
+}
+},
+{
+"author": {
+"display_name": "Liuyang Zhou"
+}
+},
+{
+"author": {
+"display_name": "Guichuan Zhang"
+}
+},
+{
+"author": {
+"display_name": "Hin‐Lap Yip"
+}
+},
+{
+"author": {
+"display_name": "Tsz‐Ki Lau"
+}
+},
+{
+"author": {
+"display_name": "Xinhui Lu"
+}
+},
+{
+"author": {
+"display_name": "Can Zhu"
+}
+},
+{
+"author": {
+"display_name": "Hongjian Peng"
+}
+},
+{
+"author": {
+"display_name": "Paul A. Johnson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.joule.2019.01.004",
+"source": {
+"display_name": "Joule"
+}
+}
+},
+{
+"id": "https://openalex.org/W3028938884",
+"title": "Cathode engineering with perylene-diimide interlayer enabling over 17% efficiency single-junction organic solar cells",
+"publication_year": 2020,
+"cited_by_count": 864,
+"doi": "https://doi.org/10.1038/s41467-020-16509-w",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jia Yao"
+}
+},
+{
+"author": {
+"display_name": "Beibei Qiu"
+}
+},
+{
+"author": {
+"display_name": "Zhiguo Zhang"
+}
+},
+{
+"author": {
+"display_name": "Ling‐Wei Xue"
+}
+},
+{
+"author": {
+"display_name": "Rui Wang"
+}
+},
+{
+"author": {
+"display_name": "Chunfeng Zhang"
+}
+},
+{
+"author": {
+"display_name": "Shanshan Chen"
+}
+},
+{
+"author": {
+"display_name": "Qiuju Zhou"
+}
+},
+{
+"author": {
+"display_name": "Chenkai Sun"
+}
+},
+{
+"author": {
+"display_name": "Changduk Yang"
+}
+}
+],
+"abstract": "In organic solar cells (OSCs), cathode interfacial materials are generally designed with highly polar groups to increase the capability of lowering the work function of cathode. However, the strong polar group could result in a high surface energy and poor physical contact at the active layer surface, posing a challenge for interlayer engineering to address the trade-off between device stability and efficiency. Herein, we report a hydrogen-bonding interfacial material, aliphatic amine-functionalized perylene-diimide (PDINN), which simultaneously down-shifts the work function of the air stable cathodes (silver and copper), and maintains good interfacial contact with the active layer. The OSCs based on PDINN engineered silver-cathode demonstrate a high power conversion efficiency of 17.23% (certified value 16.77% by NREL) and high stability. Our results indicate that PDINN is an effective cathode interfacial material and interlayer engineering via suitable intermolecular interactions is a feasible approach to improve device performance of OSCs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41467-020-16509-w",
+"source": {
+"display_name": "Nature Communications"
+}
+}
+},
+{
+"id": "https://openalex.org/W4391670943",
+"title": "Upper efficiency limit of Sb2Se3 solar cells",
+"publication_year": 2024,
+"cited_by_count": 95,
+"doi": "https://doi.org/10.1016/j.joule.2024.05.004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xinwei Wang"
+}
+},
+{
+"author": {
+"display_name": "Seán R. Kavanagh"
+}
+},
+{
+"author": {
+"display_name": "David O. Scanlon"
+}
+},
+{
+"author": {
+"display_name": "Aron Walsh"
+}
+}
+],
+"abstract": "Antimony selenide ( Sb 2 Se 3 ) is at the forefront of an emerging class of sustainable photovoltaic materials. Despite notable developments over the past decade, the light-to-electricity conversion efficiency of Sb 2 Se 3 has reached a plateau of ∼ 10%. Is this an intrinsic limitation of the material, or is there scope to rival the success of metal halide perovskite solar cells? Here, we assess the trap-limited conversion efficiency of Sb 2 Se 3 . First-principles analysis of the hole and electron capture rates for point defects in the bulk material demonstrates the critical role of vacancies as active recombination centers. We predict an upper limit of 26% efficiency in Sb 2 Se 3 grown under optimal equilibrium conditions where the concentrations of charged vacancies are minimized. We further reveal how the detrimental effect of Se vacancies can be reduced by extrinsic oxygen passivation, highlighting a pathway to achieve high-performance metal selenide solar cells close to the single-junction thermodynamic limit.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.joule.2024.05.004",
+"source": {
+"display_name": "Joule"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2474894284",
+"title": "High-efficiency two-dimensional Ruddlesden–Popper perovskite solar cells",
+"publication_year": 2016,
+"cited_by_count": 3569,
+"doi": "https://doi.org/10.1038/nature18306",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hsinhan Tsai"
+}
+},
+{
+"author": {
+"display_name": "Wanyi Nie"
+}
+},
+{
+"author": {
+"display_name": "Jean‐Christophe Blancon"
+}
+},
+{
+"author": {
+"display_name": "Constantinos C. Stoumpos"
+}
+},
+{
+"author": {
+"display_name": "Reza Asadpour"
+}
+},
+{
+"author": {
+"display_name": "Boris Harutyunyan"
+}
+},
+{
+"author": {
+"display_name": "Amanda J. Neukirch"
+}
+},
+{
+"author": {
+"display_name": "Rafael Verduzco"
+}
+},
+{
+"author": {
+"display_name": "Jared Crochet"
+}
+},
+{
+"author": {
+"display_name": "Sergei Tretiak"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nature18306",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2280467629",
+"title": "Tabulated values of the Shockley–Queisser limit for single junction solar cells",
+"publication_year": 2016,
+"cited_by_count": 2538,
+"doi": "https://doi.org/10.1016/j.solener.2016.02.015",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sven Rühle"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.solener.2016.02.015",
+"source": {
+"display_name": "Solar Energy"
+}
+}
+},
+{
+"id": "https://openalex.org/W3112882062",
+"title": "Monolithic perovskite/silicon tandem solar cell with >29% efficiency by enhanced hole extraction",
+"publication_year": 2020,
+"cited_by_count": 2356,
+"doi": "https://doi.org/10.1126/science.abd4016",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Amran Al‐Ashouri"
+}
+},
+{
+"author": {
+"display_name": "Eike Köhnen"
+}
+},
+{
+"author": {
+"display_name": "Bor Li"
+}
+},
+{
+"author": {
+"display_name": "Artiom Magomedov"
+}
+},
+{
+"author": {
+"display_name": "Hannes Hempel"
+}
+},
+{
+"author": {
+"display_name": "Pietro Caprioglio"
+}
+},
+{
+"author": {
+"display_name": "J.A. Marquez"
+}
+},
+{
+"author": {
+"display_name": "Anna Belen Morales‐Vilches"
+}
+},
+{
+"author": {
+"display_name": "Ernestas Kasparavičius"
+}
+},
+{
+"author": {
+"display_name": "Joel A. Smith"
+}
+}
+],
+"abstract": "Tandem solar cells that pair silicon with a metal halide perovskite are a promising option for surpassing the single-cell efficiency limit. We report a monolithic perovskite/silicon tandem with a certified power conversion efficiency of 29.15%. The perovskite absorber, with a bandgap of 1.68 electron volts, remained phase-stable under illumination through a combination of fast hole extraction and minimized nonradiative recombination at the hole-selective interface. These features were made possible by a self-assembled, methyl-substituted carbazole monolayer as the hole-selective layer in the perovskite cell. The accelerated hole extraction was linked to a low ideality factor of 1.26 and single-junction fill factors of up to 84%, while enabling a tandem open-circuit voltage of as high as 1.92 volts. In air, without encapsulation, a tandem retained 95% of its initial efficiency after 300 hours of operation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.abd4016",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W1558639116",
+"title": "Handbook of photovoltaic science and engineering",
+"publication_year": 2011,
+"cited_by_count": 1404,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Antonio L. Luque"
+}
+},
+{
+"author": {
+"display_name": "Steven Hegedus"
+}
+}
+],
+"abstract": "About the Editors. List of Contributors. Preface to the 2nd Edition. 1 Achievements and Challenges of Solar Electricity from Photovoltaics (Steven Hegedus and Antonio Luque). 1.1 The Big Picture. 1.2 What is Photovoltaics? 1.3 Photovoltaics Today. 1.4 The Great Challenge. 1.5 Trends in Technology. 1.6 Conclusions. 2 The Role of Policy in PV Industry Growth: Past, Present and Future (John Byrne and Lado Kurdgelashvili). 2.1 Introduction. 2.2 Policy Review of Selected Countries. 2.3 Policy Impact on PV Market Development. 2.4 Future PV Market Growth Scenarios. 2.5 Toward a Sustainable Future. 3 The Physics of the Solar Cell (Jeffery L. Gray). 3.1 Introduction. 3.2 Fundamental Properties of Semiconductors. 3.3 Solar Cell Fundamentals. 3.4 Additional Topics. 3.5 Summary. 4 Theoretical Limits of Photovoltaic Conversion and New-generation Solar Cells (Antonio Luque and Antonio Marti). 4.1 Introduction. 4.2 Thermodynamic Background. 4.3 Photovoltaic Converters. 4.4 The Technical Efficiency Limit for Solar Converters. 4.5 Very-high-efficiency Concepts. 4.6 Conclusions. 5 Solar Grade Silicon Feedstock (Bruno Ceccaroli and Otto Lohne). 5.1 Introduction. 5.2 Silicon. 5.3 Production of Silicon Metal/Metallurgical Grade Silicon. 5.4 Production of Polysilicon/Silicon of Electronic and Photovoltaic Grade. 5.5 Current Silicon Feedstock to Solar Cells. 5.6 Requirements of Silicon for Crystalline Solar Cells. 5.7 Routes to Solar Grade Silicon. 5.8 Conclusions. 6 Bulk Crystal Growth and Wafering for PV (Hugo Rodriguez, Ismael Guerrero, Wolfgang Koch, Arthur L. Endros, Dieter Franke, Christian Hassler, Juris P. Kalejs and H. J. Moller). 6.1 Introduction. 6.2 Bulk Monocrystalline Material. 6.3 Bulk Multicrystalline Silicon. 6.4 Wafering. 6.5 Silicon Ribbon and Foil Production. 6.6 Numerical Simulations of Crystal Growth Techniques. 6.7 Conclusions. 7 Crystalline Silicon Solar Cells and Modules (Ignacio Tobias, Carlos del Canizo and Jesus Alonso). 7.1 Introduction. 7.2 Crystalline Silicon as a Photovoltaic Material. 7.3 Crystalline Silicon Solar Cells. 7.4 Manufacturing Process. 7.5 Variations to the Basic Process. 7.6 Other Industrial Approaches. 7.7 Crystalline Silicon Photovoltaic Modules. 7.8 Electrical and Optical Performance of Modules. 7.9 Field Performance of Modules. 7.10 Conclusions. 8 High-efficiency III-V Multijunction Solar Cells (D. J. Friedman, J. M. Olson and Sarah Kurtz). 8.1 Introduction. 8.2 Applications. 8.3 Physics of III-V Multijunction and Single-junction Solar Cells. 8.4 Cell Configuration. 8.5 Computation of Series-connected Device Performance. 8.6 Materials Issues Related to GaInP/GaAs/Ge Solar Cells. 8.7 Epilayer Characterization and Other Diagnostic Techniques. 8.8 Reliability and Degradation. 8.9 Future-generation Solar Cells. 8.10 Summary. 9 Space Solar Cells and Arrays (Sheila Bailey and Ryne Raffaelle). 9.1 The History of Space Solar Cells. 9.2 The Challenge for Space Solar Cells. 9.3 Silicon Solar Cells. 9.4 III-V Solar Cells. 9.5 Space Solar Arrays. 9.6 Future Cell and Array Possibilities. 9.7 Power System Figures of Merit. 9.8 Summary. 10 Photovoltaic Concentrators (Gabriel Sala and Ignacio Anton). 10.1 What is the Aim of Photovoltaic Concentration and What Does it Do? 10.2 Objectives, Limitations and Opportunities. 10.3 Typical Concentrators: an Attempt at Classification. 10.4 Concentration Optics: Thermodynamic Limits. 10.5 Factors of Merit for Concentrators in Relation to the Optics. 10.6 Photovoltaic Concentration Modules and Assemblies. 10.7 Tracking for Concentrator Systems. 10.8 Measurements of Cells, Modules and Photovoltaic Systems in Concentration. 10.9 Summary. 11 Crystalline Silicon Thin-Film Solar Cells via High-temperature and Intermediate-temperature Approaches (Armin G. Aberle and Per I. Widenborg). 11.1 Introduction. 11.2 Modelling. 11.4 Crystalline Silicon Thin-Film Solar Cells on Intermediate-T Foreign Supporting Materials. 11.5 Conclusions. 12 Amorphous Silicon-based Solar Cells (Eric A. Schiff, Steven Hegedus and Xunming Deng). 12.1 Overview. 12.2 Atomic and Electronic Structure of Hydrogenated Amorphous Silicon. 12.3 Depositing Amorphous Silicon. 12.4 Understanding a-Si pin Cells. 12.5 Multijunction Solar Cells. 12.6 Module Manufacturing. 12.7 Conclusions and Future Projections. 13 Cu(InGa)Se2 Solar Cells (William N. Shafarman, Susanne Siebentritt and Lars Stolt). 13.1 Introduction. 13.2 Material Properties. 13.3 Deposition Methods. 13.4 Junction and Device Formation. 13.5 Device Operation. 13.6 Manufacturing Issues. 13.7 The Cu(InGa)Se2 Outlook. 14 Cadmium Telluride Solar Cells (Brian E. McCandless and James R. Sites). 14.1 Introduction. 14.2 Historical Development. 14.3 CdTe Properties. 14.4 CdTe Film Deposition. 14.5 CdTe Thin Film Solar Cells. 14.6 CdTe Modules. 14.7 Future of CdTe-based Solar Cells. 15 Dye-sensitized Solar Cells (Kohjiro Hara and Shogo Mori). 15.1 Introduction. 15.2 Operating Mechanism of DSSC. 15.3 Materials. 15.4 Performance of Highly Efficient DSSCs. 15.5 Electron-transfer Processes. 15.6 New Materials. 15.7 Stability. 15.8 Approach to Commercialization. 15.9 Summary and Prospects. 16 Sunlight Energy Conversion Via Organics (Sam-Shajing Sun and Hugh O'Neill). 16.1 Principles of Organic and Polymeric Photovoltaics. 16.2 Evolution and Types of Organic and Polymeric Solar Cells. 16.3 Organic and Polymeric Solar Cell Fabrication and Characterization. 16.4 Natural Photosynthetic Sunlight Energy Conversion Systems. 16.5 Artificial Photosynthetic Systems. 16.6 Artificial Reaction Centers. 16.7 Towards Device Architectures. 16.8 Summary and Future Perspectives. 17 Transparent Conducting Oxides for Photovoltaics (Alan E. Delahoy and Sheyu Guo). 17.1 Introduction. 17.2 Survey of Materials. 17.3 Deposition Methods. 17.4 TCO Theory and Modeling: Electrical and Optical Properties and their Impact on Module Performance. 17.5 Principal Materials and Issues for Thin Film and Wafer-based PV. 17.6 Textured Films. 17.7 Measurements and Characterization Methods. 17.8 TCO Stability. 17.9 Recent Developments and Prospects. 18 Measurement and Characterization of Solar Cells and Modules (Keith Emery). 18.1 Introduction. 18.2 Rating PV Performance. 18.3 Current-Voltage Measurements. 18.4 Spectral Responsivity Measurements. 18.5 Module Qualification and Certification. 18.6 Summary. 19 PV Systems (Charles M. Whitaker, Timothy U. Townsend, Anat Razon, Raymond M. Hudson and Xavier Vallve). 19.1 Introduction: There is gold at the end of the rainbow. 19.2 System Types. 19.3 Exemplary PV Systems. 19.4 Ratings. 19.5 Key System Components. 19.6 System Design Considerations. 19.7 System Design. 19.8 Installation. 19.9 Operation and Maintenance/Monitoring. 19.10 Removal, Recycling and Remediation. 19.11 Examples. 20 Electrochemical Storage for Photovoltaics (Dirk Uwe Sauer). 20.1 Introduction. 20.2 General Concept of Electrochemical Batteries. 20.3 Typical Operation Conditions of Batteries in PV Applications. 20.4 Secondary Electrochemical Accumulators with Internal Storage. 20.5 Secondary Electrochemical Battery Systems with External Storage. 20.6 Investment and Lifetime Cost Considerations. 20.7 Conclusion. 21 Power Conditioning for Photovoltaic Power Systems (Heribert Schmidt, Bruno Burger and Jurgen Schmid). 21.1 Charge Controllers and Monitoring Systems for Batteries in PV Power Systems. 21.2 Inverters. 22 Energy Collected and Delivered by PV Modules (Eduardo Lorenzo). 22.1 Introduction. 22.2 Movement between Sun and Earth. 22.3 Solar Radiation Components. 22.4 Solar Radiation Data and Uncertainty. 22.5 Radiation on Inclined Surfaces. 22.6 Diurnal Variations of the Ambient Temperature. 22.7 Effects of the Angle of Incidence and of Dirt. 22.8 Some Calculation Tools. 22.9 Irradiation on Most Widely Studied Surfaces. 22.10 PV Generator Behaviour Under Real Operation Conditions. 22.11 Reliability and Sizing of Stand-alone PV Systems. 22.12 The Case of Solar Home Systems. 22.13 Energy Yield of Grid-connected PV Systems. 22.14 Conclusions. 23 PV in Architecture (Tjerk H. Reijenga and Henk F. Kaan). 23.1 Introduction. 23.2 PV in Architecture. 23.3 BIPV Basics. 23.4 Steps in the Design Process with PV. 23.5 Concluding Remarks. 24 Photovoltaics and Development (Jorge M. Huacuz, Jaime Agredano and Lalith Gunaratne). 24.1 Electricity and Development. 24.2 Breaking the Chains of Underdevelopment. 24.3 The PV Alternative. 24.4 Examples of PV Rural Electrification. 24.5 Toward a New Paradigm for Rural Electrification. References. Index.",
+"primary_location": {
+"landing_page_url": "http://bvbr.bib-bvb.de:8991/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=021094490&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W1995725222",
+"title": "Limiting efficiencies of ideal single and multiple energy gap terrestrial solar cells",
+"publication_year": 1980,
+"cited_by_count": 1275,
+"doi": "https://doi.org/10.1063/1.328272",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Charles H. Henry"
+}
+}
+],
+"abstract": "The maximum efficiencies of ideal solar cells are calculated for both single and multiple energy gap cells using a standard air mass 1.5 terrestrial solar spectrum. The calculations of efficiency are made by a simple graphical method, which clearly exhibits the contributions of the various intrinsic losses. The maximum efficiency, at a concentration of 1 sun, is 31%. At a concentration of 1000 suns with the cell at 300 K, the maximum efficiencies are 37, 50, 56, and 72% for cells with 1, 2, 3, and 36 energy gaps, respectively. The value of 72% is less than the limit of 93% imposed by thermodynamics for the conversion of direct solar radiation into work. Ideal multiple energy gap solar cells fall below the thermodynamic limit because of emission of light from the forward-biased p-n junctions. The light is radiated at all angles and causes an entropy increase as well as an energy loss.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1063/1.328272",
+"source": {
+"display_name": "Journal of Applied Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2261386767",
+"title": "Cesium Lead Halide Perovskites with Improved Stability for Tandem Solar Cells",
+"publication_year": 2016,
+"cited_by_count": 1228,
+"doi": "https://doi.org/10.1021/acs.jpclett.6b00002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rachel E. Beal"
+}
+},
+{
+"author": {
+"display_name": "Daniel J. Slotcavage"
+}
+},
+{
+"author": {
+"display_name": "Tomas Leijtens"
+}
+},
+{
+"author": {
+"display_name": "Andrea R. Bowring"
+}
+},
+{
+"author": {
+"display_name": "Rebecca A. Belisle"
+}
+},
+{
+"author": {
+"display_name": "William H. Nguyen"
+}
+},
+{
+"author": {
+"display_name": "George F. Burkhard"
+}
+},
+{
+"author": {
+"display_name": "Eric T. Hoke"
+}
+},
+{
+"author": {
+"display_name": "Michael D. McGehee"
+}
+}
+],
+"abstract": "A semiconductor that can be processed on a large scale with a bandgap around 1.8 eV could enable the manufacture of highly efficient low cost double-junction solar cells on crystalline Si. Solution-processable organic-inorganic halide perovskites have recently generated considerable excitement as absorbers in single-junction solar cells, and though it is possible to tune the bandgap of (CH3NH3)Pb(BrxI1-x)3 between 2.3 and 1.6 eV by controlling the halide concentration, optical instability due to photoinduced phase segregation limits the voltage that can be extracted from compositions with appropriate bandgaps for tandem applications. Moreover, these materials have been shown to suffer from thermal degradation at temperatures within the processing and operational window. By replacing the volatile methylammonium cation with cesium, it is possible to synthesize a mixed halide absorber material with improved optical and thermal stability, a stabilized photoconversion efficiency of 6.5%, and a bandgap of 1.9 eV.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acs.jpclett.6b00002",
+"source": {
+"display_name": "The Journal of Physical Chemistry Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W4206247633",
+"title": "All-perovskite tandem solar cells with improved grain surface passivation",
+"publication_year": 2022,
+"cited_by_count": 1196,
+"doi": "https://doi.org/10.1038/s41586-021-04372-8",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Renxing Lin"
+}
+},
+{
+"author": {
+"display_name": "Jian Xu"
+}
+},
+{
+"author": {
+"display_name": "Mingyang Wei"
+}
+},
+{
+"author": {
+"display_name": "Yurui Wang"
+}
+},
+{
+"author": {
+"display_name": "Zhengyuan Qin"
+}
+},
+{
+"author": {
+"display_name": "Zhou Liu"
+}
+},
+{
+"author": {
+"display_name": "Jinlong Wu"
+}
+},
+{
+"author": {
+"display_name": "Ke Xiao"
+}
+},
+{
+"author": {
+"display_name": "Bin Chen"
+}
+},
+{
+"author": {
+"display_name": "So Min Park"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-021-04372-8",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W3001825267",
+"title": "High-efficiency organic solar cells with low non-radiative recombination loss and low energetic disorder",
+"publication_year": 2020,
+"cited_by_count": 1148,
+"doi": "https://doi.org/10.1038/s41566-019-0573-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sha Liu"
+}
+},
+{
+"author": {
+"display_name": "Jun Yuan"
+}
+},
+{
+"author": {
+"display_name": "Wanyuan Deng"
+}
+},
+{
+"author": {
+"display_name": "Mei Luo"
+}
+},
+{
+"author": {
+"display_name": "Yuan Xie"
+}
+},
+{
+"author": {
+"display_name": "Quanbin Liang"
+}
+},
+{
+"author": {
+"display_name": "Yingping Zou"
+}
+},
+{
+"author": {
+"display_name": "Zhicai He"
+}
+},
+{
+"author": {
+"display_name": "Hongbin Wu"
+}
+},
+{
+"author": {
+"display_name": "Yong Cao"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41566-019-0573-5",
+"source": {
+"display_name": "Nature Photonics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2167453136",
+"title": "Broadband dye-sensitized upconversion of near-infrared light",
+"publication_year": 2012,
+"cited_by_count": 1058,
+"doi": "https://doi.org/10.1038/nphoton.2012.158",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wenqiang Zou"
+}
+},
+{
+"author": {
+"display_name": "Cindy Visser"
+}
+},
+{
+"author": {
+"display_name": "Jeremio A. Maduro"
+}
+},
+{
+"author": {
+"display_name": "Maxim S. Pshenichnikov"
+}
+},
+{
+"author": {
+"display_name": "Jan Cornelis Hummelen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nphoton.2012.158",
+"source": {
+"display_name": "Nature Photonics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2059322881",
+"title": "Improving solar cell efficiencies by up-conversion of sub-band-gap light",
+"publication_year": 2002,
+"cited_by_count": 941,
+"doi": "https://doi.org/10.1063/1.1505677",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thorsten Trupke"
+}
+},
+{
+"author": {
+"display_name": "Martin Andrew Green"
+}
+},
+{
+"author": {
+"display_name": "P. Würfel"
+}
+}
+],
+"abstract": "A system for solar energy conversion using the up-conversion of sub-band-gap photons to increase the maximum efficiency of a single-junction conventional, bifacial solar cell is discussed. An up-converter is located behind a solar cell and absorbs transmitted sub-band-gap photons via sequential ground state absorption/excited state absorption processes in a three-level system. This generates an excited state in the up-converter from which photons are emitted which are subsequently absorbed in the solar cell and generate electron-hole pairs. The solar energy conversion efficiency of this system in the radiative limit is calculated for different cell geometries and different illumination conditions using a detailed balance model. It is shown that in contrast to an impurity photovoltaic solar cell the conditions of photon selectivity and of complete absorption of high-energy photons can be met simultaneously in this system by restricting the widths of the bands in the up-converter. The upper limit of the energy conversion efficiency of the system is found to be 63.2% for concentrated sunlight and 47.6% for nonconcentrated sunlight.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1063/1.1505677",
+"source": {
+"display_name": "Journal of Applied Physics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2105957151",
+"title": "Single-nanowire solar cells beyond the Shockley–Queisser limit",
+"publication_year": 2013,
+"cited_by_count": 937,
+"doi": "https://doi.org/10.1038/nphoton.2013.32",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter Krogstrup"
+}
+},
+{
+"author": {
+"display_name": "H. I. Jørgensen"
+}
+},
+{
+"author": {
+"display_name": "Martin Heiß"
+}
+},
+{
+"author": {
+"display_name": "Olivier Demichel"
+}
+},
+{
+"author": {
+"display_name": "Jeppe V. Holm"
+}
+},
+{
+"author": {
+"display_name": "Martin Aagesen"
+}
+},
+{
+"author": {
+"display_name": "Jesper Nygård"
+}
+},
+{
+"author": {
+"display_name": "Anna Fontcuberta i Morral"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nphoton.2013.32",
+"source": {
+"display_name": "Nature Photonics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2154991169",
+"title": "An Efficient Triple‐Junction Polymer Solar Cell Having a Power Conversion Efficiency Exceeding 11%",
+"publication_year": 2014,
+"cited_by_count": 860,
+"doi": "https://doi.org/10.1002/adma.201402072",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chun‐Chao Chen"
+}
+},
+{
+"author": {
+"display_name": "Wei‐Hsuan Chang"
+}
+},
+{
+"author": {
+"display_name": "Ken Yoshimura"
+}
+},
+{
+"author": {
+"display_name": "Kenichiro Ohya"
+}
+},
+{
+"author": {
+"display_name": "Jingbi You"
+}
+},
+{
+"author": {
+"display_name": "Jing Gao"
+}
+},
+{
+"author": {
+"display_name": "Zirou Hong"
+}
+},
+{
+"author": {
+"display_name": "Yang Yang"
+}
+}
+],
+"abstract": "Tandem solar cells have the potential to improve photon conversion efficiencies (PCEs) beyond the limits of single-junction devices. In this study, a triple-junction tandem design is demonstrated by employing three distinct organic donor materials having bandgap energies ranging from 1.4 to 1.9 eV. Through optical modeling, balanced photon absorption rates are achieved and, thereby, the photo-currents are matched among the three subcells. Accordingly, an efficient triple-junction tandem organic solar cell can exhibit a record-high PCE of 11.5%.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adma.201402072",
+"source": {
+"display_name": "Advanced Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W3009827509",
+"title": "Efficient tandem solar cells with solution-processed perovskite on textured crystalline silicon",
+"publication_year": 2020,
+"cited_by_count": 838,
+"doi": "https://doi.org/10.1126/science.aaz3691",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yi Hou"
+}
+},
+{
+"author": {
+"display_name": "Erkan Aydın"
+}
+},
+{
+"author": {
+"display_name": "Michele De Bastiani"
+}
+},
+{
+"author": {
+"display_name": "Chuanxiao Xiao"
+}
+},
+{
+"author": {
+"display_name": "Furkan Halis Isikgor"
+}
+},
+{
+"author": {
+"display_name": "Ding‐Jiang Xue"
+}
+},
+{
+"author": {
+"display_name": "Bin Chen"
+}
+},
+{
+"author": {
+"display_name": "Hao Chen"
+}
+},
+{
+"author": {
+"display_name": "Behzad Bahrami"
+}
+},
+{
+"author": {
+"display_name": "Ashraful Haider Chowdhury"
+}
+}
+],
+"abstract": "Stacking solar cells with decreasing band gaps to form tandems presents the possibility of overcoming the single-junction Shockley-Queisser limit in photovoltaics. The rapid development of solution-processed perovskites has brought perovskite single-junction efficiencies >20%. However, this process has yet to enable monolithic integration with industry-relevant textured crystalline silicon solar cells. We report tandems that combine solution-processed micrometer-thick perovskite top cells with fully textured silicon heterojunction bottom cells. To overcome the charge-collection challenges in micrometer-thick perovskites, we enhanced threefold the depletion width at the bases of silicon pyramids. Moreover, by anchoring a self-limiting passivant (1-butanethiol) on the perovskite surfaces, we enhanced the diffusion length and further suppressed phase segregation. These combined enhancements enabled an independently certified power conversion efficiency of 25.7% for perovskite-silicon tandem solar cells. These devices exhibited negligible performance loss after a 400-hour thermal stability test at 85°C and also after 400 hours under maximum power point tracking at 40°C.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.aaz3691",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3091827613",
+"title": "All-perovskite tandem solar cells with 24.2% certified efficiency and area over 1 cm2 using surface-anchoring zwitterionic antioxidant",
+"publication_year": 2020,
+"cited_by_count": 821,
+"doi": "https://doi.org/10.1038/s41560-020-00705-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ke Xiao"
+}
+},
+{
+"author": {
+"display_name": "Renxing Lin"
+}
+},
+{
+"author": {
+"display_name": "Qiaolei Han"
+}
+},
+{
+"author": {
+"display_name": "Yi Hou"
+}
+},
+{
+"author": {
+"display_name": "Zhenyuan Qin"
+}
+},
+{
+"author": {
+"display_name": "Hieu Trong Nguyen"
+}
+},
+{
+"author": {
+"display_name": "Jin Wen"
+}
+},
+{
+"author": {
+"display_name": "Mingyang Wei"
+}
+},
+{
+"author": {
+"display_name": "Vishal Yeddu"
+}
+},
+{
+"author": {
+"display_name": "Makhsud I. Saidaminov"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41560-020-00705-5",
+"source": {
+"display_name": "Nature Energy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2606733897",
+"title": "Intrinsic non-radiative voltage losses in fullerene-based organic solar cells",
+"publication_year": 2017,
+"cited_by_count": 805,
+"doi": "https://doi.org/10.1038/nenergy.2017.53",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Johannes Benduhn"
+}
+},
+{
+"author": {
+"display_name": "Kristofer Tvingstedt"
+}
+},
+{
+"author": {
+"display_name": "Fortunato Piersimoni"
+}
+},
+{
+"author": {
+"display_name": "Sascha Ullbrich"
+}
+},
+{
+"author": {
+"display_name": "Yeli Fan"
+}
+},
+{
+"author": {
+"display_name": "Manuel Tropiano"
+}
+},
+{
+"author": {
+"display_name": "Kathryn A. McGarry"
+}
+},
+{
+"author": {
+"display_name": "Olaf Zeika"
+}
+},
+{
+"author": {
+"display_name": "Moritz Riede"
+}
+},
+{
+"author": {
+"display_name": "Christopher J. Douglas"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nenergy.2017.53",
+"source": {
+"display_name": "Nature Energy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2566155659",
+"title": "Energy conversion approaches and materials for high-efficiency photovoltaics",
+"publication_year": 2016,
+"cited_by_count": 755,
+"doi": "https://doi.org/10.1038/nmat4676",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Martin Andrew Green"
+}
+},
+{
+"author": {
+"display_name": "Stephen Bremner"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/nmat4676",
+"source": {
+"display_name": "Nature Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W2034771628",
+"title": "Factors Limiting Device Efficiency in Organic Photovoltaics",
+"publication_year": 2012,
+"cited_by_count": 707,
+"doi": "https://doi.org/10.1002/adma.201202873",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "René A. J. Janssen"
+}
+},
+{
+"author": {
+"display_name": "Jenny Nelson"
+}
+}
+],
+"abstract": "The power conversion efficiency of the most efficient organic photovoltaic (OPV) cells has recently increased to over 10%. To enable further increases, the factors limiting the device efficiency in OPV must be identified. In this review, the operational mechanism of OPV cells is explained and the detailed balance limit to photovoltaic energy conversion, as developed by Shockley and Queisser, is outlined. The various approaches that have been developed to estimate the maximum practically achievable efficiency in OPV are then discussed, based on empirical knowledge of organic semiconductor materials. Subsequently, approaches made to adapt the detailed balance theory to incorporate some of the fundamentally different processes in organic solar cells that originate from using a combination of two complementary, donor and acceptor, organic semiconductors using thermodynamic and kinetic approaches are described. The more empirical formulations to the efficiency limits provide estimates of 10-12%, but the more fundamental descriptions suggest limits of 20-24% to be reachable in single junctions, similar to the highest efficiencies obtained for crystalline silicon p-n junction solar cells. Closing this gap sets the stage for future materials research and development of OPV.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adma.201202873",
+"source": {
+"display_name": "Advanced Materials"
+}
+}
+},
+{
+"id": "https://openalex.org/W4379878634",
+"title": "All-perovskite tandem solar cells with 3D/3D bilayer perovskite heterojunction",
+"publication_year": 2023,
+"cited_by_count": 698,
+"doi": "https://doi.org/10.1038/s41586-023-06278-z",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Renxing Lin"
+}
+},
+{
+"author": {
+"display_name": "Yurui Wang"
+}
+},
+{
+"author": {
+"display_name": "Qianwen Lu"
+}
+},
+{
+"author": {
+"display_name": "Beibei Tang"
+}
+},
+{
+"author": {
+"display_name": "Jiayi Li"
+}
+},
+{
+"author": {
+"display_name": "Han Gao"
+}
+},
+{
+"author": {
+"display_name": "Yuan Gao"
+}
+},
+{
+"author": {
+"display_name": "Hongjiang Li"
+}
+},
+{
+"author": {
+"display_name": "Changzeng Ding"
+}
+},
+{
+"author": {
+"display_name": "Jin Wen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41586-023-06278-z",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2011753336",
+"title": "Silicon nanostructures for third generation photovoltaic solar cells",
+"publication_year": 2006,
+"cited_by_count": 691,
+"doi": "https://doi.org/10.1016/j.tsf.2005.12.119",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gavin Conibeer"
+}
+},
+{
+"author": {
+"display_name": "Martin Andrew Green"
+}
+},
+{
+"author": {
+"display_name": "Richard Corkish"
+}
+},
+{
+"author": {
+"display_name": "Young Hoon Cho"
+}
+},
+{
+"author": {
+"display_name": "Eun‐Chel Cho"
+}
+},
+{
+"author": {
+"display_name": "Chu-Wei Jiang"
+}
+},
+{
+"author": {
+"display_name": "Thipwan Fangsuwannarak"
+}
+},
+{
+"author": {
+"display_name": "Edwin Pink"
+}
+},
+{
+"author": {
+"display_name": "Yidan Huang"
+}
+},
+{
+"author": {
+"display_name": "Tom Puzzer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.tsf.2005.12.119",
+"source": {
+"display_name": "Thin Solid Films"
+}
+}
+},
+{
+"id": "https://openalex.org/W4224216567",
+"title": "Single‐Junction Organic Solar Cells with 19.17% Efficiency Enabled by Introducing One Asymmetric Guest Acceptor",
+"publication_year": 2022,
+"cited_by_count": 646,
+"doi": "https://doi.org/10.1002/adma.202110147",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rui Sun"
+}
+},
+{
+"author": {
+"display_name": "Yao Wu"
+}
+},
+{
+"author": {
+"display_name": "Xinrong Yang"
+}
+},
+{
+"author": {
+"display_name": "Yuan Gao"
+}
+},
+{
+"author": {
+"display_name": "Zeng Chen"
+}
+},
+{
+"author": {
+"display_name": "Kai Li"
+}
+},
+{
+"author": {
+"display_name": "Jiawei Qiao"
+}
+},
+{
+"author": {
+"display_name": "Tao Wang"
+}
+},
+{
+"author": {
+"display_name": "Jing Guo"
+}
+},
+{
+"author": {
+"display_name": "Chao Liu"
+}
+}
+],
+"abstract": "The ternary strategy has been widely identified as an effective approach to obtain high-efficiency organic solar cells (OSCs). However, for most ternary OSCs, the nonradiative voltage loss lies between those of the two binary devices, which limits further efficiency improvements. Herein, an asymmetric guest acceptor BTP-2F2Cl is designed and incorporated into a PM1:L8-BO host blend. Compared with the L8-BO neat film, the L8-BO:BTP-2F2Cl blend film shows higher photoluminescence quantum yield and larger exciton diffusion length. Introducing BTP-2F2Cl into the host blend extends its absorption spectrum, improves the molecular packing of host materials, and suppresses the nonradiative charge recombination of the ternary OSCs. Consequently, the power conversion efficiency is improved up to 19.17% (certified value 18.7%), which represents the highest efficiency value reported for single-junction OSCs so far. The results show that improving the exciton behaviors is a promising approach to reducing the nonradiative voltage loss and realizing high-performance OSCs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/adma.202110147",
+"source": {
+"display_name": "Advanced Materials"
+}
+}
+}
+]
+}

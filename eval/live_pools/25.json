@@ -1,0 +1,1360 @@
+{
+"question": "Did the Black Death raise the wages of European labourers?",
+"terms": [
+"black",
+"death",
+"raise",
+"wages",
+"european",
+"labourers"
+],
+"required": [
+"black",
+"death",
+"wages",
+"european",
+"labourers"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W4256242874",
+"title": "Raising the Dead: Readings of Death and (Black) Subjectivity",
+"publication_year": 2000,
+"cited_by_count": 904,
+"doi": "https://doi.org/10.1215/9780822380382",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sharon Patricia Holland"
+}
+}
+],
+"abstract": "Raising the DeadAnything dead coming back to life hurts.-",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1215/9780822380382",
+"source": {
+"display_name": "Duke University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2126135254",
+"title": "Wages of agricultural labourers in Western Europe.",
+"publication_year": 1960,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Th. Bergmann"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.cabidigitallibrary.org/doi/10.5555/19601801551",
+"source": {
+"display_name": "Agrarwirtschaft"
+}
+}
+},
+{
+"id": "https://openalex.org/W7240501245",
+"title": "Labourers' Wages and Labourers' Homes.",
+"publication_year": 1888,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Earl Grey"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5262634/",
+"source": {
+"display_name": "PubMed Central"
+}
+}
+},
+{
+"id": "https://openalex.org/W3025068041",
+"title": "Labourers' Wages and Labourers' Homes.",
+"publication_year": 1888,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Earl Grey"
+}
+}
+],
+"abstract": "Continued fro-m, p. 88.",
+"primary_location": {
+"landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5262765/",
+"source": {
+"display_name": "PubMed Central"
+}
+}
+},
+{
+"id": "https://openalex.org/W7240501244",
+"title": "Labourers' Wages and Labourers' Homes.",
+"publication_year": 1888,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Earl Grey"
+}
+}
+],
+"abstract": "The articles entitled \" London's Unsolved Problem \" and \"London's Problem Solved,\" in the January number of The Hospital and its Special Supplement, have brought under consideration a subject of great importance and of great difficulty. They point out in a very striking manner the evil and the dangers that arise from there being now brought together in London an enormous population, of which a large proportion in many parishes consists of persons whose life is habitu-",
+"primary_location": {
+"landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5262593/",
+"source": {
+"display_name": "PubMed Central"
+}
+}
+},
+{
+"id": "https://openalex.org/W1009659043",
+"title": "Wages and labourers",
+"publication_year": 1991,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1017/cbo9780511522437.016",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "L. R. Poos"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9780511522437.016",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1557397185",
+"title": "Raising the dead : readings of death and (black) subjectivity",
+"publication_year": 2000,
+"cited_by_count": 53,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sharon Patricia Holland"
+}
+}
+],
+"abstract": "Raising the Dead is a groundbreaking, interdisciplinary exploration of death’s relation to subjectivity in twentieth-century American literature and culture. Sharon Patricia Holland contends that black subjectivity in particular is connected intimately to death. For Holland, travelling through “the space of death” gives us, as cultural readers, a nuanced and appropriate metaphor for understanding what is at stake when bodies, discourses, and communities collide.\n\nHolland argues that the presence of blacks, Native Americans, women, queers, and other “minorities” in society is, like death, “almost unspeakable.” She gives voice to—or raises—the dead through her examination of works such as the movie Menace II Society, Toni Morrison’s novel Beloved, Leslie Marmon Silko’s Almanac of the Dead, Randall Kenan’s A Visitation of Spirits, and the work of the all-white, male, feminist hip-hop band Consolidated. In challenging established methods of literary investigation by putting often-disparate voices in dialogue with each other, Holland forges connections among African-American literature and culture, queer and feminist theory.\n\nRaising the Dead will be of interest to students and scholars of American culture, African-American literature, literary theory, gender studies, queer theory, and cultural studies.",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA46628020",
+"source": {
+"display_name": "Duke University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2121850682",
+"title": "The black death : natural and human disaster in medieval Europe",
+"publication_year": 1985,
+"cited_by_count": 344,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert S. Gottfried"
+}
+}
+],
+"abstract": "A fascinating work of detective history, The Black Death traces the causes and far-reaching consequences of this infamous outbreak of plague that spread across the continent of Europe from 1347 to 1351. Drawing on sources as diverse as monastic manuscripts and dendrochronological studies (which measure growth rings in trees), historian Robert S. Gottfried demonstrates how a bacillus transmitted by rat fleas brought on an ecological reign of terror - killing one European in three, wiping out entire villages and towns, and rocking the foundation of medieval society and civilization.",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA12497442",
+"source": {
+"display_name": "Free Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2504719902",
+"title": "THE BLACK DEATH AND THE DIVORCE OF THE LABOURER FROM THE LAND",
+"publication_year": 2009,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1017/cbo9780511693717.005",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas Ashley Mackay"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9780511693717.005",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W563845974",
+"title": "Long-term trends in real wages of labourers",
+"publication_year": 2010,
+"cited_by_count": 46,
+"doi": null,
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Johan Söderberg"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://www.diva-portal.org/smash/record.jsf?pid=diva2:349463",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2057289622",
+"title": "Petrarch's War: Florentine Wages and the Black Death",
+"publication_year": 2013,
+"cited_by_count": 17,
+"doi": "https://doi.org/10.1017/s003871341300050x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William P. Caferro"
+}
+}
+],
+"abstract": "The nature of the Florentine economy during the era of plague and the so-called crisi del trecento has been the subject of a great deal of study and debate. The nuanced and sophisticated discourse has proceeded, however, without proper consideration of warfare, which coincided with the other crises, but has been relegated in the Anglophone scholarship to the lonely subfield of military history. Recent studies have helped improve the status quo and blur rigid disciplinary lines. But there remains a stubborn tendency among scholars to separate Italian war from its societal milieu, to follow the lead of Machiavelli in treating armed conflict in moral terms, focusing on the use by states of mercenary soldiers, who were emblematic of a lack of native martial spirit and of bad warfare. The tendency is particularly marked for the middle years of the trecento, the era of the “companies of adventure,” when states relied on foreign soldiers from outside the peninsula arrayed in large bands. This was, as a recent scholar has asserted, “the lowest point” in the history of Italian military organization, a statement that renders warfare still less appealing as a topic of serious inquiry.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s003871341300050x",
+"source": {
+"display_name": "Speculum"
+}
+}
+},
+{
+"id": "https://openalex.org/W2066983190",
+"title": "The Black Death",
+"publication_year": 1969,
+"cited_by_count": 475,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Philip G. Ziegler"
+}
+}
+],
+"abstract": "An account of the history of the plague as it spread from Asia to Europe, reaching England in 1348. The text also looks at the state of medicine during the period, the position of the church, and broader social and economic repercussions of the time.",
+"primary_location": {
+"landing_page_url": "https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0001055707",
+"source": {
+"display_name": "Collins eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2476031229",
+"title": "The Black Death and the Spread of Europe",
+"publication_year": 2016,
+"cited_by_count": 38,
+"doi": "https://doi.org/10.1093/acprof:oso/9780198732259.003.0006",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "James Belich"
+}
+}
+],
+"abstract": "There is a paradox about the beginning of European expansion in the fifteenth century. This was a time when Europe had only half its normal population, due to the ravages of the Black Death, 1347–52, and its successor epidemics. This essay attempts, first, to resolve some enduring mysteries about the Black Death: What was it? Where was it? How many people did it kill? It then argues that, counter-intuitively, plague had some positive effects on living standards and per capita trade. It also triggered significant restructuring in technology, politics, and socio-economy, which may actually have encouraged and facilitated European expansion.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/acprof:oso/9780198732259.003.0006",
+"source": {
+"display_name": "Oxford University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2558138160",
+"title": "Raising the standard: Minimum wages and firm productivity",
+"publication_year": 2016,
+"cited_by_count": 207,
+"doi": "https://doi.org/10.1016/j.labeco.2016.11.010",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rebecca Riley"
+}
+},
+{
+"author": {
+"display_name": "Chiara Rosazza Bondibene"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.labeco.2016.11.010",
+"source": {
+"display_name": "Labour Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2115584148",
+"title": "The Black Death and the origins of the 'Great Divergence' across Europe, 1300-1600",
+"publication_year": 2007,
+"cited_by_count": 382,
+"doi": "https://doi.org/10.1017/s1361491607002031",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Şevket Pamuk"
+}
+}
+],
+"abstract": "One important recent theme emerging from the literature on early modern Europe is that some of the key structural and institutional changes that are responsible for the increases in incomes may have taken place rather early, in the late medieval period or in the era of the Black Death. This study makes use of the recently compiled real wage evidence for different parts of Europe and the eastern Mediterranean to gain further insights into this period. The era of the Black Death witnessed a series of important long-term changes in demographic behaviour, in agriculture, in manufacturing, trade and technology. Real wage series reflect the productivity increases from these changes. They also suggest the Low Countries and England were able to resist to a greater extent the general tendency for wages to decline during the second leg of the demographic cycle that began with the Black Death. A wage gap thus began to emerge between the northwest and the rest of the continent after 1450. The last section of the article explores the reasons for this divergence.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s1361491607002031",
+"source": {
+"display_name": "European Review of Economic History"
+}
+}
+},
+{
+"id": "https://openalex.org/W4243725549",
+"title": "Surveyor's Labourers Wages Board",
+"publication_year": 1919,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1080/18324460.1919.10439469",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/18324460.1919.10439469",
+"source": {
+"display_name": "Surveyor"
+}
+}
+},
+{
+"id": "https://openalex.org/W4250411071",
+"title": "Surveyors' labourers' wages board",
+"publication_year": 1913,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1080/18324460.1913.10439083",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/18324460.1913.10439083",
+"source": {
+"display_name": "Surveyor"
+}
+}
+},
+{
+"id": "https://openalex.org/W2321772290",
+"title": "Raise Profits by Raising Wages?",
+"publication_year": 1946,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.2307/1905773",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas C. Schelling"
+}
+}
+],
+"abstract": "So long as the marginal propensity to consume out of wages is greater than that out of profits, any rise in wage rates at the expense of profits will raise the aggregate marginal propensity to consume-since the marginal propensity to consume out of wages will receive an increased weight relative to that out of profits-thus raising the level of income that can be supported by a given level of investment and federal expenditure. And the marginal propensity to consume out of wages will be higher than the marginal propensity to consume out of profits so long as the average wage income is lower than the average profit income, which may be expected. This for two reasons: (1) the marginal tax rate on high incomes is higher than that on low incomes; (2) the evidence shows that the marginal propensity to consume out of disposable income is lower at higher disposable incomes. It is occasionally asserted that wise business policy would favor increasing wage rates at the expense of profits, since the consumption effect would raise the general level of activity and reverberate to the benefit of profits. The argument runs as in the previous paragraph until an increased level of income is proved a consequence; then the conclusion is drawn that higher aggregate profits will accompany the higher income level. Whether or not the last step of this argument is taken with tongue in cheek, it is interesting to see whether total profits can be raised through decreasing the relative profit share of income and, if they can, what the conditions are under which they may be so increased and whether these conditions may likely prevail. Mathematically it can be shown that there are conditions, extreme but not unreasonable conditions, under which the raise profits through higher wages argument is valid; the conclusions mathematically arrived at can be demonstrated verbally. The analysis here is entirely static: the values of all economic variables are assumed to be mutually determined by simultaneous solution of demand functions and economic identities. For simplicity, all functions are taken as linear. The conclusions can be stated as follows: 1. So long as government expenditure and investment are constant a rise in wage rates at the expense of profits will increase aggregate income but decrease profits, if the marginal propensity to consume out of wages is less than unity. 2. When we complicate our system by admitting relationships between, e.g., investment and income, or government expenditures and",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1905773",
+"source": {
+"display_name": "Econometrica"
+}
+}
+},
+{
+"id": "https://openalex.org/W4230641301",
+"title": "The Black Death",
+"publication_year": 2013,
+"cited_by_count": 192,
+"doi": "https://doi.org/10.7765/9781526112712",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rosemary Horrox"
+}
+}
+],
+"abstract": "This book surveys contemporary responses to the Black Death. The sources illustrate the fear that spread with the disease and the diverse ways that such terror influenced social behaviour. From 1348 to 1350 Europe was devastated by an epidemic that left between a third and one half of the population dead. This source book traces, through contemporary writings, the calamitous impact of the Black Death in Europe, with a particular emphasis on its spread across England from 1348 to 1349",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7765/9781526112712",
+"source": {
+"display_name": "Manchester University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2241787196",
+"title": "The Economic Impact of Minimum Wages in Europe",
+"publication_year": 1996,
+"cited_by_count": 510,
+"doi": "https://doi.org/10.2307/1344707",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Juan J. Dolado"
+}
+},
+{
+"author": {
+"display_name": "Françis Kramarz"
+}
+},
+{
+"author": {
+"display_name": "Stephen J. Machin"
+}
+},
+{
+"author": {
+"display_name": "Alan Manning"
+}
+},
+{
+"author": {
+"display_name": "David N. Margolis"
+}
+},
+{
+"author": {
+"display_name": "Coen N. Teulings"
+}
+},
+{
+"author": {
+"display_name": "Gilles Saint‐Paul"
+}
+},
+{
+"author": {
+"display_name": "Michael Keen"
+}
+}
+],
+"abstract": "Minimum wages The European experience Opponents of minimum wages argue that they hurt jobs in Europe; supporters say that they combat exploitation and help the poor. We try to sort out myth from reality. Differing policy prescriptions reflect different views of how the labour market actually works. Contrary to popular wisdom, it is as easy to make a theoretical case against minimum wages as for them. Evidence, not theory, is what is needed now. Relative to average wages, minimum wages have not risen in Europe over the last 30 years; they caused higher unemployment only if they prevented a necessary fall in the wages of the low paid. Second, minimum wages for young workers are often a lower proportion of average earnings in Europe than in the USA. Third, we find no general evidence that minimum wages reduced employment, except perhaps for young workers. The (good or bad) effect of minimum wages has been exaggerated. —Juan Dolado, Francis Kramarz, Stephen Machin, Alan Manning, David Margolis and Corn Teulings",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1344707",
+"source": {
+"display_name": "Economic Policy"
+}
+}
+},
+{
+"id": "https://openalex.org/W1186406837",
+"title": "Real Wages of Casual Labourers in Shillong",
+"publication_year": 2004,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.2139/ssrn.481502",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sudhanshu K. Mishra"
+}
+},
+{
+"author": {
+"display_name": "J. W. Lyngskor"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2139/ssrn.481502",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2015118036",
+"title": "Climate-driven introduction of the Black Death and successive plague reintroductions into Europe",
+"publication_year": 2015,
+"cited_by_count": 360,
+"doi": "https://doi.org/10.1073/pnas.1412887112",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Boris V. Schmid"
+}
+},
+{
+"author": {
+"display_name": "Ulf Büntgen"
+}
+},
+{
+"author": {
+"display_name": "William Ryan Easterday"
+}
+},
+{
+"author": {
+"display_name": "Christian Ginzler"
+}
+},
+{
+"author": {
+"display_name": "Lars Walløe"
+}
+},
+{
+"author": {
+"display_name": "Barbara Bramanti"
+}
+},
+{
+"author": {
+"display_name": "Nils Chr. Stenseth"
+}
+}
+],
+"abstract": "The Black Death, originating in Asia, arrived in the Mediterranean harbors of Europe in 1347 CE, via the land and sea trade routes of the ancient Silk Road system. This epidemic marked the start of the second plague pandemic, which lasted in Europe until the early 19th century. This pandemic is generally understood as the consequence of a singular introduction of Yersinia pestis, after which the disease established itself in European rodents over four centuries. To locate these putative plague reservoirs, we studied the climate fluctuations that preceded regional plague epidemics, based on a dataset of 7,711 georeferenced historical plague outbreaks and 15 annually resolved tree-ring records from Europe and Asia. We provide evidence for repeated climate-driven reintroductions of the bacterium into European harbors from reservoirs in Asia, with a delay of 15 ± 1 y. Our analysis finds no support for the existence of permanent plague reservoirs in medieval Europe.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1073/pnas.1412887112",
+"source": {
+"display_name": "Proceedings of the National Academy of Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2319468390",
+"title": "The Black Death and Western European Eschatological Mentalities",
+"publication_year": 1981,
+"cited_by_count": 68,
+"doi": "https://doi.org/10.1086/ahr/86.3.533",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert E. Lerner"
+}
+}
+],
+"abstract": "As THERE IS a Richter scale for measuring earthquakes, so there is now a Foster scale for measuring disasters. Harold D. Foster, a Canadian geographer, has maintained that disasters ought not to be ranked solely by their toll in lives but also by the physical damage and emotional stress they create. By these standards the Black Death of 1347 to 1350 falls two-tenths of a point short of being the worst disaster in history: on the Foster scale, World War 11 (1 1.1) ranks first, the Black Death (10.9) second, and World War I (10.5) third.' Without stopping to quibble about the two-tenths of a point, or to ask whether one can calibrate emotional stress so finely, we might agree that the Black Death was one of the worst disasters on record. Among the numerous vivid illustrations of the horror are a German chronicler's image of ships floating with dead crews aimlessly on the seas and an Italian chronicler's offhand hyperbole that there was not a dog left pissing on the wall.2 Granted that the disaster was enormous, the question to be asked here is, how was it placed within the framework of eschatological thought? At a time when people believed seriously in the end of the world and the Last Judgment, how did they place the onslaught of the greatest disaster yet known within their conception of the history of salvation? Obviously, even during the greatest of disasters, not everybody reacts in the same way. Robert Benchley once remarked that in every news photo of epochmaking events there always seems to be a man in a derby hat looking in the opposite direction from the action: on Bloody Sunday in St. Petersburg or assassination day in Sarajevo, a Johnny-on-the-spot is always looking up at a clock,",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/ahr/86.3.533",
+"source": {
+"display_name": "The American Historical Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2502249343",
+"title": "Demography, wages, and prices in the age of the black death",
+"publication_year": 2015,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1017/cbo9781316135693.009",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeff Fynn-Paul"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9781316135693.009",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2074931081",
+"title": "Surveyors' labourers (state) wages board",
+"publication_year": 1920,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1080/18324460.1920.10439558",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "T. Rolin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/18324460.1920.10439558",
+"source": {
+"display_name": "Surveyor"
+}
+}
+},
+{
+"id": "https://openalex.org/W3123035740",
+"title": "The wages and employment of female day‐labourers in English agriculture, 1740–18501",
+"publication_year": 2004,
+"cited_by_count": 89,
+"doi": "https://doi.org/10.1111/j.1468-0289.2004.00292.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joyce Burnette"
+}
+}
+],
+"abstract": "Using a new sample of farm accounts from 84 farms throughout England, this article provides measures of regional variation and changes over time in female wages and employment in agriculture. Female wages were not fixed, but changed over time and responded to high demand for female labour. The female‐male wage ratio fell between 1750 and 1850, except in the industrial north west. In 1851 approximately 19 per cent of agricultural day‐labourers were female. In the industrial north west, opportunities for factory employment reduced the supply of females to agriculture, but elsewhere the relative demand for female labour in agriculture declined.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1468-0289.2004.00292.x",
+"source": {
+"display_name": "The Economic History Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2550259427",
+"title": "The Black Death in Europe",
+"publication_year": 2015,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alexander Gaucher"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://cache.kzoo.edu/handle/10920/29639",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2794089211",
+"title": "Plague: Black Death and Pestilence in Europe",
+"publication_year": 2004,
+"cited_by_count": 32,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andrew Spicer"
+}
+},
+{
+"author": {
+"display_name": "William G. Naphy"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://abdn.pure.elsevier.com/en/publications/plague-black-death-amp-pestilence-in-europe",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2068254492",
+"title": "Behind the Ordinance of Labourers: Economic Regulation and Market Control in London before the Black Death",
+"publication_year": 2013,
+"cited_by_count": 25,
+"doi": "https://doi.org/10.1080/01440365.2012.730244",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert Braid"
+}
+}
+],
+"abstract": "The regulation of market activities, by both local and central authorities, has been studied in some detail, but the interrelationship between the two has received considerably less attention. This paper examines market regulations and their enforcement in London prior to the Black Death, including measures to control prices, wages, forestalling, product quality, etc. It argues that, although London officials were often obliged to enforce royal orders relative to market activities, the economic policies elaborated by the mayor and aldermen had a significant impact on those adopted by the Crown and applied throughout the realm, particularly on the Ordinance of Labourers of 1349.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/01440365.2012.730244",
+"source": {
+"display_name": "The Journal of Legal History"
+}
+}
+},
+{
+"id": "https://openalex.org/W3121428691",
+"title": "The Enforcement of the Statutes of Labourers During the First Decade after the Black Death, 1349-1359",
+"publication_year": 1908,
+"cited_by_count": 36,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bertha Haven Putnam"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://socserv.mcmaster.ca/econ/ugcm/3ll3/putnam/StatutesLabourers.pdf",
+"source": {
+"display_name": "RePEc: Research Papers in Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W68498546",
+"title": "Real wages, employment and income of agricultural labourers in India",
+"publication_year": 1978,
+"cited_by_count": 30,
+"doi": null,
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "A. V. Jose"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://figshare.com/articles/report/Real_wages_employment_and_income_of_agricultural_labourers_in_India/26442445",
+"source": {
+"display_name": "Figshare"
+}
+}
+},
+{
+"id": "https://openalex.org/W2503794690",
+"title": "A Golden Age Rediscovered: Labourers’ Wages in the Fifteenth Century",
+"publication_year": 2015,
+"cited_by_count": 29,
+"doi": "https://doi.org/10.1057/9781137394026_11",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christopher Dyer"
+}
+}
+],
+"abstract": "The ‘golden age of the English labourer’ in the fifteenth century is one of those frequently quoted phrases which offers a clear signpost in a famously murky period in economic history. Many of the apparently helpful generalizations and slogans of earlier generations such as ‘the rise of the money economy’ or ‘the rise of the middle class’ have been abandoned by historians as inadequate and misleading. The ‘golden age of the labourer’, however, has survived as a beacon through 130 years of writing about economic history, and the use of the phrase has been extended to the ‘golden age of the peasantry’ and the ‘golden age of women’, referring to the same period. It has become such a commonplace and cliché that it has been applied ironically as the ‘golden age of the bacteria’. The purpose of this essay is to re-examine the idea, and to decide if it has any validity for our understanding of the late medieval economy and especially of the prices and wages which have been analysed by Nick Mayhew. The essay will begin with a review of the significance of the idea from the perspective of historians of population, environment, society, politics, economy and money. Then the appropriateness and implications of the concept will be examined using some empirical evidence.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1057/9781137394026_11",
+"source": {
+"display_name": "Palgrave Macmillan UK eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3141372100",
+"title": "The Enforcement of the Statutes of Labourers During the First Decade After the Black Death.",
+"publication_year": 1909,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.2307/2221080",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ellen A. McArthur"
+}
+},
+{
+"author": {
+"display_name": "Bertha Haven Putnam"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2221080",
+"source": {
+"display_name": "The Economic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2000316238",
+"title": "Population growth and real wages of agricultural labourers in Bangladesh",
+"publication_year": 1989,
+"cited_by_count": 18,
+"doi": "https://doi.org/10.1080/00220388908422124",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "James K. Boyce"
+}
+}
+],
+"abstract": "A long‐run negative impact of population growth upon real wages is neither theoretically self‐evident nor, in the case of rural Bangladesh, empirically clear‐cut. In addition to its negative ‘labour supply effect’, population growth may have a positive ‘labour demand effect’ upon wages. The latter may help to explain why Bangladeshi districts with higher rural population densities have higher agricultural wages, and why districts with more rapid population growth in the first half of this century subsequently experienced slower‐than‐average real wage declines. An investigation of agricultural growth and agrarian structure as mediating variables in the population‐wage relation indicates that changes in average operational holding size, inequality of landholdings, and the extent and nature of tenancy contributed to this result.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/00220388908422124",
+"source": {
+"display_name": "The Journal of Development Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W4255571751",
+"title": "Raising the Dead: Readings of Death and (Black) Subjectivity",
+"publication_year": 2020,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1515/9780822380382",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sharon Patricia Holland"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1515/9780822380382",
+"source": {
+"display_name": "Duke University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4254408075",
+"title": "European carbon black prices raised",
+"publication_year": 2003,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1016/s0969-6210(03)00903-2",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0969-6210(03)00903-2",
+"source": {
+"display_name": "Focus on Pigments"
+}
+}
+},
+{
+"id": "https://openalex.org/W2170061090",
+"title": "Before and after the Black Death: money, prices, and wages in fourteenth-century England",
+"publication_year": 2004,
+"cited_by_count": 23,
+"doi": null,
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John H. A. Munro"
+}
+}
+],
+"abstract": "One of the most common myths in European economic history, and indeed in Economics itself, is that the Black Death of 1347-48, followed by other waves of bubonic plague, led to an abrupt rise in real wages, for both agricultural labourers and urban artisans – one that led to the so-called ‘Golden Age of the English Labourer’, lasting until the early 16th century. While there is no doubt that real-wages in mid- to late- 15th century England did reach a peak far higher than that ever achieved in past centuries, real wages in England did not, in fact, rise in the immediate aftermath of the Black Death. In southern England, real wages of building craftsmen (rural and urban), having plummeted with the natural disaster of the Great Famine (1315-21), thereafter rose to a new peak in 1336-40. But then their real wages fell during the 1340s, and continued their decline after the onslaught of the Black Death, indeed into the 1360s. Not until the later 1370s – almost thirty years after the Black Death – did real wages finally recover and then rapidly surpass the peak achieved in the late 1330s. Thereafter, the rise in real wages was more or less continuous, though at generally slower rates, during the 15th century, reaching a peak in 1476-80 – at a level not thereafter surpassed until 1886-90, by the usual methods of calculating real wages with index numbers: i.e., by NWI/CPI = RWI [nominal wage index divided by the consumer price index equals the real wage index]. Most of the textbooks that still perpetuate the myth about the role of the Black Death in raising real wages, as an almost immediate consequence, employ a demographic model based on Ricardian economics, which predicts (ceteris paribus) that depopulation will result in falling grain prices and thus in falling rents on grain-producing lands (on land in general) and in rising real wages. The fall in population – perhaps as much as 50 percent by the late 15th century (from the 1310 peak) – presumably altered the land:labour ratio sufficiently to increase the marginal productivity of labour and thus its real wage (though in economic theory the real wage is determined by the marginal revenue product of labour). The rise in real wages would also have been a product of the fall in the cost of living, chiefly determined by bread-grain prices, whose decline would have been the inevitable result of both the abandonment of high-cost marginal lands and the rise in the marginal productivity of agricultural labour. But the evidence produced in this study demonstrates that the Black Death was followed, in England, by almost thirty years of high grain prices – high in both nominal and real terms; and that was a principal reason for the post-Plague behaviour of real wages. This study differs from all traditional models by examining the role of monetary forces in producing deflation in the second and final quarters of the fourteenth century, but severe inflation in between those quarters (i.e., from the early 1340s to the mid 1370s). The analysis of the evidence on money, prices, and wages in this study concludes that monetary forces and the consequent behaviour of the price level – in terms of those deflations and intervening inflation – were the most powerful determinant of the level of real wages (i.e., in terms of the formula: NWI/CPI = RWI). Thus the undisputed rise in nominal or money wages following the Black Death was literally ‘swamped’ by the post-Plague inflation, so that real wages fell. Conversely, the rise of real wages in the second quarter of the fourteenth century was principally due to a deflation in which consumer prices fell much more than did nominal wages. In the final quarter of the century, the even stronger rise in real wages was principally due to another deflation in which consumer prices fell sharply, but one in which, for the first time in recorded English history, nominal wages did not fall: an era that inaugurated the predominance of wage-stickiness in English labour markets for the next six centuries. But that perplexing phenomenon of downward wage-stickiness must be left to other studies. The 14th century is the most violent one before the 20th; and violent disruptions from plague, war, and civil unrest undoubtedly produced severe supply shocks and high (relative) prices. Europe also experienced more severe oscillations in monetary changes and consequently in price levels – i.e., the aforesaid deflations and intervening inflation – during the 14th century than in any other before the 20th.",
+"primary_location": {
+"landing_page_url": "https://mpra.ub.uni-muenchen.de/15748/1/MPRA_paper_15748.pdf",
+"source": {
+"display_name": "Munich Personal RePEc Archive (Ludwig Maximilian University of Munich)"
+}
+}
+},
+{
+"id": "https://openalex.org/W613609757",
+"title": "THE BLACK DEATH",
+"publication_year": 1994,
+"cited_by_count": 110,
+"doi": "https://doi.org/10.7765/mmso.34985",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rosemary Horrox"
+}
+}
+],
+"abstract": "From 1348 to 1350 Europe was devastated by an epidemic that left between a third and one half of the population dead. This book traces, through contemporary writings, the calamitous impact of the Black Death in Europe, with a particular emphasis on its spread across England from 1348 to 1349. It charts the social and psychological impact of the plague, and its effect on the late-medieval economy. Focusing on England, an exceptionally well documented region, the book then offers a wide range of evidence for the plague's variegated repercussions on the economy and, no less complex, on social and religious conduct. It is concerned with the British experience of plague in the fourteenth century. Students of intellectual history will find a wealth of pseudo-scientific explanations of the plague ranging from astrological conjunctions, through earthquakes releasing toxic vapours, to well poisoning by Jews. From narrative accounts, often of heartrending immediacy, the book further proceeds to a variety of contemporary responses, drawn from many parts of Christian Europe. It then explains contemporary claims that the plague had been caused by human agency. The book attempts to explain the plague, which was universally regarded as an expression of divine vengeance for the sins of humankind.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7765/mmso.34985",
+"source": {
+"display_name": "Manchester University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1830465973",
+"title": "Real Wages of Casual Labourers in Shillong (India)",
+"publication_year": 2003,
+"cited_by_count": 0,
+"doi": null,
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "SK Mishra"
+}
+},
+{
+"author": {
+"display_name": "J. W. Lyngskor"
+}
+}
+],
+"abstract": "This study is an investigation into the real wage rates of casual labourers in Shillong, the capital city of Meghalaya. First, trends in nominal wages during 1997-2000 have been studied. Then the consumption expenditure of casual labourers on wage goods is analysed and finally, changes in prices of wage goods and the cost of living have been investigated during the same period. Sources of data are the primary surveys conducted by the authors. We have found that wage rate (of a general casual laborer) is about Rs. 60 per day, which in case of an unskilled laborer is about Rs. 47 only. With each of the two working members getting some job for 22.5 days in a month, an average casual labourer household earns Rs 2565 (Rs. 475 per capita per month). For an average unskilled casual laborer household these figures are Rs. 2000 and Rs. 372 (per capita). ILO (1996) defines subsistence wage as the hourly wage sufficient to buy one kilogram of the lowest-priced staple cereal. The price of 1kilogram of rice (the staple cereal in the study area) varied between Rs. 8.5 to Rs. 10.0 during 1996-1998. The range was Rs. 10 to 11.5 in 1998-2000. The upper limit of daily wage rates of unskilled casual workers was Rs. 50. Work hours (per day) were 7 to 8 hours. From these figures, the hourly wage rate works out to be Rs. 7.0 or less, which cannot buy 1 kilogram of rice. Thus, casual laborers in Shillong earn only a subsistence wage. Rice and house rent are the first two major claimants, accounting for some 40 percent of the total expenditure on wage goods. Beef, fuel and pan (+betel nuts) are the next significant claimants accounting for an additional 24 percent of the total expenditure. Potatoes, onions and vegetables together claim for some 9 percent and sugar, tea and milk together account for about 7 percent of the total expenditure. Fish, beef, meat (includes pork and mutton), potatoes, onions, vegetables and mustard oil together claim for a little over 30 percent of the total expenditure. In the later half of our study period, wages of unskilled labourers have systematically lagged behind the increase in the cost of living index. Wage rates of unskilled labourers have increased by 11 to 12 percent while the cost of living has increased by 20 percent during the study period. Wage rates of skilled labourers, which increases by (about) 80 percent or so, succeeded at overpowering the increase in the cost of living. The unlimited supply of unskilled casual labourers from the rural Meghalaya, Nepal, Bihar, Bengal, Bangla Desh, Assam, etc to Shillong has kept up an excess supply of unskilled casual labourers. However, that is not the case with the skilled casual labourers. Additionally, urbanization, development and rise in secondary and tertiary sector activities in Shillong has created jobs for skilled casual labourers more in proportion than that for the unskilled casual labourers.",
+"primary_location": {
+"landing_page_url": "https://mpra.ub.uni-muenchen.de/1810/1/MPRA_paper_1810.pdf",
+"source": {
+"display_name": "RePEc: Research Papers in Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4399948300",
+"title": "The Black Death",
+"publication_year": 2004,
+"cited_by_count": 103,
+"doi": "https://doi.org/10.5040/9798400619557",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joseph P. Byrne"
+}
+}
+],
+"abstract": "Probably the greatest natural disaster to ever curse humanity, the Black Death's lethality is legendary, killing between a quarter to over half of any given stricken area's population. Though historians suspect a first wave of bubonic plague struck the Mediterranean area between 571 - 760 C.E., there is no doubt that the plague was carried west by the Mongol Golden Horde in the late 1340s as they raided as far west as Constantinople, where it is believed that Genoese traders became infected, and then carried, the disease into European and northern African ports after their escape. Within about two years practically the entire European continent and much of North Africa had been burned over by this disaster of apocalyptic proportions. Eight thematic chapters guide the reader through the medical perspective of the plague— medieval and modern—and to the plague's impact on society, cities, individuals, and art of the time. Medieval doctors named miasmatic vapors—bad air —as a primary cause of infection, along with an improper balance of the four Humors—blood, phlegm, black bile and yellow bile, often caused by ominous astrological alignments; or so they believed. Scapegoats, often Jews, were persecuted and murdered as frightened people desperately sought somebody to blame for the spread of the plague. Others assumed the plague was God's punishment of wicked humanity, and roamed the countryside in groups that would flagellate themselves publicly as an act of atonement. An annotated timeline guides the reader to the key events and dates of this recurring disaster. Nine illustrations show how artists represented the plague's impact on the self and society. Twelve primary documents, half of them never before translated into English, come from eyewitnesses ranging from Constantinople, Damascus, Prague, Italy, France, Germany, and England. A glossary is provided that enables readers to quickly look up unfamiliar medical and historical terms and concepts such as Bacillus, Verjuice, and Peasants' Revolt of 1381. An annotated bibliography follows, divided by topic. The work is fully indexed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9798400619557",
+"source": {
+"display_name": "Greenwood eBooks"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W1698813527",
+"title": "16 How Prosperous were the Romans? Evidence from Diocletian's Price Edict (AD 301)",
+"publication_year": 2009,
+"cited_by_count": 99,
+"doi": "https://doi.org/10.1093/acprof:oso/9780199562596.003.0016",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert C. Allen"
+}
+}
+],
+"abstract": "This chapter compares the standard of living of labourers in the Roman Empire in 301 AD with the standard of living of labourers in Europe and Asia from the Middle Ages to the Industrial Revolution. Roman data are drawn from Diocletian's Edict on Maximum Prices. The real wage of Roman workers was like that of their counterparts in the lagging parts of Europe and much of Asia in the middle of the 18th century. Roman workers earned just enough to buy a minimal subsistence consumption basket. Real wages were considerably higher in the advanced parts of Europe in the 18th century, as they had been in Europe generally following the Black Death in 1348–9.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/acprof:oso/9780199562596.003.0016",
+"source": {
+"display_name": "Oxford University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2170061090",
+"title": "Before and after the Black Death: money, prices, and wages in fourteenth-century England",
+"publication_year": 2004,
+"cited_by_count": 23,
+"doi": null,
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John H. A. Munro"
+}
+}
+],
+"abstract": "One of the most common myths in European economic history, and indeed in Economics itself, is that the Black Death of 1347-48, followed by other waves of bubonic plague, led to an abrupt rise in real wages, for both agricultural labourers and urban artisans – one that led to the so-called ‘Golden Age of the English Labourer’, lasting until the early 16th century. While there is no doubt that real-wages in mid- to late- 15th century England did reach a peak far higher than that ever achieved in past centuries, real wages in England did not, in fact, rise in the immediate aftermath of the Black Death. In southern England, real wages of building craftsmen (rural and urban), having plummeted with the natural disaster of the Great Famine (1315-21), thereafter rose to a new peak in 1336-40. But then their real wages fell during the 1340s, and continued their decline after the onslaught of the Black Death, indeed into the 1360s. Not until the later 1370s – almost thirty years after the Black Death – did real wages finally recover and then rapidly surpass the peak achieved in the late 1330s. Thereafter, the rise in real wages was more or less continuous, though at generally slower rates, during the 15th century, reaching a peak in 1476-80 – at a level not thereafter surpassed until 1886-90, by the usual methods of calculating real wages with index numbers: i.e., by NWI/CPI = RWI [nominal wage index divided by the consumer price index equals the real wage index]. Most of the textbooks that still perpetuate the myth about the role of the Black Death in raising real wages, as an almost immediate consequence, employ a demographic model based on Ricardian economics, which predicts (ceteris paribus) that depopulation will result in falling grain prices and thus in falling rents on grain-producing lands (on land in general) and in rising real wages. The fall in population – perhaps as much as 50 percent by the late 15th century (from the 1310 peak) – presumably altered the land:labour ratio sufficiently to increase the marginal productivity of labour and thus its real wage (though in economic theory the real wage is determined by the marginal revenue product of labour). The rise in real wages would also have been a product of the fall in the cost of living, chiefly determined by bread-grain prices, whose decline would have been the inevitable result of both the abandonment of high-cost marginal lands and the rise in the marginal productivity of agricultural labour. But the evidence produced in this study demonstrates that the Black Death was followed, in England, by almost thirty years of high grain prices – high in both nominal and real terms; and that was a principal reason for the post-Plague behaviour of real wages. This study differs from all traditional models by examining the role of monetary forces in producing deflation in the second and final quarters of the fourteenth century, but severe inflation in between those quarters (i.e., from the early 1340s to the mid 1370s). The analysis of the evidence on money, prices, and wages in this study concludes that monetary forces and the consequent behaviour of the price level – in terms of those deflations and intervening inflation – were the most powerful determinant of the level of real wages (i.e., in terms of the formula: NWI/CPI = RWI). Thus the undisputed rise in nominal or money wages following the Black Death was literally ‘swamped’ by the post-Plague inflation, so that real wages fell. Conversely, the rise of real wages in the second quarter of the fourteenth century was principally due to a deflation in which consumer prices fell much more than did nominal wages. In the final quarter of the century, the even stronger rise in real wages was principally due to another deflation in which consumer prices fell sharply, but one in which, for the first time in recorded English history, nominal wages did not fall: an era that inaugurated the predominance of wage-stickiness in English labour markets for the next six centuries. But that perplexing phenomenon of downward wage-stickiness must be left to other studies. The 14th century is the most violent one before the 20th; and violent disruptions from plague, war, and civil unrest undoubtedly produced severe supply shocks and high (relative) prices. Europe also experienced more severe oscillations in monetary changes and consequently in price levels – i.e., the aforesaid deflations and intervening inflation – during the 14th century than in any other before the 20th.",
+"primary_location": {
+"landing_page_url": "https://mpra.ub.uni-muenchen.de/15748/1/MPRA_paper_15748.pdf",
+"source": {
+"display_name": "Munich Personal RePEc Archive (Ludwig Maximilian University of Munich)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1846123023",
+"title": "The Usury Doctrine and Urban Public Finances in Late-Medieval Flanders (1220-1550) : Rentes (Annuities), Excise Taxes, and Income Transfers from the Poor to the Rich",
+"publication_year": 2007,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.1400/91767",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John H. A. Munro"
+}
+}
+],
+"abstract": "The objectives of this study are three-fold. The first is to rebut Charles Kindleberger’s famous dictum that usury ‘belongs less to economic history than to the history of ideas’; and in particular to demonstrate that the resuscitation of the anti-usury campaign from the early 13th century led to a veritable financial revolution in late-medieval French and Flemish towns: one that became the ‘norm’ in modern European states from the 16th century (in England, from 1693): a shift in public borrowing from interest-bearing loans to the sale of annuities, usually called rentes or renten. That anti-usury campaign had two major features: (1) the decrees of the Fourth Lateran Council of 1215, which provided harsh punishments – excommunication -- for both unrepentant usurers and princes who failed to suppress them; and (2) the establishment of the two mendicant preaching orders: the Franciscans (1210) and the Dominicans (1216), whose monks preached hellfire and eternal damnation against all presumed usurers – including, of course, anyone who received any interest on government loans. There is much evidence that from the 1220s, many financiers in many French and Flemish towns, fearing for their immortal souls, preferred to accept far lower returns on buying rentes than the interest they would have earned on loans. These rentes, based on 8th-century Carolingian census contracts, had two basic forms: (1) life-annuities, by which a citizen purchased from the government, with a lump sum of capital, an annual income stream lasting a lifetime, or the lifetime of his wife as well; (2) perpetual annuities, by which the annual income stream was indeed perpetual, or until such time as the government chose to redeem the rentes, at par. Initially, some theologians opposed sales of rentes as subterfuges to cloak evasion of the usury doctrine. But in 1250-1, Pope Innocent IV declared them to be non-usurious contracts, essentially because they were not loans. Subsequent popes in the 15th century confirmed his views and the non-usurious character of rentes, on two conditions: (1) that the buyer of the rente could never demand redemption or repayment, and (2) that the annual annuity payments (and any ultimate redemptions) be in accordance with actual rent contracts: i.e., that the funds be derived from the products of the land. Ecclesiastical authorities soon agreed that taxes on the consumption of the products of the land (and sea) met this test: i.e., taxes on beer and wine (which always accounted for the largest share), bread, textiles, fish, meat, dairy products, etc. The second objective is to measure the importance of 'rentes' in the civic finances of Flemish towns, in terms of both revenues and expenditures: from the annual town accounts Ghent (14th century only), and Aalst (1395-1550), where they had far greater importance. The related third objective is to measure the burden of the excise taxes for master building craftsmen in Aalst, in tables that measure the values of the excise tax revenues expressed in real terms: first, in the equivalent number of ‘baskets of consumables’ (which form of the base of the Consumer Price Index), and second their value in terms of the annual money-wage incomes of master masons (for 210 days). This provides an entirely new look at the late-medieval ‘standard of living’ controversy – with indications that this consumption-tax burden sometimes rose from about 13,200 to almost 30,000 days’ wage income, for a town of perhaps 3600 inhabitants (but obviously less dramatic on a per capita basis). That tax burden rose the most strongly when, by other indications, real wages (RWI = NWI/CPI) were also finally rising; and thus possibly these real wage gains were largely eliminated. That per capita tax burden would have been all the greater if, in the course of the 15th century, Aalst had experienced the same decline as did small towns of Brabant, to the east, on the order of 25%, and some other Flemish towns, in which the population decline varied from 9% to 28 %. In earlier publications I had challenged the widespread view that the era following the Black Death, with a radical change in the land:labour ratio, came to be a ‘Golden Age’ of the artisan and labourer. I contended instead that frequent inflations eroded or eliminated wage gains, and thus that periodic rises in real wages were due essentially to steep deflations combined with pronounced wage-stickiness. As I also calculated, English artisans in the 1340s had earned real wages that were about 50% of the Flemish; but by the 1480s, they had narrowed that gap (with much less inflation) to about 80%. That gap was probably even smaller, until the 1640s, when England’s Parliament finally imposed similar excise taxes on consumption.",
+"primary_location": {
+"landing_page_url": "https://ideas.repec.org/p/pra/mprapa/11012.html",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W1491043775",
+"title": "Builders’ wages in southern England and the southern Low Countries, 1346 -1500: a comparative study of trends in and levels of real incomes",
+"publication_year": 2004,
+"cited_by_count": 12,
+"doi": null,
+"type": "report",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John H. A. Munro"
+}
+}
+],
+"abstract": "The traditional and almost universal method of expressing real wages is by index numbers, according to the formula: RWI = NWI/CPI: i.e., the real wage is the quotient of the nominal (money) wage index divided by the consumer price index, all employing a common base period (here: 1451-75 = 100). This method is very useful in comparing long-term trends, and in ascertaining whether changes in nominal (money) wages or changes in the price level were paramount in determining changes in real wages. But it does not permit us to make any judgements about the levels of real wages and thus does not permit us to make comparisons of real wages amongst different regions. This paper presents a new method of presenting and comparing real wages, and one that may also be independent of any common base period. This particular paper compares the actual changing levels of real wages for building craftsmen and their journeymen-labourers in southern England, Flanders, and Brabant, in the late medieval era (1346-1500): and the real wage is expressed here as the number of very similar ‘baskets of consumables’ that a craftsmen and his journeyman could each purchase with his annual money wage income, based on 210 days of employment each year. Using the working papers for Phelps Brown & Hopkins’ very famous price and real-wage indexes for England (1264-1954), which were presented only in disembodied index numbers, I was able to compute the annual values of all commodities in their ‘basket of consumables’ and thus the total value in pence sterling. Herman Van der Wee had constructed a price-index for the Antwerp region (1400-1700), with annual values in pence groot Brabant (but still converted into index numbers); and I have produced a similar price index for Flanders (1348-1500), with annual values in pence groot Flemish. All three baskets have very similar contents. All wages and prices are expressed in terms of quinquennial (five-year) harmonic means The results of this comparative analysis are best expressed in the nine graphs that accompany this paper. But some brief conclusions may be stated here. First (as I had contended in two recent articles) the Black Death did not usher in a ‘golden age of the labourer’ in either England or Flanders, but was instead followed by a quarter century of falling real wages, because rampant inflation erased and countered the gains in nominal (money) wages. Real wages rose in the very late 14th and early 15th century because of a combination of institutional wage-stickiness and deflation. In the Low Countries, beset with war-induced and very inflationary coinage debasements, real wages again fell until the late 1430s, rising thereafter only with monetary stability, deflation, and ‘wage-stickiness; but then falling once more from the 1460s, because of warfare and debasement-induced inflations (to the 1490s). This evidence refutes the almost universally accepted axiom that the real wage is determined entirely by the marginal revenue product of labour. I do not, however, completely rule out the role of changes in productivity, though I offer the hypothesis that regional differences in Total Factor Productivity (and some degree of factor immobility) must be called upon to explain marked differences in real wages. The most striking difference is that, at the time of the Black Death, real wages for master building craftsmen in southern England were only a third of those enjoyed by master craftsmen in Bruges; but by the 1480s, when inflation was far more serious in Flanders than in England, that gap had narrowed to just about 80 percent of that for the Bruges craftsmen, still the best paid in north-west Europe. In Bruges, the craftsmen’s journeymen did not fare as well, however, earning only half the master’s wage, while the English journeymen came to earn two-thirds of their masters’ wage by the 15th century – and sometimes, during periods of severe debasement-induced inflations in Flanders, the English journeyman’s real wage was slightly higher than that for his Bruges counterpart. In general, English building craftsmen fared better than their counterparts in Antwerp, earning somewhat less in the early 15th century, but more in the last third of the century, when inflations from severe coinage debasements again reduced real wages in the Low Countries.",
+"primary_location": {
+"landing_page_url": "https://mpra.ub.uni-muenchen.de/11209/1/MPRA_paper_11209.pdf",
+"source": {
+"display_name": "Munich Personal RePEc Archive (Ludwig Maximilian University of Munich)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1539575729",
+"title": "The Usury Doctrine and Urban Public Finances in Late-Medieval Flanders: Annuities, Excise Taxes, and Income Transfers from the Poor to the Rich",
+"publication_year": 2007,
+"cited_by_count": 3,
+"doi": null,
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John H. A. Munro"
+}
+}
+],
+"abstract": "The objectives of this paper are three-fold. The first is to rebut Charles KindlebergerïÂ¿Â½s famous dictum that usury ïÂ¿Â½belongs less to economic history than to the history of ideasïÂ¿Â½; and in particular to demonstrate that the resuscitation of the anti-usury campaign from the early 13th century led to a veritable financial revolution in late-medieval French and Flemish towns: one that became the ïÂ¿Â½normïÂ¿Â½ in modern European states from the 16th century (in England, from 1693): a shift in public borrowing from interest-bearing loans to the sale of annuities, usually called rentes or renten. That anti-usury campaign had two major features: (1) the decrees of the Fourth Lateran Council of 1215, which provided harsh punishments ïÂ¿Â½ excommunication -- for both unrepentant usurers and princes who failed to suppress them; and (2) the establishment of the two mendicant preaching orders: the Franciscans (1210) and the Dominicans (1216), whose monks preached hellfire and eternal damnation against all presumed usurers ïÂ¿Â½ including, of course, anyone who received any interest on government loans. There is much evidence that from the 1220s, many financiers in many French and Flemish towns, fearing for their immortal souls, preferred to accept far lower returns on buying rentes than the interest they would have earned on loans. These rentes, based on 8th-century Carolingian census contracts, had two basic forms: (1) life-annuities, by which a citizen purchased from the government, with a lump sum of capital, an annual income stream lasting a lifetime, or the lifetime of his wife as well; (2) perpetual annuities, by which the annual income stream was indeed perpetual, or until such time as the government chose to redeem the rentes, at par. Initially, some theologians opposed sales of rentes as subterfuges to cloak evasion of the usury doctrine. But in 1250-1, Pope Innocent IV declared them to be non-usurious contracts, essentially because they were not loans. Subsequent popes in the 15th century confirmed his views and the non-usurious character of rentes, on two conditions: (1) that the buyer of the rente could never demand redemption or repayment, and (2) that the annual annuity payments (and any ultimate redemptions) be in accordance with actual rent contracts: i.e., that the funds be derived from the products of the land. Ecclesiastical authorities soon agreed that taxes on the consumption of the products of the land (and sea) met this test: i.e., taxes on beer and wine (which always accounted for the largest share), bread, textiles, fish, meat, dairy products, etc. The second objective of this paper is to measure the importance of renten in the civic finances of Flemish towns, in terms of both revenues and expenditures: from the annual town accounts Ghent (14th century only), and Aalst (1395-1550), where they had far greater importance. The related third objective is to measure the burden of the excise taxes for master building craftsmen in Aalst, in tables that measure the values of the excise tax revenues expressed in real terms: first, in the equivalent number of ïÂ¿Â½baskets of consumablesïÂ¿Â½ (which form of the base of the Consumer Price Index), and second their value in terms of the annual money-wage incomes of master masons (for 210 days). This provides an entirely new look at the late-medieval ïÂ¿Â½standard of livingïÂ¿Â½ controversy ïÂ¿Â½ with indications that this consumption-tax burden sometimes rose from about 13, 200 to almost 30, 000 daysïÂ¿Â½ wage income, for a town of perhaps 3600 inhabitants (but obviously less dramatic on a per capita basis). That tax burden rose the most strongly when, by other indications, real wages (RWI = NWI/CPI) were also finally rising; and thus possibly these real wage gains were largely eliminated. That per capita tax burden would have been all the greater if, in the course of the 15th century, Aalst had experienced the same decline as did small towns of Brabant, to the east, on the order of 25%, and some other Flemish towns, in which the population decline varied from 9% to 28 %. In earlier publications I had challenged the widespread view that the era following the Black Death, with a radical change in the land:labour ratio, came to be a ïÂ¿Â½Golden AgeïÂ¿Â½ of the artisan and labourer. I contended instead that frequent inflations eroded or eliminated wage gains, and thus that periodic rises in real wages were due essentially to steep deflations combined with pronounced wage-stickiness. As I also calculated, English artisans in the 1340s had earned real wages that were about 50% of the Flemish; but by the 1480s, they had narrowed that gap (with much less inflation) to about 80%. That gap was probably even smaller, until the 1640s, when EnglandïÂ¿Â½s Parliament finally imposed similar excise taxes on consumption.",
+"primary_location": {
+"landing_page_url": "https://www.economics.utoronto.ca/public/workingPapers/tecipa-288.pdf",
+"source": {
+"display_name": "RePEc: Research Papers in Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2236043915",
+"title": "The usury doctrine and urban public finances in late-medieval Flanders (1220 - 1550): rentes (annuities), excise taxes, and income transfers from the poor to the rich",
+"publication_year": 2008,
+"cited_by_count": 2,
+"doi": null,
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John H. A. Munro"
+}
+}
+],
+"abstract": "The objectives of this study are three-fold. The first is to rebut Charles Kindleberger’s famous dictum that usury ‘belongs less to economic history than to the history of ideas’; and in particular to demonstrate that the resuscitation of the anti-usury campaign from the early 13th century led to a veritable financial revolution in late-medieval French and Flemish towns: one that became the ‘norm’ in modern European states from the 16th century (in England, from 1693): a shift in public borrowing from interest-bearing loans to the sale of annuities, usually called rentes or renten. That anti-usury campaign had two major features: (1) the decrees of the Fourth Lateran Council of 1215, which provided harsh punishments – excommunication -- for both unrepentant usurers and princes who failed to suppress them; and (2) the establishment of the two mendicant preaching orders: the Franciscans (1210) and the Dominicans (1216), whose monks preached hellfire and eternal damnation against all presumed usurers – including, of course, anyone who received any interest on government loans. There is much evidence that from the 1220s, many financiers in many French and Flemish towns, fearing for their immortal souls, preferred to accept far lower returns on buying rentes than the interest they would have earned on loans. These rentes, based on 8th-century Carolingian census contracts, had two basic forms: (1) life-annuities, by which a citizen purchased from the government, with a lump sum of capital, an annual income stream lasting a lifetime, or the lifetime of his wife as well; (2) perpetual annuities, by which the annual income stream was indeed perpetual, or until such time as the government chose to redeem the rentes, at par. Initially, some theologians opposed sales of rentes as subterfuges to cloak evasion of the usury doctrine. But in 1250-1, Pope Innocent IV declared them to be non-usurious contracts, essentially because they were not loans. Subsequent popes in the 15th century confirmed his views and the non-usurious character of rentes, on two conditions: (1) that the buyer of the rente could never demand redemption or repayment, and (2) that the annual annuity payments (and any ultimate redemptions) be in accordance with actual rent contracts: i.e., that the funds be derived from the products of the land. Ecclesiastical authorities soon agreed that taxes on the consumption of the products of the land (and sea) met this test: i.e., taxes on beer and wine (which always accounted for the largest share), bread, textiles, fish, meat, dairy products, etc. The second objective is to measure the importance of 'rentes' in the civic finances of Flemish towns, in terms of both revenues and expenditures: from the annual town accounts Ghent (14th century only), and Aalst (1395-1550), where they had far greater importance. The related third objective is to measure the burden of the excise taxes for master building craftsmen in Aalst, in tables that measure the values of the excise tax revenues expressed in real terms: first, in the equivalent number of ‘baskets of consumables’ (which form of the base of the Consumer Price Index), and second their value in terms of the annual money-wage incomes of master masons (for 210 days). This provides an entirely new look at the late-medieval ‘standard of living’ controversy – with indications that this consumption-tax burden sometimes rose from about 13, 200 to almost 30, 000 days’ wage income, for a town of perhaps 3600 inhabitants (but obviously less dramatic on a per capita basis). That tax burden rose the most strongly when, by other indications, real wages (RWI = NWI/CPI) were also finally rising; and thus possibly these real wage gains were largely eliminated. That per capita tax burden would have been all the greater if, in the course of the 15th century, Aalst had experienced the same decline as did small towns of Brabant, to the east, on the order of 25%, and some other Flemish towns, in which the population decline varied from 9% to 28 %. In earlier publications I had challenged the widespread view that the era following the Black Death, with a radical change in the land:labour ratio, came to be a ‘Golden Age’ of the artisan and labourer. I contended instead that frequent inflations eroded or eliminated wage gains, and thus that periodic rises in real wages were due essentially to steep deflations combined with pronounced wage-stickiness. As I also calculated, English artisans in the 1340s had earned real wages that were about 50% of the Flemish; but by the 1480s, they had narrowed that gap (with much less inflation) to about 80%. That gap was probably even smaller, until the 1640s, when England’s Parliament finally imposed similar excise taxes on consumption.",
+"primary_location": {
+"landing_page_url": "https://mpra.ub.uni-muenchen.de/11012/1/MPRA_paper_11012.pdf",
+"source": {
+"display_name": "RePEc: Research Papers in Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3157817546",
+"title": "American Legislation for the Adjustment of Industrial Disputes",
+"publication_year": 1921,
+"cited_by_count": 2,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Carl I. Wheat"
+}
+}
+],
+"abstract": "This is not the place for an extended discussion of governmental industrial arbitration (to use a happy phrase coined by Dr. Leonard W. Hatch) in the countries of Europe, but no analysis of American legislation would be complete without some brief remarks regarding these events in European economic history which preceded our own experiments. This history has, moreover, been so completely covered by other writers as to make only a very brief resume worth while here.' Although a series of laws in Great Britain, going back to the Statute of Apprentices in 1562, dealt with varying phases of labor regulation, the first special law for industrial arbitration to find its way to the English statute books was passed in 1747. This law merely referred disputes to local magistrates, but was scarcely ever used, in practice, as industrial disputes, as we know them, had not yet become frequent enough to attract much attention. The Statute of Labourers, passed in 1351 after the ravages of the Black Death had created a scarcity of labor, and intended to fix wages at the rate they had been before the plague, had, by the time of the so-called industrial revolution fallen into disuse, but the first small combinations of laborers, usually formed with the object of-fight-* This is the second of a series of articles on this subject. They consist of chapters from, a forthcoming book which is to be publiched as one of the new series of Harvard Studies in Administrative Law.** Member of the Los Angeles, Calif., Bar.I Among the materials dealing with the early history of governmental industrial arbitration in other countries (especially England) are: \"Industrial Conciliation and Arbitration\", REPORT OF",
+"primary_location": {
+"landing_page_url": "https://researchrepository.wvu.edu/cgi/viewcontent.cgi?article=6217&context=wvlr",
+"source": {
+"display_name": "West Virginia law review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4407410935",
+"title": "The Donkey and the Boat: Reinterpreting the Mediterranean Economy, 950–1180. By ChrisWickham. Oxford and New York: Oxford University Press. 2023. xl + 795 pp. £40/$55. ISBN 978 0 19 885648 1.",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1111/emed.12758",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan P. Conant"
+}
+}
+],
+"abstract": "In his major new study, Chris Wickham contests the idea that the primary engine of economic change in the central Middle Ages was a ‘commercial revolution’, led by the Italian port cities of Venice, Genoa, and Pisa, and fuelled by the trade in eastern spices, silks, and other luxuries. Rather, Wickham argues, between c.950 and c.1180, a Mediterranean-wide economy developed from the ground up, as distinct regional economies became increasingly complex. This process was centred as much (or more) on North Africa as it was on Europe, and it was driven above all by local demand for – and specialized production of – bulk goods, not luxuries (Chapter 1). Down to the Black Death of the fourteenth century, Egypt's economy was the most sophisticated anywhere in the Mediterranean. In the region of Būṣīr, between the Fayyum oasis and the Nile, local peasants may even have been so narrowly focused on commercial flax production that they had to buy their food in the market. Cash-cropping like this was rare in the Middle Ages, even in Egypt; but specialized production – especially in grain, flax, and linen, but also sugar, wine, paper, fine ceramic table wares, and other commodities – was wholly typical of the region. So was a market economy in which even peasants could participate (Chapter 2). Between the tenth and twelfth centuries, this same kind of ground-level complexity becomes visible elsewhere in the Mediterranean too, though always to a lesser degree than in Egypt. Wickham focuses on four other regional case studies: Tunisia and Sicily (Chapter 3), the Byzantine Aegean (Chapter 4), Islamic Spain and Portugal (Chapter 5), and north-central Italy (Chapter 6). As in Egypt, production in all of these regions became specialized to a significant degree; Wickham pays particular attention to linen, cotton, wool, and silk (a ‘semi-luxury’), as well as ceramic fine wares and amphora-borne products like wine. A hierarchy of cities and towns supported polyfocal exchange in all four regions too. Other than northern Italy, they were also all governed by centralizing, tax-raising ‘states’, with robust elite demand, for most of Wickham's period. The rents, taxes, and other fees extracted from rural cultivators varied from region to region, but in most of them, prosperous peasants had access to fine ware ceramics, and presumably to other goods as well. By c.950, these regional economies began to link up, as complex exchange relationships developed between Sicily, Tunisia, and Egypt. For a time, Jewish merchants based in the latter could even ship flax over 1,500 km west to Sicily, where it was woven into linen cloth and then re-imported back into Egypt. The Byzantine economy remained more self-contained, but here too seaborne trade connected the Aegean to imperial and former imperial territories in the Ionian and Adriatic Seas, including Venice. Far to the west, the economy of Islamic Iberia similarly remained highly integrated internally, but only thinly connected to other parts of the medieval world. When Italian merchants joined this system, in the mid-twelfth century, what they did above all was to unify the various pre-existing routes into a more or less coherent network that spanned the Mediterranean. Wickham concludes by summarizing these findings (Chapter 7), briefly also considering how transalpine Europe fits into the picture, and sketching out the Marxist theory that underlies his analysis (Chapter 8). For scholars interested in the emergence of a medieval Mediterranean economy, Wickham's macro-scale analysis of the process makes for a magnificent slow burn of a book. While future discoveries and ongoing research will doubtless continue to refine his interpretations, I suspect that economic historians will be working within the broad parameters that he outlines here for quite some time. Wickham's study is well grounded in a wide reading of the existing scholarship, and he is generous in his acknowledgement of where and how the insights of others have informed his own. One of his great strengths is his methodology, which focuses on regional case studies constructed less from the literary sources than from the practical documentation and archaeological data. Wickham tries as far as possible to use each of these kinds of evidence independently of the other, building up separate pictures of a region's economy from the written texts and from published archaeological field work, before synthesizing the two into a composite image. For many of his chosen regions, this work is itself an original and welcome contribution. That it results in a rich array of arresting and sometimes provocative insights is an additional bonus. Some of these are themselves methodological: Wickham is convincing, for example, that genizah documents (written in Arabic, but in Hebrew script), Arabic-script documents, and archaeology all let us see different aspects of an integrated Egyptian economy. His approach also allows him to intervene forcefully in a number of existing historiographical arguments. He rejects the idea that the Middle Ages saw the ‘failure’ of Islamic economies in general, and argues that Sicily in particular was, like Egypt, ‘one of the success stories of the Mediterranean’ (p. 268). He challenges the idea that peasant freeholders lost their lands to powerful Byzantine landlords over the tenth and eleventh centuries. Indeed, his emphasis on, and documentation of, the role of peasant demand in stimulating exchange across southern Europe and North Africa is another important contribution of this study. Perhaps most of all, though, Wickham compellingly argues that, for the expanding economies of the central medieval period, Mediterranean trade was not a zero-sum game, and that, at least down to c.1180, Italian merchants mostly added to its volume, rather than wresting it away from the control of others. The donkey and the boat of the title are metonyms for, respectively, overland and overseas trade. The book is not overly focused on actual donkeys or boats, or, for that matter, on the infrastructure or mechanics of intraregional trade. What Wickham does emphasize is that such trade was commercial, though it operated within a larger ‘feudal’ framework, which focused on taking surpluses away from labourers, rather than a capitalist one, which focused on paying them wages. Wickham is correspondingly – and rightly – sceptical of the idea of a central medieval ‘gift economy’ (p. 481, specifically of north-central Italy). But such scepticism should not blind us to the fact that in the Middle Ages economic transactions were also enmeshed within a larger complex of social relationships. Even when exchange was primarily commercial, it cannot always adequately be understood simply in terms of the classical economic categories of demand and supply. Occasionally, the book's analysis might have been enriched by keeping this fact closer to the surface. In Chapter 5, for example, we learn that the Umayyad capital of Córdoba has ‘the biggest set of ceramics kilns ever found in medieval western Eurasia’ (p. 398). With over 175 known firing ovens, production there was an order of magnitude greater than anywhere else in Europe. Moreover, down to c.1030, Córdoba probably enjoyed a monopoly over Andalusi production of a kind of fine white-glazed pottery, characteristically painted in green and black, and often with the Arabic word al-mulk (‘power’) integrated into the design. By the early eleventh century, pottery of this sort was already finding its way even to rural sites, a fact that Wickham – no doubt rightly – takes as a sign of peasant purchasing power. But one wonders if other factors might have been at play in its diffusion into the countryside too, like the symbolic projection of Umayyad power far deeper into Andalusi society than was typical elsewhere. This is a concept that Wickham floats (p. 399), but does not really explore in depth. That said, exploring questions like these would take space, and this is already a long book. The average length of the substantive Chapters 2–6 is about 120 pages each, meaning that the primary audience of the monograph is likely to be scholars rather than students. To be sure, the world needs scholarly tomes like this one. But a major factor in the success of the ‘commercial revolution’ model was Roberto Lopez's lively – and pithy – book of that name, which synthesized the concept for a wide readership. Similar synthesis for a lay audience would have intensified still further the impact of Wickham's study, and to good effect; for his important, stimulating, challenging counter-model deserves to be equally widely known.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/emed.12758",
+"source": {
+"display_name": "Early Medieval Europe"
+}
+}
+},
+{
+"id": "https://openalex.org/W4392356279",
+"title": "Feudal Polity, Society, and Economy in Europe (8th–14th Century)",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4324/9781003478331-3",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rakesh Kumar"
+}
+}
+],
+"abstract": "The invasion of the Germanic tribes played an important role in the downfall of the Western Roman Empire. Subsequently, these tribes established their state in different parts of the erstwhile Roman Empire. The interaction between German and the Roman institutions had a profound impact on the European polity, society, and economy during the seventh to fourteenth century CE. This interaction took place in two phases under the ‘founder’ and ‘successor, German states. During the period of dominance of the ‘founder’ states, the Germans followed the Roman estate system, but the political and legal structures of these states displayed a dualism. Under the ‘successor’ states especially of Visigoths, Lombards and the Franks, the fusion between German and Roman institutions led to the growth of a new type of political, social, and economic structure widely known as feudalism. Feudalism has been given different connotations by scholars. Economically, it is seen as a mode of production determined by the relationship between landlord and the peasants. In political terms, it represents a decentralised polity where the executive powers of the ruler were delegated to the local lords. Socially, feudalism is said to represent a hierarchical society dominated by the landed aristocracy and where individual relationship is bound by loyalty and protection. In military terms, feudalism represents the importance of mounted cavalry in warfare, bestowing them a higher social status. The components of classical feudalism, which developed under the Franks, were a direct outcome of the political, social, and military measures adopted by Charlemagne to sustain monarchy within a decentralised political structure. Charlemagne also balanced various components of the Frankish state comprising of the feudal aristocracy, military leaders, landowners, and the warriors. The provinces were divided into counties and were given to counts and dukes to administer the local areas and provide military assistance in return for land grants. The counts appointed their own sub-vassals who in turn held land from the former. Charlemagne also appointed missi dominici (emissaries of the master) and vassi dominici (direct vassals of the emperor) in the counties for effective integration of the provinces with the centre and to supervise the activities of the counts and dukes. After the end of the Carolingian rule, power of the monarchy declined all over Europe. This was followed by the rise of autonomous states by the princes and the powerful local lords. In France, England, and Germany, however, powerful national monarchies were created between the eleventh and thirteenth centuries, which restored the authority of the monarch. The nobility in medieval Europe consisted of a hereditary aristocracy identified by birth, landed wealth and participation in warfare. With the grant of land and devolution of central authority all over Europe, the nobility held wide control over the territories assigned to them. But the king’s power of patronage ensured the loyalty of the nobles towards the rulers. After the breakdown of the Carolingian empire, the fragmentation of the empire as territorial principalities of princes, counts, and dukes brought about a change in the composition of the nobility. With the proliferation of castles for protection against rising insecurities the castellans (vassals of the counts) and the knights (stationed as garrison heads in the castles) strengthened their hold over the castles. But such devolution of power from the counts to the castellans and the knights was clearly visible only in France. In Germany, Italy, and England, power of the counts and the princes persisted. Knights, as a social category in medieval Europe, consisted of several social ranks. Knight originated from the milites , who served the castellans and the princes. But during the twelfth and the thirteenth century as the construction of castles multiplied and warfare became a specialised activity, the milites transformed into knights. This together with the ideology of chivalry paved the way for the entry of knights among the ranks of nobility in the thirteenth century. The ideology of chivalry was a knightly code of values which emphasised bravery, loyalty, generosity, warfare skills, and courtly behaviour. This facilitated the incorporation of knights into the ranks of aristocracy to which they had not been born. Rural lordship ( seigneurie ) was an important component of the feudal economy of medieval Europe through which the landlords appropriated the surplus generated by the dependent peasants (serfs) and ruled over the entire inhabitants of his administrative territory known as manor. The three main components of the manor were demesne (lord’s land), virgates (land of the dependent peasants), and allods (land of the free peasants) besides the communal land. All peasants of the manor were subject to the seigneurial domination of the lord. The serfs had to perform forced labour ( corvee in France) in the demesne on certain days of the week. The additional sources of income for the feudal lords including taxes like taille and tithe along with banalites or exploitative monopolies over the services of the manor. Agricultural production in medieval Europe was organised through the manor system. The agrarian expansion in the initial phase caused mainly by the introduction of new technologies brought about an increase in agricultural production besides an increase in the area under cultivation. This in turn brought about a demographic increase all over Europe. This increased the amount of labour available for the lord and at the same time also led to fragmentation of land among the peasants as the limits of expansion had reached their limits by the end of the twelfth century. The demand for luxury goods and gradual increase in monetisation raised the monetary needs of the lords. This led to conversion of labour rent into money rent and decline in demesne production. The condition of most of the peasantry deteriorated due to high rent in money and decline in the productivity of land caused by fragmentation and excessive use of land. Increase in the money rent rendered many peasants land less and led to the creation of a class of hired labourers. These developments brought about a crisis in the feudal mode of production in the fourteenth century. The crisis manifested itself in the form of a decline in productivity, sharp rise in the prices of the food grains, starvation deaths alongside large-scale mortality due to famine, and black death that drastically reduced the population of Europe. The demographic decline of this level also brought about a change in the landlord-peasant relationship. The decline in population adversely affected the rent in money for the feudal lords due to decline in peasant holdings. This along with an increase in wages (caused by shortage of labour) improved the condition of the peasants as well as the bargaining power of the peasantry vis-à-vis the feudal lords. But a renewed attempt of the feudal lords to increase rent and reintroduce servile conditions for the peasantry led to peasant revolts all over Europe, which brought about significant changes in the landlord-peasant relationship thus loosening the bond of serfdom. Eastern Europe did not undergo the kind of crisis faced by the landlord of the west. The crisis in feudalism of the fourteenth to fifteenth century was well managed by the feudal lords of Eastern Europe due to the fundamental difference in the settlement pattern and landlord-peasant relationship between Eastern and Western Europe. Eastern Europe did not witness the kind of agrarian expansion that was seen in Western Europe. The landlords of Eastern Europe were able to establish firmer control over the peasantry by using their political power as they were able to influence policy decision. Several reasons have been cited for the growth of towns in Europe such as proliferation of castles, attempt of the feudal lords to develop economic potentiality of their manor with a view to enhance their income, and economic needs of the monasteries, which stimulated urbanisation. From the point of view of merchants, wherever they found an ideal location, security, and freedom, those areas developed as centres of exchange. Town formation thus started in the form of castles ( burgs ) and then in the form of its extension burgus and finally as manufacturing centres. Some towns such as Cologne and Mainze also saw their growth as transit points in international trade. The growth of pilgrim centres such as Jerusalem, Rome, and Constantinople also stimulated the process of urbanisation. The merchants organised themselves into guilds through which they regulated commercial activities and worked as agencies to seek some kind of recognition by the feudal lords. Artisans also organised themselves into their own guilds which controlled prices and wages and regulated hours of work. Gradually, the merchants of the towns also won freedom from providing feudal services and autonomy regarding managing their own legal matters through charters issued by rulers and the feudal lords in return for money. These charters granted freedom to the inhabitants of the town as well as the right to buy and sell urban properties within the town. The eleventh century CE is considered as the period of revival of long-distance trade. The crusades, the demographic expansion, and internal growth of Europe have been cited as the chief reasons for this revival. Revival of trade saw several developments, which further stimulated both local and long-distance trade. Transportation and shipping saw some important new innovations. An efficient credit system in the form of credit letters replaced the earlier debased coins. New commercial partnership also developed to ensure availability of capital. The articles of trade include both goods of mass consumption as well as luxury items. Food grains, salt, and spices were the prominent articles of trade. Textile was another major object of exchange. The development of mining and metallurgy promoted the exchange of such commodities as iron, copper, zinc, silver, and small quantities of gold as well as lead and tin. The forests of Eastern Europe were the major source of timber which was in great demand for construction of houses and shipping industry all over Europe. Although exchange took place in practically every part of Europe after its revival in the eleventh century, some regions dominated the trade network. These were Northern Italy, North-West Europe, and North-East Europe. All these regions had important commercial cities situated on water as well as land routes. They were further connected with the international trade routes. Periodic fairs were important centres of exchange and continued to play an important role in the promotion of trade and commerce till the emergence of commercial towns. Most prominent among these in the medieval period was the fair at Champagne which was spread out in a manner to last the whole year. Most of these were organised by regional lords or counts for whom tolls collected from the sale of goods at the fair were a major source of income. The agricultural and industrial growth of Europe was supported by efficient technology which laid the foundation for the scientific and technological revolution in the post-Renaissance period. In the agricultural field, the noticeable innovations were use of heavy wheeled plough, improved harness of the oxen, use of horse as the draught animal, and improvement in the tools such as hoes, forks, and shovels. Besides, shifting from two-field to three-field rotation and use of water and windmills also augmented productivity. In the industrial sector, the textile industry saw some important innovations. The use of stamp mills, water mills and vertical pedal looms increased textile production by many folds. Metallurgy was another industry that benefitted greatly from the innovation of water mills. Passion for mechanisation during the latter part of medieval Europe led to development in the field of machine design which promoted the manufacture of crank and mechanical clocks. Paper manufacturing and printing industries were other important areas of technological innovations. The invention of looking glass further stimulated the printing industry of late medieval Europe. Military innovations in Europe during the period under study were equally impressive, which enabled the Europeans to conquer different parts of the world during 1600–1800 CE. Horse stirrup, saddle, and finally gunpowder were some of the notable military innovations of this period. The growth of the chemical industry further helped in increasing the use of gunpowder. Whereas the growth of heavy metallurgy helped to cast heavy cannons. Marine and shipping knowledge were the other fields of technological developments of medieval Europe which enabled European mariners to undertake long sea voyages. The new type of rudders, triangular sails, and the method of rigging enabled construction of large ships that could carry more weight while the astrolabe and compass allowed better navigation.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.4324/9781003478331-3",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4398757007",
+"title": "Introduction",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5871/bacad/9780197267639.003.0001",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Radka Šustrová"
+}
+}
+],
+"abstract": "In public consciousness, the Second World War epitomises violence, power, domination and suffering. Seventeen million victims of the Holocaust and Nazi persecution recall the extraordinary circumstances in Europe in the 1930s and 1940s.1 The reality was even more devastating. In addition to the massive number of deaths, people suffered physically, socially and mentally. Although the images from the concentration camps taken when the liberating armies entered are as telling as possible of the horrific reality of the time, the forms and shapes of exclusion and liquidation, or quite the opposite, acceptance and celebration, were multiple. However, the Second World War also stimulated deep reflection, the renewal of European democracies and a fundamental extension of social rights. In response to social misery during the Great Depression of the 1930s and the subsequent popularity of radical political movements, it was necessary to give people a helping hand. Was it a genuinely new procedure that brought about a more universal distribution of social protection among the population? Let us here consider the possibility that the welfare state, as a form of government that aims to ensure universal security as well as social and economic well-being of the population, was not exclusively a product of the post-war world. How to explain the apparent contradiction between destruction and care, violent repression and the simultaneous development of the welfare state? Don’t we have to reconsider the development of the welfare state in the Second World War and the Third Reich? The social foundation of National Socialism is an important subject for theorists of fascism who saw social mobilisation, focus on the working class, and an emphasis on social and political issues as essential underpinnings of the regime.2 This is a fruitful lens when studying Central Europe because even Nazi rule in the Bohemian lands, occupied by Germany from 1939 to 1945, was not just an exclusively hostile and repressive regime in relation to the Czech population. Historiography in practice does not reflect this striking duality. John Connelly has emphasised the improvised character of the Nazi occupation policy in Europe.3 The progress of the war, local conditions, economic opportunities, the degree of acceptance of the new order by the local population and ultimately its ‘racial potential’ were decisive. This improvisation in occupation policy led to a certain unpredictability of the regime, which made it possible to modify occupation practices in spite of the Nazi ideology. What did this mean for the non-German populations in this part of Central Europe? This book traces the roots of the welfare state in the area known as the Protectorate of Bohemia and Moravia. On 16 March 1939, the Nazis established the Reich’s dominion over the Bohemian lands in the very heart of Europe and right next to the newly reconstituted German border. In doing so, they turned Bohemia and Moravia, which make up this historic territory, into one of the longest-lasting occupied areas of Europe – one characterised by considerable economic productivity and its large skilled workforce and majority Czech non-Jewish population. There was a German minority living in Bohemia and Moravia, approximately 240,000 people (about 4 per cent of the total population). By acquiring Reich citizenship, Bohemian Germans became members of the Volksgemeinschaft (national community) and were therefore entitled to the same social benefits as Germans living in Germany itself. The German population living in the Protectorate was very diverse, indeed. In addition, there were Germans who came originally from the Reich and worked in the civil service and in paramilitary organisations or who were migrants, settlers or evacuees from areas threatened by aerial bombing. The number of Germans in the Protectorate varied during the occupation and was significantly influenced by developments on the war front. In this book, I argue that the welfare state project formed a key part of the Nazi occupation strategy in the Protectorate of Bohemia and Moravia. Tomasz Inglot, in his analysis of the welfare state in Central Eastern Europe, has observed that in Czechoslovakia, on the ruins of which the Nazi Protectorate was founded, a reassessment of social policy had been initiated in 1938. Describing a longer process of the 1940s transformation, Inglot focused primarily on development after the war and did not go further to explain the causes of development except for the strong continuity of the legislative norms and institutions of social insurance throughout the Nazi occupation.4 This is true, but the practice was even more striking. I suggest that, on the one hand, the welfare state project in occupied Bohemian lands contributed to the social stabilisation and legitimisation of Nazi rule through a complex network of social security organised according to people’s nationality. On the other hand, it provided surprisingly broad social rights to the Czech non-Jewish and non-Roma population. One of its distinctive manifestations was strengthening Czech nationalism along the lines of a national-racial community, forcing Czechs and Germans apart. In historical memory, Nazi social policy in the Protectorate is most strongly associated with Reinhard Heydrich, Deputy Reich Protector and Chief of the Reich Main Security Office.5 Heydrich’s project of recreational holidays for Czech workers and canteens set up in industrial plants during the occupation have become examples of his famous ‘carrot and stick’ method, whereby he promised Czechs that they would receive wages and other benefits for their labour. Heydrich’s speech, delivered on 2 October 1941, outlined his programme and included the oft-quoted words that ‘the Czech workers must be given enough fodder … to enable them to do their work’.6 What he meant was that the aim was to achieve peace in the factories and, ultimately, the good health of the workers, since both these things were necessary for meeting the German economic quotas. However, social policy in the Protectorate did not begin with Heydrich; it was there before him and continued after his death. The social security tools used by the short-lived authoritarian government of what is known as the Second Czecho-Slovak Republic, established after the Munich Conference held at the end of September 1938, and the Nazi Protectorate that replaced it in March 1939, built upon interwar practices – none of them represented a break in the evolution of the welfare state. What is more, the number of those insured by a public social insurance scheme increased, preventive health care and occupational safety practices improved, and together with poverty care they formed the basis of the Protectorate’s population welfare scheme over the entire course of the Nazi occupation. However, there was one major change that came with Heydrich. In contrast to the policy of his predecessor, Reich Protector Konstantin von Neurath, it did not matter what the Czechs thought so long as they did not rebel and worked peacefully and well to benefit the Nazi war industry. Economic and social policy measures, which included, among other things, improving supply and raising wages, were heavily advertised under Heydrich, and the representatives of the occupation administration began talking about them in an almost brand-new way. Heydrich was a great innovator and strategist. In the Protectorate, he surrounded himself with experts in Czech realities to understand the Czech mentality and actively attempted to use Czech national symbols for his benefit. Thus, it was no coincidence that Heydrich took over the reins on 28 September 1941, the day of the celebration of Czech statehood associated with St Wenceslas, a historical figure symbolising the recognition of German dominance over Bohemia. Czech Radio broadcast the spectacular celebrations of Heydrich’s accession and conveyed a detailed picture of this moment to every Czech household. By contrast, before Heydrich arrived in Prague, the popularisation of the Protectorate’s social policy was marked by a solid Czech nation-building ethos intended to prop up a collaborationist government and support a war against Communism. Its leading proponents were representatives of the Czech government in the Protectorate and other important figures of the Czech social and cultural life. Therefore, from my Heydrich’s is primarily a of and of social the the of social policy during this Heydrich’s was the in the of the by the of the and after his in from September to and his to it in of of after Heydrich’s the Nazis a for the and their who – as the Nazi security – were from the of Czechs with a strong national The for those with with the and an almost of and of and entire The of Heydrich’s and in which the Protectorate a in his of a The radical that in Heydrich’s and the of European on the and the they to to of The development of this policy – from Heydrich’s meeting with and other in on October to the Conference held in on – marked the of the in the Nazi policy of and and the of massive and of the population, by the of the by German in the Nazis would living and working for the population. welfare policy up one part of state a or a set of social by the state to ensure that the of are This in development or change of the in order to social associated with as or The of the protection and the form of make this complex of and a for the of a welfare state. welfare policy in the Protectorate of Bohemia and these the this book to is who welfare from the state and who was entitled to The of social as by Nazi social and the in which it was in the Protectorate did not from we it Nazi social had a distinctive in the for the as to as by one of of Nazi on social characterised it in as The of and by the state and the to and the of the Nazi social policy is characterised by a in the of social policy from its that in the to a newly a national on a basis – the The of the Nazi Volksgemeinschaft the form of social which had had the very of but ‘the regime made for the have the Volksgemeinschaft the and practice of the Nazi social and national was its that the new social the of the distribution of social and the and for its in practice took welfare became a for for the national community, and it was also – to – preventive in as it was intended to poverty and which or even threatened However, the Nazi authoritarian welfare order was not to the of the German and its its The of Nazi in Europe was a process of the and of National In the Protectorate, it took forms from the of a through the of a German administration to occupation and political In addition to these by the power, which Czech national political were also of considerable has both and Germans continued to under Nazi what it meant to be and was one of the to consider national and its political and social in the 1930s was not in its national and the strengthening of national be in World War their and political the or in Czechoslovakia, the and were a that from with the development and of the interwar democracies and the of the Great However, a they because of the Nazi which them to political with the were not the political that on the political during the occupation. were by representatives of political and movements, together an political in Bohemia and a The historical Bohemian lands are as part of Central and Eastern Europe, but they did not there in of the of Nazi administration that was set up occupied in Europe, the Protectorate regime was by the of institutions in the was the Protectorate, of occupation and by the Reich Protector and the Czech The of the Reich Protector him a to that of the Reich in the and the Reich in The occupation was and to the in of the Reich Protector and, at a the which the of its Czech – and the same time, the as the for German in the Protectorate who for Reich The of occupation and administration was not a German in the which them to their German occupation after September 1939 in other European occupied or by Nazi as those in the and an in the Bohemian lands under Nazi National to the during the of the occupation was by their to the population to and to the the the form and character of the occupation the of peace and In addition to economic peace in the occupied was the of Nazi throughout the The of and stabilisation included not the continuity of of national but also welfare the local non-Jewish population. The of Nazi under the of a national government was a of which the Nazis established in a in the administration in and, from Reich in who was with the forms of occupation the of in Europe represented a of to the into the of the German its to the was to achieve a German government in the occupied that was but the of the and on civil as and the end of September 1941, through the occupied by after his to he a entitled in the and the Protectorate of Bohemia and On the basis of a the in the Protectorate and the which he were and to the massive of the German security and by the German In Germany the administration of the state with the of civil the local population by to The in other there was one German for every local in occupied one for every in and one for every in the one for every in and one for every in the in Bohemia and in the of 1941, the occupation administration included German of the Reich Protector a government along the lines of for be and and it from with This was to be the of the Nazi The and of German was to be almost by the national which was to these exclusively in the of Nazi However, the of in and In this and by and Reinhard Heydrich, figures in the German and security became developments a in German In October for there were in the Protectorate, of them were in by the for or by the Reich of the or per cent of the were of the Protectorate Nazi occupation was and the between the Czech government and German was to that, it was to the social of a National welfare was through the of Czech and German and and it under the of the Second World War and social among the members of the national Nazi social policy is most in of the of institutions or its This book a In a it both the and the of the state in people’s in the form of and care, and the as an to be through these policy is one of the of the of national to and the In the 1930s and it was not a matter of a new national but of it and the process of its or was to be a to and with a of as on the interwar This against the of about the German which to a focus on population in both and In it meant the exclusion of the population and the strengthening of the of the Nazi There was a Czech of this development in the The of a solid Czech national took the after the Munich Conference in 1938. was an at an Czech project of a national community, but the German it was not in political for national and and them with and and who social and economic in the of the and that the national and social community, or as by the is through the of The of national the of the Third Reich also us to between state nationalism and Czech and and to their in the of social organisations according to a national The of of national was by in the of the for the in the Bohemian lands at the of the Czech and German and the of their and in this also built a welfare The for their was given by a of to as which in at and according to nationality. This set new for the of national population and German and Czech social organisations to among Germans and the this the of 1938, at a of for national the of national – and – and formed the basis for social between it possible to the process of the of national The occupation took their the policy by the Reich’s Volksgemeinschaft which represented the policy of the state. the same time, the Protectorate’s institutions in the of Czech with the and of Nazi The new Czech national which came to be known as (national was in on and to the German was and also was not an of this in became the of a the of and an for the of a solid and national Its was its In of its socially I to this as the in to the the of the state to rights and social The of and varied in occupied Europe, this be as a to this is the very of social rights in the 1940s on the and more of the of National the Volksgemeinschaft meant a which and were key were also by the Czech which the to a national of social In this book, I argue that social policy in the Nazi Protectorate, according to to a had a fundamental on the and the of social in the occupied In this the Protectorate institutions be as the or of social the programme of which primarily on the of the occupation This the and was exclusively on the German the Czech part had but the to and was not in The skilled from the and the Czech experts a for the occupation to the of the of the state and policy became an for the of and with of of to their to its national the Protectorate welfare state did not have a In this book, I between essential of social policy – the and social policy took its most radical form when it social support to a of the population repressive The or policy of the state was in the by the who it an of the state that more benefit to certain as members of to receive for their social repressive social policy as a form of and its here is therefore against on a that people and, people of In their this a of that led to exclusion from in the social those who were by social policy in the form of social were in a The regime took an in them and, they were given the to in the of the This represented the of social policy in the Nazi Protectorate and is of the to in this this the Nazis an which we as give social but become one of was not necessary to go as as Czechs into they this a Nazi by large economic and people as This the Nazi to into a social with the local non-Jewish population. was in this that social policy became an for the or of the Czech population of benefits were associated with social and political for workers in the this have but for recreational holidays as a for The same was by the of and canteens in industrial which were intended to working and the to on not even Nazi social policy had to be at by have to the of certain of the population that the regime was Thus, for an of care was set up for the Reich’s German in of to the set up under the of the by the occupation the of The health of German was of to the Nazi social policy in the occupied Bohemian lands was but at the same it Czech national and had in of social was by no a as is in Czech The Protectorate’s did not even to the a used by the and to the in the for the which was characterised by leading to and The Nazis a more radical policy on the of the Czechs on a basis in the However, the also a large social welfare according to nationality. The of the Central in was a by the as has the to achieve of their the of part of the at the of to a for and we it was possible or even necessary to the national under more the the care of the national was was an in which to do In Czech with a the of the regime and the of Czech to German The of and in the Protectorate, exclusively is very the same time, it into the of public On the German and approximately by Nazi social was the of Nazi social policy as a policy of to the Nazi of a possible to as and the to new in relation to the population. to the welfare was a of the in the the the Nazi social as part of a policy of of the of German in the of social post-war and the of the German the German social policy was the of the of through which Nazi and were and through which care and as well as exclusion and were the for possible and with the post-war This book of these into a to that social policy to the National regime in the Protectorate, that more and were for social that it had a basis and, that a continuity from the interwar to the Protectorate and the post-war be I my on in in the Czech Republic, Germany and The is into that and One on the of social and its in the of interwar and Nazi Germany The Protectorate was not an by the Nazi In its the Protectorate’s welfare state built on and from the and of the that time, was a regime, with other through its policy and Although it a its on the of the it was a state to this of a political in The with the historical to about a radical change in Czech at the end of the of the interwar the of the of the state and the Munich and after the of the the state The this change was the the of which was from the of an political to the of the of and, but not the of The political scheme and significantly and In this I the of the and the between Czech nationalism and in a between the and the used to achieve them be as has the of for the of the Bohemian lands and population, there was a simultaneous of the and strengthening of its The Czech national government in the Protectorate a key in this Czech and other Czech social also had an in this the Second these the of the new after the of the Protectorate, the occupation regime them to the of the and its in the new European In I in at the and the for were in the distribution of social protection and social rights. The National not up authoritarian welfare the and support of local who continued the they had been doing so the power, this meant a use of for the Czech in the Protectorate, it was an to in the administration and to the of and and to for social The had been in a since the Munich of September 1938, which the process of and the of after the Munich the of the set about the as the after the of the This not these but also a considerable to and it into a new of the state – the authoritarian Second The was a process at the state and as from the of the Czech political and of that The the essential of Nazi social policy – health and – in of the rights and to members of the and the with the of which formed the of Nazi social The of to for the German which is most associated with this is In the National or policy was with social In social policy to and in order to was a that the of other social was not to the of an social as were on However, and an for an to become a in the social security on health and the of and health was an essential for for and good which more and more as the war welfare was not at in support was also provided to in Czech and German The of at health care the established of the destruction of the Protectorate through a of public the same time, public health was one of the of occupation policy which to ensure the of a network of and care in health and other The of is the policy is the most of social policy in social welfare under National This the as the of social policy and as the of German and population Nazi policy was the most of the but – Nazi – it also in the with the the a into the social practices that were among the national The is policy and population policy were and occupation administration the population of the German and However, the of a as has characterised the of Bohemia and Moravia, did not",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5871/bacad/9780197267639.003.0001",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4237246834",
+"title": "Wages, Real and Money",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1057/978-1-349-95189-5_1695",
+"type": "reference-entry",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Henry Phelps Brown"
+}
+}
+],
+"abstract": "Our knowledge of the movements of real wages from the 12th century onwards in southern England, and later in western Europe, shows them as dominated by the varying pressure of population. A great rise of the English population in the 12th and 13th centuries brought output per head down to a level so low that a bad harvest brought famine. But the Black Death may well have reduced the population by a third, and its periodic recurrence kept numbers down. It was followed by a remarkable rise in the real wage: as indicated by the purchasing power of the wage-rate of the building craftsman or labourer, the real wage rose early in the 15th century to a high level that it sustained for a hundred years. This plateau was as high as any level to be reached, according to the same limited measure, until the second half of the 19th century. But in the 16th century the renewed pressure of population brought food output per head and real wages down again, so that after 1600 the index was running at about half its level of a century before, and in the wage-earner’s world famine was recurrent again. A slow but persistent trend of recovery set in after the Civil War. At the mid-18th century a rise of standards of living conspicuous to contemporaries coincided with the onset of a new growth of population, but also an agrarian revolution, which mitigated the fall in real wages that was caused by the Napoleonic Wars.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1057/978-1-349-95189-5_1695",
+"source": {
+"display_name": "Palgrave Macmillan UK eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2315886391",
+"title": "Survival and Discord in Medieval Society: Essays in Honour of Christopher Dyer, ed. Richard Goddard, John Langdon and Miriam Muller",
+"publication_year": 2011,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1093/ehr/cer141",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "C. M. Woolgar"
+}
+}
+],
+"abstract": "The breadth, originality and influence of Christopher Dyer's contribution to the social and economic history of medieval England are well recognised in this Festschrift published to mark his sixty-fifth birthday. Its fifteen essays reflect both the themes he has pursued and the way in which he has combined archaeological and detailed historical research, especially in the local archives. Following an appreciation of Dyer's work (with bibliography), the first of three groups of papers looks at questions over long timespans and from a general perspective. Grenville Astill identifies two interpretations of English rural settlement between the seventh and the thirteenth centuries; a short-term chronology, with the ninth-century burhs as an articulation of market economy as much as defensive exercise; and a long-term one, in which Astill argues for a redistributive rather than market economy, with important regional differences in land use and settlement from the eighth century onwards. A paper by the late Harold Fox on lords and wastes focuses on Dartmoor, the utility of the waste, and its management by the Crown on the inner moor, with other lords responsible for the manorialisation of wastes forming outer moorlands. Richard Britnell revisits Michael Postan's 1939 polemic about economic decline in fifteenth-century England, which prefigured much subsequent debate. While Postan's data focused on 1435–55, a wider range of studies now covers the whole century, providing a more subtle analysis of development—landlord–tenant relations, settlement patterns, diet and standards of living, town and country relations, effects of war, monetary change, and the far-reaching effects of social and political instability. In the second group of essays, concerned broadly with the economy and daily life, Richard Goddard looks at debt litigation in the English borough courts between 1350 and 1500. He relates the fall in debt pleas, traced at Nottingham and Winchester, to recession. The courts also record economic dislocation in the 1420s, 1480s and 1490s. Robert Swanson discusses income from spiritualities, rarely analysed by economic historians. Parishes in the High Peak show that Lichfield cathedral suffered in the same way during the fifteenth century as did landlords generally, with delayed payments and, indeed, resistance to payment at all. John Langdon turns to a problematic long-term proxy for the economy, the wages of building workers. Dyer himself identified the uneven rhythm of medieval labour, its seasonal nature and how, prior to the Black Death, it was a much leaner resource for wage-earners. Langdon's analysis of royal works takes the wage series back further: labour could be difficult to find, with authorities at Rockingham making use of females and prisoners; and there may have been labour shortages in the late thirteenth century. James Masschaele examines the contribution that the extraordinary success of royal justice made to facilitating interaction between town and country. Justices—and juries, involving hundreds of people—came to localities with great frequency. In the 1270s, gaol delivery sessions regularly brought some 500 people to Salisbury, a major boost to its economy and to mobility between country and town. The remaining essays look at communities and discord in medieval England—with an especial concentration on the manor court—and on the Continent. Phillipp Schofield considers trespass litigation, which developed on manors slightly later than in royal courts: manorial courts did not catch up until the 1310s. Presentments became a device for drawing defaults to the notice of manorial authorities, allowing them to prosecute, rather than individuals using trespass for interpersonal actions. Matthew Tompkins considers a remarkable example from Great Horwood in 1320, where the customary tenants of the manor together leased demesne lands, continuing to hold them until the late sixteenth century and beyond. Chris Briggs looks at the way in which demesne managers—reeves and bailiffs—were monitored through the manorial court, by presentments, as an essential but unusual supplement to the accounting process. At Great Eversden, in the 1380s and 1390s, bailiffs were presented for carelessness or incompetence; the villagers were probably ambitious for the conclusion of direct farming. Jean Birrell continues the theme of discord in the manor court, discussing confrontation and negotiation on the large Staffordshire manor of Alrewas before the Black Death. Drawing on the long history of peasant resistance before 1381, she focuses on the 1341 re-issue of the custumal, itself rooted in developments of 1243 and the claim of the peasantry that the manor was ancient demesne. Fifteenth-century Chester is studied by Jane Laughton for the routines of city government and its regulations: peace bonds were employed in the portmote, in contrast to ‘grass roots’ attempts at social control, by compromise and negotiation. Miriam Müller looks at the struggle between lords, peasants and labourers in the late fourteenth century through the prism of food. While aspirations to upper-class diet were widely found, food at boon works on Winchester episcopal estates between 1210 and 1211 and 1409 and 1410 shows long-term change, possibly hastened by the Black Death. Bas van Bavel argues that rural revolts along the littoral of north-west Europe had a strong regional aspect—in contrast to those of fourteenth-century England and France—and broad support from peasants, working through the organisations of a rural society where there was a large degree of personal freedom and a conspicuous absence of manorialism. The final essay, by Samuel K. Cohn, Jr, looks at the revolts of the later middle ages generally. In England, the period 1377–81 was not prefigured by large-scale unrest, and it was not a watershed opening a new age of rural disorder in the country, perhaps because living standards rose and villeinage declined as an effective institution. While historians have not looked for urban revolt in England, in both town and country popular revolt was unusual and less effective than on the Continent, possibly a consequence of another English peculiarity, the well-developed state. In sum, therefore, the new analyses and comparisons contained in this welcome volume take further many of the themes which Christopher Dyer has made his own.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/ehr/cer141",
+"source": {
+"display_name": "The English Historical Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4246719481",
+"title": "wages, real and money",
+"publication_year": 2011,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1057/9780230226203.3759",
+"type": "reference-entry",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Henry Phelps Brown"
+}
+}
+],
+"abstract": "Our knowledge of the movements of real wages from the 12th century onwards in southern England, and later in western Europe, shows them as dominated by the varying pressure of population. A great rise of the English population in the 12th and 13th centuries brought output per head down to a level so low that a bad harvest brought famine. But the Black Death may well have reduced the population by a third, and its periodic recurrence kept numbers down. It was followed by a remarkable rise in the real wage: as indicated by the purchasing power of the wage-rate of the building craftsman or labourer, the real wage rose early in the 15th century to a high level that it sustained for a hundred years. This plateau was as high as any level to be reached, according to the same limited measure, until the second half of the 19th century. But in the 16th century the renewed pressure of population brought food output per head and real wages down again, so that after 1600 the index was running at about half its level of a century before, and in the wage-earner’s world famine was recurrent again. A slow but persistent trend of recovery set in after the Civil War. At the mid-18th century a rise of standards of living conspicuous to contemporaries coincided with the onset of a new growth of population, but also an agrarian revolution, which mitigated the fall in real wages that was caused by the Napoleonic Wars.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1057/9780230226203.3759",
+"source": {
+"display_name": "The New Palgrave Dictionary of Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3150220078",
+"title": "Wage-stickiness, monetary changes, and real incomes in late-medieval England and the Low Countries, 1300 - 1500: did money matter?",
+"publication_year": 2002,
+"cited_by_count": 0,
+"doi": null,
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John H. A. Munro"
+}
+}
+],
+"abstract": "Bedevilling the ongoing debate about changes in real-incomes in late-medieval western Europe, especially during the so-called ‘Golden Age of the Labourer’, is the very troubling issue of ‘wage-stickiness’. The standard and long-traditional explanation for this supposed ‘Golden Age’ of rising real wages is that sharp fall in population – with the Black Death (from 1348), subsequent waves of bubonic plagues, and other forces for demographic contraction up to the late 15th century – dramatically altered the land:labour ratio in ways that led to a pronounced rise in the marginal productivity of labour, which in turn forced up real wages. This simplistic model assumes (1) that rising real wages in the agrarian sector were transmitted to other sectors (whether or not they also experienced rising labour productivity); (2) that changes in the marginal revenue product of labour did not diverge or vary from changes in its marginal productivity; and (3) that wages were flexible, downwards as well as upwards. Though one might readily provide evidence that the MRP of various kinds of labour, in England and the cross-Channel Low Countries (Flanders), did not in fact continually rise as this model predicts, the focus of this paper is instead upon the behaviour of money wages, with widespread nominal ‘wage-stickiness’, in relation to changes in the price-index and cost of living, in both of these countries. For England, the cost-of-living index is measured by the well known Phelps Brown & Hopkins ‘basket of consumables’ index; and for Flanders, it is measured by one that I have constructed from Flemish price data, using the same weights as in the PBH index. For both countries, the evidence indicates that, while money wages for most craftsmen and labourers did rise following the Black Death – though by no means for all labourers -- such a rise did not in all cases keep pace with the inflationary rise in prices that both countries endured for almost 30 years after the Black Death. In England, furthermore, where most craftsmen and workers had suffered a fall in money wages in the two decades before Black Death, the post-Plague rise in money wages did not regain the level of the 1320s until the 1360s. In the later 14th century, however, first England and then Flanders experienced an equally dramatic deflation, one that endured into the first quarter of the 15th century. It was during this deflationary era that real wages finally did rise substantially – and chiefly because nominal money wages remained fixed, while the cost of living fell sharply. The rest of this paper analyses the various institutional, social, and other factors that help to explain the widespread prevalence of money-wage stickiness over very long periods, in England and the Low Countries. For England, the most significant institutional factor to be considered is the role of the 1351 Statute of Labourers, which tried to fix wages at the unusually low level that had pertained on the eve of the Black Death. No comparable wage legislation was imposed in Flanders; and yet the behaviour of real wages there did not significantly differ from those in England. It must also be noted that, in the early to mid 15th century, some money wages did slowly rise, while deflation continued – thus indicating other forces at work to increase real wages; but in Flanders the resumption of short-term inflations, from the 1420s to early 1440s, with coinage debasements, tended to eliminate these gains, especially for woollen textile workers, those employed in Flanders’ major manufacturing industry. The question posed in the title, ‘did money matter’, is a very important one; for the almost equally important focus of this paper is that the late-medieval inflations and deflations (including the pronounced deflation preceding the Black Death) were essentially monetary, and not demographic, phenomena.",
+"primary_location": {
+"landing_page_url": "https://mpra.ub.uni-muenchen.de/10846/1/MPRA_paper_10846.pdf",
+"source": {
+"display_name": "RePEc: Research Papers in Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3034254509",
+"title": "Wages, Real and Money",
+"publication_year": 1987,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1057/978-1-349-95121-5_1695-1",
+"type": "reference-entry",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Henry Phelps Brown"
+}
+}
+],
+"abstract": "Our knowledge of the movements of real wages from the 12th century onwards in southern England, and later in western Europe, shows them as dominated by the varying pressure of population. A great rise of the English population in the 12th and 13th centuries brought output per head down to a level so low that a bad harvest brought famine. But the Black Death may well have reduced the population by a third, and its periodic recurrence kept numbers down. It was followed by a remarkable rise in the real wage: as indicated by the purchasing power of the wage-rate of the building craftsman or labourer, the real wage rose early in the 15th century to a high level that it sustained for a hundred years. This plateau was as high as any level to be reached, according to the same limited measure, until the second half of the 19th century. But in the 16th century the renewed pressure of population brought food output per head and real wages down again, so that after 1600 the index was running at about half its level of a century before, and in the wage-earner’s world famine was recurrent again. A slow but persistent trend of recovery set in after the Civil War. At the mid-18th century a rise of standards of living conspicuous to contemporaries coincided with the onset of a new growth of population, but also an agrarian revolution, which mitigated the fall in real wages that was caused by the Napoleonic Wars.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1057/978-1-349-95121-5_1695-1",
+"source": {
+"display_name": "Palgrave Macmillan UK eBooks"
+}
+}
+}
+]
+}

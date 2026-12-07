@@ -1,0 +1,1447 @@
+{
+"question": "Does the death penalty deter murder?",
+"terms": [
+"death",
+"penalty",
+"deter",
+"murder"
+],
+"required": [
+"death",
+"penalty",
+"deter",
+"murder"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W4407730591",
+"title": "Does the Death Penalty Deter Potential Murderers?",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1093/oso/9780197515556.003.0003",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark A. Costanzo"
+}
+}
+],
+"abstract": "One argument in support of the death penalty holds that this form of punishment deters others from committing heinous crimes. The idea of deterrence is explored in this chapter. Although deterrence is seemingly self-evident—if the potential punishment for a particular behavior is great, people are likely to avoid that behavior—research shows that capital punishment does not deter people from committing murder. As early as the 1840s, research showed the deterrence effect to be not only illusory, but actually counterproductive. Rates of crime often surge in the period surrounding an execution. More modern research that compares US states with and without the death penalty confirms the finding that the death penalty does not have a deterrent effect on crime.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/oso/9780197515556.003.0003",
+"source": {
+"display_name": "Oxford University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W61010226",
+"title": "Murder and the Death Penalty",
+"publication_year": 1925,
+"cited_by_count": 42,
+"doi": "https://doi.org/10.2307/1134522",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Edwin Hardin Sutherland"
+}
+}
+],
+"abstract": "Many people have asserted that the murder rate in the United States is increasing at an alarming rate. This means that they believe the number of murders is increasing much more rapidly than the population. But if one, instead of making the assertion, tries to prove it, he finds the task impossible. For we have no statistics of murders, as such. We can only guess at the number of murders by a consideration of the number of homicides or the number of persons convicted of murder. The number of homicides is considerably larger than the number of murders, for it includes, in addition to murder and manslaughter, the excusable or justifiable homicides, such as the killing of a burglar by a householder, the killing in self-defense when one has been assaulted, or the killing of an escaping prisoner by a policeman or prison guard. No one knows what proportion of the homicides are excusable or justifiable, though a guess that about one-third of them are of this kind has been made. Thus the number of homicides is larger than the number of murders. And it is evident that some murders are not followed by convictions, and the number of convictions is therefore smaller than the number of murders. Consequently when we learn from the statistical reports of the State of Massachusetts that one hundred homicides are committed there in a year, and that twenty-five persons are convicted of murder or manslaughter there in a year, the only thing we know about the number of murders committed is that it is somewhere between twenty-five and one hundred.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1134522",
+"source": {
+"display_name": "Journal of the American Institute of Criminal Law and Criminology"
+}
+}
+},
+{
+"id": "https://openalex.org/W169516432",
+"title": "Murder and the Death Penalty",
+"publication_year": 1974,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.2307/1142611",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William C. Bailey"
+}
+}
+],
+"abstract": "The article examines the relationship between homicide and capital punishment. Studies by several researches have convinced most students of homicide that the ineffectiveness of the death penalty as a deterrent to murder has been demonstrated conclusively. Not all remain convinced, however, of the conclusiveness of the evidence. Comparative examinations of homicide rates before and after abolition, and in some cases, the restoration of the death penalty, have also questioned the efficacy of capital punishment. In sum, the evidence reported here falls within the pattern of previous death penalty investigations which span five decades.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1142611",
+"source": {
+"display_name": "The Journal of Criminal Law and Criminology (1973-)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2120929127",
+"title": "Estimating the Impact of the Death Penalty on Murder",
+"publication_year": 2009,
+"cited_by_count": 65,
+"doi": "https://doi.org/10.1093/aler/ahp024",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John J. Donohue"
+}
+},
+{
+"author": {
+"display_name": "Justin J. Wolfers"
+}
+}
+],
+"abstract": "This paper reviews the econometric issues in efforts to estimate the impact of the death penalty on murder, focusing on six recent studies published since 2003. We highlight the large number of choices that must be made when specifying the various panel data models that have been used to address this question. There is little clarity about the knowledge potential murderers have concerning the risk of execution: are they influenced by the passage of a death penalty statute, the number of executions in a state, the proportion of murders in a state that leads to an execution, and details about the limited types of murders that are potentially susceptible to a sentence of death? If an execution rate is a viable proxy, should it be calculated using the ratio of last year's executions to last year's murders, last year's executions to the murders a number of years earlier, or some other values? We illustrate how sensitive various estimates are to these choices. Importantly, the most up-to-date OLS panel data studies generate no evidence of a deterrent effect, while three 2SLS studies purport to find such evidence. The 2SLS studies, none of which shows results that are robust to clustering their standard errors, are unconvincing because they all use a problematic structure based on poorly measured and theoretically inappropriate pseudo-probabilities that are designed to capture the key deterrence elements of a state's death penalty regime, and because their instruments are of dubious validity. We also discuss the appropriateness of the implicit assumption of the 2SLS studies that OLS estimates of the impact of the death penalty would be biased against a finding of deterrence.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/aler/ahp024",
+"source": {
+"display_name": "American Law and Economics Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4300580092",
+"title": "Murder and the Death Penalty",
+"publication_year": 1928,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1525/curh.1928.28.3.408",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Frederick Ludwig Hoffman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1525/curh.1928.28.3.408",
+"source": {
+"display_name": "Current History"
+}
+}
+},
+{
+"id": "https://openalex.org/W2017878516",
+"title": "The impact of the death penalty on murder",
+"publication_year": 2009,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.1111/j.1745-9133.2009.00595.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John J. Donohue"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1745-9133.2009.00595.x",
+"source": {
+"display_name": "Criminology & Public Policy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2061013893",
+"title": "Murder and the Death Penalty in England",
+"publication_year": 1952,
+"cited_by_count": 7,
+"doi": "https://doi.org/10.1177/000271625228400120",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Max Grünhut"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/000271625228400120",
+"source": {
+"display_name": "The Annals of the American Academy of Political and Social Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2003712639",
+"title": "The psychology of suicide-murder and the death penalty",
+"publication_year": 1999,
+"cited_by_count": 18,
+"doi": "https://doi.org/10.1016/s0047-2352(99)00008-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Katherine van Wormer"
+}
+},
+{
+"author": {
+"display_name": "Chuk Odiah"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0047-2352(99)00008-2",
+"source": {
+"display_name": "Journal of Criminal Justice"
+}
+}
+},
+{
+"id": "https://openalex.org/W2320220131",
+"title": "Does the Death Penalty Deter Homicide?",
+"publication_year": 2013,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1037/a0031543",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brian L. Wilcox"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/a0031543",
+"source": {
+"display_name": "Contemporary Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1995158130",
+"title": "Murder and the Death Penalty in Massachusetts",
+"publication_year": 2009,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.2307/27694750",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Howard W. Allen"
+}
+},
+{
+"author": {
+"display_name": "Alan Rogers"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/27694750",
+"source": {
+"display_name": "Journal of American History"
+}
+}
+},
+{
+"id": "https://openalex.org/W2360047970",
+"title": "Realization of the Deterring Function of Death Penalty",
+"publication_year": 2003,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "zh",
+"authorships": [
+{
+"author": {
+"display_name": "Lei Zhang"
+}
+}
+],
+"abstract": "The realization of the deterring function of death penalty needs some conditions. Based on the analysis of the realizable conditions of the deterring function of death penalty, the article points out that whether the deterring function exists and whether the deterring function is realized are different questions. The unrealization of deterring function of death penalty because of inexistence of realizable conditions can't negate the existence of the deterring function of death penalty, then, advances rational suggestions on how to realize the deterring function of death penalty extremely.",
+"primary_location": {
+"landing_page_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=SHDX200305018",
+"source": {
+"display_name": "Zhanjiang Haiyang Daxue xuebao"
+}
+}
+},
+{
+"id": "https://openalex.org/W2807822075",
+"title": "The death penalty for attempted murder",
+"publication_year": 1931,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1093/nq/clx.jan03.13a",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "R. C. Temple"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/nq/clx.jan03.13a",
+"source": {
+"display_name": "Notes and Queries"
+}
+}
+},
+{
+"id": "https://openalex.org/W2808924190",
+"title": "The death penalty for attempted murder",
+"publication_year": 1931,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1093/nq/clx.apr04.249e",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Henry Bateson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/nq/clx.apr04.249e",
+"source": {
+"display_name": "Notes and Queries"
+}
+}
+},
+{
+"id": "https://openalex.org/W1560114680",
+"title": "Murder and the death penalty: A case report.",
+"publication_year": 1975,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.1111/j.1939-0025.1975.tb01197.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bernard L. Diamond"
+}
+}
+],
+"abstract": "Psychiatrists frequently maintain that the death penalty may encourage rather than deter, the commission of homicide and other violent crimes. However, there is a dearth of case reports in the literature to substantiate this belief. One such history is offered, of a man who committed three murders and attempted a fourth, hoping thereby to be executed by the state. His death wish was fulfilled.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1939-0025.1975.tb01197.x",
+"source": {
+"display_name": "American Journal of Orthopsychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1562221409",
+"title": "\"Chivalry Is Not Dead: Murder, Gender, and the Death Penalty\"",
+"publication_year": 2012,
+"cited_by_count": 34,
+"doi": "https://doi.org/10.15779/z38b62k",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Steven F. Shatz"
+}
+},
+{
+"author": {
+"display_name": "Naomi R. Shatz"
+}
+}
+],
+"abstract": "ABSTRACT Chivalry—that set of values and code of conduct for the medieval knightly class—has long influenced American law, from Supreme Court decisions to substantive criminal law doctrines and the administration of criminal justice. The chivalrous knight was enjoined to seek honor and defend it through violence and, in a society which enforced strict gender roles, to show gallantry toward “ladies” of the same class, except for the women of the knight’s own household, over whom he exercised complete authority. This article explores, for the first time, whether these chivalric values might explain sentencing outcomes in capital cases. The data for the article comes from our original study of 1299 first degree murder cases in California, whose death penalty scheme accords prosecutors and juries virtually unlimited discretion in making the death-selection decision. We examine sentencing outcomes for three particular types of murder where a “chivalry effect” might be expected—gang murders, rape murders and domestic violence murders. In cases involving single victims, the results were striking. In gang murders, the death sentence rate was less than one-tenth the overall death sentence. By contrast, in rape murder cases, the death sentence rate was nine times the overall death sentence rate. The death sentence rate for single-victim domestic violence murders was roughly 25% lower than the overall death sentence rate. We also examined, through this study and earlier California studies, more general data on gender disparities in death sentencing and found substantial gender-of-defendant and gender-of-victim disparities. Women guilty of capital murder are far less likely than men to be sentenced to death, and defendants who kill women are far more likely to be sentenced to death than defendants who kill men. We argue that all of these findings are consistent with chivalric norms, and we conclude that, in the prosecutors’ decisions to seek death and juries’ decisions to impose it, chivalry appears to be alive and well.",
+"primary_location": {
+"landing_page_url": "https://genderlawjustice.berkeley.edu/wp-content/uploads/2012/03/Chivalry-is-Not-Dead.pdf",
+"source": {
+"display_name": "Berkeley Journal of Gender, Law and Justice"
+}
+}
+},
+{
+"id": "https://openalex.org/W2054934402",
+"title": "Imprisonment v. The death penalty as a deterrent to murder.",
+"publication_year": 1977,
+"cited_by_count": 25,
+"doi": "https://doi.org/10.1007/bf01066626",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William C. Bailey"
+}
+}
+],
+"abstract": "In this investigation we examine the simultaneous deterrent effect of imprisonment and executions on homicide. Examination of the census years 1920 to 1960 shows the certainty of execution and homicide rates to be generally unrelated. Also contrary to the deterrence hypothesis, the significant negative bivariate relationship between the severity of prison sentence and homicide rates found here and in earlier investigations is shown to be a statistical artifact resulting from a failure to control for the effects of alternative legal sanctions and sociodemographic factors. While neither imprisonment nor executions are found to have a significant deterrent effect on homicide, attention is called to some limitations of this investigation and the need for additional research.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/bf01066626",
+"source": {
+"display_name": "Law and Human Behavior"
+}
+}
+},
+{
+"id": "https://openalex.org/W4254249582",
+"title": "Facts and Figures on Murder and the Death Penalty",
+"publication_year": 2011,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1016/b978-0-12-382024-2.00024-9",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/b978-0-12-382024-2.00024-9",
+"source": {
+"display_name": "Elsevier eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W565955970",
+"title": "The death penalty : justice or legalized murder?",
+"publication_year": 2002,
+"cited_by_count": 1,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ted Gottfried"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA65004565",
+"source": {
+"display_name": "Twenty-First Century Books"
+}
+}
+},
+{
+"id": "https://openalex.org/W3122198708",
+"title": "Estimating the Impact of the Death Penalty on Murder",
+"publication_year": 2006,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.2139/ssrn.923298",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Justin J. Wolfers"
+}
+},
+{
+"author": {
+"display_name": "John J. Donohue"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2139/ssrn.923298",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2388252663",
+"title": "Legislative Reform of Death Penalty of Murder",
+"publication_year": 2011,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "zh",
+"authorships": [
+{
+"author": {
+"display_name": "Jianfeng Yin"
+}
+}
+],
+"abstract": "Presently the legislative mode of murder should be adapted to establish the scientific,reasonable,and clear standards and conditions for the application of death penalty. The death penalty for the non-lethal crimes should be abo-lished when the conditions are mature. In addition,the death penalty of murder should be cancelled when social civilization and the development of the rule by law fully advances. That also means that the death penalty will be cancelled entirely.",
+"primary_location": {
+"landing_page_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=BJSF201101020",
+"source": {
+"display_name": "Journal of Beijing Normal University"
+}
+}
+},
+{
+"id": "https://openalex.org/W4245961226",
+"title": "The Penalty for Murder : Life after Death",
+"publication_year": 2015,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5040/9781782257318.ch-008",
+"type": "book-chapter",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9781782257318.ch-008",
+"source": {
+"display_name": "Hart Publishing eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2124699609",
+"title": "Deterring Murder: A Reply",
+"publication_year": 2006,
+"cited_by_count": 12,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cass Robert Sunstein"
+}
+},
+{
+"author": {
+"display_name": "Cornelius Adrian Vermeule"
+}
+}
+],
+"abstract": "We are most grateful to John Donohue, Justin Wolfers, and Carol Steiker for their valuable and illuminating responses to our article.1 Donohue and Wolfers explore empirical questions,2 on which we have little to say. Steiker investigates the moral issues,3 and here our Reply must be more extensive. Donohue and Wolfers believe that, with respect to the death penalty, existing evidence for deterrence is surprisingly fragile.4 They attack the peerreviewed empirical work of a number of social scientists, including Hashem Dezhbakhsh, Paul Rubin, Joanna Shepherd, H. Naci Mocan, R. Kaj Gittings, and Paul Zimmerman.5 They highlight theoretical claims by Lawrence Katz, Steven Levitt, and Ellen Shustorovich, who emphasize the infrequency of capital punishment and who thus doubt the claim of deterrence.6 (Interestingly, Katz, Levitt, and Shusterovich do find that prison deaths have massive effects in deterring murders and other crimes.7) Most importantly, their own work,",
+"primary_location": {
+"landing_page_url": "http://nrs.harvard.edu/urn-3:HUL.InstRepos:11357455",
+"source": {
+"display_name": "Digital Access to Scholarship at Harvard (DASH) (Harvard University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3095797583",
+"title": "The Death Penalty and Sex Murder in Canadian History",
+"publication_year": 2020,
+"cited_by_count": 11,
+"doi": "https://doi.org/10.3138/9781487538101",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Carolyn Strange"
+}
+}
+],
+"abstract": "This is the first historical study to examine changing perceptions of sexual murder and the treatment of \"sex killers\" while the death penalty was in effect in Canada.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3138/9781487538101",
+"source": {
+"display_name": "University of Toronto Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2020598918",
+"title": "Race and the death penalty in Kentucky murder trials: 1976–1991",
+"publication_year": 1995,
+"cited_by_count": 45,
+"doi": "https://doi.org/10.1007/bf02886116",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas J. Keil"
+}
+},
+{
+"author": {
+"display_name": "Gennaro F. Vito"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/bf02886116",
+"source": {
+"display_name": "American Journal of Criminal Justice"
+}
+}
+},
+{
+"id": "https://openalex.org/W2141146988",
+"title": "Use of the Death Penalty v. Outrage at Murder",
+"publication_year": 1974,
+"cited_by_count": 8,
+"doi": "https://doi.org/10.1177/001112877402000401",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel Gläser"
+}
+},
+{
+"author": {
+"display_name": "Max S. Zeigler"
+}
+}
+],
+"abstract": "Three explanations are considered for the fact that the states which have historically used executions most are the same ones which have the highest murder rates. The argument that both murder and capital punishment rates reflect a low valuation of life is supported by the finding that the states which have used the death penalty most are now the ones most lenient in the length of time they confine murderers before releasing them on parole.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/001112877402000401",
+"source": {
+"display_name": "Crime & Delinquency"
+}
+}
+},
+{
+"id": "https://openalex.org/W612022863",
+"title": "Disaggregation in Deterrence and Death Penalty Research: The Case of Murder in Chicago",
+"publication_year": 1983,
+"cited_by_count": 37,
+"doi": "https://doi.org/10.2307/1143136",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William C. Bailey"
+}
+}
+],
+"abstract": "This article examines the deterrent effect of executions on first-degree murders in Chicago, Illinois for the period 1915-1921. Chicago provides an ideal research setting since there is close geographic proximity between the place where first-degree murders are committed and the place where the convicted murderers are executed. The population density factor included in the model is very highly correlated with the nonwhite population, male population fifteen to thirty-four years of age, and the foreign born population variables. In examining monthly first-degree murders and total criminal homicides, two execution measures are utilized: the actual number of monthly executions, and a dummy execution variable, where execution months are assigned a weight of one and non-execution months a weight of zero. The two sociodemographic control variables considered in the analysis are population density and percent of the city budget expended on care for the homeless and other needy adults and children. These factors are included in the analysis to control for changes in the nature of the Chicago population and socioeconomic conditions during the seven-year period. In addition, the population density variable has the effect of controlling for changes in population size since the boundaries of Chicago did not change from 1915 through 1921.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1143136",
+"source": {
+"display_name": "The Journal of Criminal Law and Criminology (1973-)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2563569521",
+"title": "The Justification on the Abolition of Death Penalty - The Judicial Murder and Wrongful Convictions of the Death Penalty -",
+"publication_year": 2010,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.21759/caulaw.2010.12.2.111",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Deokin Lee"
+}
+}
+],
+"abstract": "In case of ‘Judical Murder’, there is not any definite conclusion at this stage if a judicial murder could be ended perfectly even though it is in progress to investigate in recent years. In case of ‘Wrongful Convictions of the Death Penalty’, also, there is just to point out the possibility and to admit it unofficially among judiciaries, and our Justice Department has been silent. In the investigation stage, a case is fabricated with a false confession by prejudgement starting with an illegal arrest. In the background, there is a doubtful confession, that if a suspect is same as a criminal or not, rather than depending on conclusive evidences. The prosecution, that should directed to the investigation of investigative agencies, prosecutes people without proper identification if a suspect is same as a criminal, and does things like ignoring or hiding negative evidences whether accidentally on purpose or by mistakes. Shameful judicial mistakes, that do not doubt the voluntariness of one´s confession which is the biggest causes of misjudgement and take it as a proof of guilt without confirmatory evidences accidentally on purpose or by mistakes, are appeared at the stage of trial. The testimony of an eyewitness or an partner in crime should be investigated if it is reliable or not, but a judge sentenced to death because he/she made the mistake of not on behalf of the accused due to the prejudgement due to the circumstance. Such reasons could be confirmed through death cases that doubt misjudgement of cases and judicial murders as mentioned. In conclusion, there are no reform measures or alternatives except the abolition of the death penalty not to make victims and innocent men being wrongfully accused. As humans who have errors of the cognitive ability and the limit, the tries to reform the penal system with inherent problems based on those errors and limits can be said to be impossible. So, the job to establish the problem of death by judicial murders and misjudgement as substantial argument for the abolition of the death penalty should be an important task for scholars in the criminal law of common sense. Based on this, it is needed to remove the judicial officials' opposition, to press legislators in criminal and to prepare grounds to support the legitimacy against general public opinion to maintain the death penalty. Starting with this research, I hope to make progresses in careful and empirical research and analysis on cases of death penalty from the establishment of the government to 1997 that are different from the statistics from now on.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.21759/caulaw.2010.12.2.111",
+"source": {
+"display_name": "중앙법학"
+}
+}
+},
+{
+"id": "https://openalex.org/W324787134",
+"title": "Murdering myths: the story behind the death penalty",
+"publication_year": 2006,
+"cited_by_count": 6,
+"doi": "https://doi.org/10.5860/choice.43-5348",
+"type": "book-review",
+"language": "en",
+"authorships": [],
+"abstract": "Chapter 2 Introduction Chapter 3 The Story We Tell Chapter 4 The Incoherency (and Immorality) of Punishment Chapter 5 The Rules of the Game Chapter 6 Rectification Through Suffering Chapter 7 The Story's Vices Chapter 8 Habits Begotten by Violence Chapter 9 Making the Three Rs Stick Chapter 10 Of Monsters and Men Chapter 11 The Story's Broken Promise Chapter 12 Living a New Story Chapter 13 Bibliography",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5860/choice.43-5348",
+"source": {
+"display_name": "Choice Reviews Online"
+}
+}
+},
+{
+"id": "https://openalex.org/W15550479",
+"title": "Life v. Death: Or Why the Death Penalty Should Marginally Deter",
+"publication_year": 2005,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Charles N. W. Keckler"
+}
+}
+],
+"abstract": "Econometric measures of the effect of capital punishment have increasingly provided evidence that it deters homicides. However, most researchers on both sides of the death penalty debate continue to rely on rather simple assumptions about criminal behavior. I attempt to provide a more nuanced and predictive rational choice model of the incentives and disincentives to kill, with the aim of assessing to what extent the statistical findings of deterrence are in line with theoretical expectations. In particular, I examine whether it is plausible to suppose there is a marginal increase in deterrence created by increasing the penalty from life imprisonment without parole to capital punishment. The marginal deterrence effect is shown to be a direct negative function of prison conditions as they are anticipated by the potential offender – the more tolerable someone perceives imprisonment to be, the less deterrent effect prison will have, and the greater the amount of marginal deterrence the threat of capital punishment will add. I then examine the empirical basis for believing there to be a subset of killers who are relatively unafraid of the prison environment, and who therefore may be deterred effectively only by the death penalty. Criminals, empirically, appear to fear a capital sentence, and are willing to sacrifice important procedural rights during plea bargaining to avoid this risk. This has the additional effect of increasing the mean expected term of years attached to a murder conviction, and may generate a secondary deterrent effect of capital punishment. At least for some offenders, the death penalty should induce greater caution in their use of lethal violence, and the deterrent effect seen statistically is possibly derived from the change in the behavior of these individuals. This identification of a particular group on whom the death penalty has the greatest marginal effect naturally suggests reforms in sentencing (and plea bargaining) which focus expensive capital prosecutions on those most resistant to alternative criminal sanctions.",
+"primary_location": {
+"landing_page_url": "https://law.bepress.com/cgi/viewcontent.cgi?article=1037&context=gmulwps",
+"source": {
+"display_name": "bepress Legal Repository"
+}
+}
+},
+{
+"id": "https://openalex.org/W2013517730",
+"title": "Murder (Abolition of Death Penalty) Act 1965",
+"publication_year": 1966,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1111/j.1468-2230.1966.tb01115.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "L. J. Blom‐Coofer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1468-2230.1966.tb01115.x",
+"source": {
+"display_name": "Modern Law Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2381773681",
+"title": "Defenses for the Deter of the Death Penalty——The perspective of utility value",
+"publication_year": 2010,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "zh",
+"authorships": [
+{
+"author": {
+"display_name": "Zhang Wu-ju"
+}
+}
+],
+"abstract": "The death penalty deter is one of the basic questions in criminal law study,but possibly in view of the misdeeds of the death penalty deter,the criminal law field generally avoids to discuss this question. In view of this deter sickness,this article gives some defenses for it from two aspects: the utility value and the ethic value. This article proposes that the penalty deter not only has the utility value of preventing crime,its value also should receive full attention of the criminal law legislation and the criminal judicature.",
+"primary_location": {
+"landing_page_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=HBFX201007011",
+"source": {
+"display_name": "Hebei faxue"
+}
+}
+},
+{
+"id": "https://openalex.org/W1570902849",
+"title": "Crossing the Line: Rape-Murder and the Death Penalty",
+"publication_year": 2000,
+"cited_by_count": 3,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Phyllis L Crocker"
+}
+}
+],
+"abstract": "When a woman is raped and then murdered, it is among the most horrifying of crimes. It is also, often, among the most sensational, notorious, and galvanizing of cases. In 1964, Kitty Genovese was raped and murdered in Queens, New York. Her murder sparked soul-searching across the country because her neighbors heard her cries for help and did not respond: it made us question whether we had become an uncaring people. During the 1970s and 80s a number of serial killers raped and murdered their victims: including Ted Bundy in Florida and William George Bonin, the “Freeway Killer,” in Southern California. In the 1990s, the sexual assault-murder of seven-year-old Megan Kanka in New Jersey contributed to a firestorm of states passing sex offender notification statutes. Rolando Cruz was released from Illinois death row in 1995, after serving eleven years for a crime he did not commit: the rape and murder of ten-year-old Jeanine Nicarico. The crime itself sent shock waves through the Chicago metropolitan area and pressure to quickly solve it contributed to Cruz's arrest and conviction. In each instance the rape-murder terrified us and made us want to impose the severest of punishments. This essay explores the validity of that conclusion by examining rape-murder as a category of death penalty cases, and by comparing the treatment of rape when it is the only crime to its treatment when it is the underlying felony in a felony-murder death penalty case.",
+"primary_location": {
+"landing_page_url": "https://engagedscholarship.csuohio.edu/fac_articles/276",
+"source": {
+"display_name": "EngagedScholarship @ Cleveland State University (Cleveland State University)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1598111140",
+"title": "Deterrence and the Death Penalty",
+"publication_year": 2012,
+"cited_by_count": 103,
+"doi": "https://doi.org/10.21428/cb6ab371.b18a3b39",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "National Research Council"
+}
+}
+],
+"abstract": "Many studies during the past few decades have sought to determine whether the death penalty has any deterrent effect on homicide rates. Researchers have reached widely varying, even contradictory, conclusions. Some studies have concluded that the threat of capital punishment deters murders, saving large numbers of lives; other studies have concluded that executions actually increase homicides; still others, that executions have no effect on murder rates. Commentary among researchers, advocates, and policymakers on the scientific validity of the findings has sometimes been acrimonious. Against this backdrop, the National Research Council report Deterrence and the Death Penalty assesses whether the available evidence provides a scientific basis for answering questions of if and how the death penalty affects homicide rates. This new report from the Committee on Law and Justice concludes that research to date on the effect of capital punishment on homicide rates is not useful in determining whether the death penalty increases, decreases, or has no effect on these rates. The key question is whether capital punishment is less or more effective as a deterrent than alternative punishments, such as a life sentence without the possibility of parole. Yet none of the research that has been done accounted for the possible effect of noncapital punishments on homicide rates. The report recommends new avenues of research that may provide broader insight into any deterrent effects from both capital and noncapital punishments.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.17226/13363",
+"source": {
+"display_name": "National Academies Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3123186120",
+"title": "Murder Most Foul: The Death Penalty and the Disadvantaged",
+"publication_year": 2010,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.2139/ssrn.1638564",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Abdaal M. Akhtar"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2139/ssrn.1638564",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W3016083333",
+"title": "The Big Hill Murder and the Colonial Death Penalty",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joan Waugh"
+}
+}
+],
+"abstract": "This article is a case study of the way the decision to commute a death sentence was reached. The Big Hill murder attracted intense public interest in 1860 and generated extensive records. These document the processes by which the governor and ministers decided to exercise the prerogative of mercy and commute the death sentence of a convicted murderer; they also record the prisoner’s later attempts to clear his name. The case shows how commutation of a death sentence was influenced by official perceptions of the degree of certainty with which guilt was established, and illustrates the processes that authorities used to reach, and reassess, that conclusion.",
+"primary_location": {
+"landing_page_url": "https://hdl.handle.net/11343/283507",
+"source": {
+"display_name": "Minerva Access (University of Melbourne)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4242866822",
+"title": "Murder (Abolition of Death Penalty) Act 1965",
+"publication_year": 2013,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4324/9780203722763-21",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan Herring"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9780203722763-21",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2065753070",
+"title": "The Death Penalty: Its Relation to Murder & Suicide",
+"publication_year": 1989,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1177/104398628900500403",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M.G. Neithercutt"
+}
+}
+],
+"abstract": "Despite volumes of commentary on the topic, capital punishment remains a thorny issue. Data analyses and other observations are marshalled to enlighten regarding the interplay of Murder, Suicide, and Execution, variously defined. It is concluded that supporters of capital punish ment have some explaining to do. Murder and Suicide track Execution in the same pattern. Therefore, to argue that executions depress murders would seem to require insistence that executions reduce suicides, too. The dynamics of this latter relationship boggle the mind.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/104398628900500403",
+"source": {
+"display_name": "Journal of Contemporary Criminal Justice"
+}
+}
+},
+{
+"id": "https://openalex.org/W2920108338",
+"title": "Religion and the Death Penalty: A Call for Reckoning; Murdering Myths: The Story behind the Death Penalty",
+"publication_year": 2007,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5840/jsce200727150",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Scott Kline"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://doi.org/10.5840/jsce200727150",
+"source": {
+"display_name": "Journal of the Society of Christian Ethics"
+}
+}
+},
+{
+"id": "https://openalex.org/W388712171",
+"title": "Guest Opinion: The Death Penalty and Mass Murder",
+"publication_year": 1989,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jack Levin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://vc.bridgew.edu/br_rev/vol7/iss1/5",
+"source": {
+"display_name": "Journal of international women's studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W4388087176",
+"title": "Abolishing The Death Penalty Even For The Worst Murderers",
+"publication_year": 1998,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1093/oso/9780195120868.003.0003",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hugo Adam Bedau"
+}
+}
+],
+"abstract": "In the wake of the death sentence for Timothy McVeigh, convicted in June 1997 for his role in the murderous bombing of the Federal Building in Oklahoma City two years earlier, it is timely to ask this question: Who has the better of the argument, those who believe that some offenders (such as McVeigh) ought to be punished by being put to death, or those who believe that no one ought to be executed (not even McVeigh) and instead should be sentenced to long-term imprisonment? To focus the question and keep the discussion relevant to the current scene, we can put aside the status of the death penalty for nonhomicidal crimes, for at least two reasons. First, the paradigm crime punishable by death has ahvays been murder (“a life for a life”). It is also now settled constitutional law that such nonhomicidal crimes as rape and armed robby are 110 longer subject to the punishment of death, as they had been only a generation ago. Second, we need not discuss whether the death penalty is the appropriate punishment for all homicides. A mandatory death penalty for those convicted of killing another person would require abolishing the distinction between murder and manslaughter and behveen first- and second-degree murder; it would also require abolishing prosecutorial, judicial, and executive discretion in capital cases. Even if those considerations were not persuasive, the Supreme Court has decreed that mandatory death penalties, even for first-degree murder committed by a person under life sentence for murder, is unconstitutional.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/oso/9780195120868.003.0003",
+"source": {
+"display_name": "Oxford University Press eBooks"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2795458570",
+"title": "The Illusion of Deterrence in Isaac Ehrlich's Research on Capital Punishment",
+"publication_year": 1975,
+"cited_by_count": 210,
+"doi": "https://doi.org/10.2307/795412",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William J. Bowers"
+}
+},
+{
+"author": {
+"display_name": "Glenn L. Pierce"
+}
+}
+],
+"abstract": "In this critique of Professor Ehrlich's recent research on capital punishment,' we conclude that he has failed to provide any reliable evidence that the death penalty deters murder. His data are inadequate for the purposes of his analysis and he misapplies the highly sophisticated statistical techniques he employs. We begin with an evaluation of the data he uses to measure the critical variables in his theoretical formulation and then consider flaws in his analysis which would invalidate his conclusions even if his data were adequate. We conclude by explaining how Ehrlich's analysis produces results which seem consistent with the deterrence hypothesis when in fact they are not. 2 I. Inadequacies in Ehrlich's DataThe credibility of Ehrlich's conclusions depends on the quality of the data he has used. For measures of the variables at the core of his theoretical analysis, he relies on the Uniform Crime Reporting System (UCRS) of the FBI. 3 The behavior he seeks to explain (the dependent",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/795412",
+"source": {
+"display_name": "The Yale Law Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2747982231",
+"title": "An Examination of Deterrence Theory: Where Do We Stand?",
+"publication_year": 2016,
+"cited_by_count": 122,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kelli D. Tomlinson"
+}
+}
+],
+"abstract": "DETERRENCE THEORY HAS been the underlying foundation for many criminal justice policies and practices throughout the course of American history. Although it was once the dominant theory within the realm of criminology, it now competes with other developing, more comprehensive and integrated theories about criminal behavior such as life course theory or Agnews general theory of crime. Criminologists have relentlessly tested deterrence theory using scientific methods to assist in informing and educating policymakers, as well as to unravel the mystery of crime reduction. This essay first examines the theory, including the main tenets, the inherent assumptions of the theory, and the goals set forth by the theory. An inductive content analysis of numerous scholarly, peer-reviewed articles was conducted to identify key themes in the literature pertaining to deterrence and to ascertain whether or not the goals of the theory have been met, as evidenced by scientific testing. Whether or not the theory did achieve its intended goals will be addressed throughout the essay. Last, I present a summary of the major findings and commentary on the overall utility of the theory. Overview of Deterrence TheoryModern deterrence theories have their foundation in classical criminological theory derived mainly from an Essay on Crimes and Punishments written by Cesare Beccaria, an Italian economist and philosopher, in 1764, and from An Introduction to the Principles of Morals and Legislation (Introduction to the Principles), written in 1781 by Jeremy Bentham an English philosopher, jurist, and social reformer. Beccaria's treatise was notably the first concise and orderly statement of standards governing criminal punishment and called for major reform in the criminal justice system. Although not the main purpose of his work, contained within his essay was an underlying theory of criminology which argued that individuals make decisions based on what will garner them pleasure and avoid pain, and unless deterred, they will pursue their own desires, even by committing crimes (Beccaria, 1986 [1764]). Benthams work has developed a more broad and general theory of behavior than did Beccarias, and his work has been credited with being the forerunner to modern rational choice theory (Bentham, 1988 [1789]). Additionally, classical theory posits that punishments should be swift, certain, and proportionate to the crime in order to appropriately deter individuals from violating the law. Beccaria called for laws that were clearly written and for making the law and its corresponding punishments known to the public, so people would be educated about the consequences of their behavior. These basic principles of classical theory would later come to be known as deterrence theory. Deterrence theory was revived in the 1970s when various economists and criminologists began to speculate about the topic again, not only as an explanation for why people commit crime but also as a solution to crime (Pratt et al„ 2006). The principal assumptions made by the theory include: (1) a message is relayed to a target group [e.g., it is wrong to murder, and if you take another's life you could go to prison or receive the death penalty]; (2) the target group receives the message and perceives it as a threat; and (3) the group makes rational choices based on the information received. Assumption one is the easiest to achieve: Most people are aware that it is wrong to murder or steal, etc., although they may not be aware of the specific penalties for crimes other than murder. Assumptions two and three, however, are more problematic. The conjecture is made that everyone will be threatened by the sanction for the crime; however, this is not always the case. For some individuals, being arrested and serving time in jail or prison is a way of life. In addition, people do not always make rational choices, especially while under the influence of drugs and/or alcohol, which research shows a fair number of arrestees are at the time of their offense (Chapman et al. …",
+"primary_location": {
+"landing_page_url": "https://www.questia.com/library/journal/1P4-1917879090/an-examination-of-deterrence-theory-where-do-we-stand",
+"source": {
+"display_name": "Federal probation"
+}
+}
+},
+{
+"id": "https://openalex.org/W1598111140",
+"title": "Deterrence and the Death Penalty",
+"publication_year": 2012,
+"cited_by_count": 103,
+"doi": "https://doi.org/10.21428/cb6ab371.b18a3b39",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "National Research Council"
+}
+}
+],
+"abstract": "Many studies during the past few decades have sought to determine whether the death penalty has any deterrent effect on homicide rates. Researchers have reached widely varying, even contradictory, conclusions. Some studies have concluded that the threat of capital punishment deters murders, saving large numbers of lives; other studies have concluded that executions actually increase homicides; still others, that executions have no effect on murder rates. Commentary among researchers, advocates, and policymakers on the scientific validity of the findings has sometimes been acrimonious. Against this backdrop, the National Research Council report Deterrence and the Death Penalty assesses whether the available evidence provides a scientific basis for answering questions of if and how the death penalty affects homicide rates. This new report from the Committee on Law and Justice concludes that research to date on the effect of capital punishment on homicide rates is not useful in determining whether the death penalty increases, decreases, or has no effect on these rates. The key question is whether capital punishment is less or more effective as a deterrent than alternative punishments, such as a life sentence without the possibility of parole. Yet none of the research that has been done accounted for the possible effect of noncapital punishments on homicide rates. The report recommends new avenues of research that may provide broader insight into any deterrent effects from both capital and noncapital punishments.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.17226/13363",
+"source": {
+"display_name": "National Academies Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3123620929",
+"title": "State Executions, Deterrence, and the Incidence of Murder",
+"publication_year": 2004,
+"cited_by_count": 92,
+"doi": "https://doi.org/10.1080/15140326.2004.12040607",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul R. Zimmerman"
+}
+}
+],
+"abstract": "This study employs a panel of U.S. state-level data over the years 1978–1997 to estimate the deterrent effect of capital punishment. Particular attention is paid to problems of endogeneity bias arising from the non-random assignment of death penalty laws across states and a simultaneous relationship between murders and the deterrence probabilities. The primary innovation of the analysis lies in the estimation of a simultaneous equations system whose identification is based upon the employment of instrumental variables motivated by the theory of public choice. The estimation results suggest that structural estimates of the deterrent effect of capital punishment are likely to be downward biased due to the influence of simultaneity. Correcting for simultaneity, the estimates imply that a state execution deters approximately fourteen murders per year on average. Finally, the results also suggest that the announcement effect of capital punishment, as opposed to the existence of a death penalty provision, is the mechanism actually driving the deterrent effect associated with state executions.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/15140326.2004.12040607",
+"source": {
+"display_name": "Journal of Applied Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2066058176",
+"title": "Deterrence and the Death Penalty: Partial Identification Analysis Using Repeated Cross Sections",
+"publication_year": 2012,
+"cited_by_count": 83,
+"doi": "https://doi.org/10.1007/s10940-012-9172-z",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Charles F. Manski"
+}
+},
+{
+"author": {
+"display_name": "John V. Pepper"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s10940-012-9172-z",
+"source": {
+"display_name": "Journal of Quantitative Criminology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2796023172",
+"title": "A Comparison of the Work of Thorsten Sellin and Isaac Ehrlich on the Deterrent Effect of Capital Punishment",
+"publication_year": 1975,
+"cited_by_count": 74,
+"doi": "https://doi.org/10.2307/795411",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David C. Baldus"
+}
+},
+{
+"author": {
+"display_name": "James W. L. Cole"
+}
+}
+],
+"abstract": "During the last 20 years, a substantial number of empirical studies -most prominent among them the work of criminologist Thorsten Sellin-have concluded that the death penalty has no measurable deterrent effect beyond that of life imprisonment.'A recent study by Isaac Ehrlich, an economist, challenges this traditional view. 2 Ehrlich criticizes Sellin's statistical methods and, on the basis of a more complex statistical procedure, estimates that \"an additional execution per year over the period in question [1933-1969] may have resulted, on average, in 7 or 8 fewer murders.\" 3 In Fowler v. North Carolina, 4 the constitutional challenge to the death penalty now pending in the Supreme Court, the Solicitor General presented Ehrlich's findings to the Court and in his amicus brief cited them as \"important empirical support for the a priori logical belief that use of the death penalty decreases the number of murders.\"5The Solicitor General asserted that earlier studies, and specifically those of Sellin, suffered from \"investigatory flaws\" and that only Ehrlich's work provided a reliable basis for judging whether the death penalty has a deterrent effect. 0Now that Fowler has been set for reargument, 7 an assessment of the Solicitor General's claims has particular importance.A statistical study cannot prove that executions deter murders, nor * We are grateful for the assistance of David Engels in the preparation of this article.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/795411",
+"source": {
+"display_name": "The Yale Law Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W1995353779",
+"title": "The Death Penalty: No Evidence for Deterrence",
+"publication_year": 2006,
+"cited_by_count": 53,
+"doi": "https://doi.org/10.2202/1553-3832.1170",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John J. Donohue"
+}
+},
+{
+"author": {
+"display_name": "Justin J. Wolfers"
+}
+}
+],
+"abstract": "John Donohue and Justin Wolfers argue that Gary Becker and Richard Posner are wrong to think that the death penalty deters murder: they find little empirical support for the claim. If anything, when one looks over the longest period possible (1934-2000) there is more evidence that the death penalty stimulates murder than that it deters murder.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2202/1553-3832.1170",
+"source": {
+"display_name": "The Economists Voice"
+}
+}
+},
+{
+"id": "https://openalex.org/W3121759742",
+"title": "NO, CAPITAL PUNISHMENT IS NOT MORALLY REQUIRED: DETERRENCE, DEONTOLOGY, AND THE DEATH PENALTY",
+"publication_year": 2005,
+"cited_by_count": 40,
+"doi": null,
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Carol S. Steiker"
+}
+}
+],
+"abstract": "Cass Sunstein and Adrian Vermeule argue that, if recent empirical studies finding that capital punishment has a substantial deterrent effect are valid, consequentialists and deontologists alike should conclude that capital punishment is not merely morally permissible but actually morally required. While the empirical studies are highly suspect (as John Donohue and Justin Wolfers elaborate in a separate article in this Issue), this Article directly critiques Sunstein and Vermeule 's moral argument. Acknowledging that the government has special moral duties does not render inadequately deterred private murders the moral equivalent of government executions. Rather, executions constitute a distinctive moral wrong (purposeful as opposed to nonpurposeful killing) and a distinctive kind of injustice (unjustified punishment). Moreover, acceptance of threshold deontology in no way requires a commitment to capital punishment even if substantial deterrence is proven. Rather, arguments about catastrophic thresholds face special challenges in the context of criminal punishment. This Article also explains how Sunstein and Vermeule 's argument necessarily commits us to accepting other brutal or disproportionate punishments and concludes by suggesting that even consequentialists should not be convinced by the argument.",
+"primary_location": {
+"landing_page_url": "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID859384_code603.pdf?abstractid=859384&mirid=1",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W178068938",
+"title": "Is Capital Punishment a Short-Term Deterrent to Homicide? A Study of the Effects of Four Recent American Executions",
+"publication_year": 1983,
+"cited_by_count": 39,
+"doi": "https://doi.org/10.2307/1143142",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sam G. McFarland"
+}
+}
+],
+"abstract": "The issue of whether capital punishment deters murder is still unresolved. Until 1975, the available research led to the conclusion that there was no substantial evidence of a deterrent effect.'The data supporting this conclusion were generally: (1) comparisons of homicide rates between states or nations with and without the death penalty, 2 (2) analyses of changes in homicide rates associated with the aboliton or installment of capital punishment, 3 (3) comparisons of homicide rates between states with relatively high rates of execution and those with relatively low rates of execution, 4 or (4) comparisons of homicide rates for different social groups (e.g., blacks, women, white men) and their correlation with the rates of executions within those groups. 5",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1143142",
+"source": {
+"display_name": "The Journal of Criminal Law and Criminology (1973-)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2254960855",
+"title": "Death and Deterrence Redux: Science, Law and Causal Reasoning on Capital Punishment",
+"publication_year": 2006,
+"cited_by_count": 38,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeffrey A. Fagan"
+}
+}
+],
+"abstract": "Long before the U.S. Supreme Court restored capital punishment in 1976, proponents of the death penalty claimed that executions save lives by deterring would-be murderers from lethal violence. The more recent ascension of deterrence as a rationale for capital punishment in the 1970s coincided with a series of landmark Supreme Court cases that first abolished and then reinstated the death penalty (a list of cases is available), and with the publication of a series of articles that claimed a scientific basis for the assertion that potential murderers can be deterred from homicide by the threat of execution. The originator of these claims was economist Isaac Ehrlich, who (inspired by the theoretical work of the University of Chicago's Gary Becker') developed a theoretical model that explained crime as a process of rational choice between illegal and legal behavior; 2 the choices were shaped by how law enforcement reacted to illegal activities. Such rationality, Ehrlich argued, would influence would-be offenders to avoid punishment and forego crime.",
+"primary_location": {
+"landing_page_url": "https://scholarship.law.columbia.edu/faculty_scholarship/1427",
+"source": {
+"display_name": "Scholarship Archive (Columbia Law School)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2263803950",
+"title": "Combating the Threat of Biowarfare and Bioterrorism",
+"publication_year": 1999,
+"cited_by_count": 38,
+"doi": "https://doi.org/10.2307/1313554",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ronald M. Atlas"
+}
+}
+],
+"abstract": "Increasing fear that biological weapons may be used against military and civilian populations is fostering efforts to develop adequate protective response strategies. The threat of biological warfare and bioterrorism is significant. Small quantities of lethal biological agents can be easily concealed, transported, and released into susceptible populations. This fact contributes to both military and civilian vulnerabilities to biological weapons and to the difficulty of providing adequate protection. As Danzig and Berkowsky (1997) noted, minute amounts of some biological agents can cause mass casualties (Table 1); biological weapons agents can easily be obtained; technologies for production and weaponization are readily available; only limited financing and training are needed to establish a biological weapons program; and biological weapons have low visibility and relative ease of delivery. Estimates of casualties from a hypothetical biological attack based on the release of 50 kg of various agents by an aircraft flying along a 2 km path upwind of a city of half a million people.a Biological weapons have been used during warfare in a limited number of cases (Christopher et al. 1997). In the fourteenth century, the Tartars allegedly catapulted dead bodies over the fortified walls of Kaffa (Feodossia, Ukraine) in an attempt to introduce plague (Derbes 1966). During the French and Indian War of 1754–1767, the commander of the British forces in North America, Sir Jeffrey Archer, purportedly suggested using contaminated blankets to introduce smallpox into Native American populations that were sympathetic to the French (Parkman 1901). Germany reportedly used biological weapons during World War I to infect livestock in a number of countries, particularly horses and mules destined for the US Cavalry (Witcover 1989, Hugh-Jones 1992, Robertson and Robertson 1995, Wheelis in press). Japan reportedly attacked at least 11 Chinese cities with biological agents during World War II, contaminating air, water, and food with Bacillus anthracis, Vibrio cholerae, Shigella spp., Salmonella spp., and Yersinia pestis-infected fleas (Williams and Wallace 1989, Harris 1994). It has been asserted that a Japanese biological weapons attack on Changteh in 1941 killed approximately 10,000 Chinese—primarily from cholera—and also caused 1700 deaths among Japanese troops, who were inadequately trained to avoid infection from contaminated water (International Scientific Commission for the Investigation of the Facts Concerning Bacterial Warfare in Korea and China 1952). These early attempts at biowarfare were rather primitive and caused only “limited” casualties. Britain, the United States, and the Soviet Union built on the Japanese experience with biological weapons and engaged in sophisticated biological weapons programs after World War II. As typified by the US program during the 1950s and 1960s, the focus was on a limited number of biological agents and on aerosol delivery to infect the largest possible number of targeted individuals (Table 2). These programs transformed biological weapons into true weapons of mass destruction. Biological weapons developed by the US military before 1969.a The United States ended its biological weapons program in 1969 by a unilateral declaration of President Nixon. Other nations followed this lead, and an international agreement was enacted in 1972—the Biological and Toxin Weapons Convention (BWC)—that prohibited the production and retention of stockpiles of biological weapons. Nevertheless, some nations have continued to develop an offensive biological weapons capability, which some observers have referred to as the “poor man's nuclear arsenal.” The threat of biological warfare therefore remains, as does the fear that a terrorist attack using biological weapons could kill millions. Recent congressional hearings have highlighted the significance of the threat posed by biological weapons. FBI Director Louis Freeh and Secretary of Defense William S. Cohen testified that the use of biological weapons must be viewed as a low-likelihood, high-impact event. Others testifying in Senate hearings, including the head of Minnesota's Public Health Laboratory, Michael Osterholm, and best-selling author Richard Preston, who wrote Cobra Event and other novels about harmful biological agents, have openly expressed fear that it is a matter of when, and not if, biological weapons will be used. President Clinton told the New York Times in an interview immediately after his January 1999 State of the Union Address that he has trouble sleeping because of the threat posed by biological weapons and that he fears that a bioterrorist attack will occur. Clinton has issued several Presidential directives aimed at enhancing deterrence and response capability against a biological weapons attack. He has asked Congress to appropriate $1.4 billion in the FY 2000 budget to protect US citizens against chemical and biological weapons. As discussed by Carus (1998a), several trends in biological weapons proliferation have led to this heightened concern. Pentagon officials, the State Department, and US ambassadors to the United Nations (Peter Burleigh and Bill Richardson) have expressed concern that, despite all efforts to ensure the elimination of Iraqi biological weapons, Iraq may be continuing their development. Similarly, the United States remains concerned about the possible continuation of biological weapons programs in Russia. Although these programs may be smaller than they were a decade ago, weapons technologies developed by the Soviet Union before its breakup may have become accessible to other nations, as well as to terrorists. China, Egypt, Iran, Libya, Syria, Taiwan, Israel, and North Korea all appear to have active biological weapons programs, and there is particular concern that Iran, Syria, and Libya are attempting to enhance their biological weapons capabilities. Defense Secretary Cohen has also expressed concern about the potential of Cuba to use its biotechnology infrastructure to produce biological weapons. Based on an analysis of these trends, Carus (1998a, 1998b) concluded that there is legitimate concern that terrorist groups could acquire biological weapons. He has documented numerous instances in which terrorist groups have studied, acquired, attempted to acquire, or even used biological agents. He has compiled a record of attempts by groups to use biological weapons for terror and by individuals to use them to commit assault and murder (Table 3). The most significant bioterrorist attack in the United States, in terms of the number of individuals affected, occurred in 1983, of the contaminated in with Salmonella et al. 1997). In other individuals have been with biological weapons for from to and with to harmful or have some of these and of biological weapons as agents of bioterrorism and this concern about biological warfare and is This concern has been by the biological weapons program of the Soviet to which in by the biological weapons program of which was at the of the War in by the biological weapons programs of terrorist groups as the a chemical weapons attack using the in the in and by the attempts of individuals to acquire biological weapons a US with a to plague in and in These that are needed to to the posed by terrorist nations, and nations with capabilities. In this I several efforts that are to biological weapons programs, to it for to acquire the for biological weapons, and to a infrastructure that will protect military and the from biological weapons. These efforts an attempt to the by a that it for nations to biological weapons by the United Nations Commission to ensure elimination of the Iraqi biological weapons program; of programs in to the of biological weapons programs by who been in these programs in the Soviet of and the of for a of agents to and with the potential for use as biological weapons from who to use them for that and of military and civilian and response These efforts a aimed at the that biological weapons will be used and the of their use efforts at deterrence The of to which the United States is a State is an international agreement aimed at the threat of biological The the or other of or other biological agents or their of or in quantities that have for or other It also the or of biological weapons, or of delivery to use agents or for or in The from of the agents, weapons, or of delivery to for or the proliferation or of biological agents or weapons. the with the Weapons Convention there is for with the The based on of that of and various of to The about the Soviet biological weapons program that the nations from a biological weapons The Soviet biological weapons program was with at least in as as 50 and production after the of at in there was an release of of from a biological weapons the international not immediately that the Soviet Union was continuing its biological weapons program et al. 1994). It of and to Soviet biological weapons In 1992, that the Soviet Union continued its biological weapons program in of the and the of the The of the Iraqi biological weapons program also the of the to nations from biological weapons. to the Soviet biological weapons program was It than and Nevertheless, can easily produce quantities of biological weapons to have military on the and civilian populations in the of during the the of significant production was and the to develop protective by the that amounts of easily biological agents could a significant The about the biological weapons programs of Iraq have for to ensure with the and to biological weapons programs that President in his January State of the Union that the United States will to the by the of a The of a is to it to a and biological weapons program and that nations are in with the of the the must be in this it is to and biological weapons It is an in the to biological weapons et al. 1997). of State to the has in with the of a that could with the In the of the for the has been to a against the of biological weapons, and the of of which will enhance and have been and by the The of the which is as the is by the to these of American has the of the and other about the of to and from a Scientific and has the and of numerous aimed at the (Table The of of these has been discussed by that have been for in a Biological and Toxin Weapons Convention the United States and other to the of biological weapons programs and production as of The in the of these it a for to the of the and to ensure with the of the agreement has not been on which or at an the to the or be for in are that the by from or with and biological that are for biological weapons with and production that have the potential to be used in biological weapons and that be an of a biological weapons as and could be to have a significant on the US and biotechnology of US that with and that could be used in biological weapons have and and and have et al. in press). only of US of agents and that declaration providing will be for among US for with and for with the and in providing a be the for its to biological weapons and its about the In to various of to the of and to of of the as of a of and on of the for of with the are that could be as a of an of that could be to biological weapons as a of of biological weapons or as a of with other and as a to other nations of the of the for has and on the of to in for with the has are of concern to US because of the of the potential of US and the to the may on to potential of a an in which their an and in with the could have a significant on US and As President Clinton in his State of the Union the US only there is a to about with the and only there is to that there has been an of the The US is that only of with adequate a President Clinton has the US to the with a that US at the as it of the United States and The of the War a for the of weapons of mass including the elimination of its biological weapons was in by the United Nations it was to in with the to weapons of mass destruction. In its was by to the of a to ensure that programs were not in Iraq were to have the to at to or and to they Iraq attempts to that its weapons of mass have been Nevertheless, during of in was to a number of of biological weapons program It that Iraq an biological weapons program that may have to billion of and The for Iraqi biological weapons was the Biological for Defense at The at approximately with that used to produce and that The by the was to the for and production of anthracis, and other biological weapons agents the agents were in at they were into The of and other with or at the State which also as chemical warfare production and at biological weapons program on the of the in and biological weapons program was the to the of the Iraqi biological weapons concluded that a of biological weapons was including aircraft for the and for to that all of these weapons been a of Iraq in This led to in which the United States and Iraqi from with biological weapons were aircraft to biological weapons were and the of the head of the biological weapons program at even after this military it is to that biological weapons have been from The over to ensure elimination of biological weapons capability and to its The of the Soviet biological weapons as by the of the of the after his to the United States, the production and of of of smallpox and other biological warfare agents that has its biological weapons program and the of the of agents that been and of the of who them in the of the breakup of the Soviet Union is that and other Soviet have continued their biological weapons its the and of the Soviet biological weapons program in both military and to ensure the of and a of the which was for and production of agents as well as for the and production of and other and and production the of about which is even the Soviet Union in most of the Soviet military including this biological weapons which it to This has heightened concern about the of and has various of the biological weapons and programs of the Soviet Union to He that before at the of biological weapons must who and there is to In the of it is to the and in biological weapons these are be because and are numerous and the technologies and as biological weapons In that of the biological weapons can be readily to and production This the by the United States it its biological weapons program and the and at and to and be for because the of focus on military and with limited potential and the of a of in this The US of has been in to the threat posed by the Soviet weapons of mass 1997). a on and which has a on biological weapons. in the concerned about the potential proliferation of biological weapons as a of the the Soviet biological weapons to these the US of in 1995, asked for in a for United In issued a to the of the US of Defense on a program for United 1997). The to in to the of US The is to on the and of with that as well as about As the and of the program a number of from the Soviet biological weapons the of proliferation from the Soviet biological weapons program and from biological weapons programs to that to the program in with by the of the Although the program on Soviet biological weapons to civilian the has been to that biological weapons In to the of the countries, could also at both the and with international there is for some and that the program could be financing continued offensive biological in Russia. Nevertheless, the has the program of US to weapons of mass The of the program will on the of and on its to the programs by various US The United States has over million during the to the threat of proliferation of biological weapons nations of the Soviet President Clinton has than million to these efforts over the and programs in of biological of the Soviet Union to in the that the developed biological weapons and several the of concern to from agents for biological weapons. The of the that cause plague and and also attempted to acquire from In the United States, the FBI has who reportedly is with for attempting to acquire of agents that could be used as biological weapons. In 1995, Harris to a of which from the American in he an of by it from the it to be the These of to and from and that could be used as biological weapons. international and from easily the agents for biological weapons from the United States, the The of the to countries, of or that or delivery of a biological 1997). or that used for biological weapons to of these and The and Biological Weapons of also an of and to the proliferation of biological weapons. This was enacted in an attempt to the of biological weapons to is an in the to the of biological weapons are to in because of the of the agents and that be used for biological weapons. the the of the of of to Iraq for and these may have been by Iraq and into its biological weapons of will be needed to their for the threat of biological warfare and that there are of the in nations with of will be international establish for the of these agents could a the of biological weapons, Congress the Biological Weapons of and the of These for the and use of biological weapons. the to or other used to develop a biological or its delivery The only establish that is attempting to acquire a biological that can be used as a biological with legitimate The the to to the potential use of a biological The of also a for the of agents that could be used as biological weapons. Congress the for and to develop a to biological agents that could a threat to as and to a that the and use of agents. biological agents into agents and (Table and that must be followed for the of these agents. some and for use and to were from have of to a and to have Congress and are for of agents is to enhance the protective against agents is by the the and of and the may to the of and international because the agents that can be used for biological weapons are and can only it not to biological weapons. will have for agents for biological weapons, and the threat of bioterrorism will and by the and will be for to and for a bioterrorist attack. The to biological warfare and is to be to to a biological weapons attack 1997). to to biological weapons, can be and their of and the and are needed to protect against by biological weapons were used by a the be could mass civilian casualties in the The release of a biological could for or even the release be followed by mass a of response by the the of and the number of casualties a biological weapons attack on civilian will on and to on that individuals are and on the and in quantities to who has been of military against and other caused by biological for the of biological threat and and that could be used to protect the against caused by biological training who are to be and in to with a biological weapons and by and including enhancing the and President Clinton has that the United States against biological weapons must be a He has that the that nations and terrorist groups will to use biological weapons of the to American in the the Congress than million in in the FY 1999 budget for weapons of mass The the of the can early of a biological weapons release and the of civilian stockpiles to to biological weapons. As (1997) it is to protect civilian populations than the forces against biological weapons. It is to military against various biological threat agents and to them with and protective and to the of the be military can be readily trained to and casualties of a biological weapons and can be for military training for the and adequate of in that be attacked by is a training and are also needed to enhance capabilities. capability is an in cases of of biological weapons. The a bioterrorist attack is the the can to and to of who have been It has been that the develop and appropriate and protective to military including the 1997). The military may be in efforts to protect the civilian The Defense is programs for the of early and other of against biological weapons 1997). biological as of and are et al. and are and used in and to and of agents against have been and various other are that military or with adequate of an biological attack to them to on protective that is can the for not biological weapons. not caused by biological weapons and that could be as of these Although the that are caused by biological weapons are by in and et al. (1997) at United States of have a on biological warfare agents to the that will The response to the threat or use of biological weapons on can be used before or after et al. 1997). before active or with may and for several of the agents most to be used in a biological weapons attack. and are and some are development. will be the to protect military forces against a of biological the United States has against for all military some have the because of about their New for and other agents are in development. the there are of and trained to with a terrorist use of biological weapons. Public have been for the of and that could be used in the of a biological weapons attack and for the of for caused by biological weapons agents It will be for the US Public Health and the and to and and in to ensure the of casualties in the of an of chemical or biological 1997). and ensure that and are based on The of Health and will an million for and to against biological weapons President FY 2000 budget is a over in the FY 1999 The of the to on for use in the The program will of a against which as a is a bioterrorist will million for of and In the of Health will million in for on and The US has to develop the infrastructure for with a bioterrorist attack. of for and the is that will and 1997). of the Defense Weapons of of a which the President to enhance the capability of the to and to terrorist weapons of mass and for training of and for the of in cities the in FY the a program to and in the largest In the FY 2000 President Clinton than million in for the an of over FY 1999 are also to the military in to a bioterrorist attack. the of will be the and the of a biological terrorist and must be of the threat of biological warfare and they must have a heightened that an attack can occur. and other will be in the for in the of an attack 1997). have an of the agents that of the that may from by various as Health be to of that be the of an attack. to the to of biological agents and to is in of the response The and infrastructure must be to ensure that of the is to protect the and of US In the FY 2000 President Clinton is that for in the and infrastructure by to This in the infrastructure will to for and and for and will a of to analysis and of biological agents. and also be of as to the of a bioterrorist attack. it will be to of for use in and potential biological weapons. It is also to develop and that will the and of the of biological weapons. to the of the will be for casualties in the of a bioterrorist attack. efforts and and sophisticated at the and will also be of or will be to the and appropriate who is affected, possible of and the and of as well as agents, will enhance the to an appropriate and can in of of a biological weapons attack will be by the at the of to of and to with and and other The the for a early of to which both and and individuals can must be with of from to and and In a to ensure and and other for to the threat will be As the and the to the posed by biological weapons, must the of the threat posed by and must to protect against biological weapons and to ensure that enhance must also that to against biological warfare and bioterrorism not from and are needed to the of protection. The and must the on which can be to protect against biological warfare and efforts will be to biological weapons international of biological weapons, several countries, including the Soviet Union and continued to weapons of mass has been to the elimination of all Iraqi biological weapons capability, and despite US of various programs in some fear a of biological weapons programs in the Soviet the can to are because of the to the with the and including the to protect and the of legitimate of the deterrence that are to biological weapons programs, nations may to develop biological weapons, and may acquire these weapons. The of biological weapons true to protect military and civilian populations will therefore be is a of aimed at attempts to develop biological weapons. The of the and are to avoid and this that there will some by which and can be for In of the of deterrence efforts are to enhance the United against biological weapons, including to with terrorist attack using biological weapons. These efforts for training programs for and for of and to the of a bioterrorist attack. New and protective are of for both military and civilian populations. and capability to are also of the infrastructure needed to protect against biological weapons. the threat of must be to the is to mass casualties from must all to protect against with biological weapons.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1313554",
+"source": {
+"display_name": "BioScience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2060720604",
+"title": "Death and retribution",
+"publication_year": 2002,
+"cited_by_count": 25,
+"doi": "https://doi.org/10.1080/0731129x.2002.9992124",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Claire Finkelstein"
+}
+}
+],
+"abstract": "I Introduction It is often supposed that a theory of punishment predicated on desert lends support to the death penalty. What leads to this assumption is a prior thought about the appropriate punishment for murder: If we are to punish murderers as they deserve, we will inflict on them what they inflicted on their victims, namely death. This association between a desert-based theory of punishment, known as retributivism, and the death penalty appears not only in academic writings on the subject, but in popular views of punishment as well. Public rhetoric in support of the death penalty, for example, is nearly always retributivist. Politicians urging its use in a particular case will more readily speak of justice and desert than of future dangerousness or setting an example for others. They evidently think the retributivist argument for death more appealing than the utilitarian arguments that might be made in its favor. In my view, however, the faith that death penalty proponents place in the retributivist theory of punishment is misplaced. In this essay I argue that retributivism fails to justify the use of death as punishment, and, moreover, that a desert-based theory of punishment is particularly ill-suited to such a task. I shall not argue against retributivism as a theory of punishment per se. Although there may be reasons of a more general nature to reject retributivism, I will not attempt to make the more general case here. My more limited suggestion is that even if retributivism succeeds in justifying the practice of punishment overall, it cannot provide a compelling reason for including the penalty of death in that practice. The present essay constitutes one piece of a more general argument against the death penalty. If I am correct that capital punishment cannot be justified on retributivist grounds, the death penalty proponent would need to find a different basis on which to argue his case. The most promising alternative line of argument appears to be general deterrence: The death penalty is justified against this murderer, he will have to argue, in order to deter other people who might murder in the future. But as I argue elsewhere, even if we grant the questionable empirical assumption that the death penalty really does deter, it is extremely difficult to justify the death penalty on the basis of deterrence alone. (1) If I am correct that retributivism does not lend support to the death penalty, the death penalty proponent will find it substantially more difficult to argue the merits of that form of punishment, for he is unlikely to find support for his position elsewhere in political philosophy. The implications of this larger claim for the death penalty are worth spelling out. If the death penalty cannot be affirmatively justified, it cannot be permissibly imposed. Why? More specifically, why not simply be agnostic about its moral permissibility, and allow practical considerations to determine whether we should employ it? The answer has to do with a fundamental assumption about the nature of punishment, namely, that punishment is a harm or evil to the person on whom it is inflicted. (2) Although this assumption is a standard one in the literature on punishment, its implications have not been adequately noticed by legal philosophers and criminal law scholars. (3) If punishment, including the death penalty, is an evil that stands in need of justification, then the burden is on proponents of the death penalty to justify its use, otherwise the death penalty must be assumed to be impermissible. Thus this relatively uncontroversial assumption about the nature of punishment has powerful implications for a debate about the moral permissibility of the death penalty: the death penalty may not be permissibly imposed unless it can be affirmatively justified. It also follows that the death penalty opponent need not show that the death penalty is morally unacceptable to make his case. …",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/0731129x.2002.9992124",
+"source": {
+"display_name": "Criminal Justice Ethics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2053465500",
+"title": "Statistical Variability and the Deterrent Effect of the Death Penalty",
+"publication_year": 2009,
+"cited_by_count": 22,
+"doi": "https://doi.org/10.1093/aler/ahp003",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul R. Zimmerman"
+}
+}
+],
+"abstract": "In a recent paper Donohue and Wolfers (D&W) critique a number of modern econometric studies purporting to demonstrate a deterrent effect of capital punishment. This paper focuses on D&W's central criticism of a study by Zimmerman; specifically, that the estimated standard errors on the subset of his regressions that suggest a deterrent effect are downward biased due to autocorrelation. The method that D&W rely upon to adjust Zimmerman's standard errors is, however, potentially problematic, and is also only one of several methods to address the presence of autocorrelation. To this end, Zimmerman's original models are subjected to several parametric corrections for autocorrelation, all of which result in statistically significant estimates that are of the same magnitude to his original estimates. The paper also presents results obtained from an alternative model whose specification is motivated on theoretical and statistical grounds. These latter results also provide some evidence supporting a deterrent effect. Finally, the paper discusses D&W's use of randomization testing and their contention that executions are not carried out often enough to plausibly deter murders.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/aler/ahp003",
+"source": {
+"display_name": "American Law and Economics Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2150765189",
+"title": "Dr. Ehrlich's Magic Bullet: Economic Theory, Econometrics, and the Death Penalty",
+"publication_year": 1980,
+"cited_by_count": 22,
+"doi": "https://doi.org/10.1177/001112878002600403",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Richard M. McGahey"
+}
+}
+],
+"abstract": "During the past decade, there have been renewed calls for the use of capi tal punishment to deter murder. Economists and other social scientists have conducted statistical analyses which have generally failed to locate these alleged deterrent effects. A few economists, notably Isaac Ehrlich, have claimed to locate such effects, but little confidence can be placed in these findings. This article reviews these studies, with particular attention paid to a plain-English review of statistical methods used and technical problems found in the analyses. However, this review of technical questions should not obscure broader issues about socioeconomic influences on homicide, crime, and deterrence. Such issues cannot be resolved through debates over econometric techniques.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/001112878002600403",
+"source": {
+"display_name": "Crime & Delinquency"
+}
+}
+},
+{
+"id": "https://openalex.org/W2116415581",
+"title": "Psychiatric reflections on the death penalty.",
+"publication_year": 1975,
+"cited_by_count": 21,
+"doi": "https://doi.org/10.1111/j.1939-0025.1975.tb01195.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Louis Jolyon West"
+}
+}
+],
+"abstract": "Capital punishment is outdated, immoral, wasteful, cruel, brutalizing, unfair, irrevocable, useless, dangerous, and obstructive to justice. In addition, psychiatric observations reveal that it generates disease through the torture of death row; it perverts the identity of physicians from trials to prison wards to executions; and, paradoxically, it breeds more murder than it deters.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1939-0025.1975.tb01195.x",
+"source": {
+"display_name": "American Journal of Orthopsychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2802826509",
+"title": "Justices and Presidents: A Political History of Appointments to the Supreme Court",
+"publication_year": 1974,
+"cited_by_count": 16,
+"doi": "https://doi.org/10.2307/1227939",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Henry Julian Abraham"
+}
+}
+],
+"abstract": "different analysis. In his discussion of the death penalty, being unable to demonstrate deterrence statistically, Tucker turns to the recent emergence of the 'serial murderer.' These are the murderers, he explains, who were previously deterred by the death penalty. In this context, he prefers to have the blame fall elsewhere, and so delivers a blistering attack on those who assert family background plays a role in causing serial murders: Once again the experts have tried to psychologize and sociologize the whole thing into oblivion. Searching for an explanation of the 'serial murderers,' The New York Times quoted one expert as saying: 'All of them had real difficulties with their mothers early on.' When writing about black mothers, he must have forgotten his rapier-like response to the experts at The New York Times:",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1227939",
+"source": {
+"display_name": "Stanford Law Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W3025061874",
+"title": "THE TYRANT'S VICE: PLEONEXIA AND LAWLESSNESS IN PLATO'S REPUBLIC",
+"publication_year": 2019,
+"cited_by_count": 15,
+"doi": "https://doi.org/10.1111/phpe.12129",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Karen Margrethe Nielsen"
+}
+}
+],
+"abstract": "Plato's portrait of the tyrant in book IX of the Republic marks the culmination of Socrates' defense of the just life. He has been challenged to explain how justice, because of its very self, benefits its possessor and how injustice harms them (367d), and why 'injustice is the worst thing a soul can have in it' and 'justice is the greatest good' (366e).1 To explain the effects of justice 'because of its very self', Socrates must determine what justice is – its 'nature and origins' – and thereby show that we always have reason to prefer the just life over the unjust, regardless of the rewards and reputations that follow from being thought to be just. Since these rewards are 'simulator accessible'2, an unjust person can enjoy them in full, if he 'creates a façade of illusory virtue' around himself and 'deceives those who come near', while keeping behind the façade 'the greedy and crafty fox of the wise Archilochus', as Adeimantus puts it (365c).3 In this way, the unjust man can reap the rewards of complete injustice while enjoying the benefits of a reputation for perfect justice. He gets the best of both worlds, and can even placate the gods with pleasant prayers and sacrifices: stories of Hades won't stay his hand and deter him from committing the 'whole of injustice' (hê holê adikia): kidnapping and enslaving the citizens and installing himself as tyrant (344b-c). The defense of the just life is cast as choice: between the life of the perfectly just man with an unearned reputation for the worst injustice, and the life of a perfectly unjust man with an undeserved reputation for perfect justice. To vindicate his claim that 'justice is the greatest good', and 'injustice the worst thing a soul can have in it', Socrates must show that the tyrant is the least happy of all in the city, although he has committed the whole of injustice and secured the maximum amount of power and wealth for himself. 'Even though his soul is really greedy for it, he's the only one in the whole city who can't travel abroad or see the sights that other free people want to see. Instead, he lives like a woman, mostly confined to his own house, and envying any other citizen who happens to travel abroad and see something worthwhile' (579b). 'A real tyrant is really a slave, compelled to engage in the worst kind of fawning, slavery, and pandering to the worst kind of people. He's so far from satisfying his desires in any way that it is clear – if one happens to know that one must study his whole soul – that he is in the greatest need of most things and truly poor. And, if indeed his state is like that of the city he rules, then, he's full of fear, convulsions, and pains throughout his life' (579d-e). 'He is inevitably envious, untrustworthy, unjust, friendless, impious, host and nurse to every kind of vice, and […] his ruling makes him even more so. And because of all these, he is extremely unfortunate and goes on to make those near him like himself' (580a). 'Womanly', 'slavish', 'fearful', 'poor': the tyrant's ambition has made him the opposite of the manly, masterly, and fearless person he wants to be. While ostensibly the envy of all his subjects – 'a true man' (hôs alêthôs anêr, 359b2) – his life is impoverished by his own injustice. In this paper, I wish to understand the moral psychology of the tyrant, whether he leads a private life, or 'some misfortune provides him with the opportunity to become an actual tyrant' (578c). Why does the tyrant not get what he wants? Why is he enslaved to his own appetites rather than completely free of restraint? How does the tyrant's 'erotic love' differ from the appetites of his subjects? When Plato says that the tyrant is 'forcibly driven by the stings of a dronish gadfly (oistros)'5, how should we understand this 'great winged drone' (hupopteron kai megan kêphêna, 573a1) and the painful sting it inflicts on the tyrant's soul? The paradoxes of tyranny are also explored in the Gorgias. Socrates here startles Polus by claiming that 'orators and tyrants have the least power in the city', and that 'they do just about nothing they want to do (ouden gar poiein hôn boulontai hôs epos eipein), though they certainly do whatever they see most fit to do (poiein mentoi hoti an autois doxêi beltiston einai)' (466d-e). Despite Polus's fawning admiration for Callicles and other powerful men, his life will be frustrated if he follows in their path.6 Polus appeals to the tyrant Archelaus to show that the unjust man is happy, provided he gets away with the 'whole of injustice', in Thrasymachus' words from Rep. I. Archelaus was the illegitimate son of the Macedonian's king's brother by his slave, and so by law himself a slave, but in defiance of his conventional status, he killed the legitimate heirs to the Macedonian throne and installed himself as ruler. It is precisely because he has committed the whole of injustice that he is now the happiest of all, claims Polus. If we believe Glaucon's argument concerning Gyges' ring (Rep. II 359c-360d), we would all want to follow Archelaus down the path of injustice if we only could.7 But because we are too weak to commit injustice with impunity, we create laws and enter into covenants that prevent us from committing injustice in exchange for protection against others' overreaching. What light can the Gorgias throw on Plato's analysis of the tyrant's wretched life in the Republic and the psychology of vice? Readers have paid insufficient attention to Plato's description of the tyrant as lawless (paranomos, Rep. VII 539a cf. IX), and have portrayed him as an extreme kind of intemperate man (akolastos), rather than as the embodiment of the worst kind of injustice. While the tyrant's vice manifests itself though his unrestrained pursuit of pleasure, it is caused by his lawless conception of the good. The tyrant does not simply lack temperance (sôphrosunê), as this virtue is described in book IV: 'unanimity between the naturally better and worse parts of the city and soul that the part with reason should rule, yielding desires that are simple, measured, and in accordance with reason and correct belief' (431b-432a). He embodies the worst kind of injustice (adikia), and so he suffers the worst kind of psychological disorder. Vice for Plato is a character trait that comes in multiple varieties, each kind representing a falling away from the harmonious ordering that characterizes the just man and the just state. This corruption – which culminates in tyranny – has internal psychological causes, as well as external social enabling conditions, in the form of household and state dysfunction. The tyrant's vice is the ultimate expression of human nature unchecked by law, whether in its external manifestation in the constitution, or its internal manifestations in the soul.8 These psychological tendencies exist independently of the political circumstances that allow the tyrannical man to ascend to power as a self-appointed champion of the poor. Indeed, Plato maintains that lawless desires are not restricted to tyrants: they are present in everyone. At the start of book IX, Plato observes that 'some of our unnecessary pleasures and desires are lawless (tôn mê anankaiôn hêdonôn te kai epithumiôn dokousi tines moi einai paranomoi)' (571b4-5). He acknowledges that 'they are probably present in everyone, but they are held in check by the laws and the better desires in alliance with reason' (571b5-7). In a few, godlike people, lawless desires have been eliminated entirely (b7-9), while in others, only a few weak ones remain. The former are presumably the incorruptible people that Glaucon has in mind in book II, when he qualifies his earlier claim that no one is willingly just 'apart from someone of a godlike character who is disgusted by injustice or one who has gained knowledge and avoids injustice for that reason' (366c). But such people are few and far between: they are either divine or philosopher kings. And so most people – even the best – will have some lawless desires latent in their souls. These desires are awakened in sleep, when the rest of the soul – the rational, gentle, and ruling part – slumbers. Then the 'beastly and savage part, full of food and drink, casts off sleep, and seeks to find a way to gratify itself'. At such a time, 'there is nothing that it dares not do – free of all control by shame or reason' (571c). The appetitive part doesn't shrink from having sex with anyone, whether man, god, or beast – or even a mother. It is wholly without restraint, both in the object of its pursuit and in its choice of means. 'When the other desires – filled with incense, myrrh, wreaths, wine, and the other pleasures found in their company – buzz about (bombousai) the drone (kêphên) [the leader of the soul], nurturing it and making it grow as large as possible, they plant the seed of longing in it. Then this leader of the soul (ho prostatês tês psuchês) adopts madness as its bodyguard and becomes frenzied. If it finds any beliefs or desires in the man that are thought to be good or that still have some shame, it destroys them and throws them out, until it's purged him of moderation (heôs an kathêrêi sôphrosunês) and filled him with imported madness (mania)' (Rep. IX 573a-b) The drone is a 'leader of the soul' – it is put in position of ruler by the swarm of appetites and in turn whips the appetites up into a frenzy, much as a leader of a democratic mob stirs the crowd into action. The use of 'prostatês' suggests that the drone represents the leading part of the soul – reason – when it adopts indiscriminate and maximal satisfaction of appetitive desires as its principle. Any desire and any belief that opposes the supremacy of this principle is destroyed and expelled. In the absence of any true belief, madness, in the sense of the deepest illusion about the good – protects the rule of the drone. Once the traditional opinions that he has held from childhood about what is fine or shameful have been purged from the tyrant's soul, the lawless desires in the appetitive part are free to seek enjoyment indiscriminately. The tyrannical son uses deceit and force to acquire wealth from any source, lest he suffer greatly from the pain of unfilled cravings. Observing the young tyrant, Plato notes that 'just as the pleasures that are latecomers outdo (pleon eichon) the older ones and steal away their satisfactions, won't the man himself think that he deserves to outdo (pleon eichein) his father and mother, even though he is younger than they are – to take and spend his father's wealth when he has spent his own share?' (Rep IX 574a). If they won't give it to him, he will steal it by deceitful means, and if that doesn't work, he will seize it by force. How do these 'lawless' desires relate to what Glaucon in book II posited as the basic inclination of mankind, namely pleonexia? In book II, Glaucon, playing devil's advocate, sought to prove that no one does justice willingly, but only because they are too weak to do injustice with impunity. Justice is like bad tasting medicine: we only obey the law because we lack the power to do injustice without paying the penalty. 'The desire to outdo others and get more and more (pleonexia). That's what everyone's nature naturally pursues as good, but nature is forced by law into the perversion of treating fairness with respect' (Rep. II 359c) Pleonexia is not simply greed, if by 'greed' we mean acquisitiveness. It is a kind of greed that does not just want to maximize the good for itself, but to do so at others' expense, in defiance of fairness. It thus arises in matter of distribution, where proportionate equality is at stake. That is why 'the desire to outdo others and get more and more' is an apt explication of the Greek term. The thought that the desire to get more and more and to outdo others is fundamental to human psychology may seem to paint a bleak picture of humanity. On this conception, a man is by nature a wolf to another man (homo homini lupus est). It is a conception that is rooted in Greek notion of justice as 'benefiting one's friends and harming one's enemies' (Rep I 332a) with the only exception being that to the pleonectic man, there are no true friends, only real or potential enemies. If this is right, we are by nature not just greedy, but competitive. We don't just want to 'get more and more', but we also want to outdo others. That is, we desire have more than our fair share of divisible benefits while shirking our fair share of burdens. Thus, we all struggle to get to the top, and seek the maximum satisfaction of desires that have been maximized. Interestingly, Plato nowhere challenges Glaucon's assumption about human pleonexia, but rather takes it for granted that this is, as it were, the default psychology of humankind in the absence of law. While perfectly rational philosophers will have tamed the beast within, it is still lurking in their souls, otherwise the proscription of private property would be unnecessary: philosophers would be completely immune to the charms of Gyges' ring. As it is, Plato thinks that 'our dreams make it clear that there is a dangerous, wild, and lawless form of desire in everyone (deinon ti kai agrion kai anomon epithumiôn eidos hekastôi enesti), even in those of us who seem to be entirely moderate and measured' (IX 572b). If Glaucon's analysis of human nature is right, we are all driven by the desire to outdo others and get more and more. This does not mean that our desires are inflamed of necessity: in a city that is well governed, we will only pursue pleasures that are beneficial, and not those that are harmful. But this requires restraint and moderation, and does not come naturally. In book VIII, Socrates clarifies a distinction that surfaced already on the foundation of the 'healthy' and 'fevered' cities in book II between necessary and non-necessary desires and pleasures. Those appetites we (1) can't desist from and (2) whose satisfaction benefit us are necessary, since we are 'by nature compelled to satisfy them' (558d). Those we could get rid of if we practiced from youth are non-necessary provided that their presence leads to no good or the opposite. The desire to eat to the point of health and well-being is natural and necessary. Bread, for instance, is natural and necessary on both counts: it's beneficial, and unless the desire for bread is satisfied, we die. Delicacies are necessary, to the extent that enjoying them is beneficial and promotes our wellbeing. The denizens of the city of pigs do not lead a joyless life, but enjoy measured pleasures. As Socrates describes them, they 'put their honest cakes and loaves on reeds or clean leaves, and, reclining on beds strewn with yew and myrtle, they feast with their children, drink their wine, and crowned with wreaths, hymn the gods. They enjoy sex with one another but bear no more children than their resources allow, lest they fall into either poverty or war' (372b-c). This lifestyle is sustainable, and does not lead to disease or competition for resources. It is also utterly unrealistic for people like us. makes us seek pleasures that both the and reason and moderation of the Thus, the of actual people are for non-necessary pleasures. In the city with a the citizens do not in and good for they their desire for of incense, and enjoyment of and with a of create a need for than and so the city with a up with a of citizens to the of the and To their the citizens to the of and the of their The appetitive desires that lead to the pursuit of such are of natural desires for sex and and to a few of the that Socrates for (Rep. non-necessary desires could be without our of leading a and life. Indeed, we would be better off without In book IX, Plato the non-necessary desires into and desires are not just desires for things that the health of our and the moderation of our soul, but for things that are shameful in as they fundamental and Plato does not a for when a desire as his are and that lawless desires are desires for and other with one's mother, or satisfaction with at all, whether man, beast or god, is as is and of food and drink – like human or desires are the ones that as in VII – not because they be – that some like the tyrant of could his desire to eat a or for some VII – but because these desires are in to being We do not have to with of to understand the thought – he throws sex between in with and – do we have to with his for a state or It is still to a principle his In each the desire in is one that arises bad or that to the of as desires as Plato describes them social and and in the city by making the citizens pursue satisfaction and in defiance of But Plato takes such desires to be part of human non-necessary pleasures simply since or from sex or drink still that are natural for human They are rather from or that are shameful and lawless in no such thing as with at the time, in the way, for the to In each lawless pleasures natural If we believe an that in the even of How does the greed by the denizens of the city turn into the lawless desires of the To this we need to understand how our desire for unnecessary pleasures a tyrannical pursuit of lawless and pleasures. The nature of non-necessary desires suggests that they be Indeed, on conception of the satisfaction of all desires would put an to and so the tyrant will his appetites to grow as large and as while that he has the power to satisfy them This is the best life, to one desire has been we to want and we to be for and more extreme of Once from restraint, appetitive desires in a This manifests as a for and of ones that in and In the of the tyrant, Plato notes that that are latecomers outdo the older ones and steal away their (IX 574a). Those who their non-necessary appetites will and need to the they since no not just people who each in other but also pleasures Plato thus an internal that leads us to seek of enjoyment in of and where the pursuit of leads us from necessary and to unnecessary and to the pursuit of lawless pleasures. In the absence of rational restraint and a sense of shame, we will start enjoying that are necessary natural for human This suggests that human has the potential to take us all the way to the tyrant's lawless life. 'the of this life, not in the of a mind there is no such as is of in the of the can a man any more whose are at an than whose and are at a is a of the from one object to the of the being still but the way to the The is, That the object of is not to enjoy and for one of but to for the way of his desire that I put for the inclination of all mankind, a and desire of that in And the of is not always that a man for a more that he has already or that he be with a moderate but because he the power and to which he without the of more' To then, human and ambition is not a that we seek to others and get more and more', as Glaucon but rather an expression of the that we not have enjoyment of the that we already In we lack for the thus the Republic a people in the state of nature reason like Plato's resources as a against an they been of they could have been with a But since they can't the to their desires will be and To Plato's we all seek more and more because we want to do better than our not because we are we will what we The of and its a part in the of the While his pursuit of appetitive the tyrant to his and while the need for makes him the law, the tyrant's is not the tyrant, the law and off all and that him is a way of his and so to everyone – citizens he in the pursuit of The tyrant is driven by appetites by and madness, but his the democratic man, he would not be to have his appetites since that is in if not always in with as much and as good for others. To the tyrant's any on his greed is an a that he is not It is only when he is the law – a rather than a – that the tyrant will have the complete from restraint that to his tyrannical mind makes him a not to the laws that to make the lives of the It is at this point to the tyrant's to see how he from his The tyrant is in a in each son a character that is to that of his These the of earlier as well as the by them in the They also the social in the city – the presence of and or the presence of a of as Plato That there are of vice is already at the of book the analysis of justice as Socrates observes that this should an into of vice there the point in our it to that there is one form of virtue and an of of vice, of which are Since that there are of soul as there are of political – namely and – they must study each in with the The analysis is while Socrates his for the in and only up at the start of book The best is the one by one person or a of or If this is the correct form of all the others are in some In the and the character are and the and the man, and the democratic man, and tyranny and the The tyrant, who embodies the worst kind of vice, is thus at the of a of Plato's about the of vice and the of Plato from in of as of rather than or the The are but the that the worst kind of vice is with lawless desires suggests that there could be no way of enjoying them, and so – by – no mean of which tyranny would be the state. Plato for each of the of the into may be an of of vice, but the of are still and to – in the form of justice – is rule by and vice the corruption of rational This corruption of reason with the of the a of and as well as in He is the son of an in a city that well governed, and up between the of his and the rest of the which him away from moderation and father leads a private life and doesn't when he is whether in private or in in the As a he is put at a The is by and him for son that his father is too and all the other things that over and over in such As a the is in father the rational part of his soul and makes it the other the and appetitive What the comes to is that in the city who do their own are and held to be of and so he as a to Since he is not a bad man by but bad Plato that he in the and the rule of himself to the part – the and He becomes and and the for to a pursuit of of whether we or more on those who such than those on which they are and so a will against the city like a against a all his even his life' The is the He with as his father suffers a of The to his all When his bear against him in he up put to or or The at to follow in his father's now him by he to making and, by and he The desires not as a to the satisfaction of his but rather as an against the of He the appetitive and part on the it up as a it with and and it with not because he seeks from the satisfaction of his appetitive which he seeks to and to the of The man is a he wants for the power and that it represents when it not for the it when In this the",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/phpe.12129",
+"source": {
+"display_name": "Philosophical Perspectives"
+}
+}
+},
+{
+"id": "https://openalex.org/W837159026",
+"title": "Felony-Murder Rule a Doctrine at Constitutional Crossroads",
+"publication_year": 1985,
+"cited_by_count": 15,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nelson E. Roth"
+}
+},
+{
+"author": {
+"display_name": "Scott E. Sundby"
+}
+}
+],
+"abstract": "Strict Criminal Liability and the United States Constitution: Substantive Criminal Law Due Process, 24 WAYNE L. REV.1571, 1578 (1978) (felony murder as example of vicarious liability that \"entail[s] the heaviest penalties\"); G. FLETCHER, RE-THINKING CRIMINAL LAW 276-85 (1978) (felony-murder rule as a \"formal test of liability\"); Jeffries & Stephan, Defenses, Presumptions, and Burden of Proof in the Criminal Law, 88 YALE LJ. 1325, 1383-87 (1979) (felony murder used to illustrate problems with proof beyond a reasonable doubt requirement).6 Only three states no longer use the felony-murder rule.MODEL PENAL CODE § 210.2 commentary at 40 (Official Draft 1980). Kentucky and Hawaii have abolished the rule by statute.HAWAII REV.STAT.§ § 707-701 (1972); Ky.REV.STAT.§ 507.020 (1975). Michigan has eliminated the rule by judicial decision. People v. Aaron, 409 Mich.672, 299 N.W.2d 304 (1980).7 Ohio has limited the rule's operation to involuntary manslaughter.OHIO REV.CODE ANN.§ 2903.04 (Page 1982). Ohio, however, has retained the doctrine of \"imputed intent,\" which operates similarly to the felony-murder rule by presuming that an individual who joins another in committing a violent crime has agreed to all acts neces-446 FELONY-MURDER RULE attempts to mitigate the rule's harshness, however, have been legitimately criticized because \"they do not resolve [the rule's] essential illogic.\" 9 Limiting the scope of the rule's operation, for instance, merely increases the probability that defendants convicted under the rule are guilty of some form of homicide. Our criminal justice system, however, does not purport to convict on the basis of a mere probability of guilt; rather, it requires the jury to find guilt beyond a reasonable doubt.' 0 Moreover, because of difficulties of proof, the affirmative defenses have proved to be of little practical value to defendants charged with felony murder.\"IThe United States thus remains virtually the only western country still recognizing a rule sary to carry out the crime. See, e.g., State v. Lockett, 49 Ohio St. 2d 48, 358 N.E.2d 1062 (1976), rev'd on other grounds 438 U.S. 586 (1978). See also Taylor v. Superior Court, 3 Cal.3d 578, 582, 477 P.2d 131, 133, 91 Cal. Rptr.275, 177 (1970). Commonly used restrictions include: enumerating the felonies which invoke the rule, limiting the rule to felonies that are dangerous to life, requiring proximate causation, and downgrading the offense of felony murder. Adlerstein, Felony-Murder in the New Criminal Codes, 4 AM.J. CRIM.L. 249, 251-57 (1975-76); see also MODEL PENAL CODE § 210.2 commentary at 33-36 (Official Draft 1980); People v. Aaron, 409 Mich.672, 699-700, 299 N.W.2d 304, 312-16 (1980). The Model Penal Code would establish a rebuttable presumption of recklessness and indifference where a killing occurred during the commission of one of the enumerated felonies.MODEL PENAL CODE § 210.2(1)(b) (Official Draft 1980). Only New Hampshire, however, has adopted the rebuttable presumption formulation.N.H.REV.STAT.ANN.§ 630: I-b (1974). For a discussion of the Model Penal Code formulation, see infra notes 147-77 and accompanying text.8 1985]16 The Supreme Court has not directly addressed the constitutionality of the felony-murder rule. In Lockett v. Ohio, 438 U.S. 586, 602 (1978), ChiefJustice Burger, joined by three other Justices, stated: \"That states have authority to make aiders and abettors equally responsible, as a matter of law, with principles, or to enact felony-murder statutes is beyond constitutional challenge.\" ChiefJustice Burger's dicta, however, was undermined in Enmund v. Florida, 458 U.S. 782 (1982), where the Court held that imposing the death penalty on a nontriggerman for felony murder violated the eighth amendment. See infra notes 180-212 and accompanying text.17 Morris, The Felon's Responsibility for the Lethal Acts of Others, 105 U. PA.L. REV.50, 58 (1956). Morris cites Lord Dacre's case, Moore 86, 72 Eng. Rep. 458 (K.B. 1535), for this proposition.18 See Recent Development, Criminal Law: Felony-Murder Rule-Felon's Responsibility for Death of Accomplice, 65 COLUM.L. REV.1496, 1496 n.2 (1965).19 M. FOSTER, DISCOURSE OF HOMICIDE 258 (1762).20 G. FLETCHER, supra note 5, at 278-83. According to Fletcher, Foster's theory of \"transferred felonious intent\" was expounded upon by Blackstone and East into the felony-murder rule later adopted by American legislatures. Id. at 283. Fletcher sees Coke, Hale, and Hawkins as concerned with the excuse of per infortunium for unlawful acts, and not with the idea of underlying felonious intent as a basis for murder. Id. at 278-82.1985] 23 See MODEL PENAL CODE § 210.2 commentary at 31 n.74 (Official Draft 1980).24 Note, State v. Jackson: A Solution to the Felony-Murder Rule Dilemma, 9 N.M.L. REV.433, 440 (1979). See also People v. Washington, 62 Cal.2d 777, 781,402 P.2d 130, 133, 44 Cal. Rptr.442, 445 (1965) (\"purpose of felony-murder rule is to deter felons from killing negligently or accidentally by holding them strictly responsible for killings they commit\").25 Adlerstein, supra note 7, at 250. 26 Still the law is intelligible as it stands.... Now, if experience shows, or is deemed by the law-maker to show, that 450 [Vol.70:446 ded the caveat that \"I do not. .., however, mean to argue that the [",
+"primary_location": {
+"landing_page_url": "https://repository.law.miami.edu/cgi/viewcontent.cgi?article=1672&context=fac_articles",
+"source": {
+"display_name": "Cornell law review/The Cornell law quarterly"
+}
+}
+},
+{
+"id": "https://openalex.org/W2991753696",
+"title": "Vioent Crimes, Economic Development and the Morality of Capital Punisment in Nigeria: A Retentionist Perspevtive",
+"publication_year": 2011,
+"cited_by_count": 14,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Edward Uzoma Ezedike"
+}
+}
+],
+"abstract": "Violent crimes such as murder, armed robbery, kidnapping and terrorism are the cruelest, most inhuman and disparaging crimes plaguing Nigeria today. Lately, kidnapping and terrorism have taken the centre stage leading to horrible bloodshed and serious economic set-backs. For this reason, many civilized nations governed by law impose the severest punishment  death penalty  on such heinous crimes. The paper examines the abolitionist and retentionist arguments on capital punishment, showing how issues raised by the opposing viewpoints could be used to reform the criminal justice administration in Nigeria. Particularly, the paper challenges the anchorage of abolitionist argument on the perceived failure of capital punishment to deter criminality, showing that there is yet no empirical basis for such a lofty conclusion. Besides, the work broadens the logic of contemporary capital punishment debate beyond the issue of right to life argument of most human rights activists, positing that the philosophy behind this mode of punishment is theoretically and practically  complementary with human rights defence. As a way forward, it makes a case for a selective retention of death penalty in Nigerias penal system in cases of culpable or intentional homicide which is currently on the increase. Keywords : Crime, capital, punishment, criminal, law, development",
+"primary_location": {
+"landing_page_url": "https://www.ajol.info/index.php/jorind/article/view/92649",
+"source": {
+"display_name": "Journal of Research in National Development"
+}
+}
+},
+{
+"id": "https://openalex.org/W3201470811",
+"title": "Death Penalty Statutes and Murder Rates: Evidence From Synthetic Controls",
+"publication_year": 2021,
+"cited_by_count": 12,
+"doi": "https://doi.org/10.1111/jels.12291",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brett Parker"
+}
+}
+],
+"abstract": "Public debates over the death penalty in the U.S. have long focused on the punishment's putative deterrent effect. Unsurprisingly, numerous scholars have sought to determine (1) whether the penalty in fact prevents murders, and (2) how many murders it prevents. However, these efforts have deployed a fairly homogeneous set of methodological techniques—primarily OLS and two‐stage least squares with instrumental variables. This article breaks from that tradition by using synthetic controls to assess the deterrent capacity of capital punishment. Applying this technique using seven states that recently abolished the death penalty and 29 states that retained the punishment during the same period, I find no evidence that the presence of a capital punishment statute in a state is sufficient to deter murders. These results are robust to numerous alternative specifications; they also persist when I use stranger homicides—which are theoretically more susceptible to deterrence—as the dependent variable.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/jels.12291",
+"source": {
+"display_name": "Journal of Empirical Legal Studies"
+}
+}
+}
+]
+}

@@ -1,0 +1,2248 @@
+{
+"question": "Does the ego depletion effect replicate?",
+"terms": [
+"ego",
+"depletion",
+"replicate"
+],
+"required": [
+"ego",
+"depletion",
+"replicate"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2499154041",
+"title": "A Multilab Preregistered Replication of the Ego-Depletion Effect",
+"publication_year": 2016,
+"cited_by_count": 1309,
+"doi": "https://doi.org/10.1177/1745691616652873",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Martin S. Hagger"
+}
+},
+{
+"author": {
+"display_name": "Nikos L. D. Chatzisarantis"
+}
+},
+{
+"author": {
+"display_name": "Hanna Alberts"
+}
+},
+{
+"author": {
+"display_name": "Calvin Octavianus Anggono"
+}
+},
+{
+"author": {
+"display_name": "Cédric Batailler"
+}
+},
+{
+"author": {
+"display_name": "Angela R. Birt"
+}
+},
+{
+"author": {
+"display_name": "Ralf Brand"
+}
+},
+{
+"author": {
+"display_name": "Muriele Brand"
+}
+},
+{
+"author": {
+"display_name": "Gene Brewer"
+}
+},
+{
+"author": {
+"display_name": "Sabrina D. Bruyneel"
+}
+}
+],
+"abstract": "Good self-control has been linked to adaptive outcomes such as better health, cohesive personal relationships, success in the workplace and at school, and less susceptibility to crime and addictions. In contrast, self-control failure is linked to maladaptive outcomes. Understanding the mechanisms by which self-control predicts behavior may assist in promoting better regulation and outcomes. A popular approach to understanding self-control is the strength or resource depletion model. Self-control is conceptualized as a limited resource that becomes depleted after a period of exertion resulting in self-control failure. The model has typically been tested using a sequential-task experimental paradigm, in which people completing an initial self-control task have reduced self-control capacity and poorer performance on a subsequent task, a state known as ego depletion Although a meta-analysis of ego-depletion experiments found a medium-sized effect, subsequent meta-analyses have questioned the size and existence of the effect and identified instances of possible bias. The analyses served as a catalyst for the current Registered Replication Report of the ego-depletion effect. Multiple laboratories (k = 23, total N = 2,141) conducted replications of a standardized ego-depletion protocol based on a sequential-task paradigm by Sripada et al. Meta-analysis of the studies revealed that the size of the ego-depletion effect was small with 95% confidence intervals (CIs) that encompassed zero (d = 0.04, 95% CI [-0.07, 0.15]. We discuss implications of the findings for the ego-depletion effect and the resource depletion model of self-control.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/1745691616652873",
+"source": {
+"display_name": "Perspectives on Psychological Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3014898655",
+"title": "A Multilab Replication of the Ego Depletion Effect",
+"publication_year": 2020,
+"cited_by_count": 224,
+"doi": "https://doi.org/10.1177/1948550619887702",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Junhua Dang"
+}
+},
+{
+"author": {
+"display_name": "Paul Alan Barker"
+}
+},
+{
+"author": {
+"display_name": "Anna Baumert"
+}
+},
+{
+"author": {
+"display_name": "Margriet Bentvelzen"
+}
+},
+{
+"author": {
+"display_name": "Elliot T. Berkman"
+}
+},
+{
+"author": {
+"display_name": "Nita Buchholz"
+}
+},
+{
+"author": {
+"display_name": "Jacek Buczny"
+}
+},
+{
+"author": {
+"display_name": "Zhansheng Chen"
+}
+},
+{
+"author": {
+"display_name": "Valeria De Cristofaro"
+}
+},
+{
+"author": {
+"display_name": "Lianne P. de Vries"
+}
+}
+],
+"abstract": "There is an active debate regarding whether the ego depletion effect is real. A recent preregistered experiment with the Stroop task as the depleting task and the antisaccade task as the outcome task found a medium-level effect size. In the current research, we conducted a preregistered multilab replication of that experiment. Data from 12 labs across the globe (N = 1,775) revealed a small and significant ego depletion effect, d = 0.10. After excluding participants who might have responded randomly during the outcome task, the effect size increased to d = 0.16. By adding an informative, unbiased data point to the literature, our findings contribute to clarifying the existence, size, and generality of ego depletion.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/1948550619887702",
+"source": {
+"display_name": "Social Psychological and Personality Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2896535558",
+"title": "Ego Depletion Replication",
+"publication_year": 2016,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.17605/osf.io/stcr2",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael James Ireland"
+}
+},
+{
+"author": {
+"display_name": "Roy Feger"
+}
+},
+{
+"author": {
+"display_name": "Mariusz Wasilewicz"
+}
+}
+],
+"abstract": "We plan to replicate the large-N, multi-site replication by Hagger and Chatzisarantis (2016) with the addition of a third experimental condition that conforms to the prescription of Baumeister and Vohs (2016). This includes using non-computerised depletion task that invoked gross motor movements, and involves the formation and inhibition of habitual responses.",
+"primary_location": {
+"landing_page_url": "https://osf.io/stcr2",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W3138520048",
+"title": "Ego Depletion Multisite Replication",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.17605/osf.io/4yjph",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kathleen D. Vohs"
+}
+},
+{
+"author": {
+"display_name": "Brandon J. Schmeichel"
+}
+},
+{
+"author": {
+"display_name": "Anna J Finley"
+}
+}
+],
+"abstract": "Paradigmatic depletion replication project",
+"primary_location": {
+"landing_page_url": "https://osf.io/952mv",
+"source": {
+"display_name": "OSF Preprints (OSF Preprints)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4241098180",
+"title": "Ego depletion",
+"publication_year": 2018,
+"cited_by_count": 88,
+"doi": "https://doi.org/10.4324/9781315175775-1",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+},
+{
+"author": {
+"display_name": "Ellen Bratslavsky"
+}
+},
+{
+"author": {
+"display_name": "Mark Muraven"
+}
+},
+{
+"author": {
+"display_name": "Dianne M. Tice"
+}
+}
+],
+"abstract": "Choice, active response, self-regulation, and other volition may all draw on a common inner resource. In Experiment 1, people who forced themselves to eat radishes instead of tempting chocolates subsequently quit faster on unsolvable puzzles than people who had not had to exert self-control over eating. In Experiment 2, making a meaningful personal choice to perform attitude-relevant behavior caused a similar decrement in persistence. In Experiment 3, suppressing emotion led to a subsequent drop in performance of solvable anagrams. In Experiment 4, an initial task requiring high self-regulation made people more passive (i.e., more prone to favor the passive-response option). These results suggest that the self’s capacity for active volition is limited and that a range of seemingly different, unrelated acts share a common resource.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781315175775-1",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2125068113",
+"title": "Self‐Regulation, Ego Depletion, and Motivation",
+"publication_year": 2007,
+"cited_by_count": 2115,
+"doi": "https://doi.org/10.1111/j.1751-9004.2007.00001.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+},
+{
+"author": {
+"display_name": "Kathleen D. Vohs"
+}
+}
+],
+"abstract": "Motivation is underappreciated in self‐regulation theories (as is true in social personality psychology at large). This paper reviews the role of motivation in the context of the strength, or limited‐resource, model of self‐control in several domains. Sacrificing one desire in order to pursue another is more difficult when the incipient response is strongly motivated, a notion that highlights the struggle between urges and restraints. A reduction in ego resources can be temporarily overcome by strong motivation – nevertheless, ego depletion is not solely a loss of motivation: Recent experiments indicate that regulatory resources are rooted in physical energy stores. Motivational conflicts, especially the clash between selfish motives and behaviors that promote social acceptance, set the stage for the necessity of self‐regulation and the circumstances in which ego depletion is most likely.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1751-9004.2007.00001.x",
+"source": {
+"display_name": "Social and Personality Psychology Compass"
+}
+}
+},
+{
+"id": "https://openalex.org/W2078057515",
+"title": "Self-regulation, ego depletion, and inhibition",
+"publication_year": 2014,
+"cited_by_count": 482,
+"doi": "https://doi.org/10.1016/j.neuropsychologia.2014.08.012",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.neuropsychologia.2014.08.012",
+"source": {
+"display_name": "Neuropsychologia"
+}
+}
+},
+{
+"id": "https://openalex.org/W2123817056",
+"title": "Ego depletion: Is the active self a limited resource?",
+"publication_year": 1998,
+"cited_by_count": 6707,
+"doi": "https://doi.org/10.1037/0022-3514.74.5.1252",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+},
+{
+"author": {
+"display_name": "Ellen Bratslavsky"
+}
+},
+{
+"author": {
+"display_name": "Mark Muraven"
+}
+},
+{
+"author": {
+"display_name": "Dianne M. Tice"
+}
+}
+],
+"abstract": "Choice, active response, self-regulation, and other volition may all draw on a common inner resource. In Experiment 1, people who forced themselves to eat radishes instead of tempting chocolates subsequently quit faster on unsolvable puzzles than people who had not had to exert self-control over eating. In Experiment 2, making a meaningful personal choice to perform attitude-relevant behavior caused a similar decrement in persistence. In Experiment 3, suppressing emotion led to a subsequent drop in performance of solvable anagrams. In Experiment 4, an initial task requiring high self-regulation made people more passive (i.e., more prone to favor the passive-response option). These results suggest that the self's capacity for active volition is limited and that a range of seemingly different, unrelated acts share a common resource.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/0022-3514.74.5.1252",
+"source": {
+"display_name": "Journal of Personality and Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2780490182",
+"title": "Multilab replication: Ego depletion with Stroop as the depleting task",
+"publication_year": 2017,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.17605/osf.io/hr2qw",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mauro Giacomantonio"
+}
+},
+{
+"author": {
+"display_name": "Jiaxin Shi"
+}
+},
+{
+"author": {
+"display_name": "Livingston, Jordan"
+}
+},
+{
+"author": {
+"display_name": "Florian Lange"
+}
+},
+{
+"author": {
+"display_name": "Buczny, Jacek"
+}
+},
+{
+"author": {
+"display_name": "Thomas Kubiak"
+}
+},
+{
+"author": {
+"display_name": "Junhua Dang"
+}
+},
+{
+"author": {
+"display_name": "Berkman, Elliot"
+}
+},
+{
+"author": {
+"display_name": "Barker, Paul"
+}
+},
+{
+"author": {
+"display_name": "Mario Wenzel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://osf.io/hr2qw/",
+"source": {
+"display_name": "OSF Preprints (OSF Preprints)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2794580436",
+"title": "Is Ego Depletion Real? An Analysis of Arguments",
+"publication_year": 2018,
+"cited_by_count": 487,
+"doi": "https://doi.org/10.1177/1088868318762183",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Malte Friese"
+}
+},
+{
+"author": {
+"display_name": "David D. Loschelder"
+}
+},
+{
+"author": {
+"display_name": "Karolin Gieseler"
+}
+},
+{
+"author": {
+"display_name": "Julius Frankenbach"
+}
+},
+{
+"author": {
+"display_name": "Michael Inzlicht"
+}
+}
+],
+"abstract": "An influential line of research suggests that initial bouts of self-control increase the susceptibility to self-control failure (ego depletion effect). Despite seemingly abundant evidence, some researchers have suggested that evidence for ego depletion was the sole result of publication bias and p-hacking, with the true effect being indistinguishable from zero. Here, we examine (a) whether the evidence brought forward against ego depletion will convince a proponent that ego depletion does not exist and (b) whether arguments that could be brought forward in defense of ego depletion will convince a skeptic that ego depletion does exist. We conclude that despite several hundred published studies, the available evidence is inconclusive. Both additional empirical and theoretical works are needed to make a compelling case for either side of the debate. We discuss necessary steps for future work toward this aim.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/1088868318762183",
+"source": {
+"display_name": "Personality and Social Psychology Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W7160480298",
+"title": "Multilab replication: Ego depletion with Stroop as the depleting task",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": null,
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiaxin Shi"
+}
+},
+{
+"author": {
+"display_name": "Jacek Buczny"
+}
+},
+{
+"author": {
+"display_name": "Valeria De Cristofaro"
+}
+},
+{
+"author": {
+"display_name": "Lile Jia"
+}
+},
+{
+"author": {
+"display_name": "Joshua Pearman"
+}
+},
+{
+"author": {
+"display_name": "Junhua Dang"
+}
+},
+{
+"author": {
+"display_name": "Timur Sevincer"
+}
+},
+{
+"author": {
+"display_name": "Elliot Berkman"
+}
+},
+{
+"author": {
+"display_name": "Rita M. Ludwig"
+}
+},
+{
+"author": {
+"display_name": "Nita Buchholz"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://osf.io/3txav",
+"source": {
+"display_name": "OSF Preprints (OSF Preprints)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3201934522",
+"title": "Self-Control, Ego Depletion, and Social Psychology’s Replication Crisis",
+"publication_year": 2019,
+"cited_by_count": 48,
+"doi": "https://doi.org/10.31234/osf.io/uf3cn",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+}
+],
+"abstract": "Provides Baumeister's perspective on ego depletion and its status in the context of psychology's replication crisis. Reviews history, controversy, evidence.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.31234/osf.io/uf3cn",
+"source": {
+"display_name": "PsyArXiv (OSF Preprints)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1988113868",
+"title": "Choice and Ego-Depletion: The Moderating Role of Autonomy",
+"publication_year": 2006,
+"cited_by_count": 727,
+"doi": "https://doi.org/10.1177/0146167206288008",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Arlen C. Moller"
+}
+},
+{
+"author": {
+"display_name": "Edward L. Deci"
+}
+},
+{
+"author": {
+"display_name": "Richard M. Ryan"
+}
+}
+],
+"abstract": "The self-regulatory strength model maintains that all acts of self-regulation, self-control, and choice result in a state of fatigue called ego-depletion. Self-determination theory differentiates between autonomous regulation and controlled regulation. Because making decisions represents one instance of self-regulation, the authors also differentiate between autonomous choice and controlled choice. Three experiments support the hypothesis that whereas conditions representing controlled choice would be egodepleting, conditions that represented autonomous choice would not. In Experiment 3, the authors found significant mediation by perceived self-determination of the relation between the choice condition (autonomous vs. controlled) and ego-depletion as measured by performance.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0146167206288008",
+"source": {
+"display_name": "Personality and Social Psychology Bulletin"
+}
+}
+},
+{
+"id": "https://openalex.org/W2105687755",
+"title": "Anxiety, Ego Depletion, and Sports Performance",
+"publication_year": 2012,
+"cited_by_count": 239,
+"doi": "https://doi.org/10.1123/jsep.34.5.580",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chris Englert"
+}
+},
+{
+"author": {
+"display_name": "Alex Bertrams"
+}
+}
+],
+"abstract": "In the present article, we analyzed the role of self-control strength and state anxiety in sports performance. We tested the hypothesis that self-control strength and state anxiety interact in predicting sports performance on the basis of two studies, each using a different sports task (Study 1: performance in a basketball free throw task, N = 64; Study 2: performance in a dart task, N = 79). The patterns of results were as expected in both studies: Participants with depleted self-control strength performed worse in the specific tasks as their anxiety increased, whereas there was no significant relation for participants with fully available self-control strength. Furthermore, different degrees of available self-control strength did not predict performance in participants who were low in state anxiety, but did in participants who were high in state anxiety. Thus increasing self-control strength could reduce the negative anxiety effects in sports and improve athletes' performance under pressure.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1123/jsep.34.5.580",
+"source": {
+"display_name": "Journal of Sport and Exercise Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2751243320",
+"title": "The Ego Could Be Depleted, Providing Initial Exertion Is Depleting: A Preregistered Experiment of the Ego Depletion Effect",
+"publication_year": 2017,
+"cited_by_count": 74,
+"doi": "https://doi.org/10.1027/1864-9335/a000308",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Junhua Dang"
+}
+},
+{
+"author": {
+"display_name": "Ying Liu"
+}
+},
+{
+"author": {
+"display_name": "Xiaoping Liu"
+}
+},
+{
+"author": {
+"display_name": "Lihua Mao"
+}
+}
+],
+"abstract": "The ego depletion effect has been examined by over 300 independent studies during the past two decades. Despite its pervasive influence, recently this effect has been severely challenged and asserted to be a fake. Based on an up-to-date meta-analysis that examined the effectiveness of each frequently used depleting task, we preregistered the current experiment with the aim to examine whether there would be an ego depletion effect when the Stroop task is used as the depleting task. The results demonstrated a significant ego depletion effect. The current research highlights the importance of the depleting task’s effectiveness. That is to say, the “ego” could be “depleted,” but only when initial exertion is “depleting.”",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1027/1864-9335/a000308",
+"source": {
+"display_name": "Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1992322615",
+"title": "Ostracism and Ego Depletion: The Strains of Silence",
+"publication_year": 2001,
+"cited_by_count": 194,
+"doi": "https://doi.org/10.1177/0146167201279008",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Natalie J. Ciarocco"
+}
+},
+{
+"author": {
+"display_name": "Kristin L. Sommer"
+}
+},
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+}
+],
+"abstract": "Two studies examined whether ostracizing someone depletes psychological resources in the ostracizer. In Study 1, people who followed instructions to avoid conversation with a confederate for 3 minutes later showed decrements in persistence on unsolvable problems. In Study 2, ostracizers showed subsequent impairments in physical stamina on a handgrip task. Although ostracism affected mood too, mood did not appear to mediate the main findings. Past work has shown that ostracism has negative consequences for the victim, but the present results indicate that ostracism has a harmful impact on the ostracizer too.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0146167201279008",
+"source": {
+"display_name": "Personality and Social Psychology Bulletin"
+}
+}
+},
+{
+"id": "https://openalex.org/W2476382243",
+"title": "Introduction to a Registered Replication Report on Ego Depletion",
+"publication_year": 2016,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1177/1745691616652871",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alex O. Holcombe"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/1745691616652871",
+"source": {
+"display_name": "Perspectives on Psychological Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2604804505",
+"title": "Challenges to Ego-Depletion Research Go beyond the Replication Crisis: A Need for Tackling the Conceptual Crisis",
+"publication_year": 2017,
+"cited_by_count": 166,
+"doi": "https://doi.org/10.3389/fpsyg.2017.00568",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Lurquin"
+}
+},
+{
+"author": {
+"display_name": "Akira Miyake"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fpsyg.2017.00568",
+"source": {
+"display_name": "Frontiers in Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1967979063",
+"title": "Ego depletion by response exaggeration",
+"publication_year": 2005,
+"cited_by_count": 103,
+"doi": "https://doi.org/10.1016/j.jesp.2005.02.005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brandon J. Schmeichel"
+}
+},
+{
+"author": {
+"display_name": "Heath A. Demaree"
+}
+},
+{
+"author": {
+"display_name": "Jennifer L. Robinson"
+}
+},
+{
+"author": {
+"display_name": "Jie Pu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jesp.2005.02.005",
+"source": {
+"display_name": "Journal of Experimental Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2189246575",
+"title": "Ego Depletion: Theory and Evidence",
+"publication_year": 2012,
+"cited_by_count": 97,
+"doi": "https://doi.org/10.1093/oxfordhb/9780195399820.013.0007",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark Muraven"
+}
+}
+],
+"abstract": "Self-control all too often fails. Despite people's best intentions and considerable negative outcomes, people often find themselves at the losing end of resisting temptation, combating urges, and changing their behavior. One reason for these failures may be that exerting self-control depletes a limited resource (ego depletion) that is necessary for the success of self-control. Hence, after exerting self-control individuals are less able to resist temptations, fight urges, or stop a behavior, which results in a loss of self-control. This chapter reviews the evidence for this theory in a wide variety of domains and examines what behaviors appear to deplete ego strength and how depletion affects behavior. A comprehensive theory that examines how depletion operates is put forth and this theory is used to examine some factors that might moderate the depletion effect.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/oxfordhb/9780195399820.013.0007",
+"source": {
+"display_name": "Oxford University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1989768409",
+"title": "Is ego depletion too incredible? Evidence for the overestimation of the depletion effect",
+"publication_year": 2013,
+"cited_by_count": 137,
+"doi": "https://doi.org/10.1017/s0140525x13000952",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Evan C. Carter"
+}
+},
+{
+"author": {
+"display_name": "Michael E. McCullough"
+}
+}
+],
+"abstract": "The depletion effect, a decreased capacity for self-control following previous acts of self-control, is thought to result from a lack of necessary psychological/physical resources (i.e., \"ego depletion\"). Kurzban et al. present an alternative explanation for depletion; but based on statistical techniques that evaluate and adjust for publication bias, we question whether depletion is a real phenomenon in need of explanation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s0140525x13000952",
+"source": {
+"display_name": "Behavioral and Brain Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2507100460",
+"title": "Addiction, Responsibility, and Ego Depletion",
+"publication_year": 2011,
+"cited_by_count": 79,
+"doi": "https://doi.org/10.7551/mitpress/8681.003.0006",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Neil L. Levy"
+}
+}
+],
+"abstract": "This chapter discusses the extent of an addict’s responsibility in drug-related behavior. It is argued that addicts cannot be held responsible for the range of activities in which they must engage in order to procure, prepare, and consume drugs, at least with regard to much of the behavior. Consequently, the view that addictive behavior is not responsible behavior is also defended here. Currently, there exists two influential ways of understanding responsibility for addictive behavior. According to the moral model, addictive behavior is under the control of the agent; the behavior is considered normal, but the goal of the behavior is abnormal. The second model is the medical or scientific model, which posits that addictive behavior is grossly abnormal and, therefore, not responsible behavior. The account of addiction offered in the chapter differs from that offered by most proponents of this view.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7551/mitpress/8681.003.0006",
+"source": {
+"display_name": "The MIT Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2604293295",
+"title": "An updated meta-analysis of the ego depletion effect",
+"publication_year": 2017,
+"cited_by_count": 231,
+"doi": "https://doi.org/10.1007/s00426-017-0862-x",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Junhua Dang"
+}
+}
+],
+"abstract": "The ego depletion effect is one of the most famous phenomena in social psychology. A recent meta-analysis showed that after accounting for small-studies effects by using a newly developed method called PET-PEESE, the ego depletion effect was indistinguishable from zero. However, it is too early to draw such rushing conclusion because of the inappropriate usage of PET-PEESE. The current paper reported a stricter and updated meta-analysis of ego depletion by carefully inspecting problems in the previous meta-analysis, including new studies not covered by it, and testing the effectiveness of each depleting task. The results suggest that attention video should be an ineffective depleting task, whereas emotion video should be the most effective one. Future studies are needed to confirm the effectiveness of each depletion task revealed by the current meta-analysis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00426-017-0862-x",
+"source": {
+"display_name": "Psychological Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W3119325546",
+"title": "A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect",
+"publication_year": 2021,
+"cited_by_count": 294,
+"doi": "https://doi.org/10.1177/0956797621989733",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kathleen D. Vohs"
+}
+},
+{
+"author": {
+"display_name": "Brandon J. Schmeichel"
+}
+},
+{
+"author": {
+"display_name": "Sophie Lohmann"
+}
+},
+{
+"author": {
+"display_name": "Quentin F. Gronau"
+}
+},
+{
+"author": {
+"display_name": "Anna J Finley"
+}
+},
+{
+"author": {
+"display_name": "Sarah E. Ainsworth"
+}
+},
+{
+"author": {
+"display_name": "Jessica L. Alquist"
+}
+},
+{
+"author": {
+"display_name": "Michael D. Baker"
+}
+},
+{
+"author": {
+"display_name": "Ambra Brizi"
+}
+},
+{
+"author": {
+"display_name": "Angelica Bunyi"
+}
+}
+],
+"abstract": "We conducted a preregistered multilaboratory project (k = 36; N = 3,531) to assess the size and robustness of ego-depletion effects using a novel replication method, termed the paradigmatic replication approach. Each laboratory implemented one of two procedures that was intended to manipulate self-control and tested performance on a subsequent measure of self-control. Confirmatory tests found a nonsignificant result (d = 0.06). Confirmatory Bayesian meta-analyses using an informed-prior hypothesis (δ = 0.30, SD = 0.15) found that the data were 4 times more likely under the null than the alternative hypothesis. Hence, preregistered analyses did not find evidence for a depletion effect. Exploratory analyses on the full sample (i.e., ignoring exclusion criteria) found a statistically significant effect (d = 0.08); Bayesian analyses showed that the data were about equally likely under the null and informed-prior hypotheses. Exploratory moderator tests suggested that the depletion effect was larger for participants who reported more fatigue but was not moderated by trait self-control, willpower beliefs, or action orientation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0956797621989733",
+"source": {
+"display_name": "Psychological Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2060763381",
+"title": "Ego depletion and the strength model of self-control: A meta-analysis.",
+"publication_year": 2010,
+"cited_by_count": 2755,
+"doi": "https://doi.org/10.1037/a0019486",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Martin S. Hagger"
+}
+},
+{
+"author": {
+"display_name": "Chantelle Wood"
+}
+},
+{
+"author": {
+"display_name": "Chris Stiff"
+}
+},
+{
+"author": {
+"display_name": "Nikos L. D. Chatzisarantis"
+}
+}
+],
+"abstract": "According to the strength model, self-control is a finite resource that determines capacity for effortful control over dominant responses and, once expended, leads to impaired self-control task performance, known as ego depletion. A meta-analysis of 83 studies tested the effect of ego depletion on task performance and related outcomes, alternative explanations and moderators of the effect, and additional strength model hypotheses. Results revealed a significant effect of ego depletion on self-control task performance. Significant effect sizes were found for ego depletion on effort, perceived difficulty, negative affect, subjective fatigue, and blood glucose levels. Small, nonsignificant effects were found for positive affect and self-efficacy. Moderator analyses indicated minimal variation in the effect across sphere of depleting and dependent task, frequently used depleting and dependent tasks, presentation of tasks as single or separate experiments, type of dependent measure and control condition task, and source laboratory. The effect size was moderated by depleting task duration, task presentation by the same or different experimenters, intertask interim period, dependent task complexity, and use of dependent tasks in the choice and volition and cognitive spheres. Motivational incentives, training on self-control tasks, and glucose supplementation promoted better self-control in ego-depleted samples. Expecting further acts of self-control exacerbated the effect. Findings provide preliminary support for the ego-depletion effect and strength model hypotheses. Support for motivation and fatigue as alternative explanations for ego depletion indicate a need to integrate the strength model with other theories. Findings provide impetus for future investigation testing additional hypotheses and mechanisms of the ego-depletion effect.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/a0019486",
+"source": {
+"display_name": "Psychological Bulletin"
+}
+}
+},
+{
+"id": "https://openalex.org/W2898032656",
+"title": "The Neuroscience of “Ego Depletion”",
+"publication_year": 2016,
+"cited_by_count": 33,
+"doi": "https://doi.org/10.4324/9781315628714-6",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael Inzlicht"
+}
+},
+{
+"author": {
+"display_name": "Elliot T. Berkman"
+}
+},
+{
+"author": {
+"display_name": "Nathaniel Elkins‐Brown"
+}
+}
+],
+"abstract": "This chapter explores the psychology and neuroscience of self-control, focusing specifically on one of its important facets: its apparent refractory period. Neuroscience may be a particularly effective lens to understand a construct as complex as self-control because it allows for explanations that penetrate surface differences and uncover mechanistic similarities. The resource account has been highly influential and has informed most subfields of psychology and human neuroscience, as well as the related fields of behavioral economics, organizational behavior, and consumer behavior. Researchers have now conducted studies of ego depletion using the two predominant human neuroimaging modalities: electroencephalography (EEG) and functional magnetic resonance imaging (fMRI). Choice and autonomy also eliminate or reduce the ego depletion effect relative to autonomy-undermining or forced conditions. The vast majority of the ego depletion literature involves tasks that have little intrinsic value for participants.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781315628714-6",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2064517867",
+"title": "Can implementation intentions help to overcome ego-depletion?",
+"publication_year": 2003,
+"cited_by_count": 450,
+"doi": "https://doi.org/10.1016/s0022-1031(02)00527-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas Llewelyn Webb"
+}
+},
+{
+"author": {
+"display_name": "Paschal Sheeran"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0022-1031(02)00527-9",
+"source": {
+"display_name": "Journal of Experimental Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2624850221",
+"title": "Self-control and ego depletion",
+"publication_year": 2016,
+"cited_by_count": 55,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Heather M. Maranges"
+}
+},
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://espace.library.uq.edu.au/view/UQ:577588",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2291402378",
+"title": "Ego‐depletion and aggressive behavior",
+"publication_year": 2016,
+"cited_by_count": 52,
+"doi": "https://doi.org/10.1002/ab.21648",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christopher Paul Barlett"
+}
+},
+{
+"author": {
+"display_name": "Hannah L. Oliphant"
+}
+},
+{
+"author": {
+"display_name": "Wesley Ellen Gregory"
+}
+},
+{
+"author": {
+"display_name": "Dorian Jones"
+}
+}
+],
+"abstract": "Multiple theoretical frameworks postulate that ego-depletion can influence aggressive behavior. Our experimental study assessed whether ego-depletion is related to aggressive behavioral change and whether provocation moderated this effect. Aggression was measured by asking participants to take raffle tickets from an ostensible partner. First, participants were randomly assigned to either high or low ego-depletion (by having them memorize a short or long number throughout the entire study) prior to engaging in the first ticket exchange. Participants were then either provoked (or not) by having their \"partner\" take more or fewer tickets than the partner originally requested. The ticket exchange occurred three times to assess behavioral change. Results showed that aggression was highest for ego depleted participants who were provoked. Implications are discussed in terms of the General Aggression Model and the Strength Model of Self-Control. Aggr. Behav. 42:533-541, 2016. © 2016 Wiley Periodicals, Inc.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/ab.21648",
+"source": {
+"display_name": "Aggressive Behavior"
+}
+}
+},
+{
+"id": "https://openalex.org/W2580798662",
+"title": "Extending a Multilab Preregistered Replication of the Ego-Depletion Effect to a Research Program",
+"publication_year": 2017,
+"cited_by_count": 19,
+"doi": "https://doi.org/10.1080/01973533.2016.1269286",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Erich H. Witte"
+}
+},
+{
+"author": {
+"display_name": "Frank Zenker"
+}
+}
+],
+"abstract": "We reanalyze the recent multilab preregistered study on ego-depletion by Hagger and Chatzisarantis (2016 Hagger, M. S., & Chatzisarantis, N. L. D. (2016). A multilab preregistered replication of the ego-depletion effect. Perspectives on Psychological Science, 11, 546–573. doi:10.1177/1745691616652873[Crossref], [Web of Science ®] , [Google Scholar]) as if their data were obtained under the research program-strategy (Witte & Zenker, 2016a Witte, E. H., & Zenker, F. (2016a). Beyond schools—Reply to Marsman, Ly, and Wagenmakers. Basic and Applied Social Psychology, 38, 313–317. doi:10.1080/01973533.2016.1227710[Taylor & Francis Online], [Web of Science ®] , [Google Scholar], 2016b Witte, E. H., & Zenker, F. (2016b). Reconstructing recent work on macro-social stress as a research program. Basic and Applied Social Psychology, 38, 301–307. doi:10.1080/01973533.2016.1207077[Taylor & Francis Online], [Web of Science ®] , [Google Scholar]). This strengthens Hagger and Chatzisarantis’s (2016 Hagger, M. S., & Chatzisarantis, N. L. D. (2016). A multilab preregistered replication of the ego-depletion effect. Perspectives on Psychological Science, 11, 546–573. doi:10.1177/1745691616652873[Crossref], [Web of Science ®] , [Google Scholar]) main conclusion, because our reanalysis more directly corroborates the absence of a medium-sized, or a small-sized, ego-depletion effect (d = .50 under α = β = .05; d = .20 under α = β = .01). We explain how a smaller ego-depletion effect of d = .04 can be tested under similar conditions, having determined this value by maximum likelihood estimation, and compare the research program-strategy to a standard meta-analytic integration.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/01973533.2016.1269286",
+"source": {
+"display_name": "Basic and Applied Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1994269859",
+"title": "The idea of money counteracts ego depletion effects",
+"publication_year": 2012,
+"cited_by_count": 142,
+"doi": "https://doi.org/10.1016/j.jesp.2012.02.003",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Helen C. Boucher"
+}
+},
+{
+"author": {
+"display_name": "Monthe N. Kofos"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jesp.2012.02.003",
+"source": {
+"display_name": "Journal of Experimental Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2904202476",
+"title": "Depleção do ego: uma contextualização do fenômeno na pesquisa do consumidor",
+"publication_year": 2018,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.18568/ijbmkt.3.1.93",
+"type": "article",
+"language": "pt",
+"authorships": [
+{
+"author": {
+"display_name": "Fernanda Catelan Callegaro"
+}
+}
+],
+"abstract": "O fenômeno em que os indivíduos reduzem significativamente a sua capacidade de se autocontrolar após terem exercido duas tarefas consecutivas é conhecido como o efeito da depleção do ego (ego-depletion) (Muraven, Tice & Baumeister, 1998). Essa abordagem teórica pressupõe que os efeitos da depleção do ego ocorrem devido à disponibilidade limitada de recursos do autocontrole, um conjunto de recursos psicológicos aos quais os indivíduos recorrem como forma de resistir a respostas impulsivas (Muraven & Baumeister, 2000). No contexto da psicologia social, o tema vem sendo amplamente investigado, em vista do crescente número de estudos publicados. Em contrapartida, no comportamento do consumidor, esse número é menos expressivo (Baumeister, Sparks, Stillman & Vohs, 2008). Com base nesse cenário, este artigo se propõe a analisar os estudos que integram as temáticas depleção do ego e a tomada de decisão do consumidor. Para tanto, o método utilizado foi uma revisão sistemática da literatura, a qual abrangeu periódicos expressivos da área como, por exemplo, o Journal of Consumer Research (JCR). Os resultados mostram que a área do comportamento do consumidor tem buscado contribuir para o avanço da compreensão do fenômeno, uma vez que tem proposto novas teorias para explicar os efeitos da depleção do ego.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18568/ijbmkt.3.1.93",
+"source": {
+"display_name": "International Journal of Business Marketing"
+}
+}
+},
+{
+"id": "https://openalex.org/W2058765236",
+"title": "If ego depletion cannot be studied using identical tasks, it is not ego depletion",
+"publication_year": 2014,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.1016/j.appet.2014.10.026",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Florian Lange"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.appet.2014.10.026",
+"source": {
+"display_name": "Appetite"
+}
+}
+},
+{
+"id": "https://openalex.org/W2109100786",
+"title": "Ego Depletion Increases Risk-Taking",
+"publication_year": 2012,
+"cited_by_count": 84,
+"doi": "https://doi.org/10.1080/00224545.2012.683894",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter A. Fischer"
+}
+},
+{
+"author": {
+"display_name": "Andreas Kastenmüller"
+}
+},
+{
+"author": {
+"display_name": "Kathrin Asal"
+}
+}
+],
+"abstract": "We investigated how the availability of self-control resources affects risk-taking inclinations and behaviors. We proposed that risk-taking often occurs from suboptimal decision processes and heuristic information processing (e.g., when a smoker suppresses or neglects information about the health risks of smoking). Research revealed that depleted self-regulation resources are associated with reduced intellectual performance and reduced abilities to regulate spontaneous and automatic responses (e.g., control aggressive responses in the face of frustration). The present studies transferred these ideas to the area of risk-taking. We propose that risk-taking is increased when individuals find themselves in a state of reduced cognitive self-control resources (ego-depletion). Four studies supported these ideas. In Study 1, ego-depleted participants reported higher levels of sensation seeking than non-depleted participants. In Study 2, ego-depleted participants showed higher levels of risk-tolerance in critical road traffic situations than non-depleted participants. In Study 3, we ruled out two alternative explanations for these results: neither cognitive load nor feelings of anger mediated the effect of ego-depletion on risk-taking. Finally, Study 4 clarified the underlying psychological process: ego-depleted participants feel more cognitively exhausted than non-depleted participants and thus are more willing to take risks. Discussion focuses on the theoretical and practical implications of these findings.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/00224545.2012.683894",
+"source": {
+"display_name": "The Journal of Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3162817476",
+"title": "Multi-Lab Replication Reveals A Small but Significant Ego Depletion Effect",
+"publication_year": 2019,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.31234/osf.io/cjgru",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Junhua Dang"
+}
+},
+{
+"author": {
+"display_name": "Oulmann Zerhouni"
+}
+},
+{
+"author": {
+"display_name": "Roland Imhoff"
+}
+},
+{
+"author": {
+"display_name": "Lile Jia"
+}
+},
+{
+"author": {
+"display_name": "Mauro Giacomantonio"
+}
+},
+{
+"author": {
+"display_name": "A. Timur Sevincer"
+}
+},
+{
+"author": {
+"display_name": "Nita Buchholz"
+}
+},
+{
+"author": {
+"display_name": "Florian Lange"
+}
+},
+{
+"author": {
+"display_name": "Thomas Kubiak"
+}
+},
+{
+"author": {
+"display_name": "Mario Wenzel"
+}
+}
+],
+"abstract": "There is an active debate regarding whether the ego depletion effect is real. A recent pre-registered experiment with the Stroop task as the depleting task and the antisaccade task as the outcome task found a medium level effect size. In the current research, we pre-registered a multi-lab collaborating project to replicate that experiment. Data from twelve labs across the globe (N = 1775) revealed a small but significant ego depletion effect, g = 0.12, CI95 = [0.02, 0.21]. The data also provided some evidence in support of a moderating effect of individual differences in lay theory about willpower, such that participants with an unlimited-resource theory evinced a weaker depletion effect. Finally, a series of auxiliary analyses provided important implications for future studies investigating the robustness of ego depletion, such that strictly controlled experimental settings and outcome tasks with medium difficulty might be better for observing a stronger depletion effect.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.31234/osf.io/cjgru",
+"source": {
+"display_name": "PsyArXiv (OSF Preprints)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2065082257",
+"title": "Ego—Depletion and Prejudice: Separating Automatic and Controlled Components",
+"publication_year": 2006,
+"cited_by_count": 240,
+"doi": "https://doi.org/10.1521/soco.2006.24.2.111",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Olesya Govorun"
+}
+},
+{
+"author": {
+"display_name": "B. Keith Payne"
+}
+}
+],
+"abstract": "This study investigated the effect of ego—depletion on the automatic and controlled components of stereotype—based responses. Participants engaged in a depleting task for either a short or a long period of time. They then performed a weapon identification task, which served as a measure of race stereotyping. Analyses guided by the L.L. Jacoby's (1991) process dissociation procedure indicated that ego—depletion reduced the controlled component of responses, but did not affect the automatic component. Further, ego—depletion increased stereotypical responses only among those participants who showed strong automatic stereotype activation. The discussion focuses on methodologically and theoretically integrating notions of self—control and cognitive control.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1521/soco.2006.24.2.111",
+"source": {
+"display_name": "Social Cognition"
+}
+}
+},
+{
+"id": "https://openalex.org/W3124517338",
+"title": "Difficulties with Replication and Vulnerability of Refutation: the Case of “Ego Depletion Effect”",
+"publication_year": 2020,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.17759/exppsy.2020130414",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dmitry A. Leontiev"
+}
+}
+],
+"abstract": "The aim of the paper is highlighting problems associated with attempts to replicate well-known psychological experiments on the example of the effect of depletion of self-regulation resource, or “ego depletion” (Roy Baumeister). The publication of this effect in 1998 was followed by a long and rich history of its checking in varied modifications, attempts to investigate its neurophysiological basis, metaanalyses which provided incoherent results and alternative explanations. The discussions around this effect became especially active in the last five years, when several attempts were published to replicate the effect by joint efforts of a number of independent laboratories; the results were again contradictory. The limitations of the possibility of exact replications are shown on the example of these attempts. The replications, the results of which fail to reproduce the results of the initial study are not to be viewed without reservations as the proofs of invalidation of the initial study, even if they are performed methodologically faultlessly. At the same time, their value consists in the opportunities of considering additional conditions which were initially left without proper consideration, as well as in the emerging alternative explanations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.17759/exppsy.2020130414",
+"source": {
+"display_name": "Experimental Psychology (Russia)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4233575653",
+"title": "Ego Depletion",
+"publication_year": 2017,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1007/978-3-319-28099-8_1793-1",
+"type": "reference-entry",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nicholas E. Sosa"
+}
+},
+{
+"author": {
+"display_name": "Jennifer L. Howell"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-319-28099-8_1793-1",
+"source": {
+"display_name": "Springer eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2497685639",
+"title": "Ego depletion and the self's executive function.",
+"publication_year": 2000,
+"cited_by_count": 70,
+"doi": "https://doi.org/10.1037/10357-001",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/10357-001",
+"source": {
+"display_name": "American Psychological Association eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4254571638",
+"title": "Ego Depletion",
+"publication_year": 2020,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1007/978-3-319-24612-3_1793",
+"type": "reference-entry",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nicholas E. Sosa"
+}
+},
+{
+"author": {
+"display_name": "Jennifer L. Howell"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-319-24612-3_1793",
+"source": {
+"display_name": "Springer eBooks"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2499154041",
+"title": "A Multilab Preregistered Replication of the Ego-Depletion Effect",
+"publication_year": 2016,
+"cited_by_count": 1309,
+"doi": "https://doi.org/10.1177/1745691616652873",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Martin S. Hagger"
+}
+},
+{
+"author": {
+"display_name": "Nikos L. D. Chatzisarantis"
+}
+},
+{
+"author": {
+"display_name": "Hanna Alberts"
+}
+},
+{
+"author": {
+"display_name": "Calvin Octavianus Anggono"
+}
+},
+{
+"author": {
+"display_name": "Cédric Batailler"
+}
+},
+{
+"author": {
+"display_name": "Angela R. Birt"
+}
+},
+{
+"author": {
+"display_name": "Ralf Brand"
+}
+},
+{
+"author": {
+"display_name": "Muriele Brand"
+}
+},
+{
+"author": {
+"display_name": "Gene Brewer"
+}
+},
+{
+"author": {
+"display_name": "Sabrina D. Bruyneel"
+}
+}
+],
+"abstract": "Good self-control has been linked to adaptive outcomes such as better health, cohesive personal relationships, success in the workplace and at school, and less susceptibility to crime and addictions. In contrast, self-control failure is linked to maladaptive outcomes. Understanding the mechanisms by which self-control predicts behavior may assist in promoting better regulation and outcomes. A popular approach to understanding self-control is the strength or resource depletion model. Self-control is conceptualized as a limited resource that becomes depleted after a period of exertion resulting in self-control failure. The model has typically been tested using a sequential-task experimental paradigm, in which people completing an initial self-control task have reduced self-control capacity and poorer performance on a subsequent task, a state known as ego depletion Although a meta-analysis of ego-depletion experiments found a medium-sized effect, subsequent meta-analyses have questioned the size and existence of the effect and identified instances of possible bias. The analyses served as a catalyst for the current Registered Replication Report of the ego-depletion effect. Multiple laboratories (k = 23, total N = 2,141) conducted replications of a standardized ego-depletion protocol based on a sequential-task paradigm by Sripada et al. Meta-analysis of the studies revealed that the size of the ego-depletion effect was small with 95% confidence intervals (CIs) that encompassed zero (d = 0.04, 95% CI [-0.07, 0.15]. We discuss implications of the findings for the ego-depletion effect and the resource depletion model of self-control.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/1745691616652873",
+"source": {
+"display_name": "Perspectives on Psychological Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2118108696",
+"title": "Ego Depletion—Is It All in Your Head? Implicit Theories About Willpower Affect Self-Regulation",
+"publication_year": 2010,
+"cited_by_count": 1119,
+"doi": "https://doi.org/10.1177/0956797610384745",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Veronika Job"
+}
+},
+{
+"author": {
+"display_name": "Carol Sorich Dweck"
+}
+},
+{
+"author": {
+"display_name": "Gregory M. Walton"
+}
+}
+],
+"abstract": "Much recent research suggests that willpower--the capacity to exert self-control--is a limited resource that is depleted after exertion. We propose that whether depletion takes place or not depends on a person's belief about whether willpower is a limited resource. Study 1 found that individual differences in lay theories about willpower moderate ego-depletion effects: People who viewed the capacity for self-control as not limited did not show diminished self-control after a depleting experience. Study 2 replicated the effect, manipulating lay theories about willpower. Study 3 addressed questions about the mechanism underlying the effect. Study 4, a longitudinal field study, found that theories about willpower predict change in eating behavior, procrastination, and self-regulated goal striving in depleting circumstances. Taken together, the findings suggest that reduced self-control after a depleting task or during demanding periods may reflect people's beliefs about the availability of willpower rather than true resource depletion.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0956797610384745",
+"source": {
+"display_name": "Psychological Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3119325546",
+"title": "A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect",
+"publication_year": 2021,
+"cited_by_count": 294,
+"doi": "https://doi.org/10.1177/0956797621989733",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kathleen D. Vohs"
+}
+},
+{
+"author": {
+"display_name": "Brandon J. Schmeichel"
+}
+},
+{
+"author": {
+"display_name": "Sophie Lohmann"
+}
+},
+{
+"author": {
+"display_name": "Quentin F. Gronau"
+}
+},
+{
+"author": {
+"display_name": "Anna J Finley"
+}
+},
+{
+"author": {
+"display_name": "Sarah E. Ainsworth"
+}
+},
+{
+"author": {
+"display_name": "Jessica L. Alquist"
+}
+},
+{
+"author": {
+"display_name": "Michael D. Baker"
+}
+},
+{
+"author": {
+"display_name": "Ambra Brizi"
+}
+},
+{
+"author": {
+"display_name": "Angelica Bunyi"
+}
+}
+],
+"abstract": "We conducted a preregistered multilaboratory project (k = 36; N = 3,531) to assess the size and robustness of ego-depletion effects using a novel replication method, termed the paradigmatic replication approach. Each laboratory implemented one of two procedures that was intended to manipulate self-control and tested performance on a subsequent measure of self-control. Confirmatory tests found a nonsignificant result (d = 0.06). Confirmatory Bayesian meta-analyses using an informed-prior hypothesis (δ = 0.30, SD = 0.15) found that the data were 4 times more likely under the null than the alternative hypothesis. Hence, preregistered analyses did not find evidence for a depletion effect. Exploratory analyses on the full sample (i.e., ignoring exclusion criteria) found a statistically significant effect (d = 0.08); Bayesian analyses showed that the data were about equally likely under the null and informed-prior hypotheses. Exploratory moderator tests suggested that the depletion effect was larger for participants who reported more fatigue but was not moderated by trait self-control, willpower beliefs, or action orientation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0956797621989733",
+"source": {
+"display_name": "Psychological Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2261584135",
+"title": "My Family Made Me Do It: A Cross-Domain, Self-Regulatory Perspective on Antecedents to Abusive Supervision",
+"publication_year": 2015,
+"cited_by_count": 280,
+"doi": "https://doi.org/10.5465/amj.2013.1009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stephen Hyrum Courtright"
+}
+},
+{
+"author": {
+"display_name": "Richard Grover Gardner"
+}
+},
+{
+"author": {
+"display_name": "Troy A. Smith"
+}
+},
+{
+"author": {
+"display_name": "Brian W. McCormick"
+}
+},
+{
+"author": {
+"display_name": "Amy E. Colbert"
+}
+}
+],
+"abstract": "Drawing on resource drain theory, we introduce self-regulatory resource (ego) depletion stemming from family–work conflict (FWC) as an alternative theoretical perspective on why supervisors behave abusively toward subordinates. Our two-study examination of a cross-domain antecedent of abusive supervision stands in contrast to prior research, which has focused primarily on work-related factors that influence abusive supervision. Further, our investigation shows how ego depletion is proximally related to abusive supervision. In the first study, conducted at a Fortune 500 company and designed as a lagged survey study, we found that, after controlling for alternative theoretical mechanisms, supervisors who experienced FWC displayed more abusive behaviors toward subordinates, and that this relationship was stronger for female supervisors and for supervisors who operated in environments with greater situation control. These results were then replicated and expanded in an experience sampling study using a multi-organization sample of supervisors. This allowed us to study the FWC–abusive supervision relationship as it emerged on a day-to-day basis and to examine ego depletion as an explanatory mechanism. Consistent with our hypotheses, we found that FWC was associated with abusive supervision, ego depletion acted as a mediator of the FWC–abusive supervision relationship, and that gender and situation control served as moderators.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5465/amj.2013.1009",
+"source": {
+"display_name": "Academy of Management Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2146572468",
+"title": "Motivation, personal beliefs, and limited resources all contribute to self-control",
+"publication_year": 2012,
+"cited_by_count": 269,
+"doi": "https://doi.org/10.1016/j.jesp.2012.03.002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kathleen D. Vohs"
+}
+},
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+},
+{
+"author": {
+"display_name": "Brandon J. Schmeichel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jesp.2012.03.002",
+"source": {
+"display_name": "Journal of Experimental Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3014898655",
+"title": "A Multilab Replication of the Ego Depletion Effect",
+"publication_year": 2020,
+"cited_by_count": 224,
+"doi": "https://doi.org/10.1177/1948550619887702",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Junhua Dang"
+}
+},
+{
+"author": {
+"display_name": "Paul Alan Barker"
+}
+},
+{
+"author": {
+"display_name": "Anna Baumert"
+}
+},
+{
+"author": {
+"display_name": "Margriet Bentvelzen"
+}
+},
+{
+"author": {
+"display_name": "Elliot T. Berkman"
+}
+},
+{
+"author": {
+"display_name": "Nita Buchholz"
+}
+},
+{
+"author": {
+"display_name": "Jacek Buczny"
+}
+},
+{
+"author": {
+"display_name": "Zhansheng Chen"
+}
+},
+{
+"author": {
+"display_name": "Valeria De Cristofaro"
+}
+},
+{
+"author": {
+"display_name": "Lianne P. de Vries"
+}
+}
+],
+"abstract": "There is an active debate regarding whether the ego depletion effect is real. A recent preregistered experiment with the Stroop task as the depleting task and the antisaccade task as the outcome task found a medium-level effect size. In the current research, we conducted a preregistered multilab replication of that experiment. Data from 12 labs across the globe (N = 1,775) revealed a small and significant ego depletion effect, d = 0.10. After excluding participants who might have responded randomly during the outcome task, the effect size increased to d = 0.16. By adding an informative, unbiased data point to the literature, our findings contribute to clarifying the existence, size, and generality of ego depletion.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/1948550619887702",
+"source": {
+"display_name": "Social Psychological and Personality Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2171449311",
+"title": "How leaders self-regulate their task performance: Evidence that power promotes diligence, depletion, and disdain.",
+"publication_year": 2011,
+"cited_by_count": 205,
+"doi": "https://doi.org/10.1037/a0020932",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "C. Nathan DeWall"
+}
+},
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+},
+{
+"author": {
+"display_name": "Nicole L. Mead"
+}
+},
+{
+"author": {
+"display_name": "Kathleen D. Vohs"
+}
+}
+],
+"abstract": "When leaders perform solitary tasks, do they self-regulate to maximize their effort, or do they reduce effort and conserve their resources? Our model suggests that power motivates self-regulation toward effective performance-unless the task is perceived as unworthy of leaders. Our 1st studies showed that power improves self-regulation and performance, even when resources for self-regulation are low (ego depletion). Additional studies showed that leaders sometimes disdain tasks they deem unworthy, by withholding effort (and therefore performing poorly). Ironically, during ego depletion, leaders skip the appraisal and, therefore, work hard regardless of task suitability, so that depleted leaders sometimes outperform nondepleted ones. Our final studies replicated these patterns with different tasks and even with simple manipulation of framing and perception of the same task (Experiment 5). Experiment 4 also showed that the continued high exertion of leaders when depleted takes a heavy toll, resulting in larger impairments later. The judicious expenditure of self-control resources among powerful people may help them prioritize their efforts to pursue their goals effectively.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/a0020932",
+"source": {
+"display_name": "Journal of Personality and Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2951399413",
+"title": "Reward sensitivity following boredom and cognitive effort: A high-powered neurophysiological investigation",
+"publication_year": 2018,
+"cited_by_count": 174,
+"doi": "https://doi.org/10.1016/j.neuropsychologia.2018.03.033",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marina Milyavskaya"
+}
+},
+{
+"author": {
+"display_name": "Michael Inzlicht"
+}
+},
+{
+"author": {
+"display_name": "Travis Johnson"
+}
+},
+{
+"author": {
+"display_name": "Michael J. Larson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.neuropsychologia.2018.03.033",
+"source": {
+"display_name": "Neuropsychologia"
+}
+}
+},
+{
+"id": "https://openalex.org/W2604804505",
+"title": "Challenges to Ego-Depletion Research Go beyond the Replication Crisis: A Need for Tackling the Conceptual Crisis",
+"publication_year": 2017,
+"cited_by_count": 166,
+"doi": "https://doi.org/10.3389/fpsyg.2017.00568",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John Lurquin"
+}
+},
+{
+"author": {
+"display_name": "Akira Miyake"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fpsyg.2017.00568",
+"source": {
+"display_name": "Frontiers in Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402300076",
+"title": "Self-control and limited willpower: Current status of ego depletion theory and research",
+"publication_year": 2024,
+"cited_by_count": 153,
+"doi": "https://doi.org/10.1016/j.copsyc.2024.101882",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+},
+{
+"author": {
+"display_name": "Nathalie André"
+}
+},
+{
+"author": {
+"display_name": "Daniel A. Southwick"
+}
+},
+{
+"author": {
+"display_name": "Dianne M. Tice"
+}
+}
+],
+"abstract": "Ego depletion theory proposes that self-regulation depends on a limited energy resource (willpower). The simple initial theory has been refined to emphasize conservation rather than resource exhaustion, extended to encompass decision making, planning, and initiative, and linked to physical bodily energy (glucose). Recent challenges offered alternative explanations (which have largely failed) and questioned replicability (which has now been well established). Methods have improved, particularly with emphasis on longer, stronger manipulations to ensure fatigue. New work extends ego depletion into workplace settings and sports. Interpersonal conflict may be both a major cause and consequence. New questions include the possibility of chronic ego depletion (e.g., in burnout), protective factors and coping strategies, individual differences, and recovery processes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.copsyc.2024.101882",
+"source": {
+"display_name": "Current Opinion in Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1964342261",
+"title": "Sweet delusion. Glucose drinks fail to counteract ego depletion",
+"publication_year": 2014,
+"cited_by_count": 115,
+"doi": "https://doi.org/10.1016/j.appet.2013.12.020",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Florian Lange"
+}
+},
+{
+"author": {
+"display_name": "Frank Eggert"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.appet.2013.12.020",
+"source": {
+"display_name": "Appetite"
+}
+}
+},
+{
+"id": "https://openalex.org/W3137455410",
+"title": "Stop and go, where is my flow? How and when daily aversive morning commutes are negatively related to employees’ motivational states and behavior at work.",
+"publication_year": 2022,
+"cited_by_count": 95,
+"doi": "https://doi.org/10.1037/apl0000899",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Fabiola Heike Gerpott"
+}
+},
+{
+"author": {
+"display_name": "Wladislaw Rivkin"
+}
+},
+{
+"author": {
+"display_name": "Dana Unger"
+}
+}
+],
+"abstract": "Despite convincing evidence about the general negative consequences of commuting for individuals and societies, our understanding of how aversive commutes are linked to employees' effectiveness at work is limited. Drawing on theories of self-regulation and by extension a conservation of resources perspective, we develop a framework that explains how an aversive morning commute-a resource-depleting experience characterized by interruptions of automated travel behaviors-impairs employees' immersion in uninterrupted work (i.e., flow), which in turn reduces employee effectiveness (i.e., work engagement, subjective performance, and OCB-I). We further delineate theoretical arguments for daily self-control demands as a boundary condition that amplifies this relation and propose the satisfaction of employees' basic needs as protective factors. Two diary studies across 10 workdays each (Study 1: 53 employees, 411 day-level data points; Study 2: 91 employees, 719 day-level data points) support most of our hypotheses. Study 1 demonstrates that daily aversive morning commutes negatively affect employees' daily work engagement through lower levels of flow experiences, but only on days with high impulse control demands. In addition, we find initial support that employees' general autonomy and competence needs satisfaction attenuate this interaction. Study 2 rules out alternative mechanisms (negative affect and tension), demonstrates ego depletion as an additional mediator of the relation between aversive morning commutes and work effectiveness, and replicates the hypothesized three-way interaction for daily competence need satisfaction. We critically discuss the findings and reflect on corporate interventions, which may allow people to more easily flow to and at work. (PsycInfo Database Record (c) 2022 APA, all rights reserved).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/apl0000899",
+"source": {
+"display_name": "Journal of Applied Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2097579911",
+"title": "Ego depletion increases ad-lib alcohol consumption: Investigating cognitive mediators and moderators.",
+"publication_year": 2012,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.1037/a0026623",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul Christiansen"
+}
+},
+{
+"author": {
+"display_name": "Jon C. Cole"
+}
+},
+{
+"author": {
+"display_name": "Matt Field"
+}
+}
+],
+"abstract": "When self-control resources are depleted (\"ego depletion\"), alcohol-seeking behavior becomes closely associated with automatic alcohol-related processing biases (e.g., Ostafin, Marlatt, & Greenwald, 2008). The current study aimed to replicate and extend these findings, and also to investigate whether the effects of ego depletion on drinking behavior would be mediated by temporary impairments in executive function or increases in impulsivity. Eighty heavy social drinkers (46 female) initially completed measures of automatic approach tendencies (stimulus response compatibility [SRC] task) and attentional bias (visual probe task) elicited by alcohol-related cues. Participants were then exposed to either an ego depletion manipulation or a control manipulation, before completing a bogus taste test in order to assess ad-lib alcohol consumption. In a subsequent testing session, we examined effects of the ego depletion manipulation (vs. control manipulation) on 3 aspects of executive function (inhibitory control, phonemic fluency, and delay discounting). Results indicated that the ego depletion manipulation increased ad-lib drinking, relative to the control manipulation. Automatic approach tendencies, but not attentional bias, predicted ad-lib drinking, although this effect was not moderated by ego depletion. Ego depletion had inconsistent effects on measures of executive function and impulsivity, and none of these measures mediated the effect of ego depletion on ad-lib drinking. However, the effect of ego depletion on ad-lib drinking was mediated by self-reported effort in suppressing emotion and thoughts during the manipulation. Implications for the effects of self-control strength on drinking behavior, and cognitive mediators of these effects, are discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/a0026623",
+"source": {
+"display_name": "Experimental and Clinical Psychopharmacology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2002688703",
+"title": "Ego depletion decreases trust in economic decision making",
+"publication_year": 2014,
+"cited_by_count": 83,
+"doi": "https://doi.org/10.1016/j.jesp.2014.04.004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sarah E. Ainsworth"
+}
+},
+{
+"author": {
+"display_name": "Roy Frederick Baumeister"
+}
+},
+{
+"author": {
+"display_name": "Dan Ariely"
+}
+},
+{
+"author": {
+"display_name": "Kathleen D. Vohs"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jesp.2014.04.004",
+"source": {
+"display_name": "Journal of Experimental Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2005323615",
+"title": "Carrying on or giving in: The role of automatic processes in overcoming ego depletion",
+"publication_year": 2007,
+"cited_by_count": 83,
+"doi": "https://doi.org/10.1348/014466606x130111",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hugo J. E. M. Alberts"
+}
+},
+{
+"author": {
+"display_name": "Carolien Martijn"
+}
+},
+{
+"author": {
+"display_name": "Judith Greb"
+}
+},
+{
+"author": {
+"display_name": "Harald L. G. J. Merckelbach"
+}
+},
+{
+"author": {
+"display_name": "Nanné K. de Vries"
+}
+}
+],
+"abstract": "Research has shown that repeated exercise of self-control leads to impaired performance on subsequent self-control tasks, a phenomenon labelled ego depletion. The current research investigates the influence of automatic processes on self-control performance. Study 1 shows that activation of persistence leads to stable self-control performance and may help to overcome effects of ego depletion. Initially depleted participants kept their physical self-control performances constant when primed with persistence. If such a prime was absent, self-control performance of depleted participants decreased indicating ego depletion. Using a different manipulation, these findings were replicated in Study 2.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1348/014466606x130111",
+"source": {
+"display_name": "British Journal of Social Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3188469914",
+"title": "No ego-depletion effect without a good control task",
+"publication_year": 2021,
+"cited_by_count": 80,
+"doi": "https://doi.org/10.1016/j.psychsport.2021.102033",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas Mangin"
+}
+},
+{
+"author": {
+"display_name": "Nathalie André"
+}
+},
+{
+"author": {
+"display_name": "Abdelrhani Benraïss"
+}
+},
+{
+"author": {
+"display_name": "Benjamin Pageaux"
+}
+},
+{
+"author": {
+"display_name": "Michel Francis Audiffren"
+}
+}
+],
+"abstract": "The ego-depletion effect refers to a temporary failure of self-control exertion after first performing an effortful task. This phenomenon has experienced a replication crisis in the past few years. In the present series of experiments, we tried to replicate the ego-depletion effect using a 30-min modified Stroop task tapping two executive functions (inhibitory control and cognitive flexibility) as the depleting task. In the first study, we compared the performance of a handgrip endurance task after this depleting task or after a classic control task (i.e., reading color words) and failed to replicate the ego-depletion effect. We showed that the control task induced boredom and subjective fatigue. In a second study, we looked for a better control task and compared the color-word reading task to another possible control task used in the literature (i.e., watching a documentary). Controlling for boredom, subjective fatigue, motivation and affective state, we found that the video task was not boring and did not induce fatigue, drop in motivation or negative affective state, whereas the color-word reading task did. In a third study, we used the video task as the control task and the modified effortful Stroop task used in the first study as the depleting task and succeeded in replicating the ego-depletion effect. This series of experiments illustrates that the choice of an appropriate control task is crucial to observe an ego-depletion effect and that boredom is costly. Consequently, it appears necessary to control for boredom in any future replication study aiming to observe an ego-depletion effect.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.psychsport.2021.102033",
+"source": {
+"display_name": "Psychology of sport and exercise"
+}
+}
+},
+{
+"id": "https://openalex.org/W1763160325",
+"title": "CSR‐1 RNAi pathway positively regulates histone expression in C. elegans",
+"publication_year": 2012,
+"cited_by_count": 78,
+"doi": "https://doi.org/10.1038/emboj.2012.216",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daphne C. Avgousti"
+}
+},
+{
+"author": {
+"display_name": "Santhosh Palani"
+}
+},
+{
+"author": {
+"display_name": "Yekaterina Sherman"
+}
+},
+{
+"author": {
+"display_name": "Alla Grishok"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/emboj.2012.216",
+"source": {
+"display_name": "The EMBO Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W4212988544",
+"title": "From ego depletion to self-control fatigue: A review of criticisms along with new perspectives for the investigation and replication of a multicomponent phenomenon.",
+"publication_year": 2022,
+"cited_by_count": 70,
+"doi": "https://doi.org/10.1037/mot0000262",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cyril Forestier"
+}
+},
+{
+"author": {
+"display_name": "Margaux de Chanaleilles"
+}
+},
+{
+"author": {
+"display_name": "Matthieu P. Boisgontier"
+}
+},
+{
+"author": {
+"display_name": "Aïna Chalabaëv"
+}
+}
+],
+"abstract": "The replication crisis in psychology has led to question popular phenomena such as ego depletion, which has been criticized after studies failed to replicate. Here, we describe limitations in the literature that contributed to these failures and suggest how they may be addressed. At the theoretical level, the literature focuses on two out of at least eight identified auxiliary hypotheses. Thus, the majority of the hypotheses related to the three core assumptions of the ego-depletion theory have been overlooked, thereby preventing the rejection of the theory as a whole. At the experimental level, we argue that the low replicability of ego-depletion studies could be explained by the absence of a comprehensive, integrative, and falsifiable definition of self-control, which is central to the concept of ego depletion; by an unclear or absent distinction between ego depletion and mental fatigue, two phenomena that rely on different processes; and by the low validity of the tasks used to induce ego depletion. Finally, we make conceptual and methodological suggestions for a more rigorous investigation of ego depletion, discuss the necessity to take into account its dynamic and multicomponent nature, and suggest using the term self-control fatigue instead.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/mot0000262",
+"source": {
+"display_name": "Motivation Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2005223708",
+"title": "Psychological detachment: A moderator in the relationship of self-control demands and job strain",
+"publication_year": 2014,
+"cited_by_count": 65,
+"doi": "https://doi.org/10.1080/1359432x.2014.924926",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wladislaw Rivkin"
+}
+},
+{
+"author": {
+"display_name": "Stefan Diestel"
+}
+},
+{
+"author": {
+"display_name": "Klaus‐Helmut Schmidt"
+}
+}
+],
+"abstract": "In the present article, we investigate psychological detachment as a moderator of the positive relationship of self-control demands (SCDs) and indicators of psychological strain. Based on the propositions that (a) SCDs are a source of work stress, which draws on and depletes limited regulatory resources and (b) psychological detachment facilitates the recovery of that resource, we expected that psychological detachment attenuates the positive relationships between SCDs and psychological strain (ego depletion, need for recovery, emotional exhaustion and depersonalization). We tested our prediction in two different studies with hierarchical moderated regression analyses. Results of the first study (N = 445) provided strong support for our prediction that psychological detachment buffers the adverse impact of SCDs on strain. In the second study (N = 426), we replicated our initial findings and tested the theoretical assertion that psychological detachment is more effective in buffering those stressors that deplete limited regulatory resources (SCDs) in contrast to stressors (job ambiguity), which are considered to cause strain through other mechanisms. Contrastive comparisons of the differential interaction patterns of psychological detachment with stressors that induce self-control efforts and job ambiguity supported our prediction that psychological detachment is more effective in attenuating the adverse effects of SCDs on psychological strain.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/1359432x.2014.924926",
+"source": {
+"display_name": "European Journal of Work and Organizational Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2810018031",
+"title": "Self-reports from behind the scenes: Questionable research practices and rates of replication in ego depletion research",
+"publication_year": 2018,
+"cited_by_count": 64,
+"doi": "https://doi.org/10.1371/journal.pone.0199554",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wanja Wolff"
+}
+},
+{
+"author": {
+"display_name": "Lorena Baumann"
+}
+},
+{
+"author": {
+"display_name": "Chris Englert"
+}
+}
+],
+"abstract": "The strength model of self-control is one of the most influential and well-established models of self-regulation in social psychology. However, recent attempts to replicate the ego depletion effect have sometimes failed. The goal of this study is to investigate self-reported replication rates and the frequency of a set of questionable research practices (QRP) in ego depletion research. A literature search resulted in 1721 researchers who had previously published on ego depletion. They were invited to participate in an anonymous online survey. The respondents (n = 277), on average, had published over three papers on ego depletion, and had completed more than two additional, unpublished studies. Respondents indicated that in more than 40% of their studies, results were similar in magnitude to those reported in the existing literature, and more than 60% reported conducting a priori power analyses. 39.2% of respondents were aware of other researchers who engaged in the surveyed QRP's, while 37.7% affirmed to have employed said QRP's. These results underline the importance of reducing QRP's to reliably test the validity of the ego depletion effect.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0199554",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+}
+]
+}

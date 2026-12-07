@@ -1,0 +1,2936 @@
+{
+"question": "Does chain-of-thought prompting improve reasoning in large language models?",
+"terms": [
+"chain",
+"thought",
+"prompting",
+"improve",
+"reasoning",
+"large",
+"language",
+"models"
+],
+"required": [
+"chain",
+"thought",
+"prompting",
+"reasoning",
+"language",
+"models"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W7133224126",
+"title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+"publication_year": 2022,
+"cited_by_count": 41202,
+"doi": "https://doi.org/10.52202/068431-1800",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jason Wei"
+}
+},
+{
+"author": {
+"display_name": "Xuezhi Wang"
+}
+},
+{
+"author": {
+"display_name": "Dale Schuurmans"
+}
+},
+{
+"author": {
+"display_name": "Maarten Bosma"
+}
+},
+{
+"author": {
+"display_name": "Brian Ichter"
+}
+},
+{
+"author": {
+"display_name": "Fei Xia"
+}
+},
+{
+"author": {
+"display_name": "Ed H. Chi"
+}
+},
+{
+"author": {
+"display_name": "Quoc Viet Le"
+}
+},
+{
+"author": {
+"display_name": "Denny Zhou"
+}
+}
+],
+"abstract": "We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting. Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking. For instance, prompting a 540B-parameter language model with just eight chain of thought exemplars achieves state of the art accuracy on the GSM8K benchmark of math word problems, surpassing even finetuned GPT-3 with a verifier.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/068431-1800",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385570088",
+"title": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+"publication_year": 2023,
+"cited_by_count": 1595,
+"doi": "https://doi.org/10.18653/v1/2023.acl-long.147",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lei Wang"
+}
+},
+{
+"author": {
+"display_name": "Wanyu Xu"
+}
+},
+{
+"author": {
+"display_name": "Yihuai Lan"
+}
+},
+{
+"author": {
+"display_name": "Zhiqiang Hu"
+}
+},
+{
+"author": {
+"display_name": "Yunshi Lan"
+}
+},
+{
+"author": {
+"display_name": "Roy Ka-Wei Lee"
+}
+},
+{
+"author": {
+"display_name": "Ee‐Peng Lim"
+}
+}
+],
+"abstract": "Large language models (LLMs) have recently been shown to deliver impressive performance in various NLP tasks. To tackle multi-step reasoning tasks, Few-shot chain-of-thought (CoT) prompting includes a few manually crafted step-by-step reasoning demonstrations which enable LLMs to explicitly generate reasoning steps and improve their reasoning task accuracy. To eliminate the manual efforts, Zero-shot-CoT concatenates the target problem statement with “ Let’s think step by step ” as an input prompt to LLMs. Despite the success of Zero-shot-CoT, it still suffers from three pitfalls: calculation errors, missing-step errors, and semantic misunderstanding errors. To address the missing-step errors, we propose Plan-and-Solve (PS) Prompting. It consists of two components: first, devising a plan to divide the entire task into smaller subtasks, and then carrying out the subtasks according to the plan. To address the calculation errors and improve the quality of generated reasoning steps, we extend PS prompting with more detailed instructions and derive PS+ prompting. We evaluate our proposed prompting strategy on ten datasets across three reasoning problems. The experimental results over GPT-3 show that our proposed zero-shot prompting consistently outperforms Zero-shot-CoT across all datasets by a large margin, is comparable to or exceeds Zero-shot-Program-of-Thought Prompting, and has comparable performance with 8-shot CoT prompting on the math reasoning problem. The code can be found at https://github.com/AGI-Edgerunners/Plan-and-Solve-Prompting.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.acl-long.147",
+"source": {
+"display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+}
+}
+},
+{
+"id": "https://openalex.org/W4304194220",
+"title": "Automatic Chain of Thought Prompting in Large Language Models",
+"publication_year": 2023,
+"cited_by_count": 1784,
+"doi": "https://doi.org/10.48550/arxiv.2210.03493",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhuosheng Zhang"
+}
+},
+{
+"author": {
+"display_name": "Aston Zhang"
+}
+},
+{
+"author": {
+"display_name": "Mu Li"
+}
+},
+{
+"author": {
+"display_name": "Alex J. Smola"
+}
+}
+],
+"abstract": "Large language models (LLMs) can perform complex reasoning by generating intermediate reasoning steps. Providing these steps for prompting demonstrations is called chain-of-thought (CoT) prompting. CoT prompting has two major paradigms. One leverages a simple prompt like \"Let's think step by step\" to facilitate step-by-step thinking before answering a question. The other uses a few manual demonstrations one by one, each composed of a question and a reasoning chain that leads to an answer. The superior performance of the second paradigm hinges on the hand-crafting of task-specific demonstrations one by one. We show that such manual efforts may be eliminated by leveraging LLMs with the \"Let's think step by step\" prompt to generate reasoning chains for demonstrations one by one, i.e., let's think not just step by step, but also one by one. However, these generated chains often come with mistakes. To mitigate the effect of such mistakes, we find that diversity matters for automatically constructing demonstrations. We propose an automatic CoT prompting method: Auto-CoT. It samples questions with diversity and generates reasoning chains to construct demonstrations. On ten public benchmark reasoning tasks with GPT-3, Auto-CoT consistently matches or exceeds the performance of the CoT paradigm that requires manual designs of demonstrations. Code is available at https://github.com/amazon-research/auto-cot",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=5NTt8GFjUHkr",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402671980",
+"title": "Active Prompting with Chain-of-Thought for Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 442,
+"doi": "https://doi.org/10.18653/v1/2024.acl-long.73",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shizhe Diao"
+}
+},
+{
+"author": {
+"display_name": "Pengcheng Wang"
+}
+},
+{
+"author": {
+"display_name": "Yong Lin"
+}
+},
+{
+"author": {
+"display_name": "Rui Pan"
+}
+},
+{
+"author": {
+"display_name": "Xiang Liu"
+}
+},
+{
+"author": {
+"display_name": "Tong Zhang"
+}
+}
+],
+"abstract": "The increasing scale of large language models (LLMs) brings emergent abilities to various complex tasks requiring reasoning, such as arithmetic and commonsense reasoning. It is known that the effective design of task-specific prompts is critical for LLMs’ ability to produce high-quality answers. In particular, an effective approach for complex question-and-answering tasks is example-based prompting with chain-of-thought (CoT) reasoning, which significantly improves the performance of LLMs. However, current CoT methods rely on a fixed set of human-annotated exemplars, which are not necessarily the most effective examples for different tasks. This paper proposes a new method, Active-Prompt, to adapt LLMs to different tasks with task-specific example prompts (annotated with human-designed CoT reasoning). For this purpose, we propose a solution to the key problem of determining which questions are the most important and helpful to annotate from a pool of task-specific queries. By borrowing ideas from the related problem of uncertainty-based active learning, we introduce several metrics to characterize the uncertainty so as to select the most uncertain questions for annotation. Experimental results demonstrate the superiority of our proposed method, achieving superior performance on eight complex reasoning tasks. Further analyses of different uncertainty metrics, pool sizes, zero-shot learning, and accuracy-uncertainty relationships demonstrate the effectiveness of our method.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2024.acl-long.73",
+"source": {
+"display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+}
+}
+},
+{
+"id": "https://openalex.org/W4221161695",
+"title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+"publication_year": 2023,
+"cited_by_count": 10432,
+"doi": "https://doi.org/10.48550/arxiv.2203.11171",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xuezhi Wang"
+}
+},
+{
+"author": {
+"display_name": "Wei, Jason"
+}
+},
+{
+"author": {
+"display_name": "Dale Schuurmans"
+}
+},
+{
+"author": {
+"display_name": "Quoc Viet Le"
+}
+},
+{
+"author": {
+"display_name": "Ed H."
+}
+},
+{
+"author": {
+"display_name": "Sharan Narang"
+}
+},
+{
+"author": {
+"display_name": "Aakanksha Chowdhery"
+}
+},
+{
+"author": {
+"display_name": "Denny Zhou"
+}
+}
+],
+"abstract": "Chain-of-thought prompting combined with pre-trained large language models has achieved encouraging results on complex reasoning tasks. In this paper, we propose a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting. It first samples a diverse set of reasoning paths instead of only taking the greedy one, and then selects the most consistent answer by marginalizing out the sampled reasoning paths. Self-consistency leverages the intuition that a complex reasoning problem typically admits multiple different ways of thinking leading to its unique correct answer. Our extensive empirical evaluation shows that self-consistency boosts the performance of chain-of-thought prompting with a striking margin on a range of popular arithmetic and commonsense reasoning benchmarks, including GSM8K (+17.9%), SVAMP (+11.0%), AQuA (+12.2%), StrategyQA (+6.4%) and ARC-challenge (+3.9%).",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=1PL1NIMMrw",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4366565380",
+"title": "Progressive-Hint Prompting Improves Reasoning in Large Language Models",
+"publication_year": 2023,
+"cited_by_count": 310,
+"doi": "https://doi.org/10.48550/arxiv.2304.09797",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chuanyang Zheng"
+}
+},
+{
+"author": {
+"display_name": "Zhengying Liu"
+}
+},
+{
+"author": {
+"display_name": "Enze Xie"
+}
+},
+{
+"author": {
+"display_name": "Zhenguo Li"
+}
+},
+{
+"author": {
+"display_name": "Yu Li"
+}
+}
+],
+"abstract": "The performance of Large Language Models (LLMs) in reasoning tasks depends heavily on prompt design, with Chain-of-Thought (CoT) and self-consistency being critical methods that enhance this ability. However, these methods do not fully exploit the answers generated by the LLM to guide subsequent responses. This paper proposes a new prompting method, named Progressive-Hint Prompting (PHP), that enables automatic multiple interactions between users and LLMs by using previously generated answers as hints to progressively guide toward the correct answers. PHP is orthogonal to CoT and self-consistency, making it easy to combine with state-of-the-art techniques to further improve performance. We conducted extensive and comprehensive experiments on seven benchmarks. The results show that PHP significantly improves accuracy while remaining highly efficient. For instance, with text-davinci-003, we observed a 4.2% improvement on GSM8K with greedy decoding compared to Complex CoT, and a 46.17% reduction in sample paths with self-consistency. With GPT-4 and PHP, we achieve state-of-the-art performances on SVAMP (89.1% -> 91.9%), GSM8K (92% -> 95.5%), AQuA (76.4% -> 79.9%) and MATH (50.3% -> 53.9%).",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2304.09797",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4391211959",
+"title": "BadChain: Backdoor Chain-of-Thought Prompting for Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 256,
+"doi": "https://doi.org/10.48550/arxiv.2401.12242",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhen James Xiang"
+}
+},
+{
+"author": {
+"display_name": "Fengqing Jiang"
+}
+},
+{
+"author": {
+"display_name": "Zidi Xiong"
+}
+},
+{
+"author": {
+"display_name": "Bhaskar Ramasubramanian"
+}
+},
+{
+"author": {
+"display_name": "Radha Poovendran"
+}
+},
+{
+"author": {
+"display_name": "Bo Li"
+}
+}
+],
+"abstract": "Large language models (LLMs) are shown to benefit from chain-of-thought (COT) prompting, particularly when tackling tasks that require systematic reasoning processes. On the other hand, COT prompting also poses new vulnerabilities in the form of backdoor attacks, wherein the model will output unintended malicious content under specific backdoor-triggered conditions during inference. Traditional methods for launching backdoor attacks involve either contaminating the training dataset with backdoored instances or directly manipulating the model parameters during deployment. However, these approaches are not practical for commercial LLMs that typically operate via API access. In this paper, we propose BadChain, the first backdoor attack against LLMs employing COT prompting, which does not require access to the training dataset or model parameters and imposes low computational overhead. BadChain leverages the inherent reasoning capabilities of LLMs by inserting a backdoor reasoning step into the sequence of reasoning steps of the model output, thereby altering the final response when a backdoor trigger exists in the query prompt. Empirically, we show the effectiveness of BadChain for two COT strategies across four LLMs (Llama2, GPT-3.5, PaLM2, and GPT-4) and six complex benchmark tasks encompassing arithmetic, commonsense, and symbolic reasoning. Moreover, we show that LLMs endowed with stronger reasoning capabilities exhibit higher susceptibility to BadChain, exemplified by a high average attack success rate of 97.0% across the six benchmark tasks on GPT-4. Finally, we propose two defenses based on shuffling and demonstrate their overall ineffectiveness against BadChain. Therefore, BadChain remains a severe threat to LLMs, underscoring the urgency for the development of robust and effective future defenses.",
+"primary_location": {
+"landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/791d3337291b2c574545aeecfa75484c-Abstract-Conference.html",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4319165821",
+"title": "Multimodal Chain-of-Thought Reasoning in Language Models",
+"publication_year": 2024,
+"cited_by_count": 1390,
+"doi": "https://doi.org/10.48550/arxiv.2302.00923",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhuosheng Zhang"
+}
+},
+{
+"author": {
+"display_name": "Aston Zhang"
+}
+},
+{
+"author": {
+"display_name": "Mu Li"
+}
+},
+{
+"author": {
+"display_name": "Hai  Yan Zhao"
+}
+},
+{
+"author": {
+"display_name": "George Karypis"
+}
+},
+{
+"author": {
+"display_name": "Alex J. Smola"
+}
+}
+],
+"abstract": "Large language models (LLMs) have shown impressive performance on complex reasoning by leveraging chain-of-thought (CoT) prompting to generate intermediate reasoning chains as the rationale to infer the answer. However, existing CoT studies have primarily focused on the language modality. We propose Multimodal-CoT that incorporates language (text) and vision (images) modalities into a two-stage framework that separates rationale generation and answer inference. In this way, answer inference can leverage better generated rationales that are based on multimodal information. Experimental results on ScienceQA and A-OKVQA benchmark datasets show the effectiveness of our proposed approach. With Multimodal-CoT, our model under 1 billion parameters achieves state-of-the-art performance on the ScienceQA benchmark. Our analysis indicates that Multimodal-CoT offers the advantages of mitigating hallucination and enhancing convergence speed. Code is publicly available at https://github.com/amazon-science/mm-cot.",
+"primary_location": {
+"landing_page_url": "https://openreview.net/pdf?id=y1pPWFVfvR",
+"source": {
+"display_name": "Transactions on machine learning research"
+}
+}
+},
+{
+"id": "https://openalex.org/W7133189340",
+"title": "DDCoT: Duty-Distinct Chain-of-Thought Prompting for Multimodal Reasoning in Language Models",
+"publication_year": 2023,
+"cited_by_count": 309,
+"doi": "https://doi.org/10.52202/075280-0228",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zheng Ge"
+}
+},
+{
+"author": {
+"display_name": "Bin Yang"
+}
+},
+{
+"author": {
+"display_name": "Jiajin Tang"
+}
+},
+{
+"author": {
+"display_name": "Hong-Yu Zhou"
+}
+},
+{
+"author": {
+"display_name": "Sibei Yang"
+}
+}
+],
+"abstract": "A long-standing goal of AI systems is to perform complex multimodal reasoning like humans. Recently, large language models (LLMs) have made remarkable strides in such multi-step reasoning on the language modality solely by leveraging the chain of thought (CoT) to mimic human thinking. However, the transfer of these advancements to multimodal contexts introduces heightened challenges, including but not limited to the impractical need for labor-intensive annotation and the limitations in terms of flexibility, generalizability, and explainability. To evoke CoT reasoning in multimodality, this work first conducts an in-depth analysis of these challenges posed by multimodality and presents two key insights: \"keeping critical thinking\" and \"letting everyone do their jobs\" in multimodal CoT reasoning. Furthermore, this study proposes a novel DDCoT prompting that maintains a critical attitude through negative-space prompting and incorporates multimodality into reasoning by first dividing the reasoning responsibility of LLMs into reasoning and recognition and then integrating the visual recognition capability of visual models into the joint reasoning process. The rationales generated by DDCoT not only improve the reasoning abilities of both large and small language models in zero-shot prompting and fine-tuning learning, significantly outperforming state-of-the-art methods but also exhibit impressive generalizability and explainability.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/075280-0228",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4412886751",
+"title": "Improve Vision Language Model Chain-of-thought Reasoning",
+"publication_year": 2025,
+"cited_by_count": 211,
+"doi": "https://doi.org/10.18653/v1/2025.acl-long.82",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ruohong Zhang"
+}
+},
+{
+"author": {
+"display_name": "Bowen Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yanghao Li"
+}
+},
+{
+"author": {
+"display_name": "Haotian Zhang"
+}
+},
+{
+"author": {
+"display_name": "Zhiqing Sun"
+}
+},
+{
+"author": {
+"display_name": "Zhe Gan"
+}
+},
+{
+"author": {
+"display_name": "Yinfei Yang"
+}
+},
+{
+"author": {
+"display_name": "Ruoming Pang"
+}
+},
+{
+"author": {
+"display_name": "Yiming Yang"
+}
+}
+],
+"abstract": "Chain-of-thought (CoT) reasoning in vision language models (VLMs) is crucial for improving interpretability and trustworthiness. However, current training recipes often relying on datasets dominated by short annotations with minimal rationales. In this work, we show that training VLM on short answers leads to poor generalization on reasoning tasks that require more detailed explanations. To address this limitation, we propose a two-stage post-training strategy that extends the usage of short answer data for enhanced CoT reasoning. First, we augment short answers with CoT reasoning generated by GPT-4o, enhancing the VLM’s CoT capabilities through fine-tuning. Second, we leverage short answers as outcome rewards for reinforcement learning. Specifically, short answers are used as correctness indicators to construct positive (correct) and negative (incorrect) pairs from model-generated reasoning chains. These pairs are then used to calibrate the model’s reasoning via Direct Preference Optimization. Our experiments show significant improvements in CoT reasoning on benchmark datasets, along with enhanced generalization to direct answer prediction. This work provides a critical data resource for VLM CoT training and demonstrates the effectiveness of outcome rewards for multimodal models post-training.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2025.acl-long.82",
+"source": {
+"display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415797312",
+"title": "Chain-of-Thought Reasoning Without Prompting",
+"publication_year": 2024,
+"cited_by_count": 391,
+"doi": "https://doi.org/10.52202/079017-2123",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xuezhi Wang"
+}
+},
+{
+"author": {
+"display_name": "Denny Zhou"
+}
+}
+],
+"abstract": "In enhancing the reasoning capabilities of large language models (LLMs), prior research primarily focuses on specific prompting techniques such as few-shot or zero-shot chain-of-thought (CoT) prompting. These methods, while effective, often involve manually intensive prompt engineering. Our study takes a novel approach by asking: Can LLMs reason effectively without prompting? Our findings reveal that, intriguingly, CoT reasoning paths can be elicited from pre-trained LLMs by simply altering the \\textit{decoding} process. Rather than conventional greedy decoding, we investigate the top-$k$ alternative tokens, uncovering that CoT paths are frequently inherent in these sequences. This approach not only bypasses the confounders of prompting but also allows us to assess the LLMs' \\textit{intrinsic} reasoning abilities. Moreover, we observe that the presence of a CoT in the decoding path correlates with a higher confidence in the model's decoded answer. This confidence metric effectively differentiates between CoT and non-CoT paths. Extensive empirical studies on various reasoning benchmarks show that the proposed CoT-decoding effectively elicits reasoning capabilities from language models, which were previously obscured by standard greedy decoding.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/079017-2123",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4416031380",
+"title": "Towards reasoning era: a survey of long chain-of-thought for reasoning large language models",
+"publication_year": 2026,
+"cited_by_count": 665,
+"doi": "https://doi.org/10.1007/s11432-025-4665-8",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qiguang Chen"
+}
+},
+{
+"author": {
+"display_name": "Libo Qin"
+}
+},
+{
+"author": {
+"display_name": "Jinhao Liu"
+}
+},
+{
+"author": {
+"display_name": "Dengyun Peng"
+}
+},
+{
+"author": {
+"display_name": "Jiannan Guan"
+}
+},
+{
+"author": {
+"display_name": "Peng Wang"
+}
+},
+{
+"author": {
+"display_name": "Mengkang Hu"
+}
+},
+{
+"author": {
+"display_name": "Yu Zhou"
+}
+},
+{
+"author": {
+"display_name": "Te Gao"
+}
+},
+{
+"author": {
+"display_name": "Wanxiang Che"
+}
+}
+],
+"abstract": "Recent advancements in reasoning with large language models (RLLMs), such as OpenAI-o1 and DeepSeek-R1, have demonstrated their impressive capabilities in complex domains like mathematics and coding. A central factor in their success lies in the application of long chain-of-thought (Long CoT) characteristics, which enhance reasoning abilities and enable the solution of intricate problems. However, despite these developments, a comprehensive survey on Long CoT is still lacking, limiting our understanding of its distinctions from traditional short chain-of-thought (Short CoT) and complicating ongoing debates on issues like “overthinking” and “inference-time scaling”. This survey seeks to fill this gap by offering a unified perspective on Long CoT. Specifically, (1) we first distinguish Long CoT from Short CoT and introduce a novel taxonomy to categorize current reasoning paradigms. (2) Next, we explore the key characteristics of Long CoT: deep reasoning, extensive exploration, and feasible reflection, which enable models to handle more complex tasks and produce more efficient, coherent outcomes compared to the shallower Short CoT. (3) We then investigate key phenomena such as the emergence of Long CoT with these characteristics, including overthinking, and inference-time scaling, offering insights into how these processes manifest in practice. (4) Finally, we identify significant research gaps and highlight promising future directions, including the integration of multi-modal reasoning, efficiency improvements, and enhanced knowledge frameworks. By providing a structured overview, this survey aims to inspire future research and further the development of RLLMs.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s11432-025-4665-8",
+"source": {
+"display_name": "Science China Information Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W4409363623",
+"title": "Enhancing Chain of Thought Prompting in Large Language Models via Reasoning Patterns",
+"publication_year": 2025,
+"cited_by_count": 62,
+"doi": "https://doi.org/10.1609/aaai.v39i24.34793",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yufeng Zhang"
+}
+},
+{
+"author": {
+"display_name": "Xuepeng Wang"
+}
+},
+{
+"author": {
+"display_name": "Lingxiang Wu"
+}
+},
+{
+"author": {
+"display_name": "Jinqiao Wang"
+}
+}
+],
+"abstract": "Chain of Thought (CoT) prompting can encourage language models to engage in multi-step logical reasoning. The quality of the provided demonstrations significantly influences the success of downstream inference tasks. Current unsupervised CoT methods primarily select examples based on the semantics of the questions, which can introduce noise and lack interpretability. In this paper, we propose leveraging reasoning patterns to enhance CoT prompting effectiveness. Reasoning patterns represent the process by which language models arrive at their final results. By utilizing prior knowledge and prompt-based methods from large models, we first construct task-specific pattern sets. We then select diverse demonstrations based on different reasoning patterns. This approach not only mitigates the impact of noise but also provides explicit interpretability to help us understand the mechanisms of CoT. Extensive experiments demonstrate that our method is more robust and consistently leads to improvements across various reasoning tasks.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1609/aaai.v39i24.34793",
+"source": {
+"display_name": "Proceedings of the AAAI Conference on Artificial Intelligence"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402727624",
+"title": "Compositional Chain-of-Thought Prompting for Large Multimodal Models",
+"publication_year": 2024,
+"cited_by_count": 419,
+"doi": "https://doi.org/10.1109/cvpr52733.2024.01367",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chancharik Mitra"
+}
+},
+{
+"author": {
+"display_name": "Brandon Huang"
+}
+},
+{
+"author": {
+"display_name": "Trevor Darrell"
+}
+},
+{
+"author": {
+"display_name": "Roei Herzig"
+}
+}
+],
+"abstract": "The combination of strong visual backbones and Large Language Model (LLM) reasoning has led to Large Multimodal Models (LMMs) becoming the current standard for a wide range of vision and language (VL) tasks. However, recent research has shown that even the most advanced LMMs still struggle to capture aspects of compositional visual reasoning, such as attributes and relationships between objects. One solution is to utilize scene graphs (SGs)-a formalization of objects and their relations and attributes that has been extensively used as a bridge between the visual and textual domains. Yet, scene graph data requires scene graph annotations, which are expensive to collect and thus not easily scalable. Moreover, finetuning an LMM based on SG data can lead to catastrophic forgetting of the pretraining objective. To overcome this, inspired by chain-of-thought methods, we propose Compositional Chain-of-Thought (CCoT), a novel zero-shot Chain-of-Thought prompting method that utilizes SG representations in order to extract compositional knowledge from an LMM. Specifically, we first generate an SG using the LMM, and then use that SG in the prompt to produce a response. Through extensive experiments, we find that the proposed CCoT approach not only improves LMM performance on several vision and language (VL) compositional benchmarks but also improves the performance of several popular LMMs on general multimodal benchmarks, without the need for fine-tuning or annotated ground-truth SGs. Code: https://github.com/chancharikmitra/CCoT.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/cvpr52733.2024.01367",
+"source": {
+"display_name": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings"
+}
+}
+},
+{
+"id": "https://openalex.org/W4320351164",
+"title": "Synthetic Prompting: Generating Chain-of-Thought Demonstrations for Large Language Models",
+"publication_year": 2023,
+"cited_by_count": 166,
+"doi": "https://doi.org/10.48550/arxiv.2302.00618",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhihong Shao"
+}
+},
+{
+"author": {
+"display_name": "Yeyun Gong"
+}
+},
+{
+"author": {
+"display_name": "Yelong Shen"
+}
+},
+{
+"author": {
+"display_name": "Minlie Huang"
+}
+},
+{
+"author": {
+"display_name": "Nan Duan"
+}
+},
+{
+"author": {
+"display_name": "Weizhu Chen"
+}
+}
+],
+"abstract": "Large language models can perform various reasoning tasks by using chain-of-thought prompting, which guides them to find answers through step-by-step demonstrations. However, the quality of the prompts depends on the demonstrations given to the models, and creating many of them by hand is costly. We introduce Synthetic prompting, a method that leverages a few handcrafted examples to prompt the model to generate more examples by itself, and selects effective demonstrations to elicit better reasoning. Our method alternates between a backward and forward process to generate new examples. The backward process generates a question that match a sampled reasoning chain, so that the question is solvable and clear. The forward process produces a more detailed reasoning chain for the question, improving the quality of the example. We evaluate our method on numerical, symbolic, and algorithmic reasoning tasks, and show that it outperforms existing prompting techniques.",
+"primary_location": {
+"landing_page_url": "https://proceedings.mlr.press/v202/shao23a.html",
+"source": {
+"display_name": "International Conference on Machine Learning"
+}
+}
+},
+{
+"id": "https://openalex.org/W7131795757",
+"title": "ChainLM: Empowering Large Language Models with Improved Chain-of-Thought Prompting",
+"publication_year": 2024,
+"cited_by_count": 47,
+"doi": "https://doi.org/10.63317/5ceqa2phg88j",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaoxue Cheng"
+}
+},
+{
+"author": {
+"display_name": "Junyi Li"
+}
+},
+{
+"author": {
+"display_name": "Wayne Xin Zhao"
+}
+},
+{
+"author": {
+"display_name": "Ji-Rong Wen"
+}
+}
+],
+"abstract": "Chain-of-Thought (CoT) prompting can enhance the reasoning capabilities of large language models (LLMs), establishing itself as a primary approach to solving complex reasoning tasks. Existing CoT synthesis approaches usually focus on simpler reasoning tasks and thus result in low-quality and inconsistent CoT prompts. In response to this challenge, we present an empirical investigation of CoT prompting and introduce CoTGenius, a novel framework designed for the automatic generation of superior CoT prompts. CoTGenius is developed based on three major evolution strategies, i.e., complicate, diversify, and specify-alongside two filtering mechanisms: evolutionary success judgement and correctness verification. We further employ CoTGenius to create an extensive CoT dataset, and subsequently fine-tune the Llama 2-Chat 7B and 13B models on this dataset. We call the resulting model ChainLM. To deal with the cumulative error issue in reasoning steps, we propose a step-level debating method, wherein multiple debaters discuss each reasoning step to arrive at the correct answer. Extensive experiments demonstrate that our ChainLM models exhibit enhanced proficiency in addressing a spectrum of complex reasoning problems compared to existing models. In addition, we conduct an in-depth analysis of the impact of data categories within CoTGenius on the model performance. We release our dataset and code at https://github.com/RUCAIBox/ChainLM.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.63317/5ceqa2phg88j",
+"source": {
+"display_name": "Language Resources and Evaluation Conference (LREC)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389523853",
+"title": "Cross-lingual Prompting: Improving Zero-shot Chain-of-Thought Reasoning across Languages",
+"publication_year": 2023,
+"cited_by_count": 198,
+"doi": "https://doi.org/10.18653/v1/2023.emnlp-main.163",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Libo Qin"
+}
+},
+{
+"author": {
+"display_name": "Qiguang Chen"
+}
+},
+{
+"author": {
+"display_name": "Fuxuan Wei"
+}
+},
+{
+"author": {
+"display_name": "Shijue Huang"
+}
+},
+{
+"author": {
+"display_name": "Wanxiang Che"
+}
+}
+],
+"abstract": "Chain-of-thought (CoT) is capable of eliciting models to explicitly generate reasoning paths, thus promoting reasoning accuracy and attracting increasing attention. Specifically, zero-shot CoT achieves remarkable improvements in a wide range of reasoning tasks by simply instructing the LLM with the prompt “Let’s think step by step!”. Despite the success of zero-shot CoT, the existing zero-shot prompting techniques remain limited to a single language, making it challenging to generalize to other languages and hindering global development. In this work, we introduce cross-lingual prompting (CLP), aiming to improve zero-shot CoT reasoning across languages. Specifically, CLP consists of two main components: (1) cross-lingual alignment prompting and (2) task-specific solver prompting. The cross-lingual alignment prompting is responsible for aligning representations across different languages, whereas the task-specific solver prompting is used to generate the final chain of thoughts and results for the reasoning task. In addition, we further introduce cross-lingual self-consistent prompting (CLSP) to ensemble different reasoning paths across languages. Our experimental evaluations on several benchmarks demonstrate that CLP and CLSP significantly outperform the existing prompting methods and achieve state-of-the-art performance. We hope this work will inspire further breakthroughs in cross-lingual CoT.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.emnlp-main.163",
+"source": {
+"display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4281483047",
+"title": "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",
+"publication_year": 2023,
+"cited_by_count": 2963,
+"doi": "https://doi.org/10.48550/arxiv.2205.10625",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Denny Zhou"
+}
+},
+{
+"author": {
+"display_name": "Nathanael Schärli"
+}
+},
+{
+"author": {
+"display_name": "Le Hou"
+}
+},
+{
+"author": {
+"display_name": "Wei, Jason"
+}
+},
+{
+"author": {
+"display_name": "Nathan Scales"
+}
+},
+{
+"author": {
+"display_name": "Xuezhi Wang"
+}
+},
+{
+"author": {
+"display_name": "Dale Schuurmans"
+}
+},
+{
+"author": {
+"display_name": "Claire Murong Cui"
+}
+},
+{
+"author": {
+"display_name": "Olivier Bousquet"
+}
+},
+{
+"author": {
+"display_name": "Quoc Viet Le"
+}
+}
+],
+"abstract": "Chain-of-thought prompting has demonstrated remarkable performance on various natural language reasoning tasks. However, it tends to perform poorly on tasks which requires solving problems harder than the exemplars shown in the prompts. To overcome this challenge of easy-to-hard generalization, we propose a novel prompting strategy, least-to-most prompting. The key idea in this strategy is to break down a complex problem into a series of simpler subproblems and then solve them in sequence. Solving each subproblem is facilitated by the answers to previously solved subproblems. Our experimental results on tasks related to symbolic manipulation, compositional generalization, and math reasoning reveal that least-to-most prompting is capable of generalizing to more difficult problems than those seen in the prompts. A notable finding is that when the GPT-3 code-davinci-002 model is used with least-to-most prompting, it can solve the compositional generalization benchmark SCAN in any split (including length split) with an accuracy of at least 99% using just 14 exemplars, compared to only 16% accuracy with chain-of-thought prompting. This is particularly noteworthy because neural-symbolic models in the literature that specialize in solving SCAN are trained on the entire training set containing over 15,000 examples. We have included prompts for all the tasks in the Appendix.",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=WZH7099tgfM",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402672041",
+"title": "Boosting Language Models Reasoning with Chain-of-Knowledge Prompting",
+"publication_year": 2024,
+"cited_by_count": 173,
+"doi": "https://doi.org/10.18653/v1/2024.acl-long.271",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jianing Wang"
+}
+},
+{
+"author": {
+"display_name": "Qiushi Sun"
+}
+},
+{
+"author": {
+"display_name": "Xiang Li"
+}
+},
+{
+"author": {
+"display_name": "Ming Gao"
+}
+}
+],
+"abstract": "Recently, Chain-of-Thought (CoT) prompting has delivered success on complex reasoning tasks, which aims at designing a simple prompt like “Let’s think step by step” or multiple in-context exemplars with well-designed rationales to elicit Large Language Models (LLMs) to generate intermediate reasoning steps. However, the generated rationales often come with hallucinations, making unfactual and unfaithful reasoning chains. To mitigate this brittleness, we propose a novel Chain-of-Knowledge (CoK) prompting, where we aim at eliciting LLMs to generate explicit pieces of knowledge evidence in the form of structure triple. This is inspired by our human behaviors, i.e., we can draw a mind map or knowledge map as the reasoning evidence in the brain before answering a complex question. Benefiting from CoK, we additionally introduce an F2-Verification method to estimate the reliability of the reasoning chains in terms of factuality and faithfulness. For the unreliable response, the wrong evidence can be indicated to prompt the LLM to rethink. Extensive experiments demonstrate that our method can further improve the performance of commonsense, factual, symbolic, and arithmetic reasoning tasks.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2024.acl-long.271",
+"source": {
+"display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385571452",
+"title": "Reasoning Implicit Sentiment with Chain-of-Thought Prompting",
+"publication_year": 2023,
+"cited_by_count": 295,
+"doi": "https://doi.org/10.18653/v1/2023.acl-short.101",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hao Fei"
+}
+},
+{
+"author": {
+"display_name": "Bobo Li"
+}
+},
+{
+"author": {
+"display_name": "Qian Liu"
+}
+},
+{
+"author": {
+"display_name": "Lidong Bing"
+}
+},
+{
+"author": {
+"display_name": "Fei Li"
+}
+},
+{
+"author": {
+"display_name": "Tat‐Seng Chua"
+}
+}
+],
+"abstract": "While sentiment analysis systems try to determine the sentiment polarities of given targets based on the key opinion expressions in input texts, in implicit sentiment analysis (ISA) the opinion cues come in an implicit and obscure manner. Thus detecting implicit sentiment requires the common-sense and multi-hop reasoning ability to infer the latent intent of opinion. Inspired by the recent chain-of-thought (CoT) idea, in this work we introduce a Three-hop Reasoning (THOR) CoT framework to mimic the human-like reasoning process for ISA. We design a three-step prompting principle for THOR to step-by-step induce the implicit aspect, opinion, and finally the sentiment polarity. Our THOR+Flan-T5 (11B) pushes the state-of-the-art (SoTA) by over 6% F1 on supervised setup. More strikingly, THOR+GPT3 (175B) boosts the SoTA by over 50% F1 on zero-shot setting.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.acl-short.101",
+"source": {
+"display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+}
+}
+},
+{
+"id": "https://openalex.org/W4401043215",
+"title": "Measuring and Improving Chain-of-Thought Reasoning in Vision-Language Models",
+"publication_year": 2024,
+"cited_by_count": 106,
+"doi": "https://doi.org/10.18653/v1/2024.naacl-long.11",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yangyi Chen"
+}
+},
+{
+"author": {
+"display_name": "Karan Sikka"
+}
+},
+{
+"author": {
+"display_name": "Michael Cogswell"
+}
+},
+{
+"author": {
+"display_name": "Heng Ji"
+}
+},
+{
+"author": {
+"display_name": "Ajay Divakaran"
+}
+}
+],
+"abstract": "Vision-language models (VLMs) have recently demonstrated strong efficacy as visual assistants that can parse natural queries about the visual content and generate human-like outputs. In this work, we explore the ability of these models to demonstrate human-like reasoning based on the perceived information. To address a crucial concern regarding the extent to which their reasoning capabilities are fully consistent and grounded, we also measure the reasoning consistency of these models. We achieve this by proposing a chain-of-thought (CoT) based consistency measure. However, such an evaluation requires a benchmark that encompasses both high-level inference and detailed reasoning chains, which is costly. We tackle this challenge by proposing an LLM-Human-in-the-Loop pipeline, which notably reduces cost while simultaneously ensuring the generation of a high-quality dataset. Based on this pipeline and the existing coarse-grained annotated dataset, we build the CURE benchmark to measure both the zero-shot reasoning performance and consistency of VLMs. We evaluate existing state-of-the-art VLMs, and find that even the best-performing model is unable to demonstrate strong visual reasoning capabilities and consistency, indicating that substantial efforts are required to enable VLMs to perform visual reasoning as systematically and consistently as humans. As an early step, we propose a two-stage training framework aimed at improving both the reasoning performance and consistency of VLMs. The first stage involves employing supervised fine-tuning of VLMs using step-by-step reasoning samples automatically generated by LLMs. In the second stage, we further augment the training process by incorporating feedback provided by LLMs to produce reasoning chains that are highly consistent and grounded. We empirically highlight the effectiveness of our framework in both reasoning performance and consistency.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2024.naacl-long.11",
+"source": {
+"display_name": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4402671091",
+"title": "Graph Chain-of-Thought: Augmenting Large Language Models by Reasoning on Graphs",
+"publication_year": 2024,
+"cited_by_count": 158,
+"doi": "https://doi.org/10.18653/v1/2024.findings-acl.11",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bowen Jin"
+}
+},
+{
+"author": {
+"display_name": "Chulin Xie"
+}
+},
+{
+"author": {
+"display_name": "Jiawei Zhang"
+}
+},
+{
+"author": {
+"display_name": "Kashob Kumar Roy"
+}
+},
+{
+"author": {
+"display_name": "Yu Zhang"
+}
+},
+{
+"author": {
+"display_name": "Li Zheng"
+}
+},
+{
+"author": {
+"display_name": "Ruirui Li"
+}
+},
+{
+"author": {
+"display_name": "Xianfeng Tang"
+}
+},
+{
+"author": {
+"display_name": "Suhang Wang"
+}
+},
+{
+"author": {
+"display_name": "Meng Yu"
+}
+}
+],
+"abstract": "Large language models (LLMs), while exhibiting exceptional performance, suffer from hallucinations, especially on knowledge-intensive tasks. Existing works propose to augment LLMs with individual text units retrieved from external knowledge corpora to alleviate the issue. However, in many domains, texts are interconnected (e.g., academic papers in a bibliographic graph are linked by citations and co-authorships) which form a (text-attributed) graph. The knowledge in such graphs is encoded not only in single texts/nodes but also in their associated connections. To facilitate the research of augmenting LLMs with graphs, we manually construct a Graph Reasoning Benchmark dataset called GRBench, containing 1,740 questions that can be answered with the knowledge from 10 domain graphs. Then, we propose a simple and effective framework called Graph Chain-of-thought (Graph-CoT) to augment LLMs with graphs by encouraging LLMs to reason on the graph iteratively. Each Graph-CoT iteration consists of three sub-steps: LLM reasoning, LLM-graph interaction, and graph execution. We conduct systematic experiments with three LLM backbones on GRBench, where Graph-CoT outperforms the baselines consistently. The code is available at https://github.com/PeterGriffinJin/Graph-CoT/.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2024.findings-acl.11",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415795646",
+"title": "Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 266,
+"doi": "https://doi.org/10.52202/079017-3607",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ling Yang"
+}
+},
+{
+"author": {
+"display_name": "Zhaochen Yu"
+}
+},
+{
+"author": {
+"display_name": "Tianjun Zhang"
+}
+},
+{
+"author": {
+"display_name": "Shiyi Cao"
+}
+},
+{
+"author": {
+"display_name": "Minkai Xu"
+}
+},
+{
+"author": {
+"display_name": "Wentao Zhang"
+}
+},
+{
+"author": {
+"display_name": "Joseph E. Gonzalez"
+}
+},
+{
+"author": {
+"display_name": "Bin Cui"
+}
+}
+],
+"abstract": "We introduce Buffer of Thoughts (BoT), a novel and versatile thought-augmented reasoning approach for enhancing accuracy, efficiency and robustness of large language models (LLMs). Specifically, we propose meta-buffer to store a series of informative high-level thoughts, namely thought-template, distilled from the problem-solving processes across various tasks. Then for each problem, we retrieve a relevant thought-template and adaptively instantiate it with specific reasoning structures to conduct efficient reasoning. To guarantee the scalability and stability, we further propose buffer-manager to dynamically update the meta-buffer, thus enhancing the capacity of meta-buffer as more tasks are solved. We conduct extensive experiments on 10 challenging reasoning-intensive tasks, and achieve significant performance improvements over previous SOTA methods: 11% on Game of 24, 20% on Geometric Shapes and 51% on Checkmate-in-One. Further analysis demonstrate the superior generalization ability and model robustness of our BoT, while requiring only 12% of the cost of multi-query prompting methods (e.g., tree/graph of thoughts) on average. Notably, we find that our Llama3-8B+BoT has the potential to surpass Llama3-70B model. Our project is available at: https://github.com/YangLing0818/buffer-of-thought-llm",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/079017-3607",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4399026215",
+"title": "Image-of-Thought Prompting for Visual Reasoning Refinement in Multimodal Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 98,
+"doi": "https://doi.org/10.48550/arxiv.2405.13872",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Qiji Zhou"
+}
+},
+{
+"author": {
+"display_name": "Ruochen Zhou"
+}
+},
+{
+"author": {
+"display_name": "Zike Hu"
+}
+},
+{
+"author": {
+"display_name": "Panzhong Lu"
+}
+},
+{
+"author": {
+"display_name": "Siyang Gao"
+}
+},
+{
+"author": {
+"display_name": "Yue Zhang"
+}
+}
+],
+"abstract": "Recent advancements in Chain-of-Thought (CoT) and related rationale-based works have significantly improved the performance of Large Language Models (LLMs) in complex reasoning tasks. With the evolution of Multimodal Large Language Models (MLLMs), enhancing their capability to tackle complex multimodal reasoning problems is a crucial frontier. However, incorporating multimodal rationales in CoT has yet to be thoroughly investigated. We propose the Image-of-Thought (IoT) prompting method, which helps MLLMs to extract visual rationales step-by-step. Specifically, IoT prompting can automatically design critical visual information extraction operations based on the input images and questions. Each step of visual information refinement identifies specific visual rationales that support answers to complex visual reasoning questions. Beyond the textual CoT, IoT simultaneously utilizes visual and textual rationales to help MLLMs understand complex multimodal information. IoT prompting has improved zero-shot visual reasoning performance across various visual understanding tasks in different MLLMs. Moreover, the step-by-step visual feature explanations generated by IoT prompting elucidate the visual reasoning process, aiding in analyzing the cognitive processes of large multimodal models",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2405.13872",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4399830186",
+"title": "On the Hardness of Faithful Chain-of-Thought Reasoning in Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 83,
+"doi": "https://doi.org/10.48550/arxiv.2406.10625",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sree Harsha Tanneru"
+}
+},
+{
+"author": {
+"display_name": "Dan Ley"
+}
+},
+{
+"author": {
+"display_name": "Chirag Agarwal"
+}
+},
+{
+"author": {
+"display_name": "Himabindu Lakkaraju"
+}
+}
+],
+"abstract": "As Large Language Models (LLMs) are increasingly being employed in real-world applications in critical domains such as healthcare, it is important to ensure that the Chain-of-Thought (CoT) reasoning generated by these models faithfully captures their underlying behavior. While LLMs are known to generate CoT reasoning that is appealing to humans, prior studies have shown that these explanations do not accurately reflect the actual behavior of the underlying LLMs. In this work, we explore the promise of three broad approaches commonly employed to steer the behavior of LLMs to enhance the faithfulness of the CoT reasoning generated by LLMs: in-context learning, fine-tuning, and activation editing. Specifically, we introduce novel strategies for in-context learning, fine-tuning, and activation editing aimed at improving the faithfulness of the CoT reasoning. We then carry out extensive empirical analyses with multiple benchmark datasets to explore the promise of these strategies. Our analyses indicate that these strategies offer limited success in improving the faithfulness of the CoT reasoning, with only slight performance enhancements in controlled scenarios. Activation editing demonstrated minimal success, while fine-tuning and in-context learning achieved marginal improvements that failed to generalize across diverse reasoning and truthful question-answering benchmarks. In summary, our work underscores the inherent difficulty in eliciting faithful CoT reasoning from LLMs, suggesting that the current array of approaches may not be sufficient to address this complex challenge.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2406.10625",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4411630221",
+"title": "Aligning Large and Small Language Models via Chain-of-Thought Reasoning",
+"publication_year": 2024,
+"cited_by_count": 121,
+"doi": "https://doi.org/10.18653/v1/2024.eacl-long.109",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Leonardo Ranaldi"
+}
+},
+{
+"author": {
+"display_name": "André Freitas"
+}
+}
+],
+"abstract": "Chain-of-Thought (CoT) prompting empowersthe reasoning abilities of Large Language Models (LLMs), eliciting them to solve complexreasoning tasks in a step-wise manner. However, these capabilities appear only in models with billions of parameters, which represent an entry barrier for many users who are constrained to operate on a smaller model scale, i.e., Small Language Models (SLMs). Although many companies are releasing LLMs of the same family with fewer parameters, these models tend not to preserve all the reasoning capabilities of the original models, including CoT reasoning. In this paper, we propose a method for aligning and transferring reasoning abilities between larger to smaller Language Models. By using an Instruction-tuning-CoT method, that is, an Instruction-tuning designed around CoT-Demonstrations, we enable the SLMs to generate multi-step controlled reasoned answers when they are elicited with the CoT mechanism. Hence, we instruct a smaller Language Model using outputs generated by more robust models belonging to the same family or not, evaluating the impact across different types of models. Results obtained on question-answering and mathematical reasoning benchmarks show that LMs instructed via the Instruction-tuning CoT method produced by LLMs outperform baselines within both in-domain and out-domain scenarios.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2024.eacl-long.109",
+"source": {
+"display_name": "Conference of the European Chapter of the Association for Computational Linguistics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415795523",
+"title": "Can Language Models Perform Robust Reasoning in Chain-of-thought Prompting with Noisy Rationales?",
+"publication_year": 2024,
+"cited_by_count": 114,
+"doi": "https://doi.org/10.52202/079017-3936",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhanke Zhou"
+}
+},
+{
+"author": {
+"display_name": "Rong Tao"
+}
+},
+{
+"author": {
+"display_name": "Jianing Zhu"
+}
+},
+{
+"author": {
+"display_name": "Yiwen Luo"
+}
+},
+{
+"author": {
+"display_name": "Zengmao Wang"
+}
+},
+{
+"author": {
+"display_name": "Bo Han"
+}
+}
+],
+"abstract": "This paper investigates an under-explored challenge in large language models (LLMs): chain-of-thought prompting with noisy rationales, which include irrelevant or inaccurate reasoning thoughts within examples used for in-context learning. We construct NoRa dataset that is tailored to evaluate the robustness of reasoning in the presence of noisy rationales. Our findings on NoRa dataset reveal a prevalent vulnerability to such noise among current LLMs, with existing robust methods like self-correction and self-consistency showing limited efficacy. Notably, compared to prompting with clean rationales, base LLM drops by 1.4%-19.8% in accuracy with irrelevant thoughts and more drastically by 2.2%-40.4% with inaccurate thoughts. Addressing this challenge necessitates external supervision that should be accessible in practice. Here, we propose the method of contrastive denoising with noisy chain-of-thought (CD-CoT). It enhances LLMs' denoising-reasoning capabilities by contrasting noisy rationales with only one clean rationale, which can be the minimal requirement for denoising-purpose prompting. This method follows a principle of exploration and exploitation: (1) rephrasing and selecting rationales in the input space to achieve explicit denoising and (2) exploring diverse reasoning paths and voting on answers in the output space. Empirically, CD-CoT demonstrates an average improvement of 17.8% in accuracy over the base model and shows significantly stronger denoising capabilities than baseline methods. The source code is publicly available at: https://github.com/tmlr-group/NoisyRationales.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/079017-3936",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4394737070",
+"title": "Graph Chain-of-Thought: Augmenting Large Language Models by Reasoning on Graphs",
+"publication_year": 2024,
+"cited_by_count": 114,
+"doi": "https://doi.org/10.48550/arxiv.2404.07103",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bowen Jin"
+}
+},
+{
+"author": {
+"display_name": "Chulin Xie"
+}
+},
+{
+"author": {
+"display_name": "Jiawei Zhang"
+}
+},
+{
+"author": {
+"display_name": "Kashob Kumar Roy"
+}
+},
+{
+"author": {
+"display_name": "Yu Zhang"
+}
+},
+{
+"author": {
+"display_name": "Zheng Li"
+}
+},
+{
+"author": {
+"display_name": "Ruirui Li"
+}
+},
+{
+"author": {
+"display_name": "Xianfeng Tang"
+}
+},
+{
+"author": {
+"display_name": "Suhang Wang"
+}
+},
+{
+"author": {
+"display_name": "Yu Meng"
+}
+}
+],
+"abstract": "Large language models (LLMs), while exhibiting exceptional performance, suffer from hallucinations, especially on knowledge-intensive tasks. Existing works propose to augment LLMs with individual text units retrieved from external knowledge corpora to alleviate the issue. However, in many domains, texts are interconnected (e.g., academic papers in a bibliographic graph are linked by citations and co-authorships) which form a (text-attributed) graph. The knowledge in such graphs is encoded not only in single texts/nodes but also in their associated connections. To facilitate the research of augmenting LLMs with graphs, we manually construct a Graph Reasoning Benchmark dataset called GRBench, containing 1,740 questions that can be answered with the knowledge from 10 domain graphs. Then, we propose a simple and effective framework called Graph Chain-of-thought (Graph-CoT) to augment LLMs with graphs by encouraging LLMs to reason on the graph iteratively. Each Graph-CoT iteration consists of three sub-steps: LLM reasoning, LLM-graph interaction, and graph execution. We conduct systematic experiments with three LLM backbones on GRBench, where Graph-CoT outperforms the baselines consistently. The code is available at https://github.com/PeterGriffinJin/Graph-CoT.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2404.07103",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4409922831",
+"title": "Active Prompting with Chain-of-Thought: Revolutionising Reasoning in Large Language Models",
+"publication_year": 2025,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.59350/hqv3w-d3q61",
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Immanuel Alvaro Bhirawa"
+}
+}
+],
+"abstract": "Introduction Large language models (LLMs) like ChatGPT have transformed how we use artificial intelligence, excelling at tasks like writing essays, answering questions, and even holding conversations. But when it comes to complex reasoning—think solving math problems, tackling commonsense puzzles, or working with symbols—these models often hit a wall.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.59350/hqv3w-d3q61",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4389519175",
+"title": "Self-prompted Chain-of-Thought on Large Language Models for Open-domain Multi-hop Reasoning",
+"publication_year": 2023,
+"cited_by_count": 44,
+"doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.179",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jin‐Yuan Wang"
+}
+},
+{
+"author": {
+"display_name": "Junlong Li"
+}
+},
+{
+"author": {
+"display_name": "Hai Zhao"
+}
+}
+],
+"abstract": "In open-domain question-answering (ODQA), most existing questions require single-hop reasoning on commonsense. To further extend this task, we officially introduce open-domain multi-hop reasoning (ODMR) by answering multi-hop questions with explicit reasoning steps in open-domain setting. Recently, large language models (LLMs) have found significant utility in facilitating ODQA without external corpus. Furthermore, chain-of-thought (CoT) prompting boosts the reasoning capability of LLMs to a greater extent with manual or automated paradigms. However, existing automated methods lack of quality assurance, while manual approaches suffer from limited scalability and poor diversity, hindering the capabilities of LLMs. In this paper, we propose Self-prompted Chain-of-Thought (SP-CoT), an automated framework to mass-produce high quality CoTs of LLMs, by LLMs and for LLMs. SP-CoT introduces an automated generation pipeline of high quality ODMR datasets, an adaptive sampler for in-context CoT selection and self-prompted inference via in-context learning. Extensive experiments on four multi-hop question-answering benchmarks show that our proposed SP-CoT not only significantly surpasses the previous SOTA methods on large-scale (175B) LLMs, but also nearly doubles the zero-shot performance of small-scale (13B) LLMs. Further analysis reveals the remarkable capability of SP-CoT to elicit direct and concise intermediate reasoning steps by recalling ~50% of intermediate answers on MuSiQue-Ans dataset.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.findings-emnlp.179",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385572867",
+"title": "Iteratively Prompt Pre-trained Language Models for Chain of Thought",
+"publication_year": 2022,
+"cited_by_count": 213,
+"doi": "https://doi.org/10.18653/v1/2022.emnlp-main.174",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Boshi Wang"
+}
+},
+{
+"author": {
+"display_name": "Xiang Bo Deng"
+}
+},
+{
+"author": {
+"display_name": "Huan Sun"
+}
+}
+],
+"abstract": "While Pre-trained Language Models (PLMs) internalize a great amount of world knowledge, they have been shown incapable of recalling these knowledge to solve tasks requiring complex & multi-step reasoning. Similar to how humans develop a “chain of thought” for these tasks, how can we equip PLMs with such abilities? In this work, we explore an iterative prompting framework, a new prompting paradigm which progressively elicits relevant knowledge from PLMs for multi-step inference. We identify key limitations of existing prompting methods, namely they are either restricted to queries with a single identifiable relation/predicate, or being agnostic to input contexts, which makes it difficult to capture variabilities across different inference steps. We propose an iterative context-aware prompter, which addresses these limitations by learning to dynamically synthesize prompts conditioned on the current step’s contexts. Experiments on three datasets involving multi-step reasoning show the effectiveness of the iterative scheme and the context-aware prompter design.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2022.emnlp-main.174",
+"source": {
+"display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4391376172",
+"title": "Evaluating Gender Bias in Large Language Models via Chain-of-Thought Prompting",
+"publication_year": 2024,
+"cited_by_count": 91,
+"doi": "https://doi.org/10.48550/arxiv.2401.15585",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Masahiro Kaneko"
+}
+},
+{
+"author": {
+"display_name": "Danushka Bollegala"
+}
+},
+{
+"author": {
+"display_name": "Naoaki Okazaki"
+}
+},
+{
+"author": {
+"display_name": "Timothy Baldwin"
+}
+}
+],
+"abstract": "There exist both scalable tasks, like reading comprehension and fact-checking, where model performance improves with model size, and unscalable tasks, like arithmetic reasoning and symbolic reasoning, where model performance does not necessarily improve with model size. Large language models (LLMs) equipped with Chain-of-Thought (CoT) prompting are able to make accurate incremental predictions even on unscalable tasks. Unfortunately, despite their exceptional reasoning abilities, LLMs tend to internalize and reproduce discriminatory societal biases. Whether CoT can provide discriminatory or egalitarian rationalizations for the implicit information in unscalable tasks remains an open question. In this study, we examine the impact of LLMs' step-by-step predictions on gender bias in unscalable tasks. For this purpose, we construct a benchmark for an unscalable task where the LLM is given a list of words comprising feminine, masculine, and gendered occupational words, and is required to count the number of feminine and masculine words. In our CoT prompts, we require the LLM to explicitly indicate whether each word in the word list is a feminine or masculine before making the final predictions. With counting and handling the meaning of words, this benchmark has characteristics of both arithmetic reasoning and symbolic reasoning. Experimental results in English show that without step-by-step prediction, most LLMs make socially biased predictions, despite the task being as simple as counting words. Interestingly, CoT prompting reduces this unconscious social bias in LLMs and encourages fair predictions.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2401.15585",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4392270885",
+"title": "Chain-of-Thought Prompting of Large Language Models for Discovering and Fixing Software Vulnerabilities",
+"publication_year": 2024,
+"cited_by_count": 126,
+"doi": "https://doi.org/10.48550/arxiv.2402.17230",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yu Nong"
+}
+},
+{
+"author": {
+"display_name": "Mohammed Shujaa Aldeen"
+}
+},
+{
+"author": {
+"display_name": "Long Cheng"
+}
+},
+{
+"author": {
+"display_name": "Hongxin Hu"
+}
+},
+{
+"author": {
+"display_name": "Feng Chen"
+}
+},
+{
+"author": {
+"display_name": "Haipeng Cai"
+}
+}
+],
+"abstract": "Security vulnerabilities are increasingly prevalent in modern software and they are widely consequential to our society. Various approaches to defending against these vulnerabilities have been proposed, among which those leveraging deep learning (DL) avoid major barriers with other techniques hence attracting more attention in recent years. However, DL-based approaches face critical challenges including the lack of sizable and quality-labeled task-specific datasets and their inability to generalize well to unseen, real-world scenarios. Lately, large language models (LLMs) have demonstrated impressive potential in various domains by overcoming those challenges, especially through chain-of-thought (CoT) prompting. In this paper, we explore how to leverage LLMs and CoT to address three key software vulnerability analysis tasks: identifying a given type of vulnerabilities, discovering vulnerabilities of any type, and patching detected vulnerabilities. We instantiate the general CoT methodology in the context of these tasks through VSP , our unified, vulnerability-semantics-guided prompting approach, and conduct extensive experiments assessing VSP versus five baselines for the three tasks against three LLMs and two datasets. Results show substantial superiority of our CoT-inspired prompting (553.3%, 36.5%, and 30.8% higher F1 accuracy for vulnerability identification, discovery, and patching, respectively, on CVE datasets) over the baselines. Through in-depth case studies analyzing VSP failures, we also reveal current gaps in LLM/CoT for challenging vulnerability cases, while proposing and validating respective improvements.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2402.17230",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385569771",
+"title": "Reasoning with Language Model Prompting: A Survey",
+"publication_year": 2023,
+"cited_by_count": 540,
+"doi": "https://doi.org/10.18653/v1/2023.acl-long.294",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shuofei Qiao"
+}
+},
+{
+"author": {
+"display_name": "Yixin Ou"
+}
+},
+{
+"author": {
+"display_name": "Ningyu Zhang"
+}
+},
+{
+"author": {
+"display_name": "Xiang Chen"
+}
+},
+{
+"author": {
+"display_name": "Yunzhi Yao"
+}
+},
+{
+"author": {
+"display_name": "Shumin Deng"
+}
+},
+{
+"author": {
+"display_name": "Chuanqi Tan"
+}
+},
+{
+"author": {
+"display_name": "Fei Huang"
+}
+},
+{
+"author": {
+"display_name": "Huajun Chen"
+}
+}
+],
+"abstract": "Reasoning, as an essential ability for complex problem-solving, can provide back-end support for various real-world applications, such as medical diagnosis, negotiation, etc. This paper provides a comprehensive survey of cutting-edge research on reasoning with language model prompting. We introduce research works with comparisons and summaries and provide systematic resources to help beginners. We also discuss the potential reasons for emerging such reasoning abilities and highlight future research directions. Resources are available at https://github.com/zjunlp/Prompt4ReasoningPapers (updated periodically).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.acl-long.294",
+"source": {
+"display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+}
+}
+},
+{
+"id": "https://openalex.org/W4378713467",
+"title": "Beyond Chain-of-Thought, Effective Graph-of-Thought Reasoning in Language Models",
+"publication_year": 2023,
+"cited_by_count": 184,
+"doi": "https://doi.org/10.48550/arxiv.2305.16582",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yao Yao"
+}
+},
+{
+"author": {
+"display_name": "Zuchao Li"
+}
+},
+{
+"author": {
+"display_name": "Hai Zhao"
+}
+}
+],
+"abstract": "With the widespread use of language models (LMs) in NLP tasks, researchers have discovered the potential of Chain-of-thought (CoT) to assist LMs in accomplishing complex reasoning tasks by generating intermediate steps. However, human thought processes are often non-linear, rather than simply sequential chains of thoughts. Therefore, we propose Graph-of-Thought (GoT) reasoning, which models human thought processes not only as a chain but also as a graph. By representing thought units as nodes and connections between them as edges, our approach captures the non-sequential nature of human thinking and allows for a more realistic modeling of thought processes. GoT adopts a two-stage framework with an additional GoT encoder for thought graph representation and fuses the graph representation with the original input representation through a gated fusion mechanism. We evaluate GoT's performance on a text-only reasoning task (AQUA-RAT) and a multimodal reasoning task (ScienceQA). Our model achieves significant improvement over the strong CoT baseline on the AQUA-RAT test set and boosts accuracy from 85.19% to 87.59% using the T5-base model over the state-of-the-art Multimodal-CoT on the ScienceQA test set.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2305.16582",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4401042991",
+"title": "Enhancing Chain-of-Thoughts Prompting with Iterative Bootstrapping in Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 52,
+"doi": "https://doi.org/10.18653/v1/2024.findings-naacl.257",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jiashuo Sun"
+}
+},
+{
+"author": {
+"display_name": "Yi Luo"
+}
+},
+{
+"author": {
+"display_name": "Yeyun Gong"
+}
+},
+{
+"author": {
+"display_name": "Chen Lin"
+}
+},
+{
+"author": {
+"display_name": "Yelong Shen"
+}
+},
+{
+"author": {
+"display_name": "Jian Guo"
+}
+},
+{
+"author": {
+"display_name": "Nan Duan"
+}
+}
+],
+"abstract": "Large language models (LLMs) can achieve impressive performance on various reasoning tasks by incorporating chain-of-thought (CoT) prompting, where step-by-step reasoning is provided to guide LLMs to generate answers to questions, and the question-rationale-answer triplets are utilized as demonstration exemplars. However, the reasoning chains of demonstrations generated by LLMs are observed to be prone to errors, which can subsequently lead to incorrect reasoning during inference. Furthermore, inappropriate exemplars, e.g., overly simplistic or complex exemplars depending on the question’s difficulty level, can affect the LLM’s performance. To address these issues, we introduce Iter-CoT (Iterative bootstrapping in Chain-of-Thoughts prompting). Iter-CoT has two advantages: (1) it adopts iterative bootstrapping that enables LLMs to rectify errors autonomously, resulting in more precise and comprehensive reasoning chains. (2) it selects exemplars of challenging yet answerable (i.e., the LLM has the potential to answer correctly) questions, enhancing the LLMs’ generalizability to answer questions with varying difficulty levels. Experimental results exhibit Iter-CoT superior performance on three distinct reasoning tasks on ten datasets.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2024.findings-naacl.257",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: NAACL"
+}
+}
+},
+{
+"id": "https://openalex.org/W7148534712",
+"title": "Audio-CoT: Exploring Chain-of-Thought Reasoning in Large Audio Language Model",
+"publication_year": 2025,
+"cited_by_count": 120,
+"doi": "https://doi.org/10.1109/asru65441.2025.11434628",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ziyang Ma"
+}
+},
+{
+"author": {
+"display_name": "Zhuo Chen"
+}
+},
+{
+"author": {
+"display_name": "Yuping Wang"
+}
+},
+{
+"author": {
+"display_name": "E. Wei Chng"
+}
+},
+{
+"author": {
+"display_name": "Xie Chen"
+}
+}
+],
+"abstract": "Large Audio-Language Models (LALMs) have demonstrated remarkable performance in tasks involving audio perception and understanding, such as speech recognition and audio captioning. However, their reasoning capabilities-critical for solving complex real-world problems-remain underexplored. In this work, we conduct the first exploration into integrating Chain-of-Thought (CoT) reasoning into LALMs to enhance their reasoning ability across auditory modalities. We evaluate representative CoT methods, analyzing their performance in both information extraction and reasoning tasks across sound, music, and speech domains. Our findings reveal that CoT methods significantly improve performance on easy and medium tasks but encounter challenges with hard tasks, where reasoning chains can confuse the model rather than improve accuracy. Additionally, we identify a positive correlation between reasoning path length and accuracy, demonstrating the potential of scaling inference for advanced instruction-following and reasoning. This study not only highlights the promise of CoT in enhancing LALM reasoning capabilities but also identifies key limitations and provides actionable directions for future research. Index Terms-Chain-of-Thought (CoT), Reasoning, Large Audio Language Model (LALM)",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/asru65441.2025.11434628",
+"source": {
+"display_name": "IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4413394038",
+"title": "Chain-of-Thought Prompting Enhanced by GPT-4 for Improving Reasoning Capabilities in Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1109/iaecst64597.2024.11117945",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kunxiao Liu"
+}
+},
+{
+"author": {
+"display_name": "Shijin Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yuqiang Wu"
+}
+},
+{
+"author": {
+"display_name": "Hongyuan Zhang"
+}
+},
+{
+"author": {
+"display_name": "Xi Wu"
+}
+},
+{
+"author": {
+"display_name": "Lyulog He"
+}
+}
+],
+"abstract": "The rapid evolution of artificial intelligence has led to significant improvements in complex NLP tasks such as arithmetic and reasoning. Recently, many studies have focused on these challenging tasks to enhance model performance. In this paper, we explore enhancing these capabilities in large language models through chain-of-thought prompting. By first identifying incorrect responses, we then leverage GPT-4's advanced abilities to annotate the rationale, facilitating further inference based on chain-of-thought prompting. Furthermore, adopting the selfconsistency approach ensures a more robust inference process, improving the overall accuracy of model outputs. Experimental results demonstrate that our method can significantly enhance the arithmetic and reasoning skills of large language models, offering a scalable method to refine AI problem-solving with minimal manual effort.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/iaecst64597.2024.11117945",
+"source": {
+"display_name": "International Academic Exchange Conference on Science and Technology Innovation (IAECST)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385654096",
+"title": "Federated Prompting and Chain-of-Thought Reasoning for Improving LLMs Answering",
+"publication_year": 2023,
+"cited_by_count": 43,
+"doi": "https://doi.org/10.1007/978-3-031-40292-0_1",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiangyang Liu"
+}
+},
+{
+"author": {
+"display_name": "Tianqi Pang"
+}
+},
+{
+"author": {
+"display_name": "Chenyou Fan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-031-40292-0_1",
+"source": {
+"display_name": "Lecture notes in computer science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4416284578",
+"title": "Corvid: Improving Multimodal Large Language Models Towards Chain-of-Thought Reasoning",
+"publication_year": 2025,
+"cited_by_count": 27,
+"doi": "https://doi.org/10.1109/iccv51701.2025.00291",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jingjing Jiang"
+}
+},
+{
+"author": {
+"display_name": "Chao Ma"
+}
+},
+{
+"author": {
+"display_name": "Xurui Song"
+}
+},
+{
+"author": {
+"display_name": "Hanwang Zhang"
+}
+},
+{
+"author": {
+"display_name": "Jun Luo"
+}
+}
+],
+"abstract": "Recent advancements in multimodal large language models (MLLMs) have demonstrated exceptional performance in multimodal perception and understanding. However, leading open-source MLLMs exhibit significant limitations in complex and structured reasoning, particularly in tasks requiring deep reasoning for decision-making and problem-solving. In this work, we present Corvid, an MLLM with enhanced chain-of-thought (CoT) reasoning capabilities. Architecturally, Corvid incorporates a hybrid vision encoder for informative visual representation and a meticulously designed connector (GateMixer) to facilitate cross-modal alignment. To enhance Corvid's CoT reasoning capabilities, we introduce MCoT-Instruct-287K, a high-quality multimodal CoT instruction-following dataset, refined and standardized from diverse public reasoning sources. Leveraging this dataset, we fine-tune Corvid with a two-stage CoT-formatted training approach to progressively enhance its step-by-step reasoning abilities. Furthermore, we propose an effective inferencetime scaling strategy that enables Corvid to mitigate overreasoning and under-reasoning through self-verification. Extensive experiments demonstrate that Corvid outperforms existing ol-like MLLMs and state-of-the-art MLLMs with similar parameter scales, with notable strengths in mathematical reasoning and science problem-solving. Project page: https://mm-vl.qithub.io/corvid.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/iccv51701.2025.00291",
+"source": {
+"display_name": "IEEE/CVF International Conference on Computer Vision (ICCV)"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W7133224126",
+"title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+"publication_year": 2022,
+"cited_by_count": 41202,
+"doi": "https://doi.org/10.52202/068431-1800",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jason Wei"
+}
+},
+{
+"author": {
+"display_name": "Xuezhi Wang"
+}
+},
+{
+"author": {
+"display_name": "Dale Schuurmans"
+}
+},
+{
+"author": {
+"display_name": "Maarten Bosma"
+}
+},
+{
+"author": {
+"display_name": "Brian Ichter"
+}
+},
+{
+"author": {
+"display_name": "Fei Xia"
+}
+},
+{
+"author": {
+"display_name": "Ed H. Chi"
+}
+},
+{
+"author": {
+"display_name": "Quoc Viet Le"
+}
+},
+{
+"author": {
+"display_name": "Denny Zhou"
+}
+}
+],
+"abstract": "We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting. Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking. For instance, prompting a 540B-parameter language model with just eight chain of thought exemplars achieves state of the art accuracy on the GSM8K benchmark of math word problems, surpassing even finetuned GPT-3 with a verifier.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/068431-1800",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4304195432",
+"title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+"publication_year": 2023,
+"cited_by_count": 15323,
+"doi": "https://doi.org/10.48550/arxiv.2210.03629",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yao, Shunyu"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey W. Zhao"
+}
+},
+{
+"author": {
+"display_name": "Dian Yu"
+}
+},
+{
+"author": {
+"display_name": "Nan Du"
+}
+},
+{
+"author": {
+"display_name": "Izhak Shafran"
+}
+},
+{
+"author": {
+"display_name": "Karthik Narasimhan"
+}
+},
+{
+"author": {
+"display_name": "Yuan Cao"
+}
+}
+],
+"abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: https://react-lm.github.io",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=WE_vluYUL-X",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W7133231369",
+"title": "Large Language Models Are Zero-Shot Reasoners",
+"publication_year": 2022,
+"cited_by_count": 10565,
+"doi": "https://doi.org/10.52202/068431-1613",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Takeshi Kojima"
+}
+},
+{
+"author": {
+"display_name": "Shixiang Gu"
+}
+},
+{
+"author": {
+"display_name": "Machel Reid"
+}
+},
+{
+"author": {
+"display_name": "Yutaka Matsuo"
+}
+},
+{
+"author": {
+"display_name": "Yusuke Iwasawa"
+}
+}
+],
+"abstract": "Pretrained large language models (LLMs) are widely used in many sub-fields of natural language processing (NLP) and generally known as excellent few-shot learners with task-specific exemplars. Notably, chain of thought (CoT) prompting, a recent technique for eliciting complex multi-step reasoning through step-by-step answer examples, achieved the state-of-the-art performances in arithmetics and symbolic reasoning, difficult system-2 tasks that do not follow the standard scaling laws for LLMs. While these successes are often attributed to LLMs' ability for few-shot learning, we show that LLMs are decent zero-shot reasoners by simply adding \"Let's think step by step\" before each answer. Experimental results demonstrate that our Zero-shot-CoT, using the same single prompt template, significantly outperforms zero-shot LLM performances on diverse benchmark reasoning tasks including arithmetics (MultiArith, GSM8K, AQUA-RAT, SVAMP), symbolic reasoning (Last Letter, Coin Flip), and other logical reasoning tasks (Date Understanding, Tracking Shuffled Objects), without any hand-crafted few-shot examples, e.g. increasing the accuracy on MultiArith from 17.7% to 78.7% and GSM8K from 10.4% to 40.7% with large InstructGPT model (text-davinci-002), as well as similar magnitudes of improvements with another off-the-shelf large model, 540B parameter PaLM. The versatility of this single prompt across very diverse reasoning tasks hints at untapped and understudied fundamental zero-shot capabilities of LLMs, suggesting high-level, multi-task broad cognitive capabilities may be extracted by simple prompting. We hope our work not only serves as the minimal strongest zero-shot baseline for the challenging reasoning benchmarks, but also highlights the importance of carefully exploring and analyzing the enormous zero-shot knowledge hidden inside LLMs before crafting finetuning datasets or few-shot exemplars.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/068431-1613",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4221161695",
+"title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+"publication_year": 2023,
+"cited_by_count": 10432,
+"doi": "https://doi.org/10.48550/arxiv.2203.11171",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xuezhi Wang"
+}
+},
+{
+"author": {
+"display_name": "Wei, Jason"
+}
+},
+{
+"author": {
+"display_name": "Dale Schuurmans"
+}
+},
+{
+"author": {
+"display_name": "Quoc Viet Le"
+}
+},
+{
+"author": {
+"display_name": "Ed H."
+}
+},
+{
+"author": {
+"display_name": "Sharan Narang"
+}
+},
+{
+"author": {
+"display_name": "Aakanksha Chowdhery"
+}
+},
+{
+"author": {
+"display_name": "Denny Zhou"
+}
+}
+],
+"abstract": "Chain-of-thought prompting combined with pre-trained large language models has achieved encouraging results on complex reasoning tasks. In this paper, we propose a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting. It first samples a diverse set of reasoning paths instead of only taking the greedy one, and then selects the most consistent answer by marginalizing out the sampled reasoning paths. Self-consistency leverages the intuition that a complex reasoning problem typically admits multiple different ways of thinking leading to its unique correct answer. Our extensive empirical evaluation shows that self-consistency boosts the performance of chain-of-thought prompting with a striking margin on a range of popular arithmetic and commonsense reasoning benchmarks, including GSM8K (+17.9%), SVAMP (+11.0%), AQuA (+12.2%), StrategyQA (+6.4%) and ARC-challenge (+3.9%).",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=1PL1NIMMrw",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W7133209886",
+"title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+"publication_year": 2023,
+"cited_by_count": 8961,
+"doi": "https://doi.org/10.52202/075280-0517",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shunyu Yao"
+}
+},
+{
+"author": {
+"display_name": "Dian Yu"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey Zhao"
+}
+},
+{
+"author": {
+"display_name": "Izhak Shafran"
+}
+},
+{
+"author": {
+"display_name": "Thomas L. Griffiths"
+}
+},
+{
+"author": {
+"display_name": "Yuan Cao"
+}
+},
+{
+"author": {
+"display_name": "Karthik Narasimhan"
+}
+}
+],
+"abstract": "Language models are increasingly being deployed for general problem solving across a wide range of tasks, but are still confined to token-level, left-to-right decision-making processes during inference. This means they can fall short in tasks that require exploration, strategic lookahead, or where initial decisions play a pivotal role. To surmount these challenges, we introduce a new framework for language model inference, Tree of Thoughts (ToT), which generalizes over the popular Chain of Thought approach to prompting language models, and enables exploration over coherent units of text (thoughts) that serve as intermediate steps toward problem solving. ToT allows LMs to perform deliberate decision making by considering multiple different reasoning paths and self-evaluating choices to decide the next course of action, as well as looking ahead or backtracking when necessary to make global choices. Our experiments show that ToT significantly enhances language models' problem-solving abilities on three novel tasks requiring non-trivial planning or search: Game of 24, Creative Writing, and Mini Crosswords. For instance, in Game of 24, while GPT-4 with chain-of-thought prompting only solved 4% of tasks, our method achieved a success rate of 74%. Code repo with all prompts: https://github.com/princeton-nlp/tree-of-thought-llm.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/075280-0517",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4415796274",
+"title": "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark",
+"publication_year": 2024,
+"cited_by_count": 3230,
+"doi": "https://doi.org/10.52202/079017-3018",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yubo Wang"
+}
+},
+{
+"author": {
+"display_name": "Xueguang Ma"
+}
+},
+{
+"author": {
+"display_name": "Ge Zhang"
+}
+},
+{
+"author": {
+"display_name": "Yuansheng Ni"
+}
+},
+{
+"author": {
+"display_name": "Abhranil Chandra"
+}
+},
+{
+"author": {
+"display_name": "Shiguang Guo"
+}
+},
+{
+"author": {
+"display_name": "Weiming Ren"
+}
+},
+{
+"author": {
+"display_name": "Aaran Arulraj"
+}
+},
+{
+"author": {
+"display_name": "Xuan He"
+}
+},
+{
+"author": {
+"display_name": "Ziyan Jiang"
+}
+}
+],
+"abstract": "In the age of large-scale language models, benchmarks like the Massive Multitask Language Understanding (MMLU) have been pivotal in pushing the boundaries of what AI can achieve in language comprehension and reasoning across diverse domains. However, as models continue to improve, their performance on these benchmarks has begun to plateau, making it increasingly difficult to discern differences in model capabilities. This paper introduces MMLU-Pro, an enhanced dataset designed to extend the mostly knowledge-driven MMLU benchmark by integrating more challenging, reasoning-focused questions and expanding the choice set from four to ten options. Additionally, MMLU-Pro eliminates the trivial and noisy questions in MMLU. Our experimental results show that MMLU-Pro not only raises the challenge, causing a significant drop in accuracy by 16% to 33% compared to MMLU but also demonstrates greater stability under varying prompts. With 24 different prompt styles tested, the sensitivity of model scores to prompt variations decreased from 4-5% in MMLU to just 2% in MMLU-Pro. Additionally, we found that models utilizing Chain of Thought (CoT) reasoning achieved better performance on MMLU-Pro compared to direct answering, which is in stark contrast to the findings on the original MMLU, indicating that MMLU-Pro includes more complex reasoning questions. Our assessments confirm that MMLU-Pro is a more discriminative benchmark to better track progress in the field.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/079017-3018",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4281483047",
+"title": "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",
+"publication_year": 2023,
+"cited_by_count": 2963,
+"doi": "https://doi.org/10.48550/arxiv.2205.10625",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Denny Zhou"
+}
+},
+{
+"author": {
+"display_name": "Nathanael Schärli"
+}
+},
+{
+"author": {
+"display_name": "Le Hou"
+}
+},
+{
+"author": {
+"display_name": "Wei, Jason"
+}
+},
+{
+"author": {
+"display_name": "Nathan Scales"
+}
+},
+{
+"author": {
+"display_name": "Xuezhi Wang"
+}
+},
+{
+"author": {
+"display_name": "Dale Schuurmans"
+}
+},
+{
+"author": {
+"display_name": "Claire Murong Cui"
+}
+},
+{
+"author": {
+"display_name": "Olivier Bousquet"
+}
+},
+{
+"author": {
+"display_name": "Quoc Viet Le"
+}
+}
+],
+"abstract": "Chain-of-thought prompting has demonstrated remarkable performance on various natural language reasoning tasks. However, it tends to perform poorly on tasks which requires solving problems harder than the exemplars shown in the prompts. To overcome this challenge of easy-to-hard generalization, we propose a novel prompting strategy, least-to-most prompting. The key idea in this strategy is to break down a complex problem into a series of simpler subproblems and then solve them in sequence. Solving each subproblem is facilitated by the answers to previously solved subproblems. Our experimental results on tasks related to symbolic manipulation, compositional generalization, and math reasoning reveal that least-to-most prompting is capable of generalizing to more difficult problems than those seen in the prompts. A notable finding is that when the GPT-3 code-davinci-002 model is used with least-to-most prompting, it can solve the compositional generalization benchmark SCAN in any split (including length split) with an accuracy of at least 99% using just 14 exemplars, compared to only 16% accuracy with chain-of-thought prompting. This is particularly noteworthy because neural-symbolic models in the literature that specialize in solving SCAN are trained on the entire training set containing over 15,000 examples. We have included prompts for all the tasks in the Appendix.",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=WZH7099tgfM",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W7133228402",
+"title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+"publication_year": 2023,
+"cited_by_count": 2755,
+"doi": "https://doi.org/10.52202/075280-3275",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Miles Turpin"
+}
+},
+{
+"author": {
+"display_name": "Julian Michael"
+}
+},
+{
+"author": {
+"display_name": "Ethan Perez"
+}
+},
+{
+"author": {
+"display_name": "Samuel R. Bowman"
+}
+}
+],
+"abstract": "Large Language Models (LLMs) can achieve strong performance on many tasks by producing step-by-step reasoning before giving a final output, often referred to as chain-of-thought reasoning (CoT). It is tempting to interpret these CoT explanations as the LLM's process for solving a task. This level of transparency into LLMs' predictions would yield significant safety benefits. However, we find that CoT explanations can systematically misrepresent the true reason for a model's prediction. We demonstrate that CoT explanations can be heavily influenced by adding biasing features to model inputs--e.g., by reordering the multiple-choice options in a few-shot prompt to make the answer always \"(A)\"--which models systematically fail to mention in their explanations. When we bias models toward incorrect answers, they frequently generate CoT explanations rationalizing those answers. This causes accuracy to drop by as much as 36% on a suite of 13 tasks from BIG-Bench Hard, when testing with GPT-3.5 from OpenAI and Claude 1.0 from Anthropic. On a social-bias task, model explanations justify giving answers in line with stereotypes without mentioning the influence of these social biases. Our findings indicate that CoT explanations can be plausible yet misleading, which risks increasing our trust in LLMs without guaranteeing their safety. Building more transparent and explainable systems will require either improving CoT faithfulness through targeted efforts or abandoning CoT in favor of alternative methods.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/075280-3275",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4393160302",
+"title": "Graph of Thoughts: Solving Elaborate Problems with Large Language Models",
+"publication_year": 2024,
+"cited_by_count": 2597,
+"doi": "https://doi.org/10.1609/aaai.v38i16.29720",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maciej Besta"
+}
+},
+{
+"author": {
+"display_name": "Nils Blach"
+}
+},
+{
+"author": {
+"display_name": "Ales Kubicek"
+}
+},
+{
+"author": {
+"display_name": "Robert Gerstenberger"
+}
+},
+{
+"author": {
+"display_name": "Michał Podstawski"
+}
+},
+{
+"author": {
+"display_name": "Lukas Gianinazzi"
+}
+},
+{
+"author": {
+"display_name": "Joanna Gajda"
+}
+},
+{
+"author": {
+"display_name": "Tomasz M. Lehmann"
+}
+},
+{
+"author": {
+"display_name": "H. Niewiadomski"
+}
+},
+{
+"author": {
+"display_name": "Piotr Nyczyk"
+}
+}
+],
+"abstract": "We introduce Graph of Thoughts (GoT): a framework that advances prompting capabilities in large language models (LLMs) beyond those offered by paradigms such as Chain-of-Thought or Tree of Thoughts (ToT). The key idea and primary advantage of GoT is the ability to model the information generated by an LLM as an arbitrary graph, where units of information (\"LLM thoughts\") are vertices, and edges correspond to dependencies between these vertices. This approach enables combining arbitrary LLM thoughts into synergistic outcomes, distilling the essence of whole networks of thoughts, or enhancing thoughts using feedback loops. We illustrate that GoT offers advantages over state of the art on different tasks, for example increasing the quality of sorting by 62% over ToT, while simultaneously reducing costs by >31%. We ensure that GoT is extensible with new thought transformations and thus can be used to spearhead new prompting schemes. This work brings the LLM reasoning closer to human thinking or brain mechanisms such as recurrence, both of which form complex networks",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1609/aaai.v38i16.29720",
+"source": {
+"display_name": "Proceedings of the AAAI Conference on Artificial Intelligence"
+}
+}
+},
+{
+"id": "https://openalex.org/W7133192525",
+"title": "STaR: Bootstrapping Reasoning with Reasoning",
+"publication_year": 2022,
+"cited_by_count": 2421,
+"doi": "https://doi.org/10.52202/068431-1126",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eric Zelikman"
+}
+},
+{
+"author": {
+"display_name": "Yuhuai Wu"
+}
+},
+{
+"author": {
+"display_name": "Jesse Mu"
+}
+},
+{
+"author": {
+"display_name": "Noah D. Goodman"
+}
+}
+],
+"abstract": "Generating step-by-step \"chain-of-thought\" rationales improves language model performance on complex reasoning tasks like mathematics or commonsense question-answering. However, inducing language model rationale generation currently requires either constructing massive rationale datasets or sacrificing accuracy by using only few-shot inference. We propose a technique to iteratively leverage a small number of rationale examples and a large dataset without rationales, to bootstrap the ability to perform successively more complex reasoning. This technique, the \"Self-Taught Reasoner\" (STaR), relies on a simple loop: generate rationales to answer many questions, prompted with a few rationale examples; if the generated answers are wrong, try again to generate a rationale given the correct answer; fine-tune on all the rationales that ultimately yielded correct answers; repeat. We show that STaR significantly improves performance on multiple datasets compared to a model fine-tuned to directly predict final answers, and performs comparably to fine-tuning a 30$\\times$ larger state-of-the-art language model on CommensenseQA. Thus, STaR lets a model improve itself by learning from its own generated reasoning.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.52202/068431-1126",
+"source": {
+"display_name": "neural information processing systems"
+}
+}
+},
+{
+"id": "https://openalex.org/W4309591663",
+"title": "PAL: Program-aided Language Models",
+"publication_year": 2023,
+"cited_by_count": 1911,
+"doi": "https://doi.org/10.48550/arxiv.2211.10435",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Luyu Gao"
+}
+},
+{
+"author": {
+"display_name": "Aman Madaan"
+}
+},
+{
+"author": {
+"display_name": "Shuyan Zhou"
+}
+},
+{
+"author": {
+"display_name": "Uri Saggie Alon"
+}
+},
+{
+"author": {
+"display_name": "Pengfei Liu"
+}
+},
+{
+"author": {
+"display_name": "Yiming Yang"
+}
+},
+{
+"author": {
+"display_name": "Jamie Callan"
+}
+},
+{
+"author": {
+"display_name": "Graham Neubig"
+}
+}
+],
+"abstract": "Large language models (LLMs) have recently demonstrated an impressive ability to perform arithmetic and symbolic reasoning tasks, when provided with a few examples at test time (\"few-shot prompting\"). Much of this success can be attributed to prompting methods such as \"chain-of-thought'', which employ LLMs for both understanding the problem description by decomposing it into steps, as well as solving each step of the problem. While LLMs seem to be adept at this sort of step-by-step decomposition, LLMs often make logical and arithmetic mistakes in the solution part, even when the problem is decomposed correctly. In this paper, we present Program-Aided Language models (PAL): a novel approach that uses the LLM to read natural language problems and generate programs as the intermediate reasoning steps, but offloads the solution step to a runtime such as a Python interpreter. With PAL, decomposing the natural language problem into runnable steps remains the only learning task for the LLM, while solving is delegated to the interpreter. We demonstrate this synergy between a neural LLM and a symbolic interpreter across 13 mathematical, symbolic, and algorithmic reasoning tasks from BIG-Bench Hard and other benchmarks. In all these natural language reasoning tasks, generating code using an LLM and reasoning using a Python interpreter leads to more accurate results than much larger models. For example, PAL using Codex achieves state-of-the-art few-shot accuracy on the GSM8K benchmark of math word problems, surpassing PaLM-540B which uses chain-of-thought by absolute 15% top-1. Our code and data are publicly available at http://reasonwithpal.com/ .",
+"primary_location": {
+"landing_page_url": "https://proceedings.mlr.press/v202/gao23f.html",
+"source": {
+"display_name": "International Conference on Machine Learning"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389520103",
+"title": "Measuring and Narrowing the Compositionality Gap in Language Models",
+"publication_year": 2023,
+"cited_by_count": 1843,
+"doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.378",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ofir Press"
+}
+},
+{
+"author": {
+"display_name": "Muru Zhang"
+}
+},
+{
+"author": {
+"display_name": "Sewon Min"
+}
+},
+{
+"author": {
+"display_name": "Ludwig Schmidt"
+}
+},
+{
+"author": {
+"display_name": "Noah A. Smith"
+}
+},
+{
+"author": {
+"display_name": "Mike Lewis"
+}
+}
+],
+"abstract": "We investigate the ability of language models to perform compositional reasoning tasks where the overall solution depends on correctly composing the answers to sub-problems. We measure how often models can correctly answer all sub-problems but not generate the overall solution, a ratio we call the compositionality gap. We evaluate this ratio by asking multi-hop questions with answers that require composing multiple facts unlikely to have been observed together during pretraining. In the GPT-3 family of models, as model size increases we show that the single-hop question answering performance improves faster than the multi-hop performance does, therefore the compositionality gap does not decrease. This surprising result suggests that while more powerful models memorize and recall more factual knowledge, they show no corresponding improvement in their ability to perform this kind of compositional reasoning. We then demonstrate how elicitive prompting (such as chain of thought) narrows the compositionality gap by reasoning explicitly instead of implicitly. We present a new method, self-ask, that further improves on chain of thought. In our method, the model explicitly asks itself (and then answers) follow-up questions before answering the initial question. We finally show that self-ask’s structured prompting lets us easily plug in a search engine to answer the follow-up questions, which additionally improves accuracy.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.findings-emnlp.378",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385571271",
+"title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",
+"publication_year": 2023,
+"cited_by_count": 1841,
+"doi": "https://doi.org/10.18653/v1/2023.acl-long.557",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Harsh K. Trivedi"
+}
+},
+{
+"author": {
+"display_name": "Niranjan Balasubramanian"
+}
+},
+{
+"author": {
+"display_name": "Tushar Khot"
+}
+},
+{
+"author": {
+"display_name": "Ashish Sabharwal"
+}
+}
+],
+"abstract": "Prompting-based large language models (LLMs) are surprisingly powerful at generating natural language reasoning steps or Chains-of-Thoughts (CoT) for multi-step question answering (QA). They struggle, however, when the necessary knowledge is either unavailable to the LLM or not up-to-date within its parameters. While using the question to retrieve relevant text from an external knowledge source helps LLMs, we observe that this one-step retrieve-and-read approach is insufficient for multi-step QA. Here, what to retrieve depends on what has already been derived , which in turn may depend on what was previously retrieved . To address this, we propose IRCoT, a new approach for multi-step QA that interleaves retrieval with steps (sentences) in a CoT, guiding the retrieval with CoT and in turn using retrieved results to improve CoT. Using IRCoT with GPT3 substantially improves retrieval (up to 21 points) as well as downstream QA (up to 15 points) on four datasets: HotpotQA, 2WikiMultihopQA, MuSiQue, and IIRC. We observe similar substantial gains in out-of-distribution (OOD) settings as well as with much smaller models such as Flan-T5-large without additional training. IRCoT reduces model hallucination, resulting in factually more accurate CoT reasoning.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.acl-long.557",
+"source": {
+"display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+}
+}
+},
+{
+"id": "https://openalex.org/W4304194220",
+"title": "Automatic Chain of Thought Prompting in Large Language Models",
+"publication_year": 2023,
+"cited_by_count": 1784,
+"doi": "https://doi.org/10.48550/arxiv.2210.03493",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhuosheng Zhang"
+}
+},
+{
+"author": {
+"display_name": "Aston Zhang"
+}
+},
+{
+"author": {
+"display_name": "Mu Li"
+}
+},
+{
+"author": {
+"display_name": "Alex J. Smola"
+}
+}
+],
+"abstract": "Large language models (LLMs) can perform complex reasoning by generating intermediate reasoning steps. Providing these steps for prompting demonstrations is called chain-of-thought (CoT) prompting. CoT prompting has two major paradigms. One leverages a simple prompt like \"Let's think step by step\" to facilitate step-by-step thinking before answering a question. The other uses a few manual demonstrations one by one, each composed of a question and a reasoning chain that leads to an answer. The superior performance of the second paradigm hinges on the hand-crafting of task-specific demonstrations one by one. We show that such manual efforts may be eliminated by leveraging LLMs with the \"Let's think step by step\" prompt to generate reasoning chains for demonstrations one by one, i.e., let's think not just step by step, but also one by one. However, these generated chains often come with mistakes. To mitigate the effect of such mistakes, we find that diversity matters for automatically constructing demonstrations. We propose an automatic CoT prompting method: Auto-CoT. It samples questions with diversity and generates reasoning chains to construct demonstrations. On ten public benchmark reasoning tasks with GPT-3, Auto-CoT consistently matches or exceeds the performance of the CoT paradigm that requires manual designs of demonstrations. Code is available at https://github.com/amazon-research/auto-cot",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=5NTt8GFjUHkr",
+"source": {
+"display_name": "International Conference on Learning Representations"
+}
+}
+},
+{
+"id": "https://openalex.org/W4309953112",
+"title": "Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks",
+"publication_year": 2023,
+"cited_by_count": 1739,
+"doi": "https://doi.org/10.48550/arxiv.2211.12588",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wenhu Chen"
+}
+},
+{
+"author": {
+"display_name": "Xueguang Ma"
+}
+},
+{
+"author": {
+"display_name": "Xinyi Wang"
+}
+},
+{
+"author": {
+"display_name": "William W. Cohen"
+}
+}
+],
+"abstract": "Recently, there has been significant progress in teaching language models to perform step-by-step reasoning to solve complex numerical reasoning tasks. Chain-of-thoughts prompting (CoT) is by far the state-of-art method for these tasks. CoT uses language models to perform both reasoning and computation in the multi-step `thought' process. To disentangle computation from reasoning, we propose `Program of Thoughts' (PoT), which uses language models (mainly Codex) to express the reasoning process as a program. The computation is relegated to an external computer, which executes the generated programs to derive the answer. We evaluate PoT on five math word problem datasets (GSM, AQuA, SVAMP, TabMWP, MultiArith) and three financial-QA datasets (FinQA, ConvFinQA, TATQA) for both few-shot and zero-shot setups. Under both few-shot and zero-shot settings, PoT can show an average performance gain over CoT by around 12\\% across all the evaluated datasets. By combining PoT with self-consistency decoding, we can achieve SoTA performance on all math problem datasets and near-SoTA performance on financial datasets. All of our data and code are released in Github https://github.com/wenhuchen/Program-of-Thoughts",
+"primary_location": {
+"landing_page_url": "https://openreview.net/forum?id=YfZ4ZPt8zd",
+"source": {
+"display_name": "Transactions on machine learning research"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385570088",
+"title": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+"publication_year": 2023,
+"cited_by_count": 1595,
+"doi": "https://doi.org/10.18653/v1/2023.acl-long.147",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lei Wang"
+}
+},
+{
+"author": {
+"display_name": "Wanyu Xu"
+}
+},
+{
+"author": {
+"display_name": "Yihuai Lan"
+}
+},
+{
+"author": {
+"display_name": "Zhiqiang Hu"
+}
+},
+{
+"author": {
+"display_name": "Yunshi Lan"
+}
+},
+{
+"author": {
+"display_name": "Roy Ka-Wei Lee"
+}
+},
+{
+"author": {
+"display_name": "Ee‐Peng Lim"
+}
+}
+],
+"abstract": "Large language models (LLMs) have recently been shown to deliver impressive performance in various NLP tasks. To tackle multi-step reasoning tasks, Few-shot chain-of-thought (CoT) prompting includes a few manually crafted step-by-step reasoning demonstrations which enable LLMs to explicitly generate reasoning steps and improve their reasoning task accuracy. To eliminate the manual efforts, Zero-shot-CoT concatenates the target problem statement with “ Let’s think step by step ” as an input prompt to LLMs. Despite the success of Zero-shot-CoT, it still suffers from three pitfalls: calculation errors, missing-step errors, and semantic misunderstanding errors. To address the missing-step errors, we propose Plan-and-Solve (PS) Prompting. It consists of two components: first, devising a plan to divide the entire task into smaller subtasks, and then carrying out the subtasks according to the plan. To address the calculation errors and improve the quality of generated reasoning steps, we extend PS prompting with more detailed instructions and derive PS+ prompting. We evaluate our proposed prompting strategy on ten datasets across three reasoning problems. The experimental results over GPT-3 show that our proposed zero-shot prompting consistently outperforms Zero-shot-CoT across all datasets by a large margin, is comparable to or exceeds Zero-shot-Program-of-Thought Prompting, and has comparable performance with 8-shot CoT prompting on the math reasoning problem. The code can be found at https://github.com/AGI-Edgerunners/Plan-and-Solve-Prompting.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.acl-long.147",
+"source": {
+"display_name": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389520747",
+"title": "Reasoning with Language Model is Planning with World Model",
+"publication_year": 2023,
+"cited_by_count": 1492,
+"doi": "https://doi.org/10.18653/v1/2023.emnlp-main.507",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shibo Hao"
+}
+},
+{
+"author": {
+"display_name": "Yi Gu"
+}
+},
+{
+"author": {
+"display_name": "Haodi Ma"
+}
+},
+{
+"author": {
+"display_name": "Joshua Hong"
+}
+},
+{
+"author": {
+"display_name": "Zhen Wang"
+}
+},
+{
+"author": {
+"display_name": "Daisy Wang"
+}
+},
+{
+"author": {
+"display_name": "Zhiting Hu"
+}
+}
+],
+"abstract": "Large language models (LLMs) have shown remarkable reasoning capabilities, particularly with Chain-of-Thought-style prompts. However, LLMs can still struggle with problems that are easy for humans, such as generating action plans for executing tasks or performing complex math or logical reasoning. This is due to LLMs’ absence of an internal world model for predicting world states (e.g., environment status, variable values) and simulating long-term action outcomes of actions. This prevents LLMs from performing deliberate planning akin to human brains, which involves exploring alternative reasoning paths, anticipating future states and rewards, and iteratively refining existing reasoning steps. To overcome the limitations, we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent, and incorporates a principled planning algorithm (based on Monte Carlo Tree Search) for strategic exploration in the vast reasoning space. During reasoning, the LLM (as agent) incrementally builds a reasoning tree under the guidance of the LLM (as world model) and task-specific rewards, properly balancing exploration v.s. exploitation to achieve a high-reward reasoning path efficiently. We apply RAP to a variety of challenging reasoning problems, such as plan generation, math reasoning, and logical inference. Empirical results demonstrate the superiority of RAP over various strong baselines, including CoT and least-to-most prompting with self-consistency, e.g., RAP on LLaMA-33B surpasses CoT on GPT-4 with 33% relative improvement in plan generation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.emnlp-main.507",
+"source": {
+"display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4306808908",
+"title": "Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them",
+"publication_year": 2022,
+"cited_by_count": 1475,
+"doi": "https://doi.org/10.48550/arxiv.2210.09261",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mirac Süzgün"
+}
+},
+{
+"author": {
+"display_name": "Nathan Scales"
+}
+},
+{
+"author": {
+"display_name": "Nathanael Schärli"
+}
+},
+{
+"author": {
+"display_name": "Sebastian Gehrmann"
+}
+},
+{
+"author": {
+"display_name": "Yi Tay"
+}
+},
+{
+"author": {
+"display_name": "Hyung Won Chung"
+}
+},
+{
+"author": {
+"display_name": "Aakanksha Chowdhery"
+}
+},
+{
+"author": {
+"display_name": "Quoc Viet Le"
+}
+},
+{
+"author": {
+"display_name": "Ed H."
+}
+},
+{
+"author": {
+"display_name": "Denny Zhou"
+}
+}
+],
+"abstract": "BIG-Bench (Srivastava et al., 2022) is a diverse evaluation suite that focuses on tasks believed to be beyond the capabilities of current language models. Language models have already made good progress on this benchmark, with the best model in the BIG-Bench paper outperforming average reported human-rater results on 65% of the BIG-Bench tasks via few-shot prompting. But on what tasks do language models fall short of average human-rater performance, and are those tasks actually unsolvable by current language models? In this work, we focus on a suite of 23 challenging BIG-Bench tasks which we call BIG-Bench Hard (BBH). These are the task for which prior language model evaluations did not outperform the average human-rater. We find that applying chain-of-thought (CoT) prompting to BBH tasks enables PaLM to surpass the average human-rater performance on 10 of the 23 tasks, and Codex (code-davinci-002) to surpass the average human-rater performance on 17 of the 23 tasks. Since many tasks in BBH require multi-step reasoning, few-shot prompting without CoT, as done in the BIG-Bench evaluations (Srivastava et al., 2022), substantially underestimates the best performance and capabilities of language models, which is better captured via CoT prompting. As further analysis, we explore the interaction between CoT and model scale on BBH, finding that CoT enables emergent task performance on several BBH tasks with otherwise flat scaling curves.",
+"primary_location": {
+"landing_page_url": "http://arxiv.org/abs/2210.09261",
+"source": {
+"display_name": "arXiv"
+}
+}
+},
+{
+"id": "https://openalex.org/W4319165821",
+"title": "Multimodal Chain-of-Thought Reasoning in Language Models",
+"publication_year": 2024,
+"cited_by_count": 1390,
+"doi": "https://doi.org/10.48550/arxiv.2302.00923",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zhuosheng Zhang"
+}
+},
+{
+"author": {
+"display_name": "Aston Zhang"
+}
+},
+{
+"author": {
+"display_name": "Mu Li"
+}
+},
+{
+"author": {
+"display_name": "Hai  Yan Zhao"
+}
+},
+{
+"author": {
+"display_name": "George Karypis"
+}
+},
+{
+"author": {
+"display_name": "Alex J. Smola"
+}
+}
+],
+"abstract": "Large language models (LLMs) have shown impressive performance on complex reasoning by leveraging chain-of-thought (CoT) prompting to generate intermediate reasoning chains as the rationale to infer the answer. However, existing CoT studies have primarily focused on the language modality. We propose Multimodal-CoT that incorporates language (text) and vision (images) modalities into a two-stage framework that separates rationale generation and answer inference. In this way, answer inference can leverage better generated rationales that are based on multimodal information. Experimental results on ScienceQA and A-OKVQA benchmark datasets show the effectiveness of our proposed approach. With Multimodal-CoT, our model under 1 billion parameters achieves state-of-the-art performance on the ScienceQA benchmark. Our analysis indicates that Multimodal-CoT offers the advantages of mitigating hallucination and enhancing convergence speed. Code is publicly available at https://github.com/amazon-science/mm-cot.",
+"primary_location": {
+"landing_page_url": "https://openreview.net/pdf?id=y1pPWFVfvR",
+"source": {
+"display_name": "Transactions on machine learning research"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385571157",
+"title": "Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them",
+"publication_year": 2023,
+"cited_by_count": 1350,
+"doi": "https://doi.org/10.18653/v1/2023.findings-acl.824",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mirac Süzgün"
+}
+},
+{
+"author": {
+"display_name": "Nathan Scales"
+}
+},
+{
+"author": {
+"display_name": "Nathanael Schärli"
+}
+},
+{
+"author": {
+"display_name": "Sebastian Gehrmann"
+}
+},
+{
+"author": {
+"display_name": "Yi Tay"
+}
+},
+{
+"author": {
+"display_name": "Hyung Won Chung"
+}
+},
+{
+"author": {
+"display_name": "Aakanksha Chowdhery"
+}
+},
+{
+"author": {
+"display_name": "Quoc Viet Le"
+}
+},
+{
+"author": {
+"display_name": "Ed H."
+}
+},
+{
+"author": {
+"display_name": "Denny Zhou"
+}
+}
+],
+"abstract": "BIG-Bench (Srivastava et al., 2022) is a diverse evaluation suite that focuses on tasks believed to be beyond the capabilities of current language models. Language models have already made good progress on this benchmark, with the best model in the BIG-Bench paper outperforming average reported human-rater results on 65% of the BIG-Bench tasks via few-shot prompting. But on what tasks do language models fall short of average human-rater performance, and are those tasks actually unsolvable by current language models? In this work, we focus on a suite of 23 challenging BIG-Bench tasks which we call BIG-Bench Hard (BBH). These are the tasks for which prior language model evaluations did not outperform the average human-rater. We find that applying chain-of-thought (CoT) prompting to BBH tasks enables PaLM to surpass the average human-rater performance on 10 of the 23 tasks, and Codex (code-davinci-002) to surpass the average human-rater performance on 17 of the 23 tasks. Since many tasks in BBH require multi-step reasoning, few-shot prompting without CoT, as done in the BIG-Bench evaluations (Srivastava et al., 2022), substantially underestimates the best performance and capabilities of language models, which is better captured via CoT prompting. As further analysis, we explore the interaction between CoT and model scale on BBH, finding that CoT enables emergent task performance on several BBH tasks with otherwise flat scaling curves.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18653/v1/2023.findings-acl.824",
+"source": {
+"display_name": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)"
+}
+}
+}
+]
+}

@@ -1,0 +1,1228 @@
+{
+"question": "Do left-handed beekeepers get stung more often than right-handed beekeepers?",
+"terms": [
+"left",
+"handed",
+"beekeepers",
+"get",
+"stung",
+"often",
+"right"
+],
+"required": [
+"left",
+"handed",
+"beekeepers",
+"stung",
+"right"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W595961698",
+"title": "Left, right, hand and brain : the right shift theory",
+"publication_year": 1985,
+"cited_by_count": 1384,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marian Annett"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA00398647",
+"source": {
+"display_name": "Lawrence Erlbaum Associates eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4313371147",
+"title": "Footedness of Left- and Right-Handers",
+"publication_year": 1979,
+"cited_by_count": 129,
+"doi": "https://doi.org/10.2307/1421487",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael Peters"
+}
+},
+{
+"author": {
+"display_name": "Bruce M. Durding"
+}
+}
+],
+"abstract": "The performance on a simple tapping task of the hands and feet of left- and right-handers was tested. Right-handers tapped faster with their right hand and right foot. Left-handers tapped faster with their left hand and right foot. Thus, footedness follows handedness in right-handers but not in left-handers. Left-handers showed smaller left/right differences than right-handers in both hand and foot performance. These data are in loose agreement with the modified genetic theory of handedness proposed by Annett (Hand preference and the laterality of cerebral speech, Cortex, 1975).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1421487",
+"source": {
+"display_name": "The American Journal of Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2012506178",
+"title": "Perception and expression of emotion in right-handers and left-handers",
+"publication_year": 1981,
+"cited_by_count": 228,
+"doi": "https://doi.org/10.1016/0028-3932(81)90110-x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wendy Heller"
+}
+},
+{
+"author": {
+"display_name": "Jerre Levy"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0028-3932(81)90110-x",
+"source": {
+"display_name": "Neuropsychologia"
+}
+}
+},
+{
+"id": "https://openalex.org/W2159737788",
+"title": "Performance of subgroups of left-handers and right-handers.",
+"publication_year": 1989,
+"cited_by_count": 128,
+"doi": "https://doi.org/10.1037/h0084226",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael Peters"
+}
+},
+{
+"author": {
+"display_name": "Philip Servos"
+}
+}
+],
+"abstract": "Fifty-three left-handers with consistent left-hand preferences (CLH), 65 left-handers with inconsistent hand preferences (ILH), and 57 right-handers (RH) were given unimanual and bimanual performance tests involving skill, speed, and strength as well as tests of articulatory speed and verbal fluency. Contrary to claims in the current literature (Ponton, 1987), CLHs and ILHs do not differ in quality and speed of performance, but, in some tests, they do show asymmetries in opposite directions. Thus, when left-handers are treated as a combined group, the faulty impression of a lack of between-hand asymmetries arises. The results suggest that a distinction between CLHs and ILHs yields subgroups with reliably different and distinctive performance patterns which are not trivially attributable to differences in strength of lateralization. CLHs behave much like mirror image RHs, whereas ILHs show a dissociation between strength, fine manual skill, attentional asymmetries.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/h0084226",
+"source": {
+"display_name": "Canadian Journal of Psychology/Revue Canadienne de Psychologie"
+}
+}
+},
+{
+"id": "https://openalex.org/W1990627282",
+"title": "Instant Customer Base Analysis: Managerial Heuristics Often “Get It Right”",
+"publication_year": 2008,
+"cited_by_count": 321,
+"doi": "https://doi.org/10.1509/jmkg.72.3.082",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Markus Wübben"
+}
+},
+{
+"author": {
+"display_name": "Florian von Wangenheim"
+}
+}
+],
+"abstract": "Recently, academics have shown interest and enthusiasm in the development and implementation of stochastic customer base analysis models, such as the Pareto/NBD model and the BG/NBD model. Using the information these models provide, customer managers should be able to (1) distinguish active customers from inactive customers, (2) generate transaction forecasts for individual customers and determine future best customers, and (3) predict the purchase volume of the entire customer base. However, there is also a growing frustration among academics insofar as these models have not found their way into wide managerial application. To present arguments in favor of or against the use of these models in practice, the authors compare the quality of these models when applied to managerial decision making with the simple heuristics that firms typically use. The authors find that the simple heuristics perform at least as well as the stochastic models with regard to all managerially relevant areas, except for predictions regarding future purchases at the overall customer base level. The authors conclude that in their current state, stochastic customer base analysis models should be implemented in managerial practice with much care. Furthermore, they identify areas for improvement to make these models managerially more useful.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1509/jmkg.72.3.082",
+"source": {
+"display_name": "Journal of Marketing"
+}
+}
+},
+{
+"id": "https://openalex.org/W2081831493",
+"title": "Mental transformation in the identification of left and right hands.",
+"publication_year": 1975,
+"cited_by_count": 345,
+"doi": "https://doi.org/10.1037/0096-1523.1.1.48",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lynn A. Cooper"
+}
+},
+{
+"author": {
+"display_name": "Roger N. Shepard"
+}
+}
+],
+"abstract": "Subjects determined as rapidly as possible whether each line drawing portrayed a left or a right hand when the drawings were presented in any of four versions (palm or back of either hand) and in any of six orientations in the picture plane. Reaction time varied systematically with orientation and, in the absence of advance information, was over 400 msec longer for the fingers-down orientation. However, when subjects were instructed to imagine a specified (palm or back) view of a specified (left or right) hand in a specified orientation, reaction times to test hands that were consistent with these instructions were short (about 500 msec), independent of orientation, and unacompanied by errors. It is proposed that subjects determine whether a visually presented hand is left or right by moving a mental \"phantom\" of one of their own hands into the portrayed position and by then comparing its imagined appearance against the appearance of the externally presented hand.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/0096-1523.1.1.48",
+"source": {
+"display_name": "Journal of Experimental Psychology Human Perception & Performance"
+}
+}
+},
+{
+"id": "https://openalex.org/W2127455910",
+"title": "Composite right/left-handed transmission line metamaterials",
+"publication_year": 2004,
+"cited_by_count": 1364,
+"doi": "https://doi.org/10.1109/mmw.2004.1337766",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anthony Lai"
+}
+},
+{
+"author": {
+"display_name": "Christophe Caloz"
+}
+},
+{
+"author": {
+"display_name": "T. Itoh"
+}
+}
+],
+"abstract": "Metamaterials are artificial structures that can be designed to exhibit specific electromagnetic properties not commonly found in nature. Recently, metamaterials with simultaneously negative permittivity (/spl epsiv/) and permeability (μ), more commonly referred to as left-handed (LH) materials, have received substantial attention in the scientific and engineering communities. The unique properties of LHMs have allowed novel applications, concepts, and devices to be developed. In this article, the fundamental electromagnetic properties of LHMs and the physical realization of these materials are reviewed based on a general transmission line (TL) approach. The general TL approach provides insight into the physical phenomena of LHMs and provides an efficient design tool for LH applications. LHMs are considered to be a more general model of composite right/left hand (CRLH) structures, which also include right-handed (RH) effects that occur naturally in practical LHMs. Characterization, design, and implementation of one-dimensional and two-dimensional CRLH TLs are examined. In addition, microwave devices based on CRLH TLs and their applications are presented.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/mmw.2004.1337766",
+"source": {
+"display_name": "IEEE Microwave Magazine"
+}
+}
+},
+{
+"id": "https://openalex.org/W2031217837",
+"title": "When Left-Handed Mice Live in Right-Handed Worlds",
+"publication_year": 1975,
+"cited_by_count": 281,
+"doi": "https://doi.org/10.1126/science.1111097",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert L. Collins"
+}
+}
+],
+"abstract": "Many C57BL/6J inbred mice were tested for paw preference. In unbiased worlds, half were left-handed, and females were more strongly lateralized. In biased worlds, approximately 10 percent exhibited lateral preferences inconsistent with the world bias, and males were more strongly lateralized. Influences of world bias appear to be superimposed upon an already laterally dichotomized population. Initial left-right sense, it is posited, arises as an outcome of a seemingly random process.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1126/science.1111097",
+"source": {
+"display_name": "Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W2150982783",
+"title": "Catching balls: How to get the hand to the right place at the right time.",
+"publication_year": 1994,
+"cited_by_count": 357,
+"doi": "https://doi.org/10.1037/0096-1523.20.3.591",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lieke Peper"
+}
+},
+{
+"author": {
+"display_name": "Reinoud J. Bootsma"
+}
+},
+{
+"author": {
+"display_name": "Daniel Mestre"
+}
+},
+{
+"author": {
+"display_name": "Frank C. Bakker"
+}
+}
+],
+"abstract": "Information specifying the future passing distance of an approaching object is available (in units of object size) in the ratio of optical displacement velocity and optical expansion velocity. Despite empirical support for the assumption that object size can serve as a metric in the perception of passing distance, the present series of experiments reveals that in catching a ball subjects do not rely on such \"point-predictive\" information. The angle at which (real and simulated) balls approached the subject systematically affected verbal and manual estimates of future passing distance, as well as the kinematic characteristics of catching movements. To catch a ball, the actor uses momentary action-related information instead of spatiotemporal estimates. The hand velocity is geared to information specifying the currently required velocity. This secures ending up at the right place in the right time, regardless of where this may be.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/0096-1523.20.3.591",
+"source": {
+"display_name": "Journal of Experimental Psychology Human Perception & Performance"
+}
+}
+},
+{
+"id": "https://openalex.org/W1998518175",
+"title": "Anatomical left‐right asymmetry of language‐related temporal cortex is different in left‐ and right‐handers",
+"publication_year": 1991,
+"cited_by_count": 445,
+"doi": "https://doi.org/10.1002/ana.410290314",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Helmuth Steinmetz"
+}
+},
+{
+"author": {
+"display_name": "Jens Volkmann"
+}
+},
+{
+"author": {
+"display_name": "Lutz Jäncke"
+}
+},
+{
+"author": {
+"display_name": "Hans‐Joachim Freund"
+}
+}
+],
+"abstract": "Asymmetry of the planum temporale, a language-related intrasylvian area on the superior temporal gyrus, is the most remarkable anatomical left-right asymmetry of the human brain. The in vivo application of magnetic resonance morphometry in 52 healthy volunteers (26 dextrals and 26 sinistrals) revealed that planum temporale asymmetry is correlated with hand dominance. Left-handers had a significantly lesser degree of leftward planum temporale asymmetry than right-handers. Thus, a structural-functional relation exists in cerebral asymmetry. The correlation is likely to reflect language representation. Because familial sinistrality influenced the anatomical pattern in left-handers and planum temporale asymmetry is already present in the newborn, prenatal factors must play an important role in the development of functional laterality.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/ana.410290314",
+"source": {
+"display_name": "Annals of Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1974043487",
+"title": "Performance Asymmetries in Computer Mouse Control of Right-Handers, and Left-Handers With Left- and Right-Handed Mouse Experience",
+"publication_year": 1999,
+"cited_by_count": 108,
+"doi": "https://doi.org/10.1080/00222899909601894",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael Peters"
+}
+},
+{
+"author": {
+"display_name": "Jason Ivanoff"
+}
+}
+],
+"abstract": "Precision and general computer mouse aiming performance by right-handers (RH-RM) and left-handers with right-handed mouse experience (LH-RM) and by left-handers with left-handed mouse experience (LH-LM) were compared. A number of performance measures, such as reaction time, time to reach a target, time to click on target, and cursor trajectory, were analyzed. Superficially, specific hand experience seemed to dictate performance asymmetries, but a closer look revealed interactions between hand preference and hand performance. That finding has implications for theories of handedness. In addition, precision and general directional aiming with the mouse cursor showed a clear right hand superiority in reaction time in both RH-RM and LH-RM subjects, whereas LH-LM subjects showed no lateral asymmetries. Finally, the overall time taken for the task, averaged across groups and conditions, favored the experienced hand by some 180 ms. In practical terms, that is not a large difference, especially because the difference will be reduced with practice. Thus, the use of the inexperienced hand can be advocated when there is a need to forestall or ameliorate repetitive stress in the experienced hand.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/00222899909601894",
+"source": {
+"display_name": "Journal of Motor Behavior"
+}
+}
+},
+{
+"id": "https://openalex.org/W2326352820",
+"title": "Left-Handers and Right-Handers Compared on a Motor Task",
+"publication_year": 1979,
+"cited_by_count": 141,
+"doi": "https://doi.org/10.1080/00222895.1979.10735178",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael Peters"
+}
+},
+{
+"author": {
+"display_name": "Bruce M. Durding"
+}
+}
+],
+"abstract": "Finger-tapping performance of 45 subjects of each sex and handedness combination, for a total of 180, was compared. Performance measures were speed (mean intertap interval) and regularity (standard deviation of intertap interval). Males tapped faster but not more regularly than females. The between-hand differences in performance were smaller for both measures in left-handers. When absolute magnitudes of between hand differences were compared, females showed smaller differences in regularity of tapping than males. Speed and regularity of tapping were statistically independent; both measures discriminated well between the preferred and nonpreferred hand of both handedness groups, but the differences in speed were more marked than the differences in regularity. Data on the performance of children on the same task are included for comparative purposes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/00222895.1979.10735178",
+"source": {
+"display_name": "Journal of Motor Behavior"
+}
+}
+},
+{
+"id": "https://openalex.org/W3131701074",
+"title": "Left-Handers Are Less Lateralized Than Right-Handers for Both Left and Right Hemispheric Functions",
+"publication_year": 2021,
+"cited_by_count": 93,
+"doi": "https://doi.org/10.1093/cercor/bhab048",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Leah T. Johnstone"
+}
+},
+{
+"author": {
+"display_name": "Emma Karlsson"
+}
+},
+{
+"author": {
+"display_name": "David P. Carey"
+}
+}
+],
+"abstract": "Many neuroscientific techniques have revealed that more left- than right-handers will have unusual cerebral asymmetries for language. After the original emphasis on frequency in the aphasia and epilepsy literatures, most neuropsychology, and neuroimaging efforts rely on estimates of central tendency to compare these two handedness groups on any given measure of asymmetry. The inevitable reduction in mean lateralization in the left-handed group is often postulated as being due to reversed asymmetry in a small subset of them, but it could also be due to a reduced asymmetry in many of the left-handers. These two possibilities have hugely different theoretical interpretations. Using functional magnetic resonance imaging localizer paradigms, we matched left- and right-handers for hemispheric dominance across four functions (verbal fluency, face perception, body perception, and scene perception). We then compared the degree of dominance between the two handedness groups for each of these four measures, conducting t-tests on the mean laterality indices. The results demonstrate that left-handers with typical cerebral asymmetries are less lateralized for language, faces, and bodies than their right-handed counterparts. These results are difficult to reconcile with current theories of language asymmetry or of handedness.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/cercor/bhab048",
+"source": {
+"display_name": "Cerebral Cortex"
+}
+}
+},
+{
+"id": "https://openalex.org/W2136972631",
+"title": "Proprioceptive localization of the left and right hands",
+"publication_year": 2009,
+"cited_by_count": 122,
+"doi": "https://doi.org/10.1007/s00221-009-2079-8",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stephanie A. H. Jones"
+}
+},
+{
+"author": {
+"display_name": "Erin Krista Cressman"
+}
+},
+{
+"author": {
+"display_name": "Denise Y. P. Henriques"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00221-009-2079-8",
+"source": {
+"display_name": "Experimental Brain Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2084177681",
+"title": "The Left-Handed Book (How to get by in a right-handed world)",
+"publication_year": 1985,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1016/0166-2236(85)90166-3",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marian Annetie"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0166-2236(85)90166-3",
+"source": {
+"display_name": "Trends in Neurosciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2100214760",
+"title": "Characteristics of the composite right/left-handed transmission lines",
+"publication_year": 2004,
+"cited_by_count": 411,
+"doi": "https://doi.org/10.1109/lmwc.2003.822563",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Atsushi Sanada"
+}
+},
+{
+"author": {
+"display_name": "Christophe Caloz"
+}
+},
+{
+"author": {
+"display_name": "T. Itoh"
+}
+}
+],
+"abstract": "The composite right/left-handed (CRLH) transmission line (TL) is presented as a general TL possessing both left-handed (LH) and right-handed (RH) natures. The dispersion diagram of the two-dimensional (2-D) CRLH-TL is obtained analytically based on the Bloch-Floquet theory, and the unique phenomenon of infinite guided-wavelength propagation, with nonzero group velocity at a nonzero frequency, is explained. It is shown analytically that when the CRLH TL is \"balanced\", two eigenfrequencies at the /spl Gamma/ point (/spl beta/=0) of the Brillouin zone (BZ) degenerate at /spl omega//sub /spl Gamma// and a seamless transition from the LH to the RH modes without a bandgap can be achieved. In addition, these phenomena are demonstrated experimentally in the case of a CRLH microstrip line.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1109/lmwc.2003.822563",
+"source": {
+"display_name": "IEEE Microwave and Wireless Components Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W646261664",
+"title": "Right Hand Left Hand",
+"publication_year": 1978,
+"cited_by_count": 21,
+"doi": "https://doi.org/10.2307/25093606",
+"type": "article",
+"language": "fr",
+"authorships": [
+{
+"author": {
+"display_name": "Daphne Read"
+}
+},
+{
+"author": {
+"display_name": "Dorothy Livesay"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/25093606",
+"source": {
+"display_name": "Bulletin of the Committee on Canadian Labour History / Bulletin du Comité sur l Histoire Ouvrière Canadienne"
+}
+}
+},
+{
+"id": "https://openalex.org/W2253183229",
+"title": "Right Hand Left Hand - Right Hand Left Hand",
+"publication_year": 2016,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brian Lange."
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://soundblab.com/reviews/albums/8887-right-hand-left-hand-right-hand-left-hand",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2118093655",
+"title": "Embodiment of abstract concepts: Good and bad in right- and left-handers.",
+"publication_year": 2009,
+"cited_by_count": 1021,
+"doi": "https://doi.org/10.1037/a0015854",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel J. Casasanto"
+}
+}
+],
+"abstract": "Do people with different kinds of bodies think differently? According to the body-specificity hypothesis, people who interact with their physical environments in systematically different ways should form correspondingly different mental representations. In a test of this hypothesis, 5 experiments investigated links between handedness and the mental representation of abstract concepts with positive or negative valence (e.g., honesty, sadness, intelligence). Mappings from spatial location to emotional valence differed between right- and left-handed participants. Right-handers tended to associate rightward space with positive ideas and leftward space with negative ideas, but left-handers showed the opposite pattern, associating rightward space with negative ideas and leftward with positive ideas. These contrasting mental metaphors for valence cannot be attributed to linguistic experience, because idioms in English associate good with right but not with left. Rather, right- and left-handers implicitly associated positive valence more strongly with the side of space on which they could act more fluently with their dominant hands. These results support the body-specificity hypothesis and provide evidence for the perceptuomotor basis of even the most abstract ideas.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/a0015854",
+"source": {
+"display_name": "Journal of Experimental Psychology General"
+}
+}
+},
+{
+"id": "https://openalex.org/W4288069636",
+"title": "VİYOLA ÖĞRETİMİNDE SOL EL VE SAĞ EL TEKNİKLERİNİN İNCELENMESİ",
+"publication_year": 2022,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.21550/sosbilder.1110813",
+"type": "article",
+"language": "tr",
+"authorships": [
+{
+"author": {
+"display_name": "Uğraş Torun"
+}
+}
+],
+"abstract": "Doğru teknik ve müzikal sonuçlara ulaşmak için olması gereken doğru çalgı tekniklerinin sağlıklı bir biçimde uygulanması önem arz etmektedir. Viyolada sol el ve sağ ele ilişkin teknik meseleler, icracının bu hedeflere ulaşmakta kullanacağı temel araçlarıdır. Bu nedenle araştırmanın amacı; viyola öğretiminde sağ el ve sol el tekniklerinin incelenmesi olarak belirlenmiştir. Araştırmada viyola öğretiminde sol el ve sağ el tekniklerini incelemeye yönelik olarak durum tespitine dayalı tarama modeli kullanılmış olup araştırma son yirmi beş yıl içerisinde Google Akademik’te taranan çalışmalarla sınırlı tutulmuştur. Araştırma sonucunda viyola öğretiminde sol el teknikleri ile sağ el tekniklerine yönelik önerilerde bulunulmuştur.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.21550/sosbilder.1110813",
+"source": {
+"display_name": "Uludağ Üniversitesi Fen Edebiyat Fakültesi Sosyal Bilimler Dergisi"
+}
+}
+},
+{
+"id": "https://openalex.org/W2011200761",
+"title": "Right-Handed Quark Mixing in Left-Right Symmetric Theory",
+"publication_year": 2015,
+"cited_by_count": 135,
+"doi": "https://doi.org/10.1103/physrevlett.114.071801",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Goran Senjanović"
+}
+},
+{
+"author": {
+"display_name": "Vladimir Tello"
+}
+}
+],
+"abstract": "We give exact formulas for the right-handed analog of the Cabibbo-Kobayashi-Maskawa (CKM) matrix in the minimal left-right symmetric theory, for the case when the left-right symmetry is generalized parity as in the original version of the theory. We derive its explicit form and give a physical reason for the known and surprising fact that the right-handed mixing angles are close to the CKM ones, in spite of the left-right symmetry being badly broken in nature. We exemplify our results on the production of the right-handed charged gauge boson and the computation of K(L)-K(S) mass difference.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1103/physrevlett.114.071801",
+"source": {
+"display_name": "Physical Review Letters"
+}
+}
+},
+{
+"id": "https://openalex.org/W2019876503",
+"title": "Cerebral lateralization of face-sensitive areas in left-handers: Only the FFA does not get it right",
+"publication_year": 2013,
+"cited_by_count": 107,
+"doi": "https://doi.org/10.1016/j.cortex.2013.05.002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Henryk Bukowski"
+}
+},
+{
+"author": {
+"display_name": "Laurence Dricot"
+}
+},
+{
+"author": {
+"display_name": "Bernard Jimmy Hanseeuw"
+}
+},
+{
+"author": {
+"display_name": "Bruno Rossion"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cortex.2013.05.002",
+"source": {
+"display_name": "Cortex"
+}
+}
+},
+{
+"id": "https://openalex.org/W2183261232",
+"title": "Switching handedness: fMRI study of hand motor control in right-handers, left-handers and converted left-handers",
+"publication_year": 2012,
+"cited_by_count": 107,
+"doi": "https://doi.org/10.55782/ane-2012-1914",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anna Grabowska"
+}
+},
+{
+"author": {
+"display_name": "Małgorzata Gut"
+}
+},
+{
+"author": {
+"display_name": "Marek Binder"
+}
+},
+{
+"author": {
+"display_name": "Lars E. Forsberg"
+}
+},
+{
+"author": {
+"display_name": "Krystyna Rymarczyk"
+}
+},
+{
+"author": {
+"display_name": "Andrzej Urbanik"
+}
+}
+],
+"abstract": "The purpose of this study was to investigate the differences in the brain organization of motor control in left- and right-handers and to study whether early left-to-right handwriting switch changes the cortical representation of finger movements in the left and right hemispheres. Echo-planar MR imaging was performed in 52 subjects: consistent right-handers (RH), consistent left-handers (LH), and subjects who had been forced at an early age to switch their left-hand preferences toward the right side. The scanning was performed during simple (flexion/extension of the index finger) and complex (successive finger-thumb opposition) tasks. Subjects performed the tasks using both the preferred and non-preferred hand. In right-handers, there was a general predominance of left-hemisphere activation relative to right hemisphere activation. In lefthanders this pattern was reversed. The switched subjects showed no such volumetric asymmetry. Increasing levels of complexity of motor activity resulted in an increase in the volume of consistently activated areas and the involvement of the ipsilateral in addition to contralateral activations. In both right- and left-handers, movements of the preferred hand activated mainly the contralateral hemisphere, whereas movements of the non-preferred hand resulted in a more balanced pattern of activation in the two hemispheres, indicating greater involvement of the ipsilateral activations. Overall, this study shows that in both left- and right-handed subjects, the preferred hand is controlled mainly by the hemisphere contralateral to that hand, whereas the non-preferred hand is controlled by both hemispheres. The switched individuals share features of both lefthanders and right-handers regarding their motor control architectures.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.55782/ane-2012-1914",
+"source": {
+"display_name": "Acta Neurobiologiae Experimentalis"
+}
+}
+},
+{
+"id": "https://openalex.org/W2051107871",
+"title": "Left and right hand recognition in upper limb amputees",
+"publication_year": 2003,
+"cited_by_count": 255,
+"doi": "https://doi.org/10.1093/brain/awh006",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daniele Nico"
+}
+},
+{
+"author": {
+"display_name": "Elena Daprati"
+}
+},
+{
+"author": {
+"display_name": "François Rigal"
+}
+},
+{
+"author": {
+"display_name": "Lawrence Parsons"
+}
+},
+{
+"author": {
+"display_name": "Angela Sirigu"
+}
+}
+],
+"abstract": "Previous research suggests a close similarity in brain activity between mental simulation of a movement and its real counterpart. To explore this similarity, we aimed to assess whether imagery is affected by the loss of a limb or of its motor skills. We examined the performance of 16 adult, upper limb amputees (and age-matched controls) in a left/right hand judgement task that implicitly requires motor imagery. The experimental group included subjects who had suffered the amputation of the dominant or the non-dominant limb. Although responding well above chance, amputees as a group were slower and less accurate than controls. Nevertheless, their response pattern was similar to that of controls, namely slower response times and more errors for stimuli depicting hands in unnatural orientations, i.e. postures difficult to reach with a real movement. Interestingly, for all stimuli, amputees' performance was strongly affected by the side of limb loss: subjects who underwent amputation of their preferred limb made more errors and required greater latencies to respond as compared with amputees of the non-dominant limb. In a further analysis we observed that the habit of wearing an aesthetic prosthesis significantly interfered with the ability to judge the corresponding hand. Our data lead to three main conclusions: (i) loss of a single limb per se does not prevent motor imagery but it significantly enhances its difficulty; (ii) these subjects apparently perform the hand recognition task using a strategy in which they initially mentally simulate movements of their dominant limb; (iii) wearing a prosthesis, devoid of any motor function, seems to interfere with motor imagery, consistent with the view that only 'tools' can be incorporated in a dynamic body schema.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/brain/awh006",
+"source": {
+"display_name": "Brain"
+}
+}
+},
+{
+"id": "https://openalex.org/W2078086758",
+"title": "Mirror writing in right-handers and in left-handers",
+"publication_year": 1983,
+"cited_by_count": 48,
+"doi": "https://doi.org/10.1016/0093-934x(83)90058-5",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Reva Tankle"
+}
+},
+{
+"author": {
+"display_name": "Kenneth M. Heilman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0093-934x(83)90058-5",
+"source": {
+"display_name": "Brain and Language"
+}
+}
+},
+{
+"id": "https://openalex.org/W2566975644",
+"title": "Differentiating Left- and Right-Handed Carbon Nanotubes by DNA",
+"publication_year": 2016,
+"cited_by_count": 234,
+"doi": "https://doi.org/10.1021/jacs.6b09135",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Geyou Ao"
+}
+},
+{
+"author": {
+"display_name": "Jason K. Streit"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey A. Fagan"
+}
+},
+{
+"author": {
+"display_name": "Ming Zheng"
+}
+}
+],
+"abstract": "New structural characteristics emerge when solid-state crystals are constructed in lower dimensions. This is exemplified by single-wall carbon nanotubes, which exhibit a degree of freedom in handedness and a multitude of helicities that give rise to three distinct types of electronic structures: metals, quasi-metals, and semiconductors. Here we report the use of intrinsically chiral single-stranded DNA to achieve simultaneous handedness and helicity control for all three types of nanotubes. We apply polymer aqueous two-phase systems to select special DNA-wrapped carbon nanotubes, each of which we argue must have an ordered DNA structure that binds to a nanotube of defined handedness and helicity and resembles a well-folded biomacromolecule with innate stereoselectivity. We have screened over 300 short single-stranded DNA sequences with palindrome symmetry, leading to the selection of more than 20 distinct carbon nanotube structures that have defined helicity and handedness and cover the entire chiral angle range and all three electronic types. The mechanism of handedness selection is illustrated by a DNA sequence that adopts two distinct folds on a pair of (6,5) nanotube enantiomers, rendering them large differences in fluorescence intensity and chemical reactivity. This result establishes a first example of functionally distinguishable left- and right-handed carbon nanotubes. Taken together, our work demonstrates highly efficient enantiomer differentiation by DNA and offers a first comprehensive solution to achieve simultaneous handedness and helicity control for all three electronic types of carbon nanotubes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jacs.6b09135",
+"source": {
+"display_name": "Journal of the American Chemical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2148362236",
+"title": "Differential influence of hands posture on mental rotation of hands and feet in left and right handers",
+"publication_year": 2009,
+"cited_by_count": 182,
+"doi": "https://doi.org/10.1007/s00221-009-1770-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Silvio Ionta"
+}
+},
+{
+"author": {
+"display_name": "Olaf Blanke"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00221-009-1770-0",
+"source": {
+"display_name": "Experimental Brain Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W1505723188",
+"title": "Left hand, right hand!",
+"publication_year": 1957,
+"cited_by_count": 10,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Osbert Sitwell"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA28884029",
+"source": {
+"display_name": "Macmillan eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2086012975",
+"title": "Right-handers and left-handers have different representations of their own hand",
+"publication_year": 1998,
+"cited_by_count": 87,
+"doi": "https://doi.org/10.1016/s0926-6410(97)00034-7",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maurizio Gentilucci"
+}
+},
+{
+"author": {
+"display_name": "Elena Daprati"
+}
+},
+{
+"author": {
+"display_name": "Massimo Gangitano"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0926-6410(97)00034-7",
+"source": {
+"display_name": "Cognitive Brain Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2131143642",
+"title": "Spatial ability in subgroups of left‐and right‐handers",
+"publication_year": 1992,
+"cited_by_count": 124,
+"doi": "https://doi.org/10.1111/j.2044-8295.1992.tb02455.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marian Annett"
+}
+}
+],
+"abstract": "Two tests of spatial ability, mental paper folding given to 459 14-15-year-olds representative of the secondary school population, and recall of the Rey figure given to 428 undergraduates, found significant relationships between ability and hand preference when preferences were classified in subgroups of left- and right-handers (Annett, 1970a). In 14-15-year-olds and in female undergraduates there was a W-shaped relation between hand preference and spatial ability. The highest scores were in the centre for right-handers with strong sinistral tendencies. Male undergraduates showed a linear trend, with spatial ability highest in strong left-handers and declining from left to right across levels of hand preference. When spatial test scores were considered in relation to differences between the hands in skill a decline of ability with increasing dextrality was found in right-handers and in left-handers. In terms of the right shift theory (Annett, 1972, 1985), the evidence suggests that there are costs for spatial ability associated with the presence of the rs+ gene, even in single dose (rs+ - genotypes), and that those who lack the gene (rs- - genotypes) have advantages for spatial ability (Annett, 1991 c).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.2044-8295.1992.tb02455.x",
+"source": {
+"display_name": "British Journal of Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2022961482",
+"title": "Right‐ and left‐hand skill: Failure of the right shift model",
+"publication_year": 1985,
+"cited_by_count": 105,
+"doi": "https://doi.org/10.1111/j.2044-8295.1985.tb01926.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "I. C. McManus"
+}
+}
+],
+"abstract": "Annett's right shift model of the distribution of skill asymmetry, and of the genetics of handedness, is examined in relation to several sets of data. It is found to be a less adequate description than is the more intuitively obvious 'symmetric bimodal' model, which is described in this paper.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.2044-8295.1985.tb01926.x",
+"source": {
+"display_name": "British Journal of Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2004616194",
+"title": "Right‐ and left‐hand skill I: Effects of age, sex and hand preference showing superior skill in left‐handers",
+"publication_year": 1983,
+"cited_by_count": 183,
+"doi": "https://doi.org/10.1111/j.2044-8295.1983.tb01861.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Diana Kilshaw"
+}
+},
+{
+"author": {
+"display_name": "Marian Annett"
+}
+}
+],
+"abstract": "Hand preference and hand skill were examined in relation to sex and age from 3 1/2 to 50+ years. The data were drawn from several samples which avoided volunteer bias, either by selecting children according to birth-date or by taking complete class groups. The distribution of hand preference and of asymmetry of skill gave no evidence of systematic changes with age. Younger children were more variable and showed larger absolute differences in favour of the right hand than older children but L-R times were similar over most of the age range. Time for peg moving decreased with increasing age to a minimum in the late teens, remained stable for the next three decades and increased slightly in the 50+ age group. Males were faster than females with the left hand in almost all age groups. Females tended to be faster than males with the right hand up to 10 years of age but males then equalled and surpassed females, to be faster in most older groups. Correlations between hands did not vary systematically with age or sex. Left-handers were faster than right-handers and right mixed-handers were intermediate for peg-moving time by the non-preferred hand, in both sexes and both sets of samples. Differences for the preferred hand were less clear but still favoured left-handers in several comparisons. The findings raise the possibility that left hemisphere specialization for language is achieved through a right hemisphere handicap and that left-handers escape this risk to cerebral efficiency.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.2044-8295.1983.tb01861.x",
+"source": {
+"display_name": "British Journal of Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W109183627",
+"title": "Getting Bakhtin, Right and Left",
+"publication_year": 1994,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.2307/1771470",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Caryl G. Emerson"
+}
+},
+{
+"author": {
+"display_name": "Michael Gardiner"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/1771470",
+"source": {
+"display_name": "Comparative Literature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2407405132",
+"title": "Are the left-handed more often allergic?",
+"publication_year": 1986,
+"cited_by_count": 3,
+"doi": null,
+"type": "article",
+"language": "fr",
+"authorships": [
+{
+"author": {
+"display_name": "M Lelong"
+}
+},
+{
+"author": {
+"display_name": "F Thelliez"
+}
+},
+{
+"author": {
+"display_name": "P Thelliez"
+}
+}
+],
+"abstract": "Are left handed more frequently allergic patients? With the same evaluation clinical criteria, we find a Non Right Handedness (left handed + mixed handedness) in 48/403 children (11.9%) at school in a town near our consultation place and in 152/625 (24.32%) children of the same age with a mites allergy (p less than 0.001). This non right handedness is among allergic patients more frequently observed for boys: 126/442 (28.50%) than for girls: 26/183 (14.20%). The mechanism is unknown but it has been hypothesized (Geschwind) that a male related factor might slow left hemisphere development and trouble immune system equilibration.",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/3453722",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W2059915684",
+"title": "EEG-based discrimination between imagination of right and left hand movement",
+"publication_year": 1997,
+"cited_by_count": 1002,
+"doi": "https://doi.org/10.1016/s0013-4694(97)00080-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gert Pfurtscheller"
+}
+},
+{
+"author": {
+"display_name": "Christa Neuper"
+}
+},
+{
+"author": {
+"display_name": "Doris Flotzinger"
+}
+},
+{
+"author": {
+"display_name": "M. Pregenzer"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0013-4694(97)00080-1",
+"source": {
+"display_name": "Electroencephalography and Clinical Neurophysiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2082265348",
+"title": "Left–right asymmetry and congenital cardiac defects: Getting to the heart of the matter in vertebrate left–right axis determination",
+"publication_year": 2005,
+"cited_by_count": 230,
+"doi": "https://doi.org/10.1016/j.ydbio.2005.07.038",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ann F. Ramsdell"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ydbio.2005.07.038",
+"source": {
+"display_name": "Developmental Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2009323892",
+"title": "The right hand knows what the left hand is feeling",
+"publication_year": 2004,
+"cited_by_count": 59,
+"doi": "https://doi.org/10.1007/s00221-004-2187-4",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christoph Braun"
+}
+},
+{
+"author": {
+"display_name": "Heike Hess"
+}
+},
+{
+"author": {
+"display_name": "Michaela Burkhardt"
+}
+},
+{
+"author": {
+"display_name": "Anja W�hle"
+}
+},
+{
+"author": {
+"display_name": "Hubert T. Preissl"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00221-004-2187-4",
+"source": {
+"display_name": "Experimental Brain Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2090119008",
+"title": "Right and Left Hand Castes in South India",
+"publication_year": 1974,
+"cited_by_count": 99,
+"doi": "https://doi.org/10.1177/001946467401100203",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Arjun Appadurai"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/001946467401100203",
+"source": {
+"display_name": "The Indian Economic & Social History Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2089598398",
+"title": "Classifying EEG signals preceding right hand, left hand, tongue, and right foot movements and motor imageries",
+"publication_year": 2008,
+"cited_by_count": 226,
+"doi": "https://doi.org/10.1016/j.clinph.2008.08.013",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Valerie S. Morash"
+}
+},
+{
+"author": {
+"display_name": "Ou Bai"
+}
+},
+{
+"author": {
+"display_name": "Stephen J Furlani"
+}
+},
+{
+"author": {
+"display_name": "Peter T. Lin"
+}
+},
+{
+"author": {
+"display_name": "Mark Hallett"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.clinph.2008.08.013",
+"source": {
+"display_name": "Clinical Neurophysiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W197579659",
+"title": "Right Hand or Left Hand?",
+"publication_year": 2013,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1007/978-1-4471-5334-4_13",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Göran Lundborg"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-1-4471-5334-4_13",
+"source": {
+"display_name": "Springer eBooks"
+}
+}
+}
+],
+"most_cited": []
+}

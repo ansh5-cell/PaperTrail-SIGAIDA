@@ -1,0 +1,2452 @@
+{
+"question": "How do tardigrades survive desiccation?",
+"terms": [
+"tardigrades",
+"survive",
+"desiccation"
+],
+"required": [
+"tardigrades",
+"survive",
+"desiccation"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2596822322",
+"title": "Tardigrades Use Intrinsically Disordered Proteins to Survive Desiccation",
+"publication_year": 2017,
+"cited_by_count": 456,
+"doi": "https://doi.org/10.1016/j.molcel.2017.02.018",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas C. Boothby"
+}
+},
+{
+"author": {
+"display_name": "Hugo Tapia"
+}
+},
+{
+"author": {
+"display_name": "Alexandra H. Brozena"
+}
+},
+{
+"author": {
+"display_name": "Samantha Piszkiewicz"
+}
+},
+{
+"author": {
+"display_name": "Austin E. Smith"
+}
+},
+{
+"author": {
+"display_name": "Ilaria Giovannini"
+}
+},
+{
+"author": {
+"display_name": "Lorena Rebecchi"
+}
+},
+{
+"author": {
+"display_name": "Gary J. Pielak"
+}
+},
+{
+"author": {
+"display_name": "Doug Koshland"
+}
+},
+{
+"author": {
+"display_name": "Bob Goldstein"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.molcel.2017.02.018",
+"source": {
+"display_name": "Molecular Cell"
+}
+}
+},
+{
+"id": "https://openalex.org/W2906627470",
+"title": "Tardigrades use intrinsically disordered proteins to survive desiccation",
+"publication_year": 2018,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1016/j.cryobiol.2018.10.077",
+"type": "conference-abstract",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas C. Boothby"
+}
+},
+{
+"author": {
+"display_name": "Samantha Piszkiewicz"
+}
+},
+{
+"author": {
+"display_name": "Alex S. Holehouse"
+}
+},
+{
+"author": {
+"display_name": "Rohit V. Pappu"
+}
+},
+{
+"author": {
+"display_name": "Gary J. Pielak"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cryobiol.2018.10.077",
+"source": {
+"display_name": "Cryobiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2163270621",
+"title": "Desiccation Tolerance and Water-Retentive Mechanisms in Tardigrades",
+"publication_year": 1989,
+"cited_by_count": 164,
+"doi": "https://doi.org/10.1242/jeb.142.1.267",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan C. Wright"
+}
+}
+],
+"abstract": "Tardigrades entering a state of anhydrobiosis (cryptobiosis) show considerable interspecific variation in desiccation tolerance, lower lethal humidities for initial desiccation ranging from 78 to 53%. Species most tolerant of rapid initial drying also show the most rapid acquisition of tolerance to low humidities (25–31% ) following drying in high humidity. Surface area reduction during tun formation shows a significant positive regression against desiccation tolerance in the Eutardigrada. The most desiccation-tolerant species thus infold the largest areas of cuticle. By comparison, the heterotardigrade Echiniscus testudo shows a very poor capacity for surface area reduction. The thick dorsal plates may restrict cuticle intucking in this species. When hydrated tardigrades are desiccated in 80% relative humidity they show a characteristic profile of mass loss, dehydrating rapidly in the first few minutes and then showing an abrupt reduction in transpiration (the ‘permeability slump’). This applies to living animals, which form tuns when desiccated, and to dead animals remaining extended. The permeability slump is not, therefore, a metabolic phenomenon and is not related to tun formation. Subsequent transpiration rates are very low and decline exponentially. The permeability slump allows animals to retain considerable amounts of internal water when desiccated, although less water is retained if the desiccation rate is increased. This may determine upper tolerable desiccation rates if a certain minimum quantity of water is required for the metabolic synthesis of membrane protectants. A significant positive regression between water retention and desiccation tolerance supports this hypothesis.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1242/jeb.142.1.267",
+"source": {
+"display_name": "Journal of Experimental Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2106102828",
+"title": "Tardigrades survive exposure to space in low Earth orbit",
+"publication_year": 2008,
+"cited_by_count": 487,
+"doi": "https://doi.org/10.1016/j.cub.2008.06.048",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kjell Jonsson"
+}
+},
+{
+"author": {
+"display_name": "Elke Rabbow"
+}
+},
+{
+"author": {
+"display_name": "Ralph O. Schill"
+}
+},
+{
+"author": {
+"display_name": "Mats Harms‐Ringdahl"
+}
+},
+{
+"author": {
+"display_name": "Petra Rettberg"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cub.2008.06.048",
+"source": {
+"display_name": "Current Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W7161019115",
+"title": "Dried to survive: desiccated tardigrades tolerate high heat",
+"publication_year": 2026,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1038/d41586-026-01502-y",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/d41586-026-01502-y",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2133048343",
+"title": "Desiccation tolerance in embryonic stages of the tardigrade",
+"publication_year": 2008,
+"cited_by_count": 67,
+"doi": "https://doi.org/10.1111/j.1469-7998.2008.00474.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ralph O. Schill"
+}
+},
+{
+"author": {
+"display_name": "Gisela B. Fritz"
+}
+}
+],
+"abstract": "Desiccation tolerance commonly found among tardigrades allows them to cope with temporal variation of available water. Although the long‐term survival of adults has been demonstrated in several species, desiccation tolerance of eggs and embryos is less well studied, however it is an important aspect from an ecological and evolutionary point of view. For the first time we evaluated the desiccation tolerance and subsequent hatching success of five different developmental stages of the tardigrade species Milnesium tardigradum, when rehydrated following drying at eight different humidity levels (10, 20, 31, 40, 54, 59, 72, 81%). Humidity level and developmental stage are significant factors in determining successful hatch rates. The results showed that the less developed stages were quite sensitive to desiccation. Low humidity levels during the first 3 days of development lead to a decrease in hatch rates following rehydration. Later developmental stages showed higher hatch rates than embryos dried at earlier stages. However, fast drying at low humidity levels resulted in delayed development and lower hatch rates following rehydration. In general, further developed embryos exhibit a better survival capacity compared with younger stages.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1469-7998.2008.00474.x",
+"source": {
+"display_name": "Journal of Zoology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3093856688",
+"title": "Mechanisms of Desiccation Tolerance: Themes and Variations in Brine Shrimp, Roundworms, and Tardigrades",
+"publication_year": 2020,
+"cited_by_count": 125,
+"doi": "https://doi.org/10.3389/fphys.2020.592016",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan D. Hibshman"
+}
+},
+{
+"author": {
+"display_name": "James S. Clegg"
+}
+},
+{
+"author": {
+"display_name": "Bob Goldstein"
+}
+}
+],
+"abstract": "Water is critical for the survival of most cells and organisms. Remarkably, a small number of multicellular animals are able to survive nearly complete drying. The phenomenon of anhydrobiosis, or life without water, has been of interest to researchers for over 300 years. In this review we discuss advances in our understanding of protectants and mechanisms of desiccation tolerance that have emerged from research in three anhydrobiotic invertebrates: brine shrimp (Artemia), roundworms (nematodes), and tardigrades (water bears). Discovery of molecular protectants that allow each of these three animals to survive drying diversifies our understanding of desiccation tolerance, and convergent themes suggest mechanisms that may offer a general model for engineering desiccation tolerance in other contexts.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fphys.2020.592016",
+"source": {
+"display_name": "Frontiers in Physiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2043239551",
+"title": "Antioxidant defences in hydrated and desiccated states of the tardigrade Paramacrobiotus richtersi",
+"publication_year": 2010,
+"cited_by_count": 104,
+"doi": "https://doi.org/10.1016/j.cbpb.2010.02.009",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Angela Maria Rizzo"
+}
+},
+{
+"author": {
+"display_name": "Manuela Negroni"
+}
+},
+{
+"author": {
+"display_name": "Tiziana Altiero"
+}
+},
+{
+"author": {
+"display_name": "Gigliola Montorfano"
+}
+},
+{
+"author": {
+"display_name": "Paola Antonia Corsetto"
+}
+},
+{
+"author": {
+"display_name": "Patrizia Berselli"
+}
+},
+{
+"author": {
+"display_name": "Bruno Berra"
+}
+},
+{
+"author": {
+"display_name": "Roberto Guidetti"
+}
+},
+{
+"author": {
+"display_name": "Lorena Rebecchi"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cbpb.2010.02.009",
+"source": {
+"display_name": "Comparative Biochemistry and Physiology Part B Biochemistry and Molecular Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2883087965",
+"title": "Modelling extreme desiccation tolerance in a marine tardigrade",
+"publication_year": 2018,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.1038/s41598-018-29824-6",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas L. Hygum"
+}
+},
+{
+"author": {
+"display_name": "Robyn M. Stuart"
+}
+},
+{
+"author": {
+"display_name": "Aslak Jørgensen"
+}
+},
+{
+"author": {
+"display_name": "Nadja Møbjerg"
+}
+}
+],
+"abstract": "It has recently been argued that the enigmatic tardigrades (water bears) will endure until the sun dies, surviving any astrophysical calamities in Earth's oceans. Yet, our knowledge of stress tolerance among marine tardigrade species is very limited and most investigations revolve around species living in moist habitats on land. Here, we investigate desiccation tolerance in the cosmopolitan marine tidal tardigrade, Echiniscoides sigismundi, providing the first thorough analysis on recovery upon desiccation from seawater. We test the influence on survival of desiccation surface, time spent desiccated (up to 1 year) and initial water volume. We propose analysis methods for survival estimates, which can be used as a future platform for evaluating and analysing recovery rates in organisms subjected to extreme stress. Our data reveal that marine tidal tardigrades tolerate extremely rapid and extended periods of desiccation from seawater supporting the argument that these animals are among the toughest organisms on Earth.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41598-018-29824-6",
+"source": {
+"display_name": "Scientific Reports"
+}
+}
+},
+{
+"id": "https://openalex.org/W2145301542",
+"title": "Radioresistance of Deinococcus radiodurans: functions necessary to survive ionizing radiation are also necessary to survive prolonged desiccation",
+"publication_year": 1996,
+"cited_by_count": 792,
+"doi": "https://doi.org/10.1128/jb.178.3.633-637.1996",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "V Mattimore"
+}
+},
+{
+"author": {
+"display_name": "John R. Battista"
+}
+}
+],
+"abstract": "Forty-one ionizing radiation-sensitive strains of Deinococcus radiodurans were evaluated for their ability to survive 6 weeks of desiccation. All exhibited a substantial loss of viability upon rehydration compared with wild-type D. radiodurans. Examination of chromosomal DNA from desiccated cultures revealed a time-dependent increase in DNA damage, as measured by an increase in DNA double-strand breaks. The evidence presented suggests that D. radiodurans' ionizing radiation resistance is incidental, a consequence of this organism's adaptation to a common physiological stress, dehydration.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1128/jb.178.3.633-637.1996",
+"source": {
+"display_name": "Journal of Bacteriology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1966742630",
+"title": "Freshwater Invertebrate Life History Strategies for Surviving Desiccation",
+"publication_year": 2015,
+"cited_by_count": 172,
+"doi": "https://doi.org/10.1007/s40362-015-0031-9",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Scott R. Strachan"
+}
+},
+{
+"author": {
+"display_name": "Edwin T. Chester"
+}
+},
+{
+"author": {
+"display_name": "Belinda J. Robson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s40362-015-0031-9",
+"source": {
+"display_name": "Springer Science Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W4383058947",
+"title": "Trifluoroethanol and the behavior of a tardigrade desiccation‐tolerance protein",
+"publication_year": 2023,
+"cited_by_count": 13,
+"doi": "https://doi.org/10.1002/pro.4716",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Shikun Wang"
+}
+},
+{
+"author": {
+"display_name": "Jonathan E. Eicher"
+}
+},
+{
+"author": {
+"display_name": "Gary J. Pielak"
+}
+}
+],
+"abstract": "The cosolvent 2,2,2-trifluoroethanol (TFE) is often used to mimic protein desiccation. We assessed the effects of TFE on cytosolic abundant heat soluble protein D (CAHS D) from tardigrades. CAHS D is a member of a unique protein class that is necessary and sufficient for tardigrades to survive desiccation. We find that the response of CAHS D to TFE depends on the concentration of both species. Dilute CAHS D remains soluble and, like most proteins exposed to TFE, gains α-helix. More concentrated solutions of CAHS D in TFE accumulate β-sheet, driving both gel formation and aggregation. At even higher TFE and CAHS D concentrations, samples phase separate without aggregation or increases in helix. Our observations show the importance of considering protein concentration when using TFE.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/pro.4716",
+"source": {
+"display_name": "Protein Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W3210960798",
+"title": "Desiccation-induced fibrous condensation of CAHS protein from an anhydrobiotic tardigrade",
+"publication_year": 2021,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.1038/s41598-021-00724-6",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Maho Yagi‐Utsumi"
+}
+},
+{
+"author": {
+"display_name": "Kazuhiro Aoki"
+}
+},
+{
+"author": {
+"display_name": "Hiroki Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Chihong Song"
+}
+},
+{
+"author": {
+"display_name": "Seiji Nishimura"
+}
+},
+{
+"author": {
+"display_name": "Tadashi Satoh"
+}
+},
+{
+"author": {
+"display_name": "Saeko Yanaka"
+}
+},
+{
+"author": {
+"display_name": "Christian Ganser"
+}
+},
+{
+"author": {
+"display_name": "Sae Tanaka"
+}
+},
+{
+"author": {
+"display_name": "Vincent Schnapka"
+}
+}
+],
+"abstract": "Anhydrobiosis, one of the most extensively studied forms of cryptobiosis, is induced in certain organisms as a response to desiccation. Anhydrobiotic species has been hypothesized to produce substances that can protect their biological components and/or cell membranes without water. In extremotolerant tardigrades, highly hydrophilic and heat-soluble protein families, cytosolic abundant heat-soluble (CAHS) proteins, have been identified, which are postulated to be integral parts of the tardigrades' response to desiccation. In this study, to elucidate these protein functions, we performed in vitro and in vivo characterizations of the reversible self-assembling property of CAHS1 protein, a major isoform of CAHS proteins from Ramazzottius varieornatus, using a series of spectroscopic and microscopic techniques. We found that CAHS1 proteins homo-oligomerized via the C-terminal α-helical region and formed a hydrogel as their concentration increased. We also demonstrated that the overexpressed CAHS1 proteins formed condensates under desiccation-mimicking conditions. These data strongly suggested that, upon drying, the CAHS1 proteins form oligomers and eventually underwent sol-gel transition in tardigrade cytosols. Thus, it is proposed that the CAHS1 proteins form the cytosolic fibrous condensates, which presumably have variable mechanisms for the desiccation tolerance of tardigrades. These findings provide insights into molecular strategies of organisms to adapt to extreme environments.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s41598-021-00724-6",
+"source": {
+"display_name": "Scientific Reports"
+}
+}
+},
+{
+"id": "https://openalex.org/W4372402465",
+"title": "Properties of a tardigrade desiccation-tolerance protein aerogel",
+"publication_year": 2023,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.1016/j.bpj.2023.05.002",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan E. Eicher"
+}
+},
+{
+"author": {
+"display_name": "Brent O. Hutcheson"
+}
+},
+{
+"author": {
+"display_name": "Gary J. Pielak"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.bpj.2023.05.002",
+"source": {
+"display_name": "Biophysical Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W4315619849",
+"title": "How long can tardigrades survive in the anhydrobiotic state? A search for tardigrade anhydrobiosis patterns",
+"publication_year": 2023,
+"cited_by_count": 32,
+"doi": "https://doi.org/10.1371/journal.pone.0270386",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Milena Roszkowska"
+}
+},
+{
+"author": {
+"display_name": "Bartłomiej Gołdyn"
+}
+},
+{
+"author": {
+"display_name": "Daria Wojciechowska"
+}
+},
+{
+"author": {
+"display_name": "Zofia Książkiewicz‐Parulska"
+}
+},
+{
+"author": {
+"display_name": "Edyta Fiałkowska"
+}
+},
+{
+"author": {
+"display_name": "Mateusz Pluskota"
+}
+},
+{
+"author": {
+"display_name": "Hanna Kmita"
+}
+},
+{
+"author": {
+"display_name": "Łukasz Kaczmarek"
+}
+}
+],
+"abstract": "Anhydrobiosis is a desiccation tolerance that denotes the ability to survive almost complete dehydration without sustaining damage. The knowledge on the survival capacity of various tardigrade species in anhydrobiosis is still very limited. Our research compares anhydrobiotic capacities of four tardigrade species from different genera, i.e. Echiniscus testudo, Paramacrobiotus experimentalis, Pseudohexapodibius degenerans and Macrobiotus pseudohufelandi, whose feeding behavior and occupied habitats are different. Additionally, in the case of Ech. testudo, we analyzed two populations: one urban and one from a natural habitat. The observed tardigrade species displayed clear differences in their anhydrobiotic capacity, which appear to be determined by the habitat rather than nutritional behavior of species sharing the same habitat type. The results also indicate that the longer the state of anhydrobiosis lasts, the more time the animals need to return to activity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0270386",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+},
+{
+"id": "https://openalex.org/W2093444948",
+"title": "Resurrection Plants: The Puzzle of Surviving Extreme Vegetative Desiccation",
+"publication_year": 2005,
+"cited_by_count": 108,
+"doi": "https://doi.org/10.1080/07352680591008583",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nicoletta Rascio"
+}
+},
+{
+"author": {
+"display_name": "Nicoletta La Rocca"
+}
+}
+],
+"abstract": "Tolerance to near complete desiccation of vegetative organs is a widespread capability in bryophytes and is also shared by a small group of vascular plants known as resurrection plants. To date more than 300 species, belonging to pteridophytes and angiosperms, have been identified that possess this kind of desiccation-tolerance. The vegetative desiccation-tolerance of resurrection plants is an inductive process displayed only under environmental stress with or without the involvement of abscisic acid as molecular signal. The different problems associated with desiccation encountered by resurrection plants render the employment of many interacting mechanisms necessary. Preservation of cell order and correct structure of membranes and macromolecules is underpinned by the synthesis of large amounts of sugars, amino acids, and small polypeptides such as late embryogenesis abundant (LEA) proteins and dehydrins. Some of these compatible solutes, such as sucrose and LEA proteins, are also involved in cytoplasm vitrification, which occurs during the last phase of desiccation. Mechanical damage due to vacuole shrinkage in dehydrating cells is avoided by cell wall folding or by replacing the water in vacuoles with nonaqueous substances. Oxidative stress, due to enhanced production of reactive oxygen species (ROS) especially by chloroplasts, is minimized through two different strategies. The homoiochlorophyllous resurrection plants, which conserve chloroplasts with chlorophylls and thylakoids upon drying, fold leaf blades and synthesize anthocyanins, as both sunscreens and free radical scavengers, and additionally increase the activity of antioxidant systems in cells. In contrast, the chloroplasts in poikilochlorophyllous species degrade chlorophylls and thylakoid membranes yielding desiccoplasts that are devoid of any internal structures. These adaptive mechanisms preserve cells from damage by desiccation and allow them to resume vital functions once rehydrated. Even if based mainly on cell protection during drying, the vegetative desiccation-tolerance of resurrection plants also relies on systems of cell recovery and repair upon rehydration. However, most of these systems are prepared during cell dehydration.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/07352680591008583",
+"source": {
+"display_name": "Critical Reviews in Plant Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W4298396197",
+"title": "Trehalose and tardigrade CAHS proteins work synergistically to promote desiccation tolerance",
+"publication_year": 2022,
+"cited_by_count": 70,
+"doi": "https://doi.org/10.1038/s42003-022-04015-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kenny Nguyen"
+}
+},
+{
+"author": {
+"display_name": "Shraddha KC"
+}
+},
+{
+"author": {
+"display_name": "Tyler Gonzalez"
+}
+},
+{
+"author": {
+"display_name": "Hugo Tapia"
+}
+},
+{
+"author": {
+"display_name": "Thomas C. Boothby"
+}
+}
+],
+"abstract": "Tardigrades are microscopic animals renowned for their ability to survive extreme desiccation. Unlike many desiccation-tolerant organisms that accumulate high levels of the disaccharide trehalose to protect themselves during drying, tardigrades accumulate little or undetectable levels. Using comparative metabolomics, we find that despite being enriched at low levels, trehalose is a key biomarker distinguishing hydration states of tardigrades. In vitro, naturally occurring stoichiometries of trehalose and CAHS proteins, intrinsically disordered proteins with known protective capabilities, were found to produce synergistic protective effects during desiccation. In vivo, this synergistic interaction is required for robust CAHS-mediated protection. This demonstrates that trehalose acts not only as a protectant, but also as a synergistic cosolute. Beyond desiccation tolerance, our study provides insights into how the solution environment tunes intrinsically disordered proteins' functions, many of which are vital in biological contexts such as development and disease that are concomitant with large changes in intracellular chemistry.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s42003-022-04015-2",
+"source": {
+"display_name": "Communications Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2042115987",
+"title": "Desiccation Tolerance in the Tardigrade Richtersius coronifer Relies on Muscle Mediated Structural Reorganization",
+"publication_year": 2013,
+"cited_by_count": 83,
+"doi": "https://doi.org/10.1371/journal.pone.0085091",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kenneth A. Halberg"
+}
+},
+{
+"author": {
+"display_name": "Aslak Jørgensen"
+}
+},
+{
+"author": {
+"display_name": "Nadja Møbjerg"
+}
+}
+],
+"abstract": "Life unfolds within a framework of constraining abiotic factors, yet some organisms are adapted to handle large fluctuations in physical and chemical parameters. Tardigrades are microscopic ecdysozoans well known for their ability to endure hostile conditions, such as complete desiccation--a phenomenon called anhydrobiosis. During dehydration, anhydrobiotic animals undergo a series of anatomical changes. Whether this reorganization is an essential regulated event mediated by active controlled processes, or merely a passive result of the dehydration process, has not been clearly determined. Here, we investigate parameters pivotal to the formation of the so-called \"tun\", a state that in tardigrades and rotifers marks the entrance into anhydrobiosis. Estimation of body volume in the eutardigrade Richtersius coronifer reveals an 87 % reduction in volume from the hydrated active state to the dehydrated tun state, underlining the structural stress associated with entering anhydrobiosis. Survival experiments with pharmacological inhibitors of mitochondrial energy production and muscle contractions show that i) mitochondrial energy production is a prerequisite for surviving desiccation, ii) uncoupling the mitochondria abolishes tun formation, and iii) inhibiting the musculature impairs the ability to form viable tuns. We moreover provide a comparative analysis of the structural changes involved in tun formation, using a combination of cytochemistry, confocal laser scanning microscopy and 3D reconstructions as well as scanning electron microscopy. Our data reveal that the musculature mediates a structural reorganization vital for anhydrobiotic survival, and furthermore that maintaining structural integrity is essential for resumption of life following rehydration.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0085091",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+},
+{
+"id": "https://openalex.org/W7213515482",
+"title": "Tardigrades, Thousand Environments to Survive",
+"publication_year": 2023,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.22201/ia.14052059p.2023.55.60",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "E.E. Reyes"
+}
+},
+{
+"author": {
+"display_name": "Patricia G. Núñez"
+}
+},
+{
+"author": {
+"display_name": "Roberto Vázquez"
+}
+}
+],
+"abstract": "The Tardigrade is a small invertebrate with sizes ranging from 100 to 1200 μm (Neves et al. 2020) and it has been used in different space missions with astrobiological interest (Rebecchi et al. 2009). This is because it is a polyextremophilic organism, since it can survive in different environments in its cryptobiosis state, triggered by external physical parameters to which it is exposed: lack of oxygen, low water availability, high and low temperatures, pressure changes, exposure to radiation, high concentration of salts, etc. Cryptobiosis involves different metabolic mechanisms for proteins, sugars, etc., which allow it to enter a state of dormancy for long periods (Neves et al. 2020; Guil et al. 2018). In this work we examine the different environments in which tardigrades live.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.22201/ia.14052059p.2023.55.60",
+"source": {
+"display_name": "Revista Mexicana de Astronomía y Astrofísica Serie de Conferencias"
+}
+}
+},
+{
+"id": "https://openalex.org/W4399022024",
+"title": "Tardigrade secretory proteins protect biological structures from desiccation",
+"publication_year": 2024,
+"cited_by_count": 27,
+"doi": "https://doi.org/10.1038/s42003-024-06336-w",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Samuel Lim"
+}
+},
+{
+"author": {
+"display_name": "Charles B. Reilly"
+}
+},
+{
+"author": {
+"display_name": "Zeina Barghouti"
+}
+},
+{
+"author": {
+"display_name": "Benedetto Marelli"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey C. Way"
+}
+},
+{
+"author": {
+"display_name": "Pamela A. Silver"
+}
+}
+],
+"abstract": "Tardigrades, microscopic animals that survive a broad range of environmental stresses, express a unique set of proteins termed tardigrade-specific intrinsically disordered proteins (TDPs). TDPs are often expressed at high levels in tardigrades upon desiccation, and appear to mediate stress adaptation. Here, we focus on the proteins belonging to the secreted family of tardigrade proteins termed secretory-abundant heat soluble (\"SAHS\") proteins, and investigate their ability to protect diverse biological structures. Recombinantly expressed SAHS proteins prevent desiccated liposomes from fusion, and enhance desiccation tolerance of E. coli and Rhizobium tropici upon extracellular application. Molecular dynamics simulation and comparative structural analysis suggest a model by which SAHS proteins may undergo a structural transition upon desiccation, in which removal of water and solutes from a large internal cavity in SAHS proteins destabilizes the beta-sheet structure. These results highlight the potential application of SAHS proteins as stabilizing molecules for preservation of cells.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s42003-024-06336-w",
+"source": {
+"display_name": "Communications Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4391246618",
+"title": "How tardigrades survive extremes",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1016/s0262-4079(24)00160-x",
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chen Ly"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0262-4079(24)00160-x",
+"source": {
+"display_name": "The New Scientist"
+}
+}
+},
+{
+"id": "https://openalex.org/W7154347283",
+"title": "Trifluoroethanol and the behavior of a tardigrade desiccation‐tolerance protein",
+"publication_year": 2023,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.17615/rdyt-4r64",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gary J. Pielak"
+}
+},
+{
+"author": {
+"display_name": "Jonathan E. Eicher"
+}
+},
+{
+"author": {
+"display_name": "Shikun Wang"
+}
+}
+],
+"abstract": "The cosolvent 2,2,2-trifluoroethanol (TFE) is often used to mimic protein desiccation. We assessed the effects of TFE on cytosolic abundant heat soluble protein D (CAHS D) from tardigrades. CAHS D is a member of a unique protein class that is necessary and sufficient for tardigrades to survive desiccation. We find that the response of CAHS D to TFE depends on the concentration of both species. Dilute CAHS D remains soluble and, like most proteins exposed to TFE, gains α-helix. More concentrated solutions of CAHS D in TFE accumulate β-sheet, driving both gel formation and aggregation. At even higher TFE and CAHS D concentrations, samples phase separate without aggregation or increases in helix. Our observations show the importance of considering protein concentration when using TFE.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.17615/rdyt-4r64",
+"source": {
+"display_name": "UNC Libraries"
+}
+}
+},
+{
+"id": "https://openalex.org/W1551920258",
+"title": "Extreme stress tolerance in tardigrades: surviving space conditions in low earth orbit",
+"publication_year": 2011,
+"cited_by_count": 128,
+"doi": "https://doi.org/10.1111/j.1439-0469.2010.00605.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dennis Krog Persson"
+}
+},
+{
+"author": {
+"display_name": "Kenneth A. Halberg"
+}
+},
+{
+"author": {
+"display_name": "Aslak Jørgensen"
+}
+},
+{
+"author": {
+"display_name": "Claudia N. Ricci"
+}
+},
+{
+"author": {
+"display_name": "Nadja Møbjerg"
+}
+},
+{
+"author": {
+"display_name": "Reinhardt Møbjerg Kristensen"
+}
+}
+],
+"abstract": "Most terrestrial tardigrade species possess the ability to enter a reversible ametabolic state termed anhydrobiosis in response to desiccation. In theanhydrobiotic state, tardigrades display an incredible capacity to tolerate extreme environmental stress, not necessarily encountered in theirnatural habitat. In this study, we determine the eﬀect of diﬀerent extreme stresses on initial survival, long-term survival and fecundity of selectedspecies of limno-terrestrial tardigrades. The primary focus was to assess the eﬀect of cosmic radiation. This was achieved through the RoTaRad(Rotifers, Tardigrades and Radiation) project on the BIOPAN 6 mission, funded by Agenzia Spaziale Italiana under the European Space Agency. To test their tolerance of space environment, tardigrades were sent into low earth orbit, and exposed to cosmic radiation and a microgravityenvironment. Experiments on Whatman-3 ﬁlters show an eﬀect of cosmic radiation on the survival of the eutardigrade Richtersius coronifer justafter returning to Earth; however, after 2 years of desiccation on Whatman-3 ﬁlters, none of the tardigrades previously exposed to cosmicradiation could be revived. In a microcosmos experiment, the tardigrades R. coronifer, Ramazzottius oberhauseri and Echiniscus testudo weredesiccated on a moss substrate together with rotifers and nematodes. Very low survival rates were observed in this experiment, likely due to theapplied desiccation protocol. Embryos of the tardigrade Milnesium tardigradum were also exposed to cosmic radiation; they all hatched in thelaboratory after the ﬂight. In addition, experiments testing extreme cold and vacuum tolerance in R. coronifer show that tardigrades inanhydrobiosis are unaﬀected by these conditions. Key words: Tardigrada – anhydrobiosis – cosmic radiation – extreme freezing – vacuum",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1439-0469.2010.00605.x",
+"source": {
+"display_name": "Journal of Zoological Systematics & Evolutionary Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2583185399",
+"title": "Tardigrade Disordered Proteins Mediate Desiccation Tolerance",
+"publication_year": 2017,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1016/j.bpj.2016.11.2600",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas C. Boothby"
+}
+},
+{
+"author": {
+"display_name": "Samantha Piszkiewicz"
+}
+},
+{
+"author": {
+"display_name": "Aakash Mehta"
+}
+},
+{
+"author": {
+"display_name": "Alexandra H. Brozena"
+}
+},
+{
+"author": {
+"display_name": "Hugo Tapia"
+}
+},
+{
+"author": {
+"display_name": "Doug Koshland"
+}
+},
+{
+"author": {
+"display_name": "Alex S. Holehouse"
+}
+},
+{
+"author": {
+"display_name": "Rohit V. Pappu"
+}
+},
+{
+"author": {
+"display_name": "Bob Goldstein"
+}
+},
+{
+"author": {
+"display_name": "Gary J. Pielak"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.bpj.2016.11.2600",
+"source": {
+"display_name": "Biophysical Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W1968875969",
+"title": "Desiccation Tolerance of the Tardigrade Milnesium tardigradum Collected in Sapporo, Japan, and Bogor, Indonesia",
+"publication_year": 2004,
+"cited_by_count": 43,
+"doi": "https://doi.org/10.2108/zsj.21.813",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Daiki D. Horikawa"
+}
+},
+{
+"author": {
+"display_name": "Seigo Higashi"
+}
+}
+],
+"abstract": "A tardigrade Milnesium tardigradum showed anhydrobiotic capacity, in which the desiccation tolerance, given by the mean survival rate under desiccation at different relative humidity levels, was significantly higher in the Sapporo (Japan) population than that in the Bogor (Indonesia) population. Accordingly, the surviving tardigrades took a significantly longer time for revival in Bogor than those in Sapporo. The higher tolerance of the Sapporo population is thought to be related to the low relative humidity and low temperature such that the animals experience 41% RH in May and often -10 degrees C or lower in winter.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2108/zsj.21.813",
+"source": {
+"display_name": "ZOOLOGICAL SCIENCE"
+}
+}
+},
+{
+"id": "https://openalex.org/W2091428735",
+"title": "How algae survive desiccation",
+"publication_year": 1974,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1038/249312a0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Peter D. Moore"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/249312a0",
+"source": {
+"display_name": "Nature"
+}
+}
+},
+{
+"id": "https://openalex.org/W2016499267",
+"title": "Molecular Strategies of the Caenorhabditis elegans Dauer Larva to Survive Extreme Desiccation",
+"publication_year": 2013,
+"cited_by_count": 135,
+"doi": "https://doi.org/10.1371/journal.pone.0082473",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cihan Erkut"
+}
+},
+{
+"author": {
+"display_name": "Andrej Vasilj"
+}
+},
+{
+"author": {
+"display_name": "Sebastian Boland"
+}
+},
+{
+"author": {
+"display_name": "Bianca Hermine Habermann"
+}
+},
+{
+"author": {
+"display_name": "Andrej Shevchenko"
+}
+},
+{
+"author": {
+"display_name": "Teymuras V. Kurzchalia"
+}
+}
+],
+"abstract": "Massive water loss is a serious challenge for terrestrial animals, which usually has fatal consequences. However, some organisms have developed means to survive this stress by entering an ametabolic state called anhydrobiosis. The molecular and cellular mechanisms underlying this phenomenon are poorly understood. We recently showed that Caenorhabditis elegans dauer larva, an arrested stage specialized for survival in adverse conditions, is resistant to severe desiccation. However, this requires a preconditioning step at a mild desiccative environment to prepare the organism for harsher desiccation conditions. A systems approach was used to identify factors that are activated during this preconditioning. Using microarray analysis, proteomics, and bioinformatics, genes, proteins, and biochemical pathways that are upregulated during this process were identified. These pathways were validated via reverse genetics by testing the desiccation tolerances of mutants. These data show that the desiccation response is activated by hygrosensation (sensing the desiccative environment) via head neurons. This leads to elimination of reactive oxygen species and xenobiotics, expression of heat shock and intrinsically disordered proteins, polyamine utilization, and induction of fatty acid desaturation pathway. Remarkably, this response is specific and involves a small number of functional pathways, which represent the generic toolkit for anhydrobiosis in plants and animals.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0082473",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+},
+{
+"id": "https://openalex.org/W2168288926",
+"title": "BIOLOGICAL GLASS: A STRATEGY TO SURVIVE DESICCATION AND HEAT",
+"publication_year": 2010,
+"cited_by_count": 6,
+"doi": "https://doi.org/10.1242/jeb.036467",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "C. Jaco Klok"
+}
+}
+],
+"abstract": "Anhydrobiosis is an astounding strategy that allows certain insects, crustaceans, nematodes, rotifers and tardigrades to survive severe dry and/or extreme cold or hot conditions they often encounter. During anhydrobiosis the animal enters an almost completely desiccated state which stabilizes its membranes and other cellular structures, preventing otherwise lethal damage caused by environmental extremes. Two, not mutually exclusive, hypotheses propose to explain the mechanisms underlying anhydrobiotic macromolecular stabilization. First, the water-replacement hypothesis proposes that accumulated proteins and non-reducing sugars (e.g. trehalose) interact via hydrogen bonds with macromolecules to replace water, thus stabilizing these structures. The alternative vitrification (glass-forming) hypothesis proposes that hydrophilic molecules enter a glassy state during desiccation and this biological glass immobilizes macromolecules, thus preventing denaturation or other structural disruptions. Steffen Hengherr, Roger Worland and colleagues, from the Universität Stuttgart and the British Antarctic Survey tested the effect of anhydrobiotic glass forming on the heat tolerance of nine Tardigrada (water bears – a sister taxon to arthropods and onychophorans) species. Glass, in this context, doesn't refer to commonly known silica-based window glass but to an amorphous (non-crystalline) biomolecular matrix forming a thermodynamic liquid, i.e. a liquid with an extremely high viscosity, corresponding to a physical solid. Using tardigrade species from Germany, north-western United States, Kenya and Alaska, Hengherr and Worland's team gradually desiccated individuals until only 5–7% of body mass consisted of water. They then exposed the anhydrobiotic tardigrades to temperatures from 60 to 110°C for 1 h, rehydrated them and assessed survival. They also used differential scanning calorimetry (DSC) to measure glass transition temperatures – temperatures where the biomolecular matrix changes from a highly viscous glassy state to a less viscous ‘rubbery’ state, or the ‘melting point’ of the biological glass. When fully hydrated these tardigrades are unlikely to survive >40°C. However, during anhydrobiosis the Alaskan species' survival declined only after exposure to 60°C. Five other species could survive 80°C and two others survived 90°C. One extremely tolerant species, Milnesium tardigradum, could survive exposure up to 100°C. In six species, excluding M. tardigradum, glass transitions were clearly detected. These glass transition temperatures corresponded closely to the thermal survival temperatures, linking these transitions to possible survival-reducing spatial disarrangements of biomolecules. While anhydrobiosis confers markedly higher survivability in tardigrades, the lesser anhydrobiotic heat protection in the Arctic species nevertheless suggests an environmental correlate to the degree of anhydrobiotic protection. Furthermore, previous tardigrade anhydrobiosis research detected no increase in the concentration of trehalose – a key role-player in the water-replacement mechanism's anhydrobiotic biomolecular stabilization in non-tardigrade taxa. In the six species showing glass transition temperatures this supports the vitrification hypothesis. In two species the authors acknowledge that glass transitions could be below the DSC instrument's sensitivity due to small body sizes. And in M. tardigradum's case undetectable glass transitions and undetectable trehalose concentration increases suggest other, as yet unknown, mechanisms conferring unusually effective anhydrobiotic protection against environmental extremes. This study emphasizes our limited understanding of anhydrobiosis and poses further research challenges regarding this remarkable phenomenon.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1242/jeb.036467",
+"source": {
+"display_name": "Journal of Experimental Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4308294338",
+"title": "Secondary structure and stability of a gel‐forming tardigrade desiccation‐tolerance protein",
+"publication_year": 2022,
+"cited_by_count": 26,
+"doi": "https://doi.org/10.1002/pro.4495",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan E. Eicher"
+}
+},
+{
+"author": {
+"display_name": "Julia A. Noonan Brom"
+}
+},
+{
+"author": {
+"display_name": "Shikun Wang"
+}
+},
+{
+"author": {
+"display_name": "Sergei S. Sheiko"
+}
+},
+{
+"author": {
+"display_name": "Joanna M. Atkin"
+}
+},
+{
+"author": {
+"display_name": "Gary J. Pielak"
+}
+}
+],
+"abstract": "Protein-based pharmaceuticals are increasingly important, but their inherent instability necessitates a \"cold chain\" requiring costly refrigeration during production, shipment, and storage. Drying can overcome this problem, but most proteins need the addition of stabilizers, and some cannot be successfully formulated. Thus, there is a need for new, more effective protective molecules. Cytosolically, abundant heat-soluble proteins from tardigrades are both fundamentally interesting and a promising source of inspiration; these disordered, monodisperse polymers form hydrogels whose structure may protect client proteins during drying. We used attenuated total reflectance Fourier transform infrared spectroscopy, differential scanning calorimetry, and small-amplitude oscillatory shear rheometry to characterize gelation. A 5% (wt/vol) gel has a strength comparable with human skin, and melts cooperatively and reversibly near body temperature with an enthalpy comparable with globular proteins. We suggest that the dilute protein forms α-helical coiled coils and increasing their concentration drives gelation via intermolecular β-sheet formation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/pro.4495",
+"source": {
+"display_name": "Protein Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W4403461129",
+"title": "Comparative Study of Gamma Radiation Tolerance between Desiccation-Sensitive and Desiccation-Tolerant Tardigrades",
+"publication_year": 2024,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.2108/zs240056",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tokiko Saigo"
+}
+},
+{
+"author": {
+"display_name": "Katsuya Satoh"
+}
+},
+{
+"author": {
+"display_name": "Takekazu Kunieda"
+}
+}
+],
+"abstract": "Tardigrades are small metazoans renowned for their exceptional tolerance against various harsh environments in a dehydrated state. Some species exhibited an extraordinary tolerance against high-dose irradiation even in a hydrated state. Given that natural sources of high radiation are rare, the selective pressure to obtain such a high radiotolerance during evolution remains elusive. It has been postulated that high radiation tolerances could be derived from adaptation to dehydration, because both dehydration and radiation cause similar damage on biomolecules at least partly, e.g., DNA cleavage and oxidation of various biomolecules, and dehydration is a common environmental stress that terrestrial organisms should adapt to. Although tardigrades are known for high radiotolerance, the radiotolerance records have been reported only for desiccation-tolerant tardigrade species and nothing was known about the radiotolerance in desiccation-sensitive tardigrade species. Hence, the relationship between desiccation-tolerance and radiotolerance remained unexplored. To this end, we examined the radiotolerance of the desiccation-sensitive tardigrade Grevenius myrops (formerly known as Isohypsibius myrops) in comparison to the well-characterized desiccation-tolerant tardigrade, Ramazzottius varieornatus. The median lethal dose (LD50) of G. myrops was approximately 2240 Gy. This was much lower than those reported for desiccation tolerant eutardigrades. The effects of irradiation on the lifespan and the ovipositions were more severe in G. myrops compared to those in R. varieornatus. The present study provides precise records on the radiotolerance of a desiccation-sensitive tardigrade and the current data supported the correlation between desiccation tolerance and radiotolerance at least in eutardigrades.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2108/zs240056",
+"source": {
+"display_name": "ZOOLOGICAL SCIENCE"
+}
+}
+},
+{
+"id": "https://openalex.org/W2549275253",
+"title": "Tun formation is not a prerequisite for desiccation tolerance in the marine tidal tardigrade Echiniscoides sigismundi",
+"publication_year": 2016,
+"cited_by_count": 43,
+"doi": "https://doi.org/10.1111/zoj.12444",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas L. Hygum"
+}
+},
+{
+"author": {
+"display_name": "Lykke K. B. Hvidepil"
+}
+},
+{
+"author": {
+"display_name": "Kenneth A. Halberg"
+}
+},
+{
+"author": {
+"display_name": "Aslak Jørgensen"
+}
+},
+{
+"author": {
+"display_name": "Nadja Møbjerg"
+}
+}
+],
+"abstract": "The so-called ‘tun’ state is best known from limno-terrestrial tardigrades and rotifers that rely on this compact body shape for anhydrobiotic survival. Little is known of tun formation in marine species and the evolutionary origin of the state is presently unknown. Here, we investigate desiccation tolerance and tun formation in the marine tidal echiniscoidean tardigrade, Echiniscoides sigismundi (M. Schultze, 1865). Groups of approximately 20 E. sigismundi sampled from Lynæs (Denmark) were dehydrated on filter paper from seawater as well as ultrapurified water and kept for 48 h at 5 °C, after which they were rehydrated in seawater. The activity and behaviour of the tardigrades was examined under a light microscope, whereas scanning electron microscopy was used for high-resolution three-dimensional imaging. When dehydrated from seawater, E. sigismundi enters a tun, however, when exposed to ultrapurified water, the tardigrade swells and becomes incapable of movement, and thus incapable of tun formation. Nonetheless, E. sigismundi tolerates being dehydrated from ultrapurified water, revealing an exceptional and unparalleled resilience towards losing structural integrity. Our results confirm previous investigations, which suggest that tun formation relies on a functional musculature. They further suggest that tun formation may have evolved as a response to elevated external pressure rather than desiccation per se.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/zoj.12444",
+"source": {
+"display_name": "Zoological Journal of the Linnean Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W2751552732",
+"title": "Can the tardigrade Hypsibius dujardini survive in the absence of the geomagnetic field?",
+"publication_year": 2017,
+"cited_by_count": 33,
+"doi": "https://doi.org/10.1371/journal.pone.0183380",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Weronika Erdmann"
+}
+},
+{
+"author": {
+"display_name": "B. Idzikowski"
+}
+},
+{
+"author": {
+"display_name": "Wojciech Kowalski"
+}
+},
+{
+"author": {
+"display_name": "Bogdan Szymański"
+}
+},
+{
+"author": {
+"display_name": "Jakub Ziemowit Kosicki"
+}
+},
+{
+"author": {
+"display_name": "Łukasz Kaczmarek"
+}
+}
+],
+"abstract": "Earth's geomagnetic field has undergone critical changes in the past. Studies on the influence of the magnetic field on Earth's organisms are crucial for the understanding of evolution of life on Earth and astrobiological considerations. Numerous studies conducted both on plants and animals confirmed the significant influence of the geomagnetic field on the metabolism of living organisms. Water bears (Tardigrada), which are a mong the most resistant animals due to their cryptobiotic abilities, show significant resistance to a number of environmental stressors, but the influence of the geomagnetic field on their fitness has not been addressed before. In our studies, we used eutardigrade Hypsibius dujardini to analyse whether isolation from the geomagnetic field had an effect on mortality. We found that Hypsibius dujardini specimens demonstrated relatively high mortality during anhydrobiosis, also in control groups exposed to the normal geomagnetic field. Moreover, similar mortality was observed in anhydrobiotic specimens isolated from the geomagnetic field. However, a significant difference was noted between tardigrade survival and the moment of their isolation from the geomagnetic field. In particular, tardigrade mortality substantially increased in absence of a magnetic field during the process of entering anhydrobiosis and returning to active life. Our results suggest that these processes rely on complex metabolic processes that are critically influenced by the geomagnetic field.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0183380",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+},
+{
+"id": "https://openalex.org/W2051092984",
+"title": "The ability of Neoaplectana carpocapsae (steinernematidae: Nematodea) to survive extended periods of desiccation",
+"publication_year": 1973,
+"cited_by_count": 87,
+"doi": "https://doi.org/10.1016/0022-2011(73)90138-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "W.R. Simons"
+}
+},
+{
+"author": {
+"display_name": "George O. Poinar"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/0022-2011(73)90138-9",
+"source": {
+"display_name": "Journal of Invertebrate Pathology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2055816555",
+"title": "Cells from an anhydrobiotic chironomid survive almost complete desiccation",
+"publication_year": 2009,
+"cited_by_count": 47,
+"doi": "https://doi.org/10.1016/j.cryobiol.2009.10.004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yuichi Nakahara"
+}
+},
+{
+"author": {
+"display_name": "Shigeo Imanishi"
+}
+},
+{
+"author": {
+"display_name": "Kanako Mitsumasu"
+}
+},
+{
+"author": {
+"display_name": "Yasushi Kanamori"
+}
+},
+{
+"author": {
+"display_name": "Ken-ichi Iwata"
+}
+},
+{
+"author": {
+"display_name": "Masahiko Watanabe"
+}
+},
+{
+"author": {
+"display_name": "Takahiro Kikawada"
+}
+},
+{
+"author": {
+"display_name": "Takashi Okuda"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cryobiol.2009.10.004",
+"source": {
+"display_name": "Cryobiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2508787123",
+"title": "Tardigrades (water bears): The capability to dry and survive",
+"publication_year": 2015,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1016/j.cryobiol.2015.10.058",
+"type": "conference-abstract",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lorena Rebecchi"
+}
+},
+{
+"author": {
+"display_name": "Tiziana Altiero"
+}
+},
+{
+"author": {
+"display_name": "Ilaria Giovannini"
+}
+},
+{
+"author": {
+"display_name": "Roberto Guidetti"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cryobiol.2015.10.058",
+"source": {
+"display_name": "Cryobiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3211342107",
+"title": "Tardigrades could survive interstellar space travel",
+"publication_year": 2021,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1016/s0262-4079(21)01967-9",
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Matthew Sparkes"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0262-4079(21)01967-9",
+"source": {
+"display_name": "The New Scientist"
+}
+}
+},
+{
+"id": "https://openalex.org/W4413807483",
+"title": "Surviving deadly radiation: Lessons from tardigrades",
+"publication_year": 2025,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1007/s12038-025-00556-w",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Swati Ghosh"
+}
+},
+{
+"author": {
+"display_name": "Divya Vishnu"
+}
+},
+{
+"author": {
+"display_name": "Shravani Pillanjinayya"
+}
+},
+{
+"author": {
+"display_name": "Sandeep M. Eswarappa"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s12038-025-00556-w",
+"source": {
+"display_name": "Journal of Biosciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W4389976691",
+"title": "Helicity of a tardigrade disordered protein contributes to its protective function during desiccation",
+"publication_year": 2024,
+"cited_by_count": 14,
+"doi": "https://doi.org/10.1002/pro.4872",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sourav Biswas"
+}
+},
+{
+"author": {
+"display_name": "Edith Gollub"
+}
+},
+{
+"author": {
+"display_name": "Feng Yu"
+}
+},
+{
+"author": {
+"display_name": "Garrett M. Ginell"
+}
+},
+{
+"author": {
+"display_name": "Alex S. Holehouse"
+}
+},
+{
+"author": {
+"display_name": "Shahar Sukenik"
+}
+},
+{
+"author": {
+"display_name": "Thomas C. Boothby"
+}
+}
+],
+"abstract": "To survive extreme drying (anhydrobiosis), many organisms, spanning every kingdom of life, accumulate intrinsically disordered proteins (IDPs). For decades, the ability of anhydrobiosis-related IDPs to form transient amphipathic helices has been suggested to be important for promoting desiccation tolerance. However, evidence empirically supporting the necessity and/or sufficiency of helicity in mediating anhydrobiosis is lacking. Here, we demonstrate that the linker region of CAHS D, a desiccation-related IDP from the tardigrade Hypsibius exemplaris, that contains significant helical structure, is the protective portion of this protein. Perturbing the sequence composition and grammar of the linker region of CAHS D, through the insertion of helix-breaking prolines, modulating the identity of charged residues, or replacement of hydrophobic amino acids with serine or glycine residues results in variants with different degrees of helical structure. Importantly, correlation of protective capacity and helical content in variants generated through different helix perturbing modalities does not show as strong a trend, suggesting that while helicity is important, it is not the only property that makes a protein protective during desiccation. These results provide direct evidence for the decades-old theory that helicity of desiccation-related IDPs is linked to their anhydrobiotic capacity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/pro.4872",
+"source": {
+"display_name": "Protein Science"
+}
+}
+},
+{
+"id": "https://openalex.org/W7117775809",
+"title": "Fibril Structure of Desiccation‐Protective Tardigrade Protein CAHS‐8",
+"publication_year": 2025,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1002/anie.202519912",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anas Malki"
+}
+},
+{
+"author": {
+"display_name": "Jean‐Marie Teulon"
+}
+},
+{
+"author": {
+"display_name": "Emmi A. Mikkola"
+}
+},
+{
+"author": {
+"display_name": "Damien Maurin"
+}
+},
+{
+"author": {
+"display_name": "Jean‐Luc Pellequer"
+}
+},
+{
+"author": {
+"display_name": "Max Nanao"
+}
+},
+{
+"author": {
+"display_name": "Martin J Blackledge"
+}
+}
+],
+"abstract": "Cytosolic Abundant Heat-Soluble (CAHS) proteins are thought to be responsible for protection of tardigrades against conditions of extreme environmental stress, in particular desiccation. Hypsibius exemplaris CAHS-8 is intrinsically disordered in solution, undergoing conformational transformation as a function of stress, assembling into fibres that form a hydrogel. Here we present the crystal structure of the fibrils of CAHS-8, comprising a single 101 residue-long helix, forming an atypical 90 amino-acid coiled-coil dimer exhibiting non-canonical periodicities and assembling into fibrils via a second coiled coil interface associating adjacent dimers via the opposing face of the helix. Combination with electron microscopy, atomic force microscopy and disorder modelling provides structural insight into the details of this assembly that is essential for cell survival. Individual fibrils appear to interact in a pairwise manner, possibly via their intrinsically disordered tails, forming straight fibres.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/anie.202519912",
+"source": {
+"display_name": "Angewandte Chemie International Edition"
+}
+}
+},
+{
+"id": "https://openalex.org/W4242585026",
+"title": "Water bears deploy disordered proteins to survive desiccation",
+"publication_year": 2017,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1021/cen-09512-scicon006",
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jyllian N. Kemsley"
+}
+}
+],
+"abstract": "Tardigrades, known affectionately as water bears, are microscopic, eight-legged creatures renowned for their ability to live through extreme environmental stresses, including desiccation, freezing, high pressure, radiation exposure, and even the vacuum of space. Intrinsically disordered proteins (IDPs) may be the key to how tardigrades survive desiccation, according to a new study (Mol. Cell 2017, DOI: 10.1016/j.molcel.2017.02.018). A research team led by Thomas C. Boothby and Gary J. Pielak at the University of North Carolina, Chapel Hill, compared gene expression of hydrated and slowly dried tardigrades. They found that the slowly dried creatures expressed genes for several families of IDPs, which lack well-defined tertiary structure, and that this gene expression is required to survive desiccation. The researchers expressed tardigrade IDP genes in bacteria and yeast and found that the proteins induced desiccation tolerance in those organisms as well. The researchers suggest that IDPs form an amorphous, glasslike matrix in the drying-out",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/cen-09512-scicon006",
+"source": {
+"display_name": "C&EN Global Enterprise"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W2106102828",
+"title": "Tardigrades survive exposure to space in low Earth orbit",
+"publication_year": 2008,
+"cited_by_count": 487,
+"doi": "https://doi.org/10.1016/j.cub.2008.06.048",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kjell Jonsson"
+}
+},
+{
+"author": {
+"display_name": "Elke Rabbow"
+}
+},
+{
+"author": {
+"display_name": "Ralph O. Schill"
+}
+},
+{
+"author": {
+"display_name": "Mats Harms‐Ringdahl"
+}
+},
+{
+"author": {
+"display_name": "Petra Rettberg"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.cub.2008.06.048",
+"source": {
+"display_name": "Current Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2596822322",
+"title": "Tardigrades Use Intrinsically Disordered Proteins to Survive Desiccation",
+"publication_year": 2017,
+"cited_by_count": 456,
+"doi": "https://doi.org/10.1016/j.molcel.2017.02.018",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas C. Boothby"
+}
+},
+{
+"author": {
+"display_name": "Hugo Tapia"
+}
+},
+{
+"author": {
+"display_name": "Alexandra H. Brozena"
+}
+},
+{
+"author": {
+"display_name": "Samantha Piszkiewicz"
+}
+},
+{
+"author": {
+"display_name": "Austin E. Smith"
+}
+},
+{
+"author": {
+"display_name": "Ilaria Giovannini"
+}
+},
+{
+"author": {
+"display_name": "Lorena Rebecchi"
+}
+},
+{
+"author": {
+"display_name": "Gary J. Pielak"
+}
+},
+{
+"author": {
+"display_name": "Doug Koshland"
+}
+},
+{
+"author": {
+"display_name": "Bob Goldstein"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.molcel.2017.02.018",
+"source": {
+"display_name": "Molecular Cell"
+}
+}
+},
+{
+"id": "https://openalex.org/W2005375473",
+"title": "High‐Temperature Tolerance in Anhydrobiotic Tardigrades Is Limited by Glass Transition",
+"publication_year": 2009,
+"cited_by_count": 158,
+"doi": "https://doi.org/10.1086/605954",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Steffen Hengherr"
+}
+},
+{
+"author": {
+"display_name": "Michael Roger Worland"
+}
+},
+{
+"author": {
+"display_name": "A. Reuner"
+}
+},
+{
+"author": {
+"display_name": "Franz Brümmer"
+}
+},
+{
+"author": {
+"display_name": "Ralph O. Schill"
+}
+}
+],
+"abstract": "Survival in microhabitats that experience extreme fluctuations in water availability and temperature requires special adaptations. To withstand such environmental conditions, tardigrades, as well as some nematodes and rotifers, enter a completely desiccated state known as anhydrobiosis. We examined the effects of high temperatures on fully desiccated (anhydrobiotic) tardigrades. Nine species from the classes Heterotardigrada and Eutardigrada were exposed to temperatures of up to 110 degrees C for 1 h. Exposure to temperatures of up to 80 degrees C resulted in a moderate decrease in survival. Exposure to temperatures above this resulted in a sharp decrease in survival, with no animals of the families Macrobiotidae and Echiniscidae surviving 100 degrees C. However, Milnesium tardigradum (Milnesidae) showed survival of >90% after exposure to 100 degrees C; temperatures above this resulted in a steep decrease in survival. Vitrification is assumed to play a major role in the survival of anhydrobiotic organisms during exposure to extreme temperatures, and consequently, the glass-transition temperature (T(g)) is critical to high-temperature tolerance. In this study, we provide the first evidence of the presence of a glass transition during heating in an anhydrobiotic tardigrade through the use of differential scanning calorimetry.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/605954",
+"source": {
+"display_name": "Physiological and Biochemical Zoology"
+}
+}
+},
+{
+"id": "https://openalex.org/W94461738",
+"title": "Anhydrobiosis: the extreme limit of desiccation tolerance. ISJ 4:65-81",
+"publication_year": 2007,
+"cited_by_count": 158,
+"doi": null,
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lorena Rebecchi"
+}
+},
+{
+"author": {
+"display_name": "Tiziana Altiero"
+}
+},
+{
+"author": {
+"display_name": "Roberto Guidetti"
+}
+}
+],
+"abstract": "Extreme habitats give rise to strong stressors that lead organisms to die or to possess specific adaptations to those stressors. One of the most widespread adaptations is quiescence, a common term for several strategies, including anhydrobiosis, a highly stable state of suspended animation due to complete desiccation pending recovery by rehydration. Anhydrobiosis is widespread in nature in a wide taxonomic variety among bacteria, protists, metazoans and plants. Using as model organisms, mainly tardigrades, micrometazoans able to enter anhydrobiosis in any phase of their life cycle from egg to adult, this review presents the response to desiccation from molecules to cells and organisms. Particular emphasis has been done with studies devoted to elucidate phenomena such as the long-term resistance in a desiccated state, the extraordinary resistance to chemical and physical extremes, the morphological, physiological, biochemical, and molecular constraints allowing organisms to enter and to survive anhydrobiosis, and the evolutionary meaning of life without water. Key words: anhydrobiosis; desiccation tolerance; anhydrobiotic constraints; molecular response; evolution; tardigrades",
+"primary_location": {
+"landing_page_url": "https://isj.unimore.it/index.php/ISJ/article/view/144",
+"source": {
+"display_name": "Invertebrate survival journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W1551920258",
+"title": "Extreme stress tolerance in tardigrades: surviving space conditions in low earth orbit",
+"publication_year": 2011,
+"cited_by_count": 128,
+"doi": "https://doi.org/10.1111/j.1439-0469.2010.00605.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dennis Krog Persson"
+}
+},
+{
+"author": {
+"display_name": "Kenneth A. Halberg"
+}
+},
+{
+"author": {
+"display_name": "Aslak Jørgensen"
+}
+},
+{
+"author": {
+"display_name": "Claudia N. Ricci"
+}
+},
+{
+"author": {
+"display_name": "Nadja Møbjerg"
+}
+},
+{
+"author": {
+"display_name": "Reinhardt Møbjerg Kristensen"
+}
+}
+],
+"abstract": "Most terrestrial tardigrade species possess the ability to enter a reversible ametabolic state termed anhydrobiosis in response to desiccation. In theanhydrobiotic state, tardigrades display an incredible capacity to tolerate extreme environmental stress, not necessarily encountered in theirnatural habitat. In this study, we determine the eﬀect of diﬀerent extreme stresses on initial survival, long-term survival and fecundity of selectedspecies of limno-terrestrial tardigrades. The primary focus was to assess the eﬀect of cosmic radiation. This was achieved through the RoTaRad(Rotifers, Tardigrades and Radiation) project on the BIOPAN 6 mission, funded by Agenzia Spaziale Italiana under the European Space Agency. To test their tolerance of space environment, tardigrades were sent into low earth orbit, and exposed to cosmic radiation and a microgravityenvironment. Experiments on Whatman-3 ﬁlters show an eﬀect of cosmic radiation on the survival of the eutardigrade Richtersius coronifer justafter returning to Earth; however, after 2 years of desiccation on Whatman-3 ﬁlters, none of the tardigrades previously exposed to cosmicradiation could be revived. In a microcosmos experiment, the tardigrades R. coronifer, Ramazzottius oberhauseri and Echiniscus testudo weredesiccated on a moss substrate together with rotifers and nematodes. Very low survival rates were observed in this experiment, likely due to theapplied desiccation protocol. Embryos of the tardigrade Milnesium tardigradum were also exposed to cosmic radiation; they all hatched in thelaboratory after the ﬂight. In addition, experiments testing extreme cold and vacuum tolerance in R. coronifer show that tardigrades inanhydrobiosis are unaﬀected by these conditions. Key words: Tardigrada – anhydrobiosis – cosmic radiation – extreme freezing – vacuum",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1439-0469.2010.00605.x",
+"source": {
+"display_name": "Journal of Zoological Systematics & Evolutionary Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2128425979",
+"title": "Experiences with dormancy in tardigrades",
+"publication_year": 2004,
+"cited_by_count": 128,
+"doi": "https://doi.org/10.4081/jlimnol.2004.s1.16",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Roberto Bertolani"
+}
+},
+{
+"author": {
+"display_name": "Roberto Guidetti"
+}
+},
+{
+"author": {
+"display_name": "Ingemar K. JÖNSSON"
+}
+},
+{
+"author": {
+"display_name": "Tiziana Altiero"
+}
+},
+{
+"author": {
+"display_name": "Deborah Boschini"
+}
+},
+{
+"author": {
+"display_name": "Lorena Rebecchi"
+}
+}
+],
+"abstract": "Tardigrades often colonise extreme habitats, in which they survive using both types of dormancy: quiescence and diapause. Together with nematodes and bdelloid rotifers, tardigrades are known to enter quiescence (with several forms of cryptobiosis: anhydrobiosis, cryobiosis, anoxybiosis, osmobiosis) at any stage of their life cycle, from egg to adult. Entering anhydrobiosis, tardigrades contract their body into a so-called tun, loosing most of their free and bound water (>95%), synthesizing cell protectants (e.g., trehalose, glycerol, heat shock proteins) and strongly reducing or suspending their metabolism. Our research on cryptobiosis focused on some ecological and evolutionary aspects. We evaluated: i) the long-term anhydrobiotic survival by comparing quantitative data on recovery from naturally induced desiccation in several species of tardigrades; ii) differences in survival patterns between species and populations by experimentally inducing anhydrobiosis and cryobiosis; iii) phenotypic factors affecting anhydrobiotic survival. As regards diapause, we considered encystment and eggs. Encystment involves at least the synthesis of new cuticular structures. Morphological changes during cyst formation are more complex than those involved in tun formation. We analyzed more in detail encystment processes, comparing a semiterrestrial with a limnic species. Several inter-specific differences have been identified, other than the production of two types of cysts in the semiterrestrial species. Our analysis of life history traits of a laboratory reared strain of a soil tardigrade revealed a particular hatching phenology that involved the production of both subitaneous and resting eggs. The latter need a cue to hatch (dehydration followed by re-hydration). In addition, the evolutionary meaning of dormancy in tardigrades is discussed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4081/jlimnol.2004.s1.16",
+"source": {
+"display_name": "Journal of Limnology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3094776055",
+"title": "The biology of tardigrade disordered proteins in extreme stress tolerance",
+"publication_year": 2020,
+"cited_by_count": 125,
+"doi": "https://doi.org/10.1186/s12964-020-00670-2",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Cherie Hesgrove"
+}
+},
+{
+"author": {
+"display_name": "Thomas C. Boothby"
+}
+}
+],
+"abstract": "Disordered proteins have long been known to help mediate tolerance to different abiotic stresses including freezing, osmotic stress, high temperatures, and desiccation in a diverse set of organisms. Recently, three novel families of intrinsically disordered proteins were identified in tardigrades, microscopic animals capable of surviving a battery of environmental extremes. These three families include the Cytoplasmic-, Secreted-, and Mitochondrial- Abundant Heat Soluble (CAHS, SAHS, and MAHS) proteins, which are collectively termed Tardigrade Disordered Proteins (TDPs). At the level of sequence conservation TDPs are unique to tardigrades, and beyond their high degree of disorder the CAHS, SAHS, and MAHS families do not resemble one another. All three families are either highly expressed constitutively, or significantly enriched in response to desiccation. In vivo, ex vivo, and in vitro experiments indicate functional roles for members of each TDP family in mitigating cellular perturbations induced by various abiotic stresses. What is currently lacking is a comprehensive and holistic understanding of the fundamental mechanisms by which TDPs function, and the properties of TDPs that allow them to function via those mechanisms. A quantitative and systematic approach is needed to identify precisely what cellular damage TDPs work to prevent, what sequence features are important for these functions, and how those sequence features contribute to the underlying mechanisms of protection. Such an approach will inform us not only about these fascinating proteins, but will also provide insights into how the sequence of a disordered protein can dictate its functional, structural, and dynamic properties. Video Abstract.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1186/s12964-020-00670-2",
+"source": {
+"display_name": "Cell Communication and Signaling"
+}
+}
+},
+{
+"id": "https://openalex.org/W3093856688",
+"title": "Mechanisms of Desiccation Tolerance: Themes and Variations in Brine Shrimp, Roundworms, and Tardigrades",
+"publication_year": 2020,
+"cited_by_count": 125,
+"doi": "https://doi.org/10.3389/fphys.2020.592016",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jonathan D. Hibshman"
+}
+},
+{
+"author": {
+"display_name": "James S. Clegg"
+}
+},
+{
+"author": {
+"display_name": "Bob Goldstein"
+}
+}
+],
+"abstract": "Water is critical for the survival of most cells and organisms. Remarkably, a small number of multicellular animals are able to survive nearly complete drying. The phenomenon of anhydrobiosis, or life without water, has been of interest to researchers for over 300 years. In this review we discuss advances in our understanding of protectants and mechanisms of desiccation tolerance that have emerged from research in three anhydrobiotic invertebrates: brine shrimp (Artemia), roundworms (nematodes), and tardigrades (water bears). Discovery of molecular protectants that allow each of these three animals to survive drying diversifies our understanding of desiccation tolerance, and convergent themes suggest mechanisms that may offer a general model for engineering desiccation tolerance in other contexts.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fphys.2020.592016",
+"source": {
+"display_name": "Frontiers in Physiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2538960303",
+"title": "Tardigrades in Space Research - Past and Future",
+"publication_year": 2016,
+"cited_by_count": 107,
+"doi": "https://doi.org/10.1007/s11084-016-9522-1",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Weronika Erdmann"
+}
+},
+{
+"author": {
+"display_name": "Kaczmarek Łukasz"
+}
+}
+],
+"abstract": "To survive exposure to space conditions, organisms should have certain characteristics including a high tolerance for freezing, radiation and desiccation. The organisms with the best chance for survival under such conditions are extremophiles, like some species of Bacteria and Archea, Rotifera, several species of Nematoda, some of the arthropods and Tardigrada (water bears). There is no denying that tardigrades are one of the toughest animals on our planet and are the most unique in the extremophiles group. Tardigrada are very small animals (50 to 2,100 μm in length), and they inhabit great number of Earth environments. Ever since it was proven that tardigrades have high resistance to the different kinds of stress factors associated with cosmic journeys, combined with their relatively complex structure and their relative ease of observation, they have become a perfect model organism for space research. This taxon is now the focus of astrobiologists from around the world. Therefore, this paper presents a short review of the space research performed on tardigrades as well as some considerations for further studies.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s11084-016-9522-1",
+"source": {
+"display_name": "Origins of Life and Evolution of Biospheres"
+}
+}
+},
+{
+"id": "https://openalex.org/W2145090882",
+"title": "Tardigrades as a Potential Model Organism in Space Research",
+"publication_year": 2007,
+"cited_by_count": 98,
+"doi": "https://doi.org/10.1089/ast.2006.0088",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kjell Jonsson"
+}
+}
+],
+"abstract": "Exposure of living organisms to open space requires a high level of tolerance to desiccation, cold, and radiation. Among animals, only anhydrobiotic species can fulfill these requirements. The invertebrate phylum Tardigrada includes many anhydrobiotic species, which are adapted to survive in very dry or cold environmental conditions. As a likely by-product of the adaptations for desiccation and freezing, tardigrades also show a very high tolerance to a number of other, unnatural conditions, including exposure to ionizing radiation. This makes tardigrades an interesting candidate for experimental exposure to open space. This paper reviews the tolerances that make tardigrades suitable for astrobiological studies and the reported radiation tolerance in other anhydrobiotic animals. Several studies have shown that tardigrades can survive gamma-irradiation well above 1 kilogray, and desiccated and hydrated (active) tardigrades respond similarly to irradiation. Thus, tolerance is not restricted to the dry anhydrobiotic state, and I discuss the possible involvement of an efficient, but yet undocumented, mechanism for DNA repair. Other anhydrobiotic animals (Artemia, Polypedium), when dessicated, show a higher tolerance to gamma-irradiation than hydrated animals, possibly due to the presence of high levels of the protective disaccharide trehalose in the dry state. Tardigrades and other anhydrobiotic animals provide a unique opportunity to study the effects of space exposure on metabolically inactive but vital metazoans.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1089/ast.2006.0088",
+"source": {
+"display_name": "Astrobiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2971885740",
+"title": "Radiation Tolerance in Tardigrades: Current Knowledge and Potential Applications in Medicine",
+"publication_year": 2019,
+"cited_by_count": 91,
+"doi": "https://doi.org/10.3390/cancers11091333",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kjell Jonsson"
+}
+}
+],
+"abstract": "Tardigrades represent a phylum of very small aquatic animals in which many species have evolved adaptations to survive under extreme environmental conditions, such as desiccation and freezing. Studies on several species have documented that tardigrades also belong to the most radiation-tolerant animals on Earth. This paper gives an overview of our current knowledge on radiation tolerance of tardigrades, with respect to dose-responses, developmental stages, and different radiation sources. The molecular mechanisms behind radiation tolerance in tardigrades are still largely unknown, but omics studies suggest that both mechanisms related to the avoidance of DNA damage and mechanisms of DNA repair are involved. The potential of tardigrades to provide knowledge of importance for medical sciences has long been recognized, but it is not until recently that more apparent evidence of such potential has appeared. Recent studies show that stress-related tardigrade genes may be transfected to human cells and provide increased tolerance to osmotic stress and ionizing radiation. With the recent sequencing of the tardigrade genome, more studies applying tardigrade omics to relevant aspects of human medicine are expected. In particular, the cancer research field has potential to learn from studies on tardigrades about molecular mechanisms evolved to maintain genome integrity.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.3390/cancers11091333",
+"source": {
+"display_name": "Cancers"
+}
+}
+},
+{
+"id": "https://openalex.org/W2030597563",
+"title": "Proteomic Analysis of Tardigrades: Towards a Better Understanding of Molecular Mechanisms by Anhydrobiotic Organisms",
+"publication_year": 2010,
+"cited_by_count": 85,
+"doi": "https://doi.org/10.1371/journal.pone.0009502",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Elham Schokraie"
+}
+},
+{
+"author": {
+"display_name": "Agnes Hotz‐Wagenblatt"
+}
+},
+{
+"author": {
+"display_name": "Uwe H. Warnken"
+}
+},
+{
+"author": {
+"display_name": "Brahim Mali"
+}
+},
+{
+"author": {
+"display_name": "Marcus Frohme"
+}
+},
+{
+"author": {
+"display_name": "Frank Förster"
+}
+},
+{
+"author": {
+"display_name": "Thomas Dandekar"
+}
+},
+{
+"author": {
+"display_name": "Steffen Hengherr"
+}
+},
+{
+"author": {
+"display_name": "Ralph O. Schill"
+}
+},
+{
+"author": {
+"display_name": "Martina Schnölzer"
+}
+}
+],
+"abstract": "BACKGROUND: Tardigrades are small, multicellular invertebrates which are able to survive times of unfavourable environmental conditions using their well-known capability to undergo cryptobiosis at any stage of their life cycle. Milnesium tardigradum has become a powerful model system for the analysis of cryptobiosis. While some genetic information is already available for Milnesium tardigradum the proteome is still to be discovered. PRINCIPAL FINDINGS: Here we present to the best of our knowledge the first comprehensive study of Milnesium tardigradum on the protein level. To establish a proteome reference map we developed optimized protocols for protein extraction from tardigrades in the active state and for separation of proteins by high resolution two-dimensional gel electrophoresis. Since only limited sequence information of M. tardigradum on the genome and gene expression level is available to date in public databases we initiated in parallel a tardigrade EST sequencing project to allow for protein identification by electrospray ionization tandem mass spectrometry. 271 out of 606 analyzed protein spots could be identified by searching against the publicly available NCBInr database as well as our newly established tardigrade protein database corresponding to 144 unique proteins. Another 150 spots could be identified in the tardigrade clustered EST database corresponding to 36 unique contigs and ESTs. Proteins with annotated function were further categorized in more detail by their molecular function, biological process and cellular component. For the proteins of unknown function more information could be obtained by performing a protein domain annotation analysis. Our results include proteins like protein member of different heat shock protein families and LEA group 3, which might play important roles in surviving extreme conditions. CONCLUSIONS: The proteome reference map of Milnesium tardigradum provides the basis for further studies in order to identify and characterize the biochemical mechanisms of tolerance to extreme desiccation. The optimized proteomics workflow will enable application of sensitive quantification techniques to detect differences in protein expression, which are characteristic of the active and anhydrobiotic states of tardigrades.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0009502",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+},
+{
+"id": "https://openalex.org/W2042115987",
+"title": "Desiccation Tolerance in the Tardigrade Richtersius coronifer Relies on Muscle Mediated Structural Reorganization",
+"publication_year": 2013,
+"cited_by_count": 83,
+"doi": "https://doi.org/10.1371/journal.pone.0085091",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kenneth A. Halberg"
+}
+},
+{
+"author": {
+"display_name": "Aslak Jørgensen"
+}
+},
+{
+"author": {
+"display_name": "Nadja Møbjerg"
+}
+}
+],
+"abstract": "Life unfolds within a framework of constraining abiotic factors, yet some organisms are adapted to handle large fluctuations in physical and chemical parameters. Tardigrades are microscopic ecdysozoans well known for their ability to endure hostile conditions, such as complete desiccation--a phenomenon called anhydrobiosis. During dehydration, anhydrobiotic animals undergo a series of anatomical changes. Whether this reorganization is an essential regulated event mediated by active controlled processes, or merely a passive result of the dehydration process, has not been clearly determined. Here, we investigate parameters pivotal to the formation of the so-called \"tun\", a state that in tardigrades and rotifers marks the entrance into anhydrobiosis. Estimation of body volume in the eutardigrade Richtersius coronifer reveals an 87 % reduction in volume from the hydrated active state to the dehydrated tun state, underlining the structural stress associated with entering anhydrobiosis. Survival experiments with pharmacological inhibitors of mitochondrial energy production and muscle contractions show that i) mitochondrial energy production is a prerequisite for surviving desiccation, ii) uncoupling the mitochondria abolishes tun formation, and iii) inhibiting the musculature impairs the ability to form viable tuns. We moreover provide a comparative analysis of the structural changes involved in tun formation, using a combination of cytochemistry, confocal laser scanning microscopy and 3D reconstructions as well as scanning electron microscopy. Our data reveal that the musculature mediates a structural reorganization vital for anhydrobiotic survival, and furthermore that maintaining structural integrity is essential for resumption of life following rehydration.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0085091",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+},
+{
+"id": "https://openalex.org/W2063862018",
+"title": "Molecular mechanisms of tolerance in tardigrades: New perspectives for preservation and stabilization of biological material",
+"publication_year": 2009,
+"cited_by_count": 77,
+"doi": "https://doi.org/10.1016/j.biotechadv.2009.01.011",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ralph O. Schill"
+}
+},
+{
+"author": {
+"display_name": "Brahim Mali"
+}
+},
+{
+"author": {
+"display_name": "Thomas Dandekar"
+}
+},
+{
+"author": {
+"display_name": "Martina Schnölzer"
+}
+},
+{
+"author": {
+"display_name": "Dirk Reuter"
+}
+},
+{
+"author": {
+"display_name": "Marcus Frohme"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.biotechadv.2009.01.011",
+"source": {
+"display_name": "Biotechnology Advances"
+}
+}
+},
+{
+"id": "https://openalex.org/W3211618839",
+"title": "Intrinsically Disordered Tardigrade Proteins Self‐Assemble into Fibrous Gels in Response to Environmental Stress",
+"publication_year": 2021,
+"cited_by_count": 76,
+"doi": "https://doi.org/10.1002/anie.202109961",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anas Malki"
+}
+},
+{
+"author": {
+"display_name": "Jean‐Marie Teulon"
+}
+},
+{
+"author": {
+"display_name": "Aldo R. Camacho‐Zarco"
+}
+},
+{
+"author": {
+"display_name": "Shu‐wen W. Chen"
+}
+},
+{
+"author": {
+"display_name": "Wiktor Adamski"
+}
+},
+{
+"author": {
+"display_name": "Damien Maurin"
+}
+},
+{
+"author": {
+"display_name": "Nicola Salvi"
+}
+},
+{
+"author": {
+"display_name": "Jean‐Luc Pellequer"
+}
+},
+{
+"author": {
+"display_name": "Martin J Blackledge"
+}
+}
+],
+"abstract": "Tardigrades are remarkable for their ability to survive harsh stress conditions as diverse as extreme temperature and desiccation. The molecular mechanisms that confer this unusual resistance to physical stress remain unknown. Recently, tardigrade-unique intrinsically disordered proteins have been shown to play an essential role in tardigrade anhydrobiosis. Here, we characterize the conformational and physical behaviour of CAHS-8 from Hypsibius exemplaris. NMR spectroscopy reveals that the protein comprises an extended central helical domain flanked by disordered termini. Upon concentration, the protein is shown to successively form oligomers, long fibres, and finally gels constituted of fibres in a strongly temperature-dependent manner. The helical domain forms the core of the fibrillar structure, with the disordered termini remaining highly dynamic within the gel. Soluble proteins can be encapsulated within cavities in the gel, maintaining their functional form. The ability to reversibly form fibrous gels may be associated with the enhanced protective properties of these proteins.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/anie.202109961",
+"source": {
+"display_name": "Angewandte Chemie International Edition"
+}
+}
+},
+{
+"id": "https://openalex.org/W1489516090",
+"title": "Anhydrobiosis and cold tolerance in tardigrades",
+"publication_year": 2013,
+"cited_by_count": 74,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lauritz Sømme"
+}
+}
+],
+"abstract": "A review of the literature regarding anhydrobiosis and cold tolerance in tardigrades is presented. During increasing desiccation, invertebrates like tardigrades, rotifers, nematodes and some collembolans are able to shut down metabolism to undetectable levels. When tardigrades are entering anhydrobiosis, a tun-like structure is formed, facilitated by structural adaptations of the cuticle. Slow dehydration is essential for tun formation, and the accumulation of trehalose during this process may help to stabilize phospholipids and proteins. Wax extrusion on the cuticle surface reduces transpiration. A fraction of 5-15% of the initial body water is retained during anhydrobiosis. Tardigrades are principally aquatic organisms, but anhydrobiosis makes it possible for some species to live in habitats with changing moisture conditions. Tardigrades in anhydrobiosis may tolerate exposure to freezing temperatures of liquid gases, and some species also survive such temperatures in their hydrated state. Few investigations are available on the relation of tardigrades to temperatures more representative to their natural environments. Experimental studies, however, from Greenland and the Antarctic Continent suggest that some species overwinter both in a hydrated frozen state and in anhydrobiosis. During the summer, a number of tardigrade species have been recorded from cryoconite holes, formed on the surface of glaciers. These species are freeze tolerant since their habitats are permanently frozen during the winter.",
+"primary_location": {
+"landing_page_url": "https://www.eje.cz/artkey/eje-199603-0007_Anhydrobiosis_and_cold_tolerance_in_tardigrades.php",
+"source": {
+"display_name": "European Journal of Entomology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4298396197",
+"title": "Trehalose and tardigrade CAHS proteins work synergistically to promote desiccation tolerance",
+"publication_year": 2022,
+"cited_by_count": 70,
+"doi": "https://doi.org/10.1038/s42003-022-04015-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kenny Nguyen"
+}
+},
+{
+"author": {
+"display_name": "Shraddha KC"
+}
+},
+{
+"author": {
+"display_name": "Tyler Gonzalez"
+}
+},
+{
+"author": {
+"display_name": "Hugo Tapia"
+}
+},
+{
+"author": {
+"display_name": "Thomas C. Boothby"
+}
+}
+],
+"abstract": "Tardigrades are microscopic animals renowned for their ability to survive extreme desiccation. Unlike many desiccation-tolerant organisms that accumulate high levels of the disaccharide trehalose to protect themselves during drying, tardigrades accumulate little or undetectable levels. Using comparative metabolomics, we find that despite being enriched at low levels, trehalose is a key biomarker distinguishing hydration states of tardigrades. In vitro, naturally occurring stoichiometries of trehalose and CAHS proteins, intrinsically disordered proteins with known protective capabilities, were found to produce synergistic protective effects during desiccation. In vivo, this synergistic interaction is required for robust CAHS-mediated protection. This demonstrates that trehalose acts not only as a protectant, but also as a synergistic cosolute. Beyond desiccation tolerance, our study provides insights into how the solution environment tunes intrinsically disordered proteins' functions, many of which are vital in biological contexts such as development and disease that are concomitant with large changes in intracellular chemistry.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1038/s42003-022-04015-2",
+"source": {
+"display_name": "Communications Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2075627332",
+"title": "Stress response in tardigrades: differential gene expression of molecular chaperones",
+"publication_year": 2009,
+"cited_by_count": 70,
+"doi": "https://doi.org/10.1007/s12192-009-0158-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "A. Reuner"
+}
+},
+{
+"author": {
+"display_name": "Steffen Hengherr"
+}
+},
+{
+"author": {
+"display_name": "Brahim Mali"
+}
+},
+{
+"author": {
+"display_name": "Frank Förster"
+}
+},
+{
+"author": {
+"display_name": "Detlev Arndt"
+}
+},
+{
+"author": {
+"display_name": "Richard Reinhardt"
+}
+},
+{
+"author": {
+"display_name": "Thomas Dandekar"
+}
+},
+{
+"author": {
+"display_name": "Marcus Frohme"
+}
+},
+{
+"author": {
+"display_name": "Franz Brümmer"
+}
+},
+{
+"author": {
+"display_name": "Ralph O. Schill"
+}
+}
+],
+"abstract": "Semi-terrestrial tardigrades exhibit a remarkable tolerance to desiccation by entering a state called anhydrobiosis. In this state, they show a strong resistance against several kinds of physical extremes. Because of the probable importance of stress proteins during the phases of dehydration and rehydration, the relative abundance of transcripts coding for two alpha-crystallin heat-shock proteins (Mt-sHsp17.2 and Mt-sHsp19.5), as well for the heat-shock proteins Mt-sHsp10, Mt-Hsp60, Mt-Hsp70 and Mt-Hsp90, were analysed in active and anhydrobiotic tardigrades of the species Milnesium tardigradum. They were also analysed in the transitional stage (I) of dehydration, the transitional stage (II) of rehydration and in heat-shocked specimens. A variable pattern of expression was detected, with most candidates being downregulated. Gene transcripts of one Mt-hsp70 isoform in the transitional stage I and Mt-hsp90 in the anhydrobiotic stage were significantly upregulated. A high gene expression (778.6-fold) was found for the small alpha-crystallin heat-shock protein gene Mt-sHsp17.2 after heat shock. We discuss the limited role of the stress-gene expression in the transitional stages between the active and anhydrobiotic tardigrades and other mechanisms which allow tardigrades to survive desiccation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s12192-009-0158-1",
+"source": {
+"display_name": "Cell Stress and Chaperones"
+}
+}
+},
+{
+"id": "https://openalex.org/W2019706321",
+"title": "Transcriptome survey of the anhydrobiotic tardigrade Milnesium tardigradum in comparison with Hypsibius dujardini and Richtersius coronifer",
+"publication_year": 2010,
+"cited_by_count": 65,
+"doi": "https://doi.org/10.1186/1471-2164-11-168",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Brahim Mali"
+}
+},
+{
+"author": {
+"display_name": "Markus A. Grohme"
+}
+},
+{
+"author": {
+"display_name": "Frank Förster"
+}
+},
+{
+"author": {
+"display_name": "Thomas Dandekar"
+}
+},
+{
+"author": {
+"display_name": "Martina Schnölzer"
+}
+},
+{
+"author": {
+"display_name": "Dirk Reuter"
+}
+},
+{
+"author": {
+"display_name": "Weronika Wełnicz"
+}
+},
+{
+"author": {
+"display_name": "Ralph O. Schill"
+}
+},
+{
+"author": {
+"display_name": "Marcus Frohme"
+}
+}
+],
+"abstract": "BACKGROUND: The phenomenon of desiccation tolerance, also called anhydrobiosis, involves the ability of an organism to survive the loss of almost all cellular water without sustaining irreversible damage. Although there are several physiological, morphological and ecological studies on tardigrades, only limited DNA sequence information is available. Therefore, we explored the transcriptome in the active and anhydrobiotic state of the tardigrade Milnesium tardigradum which has extraordinary tolerance to desiccation and freezing. In this study, we present the first overview of the transcriptome of M. tardigradum and its response to desiccation and discuss potential parallels to stress responses in other organisms. RESULTS: We sequenced a total of 9984 expressed sequence tags (ESTs) from two cDNA libraries from the eutardigrade M. tardigradum in its active and inactive, anhydrobiotic (tun) stage. Assembly of these ESTs resulted in 3283 putative unique transcripts, whereof approximately 50% showed significant sequence similarity to known genes. The resulting unigenes were functionally annotated using the Gene Ontology (GO) vocabulary. A GO term enrichment analysis revealed several GOs that were significantly underrepresented in the inactive stage. Furthermore we compared the putative unigenes of M. tardigradum with ESTs from two other eutardigrade species that are available from public sequence databases, namely Richtersius coronifer and Hypsibius dujardini. The processed sequences of the three tardigrade species revealed similar functional content and the M. tardigradum dataset contained additional sequences from tardigrades not present in the other two. CONCLUSIONS: This study describes novel sequence data from the tardigrade M. tardigradum, which significantly contributes to the available tardigrade sequence data and will help to establish this extraordinary tardigrade as a model for studying anhydrobiosis. Functional comparison of active and anhydrobiotic tardigrades revealed a differential distribution of Gene Ontology terms associated with chromatin structure and the translation machinery, which are underrepresented in the inactive animals. These findings imply a widespread metabolic response of the animals on dehydration. The collective tardigrade transcriptome data will serve as a reference for further studies and support the identification and characterization of genes involved in the anhydrobiotic response.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1186/1471-2164-11-168",
+"source": {
+"display_name": "BMC Genomics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2219208709",
+"title": "Suggested Involvement of PP1/PP2A Activity and De Novo Gene Expression in Anhydrobiotic Survival in a Tardigrade, Hypsibius dujardini, by Chemical Genetic Approach",
+"publication_year": 2015,
+"cited_by_count": 61,
+"doi": "https://doi.org/10.1371/journal.pone.0144803",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Koyuki Kondo"
+}
+},
+{
+"author": {
+"display_name": "Takeo Kubo"
+}
+},
+{
+"author": {
+"display_name": "Takekazu Kunieda"
+}
+}
+],
+"abstract": "Upon desiccation, some tardigrades enter an ametabolic dehydrated state called anhydrobiosis and can survive a desiccated environment in this state. For successful transition to anhydrobiosis, some anhydrobiotic tardigrades require pre-incubation under high humidity conditions, a process called preconditioning, prior to exposure to severe desiccation. Although tardigrades are thought to prepare for transition to anhydrobiosis during preconditioning, the molecular mechanisms governing such processes remain unknown. In this study, we used chemical genetic approaches to elucidate the regulatory mechanisms of anhydrobiosis in the anhydrobiotic tardigrade, Hypsibius dujardini. We first demonstrated that inhibition of transcription or translation drastically impaired anhydrobiotic survival, suggesting that de novo gene expression is required for successful transition to anhydrobiosis in this tardigrade. We then screened 81 chemicals and identified 5 chemicals that significantly impaired anhydrobiotic survival after severe desiccation, in contrast to little or no effect on survival after high humidity exposure only. In particular, cantharidic acid, a selective inhibitor of protein phosphatase (PP) 1 and PP2A, exhibited the most profound inhibitory effects. Another PP1/PP2A inhibitor, okadaic acid, also significantly and specifically impaired anhydrobiotic survival, suggesting that PP1/PP2A activity plays an important role for anhydrobiosis in this species. This is, to our knowledge, the first report of the required activities of signaling molecules for desiccation tolerance in tardigrades. The identified inhibitory chemicals could provide novel clues to elucidate the regulatory mechanisms underlying anhydrobiosis in tardigrades.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0144803",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+}
+]
+}

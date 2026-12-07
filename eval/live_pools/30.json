@@ -1,0 +1,1583 @@
+{
+"question": "Does yodelling near sourdough starter speed up its fermentation?",
+"terms": [
+"yodelling",
+"near",
+"sourdough",
+"starter",
+"speed",
+"fermentation"
+],
+"required": [
+"yodelling",
+"near",
+"sourdough",
+"starter",
+"speed",
+"fermentation"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2008073593",
+"title": "Lactobacilli in sourdough fermentation",
+"publication_year": 2006,
+"cited_by_count": 670,
+"doi": "https://doi.org/10.1016/j.foodres.2006.11.001",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aldo Corsetti"
+}
+},
+{
+"author": {
+"display_name": "Luca Settanni"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.foodres.2006.11.001",
+"source": {
+"display_name": "Food Research International"
+}
+}
+},
+{
+"id": "https://openalex.org/W78581401",
+"title": "Technology of Sourdough Fermentation and Sourdough Applications",
+"publication_year": 2012,
+"cited_by_count": 115,
+"doi": "https://doi.org/10.1007/978-1-4614-5425-0_4",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aldo Corsetti"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-1-4614-5425-0_4",
+"source": {
+"display_name": "Springer eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4200216379",
+"title": "Yoghurt as a starter in sourdough fermentation to improve the technological and functional properties of sourdough-wheat bread",
+"publication_year": 2021,
+"cited_by_count": 45,
+"doi": "https://doi.org/10.1016/j.jff.2021.104877",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Carla Graça"
+}
+},
+{
+"author": {
+"display_name": "Minnamari Edelmann"
+}
+},
+{
+"author": {
+"display_name": "Anabela Raymundo"
+}
+},
+{
+"author": {
+"display_name": "Isabel Maria Nunes de Sousa"
+}
+},
+{
+"author": {
+"display_name": "Rossana Coda"
+}
+},
+{
+"author": {
+"display_name": "Tuula S. Sontag-Strohm"
+}
+},
+{
+"author": {
+"display_name": "Xin Huang"
+}
+}
+],
+"abstract": "The incorporation of yoghurt as a starter in sourdough wheat bread, to improve technological and nutritional properties, was investigated. Two bread dough matrices were considered: endosperm wheat flour and blended with whole-grain flour. Two fermentation’s types were performed, two-stage sourdough bread and yeast bread fermentation. Compared with yeast dough, yoghurt-sourdough fermentation promoted considerable changes in chemical composition, particularly when whole-grain flour was conjoined with wheat flour: higher protein proteolysis degree, increase of peptide and free amino nitrogen content, solubilization of phenolic compounds (46–53%), increase of DPPH radical scavenging (54–65%) and ferric-reducing power (85–88%), were observed. As a baking ingredient, yoghurt-sourdough improved the bread crumb softness (15–12%) and delayed the staling (40–35%). Nutritionally, the glycemic index was reduced (18–32%) while protein digestibility (6–12%) and free amino acids bioavailability (50–100%) were enhanced. The addition of yoghurt and sourdough fermentation techniques offered a promising tool to improve wheat bread's technological and functional properties.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jff.2021.104877",
+"source": {
+"display_name": "Journal of Functional Foods"
+}
+}
+},
+{
+"id": "https://openalex.org/W3121129402",
+"title": "The diversity and function of sourdough starter microbiomes",
+"publication_year": 2021,
+"cited_by_count": 259,
+"doi": "https://doi.org/10.7554/elife.61644",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Elizabeth A. Landis"
+}
+},
+{
+"author": {
+"display_name": "Angela Oliverio"
+}
+},
+{
+"author": {
+"display_name": "Erin A. McKenney"
+}
+},
+{
+"author": {
+"display_name": "Lauren M. Nichols"
+}
+},
+{
+"author": {
+"display_name": "Nicole Kfoury"
+}
+},
+{
+"author": {
+"display_name": "Megan N. Biango‐Daniels"
+}
+},
+{
+"author": {
+"display_name": "Leonora Shell"
+}
+},
+{
+"author": {
+"display_name": "Anne A. Madden"
+}
+},
+{
+"author": {
+"display_name": "Lori R. Shapiro"
+}
+},
+{
+"author": {
+"display_name": "Shravya Sakunala"
+}
+}
+],
+"abstract": "Humans have relied on sourdough starter microbial communities to make leavened bread for thousands of years, but only a small fraction of global sourdough biodiversity has been characterized. Working with a community-scientist network of bread bakers, we determined the microbial diversity of 500 sourdough starters from four continents. In sharp contrast with widespread assumptions, we found little evidence for biogeographic patterns in starter communities. Strong co-occurrence patterns observed in situ and recreated in vitro demonstrate that microbial interactions shape sourdough community structure. Variation in dough rise rates and aromas were largely explained by acetic acid bacteria, a mostly overlooked group of sourdough microbes. Our study reveals the extent of microbial diversity in an ancient fermented food across diverse cultural and geographic backgrounds.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7554/elife.61644",
+"source": {
+"display_name": "eLife"
+}
+}
+},
+{
+"id": "https://openalex.org/W2148591844",
+"title": "Isolation and characterization of starter culture from spontaneous fermentation of sourdough",
+"publication_year": 2009,
+"cited_by_count": 42,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Muhammad Saeed"
+}
+},
+{
+"author": {
+"display_name": "Faqir Muhammad Anjum"
+}
+},
+{
+"author": {
+"display_name": "Tahir Zahoor"
+}
+},
+{
+"author": {
+"display_name": "Haq Nawaz"
+}
+},
+{
+"author": {
+"display_name": "Sajjad-ur-Rehman"
+}
+}
+],
+"abstract": "Wheat flour dough samples were collected from different bakeries located in Faisalabad city, Pakistan. Spontaneous fermentation of dough samples was carried out for 24 h at 30°C in the laboratory. The isolates were Gram stained and the Gram positive were identified to genus level using morphological, physiological tests. Identification based on classical identification methods and API 50 CH assimilation profiles showed that the lactobacilli contained in sourdoughs belonged to three groups (Lactobacillus brevis, L. plantarum & L. fermentum). Yeasts were also characterized on the basis of morphological and biochemical criteria. Conventional identification methods and API 20 C AUX assimilation profiles revealed that Saccharomyces cerevisiae was the only yeast species present on the sourdoughs.",
+"primary_location": {
+"landing_page_url": "https://agris.fao.org/agris-search/search.do?recordID=PK2009001405",
+"source": {
+"display_name": "International Journal of Agriculture and Biology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2098720053",
+"title": "Sourdough and cereal fermentation in a nutritional perspective",
+"publication_year": 2009,
+"cited_by_count": 688,
+"doi": "https://doi.org/10.1016/j.fm.2009.07.011",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kaisa S Poutanen"
+}
+},
+{
+"author": {
+"display_name": "Laura Flander"
+}
+},
+{
+"author": {
+"display_name": "Kati Katina"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.fm.2009.07.011",
+"source": {
+"display_name": "Food Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3164586961",
+"title": "Flavour production and acidification of sourdoughs in relation to starter culture and fermentation temperature",
+"publication_year": 1989,
+"cited_by_count": 50,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anne-Mette Sølvbjerg Hansen"
+}
+},
+{
+"author": {
+"display_name": "Bente Lund"
+}
+},
+{
+"author": {
+"display_name": "Michael Lewis"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://researchprofiles.ku.dk/da/publications/450485b5-24bc-4656-a0d7-3252eb4c5fb5",
+"source": {
+"display_name": "Research at the University of Copenhagen (University of Copenhagen)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2069330027",
+"title": "Microbial ecology of sourdough fermentations: Diverse or uniform?",
+"publication_year": 2013,
+"cited_by_count": 572,
+"doi": "https://doi.org/10.1016/j.fm.2013.06.002",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Luc De Vuyst"
+}
+},
+{
+"author": {
+"display_name": "Simon Van Kerrebroeck"
+}
+},
+{
+"author": {
+"display_name": "Henning Harth"
+}
+},
+{
+"author": {
+"display_name": "Geert R. B. Huys"
+}
+},
+{
+"author": {
+"display_name": "Heide‐Marie Daniel"
+}
+},
+{
+"author": {
+"display_name": "Stefan Weckx"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.fm.2013.06.002",
+"source": {
+"display_name": "Food Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W7245976433",
+"title": "Stability and Application of Sourdough Starter from Automated Fermentation",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": null,
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dubravka Novotni"
+}
+},
+{
+"author": {
+"display_name": "Maja Benković"
+}
+},
+{
+"author": {
+"display_name": "Jasenka Gajdoš Kljusurić1"
+}
+},
+{
+"author": {
+"display_name": "Jasna Mrvčić"
+}
+},
+{
+"author": {
+"display_name": "Lidija Drobac"
+}
+},
+{
+"author": {
+"display_name": "Lucija Pavkovic"
+}
+},
+{
+"author": {
+"display_name": "Ема Петровић"
+}
+},
+{
+"author": {
+"display_name": "Petar Hajdinjak"
+}
+},
+{
+"author": {
+"display_name": "Tomislav Graber"
+}
+},
+{
+"author": {
+"display_name": "Karlo Vulin"
+}
+}
+],
+"abstract": "The stability of sourdough starter for artisan bread production is crucial for consistent product quality and effective production planning. This study aimed to investigate the stability of wheat sourdough starter produced by automated fermentation under different process conditions (dough yield 200–225%, inoculum 60–80%, temperature 12–28 °C). The pH, temperature, and starter weight were monitored automatically. Samples taken from the fermenter were further analyzed for viable lactobacilli and yeast cell counts, lactic and acetic acid concentrations, conductivity, optical density (OD600, -800 dilution), and NIR spectra in the wavelength range 904–1699 nm (NIR-128-1.7-USB/6.25/50 µm, Control Development Inc., USA). Chemometric analysis was performed, and partial least squares (PLS) models were developed using UnscramblerX software (Camo, Norway). The optimally fermented starter was used in six composite bread doughs containing wheat, corn, and/or rye flour (with wet gluten content ranging from 22–35% and ash content from 0.5–0.9%, depending on the recipe) to measure rheological properties with an extensograph (Brabender, Germany). The pH of the starter remained stable despite varying process conditions due to automatic back-slopping. The starter contained a mixture of lactobacilli and yeasts in a ratio of 0.5 to 1.4. A dough yield of 200% and an inoculum of 80% proved favorable, as reduced inoculum concentration, increased dough yield, or increased temperature decreased the number of bacteria and yeasts. Lactic acid predominated over acetic acid, with their molar ratio ranging from 2.9 to 3.7. Based on the developed PLS models, NIR spectroscopy can be used for qualitative monitoring of starter fermentation time, conductivity, OD600, and lactic acid content. Composite dough with added starter exhibited better elastic properties, i.e., higher resistance to extension and lower extensibility compared to dough without starter. This indicates the suitability of the starter for producing artisan composite bread.",
+"primary_location": {
+"landing_page_url": "https://www.croris.hr/crosbi/publikacija/resolve/croris/917934",
+"source": {
+"display_name": "CROSBI - Croatian Scientific Bibliography (CroRIS)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2606453969",
+"title": "Microbial Ecology and Process Technology of Sourdough Fermentation",
+"publication_year": 2017,
+"cited_by_count": 305,
+"doi": "https://doi.org/10.1016/bs.aambs.2017.02.003",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Luc De Vuyst"
+}
+},
+{
+"author": {
+"display_name": "Simon Van Kerrebroeck"
+}
+},
+{
+"author": {
+"display_name": "Frédéric Leroy"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/bs.aambs.2017.02.003",
+"source": {
+"display_name": "Advances in applied microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1992890608",
+"title": "Enzymatic and bacterial conversions during sourdough fermentation",
+"publication_year": 2013,
+"cited_by_count": 534,
+"doi": "https://doi.org/10.1016/j.fm.2013.04.007",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael G. Gänzle"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.fm.2013.04.007",
+"source": {
+"display_name": "Food Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3170508209",
+"title": "How dried sourdough starter can enable and spread the use of sourdough bread",
+"publication_year": 2021,
+"cited_by_count": 71,
+"doi": "https://doi.org/10.1016/j.lwt.2021.111888",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gabriel Albagli"
+}
+},
+{
+"author": {
+"display_name": "Isabela do Monte Schwartz"
+}
+},
+{
+"author": {
+"display_name": "Priscilla Filomena Fonseca Amaral"
+}
+},
+{
+"author": {
+"display_name": "Tatiana Felix Ferreira"
+}
+},
+{
+"author": {
+"display_name": "Priscilla Vanessa Finotelli"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.lwt.2021.111888",
+"source": {
+"display_name": "LWT"
+}
+}
+},
+{
+"id": "https://openalex.org/W4254036654",
+"title": "Sourdough Fermentations",
+"publication_year": 2007,
+"cited_by_count": 19,
+"doi": "https://doi.org/10.1007/978-0-387-74520-6_4",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rudi F. Vogel"
+}
+},
+{
+"author": {
+"display_name": "Matthias A. Ehrmann"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-0-387-74520-6_4",
+"source": {
+"display_name": "Springer eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2086934535",
+"title": "Bacterial starter cultures for meat fermentation",
+"publication_year": 1997,
+"cited_by_count": 354,
+"doi": "https://doi.org/10.1016/s0308-8146(97)00005-8",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marta Hugas"
+}
+},
+{
+"author": {
+"display_name": "J.M. Monfort"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0308-8146(97)00005-8",
+"source": {
+"display_name": "Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2164230050",
+"title": "Effect of Select Parameters of the Sourdough Rye Fermentation on the Activity of Some Mixed Starter Cultures",
+"publication_year": 2011,
+"cited_by_count": 45,
+"doi": "https://doi.org/10.1080/08905436.2011.617251",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Iuliana Banu"
+}
+},
+{
+"author": {
+"display_name": "Ina Vasilean"
+}
+},
+{
+"author": {
+"display_name": "Iuliana Aprodu"
+}
+}
+],
+"abstract": "The effect of select parameters (i.e., rye flour ash content, temperature, and dough yield) of the sourdough fermentation on the fermentation activity of different starter cultures (lactic acid bacteria Lactococcus lactis ssp. Lactis, Weissella confusa, Lactobacillus plantarum, Lactobacillus brevis, Lactobacillus helveticus, and yeast Kluyveromyces marxianus subsp. Marxianus) was determined. The major metabolic end products of fermentation (D, L-lactic acid, acetic acid, ethanol and glycerol) and the evolution of total phenolic content and folic acid during bread making were measured. Lactobacillus helveticus and Kluyveromyces marxianus allowed obtaining sourdoughs with the highest lactic acid/acetic acid ratios. The mixed starter culture with Lactococcus lactis and Saccharomyces cerevisiae generated the most important quantities of D/L lactic acid. The maximum values of ethanol concentration were obtained in case of the sourdoughs from whole rye flour fermented at lower temperature (30°C) with mixed starter cultures containing Sacchomyces cerevisiae. The fermentation process and type of starter culture are also tools to increase the bioactive compounds, enabling the increase of the phenolic content of the sourdough.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/08905436.2011.617251",
+"source": {
+"display_name": "Food Biotechnology"
+}
+}
+},
+{
+"id": "https://openalex.org/W3111277085",
+"title": "Thirty years of knowledge on sourdough fermentation: A systematic review",
+"publication_year": 2020,
+"cited_by_count": 460,
+"doi": "https://doi.org/10.1016/j.tifs.2020.12.008",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kashika Arora"
+}
+},
+{
+"author": {
+"display_name": "Hana Ameur"
+}
+},
+{
+"author": {
+"display_name": "Andrea Polo"
+}
+},
+{
+"author": {
+"display_name": "Raffaella Di Cagno"
+}
+},
+{
+"author": {
+"display_name": "Carlo Giuseppe Rizzello"
+}
+},
+{
+"author": {
+"display_name": "Marco Gobbetti"
+}
+}
+],
+"abstract": "Sourdough is one of the oldest examples of natural starters, mostly used for making fermented baked goods as an alternative to baker's yeast and chemical leavening. Almost 30 years of research have accumulated showing its performance. Time is mature to elaborate collectively these data and to draw conclusions, which would represent milestones for scientists, industries and consumers. With the scope of highlighting its microbiological, biochemical, technological and nutritional potential, we used “sourdough” as the only keyword and the PRISMA flow diagram to retrieve, select and systematically review 1230 peer reviewed research articles from four databases (Google Scholar, Scopus, PubMed and ScienceDirect). The literature states that sourdough baked goods underwent characterization in almost 50 countries and all continents, mainly dealing with salty (breads and substitutes) and sweet products. Converging data defined optimal use conditions, most common microbiological and biochemical characteristics, criteria for selecting and re-using starters, and versatility of sourdough for making baked goods with a relevant number of flour species/varieties and agro-food by-products. Because of the unique microbial composition and functionality, sourdough has claimed as an irreplaceable starter for improving the sensory, rheology and shelf life attributes of baked goods. The most recent literature showed how the sourdough fermentation mainly increased mineral bioavailability, enabled fortification with dietary fibers, lowered glycemic index, improved protein digestibility and decreased the content of anti-nutritional factors. This knowledge is solid for delivering to industries and consumers, and to face new research challenges starting from a consolidated state of the art.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.tifs.2020.12.008",
+"source": {
+"display_name": "Trends in Food Science & Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4394863726",
+"title": "Sourdough-Based Starter Cultures for Fermentation in Agri-food Industry",
+"publication_year": 2024,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1007/978-3-031-48604-3_10",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gabriel Albagli"
+}
+},
+{
+"author": {
+"display_name": "Lillyan Brito‐Silva"
+}
+},
+{
+"author": {
+"display_name": "Nathália Moura‐Nunes"
+}
+},
+{
+"author": {
+"display_name": "Daniel Perrone"
+}
+},
+{
+"author": {
+"display_name": "Priscilla Filomena Fonseca Amaral"
+}
+},
+{
+"author": {
+"display_name": "Priscilla Vanessa Finotelli"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-031-48604-3_10",
+"source": {
+"display_name": "Springer eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2039574680",
+"title": "Multivariate analysis of buckwheat sourdough fermentations for metabolic screening of starter cultures",
+"publication_year": 2014,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.1016/j.ijfoodmicro.2014.06.004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alessandro Capuani"
+}
+},
+{
+"author": {
+"display_name": "Mandy Stetina"
+}
+},
+{
+"author": {
+"display_name": "Anja Gstattenbauer"
+}
+},
+{
+"author": {
+"display_name": "Jürgen Behr"
+}
+},
+{
+"author": {
+"display_name": "Rudi F. Vogel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ijfoodmicro.2014.06.004",
+"source": {
+"display_name": "International Journal of Food Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2460219914",
+"title": "Applied aspects of sourdough fermentation",
+"publication_year": 1996,
+"cited_by_count": 69,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "W. Röcken"
+}
+}
+],
+"abstract": "Factors influencing acetate production of heterofermentative lactic acid bacteria are of increasing interest under scientific as well as applied aspects. Electron acceptors (like oxygen, fructose or citrate) are of special importance, because their availability governs not only the manner of hydrogen excretion, but also the attainable energy yields. Addition of electron acceptors enables higher energy yields and higher acetate contents of sourdoughs. The latter makes prevention of rope in wheat bread production possible. Results of laboratory scaled fermentations indicated, that Lactobacillus brevis obviously prefers oxygen as electron acceptor. Unfortunately, the use of oxygen for enhancing acetate production in sourdoughs with respect to microbial shelf life of resulting wheat breads is complicated because of its low water solubility. With this respect fructose is easier to handle.",
+"primary_location": {
+"landing_page_url": "http://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=2590303",
+"source": {
+"display_name": "Advances in food sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W2151490007",
+"title": "Gluten Hydrolysis and Depolymerization during Sourdough Fermentation",
+"publication_year": 2004,
+"cited_by_count": 218,
+"doi": "https://doi.org/10.1021/jf034470z",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Claudia Thiele"
+}
+},
+{
+"author": {
+"display_name": "Simone Grassl"
+}
+},
+{
+"author": {
+"display_name": "Michael G. Gänzle"
+}
+}
+],
+"abstract": "Hydrolysis and depolymerization of gluten proteins during sourdough fermentation were determined. Neutral and acidified doughs in which microbial growth and metabolism were inhibited were used as controls to take into account the proteolytic activity of cereal enzymes. Doughs were characterized with respect to cell counts, pH, and amino nitrogen concentrations as well as the quantity and size distribution of SDS-soluble proteins. Furthermore, sequential extractions of proteins and analysis by HPLC and SDS-PAGE were carried out. Sourdough fermentation resulted in a solubilization and depolymerization of the gluten macropolymer. This depolymerization of gluten proteins was also observed in acid aseptic doughs, but not in neutral aseptic doughs. Hydrolysis of glutenins and occurrence of hydrolysis products upon sourdough fermentation were observed by electrophoretic analysis. Comparison of sourdoughs with acid control doughs demonstrated that glutenin hydrolysis and gluten depolymerization in sourdough were mainly caused by pH-dependent activation of cereal enzymes.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf034470z",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W64481178",
+"title": "Starter Cultures for Kimchi Fermentation",
+"publication_year": 2015,
+"cited_by_count": 154,
+"doi": "https://doi.org/10.4014/jmb.1501.01019",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mo-Eun Lee"
+}
+},
+{
+"author": {
+"display_name": "Ja-Young Jang"
+}
+},
+{
+"author": {
+"display_name": "Jong‐Hee Lee"
+}
+},
+{
+"author": {
+"display_name": "Hae-Woong Park"
+}
+},
+{
+"author": {
+"display_name": "Hak-Jong Choi"
+}
+},
+{
+"author": {
+"display_name": "Tae-Woon Kim"
+}
+}
+],
+"abstract": "Kimchi is a traditional Korean vegetable product that is naturally fermented by various microorganisms present in the raw materials. Among these microorganisms, lactic acid bacteria dominate the fermentation process. Natural fermentation with unsterilized raw materials leads to the growth of various lactic acid bacteria, resulting in variations in the taste and quality of kimchi, which may make it difficult to produce industrial-scale kimchi with consistent quality. The use of starter cultures has been considered as an alternative for the industrial production of standardized kimchi, and recent trends suggest that the demand for starter cultures is on the rise. However, several factors should be carefully considered for the successful application of starter cultures for kimchi fermentation. In this review, we summarize recent studies on kimchi starter cultures, describe practical problems in the application of industrial-scale kimchi production, and discuss the directions for further studies.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4014/jmb.1501.01019",
+"source": {
+"display_name": "Journal of Microbiology and Biotechnology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1965383594",
+"title": "Proteolysis in Model Sourdough Fermentations",
+"publication_year": 2006,
+"cited_by_count": 76,
+"doi": "https://doi.org/10.1021/jf052504s",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Teresa Zotta"
+}
+},
+{
+"author": {
+"display_name": "Paolo Piraino"
+}
+},
+{
+"author": {
+"display_name": "Annamaria Ricciardi"
+}
+},
+{
+"author": {
+"display_name": "Paul L.H. McSweeney"
+}
+},
+{
+"author": {
+"display_name": "Eugenio Parente"
+}
+}
+],
+"abstract": "Model wheat doughs started with six different lactic acid bacteria (LAB), with or without a commercial baker's yeast culture, were used to study proteolysis in sourdough fermentations. Cell counts, pH, and free amino acid concentration were measured. Sequential extraction of dough samples was performed to separate wheat proteins. The salt-soluble protein fraction (albumins and globulins) was analyzed by RP-HPLC and SDS-PAGE, whereas propanol-soluble (gliadins) and insoluble (glutenins) protein fractions were analyzed by SDS-PAGE only. Multivariate statistical methods were used for the analysis of results. The presence of yeasts and LAB affected RP-HPLC and SDS-PAGE patterns of the salt-soluble fraction in a complex way. The only changes in the gluten proteins that could be related to the presence of LAB were the appearance of new protein fragments (20 and 27 kDa) from gliadins and the degradation of high molecular weight glutenin subunits.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf052504s",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2985869896",
+"title": "Suitability of Lactobacillus plantarum SPC-SNU 72-2 as a Probiotic Starter for Sourdough Fermentation",
+"publication_year": 2019,
+"cited_by_count": 28,
+"doi": "https://doi.org/10.4014/jmb.1907.07039",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Da Min Park"
+}
+},
+{
+"author": {
+"display_name": "Jae-Han Bae"
+}
+},
+{
+"author": {
+"display_name": "Min Soo Kim"
+}
+},
+{
+"author": {
+"display_name": "Hyeon Tae Kim"
+}
+},
+{
+"author": {
+"display_name": "Shin Dal Kang"
+}
+},
+{
+"author": {
+"display_name": "Sangmin Shim"
+}
+},
+{
+"author": {
+"display_name": "Deukbuhm Lee"
+}
+},
+{
+"author": {
+"display_name": "Jin‐Ho Seo"
+}
+},
+{
+"author": {
+"display_name": "Hee Gon Kang"
+}
+},
+{
+"author": {
+"display_name": "Nam Soo Han"
+}
+}
+],
+"abstract": "In sourdough fermentation, lactic acid bacteria perform important roles in the production of volatile and antimicrobial compounds, and exerting health-promoting effects. In this study, we report the probiotic properties and baking characteristics of Lactobacillus plantarum SPC-SNU 72-2 isolated from kimchi. This strain is safe to use in food fermentation as it does not carry genes for biogenic amine production (i.e., hdc, tdc, and ldc) and shows no β-hemolytic activity against red blood cells. The strain is also stable under simulated human gastrointestinal conditions, showing tolerance to gastric acid and bile salt, and adheres well to colonic epithelial cells. Additionally, this strain prevents pathogen growth and activates mouse peritoneal macrophages by inducing cytokines such as tumor necrosis factor-α, interleukin (IL)-6, and IL-12. Furthermore, the strain possesses good baking properties, providing rich aroma during dough fermentation and contributing to the enhancement of bread texture. Taken together, L. plantarum SPC-SNU 72-2 has the properties of a good starter strain based on the observation that it improves bread flavor and texture while also providing probiotic effects comparable with commercial strains.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4014/jmb.1907.07039",
+"source": {
+"display_name": "Journal of Microbiology and Biotechnology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2803233941",
+"title": "Novel insights on the functional/nutritional features of the sourdough fermentation",
+"publication_year": 2018,
+"cited_by_count": 398,
+"doi": "https://doi.org/10.1016/j.ijfoodmicro.2018.05.018",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marco Gobbetti"
+}
+},
+{
+"author": {
+"display_name": "Maria De Angelis"
+}
+},
+{
+"author": {
+"display_name": "Raffaella Di Cagno"
+}
+},
+{
+"author": {
+"display_name": "Maria Piera Calasso"
+}
+},
+{
+"author": {
+"display_name": "Gabriele Archetti"
+}
+},
+{
+"author": {
+"display_name": "Carlo Giuseppe Rizzello"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ijfoodmicro.2018.05.018",
+"source": {
+"display_name": "International Journal of Food Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1971748615",
+"title": "Emerging fermentation technologies: Development of novel sourdoughs",
+"publication_year": 2006,
+"cited_by_count": 175,
+"doi": "https://doi.org/10.1016/j.fm.2006.07.015",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "G. Lacaze"
+}
+},
+{
+"author": {
+"display_name": "Marion Wick"
+}
+},
+{
+"author": {
+"display_name": "Stefan Cappelle"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.fm.2006.07.015",
+"source": {
+"display_name": "Food Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2094281659",
+"title": "Oat Bran Fermentation by Rye Sourdough",
+"publication_year": 2002,
+"cited_by_count": 54,
+"doi": "https://doi.org/10.1094/cchem.2002.79.3.345",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Laima Degutytė-Fomins"
+}
+},
+{
+"author": {
+"display_name": "Tuula S. Sontag-Strohm"
+}
+},
+{
+"author": {
+"display_name": "Hannu O. Salovaara"
+}
+}
+],
+"abstract": "Hydration of oat bran including fermentation by rye sourdough was studied. Three types of oat bran suspensions were prepared (a control, one with whole meal rye flour added, and one with rye starter added). The suspensions were incubated for 1, 2, 3 and 4 hr. β‐Glucan content and solubilities of protein and β‐glucan were analyzed. Viscosity of the supernatants of oat bran suspensions was determined. Neither the rye sourdough nor the rye flour alone had a significant effect on the total β‐glucan content of oat bran suspensions. However, the addition of rye, either as whole meal rye flour or as sourdough starter, markedly increased the solubility of β‐glucan and proteins and simultaneously decreased the viscosity of the water‐soluble fraction of oat bran suspension. This suggests that a hydrolysis of β‐glucan had occurred that could change the rheological properties of oat bran in baking and the physiological potential of oat bran in nutrition.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1094/cchem.2002.79.3.345",
+"source": {
+"display_name": "Cereal Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2070408108",
+"title": "Lactic acid bacteria community dynamics and metabolite production of rye sourdough fermentations share characteristics of wheat and spelt sourdough fermentations",
+"publication_year": 2010,
+"cited_by_count": 152,
+"doi": "https://doi.org/10.1016/j.fm.2010.06.005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stefan Weckx"
+}
+},
+{
+"author": {
+"display_name": "Roel Van der Meulen"
+}
+},
+{
+"author": {
+"display_name": "Dominique Maes"
+}
+},
+{
+"author": {
+"display_name": "Ilse Scheirlinck"
+}
+},
+{
+"author": {
+"display_name": "Geert R. B. Huys"
+}
+},
+{
+"author": {
+"display_name": "Peter A. R. Vandamme"
+}
+},
+{
+"author": {
+"display_name": "Luc De Vuyst"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.fm.2010.06.005",
+"source": {
+"display_name": "Food Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4366963421",
+"title": "Technology of Sourdough Fermentation and Sourdough Application",
+"publication_year": 2023,
+"cited_by_count": 15,
+"doi": "https://doi.org/10.1007/978-3-031-23084-4_4",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M. Brandt"
+}
+},
+{
+"author": {
+"display_name": "Jussi Loponen"
+}
+},
+{
+"author": {
+"display_name": "Stefan Cappelle"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-3-031-23084-4_4",
+"source": {
+"display_name": "Springer eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1966117416",
+"title": "Application of novel starter cultures for sourdough bread production",
+"publication_year": 2011,
+"cited_by_count": 83,
+"doi": "https://doi.org/10.1016/j.anaerobe.2011.03.022",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stavros Plessas"
+}
+},
+{
+"author": {
+"display_name": "Athanasios Alexopoulos"
+}
+},
+{
+"author": {
+"display_name": "Ioanna Mantzourani"
+}
+},
+{
+"author": {
+"display_name": "A. A. Koutinas"
+}
+},
+{
+"author": {
+"display_name": "Chrysoula Chrysa Voidarou"
+}
+},
+{
+"author": {
+"display_name": "Elisavet Stavropoulou"
+}
+},
+{
+"author": {
+"display_name": "Eugenia Bezirtzoglou"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.anaerobe.2011.03.022",
+"source": {
+"display_name": "Anaerobe"
+}
+}
+},
+{
+"id": "https://openalex.org/W2041248808",
+"title": "Exopolysaccharide-Forming Weissella Strains as Starter Cultures for Sorghum and Wheat Sourdoughs",
+"publication_year": 2010,
+"cited_by_count": 253,
+"doi": "https://doi.org/10.1021/jf1002683",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sandra Galle"
+}
+},
+{
+"author": {
+"display_name": "Clarissa Schwab"
+}
+},
+{
+"author": {
+"display_name": "Elke K. Arendt"
+}
+},
+{
+"author": {
+"display_name": "Michael G. Gänzle"
+}
+}
+],
+"abstract": "The addition of sourdough fermented with lactic acid bacteria synthesizing organic acids and oligo- and exopolysaccharides (EPS) from sucrose enhances texture, nutritional value, shelf life, and machinability of wheat, rye, and gluten-free bread. This study compared acetate, mannitol, and oligosaccharide formation of EPS-producing strains of Weissella and Leuconostoc spp. to the traditional sourdough starter Lactobacillus sanfranciscensis. In broth, Leuconostoc strains generally formed acetate and mannitol, whereas Weissella produced only small amounts of acetate and no mannitol in the presence of sucrose. In the presence of sucrose and maltose, Weissella and Leuconostoc strains synthesized glucooligosaccharides and EPS. Strains of Weissella were employed as starter cultures for wheat and sorghum sourdough and formed 0.8-8 g kg(-1) EPS and gluco-oligosaccharides but only low amounts of acetate and mannitol. In contrast, the formation of EPS from sucrose led to the production of high amounts of acetate and mannitol by L. sanfranciscensis LTH 2950 in wheat sourdough. This study indicates that Weissella strains are suitable starter cultures for wheat and sorghum sourdoughs and efficiently produce gluco-oligosaccharides and EPS.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/jf1002683",
+"source": {
+"display_name": "Journal of Agricultural and Food Chemistry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2237513644",
+"title": "Starter cultures for meat fermentations",
+"publication_year": 1995,
+"cited_by_count": 104,
+"doi": "https://doi.org/10.1007/978-1-4615-2163-1_6",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Burchard Heinrich Jessen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-1-4615-2163-1_6",
+"source": {
+"display_name": "Springer eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2041402835",
+"title": "Evaluation of lactic acid bacteria for sourdough fermentation of amaranth",
+"publication_year": 2009,
+"cited_by_count": 138,
+"doi": "https://doi.org/10.1016/j.ijfoodmicro.2009.09.006",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yasemin Sterr"
+}
+},
+{
+"author": {
+"display_name": "Agnes Weiß"
+}
+},
+{
+"author": {
+"display_name": "Herbert Schmidt"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ijfoodmicro.2009.09.006",
+"source": {
+"display_name": "International Journal of Food Microbiology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2049443821",
+"title": "Daqu- A Traditional Chinese Liquor Fermentation Starter",
+"publication_year": 2011,
+"cited_by_count": 353,
+"doi": "https://doi.org/10.1002/j.2050-0416.2011.tb00447.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Xiaowei Zheng"
+}
+},
+{
+"author": {
+"display_name": "Minoo Rezaei Tabrizi"
+}
+},
+{
+"author": {
+"display_name": "M.J.R. Nout"
+}
+},
+{
+"author": {
+"display_name": "Bei‐Zhong Han"
+}
+}
+],
+"abstract": "Chinese liquor is one of the world's oldest distilled alcoholic beverages, and it is typically obtained with the use of Daqu fermentation starters. Daqu is a saccharifying and fermenting agent, having a significant impact on the flavour of the product. Daqu can be categorized according to maximum incubation temperatures (high, medium and low) and flavour (sauce, strong, light and miscellaneous). Most Daqu are prepared by solid-state fermentation from wheat, barley and/or peas with ingredient formulation, grinding and mixing, shaping, incubation and maturation. Although there is a wealth of artisanal experience in the production of a range of different types of Daqu, the scientific knowledge base—including the microbiota, their enzymes and their metabolic activities—needs further development. Daqu as a specific alcoholic starter is compared with other Asian amylolytic fermentation starters in terms of microbial diversity and function. Filamentous fungi (Rhizopus, Rhizomucor, Aspergillus and other genera), yeasts (Saccharomyces, Candida, Hansenula and other genera) and bacteria (acetic acid bacteria, lactic acid bacteria and Bacillus spp.), are considered to be the functional microbiota, responsible for the formation of a range of lytic enzymes, formation of substrates for alcoholic fermentation and formation of flavour compounds. However, the knowledge about the microbiota composition and their function is still fragmentary information, so further research is required to establish the functionality and growth kinetics of the microbiota in diverse types of Daqu.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/j.2050-0416.2011.tb00447.x",
+"source": {
+"display_name": "Journal of the Institute of Brewing"
+}
+}
+},
+{
+"id": "https://openalex.org/W1978983461",
+"title": "Application of Bifidobacteria as Starter Culture in Whole Wheat Sourdough Breadmaking",
+"publication_year": 2011,
+"cited_by_count": 81,
+"doi": "https://doi.org/10.1007/s11947-011-0547-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Juan Mario Sanz‐Penella"
+}
+},
+{
+"author": {
+"display_name": "Juan Antonio Tamayo‐Ramos"
+}
+},
+{
+"author": {
+"display_name": "Claudia Mónika Haros"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s11947-011-0547-1",
+"source": {
+"display_name": "Food and Bioprocess Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2053283648",
+"title": "Proteolysis in sourdough fermentations: mechanisms and potential for improved bread quality",
+"publication_year": 2008,
+"cited_by_count": 433,
+"doi": "https://doi.org/10.1016/j.tifs.2008.04.002",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael G. Gänzle"
+}
+},
+{
+"author": {
+"display_name": "Jussi Loponen"
+}
+},
+{
+"author": {
+"display_name": "Marco Gobbetti"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.tifs.2008.04.002",
+"source": {
+"display_name": "Trends in Food Science & Technology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2008386679",
+"title": "Influence of fermentation time on characteristics of sourdough bread",
+"publication_year": 2013,
+"cited_by_count": 116,
+"doi": "https://doi.org/10.1590/s1984-82502013000200005",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Krischina Singer Aplevicz"
+}
+},
+{
+"author": {
+"display_name": "Paulo José Ogliari"
+}
+},
+{
+"author": {
+"display_name": "Ernani Sebastião Sant’Anna"
+}
+}
+],
+"abstract": "Sourdough is used in the manufacture of numerous baked products. The microorganisms used in this preparation of sourdoughs included two strains from the Lactobacillus paracasei (1 and 2) and two strains from the Saccharomyces cerevisiae group (1 and 2). Samples of raw dough were analyzed for pH, titratable acidity and plate counts and samples of resulting bread were analyzed for pH, titratable acidity and specific volume. The samples were analyzed every 2 h, between 4 and 10 h of fermentation. After 10 hours of fermentation, the lowest values of pH were for dough with LC2 and bread with SC1. Titratable acidity values increased over time, with the highest levels of acidity were found in the dough and bread with yeasts. Lactic acid bacteria showed the highest microbial counts over time. With the exception of SC2, the greatest microbial increases occurred at 10 hours of fermentation. LC1 showed the lowest volume across all time points (p < 0.05). The largest volumes were found in breads after 6 hours of fermentation. SC1 showed the best specific volume values across all times tested.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1590/s1984-82502013000200005",
+"source": {
+"display_name": "Brazilian Journal of Pharmaceutical Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W7126752330",
+"title": "Yeast Impact on Sourdough Starter",
+"publication_year": 2023,
+"cited_by_count": 0,
+"doi": null,
+"type": "other",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Olivia Donohue"
+}
+},
+{
+"author": {
+"display_name": "Josie Hasenstab"
+}
+}
+],
+"abstract": "Sourdough starter (Fig. 1) contains flour and water that ferments using microbes found in the surrounding environment. We analyzed how different yeasts (Fig. 2) impact the products of sourdough fermentation.",
+"primary_location": {
+"landing_page_url": "http://digital.library.wisc.edu/1793/85219",
+"source": {
+"display_name": "Minds at UW (University of Wisconsin)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2044296821",
+"title": "Use of starter cultures in fermentation on a household scale",
+"publication_year": 1997,
+"cited_by_count": 323,
+"doi": "https://doi.org/10.1016/s0956-7135(97)00017-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Wilhelm Heinrich Holzapfel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0956-7135(97)00017-0",
+"source": {
+"display_name": "Food Control"
+}
+}
+},
+{
+"id": "https://openalex.org/W4412932373",
+"title": "Impact of Selected Starter-Based Sourdough Types on Fermentation Performance and Bio-Preservation of Bread",
+"publication_year": 2025,
+"cited_by_count": 13,
+"doi": "https://doi.org/10.3390/fermentation11080449",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Khadija Atfaoui"
+}
+},
+{
+"author": {
+"display_name": "Sara Lebrazi"
+}
+},
+{
+"author": {
+"display_name": "Anas Raffak"
+}
+},
+{
+"author": {
+"display_name": "Youssef Chafai"
+}
+},
+{
+"author": {
+"display_name": "Karima El Kabous"
+}
+},
+{
+"author": {
+"display_name": "Mouhcine Fadil"
+}
+},
+{
+"author": {
+"display_name": "Mohammed Ouhssine"
+}
+}
+],
+"abstract": "The aim of this study is to evaluate the effects of different types of sourdough (I to IV), developed with a specific starter culture (including Lactiplantibacillus plantarum, Levilactobacillus brevis, and Candida famata), on bread fermentation performance and shelf-life. Real-time tracking of multiple parameters (pH, dough rising, ethanol release, and total titratable acidity) was monitored by a smart fermentation oven. The impact of the different treatments on the lactic acid, acetic acid, and ethanol content of the breads were quantified by high performance liquid chromatography analysis. In addition, the bio-preservation capacity of the breads contaminated with fungi was analyzed. The results show that liquid sourdough (D3: Type 2) and backslopped sourdough (D4: Type 3) increased significantly (p < 0.05) in dough rise, dough acidification (lower pH, higher titratable acidity), production of organic acids (lactic and acetic), and presented the optimal fermentation quotient. These findings were substantiated by chemometric analysis, which successfully clustered the starters based on performance and revealed a strong positive correlation between acetic acid production and dough-rise, highlighting the superior heterofermentative profile of D3 and D4. These types of sourdough also stood out for their antifungal capacity, preventing the visible growth of Aspergillus niger and Penicillium commune for up to 10 days after inoculation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/fermentation11080449",
+"source": {
+"display_name": "Fermentation"
+}
+}
+},
+{
+"id": "https://openalex.org/W2009900848",
+"title": "Functional meat starter cultures for improved sausage fermentation",
+"publication_year": 2005,
+"cited_by_count": 771,
+"doi": "https://doi.org/10.1016/j.ijfoodmicro.2005.06.027",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Frédéric Leroy"
+}
+},
+{
+"author": {
+"display_name": "Jurgen Verluyten"
+}
+},
+{
+"author": {
+"display_name": "Luc De Vuyst"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.ijfoodmicro.2005.06.027",
+"source": {
+"display_name": "International Journal of Food Microbiology"
+}
+}
+}
+],
+"most_cited": []
+}

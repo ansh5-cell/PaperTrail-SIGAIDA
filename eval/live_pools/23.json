@@ -1,0 +1,1059 @@
+{
+"question": "Are nations a modern invention or do they have premodern ethnic roots?",
+"terms": [
+"nations",
+"modern",
+"invention",
+"premodern",
+"ethnic",
+"roots"
+],
+"required": [
+"nations",
+"modern",
+"invention",
+"premodern",
+"ethnic",
+"roots"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2790670318",
+"title": "Premodern ethnic core and modern nation",
+"publication_year": 1999,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5937/socpreg9903273n",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Aleksandar Nikitović"
+}
+}
+],
+"abstract": "The basic question in the text refers to the existence of continuity between the premodern ethnic core and the modern nation. Understanding of the origin of the nations in its essential points is conditioned by the way of solving this problem. Modernists consider that the continuity is at the most only the fruit of construction. Thus the connection between the premodern ethnicity and nation for Hobsbawm is the fruit of invented tradition, for the Gellner it is fabricated, or as Anderson puts it is imagined. Taking in consideration real historical context however it appears that the role of the ethnic cores in building modern nations, especially Europe nations is essential. From culture, as the support and the foundation of the collective identity of the ethnic community has developed two basic processes of forming nations in the west and east Europe. Neglecting the ethnic role at the same time means overlooking the importance of culture inheritance as the important factor of establishing specific differences between nations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5937/socpreg9903273n",
+"source": {
+"display_name": "Socioloski pregled"
+}
+}
+},
+{
+"id": "https://openalex.org/W2051220878",
+"title": "Ethnicity and modern nations",
+"publication_year": 2000,
+"cited_by_count": 160,
+"doi": "https://doi.org/10.1080/01419870050033667",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John F. Hutchinson"
+}
+}
+],
+"abstract": "This article presents a view of nations as dynamic, long term historical collectivities that structure the forms of modernity. It rejects dominant modernist models of nation-formation because they tend to conflate nation with nation-state, to regard nations as homogeneous societies, and to depict nation-formation in linear terms as an outgrowth of modernization. Nationformation in the modern world has an episodic character. By examining the ethnic character of modern nations in la longue durée , we can identify more convincing recurring causes of national revivals, the role of persisting cultural differences within nations, and the fluctuating salience of national identities with respect to other social allegiances. This analysis throws light on the vexed questions of relationships between national identity and globalization.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/01419870050033667",
+"source": {
+"display_name": "Ethnic and Racial Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2319171013",
+"title": "Ethnic Minorities in the Modern Nation State",
+"publication_year": 1996,
+"cited_by_count": 179,
+"doi": "https://doi.org/10.1057/9780230375604",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John H. Rex"
+}
+}
+],
+"abstract": "The author deals with the problem in political theory of how modern nation states must be structured in order to realise the two separate goals of equality of opportunity and the recognition of cultur",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1057/9780230375604",
+"source": {
+"display_name": "Palgrave Macmillan UK eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4297858058",
+"title": "Intolerance: Premodern Roots and Modern Manifestations",
+"publication_year": 2022,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.4324/9781003342410",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeffrey Friedman"
+}
+}
+],
+"abstract": "Intolerance of ideas different from one’s own seems to be a common attitude among human beings and, at the same time, something that seems to be more pronounced in recent years. In this volume, political theorists and philosophers consider some of the historical preconditions of modern intolerance and debate the sources of its recent manifestations. From theories of religious intolerance during the Reformation to the contemporary suppression of religious symbols; from homophobia to attempts to ban it; from populism on the right to “cancel culture” on the left—this book covers a variety of forms of intolerance, analysing not only its consequences but its causes and implications. Some of the chapters suggest means by which democracies may, through popular and judicial measures, defend themselves against intolerance, while others probe the philosophical grounding of intolerance in epistemological and metaphysical doctrines such as self-evident truth, divine revelation, inner illumination, naïve realism, and the moral relativism attributed to analytic philosophy and postmodernism. The chapters in this book were originally published as a special issue of Critical Review.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781003342410",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2330108035",
+"title": "Ethnicity as a modern invention",
+"publication_year": 1992,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "富英 柏岡"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://ci.nii.ac.jp/naid/120005681851",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4254002233",
+"title": "Nations: The Long History and Deep Roots of Political Ethnicity and Nationalism",
+"publication_year": 2012,
+"cited_by_count": 129,
+"doi": "https://doi.org/10.1017/cbo9781139047654",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Azar Gat"
+}
+},
+{
+"author": {
+"display_name": "Alexander Yakobson"
+}
+}
+],
+"abstract": "What are the origins of nationalism and why is it capable of arousing such intense emotions? In this major study, Azar Gat counters the prevailing fashionable theories according to which nations and nationalism are modern and contrived or 'invented'. He sweeps across history and around the globe to reveal that ethnicity has always been highly political and that nations and national states have existed since the beginning of statehood millennia ago. He traces the deep roots of ethnicity and nationalism in human nature, showing how culture fits into human evolution from as early as our aboriginal condition and, in conjunction with kinship, defines ethnicity and ethnic allegiances. From the rise of states and empires to the present day, this book sheds new light on the explosive nature of ethnicity and nationalism, as well as on their more liberating and altruistic roles in forging identity and solidarity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9781139047654",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2026030927",
+"title": "The Invention of Ethnicity",
+"publication_year": 1990,
+"cited_by_count": 106,
+"doi": "https://doi.org/10.2307/2936719",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John F. McClymer"
+}
+},
+{
+"author": {
+"display_name": "Werner Sollors"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2936719",
+"source": {
+"display_name": "Journal of American History"
+}
+}
+},
+{
+"id": "https://openalex.org/W1993308337",
+"title": "A nation is a nation, is a state, is an ethnic group is a … .",
+"publication_year": 1978,
+"cited_by_count": 775,
+"doi": "https://doi.org/10.1080/01419870.1978.9993240",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Walker F. Connor"
+}
+}
+],
+"abstract": "(1978). A nation is a nation, is a state, is an ethnic group is a … . Ethnic and Racial Studies: Vol. 1, No. 4, pp. 377-400.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/01419870.1978.9993240",
+"source": {
+"display_name": "Ethnic and Racial Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W1491640898",
+"title": "Coming to Terms with the Nation: Ethnic Classification in Modern China",
+"publication_year": 2019,
+"cited_by_count": 133,
+"doi": "https://doi.org/10.1525/9780520947634",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas S. Mullaney"
+}
+}
+],
+"abstract": "China is a vast nation comprised of hundreds of distinct ethnic communities, each with its own language, history, and culture. Today the government of China recognizes just 56 ethnic nationalities, or minzu, as groups entitled to representation. This controversial new book recounts the history of the most sweeping attempt to sort and categorize the nation's enormous population: the 1954 Ethnic Classification project ( minzu shibie ). Thomas S. Mullaney draws on recently declassified material and extensive oral histories to describe how the communist government, in power less than a decade, launched this process in ethnically diverse Yunnan. Mullaney shows how the government drew on Republican-era scholarship for conceptual and methodological inspiration as it developed a strategy for identifying minzu and how non-Party-member Chinese ethnologists produced a \"scientific\" survey that would become the basis for a policy on nationalities.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1525/9780520947634",
+"source": {
+"display_name": "University of California Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2104680822",
+"title": "The roots of ethnic diversity",
+"publication_year": 2011,
+"cited_by_count": 263,
+"doi": "https://doi.org/10.1007/s10887-011-9075-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Pelle Ahlerup"
+}
+},
+{
+"author": {
+"display_name": "Ola Olsson"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s10887-011-9075-0",
+"source": {
+"display_name": "Journal of Economic Growth"
+}
+}
+},
+{
+"id": "https://openalex.org/W294713273",
+"title": "The Invention of a Nation. Zionist Thought and the Making of Modern Israël",
+"publication_year": 2003,
+"cited_by_count": 44,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alain Dieckhoff"
+}
+},
+{
+"author": {
+"display_name": "Jonathan Derrick"
+}
+}
+],
+"abstract": "The vulnerability which is the lot of any nation without a state was experienced in a particularly extreme way by the Jews. With the destitution and persecution of many Jewish communities in the 19th century, especially in Eastern Europe, Jews demanded a solution to their uprootedness. This required a state. Alain Dieckhoff recounts the tortuous ordeal through which the Jews reacted to the challenge of modernity. While some contributed to the development of capitalism and put their talents at the service of the Western European states, others threw themselves into revolutionary movements. Yet others imagined ways of ‘re-nationalising’ Jews by transforming them into a nation. Thus the Jews were formidable experimenters who participated in causes with contradictory agendas: assimilation (bourgeois or socialist) or nationalism. The text focuses on Zionism, whose ultimate objective was the creation of a sovereign state for the Jews in Palestine. This required the invention of the Jewish nation. Such an objective meant several things: building a national language, defining a secularised and territorialised Jewish identity, and using military power. This was a difficult enterprise, as the national project was faced with the persistence of communitarianism. But the enterprise was at least partly successful: this process of politicisation makes Israel a paradigmatic example of the invention of a nation-state, the main focus of this work.",
+"primary_location": {
+"landing_page_url": "https://sciencespo.hal.science/hal-03416764",
+"source": {
+"display_name": "HAL"
+}
+}
+},
+{
+"id": "https://openalex.org/W4245204228",
+"title": "Mother Tongues and Nations: The Invention of the Native Speaker",
+"publication_year": 2010,
+"cited_by_count": 476,
+"doi": "https://doi.org/10.1515/9781934078266",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Thomas Paul Bonfiglio"
+}
+}
+],
+"abstract": "This monograph examines the ideological legacy of the the apparently innocent kinship metaphors of “mother tongue” and “native speaker” by historicizing their linguistic development. It shows how the early nation states constructed the ideology of ethnolinguistic nationalism, a composite of national language, identity, geography, and race. This ideology invented myths of congenital communities that configured the national language in a symbiotic matrix between body and physical environment and as the ethnic and corporeal ownership of national identity and local organic nature. These ethno-nationalist gestures informed the philology of the early modern era and generated arboreal and genealogical models of language, culminating most divisively in the race conscious discourse of the Indo-European hypothesis of the 19th century. The philosophical theories of organicism also contributed to these ideologies. The fundamentally nationalist conflation of race and language was and is the catalyst for subsequent permutations of ethnolinguistic discrimination, which continue today. Scholarship should scrutinize the tendency to overextend biological metaphors in the study of language, as these can encourage, however surreptitiously, genetic and racial impressions of language.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1515/9781934078266",
+"source": {
+"display_name": "Mouton eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W7217262809",
+"title": "Modern Nation with Deep Ethnic Roots: Georgian Identity Over the Longue Durée",
+"publication_year": 2021,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "მარიამ ჩხარტიშვილი"
+}
+},
+{
+"author": {
+"display_name": "Mariam Chkhartishvili"
+}
+}
+],
+"abstract": "The article aims to represent the history of Georgian national identity. The author shares the opinion that nations are modern constructs, but some of which have deep ethnic roots. On the basis of premodern cultural premises, the elite of the group creates a national narrative, i.e. the idea of a nation around which members of a given ethnic community consolidate and through the process of cultural mobilization, ethnic identity turns into national. The picture I have represented is as follows: the presence of a Georgian ethnic community can already be seen in the 15th-14th centuries. BC. in western Georgia. This community was politically represented by the ancient Colchian kingdom. Assyrian and Urartian sources of the 12th and 8th cc BC also give very important information about the \"Colchian period\" of Georgian ethnicity. In the 4th-3rd cc BC, the political center of the Georgian ethnic community moved to eastern Georgia, when the Kingdom of Kartli was founded by King Pharnavaz. As a result of Pharnavaz's reforms, the process of the formation of Georgian ethnicity became irreversible. In the 11th-12th centuries, the development of Georgian identity reached such a level that one can speak of the formation of a pre-modern Georgian nation. Political fragmentation in subsequent centuries did not entail the destruction of Georgian identity: the population of different Georgian political units was still bound by the consciousness of a common origin, common culture and bonds of solidarity. In the 17th-18th centuries the impulses of modernization from Europe reach Georgia and establish an imprint on the development of Georgian identity. In the first half and in the middle of the 19th century, the ideology of Georgian nationalism emerged, and in the second half of the 19th century, as a result of a general ethno-cultural mobilization, a modern Georgian nation was formed. At the end of the second decade of the 20th century, Georgian identity takes on a political shell: Georgians manage to create a state of the modern type, the Democratic Republic of Georgia. The role of this state is enormous in the final crystallization of the Georgian national identity, despite the fact that it was soon destroyed as a result of the intervention by Soviet Russia. In the Soviet empire, Georgian identity almost completely lost the civic characteristics that it acquired during the period of the Democratic Republic of Georgia. The situation changed significantly after the 2003 Rose Revolution. Georgian national identity is gradually becoming inclusive again. The development of Georgian national identity continues today.",
+"primary_location": {
+"landing_page_url": "https://geo.sourcestudies.ge/index.php/papers/article/view/64",
+"source": {
+"display_name": "ქართული წყაროთმცოდნეობა • Georgian Source-Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W4235975055",
+"title": "Cinema and the Invention of Modern Life",
+"publication_year": 1995,
+"cited_by_count": 431,
+"doi": "https://doi.org/10.1525/9780520916425",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Leo Charney"
+}
+},
+{
+"author": {
+"display_name": "Vanessa R. Schwartz"
+}
+}
+],
+"abstract": "Le cinema, c'est vingt-quatre fois la verite par seconde",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1525/9780520916425",
+"source": {
+"display_name": "University of California Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1541687657",
+"title": "The Invention of the Modern Republic",
+"publication_year": 1994,
+"cited_by_count": 169,
+"doi": "https://doi.org/10.1017/cbo9780511558443",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Biancamaria Fontana"
+}
+}
+],
+"abstract": "Why are republics the most common form of political organization, and the one most readily associated with modern democracy, when until the late eighteenth-century it was generally believed that republics could function only in small urban territories with considerable ethical and political cohesion? In The Invention of the Modern Republic a team of highly distinguished historians of ideas answers this question, and examines the origins of republican governments in America and Europe. These essays explain why from 1776 onwards republics took the place of monarchies as the dominant form of government in the modern world. Given the renewed interest in the functioning and evolution of democratic institutions (especially in their relation with market economies) the issues discussed in The Invention of the Modern Republic have a powerful contemporary resonance.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9780511558443",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4230076543",
+"title": "The Origins of the Slavic Nations: Premodern Identities in Russia, Ukraine, and Belarus",
+"publication_year": 2006,
+"cited_by_count": 250,
+"doi": "https://doi.org/10.1017/cbo9780511496837",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Serhii M. Plokhy"
+}
+}
+],
+"abstract": "This 2006 book documents developments in the countries of eastern Europe, including the rise of authoritarian tendencies in Russia and Belarus, as well as the victory of the democratic 'Orange Revolution' in Ukraine, and poses important questions about the origins of the East Slavic nations and the essential similarities or differences between their cultures. It traces the origins of the modern Russian, Ukrainian and Belarusian nations by focusing on pre-modern forms of group identity among the Eastern Slavs. It also challenges attempts to 'nationalize' the Rus' past on behalf of existing national projects, laying the groundwork for understanding of the pre-modern history of Russia, Ukraine and Belarus. The book covers the period from the Christianization of Kyivan Rus' in the tenth century to the reign of Peter I and his eighteenth-century successors, by which time the idea of nationalism had begun to influence the thinking of East Slavic elites.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9780511496837",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2755319395",
+"title": "The modern Invention of Barbarians: Ethnicity and the Transmission of Form",
+"publication_year": 2017,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1162/octo_a_00301",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Éric Michaud"
+}
+}
+],
+"abstract": "The history of art started with the myth of Barbarian invasions. Countering the timelessness of Classical art as affirmed by Winckelmann in the middle of the eighteenth century, a new argument arose: The West was propelled into modernity by the Barbarian invasions of the fourth and fifth centuries, as it was converted from paganism to Christianity. The infusion of the new blood of the northern races was seen to have engendered a new art, anti-Roman and anti-Classical, whose legacy was still apparent in Europe. This was a fantasmatic narrative, inseparable from the formation of nation-states and the rise of nationalism in Europe. Based on the dual assumption of the homogeneity and the continuity of their native populations, it assumed that styles depend on both blood and race; the “tactile” or “optical” qualities of an object became the unequivocal signs of its “Latin” or “Germanic” provenance, and museums organized their objects according to the “ethnic” identity of their creators.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1162/octo_a_00301",
+"source": {
+"display_name": "October"
+}
+}
+},
+{
+"id": "https://openalex.org/W4400448306",
+"title": "‘ Sattelzeit ’: the invention of ‘premodern history’ in the 1970s",
+"publication_year": 2024,
+"cited_by_count": 9,
+"doi": "https://doi.org/10.1080/01916599.2024.2373544",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Julia Angster"
+}
+}
+],
+"abstract": "In her historicisation of the concept of the ‘Sattelzeit,’ Julia Angster argues that the term does not represent a meaningful definition of a specific historical epoch. Instead, it serves as source material for analysing the notions of West German historians during the 1970s. Although their conception of the ‘Sattelzeit’ built on the work of R. Koselleck, it simplifies his concept by transforming an analytical tool of conceptual history into a starting point for social history. It enabled the conception of the Western world, understood as the epitome of ‘modernity’, as a counterpart to a non-modern other. This, in turn, was influenced by modernisation theories developed by US sociology in the 1950s, ultimately aimed at guiding US policies in the ‘development’ of the ‘Third World’. Modernity thus became a political goal and a result of economic development, to be perceived in the European past as well as in the present of the ‘developing world’. In the 1970s, this understanding of ‘modernity’ was crucial for West German historiography and politics, both trying to inscribe themselves into the modern world of the West.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/01916599.2024.2373544",
+"source": {
+"display_name": "History of European Ideas"
+}
+}
+},
+{
+"id": "https://openalex.org/W2613841591",
+"title": "The Private Life of the Nation: Christmas and the Invention of Modern Germany",
+"publication_year": 2001,
+"cited_by_count": 19,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joseph B. Perry"
+}
+}
+],
+"abstract": "Historians of Germany have long recognized public ritual as tremendously important for the cultural construction of social communities and the dramatic display of power relationships, yet for the most part they have ignored domestic festivity, including Christmas, Germany's most popular holiday. This is the first full-length study that applies methodologies from symbolic anthropology, gender studies, and consumption theory, to a variety of archival, printed, and audiovisual sources, in order to analyze Christmas as a central site identity formation.",
+"primary_location": {
+"landing_page_url": "http://hdl.handle.net/2142/84620",
+"source": {
+"display_name": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1500983783",
+"title": "Nations: the long history and deep roots of political ethnicity and nationalism",
+"publication_year": 2013,
+"cited_by_count": 25,
+"doi": "https://doi.org/10.5860/choice.51-1731",
+"type": "book-review",
+"language": "en",
+"authorships": [],
+"abstract": "What are the origins of nationalism and why is it capable of arousing such intense emotions? In this major study, Azar Gat counters the prevailing fashionable theories according to which nations and nationalism are modern and contrived or 'invented'. He sweeps across history and around the globe to reveal that ethnicity has always been highly political and that nations and national states have existed since the beginning of statehood millennia ago. He traces the deep roots of ethnicity and nationalism in human nature, showing how culture fits into human evolution from as early as our aboriginal condition and, in conjunction with kinship, defines ethnicity and ethnic allegiances. From the rise of states and empires to the present day, this book sheds new light on the explosive nature of ethnicity and nationalism, as well as on their more liberating and altruistic roles in forging identity and solidarity.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5860/choice.51-1731",
+"source": {
+"display_name": "Choice Reviews Online"
+}
+}
+},
+{
+"id": "https://openalex.org/W2062620417",
+"title": "Ekphrasis ancient and modern: The invention of a genre",
+"publication_year": 1999,
+"cited_by_count": 514,
+"doi": "https://doi.org/10.1080/02666286.1999.10443970",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ruth Webb"
+}
+}
+],
+"abstract": "In contemporary critical terminology ‘ekphrasis’ has come to be firmly associated with the subject of this journal: word and image. Mention ‘ekphrasis’ to an art historian, literary critic or classicist, and the examples that spring to mind are likely to include the Homeric Shield of Achilles and its many literary imitations, the rhetorical and allegorical descriptions of paintings written by later Greek prose authors, like Lucian and the Elder and Younger Philostratos or, from more recent periods of Western literary history, John Keats' meditation on his tantalisingly still and silent Grecian Urn. This ‘genre’, or ‘trope’, of ekphrasis evokes a network of interlocking questions and interests, from the positivist pursuit of lost monuments described in ancient and medieval ekphrasis to the poststructuralist fascination with a textual fragment which declares itself to be pure artifice, the representation of representation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/02666286.1999.10443970",
+"source": {
+"display_name": "Word & Image"
+}
+}
+},
+{
+"id": "https://openalex.org/W1976419325",
+"title": "Book Review: The Ethnic Origins of Nations",
+"publication_year": 1990,
+"cited_by_count": 573,
+"doi": "https://doi.org/10.1177/019791839002400214",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Denis Pahl"
+}
+},
+{
+"author": {
+"display_name": "Anthony Douglas Smith"
+}
+}
+],
+"abstract": "Preface. Note to Maps. Maps. Introduction. 1. Are Nations Modern?. a Modernistsa and a Primordialistsa . Ethnie, Myths and Symbols. The Durability of Ethnic Communities. Part I: Ethnic Communities in Pre--Modern Eras:. 2. Foundations of Ethnic Community. The Dimensions of Ethnie. Some Bases of Ethnic Formation. Structure and persistence of Ethnie. 3. Ethnie and Ethnicism in History. Uniqueness and Exclusion. Ethnic Resistance and Renewal. External Threat and Ethnic Response. Two Types of Ethnic Mythomoteur. 4. Class and Ethnie in Agrarian Societies. Military Mobilization and Ethnic Consciousness. Two Types of Ethnie. Ethnic Polities. 5. Ethnic Survival and Dissolution. Location and Sovereignty. Demographic and Cultural Continuity. Dissolution of Ethnie. Ethnic Survival. Ethnic Socialization and Religious Renewal. Part II: Ethnie and Nations in the Modern Era. 6. The Formation of Nations. Western Revolutions. Territorial and Ethnic Nations. Nation--Formation. The Ethnic Model. Ethnic Solidarity or Political Citizenship?. 7. From Ethnie to Nation. Politicization of Ethnie. The New Priesthood. Autarchy and Territorialization. Mobilization and Inclusion. The New Imagination. 8. Legends and Landscapes. Nostalgia and Posterity. The Sense of a The Pasta . Romantic Nationalism as an a Historical Dramaa . Poetic Spaces: The Uses of Landscape. Golden Ages: The Uses of History. Myths and Nation--Building. 9. The Genealogy of Nations. Parmenideans and Heraclitans. The a Antiquitya of Nations. Transcending Ethnicity?. A World of Small Nations. Ethnic Mobilization and Global Security. Notes. Bibliography. Index.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/019791839002400214",
+"source": {
+"display_name": "International Migration Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2907327913",
+"title": "Ancient roots, modern nation-building",
+"publication_year": 2018,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.4324/9781315161655-13",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Megan Rancier"
+}
+}
+],
+"abstract": "This essay will discuss the historical background of Kazakh traditional culture, spirituality, and music, placing Turan’s performance style against this history with the aim of illuminating the various cultural components that contribute to Turan’s overall style and its intersections with contemporary discourses about Kazakh national identity. Through an analysis of the ensembles constituent parts (instrument, musical style, costuming, performance practices), the essay will demonstrate how Turan captures the unique combination of historical nostalgia and highly charged identity politics that characterizes much of the on-the-ground dialogue – as well as state-approved propaganda – concerning Kazakh identity in urban Kazakhstan today.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781315161655-13",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1524203036",
+"title": "The roots of the Filipino nation",
+"publication_year": 2005,
+"cited_by_count": 104,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Onofre D. Corpuz"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA80790826",
+"source": {
+"display_name": "University of the Philippines Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2074648273",
+"title": "Nation, Class, and Ethnicities in Modern Dance of the 1930s",
+"publication_year": 1997,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.1353/tj.1997.0102",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark Franko"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1353/tj.1997.0102",
+"source": {
+"display_name": "Theatre Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W4384641428",
+"title": "2 Clientelism: Premodern, Modern, Postmodern",
+"publication_year": 1994,
+"cited_by_count": 73,
+"doi": "https://doi.org/10.1515/9781685859114-003",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ayşe Güneş-Ayata"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1515/9781685859114-003",
+"source": {
+"display_name": "Lynne Rienner Publishers eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4388253039",
+"title": "The Invention Of Ethnicity",
+"publication_year": 1991,
+"cited_by_count": 16,
+"doi": "https://doi.org/10.1093/oso/9780195050479.001.0001",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Werner Sollors"
+}
+}
+],
+"abstract": "These essays chart the cultural constraints of ethnicity’ in American history and culture. Sollors’ introductory essay sets the framework for the discussion of ethnicity and the individual essays cover a wide range of topics: Native American, Latin-American, historical Jewish, nineteenth-century American German, American Jewish, Italian, and Afro-American.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/oso/9780195050479.001.0001",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W574399714",
+"title": "Race and Nation: Ethnic Systems in the Modern World",
+"publication_year": 2004,
+"cited_by_count": 16,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Paul Spickard"
+}
+}
+],
+"abstract": "'Race and Nation' offers a comparison of the various racial & ethnic systems that have developed around the world, in locations that include China, New Zealand, Eritrea & Jamaica.",
+"primary_location": {
+"landing_page_url": "http://ci.nii.ac.jp/ncid/BA71155838",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W4404095471",
+"title": "Premodern Roots of Story-Manga?",
+"publication_year": 2024,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.1017/9781009003438.003",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jaqueline Berndt"
+}
+}
+],
+"abstract": "The most-cited progenitors of manga (and, in part, anime) are medieval picture scrolls ( emaki ), Hokusai Manga, and 18th-century graphic fiction called kibyōshi . This chapter revisits them from the perspective of modern story-manga. It analyzes textual and material affordances of a manga-typical reading experience, stretching from devices of visual storytelling to publication formats and participatory culture. The emphasis is on demonstrating that correlations of today’s manga with aesthetic traditions may be highly instructive depending on how they are performed, in particular, on which type of manga is compared to which art form from the past against which set of contemporary concerns. As part of this endeavor, the historical contingency of “manga” comes to the fore: as visual art based on line drawing, but also as visual narrative realized through sequenced images and facilitated by transdiegetic devices; as fiction but also non-fiction narratives and non-narrative manuals; as not necessarily “cinematic” but also “theatrical” graphic narratives; and as defined by textual properties but also (sub)cultural practices of use.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.1017/9781009003438.003",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4251226228",
+"title": "The Dark Side of Nation-States: Ethnic Cleansing in Modern Europe",
+"publication_year": 2014,
+"cited_by_count": 59,
+"doi": "https://doi.org/10.2307/j.ctt9qd3ng",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Philipp Ther"
+}
+},
+{
+"author": {
+"display_name": "Charlotte Kreutzmüller"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/j.ctt9qd3ng",
+"source": {
+"display_name": "Berghahn Books"
+}
+}
+},
+{
+"id": "https://openalex.org/W2067927790",
+"title": "The myth of the ‘modern nation’ and the myths of nations",
+"publication_year": 1988,
+"cited_by_count": 228,
+"doi": "https://doi.org/10.1080/01419870.1988.9993586",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Anthony Douglas Smith"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/01419870.1988.9993586",
+"source": {
+"display_name": "Ethnic and Racial Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2606517646",
+"title": "Ethnic minorities in the modern nation state",
+"publication_year": 1996,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.2307/2624157",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bruce Cauthen"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2624157",
+"source": {
+"display_name": "International Affairs"
+}
+}
+},
+{
+"id": "https://openalex.org/W2488645988",
+"title": "The Roots of Ethnic Cleansing in Europe",
+"publication_year": 2016,
+"cited_by_count": 125,
+"doi": "https://doi.org/10.1017/cbo9781316476949",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "H. Zeynep Bulutgil"
+}
+}
+],
+"abstract": "Using a new approach to ethnicity that underscores its relative territoriality, H. Zeynep Bulutgil brings together previously separate arguments that focus on domestic and international factors to offer a coherent theory of what causes ethnic cleansing. The author argues that domestic obstacles based on non-ethnic cleavages usually prevent ethnic cleansing whereas territorial conflict triggers this policy by undermining such obstacles. The empirical analysis combines statistical evaluation based on original data with comprehensive studies of historical cases in Central and Eastern Europe, as well as Bosnia, in the 1990s. The findings demonstrate how socio-economic cleavages curb radical factions within dominant groups whereas territorial wars strengthen these factions and pave the way for ethnic cleansing. The author further explores the theoretical and empirical extensions in the context of Africa. Its theoretical novelty and broad empirical scope make this book highly valuable to scholars of comparative and international politics alike.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9781316476949",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2111338142",
+"title": "Invention of a Nation: The Druze in Israel",
+"publication_year": 2013,
+"cited_by_count": 58,
+"doi": "https://doi.org/10.1177/0021909613485700",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rabah Halabi"
+}
+}
+],
+"abstract": "Ethnic and national identities are shaped and evolve in the context of complex negotiations sustained among multiple players, each with its own and often contradicting interests. This study focuses on one unique cultural group, the Druze in Israel, and examines a multifaceted identity constructed as a direct result of policies and expectations of members and institutions of majority groups. My aim is to explore how this identity is defined within the complex intergroup context, the various components and their inter-relations (congruent or conflictual), and the way its boundaries are shaped through interaction with other identities in Israel. The analysis of the interviews conducted with 50 Druze university students in Israel yielded three major content categories: ‘Druze by blood;’ ‘Arab, but less so;’ and ‘Being Israeli.’ The Druze identity is constructed in primordialist terms, and a central role is assigned to the belief in reincarnation. The Arab identity is categorized primarily as a national one, and it is strongly affected by the negative attitude of Arabs toward the service of the Druze in the Israeli army. Three major aspects emerged in relation to the Israeli identity of the Druze: the fact of their being citizens of the State of Israel, the attitude of the state and of Jews toward them, and the army service. Our study portrays a highly complex and problematic constellation of group identities, shaped as a delicate adaptation to the unique position of a group subject to multiple political forces in the past and present.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/0021909613485700",
+"source": {
+"display_name": "Journal of Asian and African Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2802336385",
+"title": "Language as apparatus: entanglements of language, culture and territory and the invention of nation and ethnicity",
+"publication_year": 2018,
+"cited_by_count": 21,
+"doi": "https://doi.org/10.1080/13688790.2018.1462085",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rose Marie Beck"
+}
+}
+],
+"abstract": "Postcolonial linguistics has shown that African languages emerged from a complex figuration of missionary, scientific and colonial practices. The article interprets this emergence as the result of an existential onto-epistemological dislocation stabilised through the hegemonic project of colonialism. It rests on an apparatus of modernity that separated nature and culture/society and stabilised this new order with a particular notion of language as an autonomous object. In the nineteenth century, language enters a conjunction of territory and culture, which played out in Europe in the terms of a nationalist, hegemonic trajectory and in Africa as the fractionation of ethnic/linguistic groups and the pervasive linguo-ethnification of contemporary societies. Thus, language can be understood to be an apparatus productive of nationalism as well as ethnicity. In an attempt to demonstrate the plausibility of this conceptualisation, I show how today these trajectories have effects in that Afrikaans in South Africa as ethnified language loses and Swahili in Tanzania as national language gains ground at the respective universities. Both languages compete with global academic English, which despite its colonial heritage appears as a deterritorialised, culturally neutral language.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/13688790.2018.1462085",
+"source": {
+"display_name": "Postcolonial Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W4210669754",
+"title": "The Fateful Triangle: Race, Ethnicity, Nation",
+"publication_year": 2017,
+"cited_by_count": 633,
+"doi": "https://doi.org/10.4159/9780674982260",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Stuart Hall"
+}
+}
+],
+"abstract": "In this work drawn from lectures delivered in 1994 a founding figure of cultural studies reflects on the divisive, deadly consequences of our politics of identification. Stuart Hall untangles the power relations that permeate race, ethnicity, and nationhood and shows how oppressed groups broke apart old hierarchies of difference in Western culture.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4159/9780674982260",
+"source": {
+"display_name": "Harvard University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410655349",
+"title": "The Ideology of the Modern and the Problem of the Ethnic Nation",
+"publication_year": 2017,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.5040/9781978737150.ch-023",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Takeuchi Yoshimi"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.5040/9781978737150.ch-023",
+"source": {
+"display_name": "Rowman & Littlefield Publishers eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4297960537",
+"title": "The Invention of Autonomy: A History of Modern Moral Philosophy",
+"publication_year": 1997,
+"cited_by_count": 683,
+"doi": "https://doi.org/10.1017/cbo9780511818288",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jerome B. Schneewind"
+}
+}
+],
+"abstract": "This remarkable book is the most comprehensive study ever written of the history of moral philosophy in the seventeenth and eighteenth centuries. Its aim is to set Kant's still influential ethics in its historical context by showing in detail what the central questions in moral philosophy were for him and how he arrived at his own distinctive ethical views. The book is organised into four main sections, each exploring moral philosophy by discussing the work of many influential philosophers of the seventeenth and eighteenth centuries. In an epilogue the author discusses Kant's view of his own historicity, and of the aims of moral philosophy. In its range, in its analyses of many philosophers not discussed elsewhere, and in revealing the subtle interweaving of religious and political thought with moral philosophy, this is an unprecedented account of the evolution of Kant's ethics.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/cbo9780511818288",
+"source": {
+"display_name": "Cambridge University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W408510213",
+"title": "Ethnic Conflicts and the Nation-State",
+"publication_year": 1996,
+"cited_by_count": 206,
+"doi": "https://doi.org/10.1007/978-1-349-25014-1",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rodolfo Stavenhagen"
+}
+}
+],
+"abstract": "Using original research by a number of highly regarded specialists, this book brings together comparative materials and distinct disciplinary approaches on the origins and dynamics of ethnic conflicts",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/978-1-349-25014-1",
+"source": {
+"display_name": "Palgrave Macmillan UK eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2036883874",
+"title": "The cauldron of ethnicity in the modern world",
+"publication_year": 1989,
+"cited_by_count": 325,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Manning Nash"
+}
+}
+],
+"abstract": "The melting pot metaphor conveys an image of individuals from varied origins blending imperceptibly together. But when such ingredients as inequality, nationalism, or perceived injustice are added to the mix, the melting pot can become a seething cauldron. Manning Nash's examination of ethnicity in the postcolonial world offers insights into the ways that ethnic tensions are engendered and sustained. Ethnicity, Nash suggests, is formed by historical processes based on preexisting elements of society and culture. Notions of ethnicity have at their core the recursive metaphor of blood, bed, and cult body substance, kinship, and religious belief. When individuals who perceive themselves bound by these ties are threatened in some way, ethnicity becomes a unifying call to action. Nash identifies a number of concepts political self-rule, economic opportunity, cultural identity, religious freedom that have been rallying cries for ethnic struggles in the twentieth century. He offers a novel analysis of the ways that ethnic groups identify themselves and maintain boundaries, and he assesses the circumstances under which ethnicity may be relevant or nearly irrelevant to political, economic, and cultural dynamics. Nash presents three case studies that highlight the multifaceted nature of ethnicity and that each demonstrate a particular mode of comparative method. He compares a situation of conquest (Ladino and Maya in Mexico and Guatemala), a new, excolonial nation with nearly equally sized groups (Chinese and Malays in Malaysia), and a small immigrant group in a large nation (Jews in the United States), pointing out the many possible combinations of political, economic, or cultural struggles in ethnic conflicts. Even in nations where such conflict is minimal, Nash warns, ethnicity remains a reservoir of turbulence in a world where power, wealth, and dignity are unevenly and illegitimately distributed.",
+"primary_location": {
+"landing_page_url": "https://bvbr.bib-bvb.de:443/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=001600233&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
+"source": {
+"display_name": null
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W4210297760",
+"title": "Early American Music and the Construction of Race",
+"publication_year": 2021,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1525/jams.2021.74.3.571",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rhae Lynn Barnes and Glenda Goodman"
+}
+},
+{
+"author": {
+"display_name": "Bonnie Bilyeu Gordon"
+}
+},
+{
+"author": {
+"display_name": "Maria M Ryan"
+}
+},
+{
+"author": {
+"display_name": "Candace Lea Bailey"
+}
+},
+{
+"author": {
+"display_name": "David F. Garcia"
+}
+},
+{
+"author": {
+"display_name": "Guthrie P. Ramsey"
+}
+},
+{
+"author": {
+"display_name": "Caitlin Marshall"
+}
+},
+{
+"author": {
+"display_name": "Sarah Eyerly"
+}
+}
+],
+"abstract": "An ideology of racial difference is baked into American music history. The staggering diversity of music heard in the sixteenth through nineteenth centuries, as waves of colonization, forced migration, enslavement, expulsion, and immigration brought different peoples into prolonged and often violent contact with each other, created lasting ideas and praxes of musical alterity. This holds true across genres and contexts. Native peoples and European colonists heard each other's music foremost as indicators of indelible difference and secondarily as signs of friendliness or danger. Enslavers perceived threats and conspiracy in African and African American singing, drumming, and dancing, and regulated against them. Belief in Euro-Americans' racial superiority found support in the pious and genteel repertoire that was popular among white citizens in the early United States. Nineteenth-century blackface minstrelsy, which promoted white supremacy and has been held up as a paragon of US musical ingenuity and US racism, reflects racialized musical fantasies, ideologies, and practices that had been coalescing for centuries. This colloquy aims to advance the conversation about music and the construction of race by foregrounding case studies of marginalized music makers in America before the advent of recorded sound. The prominence of the color line ca. 1900 has made recognizing the diversity and fluidity of prior American racializations difficult.2 Take the much-studied phenomenon of blackface minstrelsy: before the racially reductive Lost Cause narratives that erroneously reframed the Civil War as a valiant fight for states' rights (rather than the expansion of a white supremacist empire), before the legal and psychic perversions of Jim Crow, before the racialized market segmentation of the recording industry and the incomplete triumphs of the Civil Rights Movement, there was a pan-racial and ethnic minstrel culture in the sheet music, newspaper advertisements, sporting print culture, broadsheets, and commercial photography that constituted the era's mass media.3 In their live performances, minstrel troupes burlesqued in blackface, redface, and yellowface to exert social control not only by playing off against each other caricatures of Black Americans, Chinese Americans, and Indigenous peoples, but also by deploying gender-bending stereotypes while mocking Irish, German, Italian, and Jewish Americans.4 Recognizing minstrelsy's broader stakes helps to reframe the horrors of the Jim Crow era as part of America's \"Greater Reconstruction,\" a term that captures the coincident traumas of the US imperial project of westward expansion and racial exclusion, including the Chinese Exclusion Act (1882), the annexation of the Kingdom of Hawai'i (1898), and the mass murder and imprisonment of Native Americans in the reservation system following the Wounded Knee Massacre (1890). A limiting framework that retrospectively views much of American culture through a Black-white binary has prohibited scholars from grappling with the truly astounding range of racialized musics produced before the twentieth century. Dismantling the Black-white binary requires us to locate our discussion of music and race in the period prior to 1900. It also requires a geographic reorientation away from the coastal and urban United States, regions whose concert life and music publishing industries have received the lion's share of scholarly attention. This colloquy's geographic scope builds on important recent work on music and cultural history in the American West, along what is now the United States–Mexico border, the American South, and the Caribbean.5 Working from these regions, the essays that follow unpack myriad racial constructions by considering American music through Spanish, French, African, and Indigenous sources, languages, and lived experiences. Racial fantasy is a productive trope that brings together the disparate conversations about race that are engaged by this colloquy. The world-building power of the racial fantasy animates much of the history and historiography of race, racial representation, music, gender, class, and sexuality in American culture. \"Racial fantasy\" is related to Ronald M. Radano and Philip V. Bohlman's definition of the adjacent term \"racial imaginary.\"6 But whereas Radano and Bohlman emphasize ideological constructions, \"fantasy\" draws attention to the intersection of affect, desire, and power as expressed in both musical and embodied registers.7 As a tool of white supremacy and violent racism, racial fantasy pervaded the institutions and practices of American musical performance: laws, sonic conventions, set designs and costuming, and performance practices all helped to conjure an independent, white American national identity.8 Racialized forms of musicking admittedly provided sites for creative expression, community building, resistance, relief from the oppressive conditions of labor, joy, and pleasure. By the nineteenth century, for instance, racialized and ethnicized \"cheap amusements\" offered essential social sustenance to the laboring working class. But as numerous cultural historians have argued, these entertainments perpetuated racist caricatures and stereotypes while fleetingly suspending the moral stigma associated with the physical delights of music.9 Departing from this scholarship, the aspect of racial fantasy we wish to focus on is not the escapism of popular urban amusements, performances, and nightlife that gave a brief but pleasurable reprieve from the repressive social order imposed by urban reformers and employers, as well as by both mainstream Protestant family values that centered on protecting purity, and Jewish and immigrant communities' concerns about maintaining cultural traditions. Instead, we present racial fantasy as a framework that productively probes the pleasure, terror, joy, anxiety, humor, mourning, plotting, desire, longing, and ideas of purity or authenticity located in the musical minds and affective registers that shaped race culturally in the four centuries of intercultural encounter that preceded the twentieth century. Foregrounding the affective and ideological formations of racial fantasy invites us to peer beyond the material lives of historical actors, past where the paper trail ends, and gives scholars a tool for thinking beyond archival limitations. Our proposal, that scholars hear American music history through the filter of racial fantasy, grows from an innovative scholarly understanding of the role of fantasy in broader racial constructions and imaginings that emerged in the 1990s. Scholars of US culture such as Philip J. Deloria, Saidiya Hartman, Walter Johnson, Eric Lott, William J. Mahar, David Roediger, Michael Rogin, Jacqueline Rose, and Shane White and Graham White, and cultural critics like Greil Marcus, tackled histories of transgressive and paradoxical racial desires using fragmentary evidence that promoted racial caricature visually, musically, and in embodied performances.10 Focusing particularly on the nineteenth century, these scholars called attention to the ways in which white masculine fantasies fostered racial constructions that superseded class and ethnicity by enacting Black, Latinx, Asian, white, and Indigenous identities. These enactments took place in daily life, on the stage, and, crucially, in the explosion of printed mass multimedia, including sheet music, the circulation of which codified visual and musical stereotypes in the period before sound and film recording.11 In every part of the globe that was touched by minstrelsy, fantasies served to advance white male status. In the Americas broadly, and the United States in particular, racial fantasies helped to fashion a white identity that contained anxieties about domination and difference by projecting desires for racial and sexual conquest and transmutation.12Violence is key to racial fantasy. In the early nineteenth century, as the United States found its footing as a white nation-state on stolen land built with kidnapped labor, racial fantasy consolidated in popular culture, music, and theater as a nativist tool of mass media that aimed to subjugate, eliminate, or assimilate those who were not identified as white, all in the name of \"Americanization.\" Amid the overlapping forces of Indian Removal, manifest destiny, the slave market, and racial representation on the stage, music galvanized \"more rarified fantasies of what it meant to be a white man.\"13 White men could purchase fantasies not only in the form of sheet music and concert tickets, but by purchasing enslaved human beings who could be forced to perform for the rest of their lives, their musical efforts propelling forward a racist culture and political economy. Violent performances are everywhere in the historical record. Katrina Dyonne Thompson argues that long before the mass commercialization of the minstrel show, a product of the North, global tourists flocked to scenes of enslaved performance.14 (Some of those tourists included blackface superstars E. P. Christy and T. D. Rice, who stole elements of performances given by enslaved musicians.) The musical talent of kidnapped and enslaved violinist Solomon Northup, for instance, was harnessed and packaged in the human showroom to drive market value up while perpetuating the perverted fantasies that white enslavers held of themselves and of their own social mobility, benevolence, and mastery through seemingly genteel practices related to music, culture, and ownership.15 In such cases, we can recognize how the performance of racial fantasy co-constitutes structures of racial fantasy, with devastating real-world consequences.16Nineteenth-century historiography has, understandably, focused on the ramifications of white domination over Black people. But the Black-white binary would have been nonsensical to denizens of prior eras. When people from different regions were hurled together by colonialism, forced migration, and the slave trade, they also confronted differences in religion, living customs, grooming and dress, gender relations and child-rearing, musical practices and preferences, and literacy and record-keeping. Seeking to justify exploitative practices worldwide, Europeans and Euro-Americans conscripted these differences to build a racial ideology of which a \"natural\" human hierarchy was a central tenet, with those of western European descent at the top.17 On metropolitan stages, operas and plays elaborated this fantasy.18 In drawing rooms, affluent and propertied white American women and men asserted their cultural superiority by emulating European tastes.19 Yet ideas about white civilizational supremacy came into being alongside concrete evidence that Europeans' actual power hinged on relationships with non-European allies.20 These relationships were multilateral and vulnerable to reversal. When faced with the limits of what was possible by force, the fantasy of European supremacy made for an appealing ideological compensation for American settler colonists. Before there could be the nineteenth-century racial fantasy of white men's consuming desires, the fantasy of the eighteenth century had to construct the shield that reassured them that they were the most knowledgeable and influential people on earth, whatever the evidence to the contrary. This confidence became invaluable in the nineteenth century, bolstering the belief among white performers that mastering and authentically replicating the music of \"lesser races\" was possible. Paranoia and terror were building blocks of colonial racial fantasy for white settlers, who were frequently reminded just how noncompliant those they dominated and sought to dominate were.21 Time and again, the shared social space of settler colonialism and the plantocracy gave rise to conflict.22 Although colonists committed the most violence by far, reports of Native American attacks and Black rebellions fueled contagious conspiracies. These conspiracies demanded the clear articulation of racial difference in which music and noise were critical for drawing the spatial and cultural distinction between \"us\" and \"them.\"23 From drumming in the Stono Rebellion to ubiquitous reports of war whoops in frontier attacks, accounts of violence circulated by word of mouth and in print. The line between fantasy and realism was often blurred: what colonists heard, what they believed they heard, and what they believed one could hear all converged to create the \"savage slot\" by which white Americans defined themselves.24Colonialist depictions of non-European music across time periods employ language that expresses sonic alterity. In face-to-face colonial encounters, the insufficiency of notation to capture non-European music reflected the fragility and limitations of Western power and knowledge, descriptive primary sources often depicting music as indecipherable noise.25 Seventeenth-century New England colonists habitually referred to the sounds of Algonquian-speaking Indians as \"hideous\" and their singing as hard to describe.26 Encounters with a wider array of cultures did little to mitigate white listeners' biases in the nineteenth century: Martha Noyse Williams, wife of the US commissioner at Shantou, declared that \"[t]he noise of the [Chinese] performers, together with the clangor of their musical instruments\" almost drove her \"mad,\" rendering them so culturally abnormal, so foreign, that she could not make sense of them.27 Even unusually sympathetic and informed white listeners slipped into moments of incomprehension: abolitionist Lucy McKim compared the enslaved music she encountered on the Sea Islands to \"the singing of birds, or the tones of the Aeolian Harp,\" whose otherworldliness made it impossible to transcribe, an indictment often lobbed at nonwhite music heard in the the of racial fantasy as a is not the essays that follow for this the of which are often as and by scholars as and over American cultural history and its only they a historiography for to but they as a for conversations about this that are often up the of and these essays how of racial fantasy over the racial and colonial that came together in the sixteenth and centuries. with and time how racial difference in early European and also how those are perpetuated a between the and the of the Americas that has the from the of the and in the of about the New she the power of racial fantasy could a such as or a such as a for and but before that a in a of and such and for in the us that we live with the of early fantasies of As in her the of racial and fantasy also in the An encounter with a in a to into the violent of early nineteenth-century violence in particular, she the of enslaved women of with her own racialized and as a critical as a attention to the about enslaved musical practices has been or as a of the themselves are often and race also in which the of genteel social and archival into Black in the urban slave of the scholarly about the intersection of gender and Black she the to have been the of white that Black women the and and the music as white The fantasy of musical with was a in Black and David attention to the historical musical cultures of the American and West, by attention to the and musical history of the United States–Mexico the stakes of to sources from the eighteenth and nineteenth centuries to Latinx, and to and In the fantasy and that scholars in we such as and both of which a national that When we Indigenous and music histories the musical and political of the nineteenth century those and to their to and an set of P. that and violent family alongside for and the that in was in the that and the of Black a shield of as European racial fantasy was a racial fantasy in Black to themselves to what a form of to which have is European settler the could be a that in Native land for people of African the was and in by an where could be and also as a and of an racial fantasy, in that a place where and was The racial fantasy of in other forms and in her the representation of Native Americans on nineteenth-century US a racial fantasy of Native and Focusing on into of particularly in of the are clear between the to authenticity of blackface T. D. and E. P. which they from enslaved African American performers, and their to have Native from a to an with the mass Indigenous expulsion, has been up by theater brings to both the of this and the of the racial served as a for white by the Indigenous of racial fantasy has been to musics as that that a Native American work and colonial of music is the of and on their and on the how the Indigenous that has long been to white racial These on the of their music as music, the that is the for the in these essays recent the and community and attention to performance and practices that are part of the scholarly sources to the construction of race on the traumas of enslavement, physical violence both and and and sexual as well as the and violence of the forced of and the of and lives into caricatures and The essays in this colloquy the by with and archival sources, how as with a historical record. about archival and and how to to the and are not or has been or through the of literacy for and the of for compared to that which was the of the of their about and the material of and all histories than a that the essays in this colloquy to Seeking evidence in sources and and for about the musical past along and against the archival the in this colloquy and musical and that forward the for this colloquy us to hear what in and music of the and in the in the the the entertainments in and the that in the on on on in and the and that were for moments of These are music histories that are or alongside the of class and race that are the of global and sound. are histories that to be The long of a global and a racial across the United States. In in the than the physical of performance be of In a to as a In and off In an set on and in the In they off did not much American the of On in the of the who had for the into the American as a as an of the and as not In the for a national identity and culture, citizens of the found in the of a of the of the century, and a of an and who for manifest by was an with the In the century of American the between music and were European and heard their music as different from the music of people from In the century from to music at the of a that and its histories from non-European lives and at the of the it came to as a of of European in history and an of the the cultural of between history and In the of an in western European and with the located and as particularly human and noise as This from the historical to and in order to of contact and to emphasize sound as a part of the performance of early American that early American of race with and from the and It to an about of race in and with an to the But it is a to hear of the past and to from to through the of the and for the the of and that produced and settler and sound as in of is in this as a on a and as an to the early American The sixteenth century the of the as a of Western culture and the of the slave and the Protestant over the of the sixteenth century, historical associated in the of that converged and the of the of was the of the differences between and in the of a different that in a of to the The this as the the of music and race in early America requires racialized thinking prior to the century, which was by European the of in the of and it the of a of violence which whatever was In the and the was the of people of Europeans were by and of and and the which included the was of By the sixteenth century the and of the a place and up the of the European Western practices had to the history and and often the of early America is to to the between and the and between settler colonialism and the African slave it is to of was in a system of that than at the and that Black and people as as in white, was \"us\" and was to the role of sound in the history of early America and in the of America as a cultural and while this is not an to there is an important American have to as the and as the of American This the",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1525/jams.2021.74.3.571",
+"source": {
+"display_name": "Journal of the American Musicological Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W4413231129",
+"title": "StevenGrosby. 2022. Nations and Nationalism in World HistoryLondon: Routledge. 150 pp. £ 35.99 (pbk) £ 130 (hdb)",
+"publication_year": 2025,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1111/nana.13119",
+"type": "book-review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eric Storm"
+}
+}
+],
+"abstract": "Global overviews of the history of nationalism are rare. Eric Hobsbawm's Nations and Nationalism since 1780 (1990), based on a series of lectures, still represents the modernist consensus as it arose in the last decades of the twentieth century. Since then only radical antimodernist authors have taken up the challenge. The first was Azar Gat, a political scientist who in 2013 published Nations: The Long History and Deep Roots of Political Ethnicity and Nationalism. In order to substantiate his argument that people tend to solidarize with people that are genetically related, he provides a somewhat one-sided overview of four thousand years of human history. Steven Grosby's Nations and Nationalism in World History now adds a short overview with an equally radical antimodernist message. Grosby is emeritus professor of Religion at Clemson University and his research focuses on biblical history and the intersection between religion and nationalism. About two decades ago this expert on the Ancient Near East was already selected—quite surprisingly—to write the volume on nationalism in OUP's A Very Short Introduction series. In his new booklet Grosby again defends a strong anti-modernist position, which he develops in two theoretical chapters and a lengthy conclusion. Consequently, the space available for a global chronological overview is limited, and the chapters on nations in Antiquity, the Middle Ages and the Modern Era are covered in less than eighty pages in total. His main point is to prove that nations have always existed. Grosby does argue that the rise of modernity—with the invention of new means of mass communication, the rapid extension of the infrastructure, the introduction of national citizenship and the adoption of compulsory education—has brought profound changes. However, he largely passes over the decisive modernist turning points, such as the birth of the nation-state during the Age of Revolution or the invention of nationalist ideology in the Romantic era. Although Grosby does not adopt Gat's sociobiological approach, he asserts that the concept of ‘nation’ is useable as a transhistorical category. He recognizes that cultures in earlier times were not uniform. Still he argues that relatively homogenous nations already existed two thousand years before Christ. In his chapter on Antiquity he discusses—among others—the Assyrians, Israelites and Iranians, while French, Scots, Sinhalese, Vietnamese and Koreans figure in the chapter on the Middle Ages. He defines the nation as ‘a social relation of a relatively extensive, yet bounded territorial community of kinship’ (p.23). Thus, a nation has a distinct territory, common traditions and institutions which persist over several generations. Their members profess loyalty to their land and, in most cases, have their own language and religion. Their territories have stable borders and often they also possess common legal codes and economic regulations. Although Grosby admits that many premodern states were empires with universalist pretentions, nations—or nationally defined states—also had a prominent role in the long history of humankind. All this implies that Grosby has adopted a nationalist definition of the nation, projecting it back into the distant past. He uncritically employs the Romantic conception of the nation as a Volk, with its own organically grown language and culture as a starting point. Nevertheless, there are some 7000 spoken languages today and only a limited number of these linguistic communities have their own state, let alone clear geographical boundaries. Grosby does not discuss the dominance of multilinguism throughout most of human history, nor reflect on the often purposeful construction of national languages during the modern era. Moreover, as Pietro Bortone has recently shown in his magnificent Language and Nationality (2022), the relationship between language and culture is at best tenuous. In addition, Grosby adopts a holistic approach to culture, interpreting it as a unique set of values and practices. This is at odds with most anthropologists today who recognize that societies consist of overlapping transnational networks, where cultural hybridization is the norm. Moreover, the literature Grosby uses is often rather dated. Any reference to fresh, ground-breaking interpretations by, for instance, Rogers Brubaker, Andreas Wimmer or Siniša Malešević is missing, while the author overlooks ambitious comparative studies on Europe or Southeast Asia. Grosby also ignores recent scholarship on the conceptual history of the nation, which shows that the meaning and interpretation of nationhood has shifted profoundly over time. Even though this book provides fascinating information on specific little known cases, especially from the more distant past, it cannot be considered an up-to-date critical examination of the role of nationalism in world history.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/nana.13119",
+"source": {
+"display_name": "Nations and Nationalism"
+}
+}
+}
+]
+}

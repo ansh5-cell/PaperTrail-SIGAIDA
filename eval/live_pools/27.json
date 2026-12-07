@@ -1,0 +1,1058 @@
+{
+"question": "How does caste shape schooling and occupational choices in India?",
+"terms": [
+"caste",
+"shape",
+"schooling",
+"occupational",
+"choices",
+"india"
+],
+"required": [
+"caste",
+"shape",
+"schooling",
+"occupational",
+"choices",
+"india"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W2094095348",
+"title": "Traditional Institutions Meet the Modern World: Caste, Gender, and Schooling Choice in a Globalizing Economy",
+"publication_year": 2006,
+"cited_by_count": 756,
+"doi": "https://doi.org/10.1257/000282806779468607",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kaivan D. Munshi"
+}
+},
+{
+"author": {
+"display_name": "Mark Richard Rosenzweig"
+}
+}
+],
+"abstract": "This paper addresses the question of how traditional institutions interact with the forces of globalization to shape the economic mobility and welfare of particular groups of individuals in the new economy. We explore the role of one such traditional institution—the caste system—in shaping career choices by gender in Bombay using new survey data on school enrollment and income over the past 20 years. We find that male working-class—lower-caste—networks continue to channel boys into local language schools that lead to the traditional occupation, despite the fact that returns to nontraditional white-collar occupations rose substantially in the 1990s, suggesting the possibility of a dynamic inefficiency. In contrast, lower-caste girls, who historically had low labor market participation rates and so did not benefit from the network, are taking full advantage of the opportunities that became available in the new economy by switching rapidly to English schools.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1257/000282806779468607",
+"source": {
+"display_name": "American Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W2922125890",
+"title": "A dynamic model of personality, schooling, and occupational choice",
+"publication_year": 2020,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.3982/qe890",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Petra Todd"
+}
+},
+{
+"author": {
+"display_name": "Weilong Zhang"
+}
+}
+],
+"abstract": "This paper develops a dynamic model of schooling and occupational choices that incorporates personality traits, as measured by the “big five” traits. The model is estimated using the HILDA dataset from Australia. Personality traits are found to play an important role in explaining education and occupation choices over the lifecycle. Results show that individuals with a comparative advantage in schooling and white‐collar work have, on average, higher cognitive skills and higher personality trait scores. Allowing personality traits to evolve with age and with schooling proves to be important to capturing the heterogeneity in how people respond to educational policies. The estimated model is used to evaluate two education policies: compulsory senior secondary school and a 50% college tuition subsidy. Both policies increase educational attainment and also affect personality traits.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3982/qe890",
+"source": {
+"display_name": "Quantitative Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2130521572",
+"title": "Caste and Occupational Structure in Central India",
+"publication_year": 1962,
+"cited_by_count": 40,
+"doi": "https://doi.org/10.2307/2572916",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Edwin D. Driver"
+}
+}
+],
+"abstract": "Interview data lend little support to the view that the caste system obstructs occupational change in India. lntergenerational mobility is frequent among rural and urban castes but it is generally confined to occupations of similar rank. Hence, mobility has a negligible effect upon the traditional association between positions in the caste and occupational hierarchies. This association is attributable to differences among castes in educational attainment.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2572916",
+"source": {
+"display_name": "Social Forces"
+}
+}
+},
+{
+"id": "https://openalex.org/W1535447831",
+"title": "Schooling in India: Effects of Gender and Caste",
+"publication_year": 2007,
+"cited_by_count": 10,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M. Gail Hickey"
+}
+},
+{
+"author": {
+"display_name": "Mary Stratton"
+}
+}
+],
+"abstract": "Despite India’s free and compulsory education plan for all children up to the age of 14, a signifi cant percentage of rural Indian children do not complete school. A great majority of these unschooled children are girls. Th is article explores possible political, social, and economic explanations for the Asian Indian girl-child’s non-participation in formal schooling through immigrants’ narratives, educational reports, and fi rsthand observation in an Indian rural primary school. Analysis of data indicates class, caste, and gender socialization each contribute to the issue explored. Th e authors compare schooling issues faced by Asian Indian females to those experienced by American females, and suggest Asian Indian females may benefi t from access to privately sponsored schools designed with needs of the local population in mind.",
+"primary_location": {
+"landing_page_url": "http://opus.ipfw.edu/educat_facpubs/144",
+"source": {
+"display_name": "Opus: Research & Creativity (Indiana University – Purdue University Fort Wayne)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2124321032",
+"title": "Advocacy networks, choice and private schooling of the poor in India",
+"publication_year": 2010,
+"cited_by_count": 131,
+"doi": "https://doi.org/10.1111/j.1471-0374.2010.00291.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Geetha B. Nambissan"
+}
+},
+{
+"author": {
+"display_name": "Stephen J. Ball"
+}
+}
+],
+"abstract": "This article is about the flows of rhetorics and discourses, particularly those that advocate choice and private schooling, and the role that transnational advocacy networks play in managing and driving these flows. We explore a set of network relations between advocacy groups in the UK and the USA and local ‘choice’ advocates in India, and some of the emerging impacts of local and transnational advocacy on the politics of education and education policy in India. The network advocates school choice and private schooling as solutions to the problem of achieving universal, high‐quality primary education. Individual policy entrepreneurs are active in making these connections and circulating ideas. A complex of funding, exchange, cross‐referencing, dissemination and mutual sponsorship links the Indian choice and privatization advocacy network, and connects it to other countries in a global network for neoliberalism.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1471-0374.2010.00291.x",
+"source": {
+"display_name": "Global Networks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2113046903",
+"title": "AN ESTIMABLE DYNAMIC GENERAL EQUILIBRIUM MODEL OF WORK, SCHOOLING, AND OCCUPATIONAL CHOICE*",
+"publication_year": 2005,
+"cited_by_count": 147,
+"doi": "https://doi.org/10.1111/j.0020-6598.2005.00308.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Donghoon Lee"
+}
+}
+],
+"abstract": "This article develops and estimates a dynamic general equilibrium overlapping‐generations model of career decisions. The model is fit to data on life cycle employment, schooling, and occupation decisions and on life cycle labor earnings, within and between cohorts observed in the United States between 1968 and 1993. Based on the estimates of the model, the impact of cohort size on skill prices and the general equilibrium effect of a tuition subsidy are assessed.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.0020-6598.2005.00308.x",
+"source": {
+"display_name": "International Economic Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W4250512377",
+"title": "Caste, Colonialism and Schooling: Education in British India",
+"publication_year": 2012,
+"cited_by_count": 11,
+"doi": "https://doi.org/10.2139/ssrn.2087140",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Latika Chaudhary"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2139/ssrn.2087140",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W2133188704",
+"title": "Sex, Schooling, and Occupational Status",
+"publication_year": 1980,
+"cited_by_count": 421,
+"doi": "https://doi.org/10.1086/227281",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "William H. Sewell"
+}
+},
+{
+"author": {
+"display_name": "Robert M. Hauser"
+}
+},
+{
+"author": {
+"display_name": "Wendy C. Wolf"
+}
+}
+],
+"abstract": "Based on data from an 18-year follow-up of Wisconsin high school seniors, this paper describes the process of occupational achievement among men and women from labor market entry to mid-life. In contrast to several earlier studies, there are marked sex differences in the acquisition and maintenance of occupational status. The effect of post high school education on the status of first jobs is twice as great among men as among women, and the effect of the status of first jobs on that of current jobs is one-third greater among men than among women. Men gain an average of nine points on the Duncan scale betweentheir first civilian jobs and their jobs at age 36, but women lose an average of more than two points on the Duncan scale. At the same time, sex differences in occupational attainment are not all disadvantageous to women. First jobs of women are six points higher in status on the average than first jobs of men, and when the status of first jobs is controlled, the continuing influence of schooling on occupational status is twice as great among women as among men. Consequently, as others have also found, the total effects of schooling on the occupational statuses of women and men are the same at mid-life. Among the minority of women who remain childless, the process of occupational attainment is more similar to that among men.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/227281",
+"source": {
+"display_name": "American Journal of Sociology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2486562153",
+"title": "Identity Choice and Caste Ideology in Contemporary South India",
+"publication_year": 1977,
+"cited_by_count": 59,
+"doi": "https://doi.org/10.1515/9783110807752.393",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Steve Barnett"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1515/9783110807752.393",
+"source": {
+"display_name": "Mouton eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4388941668",
+"title": "Caste and schooling in professional cricket in India and England",
+"publication_year": 2023,
+"cited_by_count": 2,
+"doi": "https://doi.org/10.1007/s40847-023-00290-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Vani Kant Borooah"
+}
+}
+],
+"abstract": "This paper’s theme is about opportunities in cricket—offered and denied. It discusses opportunities offered systemically to members of certain groups and denied to those who belong to other groups. In India, this takes the form of a person’s caste to which a person is born; in England, the type of school that one attended is relevant; and in South Africa, skin colour plays an important role in determining one’s chances of playing representative cricket. It is very easy to underestimate the importance of opportunities in sculpting sporting success by, instead, ascribing success to a sportsperson’s talent and natural gifts.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s40847-023-00290-9",
+"source": {
+"display_name": "Journal of Social and Economic Development"
+}
+}
+},
+{
+"id": "https://openalex.org/W2051745230",
+"title": "Caste in Modern India",
+"publication_year": 1957,
+"cited_by_count": 168,
+"doi": "https://doi.org/10.2307/2941637",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "M. N. Srinivas"
+}
+}
+],
+"abstract": "IT IS my aim in this essay' to marshal evidence to show that during the last century or more, the institution of caste has found new fields of activity. The manner in which the British transferred political power to the Indians enabled caste to assume political functions. In independent India, the provision of constitutional safeguards to the backward sections of the population, especially the Scheduled Castes and Tribes, has given a new lease of life to caste. It is hardly necessary to add that this contrasts with the aim of bringing about a casteless and classless society which most political parties, including the Indian National Congress, profess. The political system of pre-British India was characterized by clear territorial cleavages marking off the territory of one chieftain or raja from the territories of others. Usually, above the chieftain or the raja, there was the viceroy of an emperor or the emperor himself, and below the chief were the headmen of single villages. The boundaries of a chief's or raja's domain were mobile, being subject to expansion or contraction depending upon the military prowess of the chief vis-a-vis other chiefs, and also upon the firmness with which the viceroy or emperor exercised his control. However, while the boundaries were mobile over a period of time, at any single moment they constituted effective barriers between people living in different chiefdoms. Such a political system naturally imposed severe limits on the horizontal extension of caste ties. In short, political frontiers determined the effective, if not the maximum, social space of each caste living within them.2 The fact that over a period of time the boundaries were mobile meant that cultural ties frequently cut across the existing political boundaries. The coincidence of the cultural and political frontiers, a principle which is explicitly recognized in the Report of the States Reorganization Commission, is, on the whole, a new event in Indian history. A natural consequence of the territorial limits imposed by the political system on the horizontal tendency of castes was the stimulus it gave to castes living in an area to co-operate with each other. Occupational specialization stressed this",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2941637",
+"source": {
+"display_name": "The Journal of Asian Studies"
+}
+}
+},
+{
+"id": "https://openalex.org/W1988318918",
+"title": "When schooling fails: Young men, education and low–caste politics in rural north India",
+"publication_year": 2005,
+"cited_by_count": 117,
+"doi": "https://doi.org/10.1177/006996670503900101",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Craig Jeffrey"
+}
+},
+{
+"author": {
+"display_name": "Patricia M. Jeffery"
+}
+},
+{
+"author": {
+"display_name": "Roger Jeffery"
+}
+}
+],
+"abstract": "Scholarly discussions of formal education in the global South are increasingly moving away from a narrow focus on human capital to consider the meanings that people attach to ‘being educated’. This article advances current debates on the social construction of educational value in South Asia by examining how educated Chamar (Dalit) young men reflect on their education in the face of poor occupational outcomes. Since the 1960s, Dalits’ investment in formal education in rural Uttar Pradesh (UP) has seen a marked rise, in part through emulation of higher castes. The pro–Dalit Bahujan Samaj Party (BSP) has also been instrumental in promoting a vision of empowerment through formal education and entry into white–collar employment. Our research in rural Bijnor district suggests that the most recent generation of high school and college graduates amongst the Chamars has failed to find salaried employment. Some young men respond to this exclusion by reaffirming their faith in the BSP's model of progress and establishing them–selves as local political figures (netas). Other young men voice a growing alienation from the BSP's vision of empowerment and speak of themselves as people ‘trapped’ by education. Nevertheless, both these sets of young men continue to value education as a source of ‘cultural distinction’, sign of their ‘modern’ status, and means of challenging caste–based notions of difference.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/006996670503900101",
+"source": {
+"display_name": "Contributions to Indian Sociology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1522480952",
+"title": "Caste, Colonialism and Schooling",
+"publication_year": 2015,
+"cited_by_count": 7,
+"doi": "https://doi.org/10.4324/9781315771083-10",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Latika Chaudhary"
+}
+}
+],
+"abstract": "This chapter briefly reviews colonial policy, describes the broad patterns on enrolment and literacy, and discusses how policy interacted with local conditions to influence the trajectory of Indian education. Although primary school enrolment was low in British India, secondary school enrolment was comparable to developed countries. The first Quinquennial Report on the Progress of Education in India was released in 1886-1887 and subsequent Quinquennial Reports were published up until 1947. This chapter illustrates the low rates of primary school enrolment and literacy. To assess returns without individual data, people begin with wages of postmen and primary school teachers as post-literacy wages. The presence of numerous castes and religions combined with the hierarchal divisions in Indian society seriously undermined private and public attempts to expand basic education. Despite the small gains in enrolment, literacy was stagnant for most of the period. Simple calculations illustrate that returns to literacy were perhaps not as low as qualitative accounts argue.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4324/9781315771083-10",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W4281774420",
+"title": "Caste, space, and schooling in nineteenth century South India",
+"publication_year": 2022,
+"cited_by_count": 3,
+"doi": "https://doi.org/10.1080/14733285.2022.2080528",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Divya Kannan"
+}
+}
+],
+"abstract": "This paper examines the spatial and temporal dimensions of varied schooling agendas for poor and oppressed caste children and adults in the princely state of Travancore in nineteenth-century colonial south India. Schools became socially contested and politically charged spaces in which various subaltern castes, particularly the Dalits and Nadars, articulated a new language of social and religious self-fashioning. British Protestant missionaries played a crucial role in provoking these imaginations and yet, the joint workings of caste and racial prejudices resulted in ambivalent cultural encounters in the educational landscape. Caste was central to these contestations and negotiations in making modern child subjectivities and tended to produce new forms of inequality and reproduce existing ones. I argue that schooling campaigns for the poor resulted in the perpetuation of hierarchised, caste-inflected norms of childhood and produced multiple marginal children in local society. This paper draws upon British Protestant missionary archives to highlight the unstable and violent geographies in which children of subaltern castes navigated the sphere of modern schooling in colonial Travancore and the constitutive function of schools in the making of marginal childhoods.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/14733285.2022.2080528",
+"source": {
+"display_name": "Children s Geographies"
+}
+}
+},
+{
+"id": "https://openalex.org/W2118266767",
+"title": "Caste and Entrepreneurship in India",
+"publication_year": null,
+"cited_by_count": 116,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Lakshmi Shankar Iyer"
+}
+},
+{
+"author": {
+"display_name": "Tarun Khanna"
+}
+},
+{
+"author": {
+"display_name": "Ashutosh Varshney"
+}
+}
+],
+"abstract": "It is now widely accepted that the lower castes have risen in Indian politics. Has there been a corresponding change in the economy? Using comprehensive data on enterprise ownership from the Economic Census of 1990, 1998 and 2005, this paper shows there are substantial caste differences in entrepreneurship across India. The scheduled castes and scheduled tribes are significantly under-represented in the ownership of enterprises and the share of the workforce employed by them. These differences are widespread across all states, have decreased very modestly between 1990 and 2005, and cannot be attributed to broad differences in access to physical or human capital. The authors acknowledge the comments of an anonymous referee.",
+"primary_location": {
+"landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.661.6173",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2125797948",
+"title": "Caste, Inequality, and Poverty in India",
+"publication_year": 2005,
+"cited_by_count": 279,
+"doi": "https://doi.org/10.1111/j.1467-9361.2005.00284.x",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Vani Kant Borooah"
+}
+}
+],
+"abstract": "This paper analyses inequality and poverty in India within the context of caste‐based discrimination. It does so by decomposing the difference between (caste) Hindu and Scheduled Caste (SC) and Scheduled Tribe (ST) households in: their average household incomes; their probabilities of being in different income percentiles; their probabilities of being at different levels of poverty into: a “discrimination effect”, which stems from the fact that a household's income level, into which its (income‐generating) profile translates, depends on whether it is SC/ST; an “attributes (or residual) effect” which stems from the fact that there are systematic differences between SC/ST and Hindu households in their (income‐generating) profiles. The results, based on unit record data for 28,922 households, showed that at least one‐third of the average income/probability differences between Hindu and SC/ST households was due to the “unequal treatment” of the latter.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1111/j.1467-9361.2005.00284.x",
+"source": {
+"display_name": "Review of Development Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385873791",
+"title": "Caste, space, and schooling in nineteenth century South India",
+"publication_year": 2023,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.4324/9781003431527-9",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Divya Kannan"
+}
+}
+],
+"abstract": "This paper examines the spatial and temporal dimensions of varied schooling agendas for poor and oppressed caste children and adults in the princely state of Travancore in nineteenth-century colonial south India. Schools became socially contested and politically charged spaces in which various subaltern castes, particularly the Dalits and Nadars, articulated a new language of social and religious self-fashioning. British Protestant missionaries played a crucial role in provoking these imaginations and yet, the joint workings of caste and racial prejudices resulted in ambivalent cultural encounters in the educational landscape. Caste was central to these contestations and negotiations in making modern child subjectivities and tended to produce new forms of inequality and reproduce existing ones. I argue that schooling campaigns for the poor resulted in the perpetuation of hierarchised, caste-inflected norms of childhood and produced multiple marginal children in local society. This paper draws upon British Protestant missionary archives to highlight the unstable and violent geographies in which children of subaltern castes navigated the sphere of modern schooling in colonial Travancore and the constitutive function of schools in the making of marginal childhoods.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.4324/9781003431527-9",
+"source": {
+"display_name": "Routledge eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3124958829",
+"title": "Is Caste Destiny? Occupational Diversification among Dalits in Rural India",
+"publication_year": 2016,
+"cited_by_count": 37,
+"doi": "https://doi.org/10.1057/s41287-016-0011-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ira N. Gang"
+}
+},
+{
+"author": {
+"display_name": "Kunal Sen"
+}
+},
+{
+"author": {
+"display_name": "Myeong‐Su Yun"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1057/s41287-016-0011-1",
+"source": {
+"display_name": "European Journal of Development Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W2314716382",
+"title": "Mother's Occupational Status and Children's Schooling",
+"publication_year": 1994,
+"cited_by_count": 263,
+"doi": "https://doi.org/10.2307/2096230",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Matthijs Kalmijn"
+}
+}
+],
+"abstract": "After a long tradition of research on the intergenerational mobility of men, stratification studies in the late 1970s and 1980s began to include women in their analyses. Most studies, however, still rely primarily on characteristics of fathers to measure family background status. Using a large national cross-sectional data set, this study describes the influence of mother's occupational status on children's educational attainment. I compare the strengths of maternal and paternal influences and use birth cohorts to examine whether the relative influence of mothers has changed. The main findings are: Maternal occupational status has a strong effect on schooling, this effect is independent of father's education and occupation, it persists through the schooling career, and it is as important for sons as for daughters. Some evidence suggests that the influence of mother's occupation has increased while the influence of father's occupation has decreased. In contrast, mother's education has always been as important as father's education. In general, the findings underscore the positive effects of maternal labor force participation on child outcomes through the high-status jobs many married women now hold. At the same time, this study suggests that the independent influence of mother's socioeconomic status may lead to an accumulation of educational advantages and disadvantages in subsequent generations, possibly reducing the intergenerational mobility of families.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/2096230",
+"source": {
+"display_name": "American Sociological Review"
+}
+}
+},
+{
+"id": "https://openalex.org/W3114587467",
+"title": "Education, caste and occupational differentials in fertility in India",
+"publication_year": 2020,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.48088/ejg.k.sun.11.1.37.57",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kalyan Sundar Som"
+}
+},
+{
+"author": {
+"display_name": "Ramesh P. MISHRA"
+}
+}
+],
+"abstract": "This study analyses the impact of four prominent factors (education, caste, occupation and development) on fertility in India. The study has also analysed the spatial variations of TFR in India. This spatial analysis also helps in identifying the impact of fertility on Development in India. Present study estimates fertility from census that covers all the reproductive age-women, and it does not allow any chance of sample error; this method has also adopted by UNFPA. Logistic regression analysis used to understand the impact of education, caste and occupation on fertility. Co-relation matrix and regression analysis used to determine the relation between TFR, IMR and Development. In India, West Bengal (2.41) state has the least fertility rate while Jammu and Kashmir (4.70) has highest one. Southern states have lower fertility along with Eastern states while North-east and central states have recorded high fertility. Women who have passed above secondary school of education give a prominent impact on fertility reduction in comparison to illiterate, primary and middle school passed. Marginal workers have very high fertility compare to main workers due to their feeling of insecurity in earnings and they increase number of child counted as gross family income.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.48088/ejg.k.sun.11.1.37.57",
+"source": {
+"display_name": "European Journal of Geography"
+}
+}
+},
+{
+"id": "https://openalex.org/W3070323385",
+"title": "Caste and Capitalism in Colonial India",
+"publication_year": 1994,
+"cited_by_count": 225,
+"doi": "https://doi.org/10.1525/9780520376533",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "David West Rudner"
+}
+}
+],
+"abstract": "David Rudner's richly detailed ethnographic and historical analysis of a South Indian merchant-banking caste provides the first comprehensive analysis of the interdependence among Indian business practice, social organization, and religion. Exploring noncapitalist economic formations and the impact of colonial rule on indigenous commercial systems, Rudner argues that caste and commerce are inextricably linked through formal and informal institutions. The practices crucial to the formation and distribution of capital are also a part of this linkage. Rudner challenges the widely held assumptions that all castes are organized either by marriage alliance or status hierarchy and that caste structures are incompatible with the \"rational\" conduct of business.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1525/9780520376533",
+"source": {
+"display_name": "University of California Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W2032014665",
+"title": "Occupational Choice and the Process of Development",
+"publication_year": 1993,
+"cited_by_count": 3873,
+"doi": "https://doi.org/10.1086/261876",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Abhijit Banerjee"
+}
+},
+{
+"author": {
+"display_name": "Andrew F. Newman"
+}
+}
+],
+"abstract": "This paper models economic development as a process of institutional transformation by focusing on the interplay between agents' occupational decisions and the distribution of wealth. Because of capital market imperfections, poor agents choose working for a wage over self-employment, and wealthy agents become entrepreneurs who monitor workers. Only with sufficient inequality, however, will there be employment contracts; otherwise, there is either subsistence or self-employment. Thus, in static equilibrium, the occupational structure depends on distribution. Since the latter is itself endogenous, we demonstrate the robustness of this result by extending the model dynamically and studying examples in which initial wealth distributions have long-run effects. In one case the economy develops either widespread cottage industry (self-employment) or factory production (employment contracts), depending on the initial distribution; in the other example, it develops into prosperity or stagnation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/261876",
+"source": {
+"display_name": "Journal of Political Economy"
+}
+}
+},
+{
+"id": "https://openalex.org/W1995056803",
+"title": "Caste in India and the United States",
+"publication_year": 1960,
+"cited_by_count": 210,
+"doi": "https://doi.org/10.1086/222839",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Gerald Duane Berreman"
+}
+}
+],
+"abstract": "Caste in defined in such a way as to be useful cross-culturally. Comparison of race relations in the southern United States and relations between the untouchables and other castes in India demonstrates that the two systems are closely similar in operation despite differences of content. Low-caste status in India, as in America, is actively resented. Research emphasis upon the realities of structure and process as revealed by cross-cultural studies of caste interaction is more likely to lead to useful generalizations about this kind of social stratification and intergroup relations than is the more conventional emphasis upon differences of cultural content.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1086/222839",
+"source": {
+"display_name": "American Journal of Sociology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1974400766",
+"title": "Caste in India",
+"publication_year": 1951,
+"cited_by_count": 58,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "J. H. Hutton"
+}
+}
+],
+"abstract": "THIS very important contribution to the study of caste consists of 174 folio pages of typescript, of which the last 85 constitute the bibliography proper, the first 89 constituting introductory matter, including an eassy on Some Aspects of Hindu Caste which is perhaps more important even than the bibliography, and that in spite of a number of errors and omissions. FOr example, it is stated (p. 25) that there is no alphabetical index for the castes of Bombay on the lines laid down in the 1901 census, but Enthoven's (1920) Tribes and Castes of Bombay (No. 99 in the bibliography) was the outcome of the work of compilation started in 1901 ; meanwhile, the Baroda State issued in 1912 a glossary of Castes, Tribes and Races in the Baroda State, compiled by G. H. Desai, which covers the bulk of the castes to be found in the Bombay Province, but does not seem to appear in the bibliography. In any event, the author does not seem to appreciate the extreme difficulty of preparing an accurate return of caste from people of whom a considerable proportion have a definite interest in misrepresenting their real status. Again, castes scarcely ever claim an origin in a common ancestor; to describe pravara as an extension of the lineage is in a sense correct but very inadequate ; 'caste-marks' painted on the forehead refer not to the caste of the individual wearing them but to his religious sect; the comparison with the United States and the interpretation of the rigidity of caste distinctions as based on the colour bar in India are extremely doubtful, as is the fanciful identification of different varna with different races. The Aryan-speaking invaders contained Kshatriya, Brahman and Vaishya within their Own ranks, though they doubtless recruited from indigenous invaders and incorporated later ones like the Scythians and Huns. An inadequate knowledge of India is glaringly betrayed by a writer who speaks of the monsoon as falling in the winter to the east of Benares and prevailing in the summer to the west of that town. Caste in India A Bibliography. Compiled by William H. Gilbert. Pp. 174. (Washington, D.C. : Government Printing office, 1948.)",
+"primary_location": {
+"landing_page_url": "https://www.nature.com/articles/163548a0.pdf",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W13990452",
+"title": "Schooling and Occupational Destination in India and Brazil",
+"publication_year": 2010,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Geraint Johnes"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://eprints.ncrm.ac.uk/id/eprint/1447/",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W3123719874",
+"title": "A Dynamic Model of Personality, Schooling, and Occupational Choice",
+"publication_year": 2018,
+"cited_by_count": 1,
+"doi": "https://doi.org/10.2139/ssrn.3274667",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Petra Todd"
+}
+},
+{
+"author": {
+"display_name": "Weilong Zhang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2139/ssrn.3274667",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W4407251622",
+"title": "Caste Inequality in Occupational Exposure to Heat Waves in India",
+"publication_year": 2025,
+"cited_by_count": 17,
+"doi": "https://doi.org/10.1215/00703370-11803010",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Arpit Shah"
+}
+},
+{
+"author": {
+"display_name": "Sneha Thapliyal"
+}
+},
+{
+"author": {
+"display_name": "Anish Sugathan"
+}
+},
+{
+"author": {
+"display_name": "Vimal Kant Mishra"
+}
+},
+{
+"author": {
+"display_name": "Deepak V. Malghan"
+}
+}
+],
+"abstract": "India is a leading global hot spot for extreme heat waves induced by climate change. The social demography of India is centered on its caste hierarchy rooted in endogamous occupational groups. We investigate the association between caste and climate inequality by studying occupational exposure during the 2019 and 2022 heat waves. We combine high spatiotemporal resolution heat stress information from satellite imagery with a large nationally and regionally representative labor force survey with rich socioeconomic and demographic information (n > 100,000 individuals). The slope of the heat stress dose-workhours curve corresponding to the marginalized caste groups is between 25% and 150% steeper than that for dominant caste groups for UTCI (Universal Thermal Climate Index) thresholds between 26°C and 35°C. Our models control for other economic-demographic confounders, including age, gender, education, and economic status, besides political-geographic controls and fixed effects. Our robust evidence for the association between caste identity and exposure to heat stress shows why adaptation and mitigation plans in India must account for the hierarchical social order characterized by the \"division of laborers\" along caste lines rather than the mere division of labor. Methodologically, our analysis demonstrates the utility of pairing satellite imagery and detailed demographic data.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1215/00703370-11803010",
+"source": {
+"display_name": "Demography"
+}
+}
+},
+{
+"id": "https://openalex.org/W7005454962",
+"title": "Religion, caste, and politics in India",
+"publication_year": 2011,
+"cited_by_count": 188,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christophe Jaffrelot"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://kclpure.kcl.ac.uk/portal/en/publications/ca8b6676-0113-47fc-91e1-01744662edf9",
+"source": {
+"display_name": "Research Portal (King's College London)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2000619960",
+"title": "Are there Castes in India?",
+"publication_year": 1973,
+"cited_by_count": 54,
+"doi": "https://doi.org/10.1080/03085147300000004",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Claude Meillassoux"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/03085147300000004",
+"source": {
+"display_name": "Economy and Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W3184511723",
+"title": "The Caste of Merit: Engineering Education in India",
+"publication_year": 2019,
+"cited_by_count": 420,
+"doi": "https://doi.org/10.4159/9780674243477",
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ajantha Subramanian"
+}
+}
+],
+"abstract": "Just as Americans least disadvantaged by racism are most likely to call their country post‐racial, Indians who have benefited from upper-caste affiliation rush to declare their country a post‐caste meritocracy. Ajantha Subramanian challenges this belief, showing how the ideal of meritocracy serves the reproduction of inequality in Indian education.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4159/9780674243477",
+"source": {
+"display_name": "Harvard University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W3125785956",
+"title": "A Dynamic Model of Personality, Schooling, and Occupational Choice",
+"publication_year": 2019,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.17863/cam.37453",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Petra Todd"
+}
+},
+{
+"author": {
+"display_name": "Weilong Zhang"
+}
+}
+],
+"abstract": "This paper develops a dynamic model of schooling and occupational choices that incorporates personality traits, as measured by the “big five” traits. The model is estimated using the HILDA dataset from Australia. Personality traits are found to play an important role in explaining education and occupation choices over the lifecycle. Results show that individuals with a comparative advantage in schooling and white‐collar work have, on average, higher cognitive skills and higher personality trait scores. Allowing personality traits to evolve with age and with schooling proves to be important to capturing the heterogeneity in how people respond to educational policies. The estimated model is used to evaluate two education policies: compulsory senior secondary school and a 50% college tuition subsidy. Both policies increase educational attainment and also affect personality traits.",
+"primary_location": {
+"landing_page_url": "https://www.econ.cam.ac.uk/sites/default/files/publication-cwpe-pdfs/cwpe1912.pdf",
+"source": {
+"display_name": "RePEc: Research Papers in Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2144654445",
+"title": "Schooling and Occupational Choice in Nineteenth-Century America",
+"publication_year": 1989,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1017/s0022050700008081",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Ali I. Saad"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s0022050700008081",
+"source": {
+"display_name": "The Journal of Economic History"
+}
+}
+},
+{
+"id": "https://openalex.org/W2126095220",
+"title": "Occupational Choice and the Spirit of Capitalism *",
+"publication_year": 2008,
+"cited_by_count": 541,
+"doi": "https://doi.org/10.1162/qjec.2008.123.2.747",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Matthias Doepke"
+}
+},
+{
+"author": {
+"display_name": "Fabrizio Zilibotti"
+}
+}
+],
+"abstract": "The British Industrial Revolution triggered a socioeconomic transformation whereby the landowning aristocracy was replaced by industrial capitalists rising from the middle classes as the economically dominant group. We propose a theory of preference formation under financial market imperfections that can account for this pattern. Parents shape their children's preferences in response to economic incentives. Middle-class families in occupations requiring effort, skill, and experience develop patience and a work ethic, whereas upper-class families relying on rental income cultivate a refined taste for leisure. These class-specific attitudes, which are rooted in the nature of preindustrial professions, become key determinants of success once industrialization transforms the economic landscape.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1162/qjec.2008.123.2.747",
+"source": {
+"display_name": "The Quarterly Journal of Economics"
+}
+}
+},
+{
+"id": "https://openalex.org/W3122258043",
+"title": "Traditional Institutions Meet the Modern World: Caste, Gender and Schooling Choice in a Globalizing Economy",
+"publication_year": 2003,
+"cited_by_count": 23,
+"doi": "https://doi.org/10.2139/ssrn.424620",
+"type": "preprint",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Kaivan D. Munshi"
+}
+},
+{
+"author": {
+"display_name": "Mark Richard Rosenzweig"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2139/ssrn.424620",
+"source": {
+"display_name": "SSRN Electronic Journal"
+}
+}
+},
+{
+"id": "https://openalex.org/W1578397401",
+"title": "Castes and Tribes of Southern India",
+"publication_year": 1910,
+"cited_by_count": 171,
+"doi": "https://doi.org/10.2307/199984",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Edgar Thurston"
+}
+},
+{
+"author": {
+"display_name": "K. Rangachari"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.2307/199984",
+"source": {
+"display_name": "Bulletin of the American Geographical Society"
+}
+}
+},
+{
+"id": "https://openalex.org/W1518574987",
+"title": "India's silent revolution : the rise of the lower castes in North India",
+"publication_year": 2003,
+"cited_by_count": 637,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christophe Jaffrelot"
+}
+}
+],
+"abstract": "India has long been dominated by the upper castes, most notably the Brahmins and the warrior castes whose influence permeates society at every level. Since the 1960s a new assertiveness has characterised this formerly silenced majority (the lower castes comprise more than two-thirds of the Indian population). Its growing political consciousness was first epitomised by Charan Singh’s efforts to build a peasant movement and then by the demand for job quotas for the low castes that V.P.Singh articulated in the late 1980s and early 1990s. Today, many official posts are ‘reserved’ for ‘Other Backward Classes’, namely the lower castes. India’s most populous state, Uttar Pradesh is controlled by lower caste politicians, as is Bihar, and lower caste representation in national politics is growing inexorably. The author of this text argues that this trend constitutes a genuine ‘democratisation’ of India and that the social and economic effects of this ‘silent revolution’ are bound to mutiply in the years to come.",
+"primary_location": {
+"landing_page_url": "https://sciencespo.hal.science/hal-03416818",
+"source": {
+"display_name": "HAL"
+}
+}
+},
+{
+"id": "https://openalex.org/W4391304848",
+"title": "Caste Disputes in Colonial India: Conflicts and the Legal Shaping of Caste",
+"publication_year": 2024,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1093/oxfordhb/9780198896715.013.11",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Julie Marquet"
+}
+}
+],
+"abstract": "This chapter examines how caste identities were shaped by disputes over honours such as passing through specific streets, using honorific objects, receiving or distributing prasadam in the temple, or performing vedic rituals. Analysing caste conflicts during the first centuries of colonial presence, from the 17th century, up to the 1880s,it shows that these conflicts were not only elicited by the colonial governments’ classificatory practices but were anterior to them. It thus suggests that categorisation was the resulat of long processes of self-presentation by social groups and of multiple attempts at social ascendance resorting tolegal reasoning or open conflict. This chapter thereby shed lights on a crucial moment in the shaping of caste identities.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.1093/oxfordhb/9780198896715.013.11",
+"source": {
+"display_name": "Oxford University Press eBooks"
+}
+}
+},
+{
+"id": "https://openalex.org/W1982561608",
+"title": "Education and caste in India",
+"publication_year": 2008,
+"cited_by_count": 82,
+"doi": "https://doi.org/10.1080/02188790802267332",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "C. P. S. Chauhan"
+}
+}
+],
+"abstract": "This paper analyses the policy of reservation for lower castes in India. This policy is similar to that of affirmative action in the United States. The paper provides a brief overview of the caste system and discusses the types of groups that are eligible for reservation, based on data from government reports. The stance of this paper is that affirmative action has not benefited the lower castes due to contextual factors like low school enrolment and completion rates, and high dropout and failure rates. Also, continuous addition of more and more castes to the fold of reserved categories has diluted the positive impact of the reservation policy. This paper suggests that under-representation of any social group in educational institutions should be assessed with reference to sub-populations of secondary school completers and argues that, unlike Scheduled Castes and Tribes, Other Backward Castes are not markedly under-represented. Hence, the 27% quota declared by the government recently is not justified. The paper also highlights social, pedagogic, psychological and political issues involved in the policy of reservation, and suggests that quotas should be based on economic criteria rather than on caste considerations.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/02188790802267332",
+"source": {
+"display_name": "Asia Pacific Journal of Education"
+}
+}
+},
+{
+"id": "https://openalex.org/W2016166716",
+"title": "Can choice promote Education for All? Evidence from growth in private primary schooling in India",
+"publication_year": 2009,
+"cited_by_count": 155,
+"doi": "https://doi.org/10.1080/03057920902750400",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joanna Härmä"
+}
+}
+],
+"abstract": "This paper examines whether the recent growth in ‘low‐fee private’ (LFP) schools is able to promote Education for All by being accessible to the poor. Based primarily on a 13‐village survey of 250 households and visits to 26 private and government schools in rural Uttar Pradesh, India, this paper explores who ‘chooses’ private schooling, in the light of the well‐documented failure of the government school system. In particular, the paper explores the issue of whether private provision is affordable and accessible to poor rural parents. It finds that LFP school costs are unaffordable for over half of the sampled children, including the majority of low caste and Muslim families. It also finds that while LFPs are greatly preferred under current conditions, what parents actually want is a well‐functioning government school system.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1080/03057920902750400",
+"source": {
+"display_name": "Compare A Journal of Comparative and International Education"
+}
+}
+},
+{
+"id": "https://openalex.org/W641316825",
+"title": "Accountability and choice in schooling",
+"publication_year": 1994,
+"cited_by_count": 64,
+"doi": null,
+"type": "book",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mike Feintuck"
+}
+}
+],
+"abstract": "The historical context - from Butler to Baker and beyond concepts and connections - schooling and citizenship the market in schools - choice, competition and control the roles of law in education administration.",
+"primary_location": {
+"landing_page_url": "https://ci.nii.ac.jp/ncid/BA22675886",
+"source": {
+"display_name": "Open University Press eBooks"
+}
+}
+}
+],
+"most_cited": []
+}

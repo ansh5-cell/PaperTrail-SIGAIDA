@@ -1,0 +1,2698 @@
+{
+"question": "Does lecanemab slow cognitive decline in early Alzheimer's disease?",
+"terms": [
+"lecanemab",
+"slow",
+"cognitive",
+"decline",
+"early",
+"alzheimer",
+"disease"
+],
+"required": [
+"lecanemab",
+"slow",
+"cognitive",
+"alzheimer",
+"disease"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W4310461604",
+"title": "Lecanemab in Early Alzheimer’s Disease",
+"publication_year": 2022,
+"cited_by_count": 6952,
+"doi": "https://doi.org/10.1056/nejmoa2212948",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christopher H. van Dyck"
+}
+},
+{
+"author": {
+"display_name": "Chad J. Swanson"
+}
+},
+{
+"author": {
+"display_name": "Paul S. S. Aisen"
+}
+},
+{
+"author": {
+"display_name": "Randall John Bateman"
+}
+},
+{
+"author": {
+"display_name": "Christopher Chen"
+}
+},
+{
+"author": {
+"display_name": "Michelle Gee"
+}
+},
+{
+"author": {
+"display_name": "Michio Kanekiyo"
+}
+},
+{
+"author": {
+"display_name": "David Li"
+}
+},
+{
+"author": {
+"display_name": "Larisa Reyderman"
+}
+},
+{
+"author": {
+"display_name": "Sharon Cohen"
+}
+}
+],
+"abstract": "BACKGROUND: The accumulation of soluble and insoluble aggregated amyloid-beta (Aβ) may initiate or potentiate pathologic processes in Alzheimer's disease. Lecanemab, a humanized IgG1 monoclonal antibody that binds with high affinity to Aβ soluble protofibrils, is being tested in persons with early Alzheimer's disease. METHODS: We conducted an 18-month, multicenter, double-blind, phase 3 trial involving persons 50 to 90 years of age with early Alzheimer's disease (mild cognitive impairment or mild dementia due to Alzheimer's disease) with evidence of amyloid on positron-emission tomography (PET) or by cerebrospinal fluid testing. Participants were randomly assigned in a 1:1 ratio to receive intravenous lecanemab (10 mg per kilogram of body weight every 2 weeks) or placebo. The primary end point was the change from baseline at 18 months in the score on the Clinical Dementia Rating-Sum of Boxes (CDR-SB; range, 0 to 18, with higher scores indicating greater impairment). Key secondary end points were the change in amyloid burden on PET, the score on the 14-item cognitive subscale of the Alzheimer's Disease Assessment Scale (ADAS-cog14; range, 0 to 90; higher scores indicate greater impairment), the Alzheimer's Disease Composite Score (ADCOMS; range, 0 to 1.97; higher scores indicate greater impairment), and the score on the Alzheimer's Disease Cooperative Study-Activities of Daily Living Scale for Mild Cognitive Impairment (ADCS-MCI-ADL; range, 0 to 53; lower scores indicate greater impairment). RESULTS: A total of 1795 participants were enrolled, with 898 assigned to receive lecanemab and 897 to receive placebo. The mean CDR-SB score at baseline was approximately 3.2 in both groups. The adjusted least-squares mean change from baseline at 18 months was 1.21 with lecanemab and 1.66 with placebo (difference, -0.45; 95% confidence interval [CI], -0.67 to -0.23; P<0.001). In a substudy involving 698 participants, there were greater reductions in brain amyloid burden with lecanemab than with placebo (difference, -59.1 centiloids; 95% CI, -62.6 to -55.6). Other mean differences between the two groups in the change from baseline favoring lecanemab were as follows: for the ADAS-cog14 score, -1.44 (95% CI, -2.27 to -0.61; P<0.001); for the ADCOMS, -0.050 (95% CI, -0.074 to -0.027; P<0.001); and for the ADCS-MCI-ADL score, 2.0 (95% CI, 1.2 to 2.8; P<0.001). Lecanemab resulted in infusion-related reactions in 26.4% of the participants and amyloid-related imaging abnormalities with edema or effusions in 12.6%. CONCLUSIONS: Lecanemab reduced markers of amyloid in early Alzheimer's disease and resulted in moderately less decline on measures of cognition and function than placebo at 18 months but was associated with adverse events. Longer trials are warranted to determine the efficacy and safety of lecanemab in early Alzheimer's disease. (Funded by Eisai and Biogen; Clarity AD ClinicalTrials.gov number, NCT03887455.).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1056/nejmoa2212948",
+"source": {
+"display_name": "New England Journal of Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W4323075135",
+"title": "Lecanemab slowed cognitive decline in patients with early Alzheimer's disease",
+"publication_year": 2023,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.1002/pu.30997",
+"type": "article",
+"language": "en",
+"authorships": [],
+"abstract": "The monoclonal antibody lecanemab reduced brain amyloid levels compared with placebo and slowed decline in cognition and function in patients with early Alzheimer's disease, a Phase 3 study has found. The Food and Drug Administration in January approved lecanemab for the treatment of Alzheimer's disease (see related item in From the FDA section, page 8).",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/pu.30997",
+"source": {
+"display_name": "The Brown University Psychopharmacology Update"
+}
+}
+},
+{
+"id": "https://openalex.org/W2112216133",
+"title": "Antibodies against β-Amyloid Slow Cognitive Decline in Alzheimer's Disease",
+"publication_year": 2003,
+"cited_by_count": 871,
+"doi": "https://doi.org/10.1016/s0896-6273(03)00294-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christoph Höck"
+}
+},
+{
+"author": {
+"display_name": "Uwe Konietzko"
+}
+},
+{
+"author": {
+"display_name": "Johannes Rolf Streffer"
+}
+},
+{
+"author": {
+"display_name": "Jay Tracy"
+}
+},
+{
+"author": {
+"display_name": "Andri Signorell"
+}
+},
+{
+"author": {
+"display_name": "Britta Müller-Tillmanns"
+}
+},
+{
+"author": {
+"display_name": "Ulrike Lemke"
+}
+},
+{
+"author": {
+"display_name": "Katharina Henke"
+}
+},
+{
+"author": {
+"display_name": "Eva Moritz"
+}
+},
+{
+"author": {
+"display_name": "Esmeralda Garcia"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0896-6273(03)00294-0",
+"source": {
+"display_name": "Neuron"
+}
+}
+},
+{
+"id": "https://openalex.org/W4367041078",
+"title": "Lecanemab in Early Alzheimer’s Disease",
+"publication_year": 2023,
+"cited_by_count": 68,
+"doi": "https://doi.org/10.1056/nejmc2301380",
+"type": "letter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bing-Syuan Zeng"
+}
+},
+{
+"author": {
+"display_name": "Ping‐Tao Tseng"
+}
+},
+{
+"author": {
+"display_name": "Chih-Sung Liang"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1056/nejmc2301380",
+"source": {
+"display_name": "New England Journal of Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W2098790447",
+"title": "Idebenone treatment fails to slow cognitive decline in Alzheimer’s disease",
+"publication_year": 2003,
+"cited_by_count": 162,
+"doi": "https://doi.org/10.1212/01.wnl.0000096376.03678.c1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Leon J. Thal"
+}
+},
+{
+"author": {
+"display_name": "Michael Grundman"
+}
+},
+{
+"author": {
+"display_name": "Julie D. Berg"
+}
+},
+{
+"author": {
+"display_name": "Karin B. Ernstrom"
+}
+},
+{
+"author": {
+"display_name": "Richard A. Margolin"
+}
+},
+{
+"author": {
+"display_name": "Eric Pfeiffer"
+}
+},
+{
+"author": {
+"display_name": "Myron Weiner"
+}
+},
+{
+"author": {
+"display_name": "Edward Y. Zamrini"
+}
+},
+{
+"author": {
+"display_name": "Ronald G. Thomas"
+}
+}
+],
+"abstract": "OBJECTIVE: To determine the effect of idebenone on the rate of decline in Alzheimer's disease (AD). METHODS: A 1-year, multicenter, double-blind, placebo-controlled, randomized trial was conducted. Subjects were over age 50 with a diagnosis of probable AD and had Mini-Mental State Examination (MMSE) scores between 12 and 25. Subjects were treated with idebenone 120, 240, or 360 mg tid, each of which was compared with placebo. Primary outcome measures were the Alzheimer's Disease Assessment Scale-Cognitive Subcomponent (ADAS-Cog) and a Clinical Global Impression of Change (CGIC). Secondary outcome measures included measurements of activities of daily living, the Behavioral Pathology in Alzheimer's Disease Rating Scale, and the MMSE. RESULTS: Five hundred thirty-six subjects were enrolled and randomized to the four groups. Except for a slight difference in age, there were no differences in patient characteristics at baseline. For the primary outcome measures, there were no significant overall differences between the treatment groups in the prespecified four-group design. In an exploratory two-group analysis comparing all three treated groups combined with placebo, drug-treated patients performed better on the ADAS-Cog in both the intent-to-treat (ITT) and completers analyses. There were no differences in the CGIC scores for the ITT or completers analyses in either the four-group or the two-group analyses. There were no overall differences on any of the secondary outcome measures in any of the analyses. CONCLUSION: Idebenone failed to slow cognitive decline in AD that was of sufficient magnitude to be clinically significant.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1212/01.wnl.0000096376.03678.c1",
+"source": {
+"display_name": "Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2295588523",
+"title": "Periodontitis and Cognitive Decline in Alzheimer’s Disease",
+"publication_year": 2016,
+"cited_by_count": 563,
+"doi": "https://doi.org/10.1371/journal.pone.0151081",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Mark Ide"
+}
+},
+{
+"author": {
+"display_name": "Marina Harris"
+}
+},
+{
+"author": {
+"display_name": "Annette Stevens"
+}
+},
+{
+"author": {
+"display_name": "Rebecca Sussams"
+}
+},
+{
+"author": {
+"display_name": "Hopkins Viv"
+}
+},
+{
+"author": {
+"display_name": "David J. Culliford"
+}
+},
+{
+"author": {
+"display_name": "James P. Fuller"
+}
+},
+{
+"author": {
+"display_name": "Paul Ibbett"
+}
+},
+{
+"author": {
+"display_name": "Rachel Raybould"
+}
+},
+{
+"author": {
+"display_name": "Rhodri Thomas"
+}
+}
+],
+"abstract": "Periodontitis is common in the elderly and may become more common in Alzheimer's disease because of a reduced ability to take care of oral hygiene as the disease progresses. Elevated antibodies to periodontal bacteria are associated with an increased systemic pro-inflammatory state. Elsewhere raised serum pro-inflammatory cytokines have been associated with an increased rate of cognitive decline in Alzheimer's disease. We hypothesized that periodontitis would be associated with increased dementia severity and a more rapid cognitive decline in Alzheimer's disease. We aimed to determine if periodontitis in Alzheimer's disease is associated with both increased dementia severity and cognitive decline, and an increased systemic pro inflammatory state. In a six month observational cohort study 60 community dwelling participants with mild to moderate Alzheimer's Disease were cognitively assessed and a blood sample taken for systemic inflammatory markers. Dental health was assessed by a dental hygienist, blind to cognitive outcomes. All assessments were repeated at six months. The presence of periodontitis at baseline was not related to baseline cognitive state but was associated with a six fold increase in the rate of cognitive decline as assessed by the ADAS-cog over a six month follow up period. Periodontitis at baseline was associated with a relative increase in the pro-inflammatory state over the six month follow up period. Our data showed that periodontitis is associated with an increase in cognitive decline in Alzheimer's Disease, independent to baseline cognitive state, which may be mediated through effects on systemic inflammation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0151081",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410753381",
+"title": "Lecanemab in Frühstadien der Alzheimer-Krankheit",
+"publication_year": 2025,
+"cited_by_count": 4,
+"doi": "https://doi.org/10.1007/s42451-025-00769-1",
+"type": "article",
+"language": "de",
+"authorships": [
+{
+"author": {
+"display_name": "Oezguer A. Onur"
+}
+},
+{
+"author": {
+"display_name": "Gereon R. Fink"
+}
+},
+{
+"author": {
+"display_name": "Günter U. Höglinger"
+}
+},
+{
+"author": {
+"display_name": "Johannes Levin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s42451-025-00769-1",
+"source": {
+"display_name": "DGNeurologie"
+}
+}
+},
+{
+"id": "https://openalex.org/W2098758184",
+"title": "Prediction of cognitive decline in early Alzheimer's disease",
+"publication_year": 1998,
+"cited_by_count": 69,
+"doi": "https://doi.org/10.1016/s0140-6736(05)61449-3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Pudugramam Murali Doraiswamy"
+}
+},
+{
+"author": {
+"display_name": "H. Cecil Charles"
+}
+},
+{
+"author": {
+"display_name": "Kousik Krishnan"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0140-6736(05)61449-3",
+"source": {
+"display_name": "The Lancet"
+}
+}
+},
+{
+"id": "https://openalex.org/W2049834401",
+"title": "Diabetes is associated with a slower rate of cognitive decline in Alzheimer disease",
+"publication_year": 2009,
+"cited_by_count": 97,
+"doi": "https://doi.org/10.1212/wnl.0b013e3181bd80e9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "C. Sanz"
+}
+},
+{
+"author": {
+"display_name": "Sandrine Andrieu"
+}
+},
+{
+"author": {
+"display_name": "Alan J. Sinclair"
+}
+},
+{
+"author": {
+"display_name": "Hélène P. Hanaire"
+}
+},
+{
+"author": {
+"display_name": "Bruno J. Vellas"
+}
+}
+],
+"abstract": "BACKGROUND: Previous epidemiologic studies indicate that diabetes mellitus (DM) is associated with cognitive decline and an increased risk of developing Alzheimer disease (AD) in people who do not have dementia. However, little is known about the effect of DM on the rate of cognitive decline in established AD. Our objective was to determine whether DM influences the rate of cognitive decline in patients with AD. METHODS: A total of 608 patients with a probable diagnosis of AD and a Mini-Mental State Examination (MMSE) score between 10 and 26 were enrolled in a prospective multicenter study. Participants were followed up to 52 (mean 26) months. DM was assessed at baseline (history of DM or antidiabetic medication use). Cognitive function was assessed twice yearly with the MMSE. RESULTS: Sixty-three participants (10.4%) had DM at baseline. In a mixed model adjusted for sex, age, educational level, dementia severity, cholinesterase inhibitor use, and vascular factors (hypertension, atrial fibrillation, coronary heart disease, and hypercholesterolemia), there were no differences between the groups in MMSE baseline scores (-0.75, p = 0.20), but cognitive decline was slower in the group with DM (0.38, p = 0.01). CONCLUSIONS: In a cohort of community-dwelling patients with Alzheimer disease (AD), the presence of diabetes mellitus (DM) was associated with a lower rate of cognitive decline. Future studies will need to address the potential impact of DM in the cerebral aging process and to assess the neuropathologic variations in patients with AD with DM.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1212/wnl.0b013e3181bd80e9",
+"source": {
+"display_name": "Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W1919272385",
+"title": "Preventing Alzheimer's disease and cognitive decline.",
+"publication_year": 2010,
+"cited_by_count": 294,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "John W Williams"
+}
+},
+{
+"author": {
+"display_name": "Brenda L. Plassman"
+}
+},
+{
+"author": {
+"display_name": "James R. Burke"
+}
+},
+{
+"author": {
+"display_name": "Sophiya Benjamin"
+}
+}
+],
+"abstract": "OBJECTIVES: To assess whether previous research on purported risk or protective factors for Alzheimer's disease (AD) and cognitive decline is of sufficient strength to warrant specific recommendations for behavioral, lifestyle, or pharmaceutical interventions/modifications targeted to these endpoints. DATA SOURCES: MEDLINE and the Cochrane Database of Systematic Reviews. Additional studies were identified from reference lists and technical experts. REVIEW METHODS: A group of experts in the field developed the list of factors to be evaluated in preparation for an upcoming National Institutes of Health (NIH) Office of Medical Applications of Research (OMAR) State-of-the-Science Conference addressing the prevention of AD and cognitive decline. We grouped the factors into the following categories: nutritional factors, medical conditions and prescription and non-prescription medications, social/economic/behavioral factors, toxic environmental factors, and genetics. Outcomes of interest were the development of AD or cognitive decline. Both observational and intervention studies were evaluated. Studies were evaluated for eligibility and quality, and data were abstracted on study design, demographics, intervention or predictor factor, and cognitive outcomes. RESULTS: A total of 25 systematic reviews and 250 primary research studies were included. Only a few factors showed a consistent association with AD or cognitive decline across multiple studies, including both observational studies and randomized controlled trials (when available). Such factors associated with increased risk of AD and cognitive decline were: diabetes, epsilon 4 allele of the apolipoprotein E gene (APOE e4), smoking, and depression. Factors showing a fairly consistent association with decreased risk of AD and cognitive decline were: cognitive engagement and physical activities. A consistent association does not imply that findings were robust, as the data were often limited, and the quality of evidence was typically low. In addition, the modification of risk for reported associations was typically small to moderate for AD, and small for cognitive decline. Some of the factors that did not show an association with AD or cognitive decline in this review may still play an influential role in late-life cognition, but there was not sufficient evidence to draw this conclusion. Many of the factors evaluated are not amenable to randomization, so rigorous observational studies are required to assess their effect on AD and cognitive decline. CONCLUSIONS: The current research on the list of putative risk or protective factors is largely inadequate to confidently assess their association with AD or cognitive decline. Further research that addresses the limitations of existing studies is needed prior to be able to make recommendations on interventions.",
+"primary_location": {
+"landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4781578/",
+"source": {
+"display_name": "PubMed Central"
+}
+}
+},
+{
+"id": "https://openalex.org/W2104999604",
+"title": "Lipid lowering agents are associated with a slower cognitive decline in Alzheimer's disease",
+"publication_year": 2005,
+"cited_by_count": 136,
+"doi": "https://doi.org/10.1136/jnnp.2005.063388",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "I Masse"
+}
+},
+{
+"author": {
+"display_name": "R Bordet"
+}
+},
+{
+"author": {
+"display_name": "D Deplanque"
+}
+},
+{
+"author": {
+"display_name": "A Al Khedr"
+}
+},
+{
+"author": {
+"display_name": "F Richard"
+}
+},
+{
+"author": {
+"display_name": "C Libersa"
+}
+},
+{
+"author": {
+"display_name": "F Pasquier"
+}
+}
+],
+"abstract": "BACKGROUND: Data from epidemiological studies and animal models imply that disturbances in cholesterol metabolism are linked to Alzheimer's disease susceptibility. Lipid lowering agents (LLAs) may have implications for the prevention of Alzheimer's disease. OBJECTIVE: To investigate whether LLAs are associated with a slower cognitive decline in Alzheimer's disease. METHODS: An observational study in 342 Alzheimer patients followed in a memory clinic for 34.8 months (mean age 73.5 years, mini-mental state examination score (MMSE) 21.3 at entry); 129 were dyslipaemic treated with LLAs (47% with statins), 105 were untreated dyslipaemic, and 108 were normolipaemic. The rate of cognitive decline was calculated as the difference between the first and last MMSE score, divided by the time between the measurements, expressed by year. Patients were divided into slow and fast decliners according to their annual rate of decline (lower or higher than the median annual rate of decline in the total population). RESULTS: Patients treated with LLAs had a slower decline on the MMSE (1.5 point/year, p = 0.0102) than patients with untreated dyslipaemia (2.4 points/year), or normolipaemic patients (2.6 points/year). Patients with a slower decline were more likely to be treated with LLAs. Logistic regression analysis, with low annual cognitive decline as the dependent variable, showed that the independent variable LLA (treated with or not) was positively associated with the probability of lower cognitive decline (odds ratio = 0.45, p = 0.002). CONCLUSIONS: LLAs may slow cognitive decline in Alzheimer's disease and have a neuroprotective effect. This should be confirmed by placebo controlled randomised trials in patients with Alzheimer's disease and no dyslipaemia.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1136/jnnp.2005.063388",
+"source": {
+"display_name": "Journal of Neurology Neurosurgery & Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W2522995391",
+"title": "Subjective Cognitive Decline in Preclinical Alzheimer's Disease",
+"publication_year": 2017,
+"cited_by_count": 707,
+"doi": "https://doi.org/10.1146/annurev-clinpsy-032816-045136",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Laura A. Rabin"
+}
+},
+{
+"author": {
+"display_name": "Colette M. Smart"
+}
+},
+{
+"author": {
+"display_name": "Rebecca England Amariglio"
+}
+}
+],
+"abstract": "Older adults with subjective cognitive decline (SCD) in the absence of objective neuropsychological dysfunction are increasingly viewed as at risk for non-normative cognitive decline and eventual progression to Alzheimer's disease (AD) dementia. The past decade has witnessed tremendous growth in research on SCD, which may reflect the recognition of SCD as the earliest symptomatic manifestation of AD. Yet methodological challenges associated with establishing common assessment and classification procedures hamper the construct. This article reviews essential features of SCD associated with preclinical AD and current measurement approaches, highlighting challenges in harmonizing study findings across settings. We consider the relation of SCD to important variables and outcomes (e.g., AD biomarkers, clinical progression). We also examine the role of self- and informant-reports in SCD and various psychological, medical, and demographic factors that influence the self-report of cognition. We conclude with a discussion of intervention strategies for SCD, ethical considerations, and future research priorities.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1146/annurev-clinpsy-032816-045136",
+"source": {
+"display_name": "Annual Review of Clinical Psychology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4317488853",
+"title": "Lecanemab slows Alzheimer's disease: hope and challenges",
+"publication_year": 2023,
+"cited_by_count": 38,
+"doi": "https://doi.org/10.1016/s1474-4422(22)00529-4",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Simon Mead"
+}
+},
+{
+"author": {
+"display_name": "Nick C. Fox"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s1474-4422(22)00529-4",
+"source": {
+"display_name": "The Lancet Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2014978327",
+"title": "Chronic Donepezil Treatment Is Associated with Slowed Cognitive Decline in Alzheimer’s Disease",
+"publication_year": 2001,
+"cited_by_count": 129,
+"doi": "https://doi.org/10.1159/000051272",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rachelle Smith Doody"
+}
+},
+{
+"author": {
+"display_name": "J. Kay Dunn"
+}
+},
+{
+"author": {
+"display_name": "Christopher M. Clark"
+}
+},
+{
+"author": {
+"display_name": "Martin Rhys Farlow"
+}
+},
+{
+"author": {
+"display_name": "Norman L. Foster"
+}
+},
+{
+"author": {
+"display_name": "Tso-yu Liao"
+}
+},
+{
+"author": {
+"display_name": "Naomi M. Gonzales"
+}
+},
+{
+"author": {
+"display_name": "Eugene C. Lai"
+}
+},
+{
+"author": {
+"display_name": "Paul J. Massman"
+}
+}
+],
+"abstract": "OBJECTIVE: To compare rates of cognitive decline between probable Alzheimer's disease (AD) patients treated with long-duration cholinesterase inhibitors (ChE-Is) and those who remained untreated. BACKGROUND: ChE-Is, including donepezil and tracrine, have shown beneficial effects on cognition and global functioning in patients with AD. The duration of these benefits is unknown because the longest double-blind placebo-controlled studies reported were only approximately 6 months long. Ethical concerns regarding randomization of patients to placebo for long periods make it difficult to undertake trials of longer duration. METHODS: We identified patients in 4 AD centers who were or were not consistently treated with ChE-Is and who had demographic, psychometric and follow-up data. We compared 205 ChE-I-treated and 218 untreated AD patients on baseline variables hypothesized to differ between these groups, on baseline Mini Mental Status Examination (MMSE) scores and on rates of MMSE change at 1 year. The analysis was performed initially with all ChE-I-treated patients as a single group versus untreated subjects, and then with donepezil versus untreated subjects and tacrine versus untreated subjects. RESULTS: As expected, treated and untreated patients differed with respect to age, education, ethnicity, percentage of community dwelling and exact days of follow-up (ANOVA and chi2) in several comparisons, but did not differ on baseline MMSE score. These baseline variables were highly intercorrelated. MMSE scores declined significantly more slowly after 1 year of ChE-I treatment compared to untreated patients (p = 0.05) after controlling for baseline differences in age, education, ethnicity and percentage of community dwelling. Slowing of decline was significant in the donepezil-treated patients (p = 0.007) but not in the tacrine-treated group (p = 0.33). CONCLUSIONS: This study, utilizing concurrent, nonrandomized controls, suggests that donepezil continues to have efficacy over at least the first year of therapy. Other studies are needed to determine whether the benefits are maintained beyond 1 year.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1159/000051272",
+"source": {
+"display_name": "Dementia and Geriatric Cognitive Disorders"
+}
+}
+},
+{
+"id": "https://openalex.org/W2429762803",
+"title": "Reversal of cognitive decline in Alzheimer's disease",
+"publication_year": 2016,
+"cited_by_count": 206,
+"doi": "https://doi.org/10.18632/aging.100981",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Dale E. Bredesen"
+}
+},
+{
+"author": {
+"display_name": "Edwin C. Amos"
+}
+},
+{
+"author": {
+"display_name": "Jonathan Canick"
+}
+},
+{
+"author": {
+"display_name": "Mary Ackerley"
+}
+},
+{
+"author": {
+"display_name": "Cyrus A. Raji"
+}
+},
+{
+"author": {
+"display_name": "Milan Fiala"
+}
+},
+{
+"author": {
+"display_name": "Jamila Ahdidan"
+}
+}
+],
+"abstract": "Alzheimer's disease is one of the most significant healthcare problems nationally and globally. Recently, the first description of the reversal of cognitive decline in patients with early Alzheimer's disease or its precursors, MCI (mild cognitive impairment) and SCI (subjective cognitive impairment), was published [1]. The therapeutic approach used was programmatic and personalized rather than monotherapeutic and invariant, and was dubbed metabolic enhancement for neurodegeneration (MEND). Patients who had had to discontinue work were able to return to work, and those struggling at work were able to improve their performance. The patients, their spouses, and their co-workers all reported clear improvements. Here we report the results from quantitative MRI and neuropsychological testing in ten patients with cognitive decline, nine ApoE4+ (five homozygous and four heterozygous) and one ApoE4-, who were treated with the MEND protocol for 5-24 months. The magnitude of the improvement is unprecedented, providing additional objective evidence that this programmatic approach to cognitive decline is highly effective. These results have far-reaching implications for the treatment of Alzheimer's disease, MCI, and SCI; for personalized programs that may enhance pharmaceutical efficacy; and for personal identification of ApoE genotype.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.18632/aging.100981",
+"source": {
+"display_name": "Aging"
+}
+}
+},
+{
+"id": "https://openalex.org/W2001954371",
+"title": "Delirium accelerates cognitive decline in Alzheimer disease",
+"publication_year": 2009,
+"cited_by_count": 544,
+"doi": "https://doi.org/10.1212/wnl.0b013e3181a4129a",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Tamara G. Fong"
+}
+},
+{
+"author": {
+"display_name": "Richard Norman Jones"
+}
+},
+{
+"author": {
+"display_name": "P. Shi"
+}
+},
+{
+"author": {
+"display_name": "Edward R. Marcantonio"
+}
+},
+{
+"author": {
+"display_name": "Liang Yap"
+}
+},
+{
+"author": {
+"display_name": "James L. Rudolph"
+}
+},
+{
+"author": {
+"display_name": "Frances M. Yang"
+}
+},
+{
+"author": {
+"display_name": "Dan K. Kiely"
+}
+},
+{
+"author": {
+"display_name": "Sharon K. Inouye"
+}
+}
+],
+"abstract": "OBJECTIVE: To examine the impact of delirium on the trajectory of cognitive function in a cohort of patients with Alzheimer disease (AD). METHODS: A secondary analysis of data collected from a large prospective cohort, the Massachusetts Alzheimer's Disease Research Center's patient registry, examined cognitive performance over time in patients who developed (n = 72) or did not develop (n = 336) delirium during the course of their illnesses. Cognitive performance was measured by change in score on the Information-Memory-Concentration (IMC) subtest of the Blessed Dementia Rating Scale. Delirium was identified using a previously validated chart review method. Using linear mixed regression models, rates of cognitive change were calculated, controlling for age, sex, education, comorbid medical diagnoses, family history of dementia, dementia severity score, and duration of symptoms before diagnosis. RESULTS: A significant acceleration in the slope of cognitive decline occurs following an episode of delirium. Among patients who developed delirium, the average decline at baseline for performance on the IMC was 2.5 points per year, but after an episode of delirium there was further decline to an average of 4.9 points per year (p = 0.001). Across groups, the rate of change in IMC score occurred about three times faster in those who had delirium compared to those who did not. CONCLUSIONS: Delirium can accelerate the trajectory of cognitive decline in patients with Alzheimer disease (AD). The information from this study provides the foundation for future randomized intervention studies to determine whether prevention of delirium might ameliorate or delay cognitive decline in patients with AD.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1212/wnl.0b013e3181a4129a",
+"source": {
+"display_name": "Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4382245285",
+"title": "Lecanemab may slow decline of cognition and function in Alzheimer’s Disease",
+"publication_year": 2023,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.55788/15b27f6e",
+"type": "conference-paper",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michiel Tent"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.55788/15b27f6e",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2020662551",
+"title": "Slowing the progression of cognitive decline in alzheimer’s disease using mifepristone",
+"publication_year": 2002,
+"cited_by_count": 66,
+"doi": "https://doi.org/10.1007/s12031-002-0033-3",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Joseph K. Belanoff"
+}
+},
+{
+"author": {
+"display_name": "Jennifer Jurik"
+}
+},
+{
+"author": {
+"display_name": "Lindsey D. Schatzberg"
+}
+},
+{
+"author": {
+"display_name": "Charles DeBattista"
+}
+},
+{
+"author": {
+"display_name": "Alan F. Schatzberg"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s12031-002-0033-3",
+"source": {
+"display_name": "Journal of Molecular Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2171772496",
+"title": "Trajectories of cognitive decline in Alzheimer's disease",
+"publication_year": 2009,
+"cited_by_count": 192,
+"doi": "https://doi.org/10.1017/s1041610209991001",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patricia A. Wilkosz"
+}
+},
+{
+"author": {
+"display_name": "Howard J. Seltman"
+}
+},
+{
+"author": {
+"display_name": "Bernie Devlin"
+}
+},
+{
+"author": {
+"display_name": "Elise A. Weamer"
+}
+},
+{
+"author": {
+"display_name": "Oscar L. López"
+}
+},
+{
+"author": {
+"display_name": "Steven Trent DeKosky"
+}
+},
+{
+"author": {
+"display_name": "Robert A. Sweet"
+}
+}
+],
+"abstract": "BACKGROUND: Late-onset Alzheimer disease (LOAD) is a clinically heterogeneous complex disease defined by progressively disabling cognitive impairment. Psychotic symptoms which affect approximately one-half of LOAD subjects have been associated with more rapid cognitive decline. However, the variety of cognitive trajectories in LOAD, and their correlates, have not been well defined. We therefore used latent class modeling to characterize trajectories of cognitive and behavioral decline in a cohort of AD subjects. METHODS: 201 Caucasian subjects with possible or probable Alzheimer's disease (AD) were evaluated for cognitive and psychotic symptoms at regular intervals for up to 13.5 years. Cognitive symptoms were evaluated serially with the Mini-mental State Examination (MMSE), and psychotic symptoms were rated using the CERAD behavioral rating scale (CBRS). Analyses undertaken were latent class mixture models of quadratic trajectories including a random intercept with initial MMSE score, age, gender, education, and APOE 4 count modeled as concomitant variables. In a secondary analysis, psychosis status was also included. RESULTS: AD subjects showed six trajectories with significantly different courses and rates of cognitive decline. The concomitant variables included in the best latent class trajectory model were initial MMSE and age. Greater burden of psychotic symptoms increased the probability of following a trajectory of more rapid cognitive decline in all age and initial MMSE groups. APOE 4 was not associated with any trajectory. CONCLUSION: Trajectory modeling of longitudinal cognitive and behavioral data may provide enhanced resolution of phenotypic variation in AD.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s1041610209991001",
+"source": {
+"display_name": "International Psychogeriatrics"
+}
+}
+},
+{
+"id": "https://openalex.org/W2020680955",
+"title": "The natural history of cognitive decline in Alzheimer's disease.",
+"publication_year": 2012,
+"cited_by_count": 448,
+"doi": "https://doi.org/10.1037/a0029857",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert S. Wilson"
+}
+},
+{
+"author": {
+"display_name": "Eisuke Segawa"
+}
+},
+{
+"author": {
+"display_name": "Patricia A. Boyle"
+}
+},
+{
+"author": {
+"display_name": "Sophia E. Anagnos"
+}
+},
+{
+"author": {
+"display_name": "Loren P. Hizel"
+}
+},
+{
+"author": {
+"display_name": "David Alan Bennett"
+}
+}
+],
+"abstract": "The study aim was to describe the temporal course of cognitive decline in Alzheimer's disease (AD). We selected 226 persons from 2 longitudinal clinical-pathological studies who were cognitively healthy at baseline, followed at least 4 years (M = 10.2, SD = 3.5), and clinically diagnosed with AD at some point during follow-up. Each evaluation included a battery of 17 cognitive tests from which a previously established composite measure of global cognition was derived. In those who died, a uniform neuropathologic examination established the pathological diagnoses of Alzheimer's disease and other common conditions that impair cognition. Mixed-effects models with 2 change points were used to assess trajectories of cognitive decline. In the main analysis, there was no change in cognitive function until a mean of 7.5 years before dementia was diagnosed (95% confidence interval [CI]: -8.3, -6.7). The global cognitive measure declined a mean of 0.087-unit per year (95% CI: -0.099, -0.073) until a mean of 2.0 years before the diagnosis (95% CI: -2.2, -1.7) when it increased more than 4-fold to a mean loss of 0.370-unit per year (95% CI: -0.417, -0.334). Of 126 individuals who died and underwent autopsy, 101 (80%) met pathologic criteria for AD, of whom 67 had at least one other pathologic condition. Pathologic measures of AD and cerebral infarction were not strongly related to cognitive trajectories. The results indicate that cognitive decline in AD begins many years before dementia is diagnosed and accelerates during the course of the disease.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1037/a0029857",
+"source": {
+"display_name": "Psychology and Aging"
+}
+}
+},
+{
+"id": "https://openalex.org/W2067128590",
+"title": "Cognitive Decline in Prodromal Alzheimer Disease and Mild Cognitive Impairment",
+"publication_year": 2011,
+"cited_by_count": 392,
+"doi": "https://doi.org/10.1001/archneurol.2011.31",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Robert S. Wilson"
+}
+},
+{
+"author": {
+"display_name": "Sue E. Leurgans"
+}
+},
+{
+"author": {
+"display_name": "Patricia A. Boyle"
+}
+},
+{
+"author": {
+"display_name": "David Alan Bennett"
+}
+}
+],
+"abstract": "OBJECTIVE: To characterize the course of cognitive decline during the prodromal phase of Alzheimer disease. DESIGN: Longitudinal cohort study with up to 16 years of observation. PARTICIPANTS: Older persons from 2 studies underwent annual clinical evaluations that included cognitive function testing and clinical classification of mild cognitive impairment, dementia, and Alzheimer disease. At baseline, there were 2071 individuals without dementia and 1511 without cognitive impairment. RESULTS: During follow-up, 462 persons developed Alzheimer disease (20 with dementia solely due to another condition were excluded). Five to six years before diagnosis, the rate of global cognitive decline accelerated more than 15-fold. The acceleration in cognitive decline occurred slightly earlier for semantic memory (76 months before diagnosis) and working memory (75 months) than other cognitive functions. Mild cognitive impairment was also preceded by years of cognitive decline that began earlier (80 months before diagnosis) and proceeded more rapidly (annual loss of 0.102 unit) in the amnestic than in the nonamnestic (62 months, 0.072 unit) subtype. CONCLUSION: Dementia due to Alzheimer disease is preceded by about 5 to 6 years of accelerated decline in multiple cognitive functions. By contrast, little decline is evident in persons who do not develop Alzheimer disease.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1001/archneurol.2011.31",
+"source": {
+"display_name": "Archives of Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4317382447",
+"title": "Lecanemab Gains FDA Approval for Early Alzheimer Disease",
+"publication_year": 2023,
+"cited_by_count": 111,
+"doi": "https://doi.org/10.1001/jama.2022.24490",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Howard D. Larkin"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1001/jama.2022.24490",
+"source": {
+"display_name": "JAMA"
+}
+}
+},
+{
+"id": "https://openalex.org/W2103119955",
+"title": "Higher BDNF serum levels predict slower cognitive decline in Alzheimer's disease patients",
+"publication_year": 2010,
+"cited_by_count": 210,
+"doi": "https://doi.org/10.1017/s1461145710001008",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christoph Laske"
+}
+},
+{
+"author": {
+"display_name": "Konstantinos Stellos"
+}
+},
+{
+"author": {
+"display_name": "Nadine A. Hoffmann"
+}
+},
+{
+"author": {
+"display_name": "Elke Stransky"
+}
+},
+{
+"author": {
+"display_name": "Guido Straten"
+}
+},
+{
+"author": {
+"display_name": "Gerhard Wilhelm Eschweiler"
+}
+},
+{
+"author": {
+"display_name": "Thomas Leyhe"
+}
+}
+],
+"abstract": "The neurotrophin brain-derived neurotrophic factor (BDNF) plays a critical role in neuronal survival, synaptic plasticity, and memory. Several recent studies have demonstrated altered BDNF serum levels in Alzheimer's disease (AD) patients. However, the association of BDNF serum levels with the rate of cognitive decline in AD patients is still unclear. We demonstrate that BDNF serum levels are significantly decreased in AD patients with fast cognitive decline [decrease of Mini-Mental State Examination (MMSE) score >4/yr; n=12] compared to AD patients with slow cognitive decline (decrease of MMSE score ≤4/yr, n=28) and show a significant correlation with the rate of cognitive decline during 1 yr follow-up. These results suggest that higher BDNF serum levels are associated with a slower rate of cognitive decline in AD patients. Further longitudinal studies are necessary to elucidate the kinetics and the potential role of serum BDNF as a surrogate marker of disease progression in AD patients.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1017/s1461145710001008",
+"source": {
+"display_name": "The International Journal of Neuropsychopharmacology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2093290779",
+"title": "Predicting the rate of cognitive decline in aging and early Alzheimer disease",
+"publication_year": 2004,
+"cited_by_count": 105,
+"doi": "https://doi.org/10.1212/01.wnl.0000132520.69612.ab",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "S. Adak"
+}
+},
+{
+"author": {
+"display_name": "Kati Illouz"
+}
+},
+{
+"author": {
+"display_name": "W. Gorman"
+}
+},
+{
+"author": {
+"display_name": "Raghav Tandon"
+}
+},
+{
+"author": {
+"display_name": "Earl A. Zimmerman"
+}
+},
+{
+"author": {
+"display_name": "Robin Guariglia"
+}
+},
+{
+"author": {
+"display_name": "Milar M. Moore"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey Alan Kaye"
+}
+}
+],
+"abstract": "OBJECTIVES: To determine prognostic factors affecting the course of Alzheimer disease (AD) and to determine the role of region-specific brain volumes as predictors of cognitive decline. METHODS: Longitudinal data from 166 normal elderly individuals and 59 early AD patients were analyzed. Brain volumes were extracted from MRI scans using semiautomated recursive segmentation methods. Prognostic factors were considered significant if they had a significant effect on the rate of cognitive decline. RESULTS: In multivariate analysis, higher Clinical Dementia Rating Scale (CDR) score at entry was a significant prognostic factor for an increased rate of cognitive decline. Significant prognostic factors within the baseline CDR = 0 group were base rate of progression and percent total high signal intensity (HSI), percent ventricular, and percent CSF volumes. Base rate of progression, family history, and percent ventricular volume were significant prognostic factors within the CDR = 0.5 group and APOE had a marginally significant effect on the rate of cognitive decline in the CDR = 1 group. CONCLUSIONS: Percent total HSI, ventricular, and total CSF volume measures can independently predict the rate of cognitive decline and improve the predictive power of statistical models that use only clinical data. Brain volumetric measures from MRI can be used to estimate the rate of cognitive decline even among normal elderly individuals and thus may aid in the prediction of time of onset of disease.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1212/01.wnl.0000132520.69612.ab",
+"source": {
+"display_name": "Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4403334326",
+"title": "Alzheimer’s Disease: Exploring the Landscape of Cognitive Decline",
+"publication_year": 2024,
+"cited_by_count": 225,
+"doi": "https://doi.org/10.1021/acschemneuro.4c00339",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rumiana Tenchov"
+}
+},
+{
+"author": {
+"display_name": "Janet M. Sasso"
+}
+},
+{
+"author": {
+"display_name": "Qiongqiong Angela Zhou"
+}
+}
+],
+"abstract": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder characterized by cognitive decline, memory loss, and impaired daily functioning. The pathology of AD is marked by the accumulation of amyloid beta plaques and tau protein tangles in the brain, along with neuroinflammation and synaptic dysfunction. Genetic factors, such as mutations in APP, PSEN1, and PSEN2 genes, as well as the APOE ε4 allele, contribute to increased risk of acquiring AD. Currently available treatments provide symptomatic relief but do not halt disease progression. Research efforts are focused on developing disease-modifying therapies that target the underlying pathological mechanisms of AD. Advances in identification and validation of reliable biomarkers for AD hold great promise for enhancing early diagnosis, monitoring disease progression, and assessing treatment response in clinical practice in effort to alleviate the burden of this devastating disease. In this paper, we analyze data from the CAS Content Collection to summarize the research progress in Alzheimer's disease. We examine the publication landscape in effort to provide insights into current knowledge advances and developments. We also review the most discussed and emerging concepts and assess the strategies to combat the disease. We explore the genetic risk factors, pharmacological targets, and comorbid diseases. Finally, we inspect clinical applications of products against AD with their development pipelines and efforts for drug repurposing. The objective of this review is to provide a broad overview of the evolving landscape of current knowledge regarding AD, to outline challenges, and to evaluate growth opportunities to further efforts in combating the disease.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1021/acschemneuro.4c00339",
+"source": {
+"display_name": "ACS Chemical Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2030934487",
+"title": "Slowing on Quantitative Spectral EEG Is a Marker for Rate of Subsequent Cognitive and Functional Decline in Early Alzheimer Disease",
+"publication_year": 1998,
+"cited_by_count": 84,
+"doi": "https://doi.org/10.1097/00002093-199809000-00008",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jules J. Claus"
+}
+},
+{
+"author": {
+"display_name": "Vincent I.H. Kwa"
+}
+},
+{
+"author": {
+"display_name": "Saskia Teunisse"
+}
+},
+{
+"author": {
+"display_name": "Gerard J. M. Walstra"
+}
+},
+{
+"author": {
+"display_name": "Willem A. van Gool"
+}
+},
+{
+"author": {
+"display_name": "Johannes H.T.M. Koelman"
+}
+},
+{
+"author": {
+"display_name": "Lo J. Bour"
+}
+},
+{
+"author": {
+"display_name": "B.W. Ongerboer de Visser"
+}
+}
+],
+"abstract": "The relation between quantitative spectral electroencephalogram (qEEG) parameters and subsequent rate of cognitive, functional, and behavioral decline in 82 consecutive patients with early probable Alzheimer disease (NINCDS-ADRDA criteria) was examined in a prospective study. The qEEG was performed at initial examination and global cognitive function, activities of daily living, and behavior were assessed at initial evaluation and after a period of 6 months. Using multiple linear regression analysis, higher frontocentral and parieto-occipital theta values, lower parieto-occipital beta values, and lower peak frequency were significantly associated with more decline in global cognitive function over the follow-up period. In addition, lower parieto-occipital beta values were significantly related to more decline in activities of daily living. These associations were independent of demographic (age, sex, and education) and disease characteristics [initial Cambridge Examination for Mental Disorders of the Elderly Cognitive test (CAMCOG) or Mini-Mental State Examination scores, estimated duration of symptoms, estimated prior rate of decline, and dementia severity]. In a separate multiple logistic regression analysis, prediction of rapidly progressive decline, defined as 8 or more points decline in CAMCOG scores (n = 21), could be made with parieto-occipital and frontocentral beta values. The results suggest that slowing on qEEG is a marker for subsequent rate of cognitive and functional decline in mildly demented AD patients, independent of demographic or disease characteristics.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1097/00002093-199809000-00008",
+"source": {
+"display_name": "Alzheimer Disease & Associated Disorders"
+}
+}
+},
+{
+"id": "https://openalex.org/W4411468949",
+"title": "Lecanemab (Leqembi) for the Slowing of Alzheimer Disease.",
+"publication_year": 2025,
+"cited_by_count": 2,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Megan L Hull"
+}
+},
+{
+"author": {
+"display_name": "Megan Adelman"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40531156",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W2058140100",
+"title": "Language-Enriched Exercise Plus Socialization Slows Cognitive Decline in Alzheimer’s Disease",
+"publication_year": 2007,
+"cited_by_count": 101,
+"doi": "https://doi.org/10.1177/1533317506295377",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Sharon M. Arkin"
+}
+}
+],
+"abstract": "This article reports the effects of language-enriched physical fitness interventions provided by University of Arizona undergraduate students to 24 mild- to moderate-stage Alzheimer's disease patients (AD Rehab group). Socialization experiences consisted of supervised volunteer work and cultural/recreational activities. Changes in global functioning and neuropsychological test performance were tracked and compared to those of a similar group of untreated patients from the Consortium for the Establishment of a Registry for Alzheimer's Disease (CERAD). Cohorts completing 4 semesters or longer showed no significant between-year changes after their first year on the Clinical Dementia Rating, a measure of global functioning, and on 5 or 6 of the cognitive and language measures. Comparisons with the CERAD sample suggested a slower rate of decline for the AD Rehab group. The stabilization of global and cognitive performance was not apparent among participants who completed only 2 semesters. Significant physical fitness and mood outcomes were previously reported in this journal.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/1533317506295377",
+"source": {
+"display_name": "American Journal of Alzheimer s Disease & Other Dementias®"
+}
+}
+},
+{
+"id": "https://openalex.org/W2404819667",
+"title": "Slowing of Hippocampal Activity Correlates with Cognitive Decline in Early Onset Alzheimer’s Disease. An MEG Study with Virtual Electrodes",
+"publication_year": 2016,
+"cited_by_count": 109,
+"doi": "https://doi.org/10.3389/fnhum.2016.00238",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Marjolein M. A. Engels"
+}
+},
+{
+"author": {
+"display_name": "Arjan Hillebrand"
+}
+},
+{
+"author": {
+"display_name": "Wiesje M. van der Flier"
+}
+},
+{
+"author": {
+"display_name": "Cornelis Jan Stam"
+}
+},
+{
+"author": {
+"display_name": "Philip Scheltens"
+}
+},
+{
+"author": {
+"display_name": "Elisabeth C.W. van Straaten"
+}
+}
+],
+"abstract": "Pathology in Alzheimer's disease (AD) starts in the entorhinal cortex and hippocampus. Because of their deep location, activity from these areas is difficult to record with conventional electro- or magnetoencephalography (EEG/MEG). The purpose of this study was to explore hippocampal activity in AD patients and healthy controls using \"virtual MEG electrodes\". We used resting-state MEG recordings from 27 early onset AD patients [age 60.6 ± 5.4, 12 females, mini-mental state examination (MMSE) range: 19-28] and 26 cognitively healthy age- and gender-matched controls (age 61.8 ± 5.5, 14 females). Activity was reconstructed using beamformer-based virtual electrodes for 78 cortical regions and 6 hippocampal regions. Group differences in peak frequency and relative power in six frequency bands were identified using permutation testing. For the patients, spearman correlations between the MMSE scores and peak frequency or relative power were calculated. Moreover, receiver operator characteristic curves were plotted to estimate the diagnostic accuracy. We found a lower hippocampal peak frequency in AD compared to controls, which, in the patients, correlated positively with MMSE [r(25) = 0.61; p < 0.01] whereas hippocampal relative theta power correlated negatively with MMSE [r(25) = -0.54; p < 0.01]. Cortical peak frequency was also lower in AD in association areas. Furthermore, cortical peak frequency correlated positively with MMSE [r(25) = 0.43; p < 0.05]. In line with this finding, relative theta power was higher in AD across the cortex, and relative alpha and beta power was lower in more circumscribed areas. The average cortical relative theta power was the best discriminator between AD and controls (sensitivity 82%; specificity 81%). Using beamformer-based virtual electrodes, we were able to detect hippocampal activity in AD. In AD, this hippocampal activity is slowed, and correlates better with cognition than the (slowed) activity in cortical areas. On the other hand, the average cortical relative power in the theta band was shown to be the best diagnostic discriminator. We postulate that this novel approach using virtual electrodes can be used in future research to quantify functional interactions between the hippocampi and cortical areas.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fnhum.2016.00238",
+"source": {
+"display_name": "Frontiers in Human Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W2135955660",
+"title": "CCL2 Is Associated with a Faster Rate of Cognitive Decline during Early Stages of Alzheimer's Disease",
+"publication_year": 2012,
+"cited_by_count": 310,
+"doi": "https://doi.org/10.1371/journal.pone.0030525",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Karin Westin"
+}
+},
+{
+"author": {
+"display_name": "Peder Buchhave"
+}
+},
+{
+"author": {
+"display_name": "Henrietta M. Nielsen"
+}
+},
+{
+"author": {
+"display_name": "Lennart Minthon"
+}
+},
+{
+"author": {
+"display_name": "Sabina M Janciauskiene"
+}
+},
+{
+"author": {
+"display_name": "Oskar Hansson"
+}
+}
+],
+"abstract": "Chemokine (C-C motif) receptor 2 (CCR2)-signaling can mediate accumulation of microglia at sites affected by neuroinflammation. CCR2 and its main ligand CCL2 (MCP-1) might also be involved in the altered metabolism of beta-amyloid (Aβ) underlying Alzheimer's disease (AD). We therefore measured the levels of CCL2 and three other CCR2 ligands, i.e. CCL11 (eotaxin), CCL13 (MCP-4) and CCL26 (eotaxin-3), in the cerebrospinal fluid (CSF) and plasma of 30 controls and 119 patients with mild cognitive impairment (MCI) at baseline. During clinical follow-up 52 MCI patients were clinically stable for five years, 47 developed AD (i.e. cases with prodromal AD at baseline) and 20 developed other dementias. Only CSF CCL26 was statistically significantly elevated in patients with prodromal AD when compared to controls (p = 0.002). However, in patients with prodromal AD, the CCL2 levels in CSF at baseline correlated with a faster cognitive decline during follow-up (r(s) = 0.42, p = 0.004). Furthermore, prodromal AD patients in the highest tertile of CSF CCL2 exhibited a significantly faster cognitive decline (p<0.001) and developed AD dementia within a shorter time period (p<0.003) compared to those in the lowest tertile. Finally, in the entire MCI cohort, CSF CCL2 could be combined with CSF Tau, P-tau and Aβ42 to predict both future conversion to AD and the rate of cognitive decline. If these results are corroborated in future studies, CCL2 in CSF could be a candidate biomarker for prediction of future disease progression rate in prodromal AD. Moreover, CCR2-related signaling pathways might be new therapeutic targets for therapies aiming at slowing down the disease progression rate of AD.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1371/journal.pone.0030525",
+"source": {
+"display_name": "PLoS ONE"
+}
+}
+},
+{
+"id": "https://openalex.org/W2023899218",
+"title": "Diabetes Mellitus and Risk of Alzheimer Disease and Decline in Cognitive Function",
+"publication_year": 2004,
+"cited_by_count": 1403,
+"doi": "https://doi.org/10.1001/archneur.61.5.661",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Zoe Arvanitakis"
+}
+},
+{
+"author": {
+"display_name": "Robert S. Wilson"
+}
+},
+{
+"author": {
+"display_name": "Julia L. Bienias"
+}
+},
+{
+"author": {
+"display_name": "Denis A. Evans"
+}
+},
+{
+"author": {
+"display_name": "David Alan Bennett"
+}
+}
+],
+"abstract": "BACKGROUND: Few prospective studies have assessed diabetes mellitus as a risk factor for incident Alzheimer disease (AD) and decline in cognitive function. OBJECTIVE: To evaluate the association of diabetes mellitus with risk of AD and change in different cognitive systems. DESIGN: Longitudinal cohort study. PARTICIPANTS: For up to 9 years, 824 older (those >55 years) Catholic nuns, priests, and brothers underwent detailed annual clinical evaluations. MAIN OUTCOME MEASURES: Clinically diagnosed AD and change in global and specific measures of cognitive function. RESULTS: Diabetes mellitus was present in 127 (15.4%) of the participants. During a mean of 5.5 years of observation, 151 persons developed AD. In a proportional hazards model adjusted for age, sex, and educational level, those with diabetes mellitus had a 65% increase in the risk of developing AD compared with those without diabetes mellitus (hazard ratio, 1.65; 95% confidence interval, 1.10-2.47). In random effects models, diabetes mellitus was associated with lower levels of global cognition, episodic memory, semantic memory, working memory, and visuospatial ability at baseline. Diabetes mellitus was associated with a 44% greater rate of decline in perceptual speed (P =.02), but not in other cognitive systems. CONCLUSIONS: Diabetes mellitus may be associated with an increased risk of developing AD and may affect cognitive systems differentially.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1001/archneur.61.5.661",
+"source": {
+"display_name": "Archives of Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2904079367",
+"title": "Subjective cognitive decline and rates of incident Alzheimer's disease and non–Alzheimer's disease dementia",
+"publication_year": 2018,
+"cited_by_count": 494,
+"doi": "https://doi.org/10.1016/j.jalz.2018.10.003",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Rosalinde E.R. Slot"
+}
+},
+{
+"author": {
+"display_name": "Sietske A.M. Sikkes"
+}
+},
+{
+"author": {
+"display_name": "Johannes Hans Berkhof"
+}
+},
+{
+"author": {
+"display_name": "Henry Brodaty"
+}
+},
+{
+"author": {
+"display_name": "Rachel F. Buckley"
+}
+},
+{
+"author": {
+"display_name": "Enrica Cavedo"
+}
+},
+{
+"author": {
+"display_name": "Efthimios Dardiotis"
+}
+},
+{
+"author": {
+"display_name": "Francoise Guillo‐Benarous"
+}
+},
+{
+"author": {
+"display_name": "Harald Juergen Hampel"
+}
+},
+{
+"author": {
+"display_name": "Nicole A. Kochan"
+}
+}
+],
+"abstract": "INTRODUCTION: In this multicenter study on subjective cognitive decline (SCD) in community-based and memory clinic settings, we assessed the (1) incidence of Alzheimer's disease (AD) and non-AD dementia and (2) determinants of progression to dementia. METHODS: Eleven cohorts provided 2978 participants with SCD and 1391 controls. We estimated dementia incidence and identified risk factors using Cox proportional hazards models. RESULTS: In SCD, incidence of dementia was 17.7 (95% Poisson confidence interval 15.2-20.3)/1000 person-years (AD: 11.5 [9.6-13.7], non-AD: 6.1 [4.7-7.7]), compared with 14.2 (11.3-17.6) in controls (AD: 10.1 [7.7-13.0], non-AD: 4.1 [2.6-6.0]). The risk of dementia was strongly increased in SCD in a memory clinic setting but less so in a community-based setting. In addition, higher age (hazard ratio 1.1 [95% confidence interval 1.1-1.1]), lower Mini-Mental State Examination (0.7 [0.66-0.8]), and apolipoprotein E ε4 (1.8 [1.3-2.5]) increased the risk of dementia. DISCUSSION: SCD can precede both AD and non-AD dementia. Despite their younger age, individuals with SCD in a memory clinic setting have a higher risk of dementia than those in community-based cohorts.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.jalz.2018.10.003",
+"source": {
+"display_name": "Alzheimer s & Dementia"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385875775",
+"title": "Lecanemab in Early Alzheimer’s Disease",
+"publication_year": 2023,
+"cited_by_count": 5,
+"doi": "https://doi.org/10.4414/sanp.2023.03381",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Andreas Johann Steck"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4414/sanp.2023.03381",
+"source": {
+"display_name": "Swiss Archives of Neurology Psychiatry and Psychotherapy"
+}
+}
+},
+{
+"id": "https://openalex.org/W2071700556",
+"title": "Education and rates of cognitive decline in incident Alzheimer's disease",
+"publication_year": 2005,
+"cited_by_count": 414,
+"doi": "https://doi.org/10.1136/jnnp.2005.072306",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Nikolaos Scarmeas"
+}
+},
+{
+"author": {
+"display_name": "S M Albert"
+}
+},
+{
+"author": {
+"display_name": "J J Manly"
+}
+},
+{
+"author": {
+"display_name": "Y Stern"
+}
+}
+],
+"abstract": "BACKGROUND: Some (but not all) epidemiological studies have noted faster rates of progression in high education patients with Alzheimer's disease (AD), which has been attributed to harbouring/tolerating a higher pathological burden at the time of clinical dementia for subjects with higher education. We wanted to assess the relationship between education and rates of decline in AD. METHODS: During the course of a community based multiethnic prospective cohort study of individuals aged > or = 65 years living in New York, 312 patients were diagnosed with incident AD and were followed overall for 5.6 (up to 13.3) years. The subjects received an average of 3.7 (up to 9) neuropsychological assessments consisting of 12 individual tests. With the aid of a normative sample, a standardised composite cognitive score as well as individual cognitive domain scores were calculated. Generalised estimating equation models were used to examine the association between education and rates of cognitive decline. RESULTS: Composite cognitive performance declined by 9% of a standard deviation per year. Rates of decline before and after AD incidence were similar. For each additional year of education there was 0.3% standard deviation lower composite cognitive performance for each year of follow up. The association between higher education and faster decline was noted primarily in the executive speed (0.6%) and memory (0.5%) cognitive domains and was present over and above age, gender, ethnicity, differential baseline cognitive performance, depression, and vascular comorbidity. CONCLUSIONS: We conclude that higher education AD patients experience faster cognitive decline.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1136/jnnp.2005.072306",
+"source": {
+"display_name": "Journal of Neurology Neurosurgery & Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W1987962667",
+"title": "Predictors of Cognitive Decline in the Early Stage of Probable Alzheimer’s Disease",
+"publication_year": 2000,
+"cited_by_count": 63,
+"doi": "https://doi.org/10.1159/000017239",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Camillo Marra"
+}
+},
+{
+"author": {
+"display_name": "Maria Caterina Silveri"
+}
+},
+{
+"author": {
+"display_name": "Guido Gainotti"
+}
+}
+],
+"abstract": "Several papers have attempted to find neurological and neuropsychological predictors of progression in Alzheimer's disease (AD) till now. Despite this quite large amount of works, different and not univocal conclusions have been reported in this field. Different study samples, different end-points and differences in statistical methods can explain much of the inconsistency in the results obtained. In our study, AD patients were examined in a very early stage of the disease to avoid any possible risk to examine subjects at different times of evolution. All the patients underwent an extensive neuropsychological test battery twice (baseline and follow-up) spaced out over about 1 year and were divided into two groups of fast decliners (FD) and slow decliners (SD) on the basis of their rate of decay at the MMSE score. Verbal memory tests, mental control abilities and attention-demanding tasks seem to play a pivotal role in distinguishing the two groups of subjects in the early stage of the disease. Moreover, FD patients show a worse performance than SD at the baseline in most of the cognitive domains explored. In conclusion, different subtypes of AD do exist and an important predictor of progression is represented by the severity of the cognitive impairment at the onset.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1159/000017239",
+"source": {
+"display_name": "Dementia and Geriatric Cognitive Disorders"
+}
+}
+},
+{
+"id": "https://openalex.org/W2145992702",
+"title": "Patterns of Motor Impairment in Normal Aging, Mild Cognitive Decline, and Early Alzheimer' Disease",
+"publication_year": 1997,
+"cited_by_count": 345,
+"doi": "https://doi.org/10.1093/geronb/52b.1.p28",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Alan Kluger"
+}
+},
+{
+"author": {
+"display_name": "John G. Gianutsos"
+}
+},
+{
+"author": {
+"display_name": "James B. Golomb"
+}
+},
+{
+"author": {
+"display_name": "Steven H. Ferris"
+}
+},
+{
+"author": {
+"display_name": "Ajax Elis George"
+}
+},
+{
+"author": {
+"display_name": "Emile Franssen"
+}
+},
+{
+"author": {
+"display_name": "‌Barry Reisberg"
+}
+}
+],
+"abstract": "In order to determine the relationship between cognitive dysfunction and motor behavior in older adults, 41 cognitively normal elderly (NL), 25 cases exhibiting mild cognitive impairment (MI), and 25 patients with mild Alzheimer's disease (AD) were examined using a broad array to motor/psychomotor and cognitive tests. Relative to the NL group, MI individuals (at risk for future decline to AD) performed worse on tasks involving fine and complex motor function (e.g., tracking and manual dexterity). AD patients also exhibited motor dysfunction on tasks assessing relatively more rudimentary motor control. Motor tasks were able to distinguish NL vs MI and NL vs mild AD individuals as effectively as cognitive tests of memory and language. These results indicate that motor impairment is an important aspect of cognitive decline in older adults. Motor/psychomotor assessments may be comparably sensitive to traditional tests of cognitive function in identifying persons affected by the earliest stages of AD pathology.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1093/geronb/52b.1.p28",
+"source": {
+"display_name": "The Journals of Gerontology Series B"
+}
+}
+},
+{
+"id": "https://openalex.org/W4403965182",
+"title": "Cognitive Decline in Alzheimer’s Disease",
+"publication_year": 2024,
+"cited_by_count": 49,
+"doi": "https://doi.org/10.1007/7854_2024_527",
+"type": "book-chapter",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Abigail A. Testo"
+}
+},
+{
+"author": {
+"display_name": "Gwenyth Roundy"
+}
+},
+{
+"author": {
+"display_name": "Julie A. Dumas"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/7854_2024_527",
+"source": {
+"display_name": "Current topics in behavioral neurosciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W1973045469",
+"title": "Homocysteine as a predictor of cognitive decline in Alzheimer's disease",
+"publication_year": 2009,
+"cited_by_count": 136,
+"doi": "https://doi.org/10.1002/gps.2303",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Abderrahim Oulhaj"
+}
+},
+{
+"author": {
+"display_name": "Helga Refsum"
+}
+},
+{
+"author": {
+"display_name": "Helen Beaumont"
+}
+},
+{
+"author": {
+"display_name": "Jonathan H. Williams"
+}
+},
+{
+"author": {
+"display_name": "Elizabeth King"
+}
+},
+{
+"author": {
+"display_name": "Robin J. Jacoby"
+}
+},
+{
+"author": {
+"display_name": "Anthony David Smith"
+}
+}
+],
+"abstract": "OBJECTIVE: Moderately elevated levels of plasma total homocysteine are associated with an increased risk of developing Alzheimer's disease. We have tested whether baseline concentrations of homocysteine relate to the subsequent rate of cognitive decline in patients with established Alzheimer's disease (AD). METHODS: In 97 patients with AD, 73 pathologically-confirmed, we analysed the decline of global cognitive test scores (CAMCOG) over time from the first assessment for at least three 6-monthly visits up to a maximum of 9.5 years (in total 689 assessments). Non-linear mixed-effects statistical models were used. RESULTS: Baseline homocysteine levels showed a concentration-response relationship with the subsequent rate of decline in CAMCOG scores: the higher the homocysteine, the faster the decline. The relationship was significant in patients aged < 75 years who had not suffered a prior stroke. For example, in patients aged 65 years with a baseline homocysteine of 14 micromol/L, the decline from a CAMCOG score of 88 to a score of 44 occurred 19.2 (95% CI 6.8, 31.6) months earlier than in patients with a baseline homocysteine of 10 micromol/L. CONCLUSIONS: Raised homocysteine concentrations within the normal range among the elderly strongly relate to the rate of global cognitive decline in patients with Alzheimer disease. Plasma homocysteine can readily be lowered by B-vitamin treatment and trials should be carried out to see if such treatments can slow the rate of cognitive decline in relatively young patients with Alzheimer disease.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/gps.2303",
+"source": {
+"display_name": "International Journal of Geriatric Psychiatry"
+}
+}
+},
+{
+"id": "https://openalex.org/W4392795292",
+"title": "Cost-Effectiveness of Lecanemab for Individuals With Early-Stage Alzheimer Disease",
+"publication_year": 2024,
+"cited_by_count": 96,
+"doi": "https://doi.org/10.1212/wnl.0000000000209218",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Hai V. Nguyen"
+}
+},
+{
+"author": {
+"display_name": "Shweta Mital"
+}
+},
+{
+"author": {
+"display_name": "David S. Knopman"
+}
+},
+{
+"author": {
+"display_name": "G. Caleb Alexander"
+}
+}
+],
+"abstract": "BACKGROUND AND OBJECTIVES: Little is known regarding the cost-effectiveness of lecanemab (Leqembi), a monoclonal antibody approved by the US Food and Drug Administration in January 2023 for the treatment of mild cognitive impairment (MCI) or mild dementia due to Alzheimer disease (AD). This study aims to quantify the cost-effectiveness of lecanemab and how it varies based on the accuracy of AD testing and individuals' APOE ε4 status. METHODS: Seven alternative test-treat-target strategies defined by combinations of testing approaches (PET, CSF, or plasma assay), treatment choices (standard of care [SoC] alone or lecanemab in addition to SoC), and targeting strategies (targeting APOE ε4 noncarriers or heterozygous patients or not) were compared. A hybrid decision tree-Markov cohort model was constructed with 5 states: (1) MCI (Clinical Dementia Rating-Sum of Boxes [CDR-SB] 0-4.5); (2) mild dementia (CDR-SB 4.6-9.5); (3) moderate dementia (CDR-SB 9.6-16); (4) severe dementia (CDR-SB >16); and (5) death. Effectiveness was measured by quality-adjusted life years and costs from third-party and societal perspectives were estimated in 2022 US dollars over a lifetime horizon. RESULTS: Among the 7 test-treat-target strategies, SoC alone was the optimal strategy from a cost-effectiveness perspective. Neither targeted lecanemab treatment nor treatment unrestricted by APOE ε4 genotype was cost-effective vs SoC alone, regardless of the test used to diagnose patients with early-stage AD. However, CSF assay followed by targeted treatment would become cost-effective if lecanemab is priced below $5,100 per year. These results were robust to the accuracy of diagnostic testing and rates of lecanemab discontinuation and adverse events. DISCUSSION: Neither targeted lecanemab treatment nor treatment unrestricted by APOE ε4 genotype is cost-effective vs SoC alone for patients with MCI or mild dementia due to AD. Lecanemab would be cost-effective in some settings if priced below $5,100 per year.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1212/wnl.0000000000209218",
+"source": {
+"display_name": "Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W2036736258",
+"title": "Mild cognitive impairment: Risk of Alzheimer disease and rate of cognitive decline",
+"publication_year": 2006,
+"cited_by_count": 358,
+"doi": "https://doi.org/10.1212/01.wnl.0000228244.10416.20",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Patricia A. Boyle"
+}
+},
+{
+"author": {
+"display_name": "R. S. Wilson"
+}
+},
+{
+"author": {
+"display_name": "Neelum T. Aggarwal"
+}
+},
+{
+"author": {
+"display_name": "Yajing Tang"
+}
+},
+{
+"author": {
+"display_name": "David A. Bennett"
+}
+}
+],
+"abstract": "OBJECTIVE: To examine the extent to which persons with mild cognitive impairment (MCI) have an increased risk of Alzheimer disease (AD) and a more rapid rate of decline in cognitive function compared to similar persons without cognitive impairment. METHOD: Participants were 786 community-based persons (221 with MCI and 565 without cognitive impairment) from the Rush Memory and Aging Project, an ongoing longitudinal clinical-pathologic study of common chronic conditions of old age. All participants underwent detailed annual clinical and neuropsychological evaluations. The authors examined the risk of incident AD and rate of change in global cognitive function among persons with MCI and those without cognitive impairment; all statistical models controlled for age, sex, and education. RESULTS: Over an average of 2.5 years of follow-up, 57 persons with MCI (25.8%) developed AD, a rate 6.7 times higher than those without cognitive impairment. In addition, persons with MCI declined considerably more rapidly each year on a measure of global cognitive function than those without cognitive impairment. CONCLUSIONS: Mild cognitive impairment is associated with a greatly increased risk of incident Alzheimer disease and a more rapid rate of decline in cognitive function.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1212/01.wnl.0000228244.10416.20",
+"source": {
+"display_name": "Neurology"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W4388626497",
+"title": "Anti-Amyloid Monoclonal Antibodies for the Treatment of Alzheimer’s Disease",
+"publication_year": 2023,
+"cited_by_count": 482,
+"doi": "https://doi.org/10.1007/s40259-023-00633-2",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeffrey L. Cummings"
+}
+},
+{
+"author": {
+"display_name": "Amanda M. Leisgang Osse"
+}
+},
+{
+"author": {
+"display_name": "Davis Cammann"
+}
+},
+{
+"author": {
+"display_name": "Jayde Powell"
+}
+},
+{
+"author": {
+"display_name": "Jingchun Chen"
+}
+}
+],
+"abstract": "Two monoclonal antibodies (mAbs), aducanumab and lecanemab, have received accelerated approval from the US FDA for initiation of treatment in early Alzheimer's disease patients who have proven β-amyloid pathology (Aβ). One of these, lecanemab, has subsequently received full approval and other monoclonal antibodies are poised for positive review and approval. Anti-amyloid mAbs share the feature of producing a marked reduction in total brain Aβ revealed by amyloid positron emission tomography. Trials associated with slowing of cognitive decline have achieved a reduction in measurable plaque Aβ in the range of 15-25 centiloids; trials of agents that did not reach this threshold were not associated with cognitive benefit. mAbs have differences in terms of titration schedules, MRI monitoring schedules for amyloid-related imaging abnormalities (ARIA), and continuing versus interrupted therapy. The approximate 30% slowing of decline observed with mAbs is clinically meaningful in terms of extended cognitive integrity and delay of onset of the more severe dementia phases of Alzheimer's disease. Approval of these agents initiates a new era in Alzheimer's disease therapeutics with disease-modifying properties. Further advances are needed, i.e. greater efficacy, improved safety, enhanced convenience, and better understanding of ill-understood observations such as brain volume loss.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s40259-023-00633-2",
+"source": {
+"display_name": "BioDrugs"
+}
+}
+},
+{
+"id": "https://openalex.org/W4312128797",
+"title": "Lecanemab in patients with early Alzheimer’s disease: detailed results on biomarker, cognitive, and clinical effects from the randomized and open-label extension of the phase 2 proof-of-concept study",
+"publication_year": 2022,
+"cited_by_count": 382,
+"doi": "https://doi.org/10.1186/s13195-022-01124-2",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Eric McDade"
+}
+},
+{
+"author": {
+"display_name": "Jeffrey L. Cummings"
+}
+},
+{
+"author": {
+"display_name": "Shobha Dhadda"
+}
+},
+{
+"author": {
+"display_name": "Chad J. Swanson"
+}
+},
+{
+"author": {
+"display_name": "Larisa Reyderman"
+}
+},
+{
+"author": {
+"display_name": "Michio Kanekiyo"
+}
+},
+{
+"author": {
+"display_name": "Akihiko Koyama"
+}
+},
+{
+"author": {
+"display_name": "Michael C. Irizarry"
+}
+},
+{
+"author": {
+"display_name": "Lynn Darden Kramer"
+}
+},
+{
+"author": {
+"display_name": "Randall John Bateman"
+}
+}
+],
+"abstract": "BACKGROUND: Lecanemab, a humanized IgG1 monoclonal antibody that targets soluble aggregated Aβ species (protofibrils), has demonstrated robust brain fibrillar amyloid reduction and slowing of clinical decline in early AD. The objective of this analysis is to report results from study 201 blinded period (core), the open-label extension (OLE), and gap period (between core and OLE) supporting the effectiveness of lecanemab. METHODS: The lecanemab study 201 core was a double-blind, randomized, placebo-controlled study of 856 patients randomized to one of five dose regimens or placebo. An OLE of study 201 was initiated to allow patients to receive open-label lecanemab 10mg/kg biweekly for up to 24 months, with an intervening off-treatment period (gap period) ranging from 9 to 59 months (mean 24 months). RESULTS: At 12 and 18 months of treatment in the core, lecanemab 10 mg/kg biweekly demonstrated dose-dependent reductions of brain amyloid measured PET and corresponding changes in plasma biomarkers and slowing of cognitive decline. The rates of clinical progression during the gap were similar in lecanemab and placebo subjects, with clinical treatment differences maintained after discontinued dosing over an average of 24 months in the gap period. During the gap, plasma Aβ42/40 ratio and p-tau181 levels began to return towards pre-randomization levels more quickly than amyloid PET. At OLE baseline, treatment differences vs placebo at 18 months in the randomized period were maintained across 3 clinical assessments. In the OLE, lecanemab 10 mg/kg biweekly treatment produced dose-dependent reductions in amyloid PET SUVr, improvements in plasma Aβ42/40 ratio, and reductions in plasma p-tau181. CONCLUSIONS: Lecanemab treatment resulted in significant reduction in amyloid plaques and a slowing of clinical decline. Data indicate that rapid and pronounced amyloid reduction correlates with clinical benefit and potential disease-modifying effects, as well as the potential to use plasma biomarkers to monitor for lecanemab treatment effects. TRIAL REGISTRATION: ClinicalTrials.gov NCT01767311 .",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1186/s13195-022-01124-2",
+"source": {
+"display_name": "Alzheimer s Research & Therapy"
+}
+}
+},
+{
+"id": "https://openalex.org/W4291824893",
+"title": "The AHEAD 3‐45 Study: Design of a prevention trial for Alzheimer's disease",
+"publication_year": 2022,
+"cited_by_count": 329,
+"doi": "https://doi.org/10.1002/alz.12748",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Michael S. Rafii"
+}
+},
+{
+"author": {
+"display_name": "Reisa Anne Sperling"
+}
+},
+{
+"author": {
+"display_name": "Michael Donohue"
+}
+},
+{
+"author": {
+"display_name": "Jin Zhou"
+}
+},
+{
+"author": {
+"display_name": "Claire Roberts"
+}
+},
+{
+"author": {
+"display_name": "Michael C. Irizarry"
+}
+},
+{
+"author": {
+"display_name": "Shobha Dhadda"
+}
+},
+{
+"author": {
+"display_name": "Gopalan Sethuraman"
+}
+},
+{
+"author": {
+"display_name": "Lynn Darden Kramer"
+}
+},
+{
+"author": {
+"display_name": "Chad J. Swanson"
+}
+}
+],
+"abstract": "INTRODUCTION: The Alzheimer's disease (AD) continuum begins with a long asymptomatic or preclinical stage, during which amyloid beta (Aβ) is accumulating for more than a decade prior to widespread cortical tauopathy, neurodegeneration, and manifestation of clinical symptoms. The AHEAD 3-45 Study (BAN2401-G000-303) is testing whether intervention with lecanemab (BAN2401), a humanized immunoglobulin 1 (IgG1) monoclonal antibody that preferentially targets soluble aggregated Aβ, initiated during this asymptomatic stage can slow biomarker changes and/or cognitive decline. The AHEAD 3-45 Study is conducted as a Public-Private Partnership of the Alzheimer's Clinical Trial Consortium (ACTC), funded by the National Institute on Aging, National Institutes of Health (NIH), and Eisai Inc. METHODS: The AHEAD 3-45 Study was launched on July 14, 2020, and consists of two sister trials (A3 and A45) in cognitively unimpaired (CU) individuals ages 55 to 80 with specific dosing regimens tailored to baseline brain amyloid levels on screening positron emission tomography (PET) scans: intermediate amyloid (≈20 to 40 Centiloids) for A3 and elevated amyloid (>40 Centiloids) for A45. Both trials are being conducted under a single protocol, with a shared screening process and common schedule of assessments. A3 is a Phase 2 trial with PET-imaging end points, whereas A45 is a Phase 3 trial with a cognitive composite primary end point. The treatment period is 4 years. The study utilizes innovative approaches to enriching the sample with individuals who have elevated brain amyloid. These include recruiting from the Trial-Ready Cohort for Preclinical and Prodromal Alzheimer's disease (TRC-PAD), the Australian Dementia Network (ADNeT) Registry, and the Japanese Trial Ready Cohort (J-TRC), as well as incorporation of plasma screening with the C2N mass spectrometry platform to quantitate the Aβ 42/40 ratio (Aβ 42/40), which has been shown previously to reliably identify cognitively normal participants not likely to have elevated brain amyloid levels. A blood sample collected at a brief first visit is utilized to \"screen out\" individuals who are less likely to have elevated brain amyloid, and to determine the participant's eligibility to proceed to PET imaging. Eligibility to randomize into the A3 Trial or A45 Trial is based on the screening PET imaging results. RESULT: The focus of this article is on the innovative design of the study. DISCUSSION: The AHEAD 3-45 Study will test whether with lecanemab (BAN2401) can slow the accumulation of tau and prevent the cognitive decline associated with AD during its preclinical stage. It is specifically targeting both the preclinical and the early preclinical (intermediate amyloid) stages of AD and is the first secondary prevention trial to employ plasma-based biomarkers to accelerate the screening process and potentially substantially reduce the number of screening PET scans.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/alz.12748",
+"source": {
+"display_name": "Alzheimer s & Dementia"
+}
+}
+},
+{
+"id": "https://openalex.org/W4365810791",
+"title": "Anti-Amyloid Monoclonal Antibodies are Transformative Treatments that Redefine Alzheimer's Disease Therapeutics",
+"publication_year": 2023,
+"cited_by_count": 295,
+"doi": "https://doi.org/10.1007/s40265-023-01858-9",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeffrey L. Cummings"
+}
+}
+],
+"abstract": "Two anti-amyloid monoclonal antibodies (MABs)-lecanemab (Leqembi®) and aducanumab (Aduhelm®)-have been approved in the USA for the treatment of Alzheimer's disease (AD). Anti-amyloid monoclonal antibodies are the first disease-modifying therapies for AD that achieve slowing of clinical decline by intervening in the basic biological processes of the disease. These are breakthrough agents that can slow the inevitable progression of AD into more severe cognitive impairment. The results of trials of anti-amyloid MABs support the amyloid hypothesis and amyloid as a target for AD drug development. The success of MABs reflects a relentless application of neuroscience knowledge to solving major challenges facing humankind. The success of these transformative agents will foster the development of more anti-amyloid MABs, other types of anti-amyloid therapies, treatments of other targets of AD biology, and new approaches to therapies for an array of neurodegenerative disorders. Monoclonal antibodies have side effects and, during the period of treatment initiation, patients must be closely monitored for the occurrence of amyloid-related imaging abnormalities (ARIA) and infusion reactions. A successful first step in the development of disease-modifying therapy for AD defines desirable features for the next phase of therapeutic development including less frequent ARIA, more convenient administration, and greater efficacy. Unprecedented agents make new demands on patients and care partners, clinicians, payers, and health care systems. Collaboration among stakeholders is essential to take advantage of the therapeutic benefits offered by these agents and to make them widely available. Monoclonal antibodies usher in a new era in AD therapy and define a new landscape of what is possible for therapeutic development for neurodegenerative disorders.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s40265-023-01858-9",
+"source": {
+"display_name": "Drugs"
+}
+}
+},
+{
+"id": "https://openalex.org/W4406829716",
+"title": "Second-generation anti-amyloid monoclonal antibodies for Alzheimer’s disease: current landscape and future perspectives",
+"publication_year": 2025,
+"cited_by_count": 193,
+"doi": "https://doi.org/10.1186/s40035-025-00465-w",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Byeong‐Hyeon Kim"
+}
+},
+{
+"author": {
+"display_name": "Sujin Kim"
+}
+},
+{
+"author": {
+"display_name": "Yunkwon Nam"
+}
+},
+{
+"author": {
+"display_name": "Yong‐Ho Park"
+}
+},
+{
+"author": {
+"display_name": "Seong Min Shin"
+}
+},
+{
+"author": {
+"display_name": "Minho Moon"
+}
+}
+],
+"abstract": "Alzheimer's disease (AD) is the most common type of dementia. Monoclonal antibodies (MABs) serve as a promising therapeutic approach for AD by selectively targeting key pathogenic factors, such as amyloid-β (Aβ) peptide, tau protein, and neuroinflammation. Specifically, based on their efficacy in removing Aβ plaques from the brains of patients with AD, the U.S. Food and Drug Administration has approved three anti-amyloid MABs, aducanumab (Aduhelm®), lecanemab (Leqembi®), and donanemab (Kisunla™). Notably, lecanemab received traditional approval after demonstrating clinical benefit, supporting the Aβ cascade hypothesis. These MABs targeting Aβ are categorized based on their affinity to diverse conformational features of Aβ, including monomer, fibril, protofibril, and plaque forms of Aβ as well as pyroglutamate Aβ. First-generation MABs targeting the non-toxic monomeric Aβ, such as solanezumab, bapineuzumab, and crenezumab, failed to demonstrate clinical benefit for AD in clinical trials. In contrast, second-generation MABs, including aducanumab, lecanemab, donanemab, and gantenerumab directed against pathogenic Aβ species and aggregates have shown that reducing Aβ deposition can be an effective strategy to slow cognitive impairment in AD. In this review, we provide a comprehensive overview of the current status, mechanisms, outcomes, and limitations of second-generation MABs for the clinical treatment of AD. Moreover, we discuss the perspectives and future directions of anti-amyloid MABs in the treatment of AD.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1186/s40035-025-00465-w",
+"source": {
+"display_name": "Translational Neurodegeneration"
+}
+}
+},
+{
+"id": "https://openalex.org/W4385268425",
+"title": "Antiamyloid Monoclonal Antibody Therapy for Alzheimer Disease: Emerging Issues in Neurology",
+"publication_year": 2023,
+"cited_by_count": 143,
+"doi": "https://doi.org/10.1212/wnl.0000000000207757",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Vijay K. Ramanan"
+}
+},
+{
+"author": {
+"display_name": "Melissa J. Armstrong"
+}
+},
+{
+"author": {
+"display_name": "Parichita Choudhury"
+}
+},
+{
+"author": {
+"display_name": "Katherine A. Coerver"
+}
+},
+{
+"author": {
+"display_name": "Roy H. Hamilton"
+}
+},
+{
+"author": {
+"display_name": "Brad C. Klein"
+}
+},
+{
+"author": {
+"display_name": "David A. Wolk"
+}
+},
+{
+"author": {
+"display_name": "Scott R. Wessels"
+}
+},
+{
+"author": {
+"display_name": "Lyell K. Jones"
+}
+}
+],
+"abstract": "With recent data demonstrating that lecanemab treatment can slow cognitive and functional decline in early symptomatic Alzheimer disease (AD), it is widely anticipated that this drug and potentially other monoclonal antibody infusions targeting β-amyloid protein will imminently be realistic options for some patients with AD. Given that these new antiamyloid monoclonal antibodies (mAbs) are associated with nontrivial risks and burdens of treatment that are radically different from current mainstays of AD management, effectively and equitably translating their use to real-world clinical care will require systematic and practice-specific modifications to existing workflows and infrastructure. In this Emerging Issues in Neurology article, we provide practical guidance for a wide audience of neurology clinicians on logistic adaptations and decision making around emerging antiamyloid mAbs. Specifically, we briefly summarize the rationale and available evidence supporting antiamyloid mAb use in AD to facilitate appropriate communication with patients and care partners on potential benefits. We also discuss pragmatic approaches to optimizing patient selection and treatment monitoring, with a particular focus on the value of incorporating shared decision making and multidisciplinary collaboration. In addition, we review some of the recognized limitations of current knowledge and highlight areas of future evolution to guide the development of sustainable and flexible models for treatment and follow-up. As the field enters a new era with disease-modifying treatment options for AD, it will be critical for neurology practices to prepare and continually innovate to ensure optimal outcomes for patients.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1212/wnl.0000000000207757",
+"source": {
+"display_name": "Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410907062",
+"title": "A 2025 update on treatment strategies for the Alzheimer’s disease spectrum",
+"publication_year": 2025,
+"cited_by_count": 131,
+"doi": "https://doi.org/10.1097/jcma.0000000000001252",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Chuang‐Kuo Wu"
+}
+},
+{
+"author": {
+"display_name": "Jong‐Ling Fuh"
+}
+}
+],
+"abstract": "Alzheimer's disease (AD) is a complex and progressive neurodegenerative disorder with a continuum of stages ranging from preclinical/asymptomatic phase to severe dementia. Over the past decades, significant advances in diagnostic biomarkers and disease-modifying therapies have reshaped the treatment landscape. This review provides a comprehensive overview of the current treatment paradigm for AD in 2025, incorporating the latest developments in pharmacological and non-pharmacological interventions. The advent of anti-amyloid immunotherapy, including the US Food & Drug Administration (FDA)-approved monoclonal antibodies such as lecanemab and donanemab, has proven efficacy in slowing cognitive decline in early-stage AD. These therapies mark a change in thinking in AD management, emphasizing the importance of early diagnosis and intervention. Cholinesterase inhibitors and memantine remain the standard treatments for mild, moderate to severe dementia, providing symptomatic relief and functional stabilization. Additionally, emerging strategies targeting tau pathology and neuroinflammation are under investigation, offering hope for future breakthroughs. Beyond pharmacotherapy, this review highlights the importance of personalized, multimodal treatment approaches that integrate lifestyle modifications, cognitive training, and caregiver support. The updated diagnostic framework, incorporating fluid and imaging biomarkers, enables more precise staging and individualized treatment plans. Despite these advances, challenges still lie in refining patient selection, addressing treatment-related side effects, and ensuring accessibility to appropriate therapies. As the field moves forward, ongoing clinical trials and real-world evidence will further refine treatment strategies. A proactive approach, combining early detection with disease-modifying and symptomatic therapies, is essential for improving patient outcomes and quality of life. This article synthesizes current knowledge and provides a roadmap for clinicians and researchers navigating the evolving landscape of AD treatment.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1097/jcma.0000000000001252",
+"source": {
+"display_name": "Journal of the Chinese Medical Association"
+}
+}
+},
+{
+"id": "https://openalex.org/W3208670486",
+"title": "Genomics of Alzheimer’s disease implicates the innate and adaptive immune systems",
+"publication_year": 2021,
+"cited_by_count": 112,
+"doi": "https://doi.org/10.1007/s00018-021-03986-5",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yihan Li"
+}
+},
+{
+"author": {
+"display_name": "Simon Matthew Laws"
+}
+},
+{
+"author": {
+"display_name": "Luke A. Miles"
+}
+},
+{
+"author": {
+"display_name": "James S. Wiley"
+}
+},
+{
+"author": {
+"display_name": "Xin Huang"
+}
+},
+{
+"author": {
+"display_name": "Colin Louis Masters"
+}
+},
+{
+"author": {
+"display_name": "Ben J. Gu"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s00018-021-03986-5",
+"source": {
+"display_name": "Cellular and Molecular Life Sciences"
+}
+}
+},
+{
+"id": "https://openalex.org/W7154509695",
+"title": "Amyloid-beta-targeting monoclonal antibodies for people with mild cognitive impairment or mild dementia due to Alzheimer’s disease",
+"publication_year": 2026,
+"cited_by_count": 109,
+"doi": "https://doi.org/10.1002/14651858.cd016297",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Francesco Nonino"
+}
+},
+{
+"author": {
+"display_name": "Silvia Minozzi"
+}
+},
+{
+"author": {
+"display_name": "Luisa Sambati"
+}
+},
+{
+"author": {
+"display_name": "Cinzia Del Giovane"
+}
+},
+{
+"author": {
+"display_name": "Elisa Baldin"
+}
+},
+{
+"author": {
+"display_name": "Maria Chiara Bassi"
+}
+},
+{
+"author": {
+"display_name": "Claudia De Santis"
+}
+},
+{
+"author": {
+"display_name": "Marien González‐Lorenzo"
+}
+},
+{
+"author": {
+"display_name": "Luca Vignatelli"
+}
+},
+{
+"author": {
+"display_name": "Graziella Allegri Filippini"
+}
+}
+],
+"abstract": "RATIONALE: Alzheimer's disease is a neurodegenerative disorder and the most common cause of dementia. Aggregated amyloid-beta protein deposits are implicated in its pathogenesis. Amyloid-beta-targeting monoclonal antibodies (sometimes represented as Aβ-mAbs) are potentially disease-modifying for Alzheimer's disease: through the clearance of amyloid in the brain, they may slow cognitive and functional decline. OBJECTIVES: To assess the clinical benefits and harms of amyloid-beta-targeting monoclonal antibodies aducanumab, bapineuzumab, crenezumab, donanemab, gantenerumab, lecanemab, ponezumab, remternetug, and solanezumab in people with mild cognitive impairment or mild dementia due to Alzheimer's disease. SEARCH METHODS: We searched CENTRAL, MEDLINE (PubMed), Embase, and two clinical trials registries (Clinicaltrials.gov and WHO International Clinical Trials Registry Platform), and we undertook reference checking and citation research. The most recent search date was 7 August 2025. ELIGIBILITY CRITERIA: We included randomised controlled trials (RCTs) that lasted at least 12 months and compared amyloid-beta-targeting monoclonal antibodies with placebo or no treatment in people with mild cognitive impairment or mild dementia due to Alzheimer's disease. We included both parallel-group and cluster designs. OUTCOMES: Our outcomes of critical importance were: cognitive function; dementia severity; functional ability; any amyloid-related imaging abnormality (ARIA), which includes oedema (E) and haemorrhage (H); any symptomatic ARIA E and H; symptomatic brain haemorrhage; serious adverse events; and any-cause mortality. We analysed data at 12, 18, 24, and over 24 months of treatment. RISK OF BIAS: We used the Cochrane risk of bias tool RoB 2 to assess the risk of bias in outcomes of critical importance. SYNTHESIS METHODS: We meta-analysed results for each outcome within each comparison using the inverse variance method and the random-effects model. We used GRADE to assess the certainty of evidence for each outcome as very low, low, moderate, or high. INCLUDED STUDIES: Overall, we included 17 studies with 20,342 participants. The mean age of participants in the studies ranged from 70 to 74 years. Seven studies enroled only participants with mild dementia, and one study enroled only participants with mild cognitive impairment. The remaining studies included a mixed population. The mean duration of participants' cognitive impairment ranged from 17 to 52 months. The 17 studies assessed seven different amyloid-beta-targeting monoclonal antibodies: aducanumab (n = 3), bapineuzumab (n = 4), crenezumab (n = 2), donanemab (n = 1), gantenerumab (n = 4), lecanemab (n = 1), and solanezumab (n = 2). All used placebo as a comparison. Eleven studies lasted 18 months, four lasted 24 months, and two lasted more than 24 months. All studies were funded by the pharmaceutical industry. SYNTHESIS OF RESULTS: Below, we report the results of the studies at 18 months. Cognitive function Compared to placebo, amyloid-beta-targeting monoclonal antibodies probably result in little to no difference in cognitive function as measured by the ADAS-Cog (Alzheimer's Disease Assessment Scale-Cognitive) scale (standardised mean difference (SMD) -0.11, 95% confidence interval (CI) -0.16 to -0.06; 13 studies, 9895 participants; moderate certainty). Dementia severity Amyloid-beta-targeting monoclonal antibodies may result in little to no difference in dementia severity as measured by the CDR-SB (Clincal Dementia Rating Sum of Boxes) scale (SMD -0.12, 95% CI -0.24 to -0.00; 9 studies, 8053 participants; low certainty). Functional ability Amyloid-beta-targeting monoclonal antibodies probably result in little to no difference in functional ability as measured on the ADCS-ADL (Alzheimer's Disease Cooperative Study - Activities of Daily Living) scale (SMD 0.09, 95% CI 0.03 to 0.16; 3 studies, 3478 participants; moderate certainty) and may result in a small increase in functional ability if measured with the ADCS-iADL (Alzheimer's Disease Cooperative Study-Instrumental Activities of Daily Living) scale (SMD 0.21, 95% CI 0.10 to 0.32; 1 study, 1252 participants; low certainty) or ADCS-ADL-MCI (Alzheimer's Disease Cooperative Study - Activities of Daily Living for Mild Cognitive Impairment) scale (SMD 0.23, 95% CI 0.12 to 0.33; 4 studies, 2802 participants; low certainty). Adverse events Amyloid-beta-targeting monoclonal antibodies probably result in a small increase in the occurrence of any ARIA E (ARD (absolute risk difference) 107 more per 1000, 95% CI 77 more to 148 more; 11 studies, 13,595 participants; moderate certainty) and probably little to no difference in symptomatic ARIA E (ARD 29 more per 1000, 95% CI 22 more to 38 more; 2 studies, 3522 participants; moderate certainty) or symptomatic ARIA H (ARD 4 more per 1000, 95% CI 1 fewer to 31 more; 1 study, 1795 participants; moderate certainty). Three studies assessing any ARIA H showed heterogeneous results (I2 = 81%), which prevented pooled analysis. At 18 months, amyloid-beta-targeting monoclonal antibodies do not increase serious adverse events (ARD 6 more events per 1000, 95% CI 10 fewer to 26 more; 9 studies, 11,904 participants; high certainty) or overall mortality (ARD 2 more events per 1000, 95% CI 3 fewer to 11 more; 7 studies, 9733 participants; high certainty). We judged the overall risk of bias as low for the outcomes of serious adverse events and mortality. We had some concerns about the overall risk of bias for efficacy outcomes, mainly due to the risk of functional unblinding (i.e. participants and investigators correctly guessing whether a participant is receiving the active drug or placebo because of noticeable side effects). AUTHORS' CONCLUSIONS: The effect of amyloid-beta-targeting monoclonal antibodies on cognitive function and dementia severity at 18 months in people with mild cognitive impairment or mild dementia due to Alzheimer's disease is trivial, while on functional ability, it is small at best. Amyloid-beta-targeting monoclonal antibodies increase the risk of amyloid-related imaging abnormalities. Both desirable outcomes and adverse events were inconsistently reported in the studies included in the review. Successful removal of amyloid from the brain does not seem to be associated with clinically meaningful effects in people with mild cognitive impairment or mild dementia due to Alzheimer's disease. Future research on disease-modifying treatments for Alzheimer's disease should focus on other mechanisms of action. FUNDING: This Cochrane review was funded in part by the Drug and Medical Devices Governance Area, Regione Emilia-Romagna, Bologna, Italy. The publication of this article was supported by \"Ricerca Corrente\" funding from the Italian Ministry of Health. REGISTRATION: Protocol (2025): PROSPERO registration number CRD420251114325.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/14651858.cd016297",
+"source": {
+"display_name": "Cochrane Database of Systematic Reviews"
+}
+}
+},
+{
+"id": "https://openalex.org/W4384432345",
+"title": "Preparing for disease-modifying therapies in Alzheimer's disease",
+"publication_year": 2023,
+"cited_by_count": 109,
+"doi": "https://doi.org/10.1016/s1474-4422(23)00274-0",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christopher R S Belder"
+}
+},
+{
+"author": {
+"display_name": "Jonathan M. Schott"
+}
+},
+{
+"author": {
+"display_name": "Nick C. Fox"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s1474-4422(23)00274-0",
+"source": {
+"display_name": "The Lancet Neurology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4388014093",
+"title": "Novel anti-amyloid-beta (Aβ) monoclonal antibody lecanemab for Alzheimer’s disease: A systematic review",
+"publication_year": 2023,
+"cited_by_count": 108,
+"doi": "https://doi.org/10.1177/03946320231209839",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Selia Chowdhury"
+}
+},
+{
+"author": {
+"display_name": "Nurjahan Shipa Chowdhury"
+}
+}
+],
+"abstract": "BACKGROUND: Lecanemab is the latest monoclonal antibody that targets beta-amyloid approved exclusively for treatment of Alzheimer's disease with mild cognitive impairment or mild dementia. This article aims to provide a systematic review of the efficacy, and safety of lecanemab in slowing clinical decline in Alzheimer's disease. METHODS: A comprehensive search of various databases, including the National Institute of Health clinical trials registry, PubMed, and the Cochrane library, was conducted until July 2023 using the keywords lecanemab, BAN2401, and Alzheimer's disease. Additionally, conference abstracts listed in the Cochrane database (including Embase) and drug information from the US Food and Drug Administration (FDA) label were examined. Only clinical trials published in the English language were considered. In total, 107 articles were retrieved, and after thorough evaluation, three randomized, double-blind, multicenter clinical trials involving 2729 participants were included in the analysis. RESULTS: The FDA approved lecanemab for Alzheimer's disease in January 2023 which acts as a novel disease-modifying anti-amyloid-beta (Aβ) human monoclonal antibody and is administered intravenously. Based on the clinical trials included in this review, lecanemab was found efficacious in reducing the accumulation of beta-amyloid and slowing down the cognitive decline and it was well tolerated. Lecanemab had a statistically significant change from baseline in Clinical Dementia Rating-Sum of Boxes (CDR-SB), Alzheimer's Disease Composite Score (ADCOMS), Alzheimer's Disease Assessment Scale (ADAScog14), Alzheimer's Disease Cooperative Study-Activities of Daily Living Scale for Mild Cognitive Impairment (ADCS-MCI-ADL), and reductions in brain amyloid burden. The most common treatment-emergent adverse events were headache, infusion-related reactions, and Amyloid related imaging abnormalities-edema. CONCLUSIONS: Lecanemab therapy led to a substantial decrease in amyloid plaques and a noticeable slowing of clinical decline. The findings suggest a meaningful connection between the reduction in amyloid and the positive impact on patients' clinical outcomes, hinting at potential disease-modifying effects.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1177/03946320231209839",
+"source": {
+"display_name": "International Journal of Immunopathology and Pharmacology"
+}
+}
+},
+{
+"id": "https://openalex.org/W4408656563",
+"title": "Maximizing the benefit and managing the risk of anti-amyloid monoclonal antibody therapy for Alzheimer's disease: Strategies and research directions",
+"publication_year": 2025,
+"cited_by_count": 97,
+"doi": "https://doi.org/10.1016/j.neurot.2025.e00570",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Jeffrey L. Cummings"
+}
+}
+],
+"abstract": "Anti-amyloid monoclonal antibodies (MABs) have introduced a new era of Alzheimer's disease (AD) therapeutics with disease-targeted drugs. Three agents --- aducanumab, lecanemab, donanemab --- have been approved and others are in development. These agents are administered intravenously, once in the brain they activate microglia to engulf amyloid-beta protein fibrillar plaques. Each approved agent has a specific profile of administration, titration, amyloid target, and adverse events. In 18 month trials of participants with early AD (defined as mild cognitive impairment due to AD or mild AD dementia), anti-amyloid MABs slow cognitive and functional decline by approximately 30 %. Amyloid positron emission tomography reveals marked reductions in amyloid plaque burden; reductions below a threshold of 15-25 Centiloids are associated with clinical benefit. The magnitude, scope, and trajectory of clinical end points provide the basis for interpretations of clinical meaningfulness. Occurrence of amyloid-related imaging abnormalities with intracerebral edema, microhemorrhages, or superficial siderosis must be monitored and managed to prevent serious or rare catastrophic consequences. Infusion reactions occur and anticipatory management is required. Development of subcutaneous formulations and use of blood-based biomarkers for diagnosis and monitoring promises to increase the accessibility and decrease the demands on health care systems associated with these agents. Anti-amyloid MABs provide the foundation for further advances in developing a repertoire of disease-targeted therapies for AD.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.neurot.2025.e00570",
+"source": {
+"display_name": "Neurotherapeutics"
+}
+}
+},
+{
+"id": "https://openalex.org/W4417102082",
+"title": "Long‐term safety and efficacy of lecanemab in early Alzheimer's disease: Results from the clarity AD open‐label extension study",
+"publication_year": 2025,
+"cited_by_count": 96,
+"doi": "https://doi.org/10.1002/alz.70905",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Christopher H. van Dyck"
+}
+},
+{
+"author": {
+"display_name": "Reisa Anne Sperling"
+}
+},
+{
+"author": {
+"display_name": "Keith A. Johnson"
+}
+},
+{
+"author": {
+"display_name": "Shobha Dhadda"
+}
+},
+{
+"author": {
+"display_name": "Michio Kanekiyo"
+}
+},
+{
+"author": {
+"display_name": "David Li"
+}
+},
+{
+"author": {
+"display_name": "Michelle Gee"
+}
+},
+{
+"author": {
+"display_name": "Steven M. Hersch"
+}
+},
+{
+"author": {
+"display_name": "Michael C. Irizarry"
+}
+},
+{
+"author": {
+"display_name": "Lynn Darden Kramer"
+}
+}
+],
+"abstract": "INTRODUCTION: In Clarity AD, lecanemab reduced markers of amyloid in early symptomatic Alzheimer's disease and slowed cognitive and functional decline at 18 months. Herein, we report 36-month data from the ongoing open-label extension (OLE). METHODS: Clarity AD is an 18-month, randomized study (Core), with an OLE where participants received open-label lecanemab. Clinical and health-related quality-of-life (HRQoL) outcomes were evaluated overall and by examining \"delayed-start\" and \"early-start\" cohorts. Low pathology (i.e., low baseline amyloid or tau) subgroups were analyzed. RESULTS: ARIA rates were low after 6 months and not associated with long-term progression. Across clinical and HRQoL endpoints, lecanemab-treated participants continued to benefit through 36 months. Separation between early and delayed start was maintained between 18 and 36 months. The low pathology subgroup showed stability or improvement over 18-36 months. DISCUSSION: Benefit continued to accrue with ongoing lecanemab treatment through 36 months. Results in the low pathology subgroup support early initiation of lecanemab treatment. HIGHLIGHTS: This research evaluated the long-term efficacy, safety, and HRQoL results from an ongoing extension of the phase 3 Clarity AD, which included open-label lecanemab treatment for up to 36 months. Overall, the results show participants continue to accrue a lecanemab treatment benefit up to 36 months and highlight the importance of continued long-term lecanemab treatment. Results presented in our paper demonstrate that lecanemab continued suppression of amyloid plaque levels and significantly slowed clinical decline on multiple measures of cognition, function, and quality of life in early AD at 18 months and continued for 36 months to date. No new safety signals were observed with continued lecanemab treatment. After the first 6 months, ARIA rates were low and similar to ARIA rates on placebo, with no association between ARIA occurrence and accelerated long-term clinical progression. Taken together with existing data, these results provide a clear rationale and a demonstration of the disease modification effects of long-term lecanemab therapy.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1002/alz.70905",
+"source": {
+"display_name": "Alzheimer s & Dementia"
+}
+}
+},
+{
+"id": "https://openalex.org/W4386506801",
+"title": "Lecanemab (Leqembi) is not the right drug for patients with Alzheimer’s disease",
+"publication_year": 2023,
+"cited_by_count": 92,
+"doi": "https://doi.org/10.17219/acem/171379",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Markku Tapio Kurkinen"
+}
+}
+],
+"abstract": "On July 6, 2023, the U.S. Food and Drug Administration (FDA) approved lecanemab (Leqembi) for the treatment of Alzheimer's dementia (AD) patients. In 2 clinical trials, lecanemab reduced amyloid in the brain and slowed cognitive decline. Here, I review in detail the clinical trial by van Dyck et al. (2023) entitled \"Lecanemab in early Alzheimer's disease\", published in The New England Journal of Medicine on January 5, 2023. In this 18-month trial, lecanemab did not slow cognitive decline in women. This is especially significant because women have a twofold increased risk of AD compared to men, that is, there are 2 times more women than men living with AD. Lecanemab did not slow cognitive decline in APOE4 carriers; rather, it enhanced the decline in study participants with 2 APOE4 genes. This is bad news for AD patients, 60-75% of whom carry at least 1 APOE4 gene. These negative results regarding lecanemab's therapeutic value make me wonder if the approval of lecanemab was the worst decision of the FDA up till now, after the approval of aducanumab on June 7, 2021.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.17219/acem/171379",
+"source": {
+"display_name": "Advances in Clinical and Experimental Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W4377220584",
+"title": "Safety and efficacy of lecanemab for Alzheimer's disease: a systematic review and meta-analysis of randomized clinical trials",
+"publication_year": 2023,
+"cited_by_count": 90,
+"doi": "https://doi.org/10.3389/fnagi.2023.1169499",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yue Qiao"
+}
+},
+{
+"author": {
+"display_name": "Yuewei Chi"
+}
+},
+{
+"author": {
+"display_name": "Qingyuan Zhang"
+}
+},
+{
+"author": {
+"display_name": "Ying Ma"
+}
+}
+],
+"abstract": "Objective: We performed a systematic review and meta-analysis of the cognitive effectiveness and safety of lecanemab on subjects with Alzheimer's disease (AD). Methods: We screened the literature published before February 2023 in PubMed, Embase, Web of Science, and Cochrane that were searched for randomized controlled trials testing lecanemab for the treatment of cognitive decline in patients with MCI or AD. Outcomes measured were CDR Sum of Boxes (CDR-SB), Alzheimer's Disease Composite Score (ADCOMS), AD Assessment Scale-Cognitive Subscale (ADAS-Cog), Clinical Dementia Rating (CDR), amyloid PET Standardized Uptake Volume Ratio (SUVr), amyloid burden on PET, and risks for adverse events. Results: A total of four randomized controlled trials were included, involving 3,108 AD patients (1,695 lecanemab groups and 1,413 placebo groups) to synthesize evidence. Baseline characteristics of the two groups were similar in all outcomes except that ApoE 4 status and higher MMSE score were observed in the lecanemab group. It is reported that lecanemab was beneficial to stabilize or slow down the decrease in CDR-SB (WMD: -0.45; 95% CI: -0.64, -0.25; p < 0.00001), ADCOMS (WMD: -0.05; 95% CI: -0.07, -0.03; p < 0.00001), ADAS-cog (WMD: -1.11; 95% CI: -1.64, -0.57; p < 0.0001), amyloid PET SUVr (WMD: -0.15; 95% CI: -0.48, 0.19; p = 0.38), amyloid burden on PET (WMD:-35.44; 95% CI: -65.22,-5.67; p = 0.02), adverse events (subjects with any TEAE) (OR: 0.73; 95% CI: 0.25, 2.15; p = 0.57), ARIA-E (OR:8.95; 95% CI: 5.36, 14.95; p < 0.00001), and ARIA-H (OR:2.00; 95% CI: 1.53, 2.62; p < 0.00001) in early AD patients. Conclusion: Our analysis found that lecanemab showed significant positive statistical efficacy with respect to cognition, function, and behavior in patients with early AD though the actual clinical significance is yet to be established. Systematic review registration: https://www.crd.york.ac.uk/PROSPERO/#recordDetails, identifier: CRD42023393393.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3389/fnagi.2023.1169499",
+"source": {
+"display_name": "Frontiers in Aging Neuroscience"
+}
+}
+},
+{
+"id": "https://openalex.org/W4414206714",
+"title": "Anti-Amyloid Monoclonal Antibodies for Alzheimer’s Disease: Evidence, ARIA Risk, and Precision Patient Selection",
+"publication_year": 2025,
+"cited_by_count": 88,
+"doi": "https://doi.org/10.3390/jpm15090437",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Amer E. Alkhalifa"
+}
+},
+{
+"author": {
+"display_name": "Abdulrahman Al Mokhlf"
+}
+},
+{
+"author": {
+"display_name": "Hande Ali"
+}
+},
+{
+"author": {
+"display_name": "Nour F. Al-Ghraiybah"
+}
+},
+{
+"author": {
+"display_name": "Vasiliki Syropoulou"
+}
+}
+],
+"abstract": "Alzheimer's disease (AD) is the most common cause of dementia, pathologically defined by extracellular amyloid-β (Aβ) plaques and intracellular tau neurofibrillary tangles. Recent U.S. Food and Drug Administration (FDA) approvals of anti-amyloid monoclonal antibodies (mAbs) aducanumab, lecanemab, and donanemab represent the first disease-modifying therapies for early AD. These therapies have generated both optimism and controversy due to modest efficacy and safety concerns, particularly amyloid-related imaging abnormalities (ARIAs). This review synthesizes current evidence on the efficacy, safety, and biomarker-guided use of anti-Aβ mAbs in AD. Methods: We searched PubMed, Scopus, Web of Science, and Google Scholar to 31 July 2025 for studies on anti-amyloid mAbs in AD. Sources included peer-reviewed articles and regulatory reports. The extracted data covered study design, population, amyloid confirmation, dosing, outcomes, biomarkers, ARIA incidence, and management. Results: Anti-amyloid mAbs consistently demonstrated robust amyloid clearance and modest slowing of clinical decline in early symptomatic AD. Differences emerged across agents in efficacy signals, safety profiles, and regulatory outcomes. Lecanemab and donanemab showed more consistent cognitive benefits, while aducanumab yielded mixed findings, leading to its withdrawal. ARIAs were the most frequent adverse events, occurring more often in APOE ε4 carriers and typically during early treatment. Biomarker analyses also revealed favorable downstream effects, including reductions in phosphorylated tau and markers of astroglial injury, supporting engagement of disease biology. Conclusions: Anti-amyloid mAbs provide proof of concept for AD modification, with the greatest benefit in early disease stages and moderate tau burden. Optimal use requires biomarker confirmation of the amyloid, careful tau staging, and genetic risk assessment. While limitations remain, these therapies represent a pivotal step toward precision neurology and may serve as a foundation for multimodal strategies targeting tau, neuroinflammation, and vascular pathology.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.3390/jpm15090437",
+"source": {
+"display_name": "Journal of Personalized Medicine"
+}
+}
+},
+{
+"id": "https://openalex.org/W4229000412",
+"title": "Initial failures of anti-tau antibodies in Alzheimer’s disease are reminiscent of the amyloid-β story",
+"publication_year": 2022,
+"cited_by_count": 80,
+"doi": "https://doi.org/10.4103/1673-5374.340409",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bruno Pietro Imbimbo"
+}
+},
+{
+"author": {
+"display_name": "Claudia Balducci"
+}
+},
+{
+"author": {
+"display_name": "Stefania Ippati"
+}
+},
+{
+"author": {
+"display_name": "Mark Watling"
+}
+}
+],
+"abstract": "Tau is an important protein of the central nervous system formed by 352–441 amino acids and encoded by the MAPT (microtubule-associated protein tau) gene on chromosome 17 which generates 6 isoforms. Tau is located in axons, dendrites, nucleus, cell membrane, and synapses of neurons. The protein is also expressed to a lesser extent in astrocytes and oligodendrocytes, although its role in these cells has been little investigated. The protein is also present in the interstitial fluid and can cross into the cerebrospinal fluid (CSF) and reach the systemic circulation. The main function of tau is promoting the assembly and stabilization of microtubules in neuronal axons. Tau plays also a role in a range of other biological processes including myelination, neurogenesis, motor function, learning, and memory (Kent et al., 2020). The binding of tau to microtubules is regulated by its phosphorylation/dephosphorylation equilibrium. In physiological conditions, tau is unfolded and phosphorylated, while the pathological form is characterized by an excess of hyperphosphorylation leading to disengagement from the microtubules, and conformational changes that lead to the formation of paired helical and straight filaments of abnormally phosphorylated tau and subsequently to tau aggregates. These aggregates can cause degeneration of neurons and glial cells that ultimately lead to various clinical cognitive, behavioral, and motor manifestations, which are classified into different types of neurodegenerative disorders called ‘tauopathies’. Tauopathies are classified into primary and secondary tauopathies. In primary tauopathies, the abnormal tau accounts for the primary underlying neurodegenerative process. Primary tauopathies include progressive supranuclear palsy (PSP), corticobasal degeneration, corticobasal syndrome tauopathy, Pick’s disease, frontotemporal dementia, frontotemporal lobar degeneration, primary progressive aphasia, MAPT mutation, argyrophilic grain disease, and primary age-related tauopathy. In secondary tauopathies, tau neuronal inclusions occur in association with the extracellular deposition of a second aggregated protein. Secondary tauopathies include Alzheimer’s disease (AD) and Down syndrome (in which amyloid-beta [Aβ] accumulates), Lewy body dementia (in which α-synuclein accumulates), and chronic traumatic encephalopathy (in which TAR DNA-binding protein 43) accumulates. Recently, it has been shown that tau is differentially phosphorylated in various tauopathies. In the brain of AD patients, there is increased phosphorylation at positions Ser202, Thr231, and Ser235, while Pick’s disease brains show increased phospho-Ser202, and argyrophilic grain dementia brains show increased phospho-Ser396. In neurodegenerative tauopathies, pathological tau can propagate between neuroanatomically connected brain regions by multiple mechanisms, spreading tau pathology throughout the brain. However, recent neuropathological studies in the AD brain suggest that local replication, rather than spreading between brain regions, is the main process driving the overall rate of tau accumulation in neocortical regions. There are also contrasting theories as to whether it is soluble or aggregated tau species that correlate with disease progression and cognitive decline in AD patients. No drugs have yet been approved for the treatment of primary tauopathies. The treatments currently used are mostly off-label medications targeting symptomatic management, with only minimal evidence from a few small, controlled trials to support their use. However, recent advances in the clinical, neuropathological, and biochemical characterization of tauopathies have prompted the search for disease-modifying therapies. In the last 15 years, the search for drugs interfering with pathological aggregation, processing, and accumulation of tau has been particularly intense. More than 30 drugs have reached the clinic including two tau aggregation inhibitors, three microtubule stabilizers, three glycogen synthase kinase-3β inhibitors, one tau acetylation inhibitor, three O-GlcNAcase inhibitors, two anti-tau active vaccines, 11 anti-tau monoclonal antibodies, one tau antisense oligonucleotide, and one progranulin enhancer (Figure 1A). Unfortunately, to date none of these pharmacological approaches have produced clinical benefits in patients. Major efforts have been devoted to the development of passive immunotherapeutic approaches to stimulate brain clearance of tau and phosphorylated tau aggregates, and several anti-tau monoclonal antibodies directed against different tau epitopes (Figure 1B) have also entered trials. Studies in animals have suggested that the therapeutic efficacy of tau immunotherapy may depend on the precise tau region that is targeted, with behavioral effects not directly correlating with the reduction in tau pathology burden. Up to now, controlled trials of anti-tau antibodies in both primary (mainly progressive supranuclear palsy) and secondary (mainly AD) tauopathies have failed to show clinical efficacy. Figure 1: Scheme showing point of attack of different pharmacological classes of anti-tau drugs and epitope locations on the primary sequence of tau, for antibodies currently in clinical trials. Domain structural features are shown for the longest isoform of tau (2N4R, 441 amino acids). The 2N4R isoform contains two N-terminal domains (N1 and N2 of 29 amino acid each), two proline-rich domains (P1 and P2 of 46 amino acid each), and four microtubule-binding domains (R1–R4 of 31 amino acid each). E2 and E3 represent exon 2 and exon 3, respectively; PRD is the proline-rich domain; R1–R4 represent the microtubule binding regions, including R2 encoded by exon 10. 2N4R: Human tau-441; GSK3β: glycogen synthase kinase-3beta; LMTM: leuco-methylthioninium bis (hydromethanesulfonate); PRD: proline-rich sequence recognition domains; UPS: ubiquitin proteasome system. Among 12 anti-tau therapies in development for AD, a Phase 2 trial of semorinemab, a humanized anti-tau antibody against the N-terminal epitope, showed no differences in the rates of cognitive decline of prodromal or mild AD patients compared with placebo (Mullard, 2021). Gosuranemab, another monoclonal antibody targeting the N-terminal region of tau, even worsened cognitive decline in patients with early stages of AD (Shulman et al., 2021). The development of zagotenemab, whose primary epitope is in tau’s N-terminal region, was recently discontinued due to its failure to positively affect the primary endpoint in a Phase 2 study in early AD. Thus, all monoclonal antibodies targeting the N-terminal region of tau (semorinemab, gosuranemab, tilavonemab, zagotenemab) have failed in major clinical trials in AD or other tauopathies. The reasons for these failures are not clear, but we know that the N-terminal domain of tau provides spacing between the microtubules and this activity may be vital for the physiological function of tau. Thus, attacking this specific epitope of tau with selective antibodies may not produce clinical benefits. The scientific community is now directing its efforts to other regions of the tau protein. Mid-region antibodies are believed to have more chance of interfering with the cell-to-cell propagation of pathogenic, aggregated tau than do N-terminal anti-tau antibodies. More recently it has been proposed that antibodies binding the microtubule-binding region, which spans residues 224–369, may be better at preventing aggregates from spreading (Horie et al., 2021) and several such antibodies have now entered Phase 1 or 2 clinical testing. Failed clinical trials with anti-tau monoclonal antibodies in AD have provided potentially important information for future investigations. In a failed trial of semorinemab in 457 subjects with early AD (TAURIEL study), the antibody elicited maximal increases in plasma tau, indirectly indicating a possible transfer of soluble tau from CNS to plasma, but did not slow tangle accumulation in brain as measured with the tau PET tracer guanosine triphosphate 1, relative to placebo. In another failed trial of gosuranemab in 654 subjects with early AD (TANGO study), the drug was shown to engage its target because the CSF level of N-terminal tau fragments fell in the active treatment groups but, again, no effect on tau accumulation was detected by tau-PET scans and accelerated cognitive decline was seen to occur (Shulman et al., 2021). Interestingly, another trial of semorinemab in 273 subjects with moderate AD (LAURIET study) produced a signal of partial efficacy with a 42% reduction in the rate of cognitive decline as measured by the Alzheimer’s Disease Assessment Scale, Cognitive Subscale, 11-item Version from baseline to 49 weeks compared to placebo. On the other hand, the antibody did not show any improvement relative to placebo on the other co-primary functional endpoint, the Alzheimer’s Disease Cooperative Study-Activities of Daily Living. It also did not improve secondary endpoints assessing cognition with the Mini-Mental State Examination, or global performance as measured by the Clinical Dementia Rating-Sum of Boxes (Monteiro et al., 2021). Unfortunately, it is not made clear whether the drug affected tau-PET. Nevertheless, these findings do suggest that anti-tau immunotherapies that reduce soluble tau species in the brain during the early phases of AD do not produce significant clinical benefits. Anti-tau monoclonal antibodies (tilavonemab and gosuranemab) have also failed to show clinical efficacy in placebo-controlled clinical trials in PSP, a prototypical primary neuropathy in which tau is believed to play a causative role. A 1-year, Phase 2 trial of tilavonemab failed to show beneficial effects in a study involving 378 subjects with PSP (Höglinger et al., 2021). The study with tilavonemab was terminated earlier than anticipated at an interim evaluation by virtue of futility in changing the primary efficacy endpoint, the Progressive Supranuclear Palsy Rating Scale (PSPRS). PSPRS scores trended toward worsening in patients on the higher dose of tilavonemab (4000 mg) compared to the placebo arm. Previous work in transgenic mice expressing human tau had shown that this antibody slowed progression of tau pathology, reduced loss of brain volume, and augmented cognitive performance. In the Phase 2 study, target engagement by tilavonemab was shown through lower free tau levels in CSF and higher levels in plasma, compared with placebo. Nevertheless, the trial was stopped early due to prespecified futility criteria, indicating that efficacy was unlikely to be demonstrated. In the 1-year gosuranemab trial involving 486 participants, a positive effect of the monoclonal antibody on PSPRS was not shown in spite of the unbound N-terminal tau levels in CSF decreasing by 98% with gosuranemab and increasing by 11% with placebo (Dam et al., 2021). If these negative results are confirmed with other anti-tau antibodies or antisense oligonucleotides, we have to conclude that lowering soluble tau does not produce clinical benefits in either PSP or AD. This may mean that the tau contribution to neurodegeneration is due to a loss of its function at the microtubules. This would mean that soluble tau is not causing clinical symptoms and represents an epiphenomenon of the true pathophysiological process. However, some investigators have suggested that these clinical failures can be overcome through better trial designs (factorial design for testing combinations of anti-tau and anti-Aβ drugs), better clinical measures (more sensitive composite scales), better tau epitopes (central), or better tau species (pathogenic conformers) (Shugart et al., 2021). This situation is reminiscent of that which we have experienced over 20 years of research with anti-Aβ drugs. The initial clinical failures were ascribed to the lack of drug selectivity of drugs for “toxic” oligomeric Aβ species or to the advanced stage of the disease (mild-to-moderate instead of early or pre-clinical stages), to the enrollment of patients without biomarker proven Aβ pathology, to the insensitivity of cognitive and clinical scales (recommending the introduction of composite scales) or to testing the drugs in sporadic AD rather than in autosomal dominant AD. This long history of methodological and technical adjustments to clinical trials in AD has, however, continued to yield poor results. The best results of these experimental refinements have recently been obtained with the anti-Aβ monoclonal donanemab. In an 18-month Phase 2 study involving 257 patients with early AD donanemab was shown to improve by only 3 points, compared to placebo, a composite scale (iADRS or integrated Alzheimer’s Disease Rating Scales) that has a range of 0 to 144 points and a baseline score of 106 points (Mintum et al., 2021) - this is clearly a trivial clinical benefit. A Phase 2 study with lecanemab, where an adaptive design was adopted, apparently produced encouraging results. The study was conducted with an adaptive design but a change of the clinical protocol to exclude carriers of the epsilon4 allele of the apolipoprotein E gene (APOE4) carriers at the highest doses generated an imbalance in the number of APOE4 carriers with only 30% of the treatment cohort being APOE4 carriers compared with 71% of the placebo group. Since APOE4 carriers generally experience faster cognitive decline, the placebo group would be expected to decline more quickly than the lecanemab group, thus ‘favoring’ the latter. Despite this potential advantage for lecanemab, the study still did not meet the 12-month primary endpoint. Nevertheless, the authors claimed a consistent reduction in clinical decline across several clinical and biomarker endpoints that is difficult to interpret in view of the above (Swanson et al., 2021). Nevertheless, in June 2021, the Food and Drug Administration designated lecanemab a breakthrough therapy, thus expediting its regulatory review and in December 2021, the agency also granted “fast track” designation for this monoclonal antibody. We hope that the same journey made with anti-Aβ drugs will not be repeated with anti-tau drugs. In the case of tauopathies, consideration must be given to shifting research efforts from a gain-of-function model where tau is targeted by enhancing its clearance, to a loss-of-function model where normal tau levels and function are restored. We know that in AD and in other tauopathies, protein transition into insoluble aggregates and deposits implies a corresponding decrease in the pool of soluble species that is associated with a loss of their normal physiological functions (Kent et al., 2020). Thus, removing soluble Aβ and tau may only exacerbate clinical symptoms, as has been observed with β-secretase and γ-secretase inhibitors in AD. The same can happen with anti-tau antibodies that can deplete physiological levels of soluble tau in the brain. Some anti-Aβ monoclonal antibodies may have marginal beneficial effects in early stages of AD possibly due to their ability to mobilize soluble Aβ from brain amyloid plaques. The small positive effects observed with donanemab in early AD (Mintum et al., 2021) may be due to the fact that the study protocol stipulated that during treatment with donanemab the dose of the drug should be reduced if the amyloid plaques were markedly reduced (between 25 and 11 centiloids) or even interrupted in case of massive reduction in amyloid plaques (less than 11 centiloids). This approach avoided excess depletion of physiological levels of soluble Aβ in the brain due to prolonged and complete removal of amyloid plaques. In conclusion, it is our opinion that we should question the assumption that in AD or other tauopathies Aβ deposits or tau aggregates represent causative biomarkers of disease, and that the elimination of these would stop or slow disease progression. Previous studies have shown that there is a lack of correlation between clinical symptoms or neuronal loss and brain Aβ burden in AD and between clinical symptoms or neuronal loss and tau in PSP. The most convincing argument against the thesis that brain pathology findings in AD or other tauopathies explain clinical symptoms arises from clinical trials of putative disease-modifying drugs that significantly reduce aggregate pathology but do not elicit clinical benefit – indeed, in some cases even causing worsening symptoms (Panza et al., 2019). While most of the pharmacological evidence for this has come from anti-Aβ approaches in AD over the past two decades, in recent years early evidence has been accumulating that anti-tau interventions similarly do not work in tauopathies. Tau accumulation is a terminal event in neurodegenerative disorders, and because the increase of CSF tau in patients with AD occurs closer to the onset of neurodegeneration than does the decrease of Aβ42, tau has been shown to correlate to a greater extent with dementia than Aβ42, with tau aggregates predicting dementia better than Aβ deposits (Ossenkoppele et al., 2021). Despite a huge series of negative Phase 2 and 3 clinical trials with anti-Aβ drugs in AD (Panza et al., 2019), the conviction that the accumulation of supposedly toxic proteins (Aβ and tau) in the brain of AD patients causes clinical symptoms has continued to drive massive discovery pipelines. It is time to reconsider subjecting patients to the removal of physiological levels of soluble Aβ and tau and to concentrate our efforts on understanding why, in AD and tauopathies, Aβ and tau begin to aggregate in the brain to form deposits. The authors declare that they have no conflicts of interest. No conflicts of interest exist between TranScrip Ltd. and publication of this manuscript.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4103/1673-5374.340409",
+"source": {
+"display_name": "Neural Regeneration Research"
+}
+}
+},
+{
+"id": "https://openalex.org/W4410762665",
+"title": "Lecanemab in clinical practice: real-world outcomes in early Alzheimer’s disease",
+"publication_year": 2025,
+"cited_by_count": 78,
+"doi": "https://doi.org/10.1186/s13195-025-01763-1",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Noa Bregman"
+}
+},
+{
+"author": {
+"display_name": "Talya Nathan"
+}
+},
+{
+"author": {
+"display_name": "Dror Shir"
+}
+},
+{
+"author": {
+"display_name": "Nurit Omer"
+}
+},
+{
+"author": {
+"display_name": "Mori Hai Levy"
+}
+},
+{
+"author": {
+"display_name": "Aya Bar David"
+}
+},
+{
+"author": {
+"display_name": "Orna Aizenstien"
+}
+},
+{
+"author": {
+"display_name": "Eyal Lotan"
+}
+},
+{
+"author": {
+"display_name": "Yifat Alcalay"
+}
+},
+{
+"author": {
+"display_name": "Anan Abu Awad"
+}
+}
+],
+"abstract": "BACKGROUND: Lecanemab, a monoclonal antibody targeting amyloid beta, has recently been approved for treatment of early-stage Alzheimer's disease (AD), demonstrating amyloid plaque reduction and slowing of cognitive decline in clinical trials. However, real-world data on its efficacy and safety remain limited. The Cognitive Neurology Unit at Tel Aviv Medical Center (TLVMC) established an infrastructure to facilitate advanced treatments for AD, utilising a multidisciplinary approach to patient screening, diagnosis, treatment initiation and follow up. METHODS: Lecanemab administration at the TLVMC commenced in November 2023. Patients with biomarker-confirmed early-stage AD were screened via a structured referral system, including neurological evaluations, MRI, lumbar puncture or Amyloid-PET, genetic testing, and multidisciplinary team (MDT) consensus discussions. Cognitive function was assessed using the Mini-Mental State Examination (MMSE) at baseline, six months, and twelve months. Safety monitoring included routine MRI scans for amyloid-related imaging abnormalities (ARIA). RESULTS: Between July 2023 and January 2025, 169 patients were screened and 86 initiated lecanemab treatment. By January 2025, 53 patients had reached the 6-month follow-up date. In the intention-to-treat (ITT) population, MMSE scores declined significantly over 6 months (F(1, 45.13) = 7.41, p =.009). Subgroup analysis revealed a significant decline in younger patients (n = 31; F(1, 24.67) = 8.06, p =.009), but not in older patients (n = 22; F(1, 19.25) = 0.67, p =.424). At 12 months, 31 patients had reached follow-up, with no significant change in MMSE scores observed (F(1, 17.18) = 2.49, p =.133). Age subgroup analysis was not performed at 12 months due to limited sample size. No significant correlations were found between baseline biomarkers and cognitive change. ARIA occurred in 18.6% of patients, mostly asymptomatic. One patient experienced symptomatic ARIA, required hospitalization with intravenous treatment, and discontinued therapy. A mixed-effects model showed no significant effect of ARIA on MMSE change (p =.264) and no interaction with time (p =.433). Infusion-related reactions occurred in 22.1%, all mild and transient. Treatment was discontinued in 19.8% of patients due to ARIA, financial barriers, comorbidities, or personal preference. CONCLUSIONS: This real-world analysis demonstrates the feasibility and safety of Lecanemab administration for early-stage AD within a tertiary hospital setting. Establishing dedicated infrastructure enabled streamlined patient evaluations and treatment. The findings suggest a differential response across age groups, consistent with clinical trial data. Continued longitudinal follow-up is needed to assess long-term efficacy and safety.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1186/s13195-025-01763-1",
+"source": {
+"display_name": "Alzheimer s Research & Therapy"
+}
+}
+},
+{
+"id": "https://openalex.org/W4224862282",
+"title": "Long-Term Health Outcomes of Lecanemab in Patients with Early Alzheimer’s Disease Using Simulation Modeling",
+"publication_year": 2022,
+"cited_by_count": 72,
+"doi": "https://doi.org/10.1007/s40120-022-00350-y",
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Amir Abbas Tahami Monfared"
+}
+},
+{
+"author": {
+"display_name": "Ali Tafazzoli"
+}
+},
+{
+"author": {
+"display_name": "Weicheng Ye"
+}
+},
+{
+"author": {
+"display_name": "Ameya Chavan"
+}
+},
+{
+"author": {
+"display_name": "Quanwu Zhang"
+}
+}
+],
+"abstract": "INTRODUCTION: Alzheimer's disease (AD) is a progressive, neurodegenerative disease and is the most common cause of dementia. Lecanemab is a humanized monoclonal antibody targeting amyloid protofibrils for the treatment of early AD. In the phase II BAN2401-G000-201 trial (NCT01767311), lecanemab reduced amyloid accumulated in the brain and slowed progression on key global and cognitive scales evaluating efficacy after 18 months of treatment. METHODS: A disease simulation model was used to predict the long-term clinical outcomes of lecanemab for patients with early AD [i.e., mild cognitive impairment (MCI) due to AD and mild AD dementia] on the basis of BAN2401-G000-201 trial data and published literature. The model captures the pathophysiology and management of AD, with a focus on simulating the effects of disease modification and early intervention on disease progression. The model compares lecanemab in addition to standard of care (SoC) versus SoC alone. RESULTS: Lecanemab treatment was estimated to slow the rate of disease progression, resulting in an extended duration of MCI due to AD and mild AD dementia and shortened duration in moderate and severe AD dementia. The mean time to mild, moderate, and severe AD dementia was longer for patients in the lecanemab + SoC group than for patients in the SoC group by 2.51, 3.13, and 2.34 years, respectively. On base-case analysis, lecanemab was associated with 0.73 incremental life years (LY) and 0.75 incremental quality-adjusted LYs (QALY), and the caregiver QALYs lost was reduced by 0.03 years. The model also predicted a lower lifetime probability of admission to institutional care in lecanemab + SoC versus SoC group (25% versus 31%). CONCLUSION: The model results demonstrate the potential clinical value of lecanemab for patients with early AD and how it can slow the rate of disease progression and reduce the lifetime probability for institutionalized care.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1007/s40120-022-00350-y",
+"source": {
+"display_name": "Neurology and Therapy"
+}
+}
+},
+{
+"id": "https://openalex.org/W4390618033",
+"title": "Alzheimer’s Disease: The Past, Present, and Future of a Globally Progressive Disease",
+"publication_year": 2024,
+"cited_by_count": 67,
+"doi": "https://doi.org/10.7759/cureus.51705",
+"type": "review",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Bhuvanasai Vejandla"
+}
+},
+{
+"author": {
+"display_name": "Sarah Savani"
+}
+},
+{
+"author": {
+"display_name": "Rohith Appalaneni"
+}
+},
+{
+"author": {
+"display_name": "Rithik S Veeravalli"
+}
+},
+{
+"author": {
+"display_name": "Sai Sravya Gude"
+}
+}
+],
+"abstract": "Alzheimer's disease (AD) is a significant 21st-century public health challenge. This article delves into AD's neurodegenerative complexities, highlighting cognitive decline, memory impairment, and societal burdens. Mechanistically, protein misfolding, amyloid-beta (Aβ) pathway abnormalities, and genetic/environmental factors are discussed. The pivotal amyloid hypothesis is dissected, focusing on Aβ aggregation's role in synaptic dysfunction and neurodegeneration. The review showcases promising therapeutic strategies, including anti-amyloid antibodies and β/γ-secretase inhibitors targeting Aβ production. Notably, the FDA-approved Lecanemab signifies a breakthrough, slowing disease progression. Anti-Tau therapies' emergence is highlighted, addressing late-stage intervention. Tau aggregation blockers and anti-Tau antibodies offer potential against intracellular tau pathology. The review underscores collaborative efforts to uncover AD's secrets and pave the way for memory preservation.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.7759/cureus.51705",
+"source": {
+"display_name": "Cureus"
+}
+}
+}
+]
+}

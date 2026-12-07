@@ -1,0 +1,1236 @@
+{
+"question": "¿Previene la dieta mediterránea las enfermedades cardiovasculares?",
+"terms": [
+"previene",
+"la",
+"dieta",
+"mediterránea",
+"las",
+"enfermedades",
+"cardiovasculares"
+],
+"required": [
+"previene",
+"la",
+"dieta",
+"mediterránea",
+"las",
+"enfermedades"
+],
+"fetched": "2026-12-07",
+"best_match": [
+{
+"id": "https://openalex.org/W174796817",
+"title": "Efectos cardiovasculares benéficos de la dieta mediterránea",
+"publication_year": 2002,
+"cited_by_count": 5,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Edmond Bertrand"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=2591372",
+"source": {
+"display_name": "Olivae: revista oficial del Consejo Oleícola Internacional"
+}
+}
+},
+{
+"id": "https://openalex.org/W2413641013",
+"title": "The Mediterranean diet in Spain. Legend or reality? (II). Other elements in the Mediterranean diet: vegetables and fruits, fish. Evolution of the diet and cardiovascular diseases in Spain in the last decades",
+"publication_year": 1996,
+"cited_by_count": 11,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "José Luis Álvarez-Sala"
+}
+},
+{
+"author": {
+"display_name": "Jesús Millán Núñez-Cortés"
+}
+},
+{
+"author": {
+"display_name": "de Oya Otero M"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/8966325",
+"source": {
+"display_name": "PubMed"
+}
+}
+},
+{
+"id": "https://openalex.org/W3208308938",
+"title": "El coordinador del estudio PREDIMED destaca la capacidad de la dieta mediterránea de prevenir las enfermedades cardiovasculares.",
+"publication_year": 2013,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Gabinete de Prensa Isciii"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://repisalud.isciii.es/handle/20.500.12105/5954",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W2932635780",
+"title": "Dieta mediterránea y enfermedades neurodegenerativas",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": null,
+"type": "book-chapter",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Adriana Portillo-Chafé"
+}
+},
+{
+"author": {
+"display_name": "José Enrique de la Rubia Ortí"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6820415",
+"source": {
+"display_name": "Dialnet (Universidad de la Rioja)"
+}
+}
+},
+{
+"id": "https://openalex.org/W3180739414",
+"title": "Dieta Mediterránea y dieta japonesa vs enfermedades neurodegenerativas",
+"publication_year": 2021,
+"cited_by_count": 7,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "Yaxin Hu Yang"
+}
+},
+{
+"author": {
+"display_name": "María Teresa Iglesias López"
+}
+}
+],
+"abstract": "Neurodegenerative diseases such as Alzheimer's disease (AD) have become very important in recent years due to the increase in the number of cases worldwide, becoming a major problem for Public Health. This has been due to an increase in life expectancy, which translates into a greater number of elderly people at risk of suffering from chronic and degenerative diseases. AD is the most common type of dementia assuming cognitive decline that ultimately leads to a decrease and loss of patient autonomy. It is characterized by the loss of the neuronal synapse due to the presence of senile plaques (PS) formed by the accumulation of ?-amyloid peptides at the extracellular level, and aggregates of the hyperphosphorylated tau protein at the intracellular level, giving rise to neurofibrillary tangles (ONFs). ). This entails an increase in oxidative stress and inflammatory processes that ultimately produce neuronal apoptosis. Currently, there is no pharmacological treatment capable of reversing this pathology, so one of the strategies being used is intervention at the level of modifiable risk factors that have been associated with the development of AD, such as example, cardiovascular disease. Lifestyle, especially dietary habits and physical activity seem to play an important role in preventing the onset of AD and other neurodegenerative diseases. The Mediterranean diet and the Japanese diet are considered worldwide as prudent, healthy and nutritionally balanced diets. Therefore, the analysis of both diets in the context of the decreased risk of developing AD is of great interest. The objective of this work is to carry out a bibliographic review on the current evidence about the association of these diets with cognitive function and AD. Both the Mediterranean and Japanese diets seem to help minimize the likelihood of AD. The high content of antioxidant and anti-inflammatory substances seems to be the reason. The main foods and nutrients responsible for these actions are: polyphenols, carotenoids, and isothiocyanates from vegetables, fruits, and teas; omega 3 polyunsaturated fatty acids from oily fish and certain oils; monounsaturated fatty acids present in olive oil; fat-soluble and water-soluble vitamins and minerals; and soy isoflavones, among others. All these components can act synergistically to prevent disease directly or indirectly. In addition, regular physical activity is also promoted as a healthy lifestyle habit. Currently, the data related to this association remain inconsistent possibly due to the paucity of randomized controlled trials and large-scale observational and clinical epidemiological studies with standardized study designs and methods. However, the results available today allow establishing a negative relationship between monitoring these dietary patterns and the risk of AD.",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/oaiart?codigo=8108035",
+"source": {
+"display_name": "Dialnet (Universidad de la Rioja)"
+}
+}
+},
+{
+"id": "https://openalex.org/W1499182130",
+"title": "La dieta mediterránea y la prevención de enfermedades crónicas",
+"publication_year": 2018,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.17533/udea.penh.336350",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Gloria Cecilia Deossa Restrepo"
+}
+},
+{
+"author": {
+"display_name": "Catalina María López Restrepo"
+}
+}
+],
+"abstract": "Existe evidencia científica que confirma la relación entre los diferentes componentes de la dieta mediterránea y la prevención de enfermedades crónicas no trasmisibles, como es el caso de la obesidad, la diabetes mellitus tipo 2, la dislipidemia, las enfermedades cardio-vasculares, el cáncer y aunque faltan más estudios, también se ha encontrado asociación con la prevención de la artritis reumatoidea. Se ha sugerido que este estilo de alimentación tradicional del mediterráneo sea adoptado como un todo y no cada componente por separado, no obstante, se deben hacer modificaciones en el estilo de vida, al igual que en el entorno, para mejorar las condiciones de salud de una población y prevenir la incidencia de las enfermedades crónicas que tienen su origen principalmente, en unos hábitos de alimentación inadecuados. Entre las sustancias nutritivas y no nutritivas que ofrece esta dieta y que tienen una relación directa con el mantenimiento de la salud se destacan: Los ácidos grasos monoinsaturados, que se encuentran en el aceite de oliva y en frutos secos como las nueces; los polifenoles y el resveratrol, antioxidantes que están presentes en el vino rojo; la fibra soluble e insoluble, la cual hace parte de las frutas, de las verduras y de los cereales integrales, al igual que los ácidos grasos omega 3 presentes en el pescado y también en las nueces.",
+"primary_location": {
+"landing_page_url": "http://dx.doi.org/10.17533/udea.penh.336350",
+"source": {
+"display_name": "Perspectivas en Nutrición Humana"
+}
+}
+},
+{
+"id": "https://openalex.org/W1572223350",
+"title": "Dieta y enfermedades cardiovasculares",
+"publication_year": 1995,
+"cited_by_count": 3,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Jorge Luis Doreste Alonso"
+}
+},
+{
+"author": {
+"display_name": "Arturo Hardisson de la Torre"
+}
+},
+{
+"author": {
+"display_name": "Antonio Sierra López"
+}
+},
+{
+"author": {
+"display_name": "María Candelaria León Hernández"
+}
+}
+],
+"abstract": "Coronary heart disease (CHD) is a term used to identify cardiac disorders resulting from inadequate circulation blood to local areas of heart muscle. This deficiency has two main components, atherosclerosis and thrombosis. High blood cholesterol, high blood pressure, and cigarette smoking play an important role in the developement of these diseases. Diet plays an important role in the regulation of blood cholesterol levels and influences other risk factors for CHD, like the response of blood platelets.",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=132830",
+"source": {
+"display_name": "Alimentaria"
+}
+}
+},
+{
+"id": "https://openalex.org/W200054091",
+"title": "Genes, dieta y enfermedades cardiovasculares",
+"publication_year": 2007,
+"cited_by_count": 16,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Dolores Corella"
+}
+},
+{
+"author": {
+"display_name": "José María Ordovás"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://dialnet.unirioja.es/servlet/oaiart?codigo=2383724",
+"source": {
+"display_name": "Hispana"
+}
+}
+},
+{
+"id": "https://openalex.org/W3170538959",
+"title": "Dietas y enfermedades cardiovasculares",
+"publication_year": 2010,
+"cited_by_count": 0,
+"doi": null,
+"type": "book-chapter",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Carlos Alberto Pazos Amodeo"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7876859",
+"source": {
+"display_name": "Dialnet (Universidad de la Rioja)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2064772443",
+"title": "Epidemiología de las enfermedades cardiovasculares en España",
+"publication_year": 2006,
+"cited_by_count": 149,
+"doi": "https://doi.org/10.1016/s1131-3587(06)75324-9",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "José R. Banegas"
+}
+},
+{
+"author": {
+"display_name": "Fernando Villar"
+}
+},
+{
+"author": {
+"display_name": "Auxiliadora Graciani"
+}
+},
+{
+"author": {
+"display_name": "Fernando Rodríguez‐Artalejo"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s1131-3587(06)75324-9",
+"source": {
+"display_name": "Revista Española de Cardiología Suplementos"
+}
+}
+},
+{
+"id": "https://openalex.org/W4250401233",
+"title": "Epidemiología de las enfermedades cardiovasculares en la mujer",
+"publication_year": 2006,
+"cited_by_count": 62,
+"doi": "https://doi.org/10.1157/13086084",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Jaume Marrugat"
+}
+},
+{
+"author": {
+"display_name": "Joan Sala"
+}
+},
+{
+"author": {
+"display_name": "Jaime Aboal"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1157/13086084",
+"source": {
+"display_name": "Revista Española de Cardiología"
+}
+}
+},
+{
+"id": "https://openalex.org/W2128746323",
+"title": "Adherence to a Mediterranean diet in a college population",
+"publication_year": 2011,
+"cited_by_count": 126,
+"doi": "https://doi.org/10.3305/nh.2011.26.3.4891",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Teodoro Durá Travé"
+}
+},
+{
+"author": {
+"display_name": "A. Castroviejo Gandarias"
+}
+}
+],
+"abstract": "OBJECTIVE: To determine the adherence to the Mediterranean diet of a university population and to analyze several factors that may condition its nutritional quality. MATERIAL AND METHODS: Distribution of the Kidmed test to a random sample of 570 university students. The Kidmed index (0-12) indicated whether the adherence to the Mediterranean diet was low (0-3), intermediate (4-7) or high (8-12). The gender, age, weight, height, and body mass index were gathered from each participant, as well as the type of residence and the province of origin. RESULTS: The sample comprised 217 men and 353 women aged 18-25 years. 9.5% of the university students had a low Kidmed index, 62.1% intermediate, and 28.4% high. Those students living at their parental home had a high percentage of adherence (35.6%), significantly higher (p < 0.05) to that of those living at a student's residence (11.1%) or at a student's apartment (11.2%). Overweighed students had a low percentage of adherence (15.5%), significantly higher (p < 0.05) to those with a normal nutritional situation (8.5%). CONCLUSIONS: 71.6% of university students need to improve their dietary pattern (low to intermediate adherence to the Mediterranean diet), and we could observe a certain family factor of preservation of the traditional dietary habits. Those university students with low adherence had a higher risk for being overweighed. It would be convenient to develop nutritional education programs in the university curricula.",
+"primary_location": {
+"landing_page_url": "https://scielo.isciii.es/pdf/nh/v26n3/25_original_21.pdf",
+"source": {
+"display_name": "Nutrición Hospitalaria"
+}
+}
+},
+{
+"id": "https://openalex.org/W7111618668",
+"title": "La dieta mediterránea",
+"publication_year": 2020,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Bravo Ruíz, Inés"
+}
+},
+{
+"author": {
+"display_name": "Verdugo Torres, Elena"
+}
+}
+],
+"abstract": "he Mediterranean diet correlates with a lower risk of suffering from cardiovascular disease, cancer,type 2 diabetes, Alzheimer, among others. These positive effects in health account for a synergy of bioactiveagents, vitamins and unsaturated fatty acids, present in different foods in the diet. Most of these compoundshave antioxidant action and are implicated in routes of inflammation and cell proliferation, from which itsrole in disease prevention is deduced. However, the benefits associated with the Mediterranean diet are notonly due to the dietary pattern, but also to other healthy practices typical of the Mediterranean region, suchas physical exercise.",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/oaiart?codigo=7716923",
+"source": {
+"display_name": "Dialnet (Universidad de la Rioja)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2143573966",
+"title": "Las enfermedades cardiovasculares",
+"publication_year": 2015,
+"cited_by_count": 3,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Francisco Pérez Jiménez"
+}
+}
+],
+"abstract": "The Mediterranean diet is the paradigm of healthy diet. It is also the diet in which most progress is being made from this clinical perspective, i.e., to determine its benefits on the manifestations of the disease. The concept of the diet?s global benefits has not been dealt with much, given its complexity and difficulty, but it has the advantage that it is the only one capable of bringing to light the synergies between foods or the result of the sum of its specific benefits. The long road that started with the Seven Countries Study, which followed with proof of the benefits of olive oil on cholesterol and other mechanisms that damage the cardiovascular system, and the discovery that populations in the Mediterranean area have fewer heart attacks and fewer deaths from heart diseases, coinciding with a diet rich in monounsaturated fat, has now been completed with the well known PREDIMED study. Our team is currently working on the CORDIOPREV study, which is studying whether the Mediterranean diet will improve coronary disease in people who already suffer from the disease. This would represent a further step, as we now know that the disease can be prevented and we aim to demonstrate that the disease can also be improved when it already exists. In 2017, we hope to have the first results.",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5207078",
+"source": {
+"display_name": "Mediterráneo económico"
+}
+}
+},
+{
+"id": "https://openalex.org/W3161310660",
+"title": "La dieta mediterránea resulta beneficiosa en la prevención primaria de eventos cardiovasculares",
+"publication_year": 2014,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.51987/evidencia.v17i1.6232",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Natividad Burdisso"
+}
+}
+],
+"abstract": "Práctica Ambulatoria -Enero/Marzo 2014 -Disponible en internet: www.evidencia.orgvolumen 17 nro.1 La dieta mediterránea resulta beneficiosa en la prevención primaria de eventos cardiovasculares Estruch R y col.NEJM.2013;368(14):1279-90. Mediterranean Diet show benefits on primary prevention of cardiovascular diseaseObjetivos Evaluar el impacto de la Dieta Mediterránea (DM) en la reducción de muerte por enfermedad cardiovascular (ECV), del accidente cerebrovascular (ACV) e infarto de miocardio (IAM) en una población de alto riesgo cardiovascular. Diseño y poblaciónEnsayo clínico aleatorizado y controlado multicéntrico, realizado en España. Incluyó personas con alto riesgo cardiovascular pero sin enfermedad cardiovascular al momento del enrolamiento. Tenía tres ramas de intervención: DM con aceite de oliva, DM con frutas secas y una dieta control baja en calorías. Descripción del seguimientoTodos los participantes debían asistir, cada tres meses, a una entrevista individual motivacional y a sesiones grupales, de acuerdo a la rama de intervención, donde se daba información oral y escrita sobre los objetivos y características de las dietas y recomendaciones sobre cómo elaborarlas.A esto se agregaba la administración de aceite de oliva y frutas secas para cada una de las DM, y de regalos no comestibles para la dieta control. Vale aclarar que en la rama control estas intervenciones se realizaron anualmente los primeros tres años del ensayo, continuando igual al resto de los grupos para el restante del seguimiento. Para evaluar la adherencia a la dieta con aceite de oliva y con frutas secas se tomaron al azar participantes de las tres ramas y se dosaron dos metabolitos bioquímicos al primer, tercer y quinto año. Medición de resultadosEl resultado primario fue el número combinado † de ECV.Los resultados secundarios fueron la incidencia de ACV, IAM, muerte por ECV y muerte de causa no cardiovascular. Los profesionales de la salud que constataban los eventos se encontraban cegados a la intervención recibida. El análisis primario fue por intención de tratar. Resultados principalesUn total de 7.442 personas se siguieron por una mediana de 4,8 años. En total ocurrieron 288 eventos primarios: 96 en el grupo con aceite de oliva, 83 en el grupo de frutas secas y 109 en la dieta control. Los principales resultados se resumen en la tabla 1. Los resultados secundarios no mostraron diferencias",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.51987/evidencia.v17i1.6232",
+"source": {
+"display_name": "Evidencia actualizacion en la práctica ambulatoria"
+}
+}
+},
+{
+"id": "https://openalex.org/W2591969768",
+"title": "Origen, componentes y posibles mecanismos de acción de la dieta mediterránea",
+"publication_year": 2017,
+"cited_by_count": 334,
+"doi": "https://doi.org/10.4067/s0034-98872017000100012",
+"type": "review",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Inés Urquiaga"
+}
+},
+{
+"author": {
+"display_name": "Guadalupe Echeverría"
+}
+},
+{
+"author": {
+"display_name": "Catalina Dussaillant K"
+}
+},
+{
+"author": {
+"display_name": "Attilio Rigotti"
+}
+}
+],
+"abstract": "The Mediterranean diet is currently considered a healthy dietary pattern. It includes a great variety of foods, which are eaten in moderation and within a positive social environment. The generic term \"Mediterranean diet\" was born after the \"Seven Countries Study\" led by Ancel Keys around 1960. This dietary pattern is characterized by a high intake of fruits and vegetables, whole grains, legumes, nuts, fish, white meats and olive oil. It also includes moderate consumption of fermented dairy products, low intake of red meat and drinking wine with moderation during meals. Nutritionally, this diet is low in saturated fats and animal protein, high in antioxidants, fiber and monounsaturated fats, and exhibits an adequate omega-6/omega-3 fatty acid balance. The main bioactive compounds, which explain the health benefits of this dietary pattern, are antioxidants, fiber, monounsaturated and omega-3 fatty acids, phytosterols and probiotics. This diet is not exclusively confined to the Mediterranean Basin. Central Chile has a Mediterranean climate and our agriculture and culinary traditions are similar to those found in Mediterranean countries. Therefore, it is fundamental to increase awareness about the richness of our natural produce as well as our culinary culture, which may bring many health benefits and improve the quality of life in our population.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.4067/s0034-98872017000100012",
+"source": {
+"display_name": "Revista médica de Chile"
+}
+}
+},
+{
+"id": "https://openalex.org/W3168241716",
+"title": "Las enfermedades cardiovasculares",
+"publication_year": 1974,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "R. Philippe"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=7819934",
+"source": {
+"display_name": "Jano: Medicina y humanidades"
+}
+}
+},
+{
+"id": "https://openalex.org/W2077285386",
+"title": "Dieta mediterránea y prevención de la enfermedad cardiovascular",
+"publication_year": 2013,
+"cited_by_count": 79,
+"doi": "https://doi.org/10.1016/j.recesp.2013.04.026",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Fernando Arós"
+}
+},
+{
+"author": {
+"display_name": "Ramón Estruch"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.recesp.2013.04.026",
+"source": {
+"display_name": "Revista Española de Cardiología"
+}
+}
+},
+{
+"id": "https://openalex.org/W2241421661",
+"title": "La dieta mediterránea: dieta tradicional versus dieta recomendada",
+"publication_year": 1996,
+"cited_by_count": 10,
+"doi": null,
+"type": "book-chapter",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "José Mataix Verdú"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=1018726",
+"source": {
+"display_name": "Dialnet (Universidad de la Rioja)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2605856905",
+"title": "La dieta mediterránea, las virtudes del \"oro líquido\"",
+"publication_year": 2002,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Jesús Ávila Granados"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5882246",
+"source": {
+"display_name": "Sesenta y más"
+}
+}
+},
+{
+"id": "https://openalex.org/W2021541925",
+"title": "Apoptosis en las enfermedades cardiovasculares",
+"publication_year": 2000,
+"cited_by_count": 20,
+"doi": "https://doi.org/10.1016/s0300-8932(00)75089-5",
+"type": "review",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Javier Díez"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/s0300-8932(00)75089-5",
+"source": {
+"display_name": "Revista Española de Cardiología"
+}
+}
+},
+{
+"id": "https://openalex.org/W41517773",
+"title": "Homenaje a la dieta mediterránea",
+"publication_year": 2000,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Jesús Posada"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=168850",
+"source": {
+"display_name": "Distribución y consumo"
+}
+}
+},
+{
+"id": "https://openalex.org/W638866865",
+"title": "Dieta mediterránea \"a la mexicana\"",
+"publication_year": 2014,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Eduardo Martín Cabrera"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.directoalpaladar.com.mx/salud-y-nutricion/dieta-mediterranea-a-la-mexicana",
+"source": {
+"display_name": "Directo al Paladar México"
+}
+}
+},
+{
+"id": "https://openalex.org/W2242162817",
+"title": "Las enfermedades cardiovasculares en la mujer",
+"publication_year": 2009,
+"cited_by_count": 0,
+"doi": null,
+"type": "book-chapter",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Camino Bañuelos"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3323970",
+"source": {
+"display_name": "Dialnet (Universidad de la Rioja)"
+}
+}
+},
+{
+"id": "https://openalex.org/W2977473001",
+"title": "Dieta planetaria saludable: ¿tenemos que replantearnos las recomendaciones basadas en la dieta mediterránea?",
+"publication_year": 2019,
+"cited_by_count": 12,
+"doi": "https://doi.org/10.1016/j.arteri.2019.09.001",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Pablo Pérez‐Martínez"
+}
+},
+{
+"author": {
+"display_name": "Ricardo Gómez‐Huelgas"
+}
+},
+{
+"author": {
+"display_name": "Francisco Pérez‐Jiménez"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.arteri.2019.09.001",
+"source": {
+"display_name": "Clínica e Investigación en Arteriosclerosis"
+}
+}
+},
+{
+"id": "https://openalex.org/W104525045",
+"title": "La dieta mediterránea y Alicante",
+"publication_year": 1994,
+"cited_by_count": 8,
+"doi": null,
+"type": "book",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "J. Medrano Heredia"
+}
+},
+{
+"author": {
+"display_name": "Javier Aranceta Bartrina"
+}
+},
+{
+"author": {
+"display_name": "José Mataix Verdú"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/libro?codigo=115044",
+"source": {
+"display_name": "Dialnet (Universidad de la Rioja)"
+}
+}
+},
+{
+"id": "https://openalex.org/W97958068",
+"title": "Qué es realmente la dieta mediterránea",
+"publication_year": 1998,
+"cited_by_count": 17,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Emilio Ros Rahola"
+}
+},
+{
+"author": {
+"display_name": "César Fisac Martínez de Arévalo"
+}
+},
+{
+"author": {
+"display_name": "Ana Pérez-Heras"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6620999",
+"source": {
+"display_name": "FMC - Formación Médica Continuada en Atención Primaria"
+}
+}
+},
+{
+"id": "https://openalex.org/W1910542953",
+"title": "La dieta mediterránea en la prensa",
+"publication_year": 2015,
+"cited_by_count": 7,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Cristina García Lucio"
+}
+}
+],
+"abstract": "In barely 30 years the media have made a decisive contribution to making the Mediterranean diet a widely recognised brand. Today the term is very widely known and its connotations include concepts linked to health, wellbeing and longevity. However, the figures show that the brand?s existence and people?s familiarity with it do not mean that society is aware of or follows eating patterns based on its principles: today the diet of people in Spain and the Mediterranean diet have little in common. In an era of new technologies and the increased availability of knowledge we have more information than ever, but we are also more confused than ever before. One of the causes of this confusion is that the media have been unable or unwilling to focus on scientific information of quality, which has led to the absence from their pages of any information related to diet supported by solid evidence. Although nearly all newspapers have or have had pages dealing with science and health, only too often information about healthy eating is accompanied by other texts on food which put forward exactly the opposite idea from other viewpoints and with other interests.",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5207081",
+"source": {
+"display_name": "Mediterráneo económico"
+}
+}
+},
+{
+"id": "https://openalex.org/W2884814818",
+"title": "Tabaquismo y su relación con las enfermedades cardiovasculares",
+"publication_year": 2018,
+"cited_by_count": 88,
+"doi": null,
+"type": "review",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Elmo Manuel Fernández González"
+}
+},
+{
+"author": {
+"display_name": "Dariel Adrian Figueroa Oliva"
+}
+}
+],
+"abstract": "Introduction: Smoking is a serious global health problem due to the damages associated with its consumption. It is the cause that most influences morbidity and mortality due to chronic non-communicable diseases. It is related to the development of cardiovascular diseases. Objective: To describe the affectations of the cardiovascular system caused by smoking. Material and Methods: A bibliographic review was made using national and international literature, in both electronic and printed formats. Authors' criteria and research results available from SciELO, Medline, PubMED and Google databases were expressed. A total of 26 bibliographical references were used. Selection criteria established a period of 5 years to date, also using previous literature of great value for this research. Development: Nicotine is the main component of tobacco that exerts an addictive power. Smoking has a synergistic effect on other health related risk factors, thus increasing the total cardiovascular risk. The probability of developing cardiovascular affectations in smokers is directly related to the number of cigarettes consumed daily and the time of evolution. Conclusions: Smoking constitutes a bad social behavior and a dangerous risk factor, representing the main cause of mortality and cardiovascular morbidity that can be prevented in the world. Keywords: smoking, nicotine, risk factor, cardiovascular diseases, atherosclerosis, consumption.",
+"primary_location": {
+"landing_page_url": "https://revhabanera.sld.cu/index.php/rhab/article/view/2044",
+"source": {
+"display_name": "Revista Habanera de Ciencias Médicas"
+}
+}
+},
+{
+"id": "https://openalex.org/W4393282152",
+"title": "Efecto de la dieta mediterránea en la prevención cardiovascular",
+"publication_year": 2024,
+"cited_by_count": 47,
+"doi": "https://doi.org/10.1016/j.recesp.2024.01.013",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Miguel Ángel Martínez‐González"
+}
+},
+{
+"author": {
+"display_name": "A Hernández"
+}
+}
+],
+"abstract": "The Mediterranean diet is the best evidence-based model for cardiovascular prevention. In addition to 2 major randomized secondary prevention trials (Lyon Heart and CORDIOPREV) and 1 primary prevention trial (PREDIMED) that have demonstrated these benefits, there is an unprecedented body of high-quality prospective epidemiological evidence supporting these beneficial effects. The key elements of this traditional pattern are the abundant use of extra-virgin olive oil and high consumption of foods of natural plant-based origin (fruits, vegetables, nuts, and legumes) and fish, along with a reduction in processed meats, red meats, and ultraprocessed products. Moderate consumption of wine, preferably red wine, with meals is an essential element of this traditional pattern. Although removing wine consumption from the Mediterranean diet has been associated with a reduction in its preventive efficacy, doubts have recently arisen about the possible adverse effect of even low or moderate intake of any alcoholic beverages. A new large Spanish trial, UNATI, which will begin in June 2.024, will randomize 10 000 drinkers aged 50 to 75 years to abstention or moderate consumption. UNATI aims to answer these doubts with the best possible evidence.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.1016/j.recesp.2024.01.013",
+"source": {
+"display_name": "Revista Española de Cardiología"
+}
+}
+},
+{
+"id": "https://openalex.org/W1563327129",
+"title": "Epidemiología de las enfermedades cardiovasculares en la población anciana española",
+"publication_year": 1998,
+"cited_by_count": 61,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Teresa Sáez"
+}
+},
+{
+"author": {
+"display_name": "Carmen Suárez"
+}
+},
+{
+"author": {
+"display_name": "Francisco J. Blanco"
+}
+},
+{
+"author": {
+"display_name": "Rafael Gabriel"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://www.revespcardiol.org/es-epidemiologia-enfermedades-cardiovasculares-poblacion-anciana-articulo-X0300893298003706",
+"source": {
+"display_name": "Revista Española de Cardiología"
+}
+}
+},
+{
+"id": "https://openalex.org/W2184810166",
+"title": "La dieta mediterránea está de moda",
+"publication_year": 2002,
+"cited_by_count": 13,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "T. León Espinosa De Los Monteros"
+}
+},
+{
+"author": {
+"display_name": "D. Castillo Sánchez"
+}
+},
+{
+"author": {
+"display_name": "Médico de Familia"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "http://medicinageneral.org/revista_49/pdf/902-908.pdf",
+"source": {
+"display_name": null
+}
+}
+},
+{
+"id": "https://openalex.org/W69522722",
+"title": "Dieta española/dieta mediterránea",
+"publication_year": 1992,
+"cited_by_count": 1,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Mercedes Soler"
+}
+},
+{
+"author": {
+"display_name": "Jesús Vozmediano"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=2919267",
+"source": {
+"display_name": "Distribución y consumo"
+}
+}
+},
+{
+"id": "https://openalex.org/W79480446",
+"title": "Un patrón de alimentación saludable: la dieta mediterránea tradicional",
+"publication_year": 2008,
+"cited_by_count": 69,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Fabiola Márquez‐Sandoval"
+}
+},
+{
+"author": {
+"display_name": "Mònica Bulló"
+}
+},
+{
+"author": {
+"display_name": "Barbara Vizmanos-Lamotte"
+}
+},
+{
+"author": {
+"display_name": "Patricia Casas‐Agustench"
+}
+},
+{
+"author": {
+"display_name": "Jordi Salas‐Salvadó"
+}
+}
+],
+"abstract": "Several epidemiological studies and some intervention trials suggest that the traditional Mediterranean diet (the dietary pattern characteristic of the Mediterranean countries in the 1960s) may protect against chronic diseases and mortality. The most significant features attributed to this pattern are a high intake of vegetables, legumes, fruits, nuts, whole grains, and olive oil; a moderate-to-high intake of fish; a low-tomoderate intake of some dairy products; a low intake of meat and saturated fatty acids, and a regular but prudent intake of wine. In recent years, however, food habits in the Mediterranean countries have tended to move towards the patterns typical of the northern countries.",
+"primary_location": {
+"landing_page_url": "https://hdl.handle.net/20.500.11797/imarina6365377",
+"source": {
+"display_name": "Rovira & Virgili repository"
+}
+}
+},
+{
+"id": "https://openalex.org/W3162429859",
+"title": "La dieta mediterránea disminuiría la mortalidad",
+"publication_year": 2004,
+"cited_by_count": 0,
+"doi": "https://doi.org/10.51987/evidencia.v7i1.5483",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Augusto Granel"
+}
+}
+],
+"abstract": "Ambulatoria 8volumen 7 nro 1 La dieta mediterránea disminuiría la mortalidad Resultados principales D u rante el seguimiento ocurrieron 275 mu e rt e s.Estuvieron relacionados con mayor mortalidad, la edad, el sexo masculino, el t a b a q u i s m o, el sedentarismo y una educación infe rior a seis años. La obesidad no estuvo en relación a mayor mortalidad, pero sí una circunferencia cintura-cadera mayor a 0.87. El cuadro 1 muestra el e fecto del aumento de dos puntos en la escala de adherencia a la DM ajustando por sex o, edad, tabaquismo, nivel educativo, actividad física, índice de masa corporal y circunferencia cintura-cadera. Cuadro 1El análisis de los componentes individuales de la dieta y su relación con la mortalidad mostró que los únicos predictores significativo s fueron una mayor ingesta de frutas y nueces 0,82 (IC95%:0,7 a 0,96) y un mayor cociente de grasas monosaturadas respecto de las saturadas 0,86 (IC95%:0,76 a 0,98). ConclusionesUna mayor adherencia a la DM se asocia con una significativa reducción de la mortalidad.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.51987/evidencia.v7i1.5483",
+"source": {
+"display_name": "Evidencia actualizacion en la práctica ambulatoria"
+}
+}
+},
+{
+"id": "https://openalex.org/W3035171829",
+"title": "Dieta y enfermedades cardiovasculares: recomendaciones de la Sociedad Española de Arteriosclerosis",
+"publication_year": 1996,
+"cited_by_count": 21,
+"doi": null,
+"type": "book-chapter",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Emilio Ros Rahola"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=1018780",
+"source": {
+"display_name": "Dialnet (Universidad de la Rioja)"
+}
+}
+},
+{
+"id": "https://openalex.org/W139832658",
+"title": "La dieta mediterránea como objeto patrimonial",
+"publication_year": 2010,
+"cited_by_count": 14,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Isabel González Turmo"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3279139",
+"source": {
+"display_name": "Quaderns de la Mediterrània = Cuadernos del Mediterráneo"
+}
+}
+},
+{
+"id": "https://openalex.org/W3172963058",
+"title": "Análisis del efecto de la actividad física y adherencia a la dieta mediterránea en enfermedades crónicas",
+"publication_year": 2021,
+"cited_by_count": 16,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Daniel Rovira Martínez"
+}
+},
+{
+"author": {
+"display_name": "María Loreto Tárraga Marcos"
+}
+},
+{
+"author": {
+"display_name": "Mario Romero de Ávila"
+}
+},
+{
+"author": {
+"display_name": "Fátima Madrona Marcos"
+}
+},
+{
+"author": {
+"display_name": "Pedro Juan Tárraga López"
+}
+}
+],
+"abstract": "Objective. Analysis between the relationship of physical activity and Mediterranean diet with chronic diseases. Method. a search for articles published in health portals such as Web Of Scienc was carried out De Palabras Palabras: Physical activity; obesity; type 2 diabetes; arterial hypertension; Mediterranean diet; Physical Exercise. Results. Out of a total of 41 articles reviewed in Pubmed, Elsevier and Web Of Science (WOS), 20 have finally been used, with at least 50% of them with a periodicity of less than 5 years. Being the average number of citations of 1101.85. It has been observed that in the different studies one of the most frequent causes of morbidity and mortality in patients with chronic diseases is physical inactivity and sedentary lifestyle. The Mediterranean style of eating has shown, with broad scientific solvency, by association or intervention, to generate numerous benefits in the prevention and treatment of different types of risk conditions and / or chronic pathologies. Conclusions. It is recommended that all individuals receive advice on healthy eating and activity and adopt the Mediterranean dietary pattern with olive oil to decrease their risk of cardiovascular disease.",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/descarga/articulo/7802873.pdf",
+"source": {
+"display_name": "Journal of Negative and No Positive Results: JONNPR"
+}
+}
+},
+{
+"id": "https://openalex.org/W196044606",
+"title": "Resveratrol: un polifenol neuroprotector de la dieta mediterránea",
+"publication_year": 2012,
+"cited_by_count": 47,
+"doi": "https://doi.org/10.33588/rn.5406.2011611",
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Visitación López-Miranda González"
+}
+},
+{
+"author": {
+"display_name": "María Luisa Soto‐Montenegro"
+}
+},
+{
+"author": {
+"display_name": "Gema Vera"
+}
+},
+{
+"author": {
+"display_name": "Esperanza Herradón"
+}
+},
+{
+"author": {
+"display_name": "Manuel Desco"
+}
+},
+{
+"author": {
+"display_name": "Raquel Abalo"
+}
+}
+],
+"abstract": "INTRODUCTION: Resveratrol is a polyphenol present in grapes, some nuts and dried fruits, and red wine. A number of beneficial properties have been attributed to this compound. Its potential neuroprotective effects are the subject of much research today. AIM: To review the effects of resveratrol, and more particularly those related to its capacity to offer protection against the neurodegeneration associated with several pathologies and traumatic injuries in the central nervous system. DEVELOPMENT: It has been suggested that the daily consumption of red wine, and therefore of resveratrol, could account for the so-called 'French paradox', according to which the population in the south of France, despite eating a diet that is relatively high in saturated fats, presents a low risk of heart disease. From this first evidence of the cardioprotective properties of resveratrol, its study has been extended and equally attractive biopharmacological effects have now been found in many different fields. Thus, neuroprotective effects have been found in models of neurodegeneration (Alzheimer's, Parkinson's or Huntington's disease, or diverse neuropathies), of ischaemia and of brain and spinal cord injury, but further clinical data are still needed in this regard. CONCLUSIONS: Although few studies have been conducted in humans, recent findings in experimental models of neurological pathology are encouraging and open up the doors to future clinical studies that will allow the therapeutic value of resveratrol to be determined.",
+"primary_location": {
+"landing_page_url": "https://doi.org/10.33588/rn.5406.2011611",
+"source": {
+"display_name": "Revista de Neurología"
+}
+}
+},
+{
+"id": "https://openalex.org/W127618590",
+"title": "Prevención de las enfermedades cardiovasculares",
+"publication_year": 2011,
+"cited_by_count": 9,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Marciano Sánchez Bayle"
+}
+}
+],
+"abstract": "",
+"primary_location": {
+"landing_page_url": "https://dialnet.unirioja.es/servlet/articulo?codigo=3700854",
+"source": {
+"display_name": "Revista española de pediatría"
+}
+}
+}
+],
+"most_cited": [
+{
+"id": "https://openalex.org/W1488026877",
+"title": "El jamón de jabugo en una nutrición saludable",
+"publication_year": 2010,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "es",
+"authorships": [
+{
+"author": {
+"display_name": "Francisco Martín Florido"
+}
+}
+],
+"abstract": "Antienvejecimiento, Asesor Científico de DOP Jamón de Huelva Durante muchos años, el cerdo ha cargado con el \"san benito\" de ser un alimento especialmente rico en colesterol, y los médicos lo primero que indicábamos ante un paciente con colesterol elevado era retirar de la dieta la carne de cerdo. Pero esta percepción, tan extendida entre nosotros, está muy alejada de la realidad. En los últimos años se han realizado múltiples estudios científicos que demuestran las bondades de la carne de cerdo para la salud. Los pilares de la dieta mediterránea son los productos de la huerta, frutas, legumbres, aceite de oliva y carne de cerdo como fuente primordial de proteínas de origen animal. La tradición y la tecnología alimentaría aplicadas a la elaboración de jamón ibérico han dado como resultado un producto único en el mundo, no solo por sus conocidas propiedades organolépticas, sino por unas propiedades nutricionales excelentes, que lo hacen recomendable en cualquier etapa de la vida. El jamón de Jabugo posee: -40 % de su peso son proteínas de alto valor biológico.-Los grasas son mayoritariamente monoinsaturadas como el acido oleico.-Contiene vitaminas del grupo B ( principalmente B12 y ac fólico) Vitamina E ( antioxidante ).-Contiene Hierrro, Zinc, Calcio Selenio. Los estudios han demostrado los siguientes beneficios para la salud: -Disminuye el colesterol total y los triglicéridos y aumenta el colesterol HDL, por su contenido en acido oleico -Por su contenido en hierro combate las anemias y es beneficioso para el crecimiento durante la infancia y adolescencia.-Por su contenido en zinc favorece el desarrollo intelectual.-Es beneficioso durante el embarazo por su contenido en Zinc, Ac.Fólico e hierro.-En la lucha contra el envejecimiento: o Mejora el estrés oxidativo por su alto contenido en ácido oleico y la presencia de sustancias especificas antioxidantes (Vitamina E y selenio) o Disminuye el riesgo de enfermedades cardiovasculares por su efecto sobre el perfil lipídico.o Aumenta la longevidad.o Previene la osteoporosis por su alto contenido en hierro y calcio.o Mejora el funcionamiento del sistema nervioso por su alto contenido en vitaminas del grupo B. (previene la atrofia cerebral y las demencias ) El Jamón de Jabugo es uno de los alimentos mas saludables de la dieta mediterránea y un fantástico complemento de una dieta sana y equilibrada.",
+"primary_location": {
+"landing_page_url": "http://hdl.handle.net/10396/6020",
+"source": {
+"display_name": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)"
+}
+}
+},
+{
+"id": "https://openalex.org/W4401731702",
+"title": "Unbalanced intake of fats and minerals associated with risk hypertension by young ciclists Consumo de dietas desequilibradas en grasa y minerales, asociados con riesgo de hipertensión, por ciclistas jóvenes",
+"publication_year": 2007,
+"cited_by_count": 0,
+"doi": null,
+"type": "article",
+"language": "en",
+"authorships": [
+{
+"author": {
+"display_name": "José Luis Sánchez-Benito"
+}
+},
+{
+"author": {
+"display_name": "E. Sánchez-Soriano"
+}
+},
+{
+"author": {
+"display_name": "J. Ginart Suárez"
+}
+}
+],
+"abstract": "The objective of the present work was to determine whether the young cyclists follows the optimal fats and minerals intake, based on the recommended dietary guidelines. The appropriate intake of Fats, Fibre, and minerals (Sodium, Calcium, Magnesium, Potassium) in their diets; may reduce the risk to develop hypertension and cardiovascular diseases, in the long term. The correct rehydration is essential in cycling during summer. Methods: Nutrients intake questionnaire of 7 consecutive days, applied to 34 young cyclists. The evaluation results are compared with the enKid study of Spanish young people. The diet has been evaluated at the beginning of the cyclist season. The cyclists belong to the cyclist club Enypesa Lambea (http://www.echozas.com) Results: A percentage of cyclists in the present study, consum excessive quantities of cholesterol (94% of cyclists), saturated fats (74%), and Sodium (47%); while they do not consume the recommended quantities of unsaturated fats (100%); fibre (67%), Calcium (29%), Magnesium (10%) and potassium (44%). Similar pattern is found in the homologous Spanish young people of the enKID study. Conclusion: This work contributes to the knowledge of the diets followed by very active young people. Their diets show nutritional unbalances; therefore the need to educate the cyclists, their parents and coaches, to follow diets based on the Mediterranean diet; rich in vegetable, fruits, fish, nuts, and olive oil, in order to increase the intake of MUFA, PUFA and minerals, that will protect them against possible risk of Cardiovascular diseases. El objetivo de este trabajo ha sido determinar si los jóvenes ciclistas no profesionales siguen una dieta óptima en consumo de grasas y de minerales, acorde con las pautas recomendadas. El consumo equilibrado de Grasas, Fibra y Minerales (Sodio, Calcio, Magnesio y Potasio) reduce el riesgo de desarrollar hipertensión arterial y a la larga previene las enfermedades crónicas. Además en el ciclismo la correcta hidratación es esencial en verano. Método: Cuestionario de Ingesta de alimentos durante 7 días consecutivos aplicado a 34 ciclistas de los equipos Juvenil y Sub23 del club ciclista Enypesa Lambea (http://www.echozas.com). Los resultados se comparan con los del estudio en KID sobre los jóvenes españoles. Resultados: Un porcentaje de los ciclistas estudiados consumo cantidades excesivas de Colesterol (94% de los ciclistas), Grasas saturadas (74%), y sodio (47%); mientras que no consumen las cantidades recomendadas de Grasas insaturadas (100% de las ciclistas); fibra (67%), Calcio (29%), Magnesio (10%) y Potasio (44%). Esta misma tendencia se ha observado en la población general de jóvenes españoles del estudio EnKid. Conclusión: Este trabajo ha contribuido a un mejor conocimiento de la dieta que siguen jóvenes que son muy activos físicamente y que en verano tienen grandes pérdidas de electrolitos por el sudor, que deben reponer. Las dietas que siguen presentan desequilibrios nutricionales, que se deben corregir educando no solamente a los ciclistas, sino también a los padres y entrenadores. Se debe hacer una correcta rehidratación (sobre todo en verano) y fomentar la Dieta Mediterránea rica en vegetales, frutos, pescado, y aceite de oliva que proporcionan la cantidad adecuada de Grasas Mono y Poli-insaturadas que protegen el sistema cardiovascular.",
+"primary_location": {
+"landing_page_url": "https://doaj.org/article/b39c607f452c49dbaa48030b45b3aee6",
+"source": {
+"display_name": "Nutrición Hospitalaria"
+}
+}
+}
+]
+}
