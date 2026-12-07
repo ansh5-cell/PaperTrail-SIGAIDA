@@ -797,6 +797,78 @@ def test_what_counts_as_an_abstract_in_a_live_search(text, kept):
     assert bool(cleaned) is kept and not cleaned.lower().startswith("abstract")
 
 
+REAL_ABSTRACT = (
+    "Background: Statins lower LDL cholesterol, but their value in people without heart disease is debated. Methods: We pooled 27 randomised trials "
+    "with 174,000 participants. Results: Each 1 mmol/L reduction in LDL cholesterol reduced major vascular events by about a fifth, at every level of "
+    "baseline risk. Conclusions: In people at low risk, statins prevent first heart attacks and strokes."
+)
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        # Declarations of interest, alone or after an address
+        "PIH Health Downey Family Medicine Residency, Downey, CA. The corresponding author is Jane Doe; [email protected]. The author declares no conflicts of interest.",
+        "The authors declare that they have no competing interests relevant to the content of this article.",
+        "Conflict of interest: none declared by any of the authors of this letter to the editor.",
+        "Conflicts of Interest. The authors have no financial relationships to disclose in connection with this work.",
+        "Competing interests: A.B. has received speaker fees from Pfizer and consultancy fees from Novartis outside this work.",
+        "Dr Smith reports grants from Acme Pharma during the conduct of the study. The other authors report no conflicts of interest in this work.",
+        # Copyright lines
+        "© 2019 Elsevier Ltd. All rights reserved. Selection and peer review under responsibility of the scientific committee.",
+        "Copyright 2004 by the American Psychological Association. Reproduced with permission of the publisher.",
+        "Published by Oxford University Press on behalf of the Society. All rights reserved. For permissions, please e-mail the journal.",
+        # Thanks and funding with nothing else
+        "This work was supported by the National Natural Science Foundation of China (grant numbers 81970001 and 82070002).",
+        "Funding: National Institutes of Health grant R01 HL123456 and the Wellcome Trust. The funders had no role in the study.",
+        "Welch and Moses Abramovitz and two referees for help at various stages of our work. This survey represents a substantial revision of work originally supported by the Minimum Wage Study Commission.",
+        "The authors thank the staff of the intensive care unit for their help with collecting the data for this audit.",
+        # No abstract, said in words
+        "No abstract available. ECA Estudios Centroamericanos, Vol. 18, No. 179, 1963: 52-55.",
+        "Abstract not available for this article. Please see the full text for the content of the paper.",
+        "An abstract is not available for this content so a preview has been provided. As you have access to this content, a full PDF is available via the 'Save PDF' action button.",
+        "This article has no abstract; the first 100 words appear below as they do in the journal.",
+        # A journal's front matter, and a publisher's page around the article
+        "Table of Contents. Editorial 1. Original articles 5. Case reports 61. Letters to the editor 80. Book reviews 92.",
+        "Issue Information: cover, editorial board, aims and scope, and instructions for authors of the March issue.",
+        "Editorial Board and Instructions to Authors for volume 12 of the journal, with the list of reviewers for the year.",
+        "This chapter contains sections titled: Summary Introduction Background Study site Wolf reintroduction Wolf-elk relationships Effects on scavengers",
+        "Previous articleNext article FreeRethinking The New-England PrimerKyle B. RobertsKyle B. Roberts Search for more articles by this author PDFPDF PLUSFull Text Add to favoritesDownload CitationTrack CitationsPermissionsReprints " + REAL_ABSTRACT,
+        "Open AccessCCS ChemistryCOMMUNICATION1 Apr 2020Ni-Catalyzed Enantioconvergent Coupling of Epoxides with Alkenylboronic Acids " + REAL_ABSTRACT,
+        "You have accessThe ASHA LeaderFeature1 Nov 2011Protecting Children From Toxicants Nancy Hepp Google Scholar More articles by this author " + REAL_ABSTRACT,
+        "GBS_insertPreviewButtonPopup(['ISBN:9780748620500','ISBN:9780748620517']); The Roman empire during the period framed by the accession of Septimius Severus",
+        # A citation of the paper in place of what it says
+        "CITATION: Van Der Merwe, A. J. 2008. Replacing property rules with liability rules: encroachment by building. South African Law Journal, 125(3):592-628.",
+        "(1978). A nation is a nation, is a state, is an ethnic group is a ... . Ethnic and Racial Studies: Vol. 1, No. 4, pp. 377-400.",
+        "This article was originally published in Wildlife Society Bulletin. The version of record is available at: https://www.jstor.org/stable/3784518",
+    ],
+)
+def test_text_that_stands_where_the_abstract_goes_and_is_not_one_leaves_the_paper_with_its_title_only(text):
+    """A conflict-of-interest statement was shown as a paper's abstract, and would have been read as one by the reranker and the answering model."""
+    assert live.live_abstract(text) == ""
+    (found,) = live.candidates_from([work("A real paper", abstract_inverted_index=inverted(text))], live.openalex_candidate)
+    assert found.paper.title == "A real paper" and found.paper.abstract == ""  # kept, and treated as having no abstract
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        REAL_ABSTRACT + " The authors declare no conflict of interest.",  # a closing line doesn't unmake an abstract
+        REAL_ABSTRACT + " © 2019 Elsevier Ltd. All rights reserved.",
+        REAL_ABSTRACT + " This work was supported by the British Heart Foundation.",
+        "Conflicts of interest are common among the authors of clinical guidelines. We reviewed 200 guidelines and found undisclosed payments in a third.",
+        "Copyright law has struggled with works made by machines. We compare how four jurisdictions treat authorship of generated text.",
+        "Open access publishing has grown quickly. We measure whether open access articles are cited more than paywalled ones in ecology.",
+        "This hypothesis is supported by data from 40 countries, where funding for schools tracks later earnings.",
+        "We acknowledge the limits of survey data and propose a registry-based measure of loneliness in older adults.",
+        "In 2011, 34 patients were enrolled; mortality fell from 20% to 12% (p. 0.03) after the protocol changed.",
+        "Research funded by industry reports favourable results more often. This study was designed to measure how much more often.",
+    ],
+)
+def test_an_abstract_that_mentions_interests_copyright_or_funding_is_still_an_abstract(text):
+    assert live.live_abstract(text) != ""
+
+
 # --- Ranking -----------------------------------------------------------------------------------
 
 

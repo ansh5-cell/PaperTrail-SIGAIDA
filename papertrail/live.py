@@ -578,9 +578,73 @@ def cut(value: str, limit: int) -> str:
 
 # Scripts written without spaces between words, where counting words says nothing about length
 UNSPACED = re.compile(r"[฀-๿぀-ヿ㐀-鿿가-힯]")
-# Text some repositories put where the abstract goes. Narrower than papertrail/clean.py: that
-# list was made for AI papers, and "embargo" is a subject in economics.
-NOT_AN_ABSTRACT = re.compile(r"was exported from|this report was prepared as an account of|^no abstract( is)? available", re.IGNORECASE)
+# Text that is put where the abstract goes and isn't one. Narrower than papertrail/clean.py: that
+# list was made for AI papers, and "embargo" is a subject in economics. A paper whose abstract
+# is one of these is kept and treated as having a title only.
+#
+# What can open a text of any length and settles it: a statement that there is no abstract, a
+# heading for a declaration, a copyright line, thanks and funding, a journal's front matter, a
+# web page's furniture ("Previous articleNext article", "Open AccessCCS Chemistry"), a citation.
+OPENS_A_NON_ABSTRACT = re.compile(
+    r"""^\W*(?:
+        (?:there\ is\ )?no\ abstract\b
+      | (?:an?\ |the\ )?abstract\ (?:is\ |was\ )?(?:not|un)\ ?(?:available|provided|included|supplied)
+      | not\ available\b | n/a\b
+      | this\ (?:article|paper|item|record|document|publication|content)\ (?:has|contains|does\ not\ have|doesn't\ have|comes\ with)\ (?:no|an?)\ abstract
+      | (?:conflicts?|declarations?|disclosures?)\ of\ (?:competing\ |conflicting\ |potential\ )?(?:interests?|conflicts?)(?:\ statement)?\s*(?:[:.]|none\b|the\ authors?\b|no(?:ne|thing)?\ (?:declared|to\ declare|reported))
+      | competing\ (?:financial\ )?interests?\s*[:.]
+      | (?:author\ )?disclosures?\s*[:.]
+      | (?:the\ )?authors?\ (?:have|has|declares?|declared|reports?|reported|discloses?|disclosed)\b[^.]{0,80}\bno\b[^.]{0,60}\b(?:conflicts?|competing|disclosures?|financial\ (?:interests?|relationships?))
+      | (?:©|\(c\)\s*(?:19|20)\d\d|copyright\s*(?:©|\(c\)|(?:19|20)\d\d|by\b))
+      | all\ rights\ reserved
+      | (?:funding|financial\ support|acknowledge?ments?|grant\ support)\s*[:.]
+      | this\ (?:work|study|research|project|paper|survey|article|publication)\ (?:was|is|has\ been)\ (?:\w+\ ){0,2}(?:supported|funded|financed|sponsored)\b
+      | supported\ (?:in\ part\ )?by\b
+      | the\ authors?\ (?:would\ like\ to\ |gratefully\ |wish\ to\ )?(?:thank|acknowledge)\b
+      | we\ (?:would\ like\ to\ |gratefully\ |wish\ to\ )?thank\b
+      | table\ of\ contents\b | contents\s*[:.] | front\ ?matter\b | back\ ?matter\b | editorial\ board\b
+      | issue\ information\b | masthead\b | cover\ (?:image|picture|art)\b | instructions\ (?:for|to)\ authors\b | aims\ (?:and|&)\ scope\b
+      | this\ chapter\ contains\ sections?\ titled
+      | previous\ article\s*(?:next\ article|free|open\ access) | (?:article\ )?(?:free|open|full)\ access(?=[a-z]|\s*article\b) | you\ have\ access
+      | citation\s*: | in:\s | \((?:19|20)\d\d\)\.
+      | this\ (?:article|paper|chapter)\ was\ (?:originally|first|previously)\ published\ in
+    )""",
+    re.IGNORECASE | re.VERBOSE,
+)
+# What gives a short text away wherever it stands. In a full abstract the same words are a
+# closing line ("The authors declare no conflict of interest.") and the abstract is kept.
+MARKS_A_SHORT_NON_ABSTRACT = re.compile(
+    r"""(?:
+        \bno\ (?:potential\ |known\ |relevant\ )?(?:conflicts?\ of\ interest|competing\ (?:financial\ )?interests?)
+      | \b(?:declares?|declared?|reports?|reported|discloses?|disclosed)\ (?:that\ )?(?:they\ have\ |there\ (?:is|are)\ )?no\ (?:\w+\ ){0,2}(?:conflicts?|competing|disclosures?)
+      | \ball\ rights\ reserved\b | ©\s*(?:19|20)\d\d
+      | \b(?:work|study|research|project|survey|paper|article)\ (?:(?:was|is|were|has\ been)\ (?:\w+\ ){0,2}|(?:originally|partially|partly|jointly)\ )(?:supported|funded|financed)\ by\b
+      | \bcorresponding\ author\ is\b | \[email(?:\ | )protected\]
+      | \bversion\ of\ record\ is\ available\b
+      | \b(?:vol\.?|volume)\ ?\d+,?\ (?:no\.?|issue)\ ?\d+ | \b\d+\s?\(\d+\)\s?:\s?\d+\s?[-–]\s?\d+ | \bpp?\.\s?\[?\d+\]?\s?[-–]\s?\d+
+    )""",
+    re.IGNORECASE | re.VERBOSE,
+)
+# Furniture of the page an "abstract" was scraped from, which gives it away at any length
+PAGE_FURNITURE = re.compile(
+    r"search for more articles by this author|add to favorites\s*download citation|more articles by this author|GBS_insertPreviewButtonPopup"
+    r"|an abstract is not available for this content|a preview has been provided|as you have access to this content"
+    r"|was exported from|this report was prepared as an account of",
+    re.IGNORECASE,
+)
+SHORT_NON_ABSTRACT_WORDS = 60
+
+
+def is_boilerplate(abstract: str) -> bool:
+    """Whether a text in the abstract's place is something else: a declaration, a copyright line, thanks, front matter.
+
+    OpenAlex takes abstracts from publishers' pages, and for some papers what was there was the
+    conflict-of-interest statement or the page's own menus. Shown as an abstract it reads as
+    one, and the reranker and the answering model would take it for what the paper says.
+    """
+    if OPENS_A_NON_ABSTRACT.search(abstract) or PAGE_FURNITURE.search(abstract):
+        return True
+    return len(abstract.split()) < SHORT_NON_ABSTRACT_WORDS and bool(MARKS_A_SHORT_NON_ABSTRACT.search(abstract))
 
 
 def live_abstract(value) -> str:
@@ -591,7 +655,7 @@ def live_abstract(value) -> str:
     """
     abstract = ABSTRACT_PREFIX.sub("", text(value, MAX_ABSTRACT_CHARS * 2))
     long_enough = len(abstract.split()) >= MIN_ABSTRACT_WORDS or (UNSPACED.search(abstract) and len(abstract) >= 4 * MIN_ABSTRACT_WORDS)
-    if not long_enough or NOT_AN_ABSTRACT.search(abstract) or CITATION.search(abstract):
+    if not long_enough or is_boilerplate(abstract) or CITATION.search(abstract):
         return ""
     return cut(abstract, MAX_ABSTRACT_CHARS)
 
