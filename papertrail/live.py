@@ -117,8 +117,12 @@ SEMANTIC_SCHOLAR_REST_SECONDS = 60.0
 OPENALEX_RETRY_WITHIN_SECONDS = 2.0
 OPENALEX_CLOSED_SECONDS = 30.0  # when a 429 doesn't say how long
 OPENALEX_CLOSED_AT_MOST = 60.0
+# When OpenAlex's own budget for the day is spent it answers 429 until midnight UTC, and the page
+# said "try again in about 30 seconds" all day. After this many refusals with no answer between
+# them, the sentence says "later today or tomorrow" instead.
+OPENALEX_REFUSALS_THAT_MEAN_THE_DAY = 3
 # A ceiling of our own on OpenAlex requests per UTC day, kept a little under what OpenAlex allows
-# (1,000 searches a day with a free key, about 100 without). A deploy has several instances and
+# (1,000 requests a day with a free key, about 100 without; a question is two requests). A deploy has several instances and
 # each counts for itself, so this bounds a runaway instance, not the whole deploy.
 # OPENALEX_DAILY_CALLS in the environment overrides it.
 OPENALEX_DAILY_CALLS_WITH_KEY = 900
@@ -714,10 +718,31 @@ class DailyCount:
             self._day, self._made = "", 0
 
 
+class InARow:
+    """How many times running something has happened, for every request thread."""
+
+    def __init__(self):
+        self._lock = threading.Lock()
+        self._count = 0
+
+    def one_more(self) -> None:
+        with self._lock:
+            self._count += 1
+
+    def none(self) -> None:
+        with self._lock:
+            self._count = 0
+
+    def count(self) -> int:
+        with self._lock:
+            return self._count
+
+
 _semantic_scholar = Pacing()
 _openalex = Pacing()  # only ever rests: after a 429, for as long as OpenAlex asked
 _openalex_most_cited = Pacing()  # the same, for the search that can be done without
 _openalex_today = DailyCount()
+_openalex_refusals = InARow()  # 429s that closed OpenAlex since it last answered
 
 
 def fetch_openalex(
@@ -754,7 +779,10 @@ def fetch_openalex(
                 wait(asked)
                 continue
             _openalex.rest(closed_for)
+            _openalex_refusals.one_more()
             raise
+    if not every_word:
+        _openalex_refusals.none()
     return candidates_from(results_in(data, "results"), openalex_candidate)
 
 
@@ -793,9 +821,16 @@ def _outcome(name: str, call: Future | None, wait: float) -> tuple[list[Candidat
 
 
 def over_limit(seconds: float | None = None) -> str:
-    """The sentence for a visitor when OpenAlex won't take more requests, with when to come back."""
+    """The sentence for a visitor when OpenAlex won't take more requests, with when to come back.
+
+    No `seconds` means this instance's own count for the day is spent: tomorrow. Otherwise it is
+    how long OpenAlex is closed for, unless it has refused several times running, which is what
+    its own daily budget being spent looks like: then a few seconds would be a false promise.
+    """
     if seconds is None:
         return OVER_LIMIT.format(when="tomorrow")
+    if _openalex_refusals.count() >= OPENALEX_REFUSALS_THAT_MEAN_THE_DAY:
+        return OVER_LIMIT.format(when="later today or tomorrow")
     return OVER_LIMIT.format(when="in a minute" if seconds > 45 else f"in about {max(int(math.ceil(seconds / 5.0)) * 5, 5)} seconds")
 
 
@@ -1140,6 +1175,7 @@ def forget() -> None:
     _semantic_scholar.reset()
     _openalex.reset()
     _openalex_most_cited.reset()
+    _openalex_refusals.none()
     _openalex_today.reset()
     with _in_flight_lock:
         _in_flight.clear()

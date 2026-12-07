@@ -1883,6 +1883,31 @@ def test_after_a_longer_429_openalex_is_left_alone_and_searches_fail_at_once_say
     assert titles(live.live_search("third, after it")) == ["Open again"]
 
 
+def test_after_refusals_in_a_row_the_sentence_stops_promising_seconds(monkeypatch):
+    """With OpenAlex's own budget for the day spent, the page said "try again in about 30 seconds" until midnight."""
+    clock = {"now": 100.0}
+    monkeypatch.setattr(live, "now", lambda: clock["now"])
+    sources = Sources(monkeypatch, openalex=429, semantic_scholar=[])
+
+    def sentence(question):
+        with pytest.raises(live.LiveSearchError) as refused:
+            live.live_search(question)
+        clock["now"] += 31  # each visitor comes back when the last sentence said to
+        return str(refused.value)
+
+    assert "Try again in about 30 seconds," in sentence("one")
+    assert "Try again in about 30 seconds," in sentence("two")
+    assert "Try again later today or tomorrow," in sentence("three")
+    clock["now"] -= 20
+    assert "Try again later today or tomorrow," in sentence("four, while it is closed")
+    assert len(sources.asked(OPENALEX_HOST)) == 3  # still asked once each time it reopens, so it is noticed when the budget is back
+
+    sources.openalex = sources.most_cited = {"results": [work("Open again")]}
+    assert titles(live.live_search("five")) == ["Open again"]
+    sources.openalex = sources.most_cited = 429
+    assert "Try again in about 30 seconds," in sentence("six")  # an answer in between starts the count again
+
+
 def test_each_instance_stops_asking_openalex_when_its_own_allowance_for_the_day_is_spent(monkeypatch):
     day = {"today": "2026-12-06"}
     monkeypatch.setattr(live, "today", lambda: day["today"])

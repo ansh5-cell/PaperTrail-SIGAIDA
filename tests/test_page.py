@@ -373,7 +373,7 @@ def test_a_quick_answer_leaves_no_note_and_no_timer_behind(play):
         ["submit", "ask"],
         ["advance", 300_000],
     )
-    assert result["shown"]["status"]["html"] == "" and "Fine" in result["shown"]["results"]["html"]
+    assert "slow-note" not in result["shown"]["status"]["html"] and "Fine" in result["shown"]["results"]["html"]
     assert result["timersLeft"] == 0
 
 
@@ -466,10 +466,62 @@ def test_a_live_search_that_cannot_reach_its_sources_shows_the_servers_sentence(
 )
 @pytest.mark.parametrize("mode", ["search", "ask"])
 def test_finding_nothing_says_what_fits_the_scope(play, mode, topic, heading, advice):
-    reply = {"query": "x", "papers": [], "note": "No close matches. From the server."} if mode == "search" else {"answer": "Nothing to answer from.", "papers": [], "cited": []}
+    reply = {"query": "x", "papers": []} if mode == "search" else {"answer": "Nothing to answer from.", "papers": [], "cited": []}
     result = play(["type", "q", "x"], ["change", "topic", topic], ["reply", 200, reply], ["submit", mode])
     shown = result["shown"]["results"]["html"]
     assert f"<strong>{heading}</strong>" in shown and advice in shown
+
+
+@pytest.mark.parametrize(
+    ("note", "heading", "rest"),
+    [
+        ("Nothing to search for. The question has no words in it.", "Nothing to search for", "The question has no words in it."),
+        ("No close matches from that source. Try it without the source filter, or with other words.", "No close matches from that source", "Try it without the source filter, or with other words."),
+        ("One sentence only.", "One sentence only", ""),
+        ("<img src=x onerror=alert(1)>. Second.", "&lt;img src=x onerror=alert(1)&gt;", "Second."),
+        (None, "No close matches", "The sources had no paper that addresses this question closely enough to show. Try other words, a broader question, or looser filters."),
+        ({"not": "a sentence"}, "No close matches", "The sources had no paper that addresses this question closely enough to show. Try other words, a broader question, or looser filters."),
+    ],
+)
+def test_an_empty_live_result_shows_the_servers_reason_when_it_gives_one(play, note, heading, rest):
+    """The page said "the sources had no paper close enough" for a question of question marks, which nobody was asked."""
+    result = play(["type", "q", "???"], ["reply", 200, {"query": "???", "papers": [], "note": note}], ["submit", "search"])
+    shown = result["shown"]["results"]["html"]
+    assert f"<strong>{heading}</strong>" in shown and f">{rest}</p>" in shown and "<img" not in shown
+
+
+def test_the_pages_own_sentence_for_no_close_matches_is_the_servers():
+    from papertrail import live
+
+    assert f'const NO_CLOSE_MATCHES = "{live.NO_CLOSE_MATCHES}";' in page()
+
+
+def test_a_collection_with_nothing_to_show_does_not_borrow_the_live_searchs_note(play):
+    reply = {"query": "x", "papers": [], "note": "No close matches. From the server."}
+    result = play(["type", "q", "x"], ["change", "topic", "LLMs & RAG"], ["reply", 200, reply], ["submit", "search"])
+    assert "<strong>No matching papers found</strong>" in result["shown"]["results"]["html"]
+
+
+@pytest.mark.parametrize(
+    ("mode", "reply", "said"),
+    [
+        ("search", {"query": "x", "papers": LIVE_PAPERS}, "2 papers found."),
+        ("search", {"query": "x", "papers": LIVE_PAPERS[:1]}, "1 paper found."),
+        ("search", {"query": "x", "papers": []}, "No papers found."),
+        ("ask", {"answer": "Fine [1].", "papers": LIVE_PAPERS, "cited": [1], "provider": "openai"}, "Answer ready. 2 papers found."),
+    ],
+)
+def test_a_screen_reader_is_told_when_the_results_are_in_and_how_many(play, mode, reply, said):
+    """The results replace loading cards in a region that isn't announced, so nothing said the search had finished."""
+    result = play(["type", "q", "x"], ["reply", 200, reply], ["submit", mode])
+    assert result["shown"]["status"]["html"] == f'<span class="visually-hidden">{said}</span>'
+    assert re.search(r'<div id="status" aria-live="polite">', page()) and ".visually-hidden {" in page()
+
+
+def test_each_drawer_has_a_role_for_its_label_to_belong_to():
+    """aria-label on a plain div is not announced."""
+    assert '<div class="filter-drawer" id="filterDrawer" role="group" aria-label="Search filters">' in page()
+    assert 'id="keyDrawer" role="group" aria-label="API key for answers">' in page()
 
 
 def test_the_empty_state_is_for_the_scope_that_was_searched_not_the_one_picked_since(play):
@@ -500,6 +552,33 @@ def test_arxiv_can_only_be_picked_as_a_source_while_a_collection_is_searched(pla
     assert result["shown"]["arxivOption"]["disabled"] is True and result["shown"]["source"]["value"] == ""
     assert "Source" not in result["shown"]["activeChips"]["html"] and "2020" in result["shown"]["activeChips"]["html"]
     assert result["requests"][-1]["url"] == "/search?q=x&k=5&topic=All+research&min_year=2020"
+
+
+def test_sections_inside_a_paper_can_only_be_picked_while_a_collection_is_searched(play):
+    """A live search reads abstracts, so "Methodology" could only ever find nothing. The page doesn't offer it."""
+    group = re.search(r'<optgroup id="paperSections"[^>]*>(.*?)</optgroup>', page(), re.DOTALL)
+    assert " disabled" in group.group(0).split(">")[0] and " hidden" in group.group(0).split(">")[0]  # the page starts on all research
+    assert re.findall(r'value="(\w+)"', group.group(1)) == ["introduction", "methodology", "experiments", "results", "limitations", "conclusion"]
+    section = re.search(r'<select id="section">(.*?)</select>', page(), re.DOTALL).group(1)
+    assert section.index('value="abstract"') < section.index("<optgroup")  # the abstract is a choice in either scope
+
+    result = play(["topics", TOPICS], ["reload"])
+    assert result["shown"]["paperSections"]["disabled"] is True and result["shown"]["paperSections"]["hidden"] is True
+
+    result = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"])
+    assert result["shown"]["paperSections"]["disabled"] is False and result["shown"]["paperSections"]["hidden"] is False
+
+    result = play(
+        ["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "section", "methodology"], ["change", "minYear", "2020"],
+        ["change", "topic", "All research"],
+        ["type", "q", "x"], ["submit", "search"],
+    )  # fmt: skip
+    assert result["shown"]["paperSections"]["disabled"] is True and result["shown"]["section"]["value"] == ""
+    assert "Section" not in result["shown"]["activeChips"]["html"] and "2020" in result["shown"]["activeChips"]["html"]
+    assert result["requests"][-1]["url"] == "/search?q=x&k=5&topic=All+research&min_year=2020"
+
+    result = play(["topics", TOPICS], ["reload"], ["change", "topic", "LLMs & RAG"], ["change", "section", "abstract"], ["change", "topic", "All research"])
+    assert result["shown"]["section"]["value"] == "abstract"  # a choice that still means something is kept
 
 
 def test_a_topic_count_that_is_not_a_number_is_not_written_into_the_page(play):

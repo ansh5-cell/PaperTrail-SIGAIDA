@@ -447,6 +447,15 @@
   }
 
   /* Status & Errors */
+  /* Read out, not shown: the count of results a screen reader announces */
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
   .slow-note {
     padding: 10px 14px;
     margin-bottom: 14px;
@@ -758,7 +767,7 @@
       <div class="active-chips" id="activeChips"></div>
     </div>
 
-    <div class="filter-drawer" id="filterDrawer" aria-label="Search filters">
+    <div class="filter-drawer" id="filterDrawer" role="group" aria-label="Search filters">
       <div class="filter-field">
         <label for="minYear">Min Year</label>
         <input id="minYear" type="number" min="1900" max="2100" placeholder="Any">
@@ -785,12 +794,14 @@
         <select id="section">
           <option value="">Any section</option>
           <option value="abstract">Abstract</option>
-          <option value="introduction">Introduction</option>
-          <option value="methodology">Methodology</option>
-          <option value="experiments">Experiments</option>
-          <option value="results">Results</option>
-          <option value="limitations">Limitations</option>
-          <option value="conclusion">Conclusion</option>
+          <optgroup id="paperSections" label="Inside the paper" disabled hidden>
+            <option value="introduction">Introduction</option>
+            <option value="methodology">Methodology</option>
+            <option value="experiments">Experiments</option>
+            <option value="results">Results</option>
+            <option value="limitations">Limitations</option>
+            <option value="conclusion">Conclusion</option>
+          </optgroup>
         </select>
       </div>
       <div class="filter-field">
@@ -810,7 +821,7 @@
     <button type="button" id="forgetKey" class="ghost" hidden>Forget my key</button>
   </div>
 
-  <div class="filter-drawer key-drawer hidden" id="keyDrawer" aria-label="API key for answers">
+  <div class="filter-drawer key-drawer hidden" id="keyDrawer" role="group" aria-label="API key for answers">
     <div class="filter-field">
       <label for="apiKey" id="apiKeyLabel">Your Claude API key</label>
       <input id="apiKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="sk-...">
@@ -942,20 +953,26 @@
     return !topicSelect.value || liveTopics.has(topicSelect.value);
   }
 
-  // arXiv is only a source in the collections: a live search asks OpenAlex and Semantic Scholar.
-  // The option is there while a collection is picked and gone, with any choice of it, otherwise.
+  // Two filters have choices that only a collection can match. arXiv is a source there, and a live
+  // search asks OpenAlex and Semantic Scholar. The sections inside a paper are indexed there, and
+  // a live search reads abstracts. Those choices are there while a collection is picked and gone,
+  // with any choice of them, otherwise.
   const sourceSelect = document.getElementById("source");
+  const sectionSelect = document.getElementById("section");
   const arxivOption = document.getElementById("arxivOption");
-  function fitSourcesToScope() {
+  const paperSections = document.getElementById("paperSections");
+  function fitFiltersToScope() {
     const live = searchingLive();
-    arxivOption.disabled = live;
-    arxivOption.hidden = live;
-    if (live && sourceSelect.value === "arxiv") {
-      sourceSelect.value = "";
-      renderFilterChips();
+    for (const choice of [arxivOption, paperSections]) {
+      choice.disabled = live;
+      choice.hidden = live;
     }
+    if (!live) return;
+    if (sourceSelect.value === "arxiv") sourceSelect.value = "";
+    if (!["", "abstract"].includes(sectionSelect.value)) sectionSelect.value = "";
+    renderFilterChips();
   }
-  topicSelect.addEventListener("change", fitSourcesToScope);
+  topicSelect.addEventListener("change", fitFiltersToScope);
 
   async function loadTopics() {
     try {
@@ -969,7 +986,7 @@
         return `<option value="${escapeHtml(t.topic)}">${escapeHtml(t.topic)}${suffix}</option>`;
       }).join("");
     } catch (_) {}
-    fitSourcesToScope();
+    fitFiltersToScope();
   }
 
   function renderSkeleton(mode) {
@@ -983,16 +1000,30 @@
     return !kind || kind === "article" ? "" : kind.replace(/-/g, " ");
   }
 
+  // What a live search with nothing to show says. The server sends its own sentence when it knows
+  // why (no words in the question, a source filter); its first sentence is the heading.
+  const NO_CLOSE_MATCHES = "No close matches. The sources had no paper that addresses this question closely enough to show. Try other words, a broader question, or looser filters.";
+  function emptyNote(note) {
+    const text = typeof note === "string" && note.trim() ? note.trim() : NO_CLOSE_MATCHES;
+    const end = text.indexOf(". ");
+    return end < 0 ? [text.replace(/\.$/, ""), ""] : [text.slice(0, end), text.slice(end + 2)];
+  }
+
+  // What is said, not shown, when a search has answered: a screen reader announces it from #status
+  function resultsSummary(papers, answered) {
+    const count = papers.length === 1 ? "1 paper found" : `${papers.length} papers found`;
+    return papers.length ? `${answered ? "Answer ready. " : ""}${count}.` : "No papers found.";
+  }
+
   // `live` is the scope the search was made in, not the one the picker shows by the time it answers
-  function renderPapers(papers, cited = [], live = searchingLive()) {
+  function renderPapers(papers, cited = [], live = searchingLive(), note = "") {
     if (!papers.length) {
       // A live search shows only papers close to the question, so nothing is a finding, not a fault
+      const [heading, rest] = live ? emptyNote(note) : ["No matching papers found", "Try loosening your year, citation, or section filters, or search all research above."];
       return `
         <div class="empty-state">
-          <strong>${live ? "No close matches" : "No matching papers found"}</strong>
-          <p style="margin:6px 0 0; font-size:14px;">${live
-            ? "The sources had no paper that addresses this question closely enough to show. Try other words, a broader question, or looser filters."
-            : "Try loosening your year, citation, or section filters, or search all research above."}</p>
+          <strong>${escapeHtml(heading)}</strong>
+          <p style="margin:6px 0 0; font-size:14px;">${escapeHtml(rest)}</p>
         </div>`;
     }
 
@@ -1279,8 +1310,8 @@
         throw new Error(typeof detail === "string" && detail ? detail : STATUS_MESSAGES[response.status] || `Error ${response.status}`);
       }
       if (!Array.isArray(data.papers)) throw new Error("The server sent a reply this page couldn't read. Try again.");
-      statusEl.innerHTML = "";
-      results.innerHTML = (data.answer ? renderAnswer(data.answer, data.papers.length, data.provider) : "") + renderPapers(data.papers, data.cited, live);
+      statusEl.innerHTML = `<span class="visually-hidden">${escapeHtml(resultsSummary(data.papers, Boolean(data.answer)))}</span>`;
+      results.innerHTML = (data.answer ? renderAnswer(data.answer, data.papers.length, data.provider) : "") + renderPapers(data.papers, data.cited, live, data.note);
     } catch (error) {
       let message = error.message;
       if (patience.signal.aborted) message = mode === "ask" ? TOO_SLOW_ASK : TOO_SLOW_SEARCH;
