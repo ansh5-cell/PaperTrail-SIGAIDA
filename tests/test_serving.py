@@ -233,6 +233,9 @@ def test_the_serving_path_searches_lists_topics_and_reports_health_without_chrom
     assert topics["papers"] == search_module.index_size() == exported["manifest"]["collections"]["papers"]["chunks"]
     assert topics["papers_graph_neural_networks"] > 0 and topics["papers_robotics_embodied_ai"] == 0
     assert "papers_nonexistent_thing" not in topics and config.BUILDING_NAME not in topics
+    # The export holds abstracts only, and says so, so the page offers no other section to filter by
+    sections = {topic["collection"]: topic["sections"] for topic in search_module.list_topics()}
+    assert sections["papers"] == sections["papers_graph_neural_networks"] == ["abstract"] and sections["papers_robotics_embodied_ai"] == []
 
     client = TestClient(api.app)
     assert client.get("/health").json()["status"] == "ok"

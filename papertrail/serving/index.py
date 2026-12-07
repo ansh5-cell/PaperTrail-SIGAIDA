@@ -71,6 +71,10 @@ class ArtifactCollection:
     def count(self) -> int:
         return len(self._ids)
 
+    def sections(self) -> list[str]:
+        """The sections that have a chunk here. An export of abstracts has the one."""
+        return sorted({metadata.get("section", "abstract") for metadata in self._metadatas})
+
     def query(self, query_embeddings, n_results: int, where: dict | None = None) -> dict:
         """The closest `n_results` chunks to the first query vector, in Chroma's result shape.
 

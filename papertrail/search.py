@@ -7,6 +7,7 @@ Supports multi-topic collections, full-text chunk deduplication, and metadata fi
 """
 
 import sys
+from functools import lru_cache
 from itertools import permutations
 from urllib.parse import urlsplit
 
@@ -72,21 +73,41 @@ def index_size() -> int:
     return collection.count() if collection is not None else 0
 
 
+@lru_cache(maxsize=64)
+def _sections(collection_name: str, count: int, backend: str) -> tuple[str, ...]:
+    """The sections that have a chunk in a collection: "abstract", and "results" and the rest where papers were read in full.
+
+    The page offers only these in its section filter. The deploy's export holds abstracts only,
+    and filtering it to "results" found nothing, which read as "no such papers". Kept per
+    collection and size, so a rebuilt index is looked at again and nothing else is.
+    """
+    col = _collection(collection_name)
+    if col is None or not count:
+        return ()
+    if hasattr(col, "sections"):
+        return tuple(col.sections())
+    metadatas = col.get(include=["metadatas"])["metadatas"] or []
+    return tuple(sorted({metadata.get("section", "abstract") for metadata in metadatas}))
+
+
 def list_topics() -> list[dict]:
-    """Return available topics and how many vectors exist in each collection."""
+    """Return available topics, how many vectors exist in each collection, and which sections they come from."""
     existing = _collection_counts()
     topics_out = []
     seen_collections = set()
 
+    def entry(label: str, cname: str, count: int) -> dict:
+        return {"topic": label, "collection": cname, "count": count, "sections": list(_sections(cname, count, config.SEARCH_BACKEND))}
+
     for label in TOPICS:
         cname = topic_to_collection(label)
         seen_collections.add(cname)
-        topics_out.append({"topic": label, "collection": cname, "count": existing.get(cname, 0)})
+        topics_out.append(entry(label, cname, existing.get(cname, 0)))
 
     for cname, count in existing.items():
         if cname not in seen_collections and cname != BUILDING_NAME:  # skip an index mid-build
             label = cname.removeprefix("papers_").replace("_", " ").title()
-            topics_out.append({"topic": label, "collection": cname, "count": count})
+            topics_out.append(entry(label, cname, count))
     return topics_out
 
 

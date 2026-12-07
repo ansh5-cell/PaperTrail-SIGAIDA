@@ -170,3 +170,27 @@ def test_only_web_links_leave_the_search(tmp_path, monkeypatch, url):
 def test_web_links_are_kept(tmp_path, monkeypatch, url):
     real_collection(tmp_path, monkeypatch, [{"title": "Fine", "source": "openalex", "url": url}])
     assert search_module.search("anything", k=1, rerank=False)[0]["url"] == url.strip()
+
+
+def test_each_topic_lists_the_sections_its_chunks_come_from(tmp_path, monkeypatch):
+    """The page offers only these: filtering a collection of abstracts to "results" found nothing, which read as "no such papers"."""
+    real_collection(tmp_path, monkeypatch, [
+        {"title": "Read in full", "source": "arxiv", "section": "results"},
+        {"title": "Read in full, further on", "source": "arxiv", "section": "method"},
+        {"title": "An abstract", "source": "arxiv"},
+    ])
+
+    topics = {topic["topic"]: topic for topic in search_module.list_topics()}
+
+    assert topics["LLMs & RAG"]["sections"] == ["abstract", "method", "results"]
+    assert topics["Robotics & Embodied AI"]["sections"] == [] and topics["Robotics & Embodied AI"]["count"] == 0
+
+
+def test_the_sections_are_read_again_only_when_a_collection_changes_size(tmp_path, monkeypatch):
+    real_collection(tmp_path, monkeypatch, [{"title": "An abstract", "source": "arxiv"}])
+    assert search_module.list_topics()[0]["sections"] == ["abstract"]
+
+    chromadb.PersistentClient(path=str(tmp_path)).delete_collection("papers")
+    real_collection(tmp_path, monkeypatch, [{"title": "An abstract", "source": "arxiv"}, {"title": "Read in full", "source": "arxiv", "section": "results"}])
+
+    assert search_module.list_topics()[0]["sections"] == ["abstract", "results"]
